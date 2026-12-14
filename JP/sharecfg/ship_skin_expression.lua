@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.ship_skin_expression = rawget(pg, "ship_skin_expression") or setmetatable({
 	__name = "ship_skin_expression"
 }, confNEO)

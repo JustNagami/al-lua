@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldInventoryProxy", import("...BaseEntity"))
+local var_0_0 = class("WorldInventoryProxy", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	data = "table"

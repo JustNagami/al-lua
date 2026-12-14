@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateGuideSequence")
+local var_0_0 = class("EducateGuideSequence")
 
 var_0_0.config = {
 	EducateScene = {

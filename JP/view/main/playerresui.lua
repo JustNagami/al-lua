@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayerResUI", pm.Mediator)
+local var_0_0 = class("PlayerResUI", pm.Mediator)
 
 var_0_0.GO_MALL = "PlayerResUI:GO_MALL"
 var_0_0.CHANGE_TOUCH_ABLE = "PlayerResUI:CHANGE_TOUCH_ABLE"

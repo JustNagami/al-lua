@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainUI", import("..base.BaseUI"))
+local var_0_0 = class("MainUI", import("..base.BaseUI"))
 local var_0_1 = Mathf
 
 var_0_0.EJECT_DURATION = 0.5

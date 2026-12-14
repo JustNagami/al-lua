@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("StoryTimer")
+local var_0_0 = class("StoryTimer")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	arg_1_0.duration = arg_1_2

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TotalTaskProxy", import(".NetProxy"))
+local var_0_0 = class("TotalTaskProxy", import(".NetProxy"))
 
 var_0_0.act_task_onece_type = {
 	6,

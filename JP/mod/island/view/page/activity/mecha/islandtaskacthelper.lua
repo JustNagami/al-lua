@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTaskActhelper")
+local var_0_0 = class("IslandTaskActhelper")
 
 var_0_0.TASK_STATET_NORMAL = 0
 var_0_0.TASK_STATET_FINISH = 1

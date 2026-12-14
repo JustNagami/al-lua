@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.dorm3d_ins_chat_group = rawget(pg, "dorm3d_ins_chat_group") or setmetatable({
 	__name = "dorm3d_ins_chat_group"
 }, confNEO)

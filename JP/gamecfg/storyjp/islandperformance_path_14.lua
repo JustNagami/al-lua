@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		index = "ISLAND_STORYNPC_PATH_14",
 		type = 5

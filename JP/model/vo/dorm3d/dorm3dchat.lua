@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dChat", import("..BaseVO"))
+local var_0_0 = class("Dorm3dChat", import("..BaseVO"))
 local var_0_1 = pg.dorm3d_ins_ship_group_template
 local var_0_2 = pg.dorm3d_ins_chat_group
 

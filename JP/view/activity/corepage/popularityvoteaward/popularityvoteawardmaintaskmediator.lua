@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PopularityVoteAwardMainTaskMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("PopularityVoteAwardMainTaskMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_TASK_SUBMIT_ONESTEP = "PopularityVoteAwardMainTaskMediator.ON_TASK_SUBMIT_ONESTEP"
 

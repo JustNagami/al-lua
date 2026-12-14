@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommanderCatScene", import("view.base.BaseUI"))
+local var_0_0 = class("CommanderCatScene", import("view.base.BaseUI"))
 
 var_0_0.MODE_VIEW = 1
 var_0_0.MODE_SELECT = 2

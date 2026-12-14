@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MallActivity", import("model.vo.Activity"))
+local var_0_0 = class("MallActivity", import("model.vo.Activity"))
 
 var_0_0.POINT_TYPE = {
 	MAIN_STORY = 2,

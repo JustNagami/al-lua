@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TrophyGalleryLayer", import("..base.BaseUI"))
+local var_0_0 = class("TrophyGalleryLayer", import("..base.BaseUI"))
 
 var_0_0.Filter = {
 	"all",

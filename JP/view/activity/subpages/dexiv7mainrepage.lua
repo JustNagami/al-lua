@@ -1,1 +1,1 @@
-﻿return (class("DexiV7MainRePage", import(".TemplatePage.PreviewTemplatePage")))
+return (class("DexiV7MainRePage", import(".TemplatePage.PreviewTemplatePage")))

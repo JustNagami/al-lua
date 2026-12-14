@@ -1,4 +1,4 @@
-﻿local var_0_0 = debug.getinfo
+local var_0_0 = debug.getinfo
 local var_0_1 = error
 local var_0_2 = rawset
 local var_0_3 = rawget

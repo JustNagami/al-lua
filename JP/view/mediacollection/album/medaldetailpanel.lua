@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MedalDetailPanel")
+local var_0_0 = class("MedalDetailPanel")
 
 var_0_0.setColorstateText = "#73757f"
 var_0_0.setColorstate = "#ed4646"

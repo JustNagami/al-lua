@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TechnologyConst")
+local var_0_0 = class("TechnologyConst")
 
 var_0_0.OPEN_TECHNOLOGY_TREE_SCENE = "TechnologyConst:OPEN_TECHNOLOGY_TREE_SCENE"
 var_0_0.OPEN_SHIP_BUFF_DETAIL = "TechnologyConst:OPEN_SHIP_BUFF_DETAIL"

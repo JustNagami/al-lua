@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RawData2ThemeConvertor")
+local var_0_0 = class("RawData2ThemeConvertor")
 
 local function var_0_1(arg_1_0, arg_1_1, arg_1_2)
 	if arg_1_2 then

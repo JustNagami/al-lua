@@ -1,4 +1,4 @@
-﻿local var_0_0 = setmetatable
+local var_0_0 = setmetatable
 
 module("listener")
 

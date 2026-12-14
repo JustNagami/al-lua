@@ -1,1 +1,1 @@
-﻿return (class("StormSeaMainPage", import(".TemplatePage.PreviewTemplatePage")))
+return (class("StormSeaMainPage", import(".TemplatePage.PreviewTemplatePage")))

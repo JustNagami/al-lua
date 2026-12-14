@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCheaterTavernDisplayPage", import("..ship.IslandBaseShipDisplayPage"))
+local var_0_0 = class("IslandCheaterTavernDisplayPage", import("..ship.IslandBaseShipDisplayPage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandCheaterTavernDisplayUI"

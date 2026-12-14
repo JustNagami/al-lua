@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SpineAnimChar")
+local var_0_0 = class("SpineAnimChar")
 local var_0_1 = "normal"
 
 var_0_0.state_init = 1

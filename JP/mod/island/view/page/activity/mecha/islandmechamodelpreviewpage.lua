@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandMechaModelPreviewPage", import("Mod.Island.View.page.ship.IslandBaseShipDisplayPage"))
+local var_0_0 = class("IslandMechaModelPreviewPage", import("Mod.Island.View.page.ship.IslandBaseShipDisplayPage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandMechaModePreviewUI"

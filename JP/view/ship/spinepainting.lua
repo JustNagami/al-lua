@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SpinePainting")
+local var_0_0 = class("SpinePainting")
 local var_0_1 = require("Mgr/Pool/PoolUtil")
 
 function var_0_0.GenerateData(arg_1_0)

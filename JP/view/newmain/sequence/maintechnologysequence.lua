@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainTechnologySequence")
+local var_0_0 = class("MainTechnologySequence")
 
 var_0_0.DontNotifyBluePrintTaskAgain = false
 

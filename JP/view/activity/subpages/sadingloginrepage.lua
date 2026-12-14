@@ -1,1 +1,1 @@
-﻿return (class("SaDingLoginRePage", import(".TemplatePage.LightLoginTemplatePage")))
+return (class("SaDingLoginRePage", import(".TemplatePage.LightLoginTemplatePage")))

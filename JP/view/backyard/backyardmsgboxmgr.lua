@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackyardMsgBoxMgr")
+local var_0_0 = class("BackyardMsgBoxMgr")
 
 function var_0_0.Init(arg_1_0, arg_1_1, arg_1_2)
 	arg_1_0.view = arg_1_1

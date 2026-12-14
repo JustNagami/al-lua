@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 
 var_0_0.OVERLAY_UI_MAIN = "overlay_ui_main"
 var_0_0.OVERLAY_UI_ADAPT = "overlay_ui_adapt"

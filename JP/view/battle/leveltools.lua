@@ -1,4 +1,4 @@
-﻿return {
+return {
 	GetMaxFormationSuggestionID = function()
 		return getProxy(ChapterProxy):getLastUnlockMap().id
 	end,

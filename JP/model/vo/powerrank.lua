@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PowerRank", import(".PlayerAttire"))
+local var_0_0 = class("PowerRank", import(".PlayerAttire"))
 
 var_0_0.TYPE_POWER = 1
 var_0_0.TYPE_COLLECTION = 2

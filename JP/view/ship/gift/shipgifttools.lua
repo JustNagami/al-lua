@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 
 function var_0_0.GetGiftList(arg_1_0)
 	local var_1_0 = {}

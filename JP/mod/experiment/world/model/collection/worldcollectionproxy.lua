@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldCollectionProxy", import("....BaseEntity"))
+local var_0_0 = class("WorldCollectionProxy", import("....BaseEntity"))
 
 var_0_0.Fields = {
 	storyGroup = "table",

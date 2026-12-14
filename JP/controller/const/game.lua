@@ -1,4 +1,4 @@
-﻿GAME = {
+GAME = {
 	CRUSING_CMD = "crusing cmd",
 	CHALLENGE2_INITIAL_DONE = "challenge2 initial done",
 	ISLAND_SUBMIT_TASK_ONE_STEP_DONE = "ISLAND_SUBMIT_TASK_ONE_STEP_DONE",

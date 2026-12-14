@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.island_collect_fragment = rawget(pg, "island_collect_fragment") or setmetatable({
 	__name = "island_collect_fragment"
 }, confNEO)

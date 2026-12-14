@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.world_catsearch_node = rawget(pg, "world_catsearch_node") or setmetatable({
 	__name = "world_catsearch_node"
 }, confNEO)

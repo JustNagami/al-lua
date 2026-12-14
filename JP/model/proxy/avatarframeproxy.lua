@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AvatarFrameProxy", import(".NetProxy"))
+local var_0_0 = class("AvatarFrameProxy", import(".NetProxy"))
 
 var_0_0.FRAME_TASK_UPDATED = "frame task updated"
 var_0_0.FRAME_TASK_TIME_OUT = "frame task time out"

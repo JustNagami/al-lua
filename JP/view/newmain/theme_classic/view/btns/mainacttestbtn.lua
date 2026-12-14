@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainActTestBtn", import(".MainBaseActivityBtn"))
+local var_0_0 = class("MainActTestBtn", import(".MainBaseActivityBtn"))
 local var_0_1 = true
 
 function var_0_0.InShowTime(arg_1_0)

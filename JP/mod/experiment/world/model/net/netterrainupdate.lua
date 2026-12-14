@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NetTerrainUpdate", import("....BaseEntity"))
+local var_0_0 = class("NetTerrainUpdate", import("....BaseEntity"))
 
 var_0_0.Fields = {
 	row = "number",

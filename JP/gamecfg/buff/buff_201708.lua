@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 27,
 	name = "2026莫斯科活动 发光的料理",
 	init_effect = "",

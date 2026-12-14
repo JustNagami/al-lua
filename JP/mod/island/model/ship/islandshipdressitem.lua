@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandShipDressItem", import("model.vo.BaseVO"))
+local var_0_0 = class("IslandShipDressItem", import("model.vo.BaseVO"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.ship_id = arg_1_1.ship_id

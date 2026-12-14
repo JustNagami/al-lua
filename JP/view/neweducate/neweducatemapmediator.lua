@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateMapMediator", import("view.newEducate.base.NewEducateContextMediator"))
+local var_0_0 = class("NewEducateMapMediator", import("view.newEducate.base.NewEducateContextMediator"))
 
 var_0_0.ON_SITE_NORMAL = "NewEducateMapMediator.ON_SITE_NORMAL"
 var_0_0.ON_SITE_EVENT = "NewEducateMapMediator.ON_SITE_EVENT"

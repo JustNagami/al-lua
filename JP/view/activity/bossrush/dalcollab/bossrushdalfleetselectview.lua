@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossRushDALFleetSelectView", import("..BossRushFleetSelectView"))
+local var_0_0 = class("BossRushDALFleetSelectView", import("..BossRushFleetSelectView"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "BossRushFleetSelectUIDALCollab"

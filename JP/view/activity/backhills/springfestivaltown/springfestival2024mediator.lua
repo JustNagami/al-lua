@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SpringFestival2024Mediator", import("view.activity.BackHills.TemplateMV.BackHillMediatorTemplate"))
+local var_0_0 = class("SpringFestival2024Mediator", import("view.activity.BackHills.TemplateMV.BackHillMediatorTemplate"))
 
 var_0_0.MINI_GAME_OPERATOR = "MINI_GAME_OPERATOR"
 var_0_0.GO_SCENE = "GO_SCENE"

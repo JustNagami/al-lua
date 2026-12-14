@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PTBuffActivity", import("model.vo.Activity"))
+local var_0_0 = class("PTBuffActivity", import("model.vo.Activity"))
 
 function var_0_0.GetPTDrop(arg_1_0)
 	local var_1_0 = switch(arg_1_0:getDataConfig("type"), {

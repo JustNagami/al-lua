@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Live2dDrag")
+local var_0_0 = class("Live2dDrag")
 local var_0_1 = 4
 local var_0_2 = {}
 local var_0_3 = 1

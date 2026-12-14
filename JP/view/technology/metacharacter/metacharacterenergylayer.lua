@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MetaCharacterEnergyLayer", import("...base.BaseUI"))
+local var_0_0 = class("MetaCharacterEnergyLayer", import("...base.BaseUI"))
 local var_0_1 = pg.ship_meta_breakout
 
 function var_0_0.getUIName(arg_1_0)

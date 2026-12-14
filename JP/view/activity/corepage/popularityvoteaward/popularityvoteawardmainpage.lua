@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PopularityVoteAwardMainPage", import("view.activity.CorePage.CoreActivityPage"))
+local var_0_0 = class("PopularityVoteAwardMainPage", import("view.activity.CorePage.CoreActivityPage"))
 local var_0_1 = 164
 local var_0_2 = 1073
 local var_0_3 = 2000

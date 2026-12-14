@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 3.5,
 	name = "2026尼尔联动 近身斩击期间本体无敌",
 	init_effect = "",

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TowerClimbBgMgr")
+local var_0_0 = class("TowerClimbBgMgr")
 local var_0_1 = {
 	{
 		"1",

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NcClickObject", import("..base.NodeCanvasBaseTask"))
+local var_0_0 = class("NcClickObject", import("..base.NodeCanvasBaseTask"))
 
 function var_0_0.OnExecute(arg_1_0)
 	function var_0_0.Click(arg_2_0)

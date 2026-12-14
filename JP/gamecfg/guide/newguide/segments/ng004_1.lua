@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"次は<color=#ff7d36>指揮官メモ</color>を見てみるわよ！",
 	"まずは<color=#ff7d36>任務報酬</color>を受け取りなさい！",
 	"報酬画面を閉じて",

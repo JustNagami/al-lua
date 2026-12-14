@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("StarLightMedalAlbumView", import(".MedalAlbumTemplateView"))
+local var_0_0 = class("StarLightMedalAlbumView", import(".MedalAlbumTemplateView"))
 
 var_0_0.GROUP_ID = 5711
 

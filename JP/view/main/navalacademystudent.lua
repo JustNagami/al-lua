@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NavalAcademyStudent")
+local var_0_0 = class("NavalAcademyStudent")
 
 var_0_0.ShipState = {
 	Walk = "Walk",

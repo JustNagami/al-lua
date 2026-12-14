@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NodeCanvasBaseTask", import(".NodeCanvasBaseObject"))
+local var_0_0 = class("NodeCanvasBaseTask", import(".NodeCanvasBaseObject"))
 
 function var_0_0.Execute(arg_1_0, arg_1_1, arg_1_2)
 	arg_1_0:Init(arg_1_1, arg_1_2)

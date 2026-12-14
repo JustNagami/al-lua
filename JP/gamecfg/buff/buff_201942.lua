@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2026风帆四期 EX困难 我方群体对BOSS点燃增伤",
 	init_effect = "",

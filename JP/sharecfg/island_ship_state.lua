@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.island_ship_state = {
 	[200101] = {
 		id = 200101,

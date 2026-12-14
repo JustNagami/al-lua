@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldBossFormationMediator", import("..base.ContextMediator"))
+local var_0_0 = class("WorldBossFormationMediator", import("..base.ContextMediator"))
 
 var_0_0.ON_START = "WorldBossFormationMediator:ON_START"
 var_0_0.ON_COMMIT_EDIT = "WorldBossFormationMediator:ON_COMMIT_EDIT"

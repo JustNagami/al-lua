@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("JoinGuildMediator", import("..base.ContextMediator"))
+local var_0_0 = class("JoinGuildMediator", import("..base.ContextMediator"))
 
 var_0_0.APPLY = "JoinGuildMediator:APPLY"
 var_0_0.REFRESH = "JoinGuildMediator:REFRESH"

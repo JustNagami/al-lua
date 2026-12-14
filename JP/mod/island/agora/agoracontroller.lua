@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AgoraController", import("Mod.Island.Core.controller.IslandController"))
+local var_0_0 = class("AgoraController", import("Mod.Island.Core.controller.IslandController"))
 
 function var_0_0.Init(arg_1_0)
 	var_0_0.super.Init(arg_1_0)

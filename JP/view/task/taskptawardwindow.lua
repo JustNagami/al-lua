@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TaskPtAwardWindow", import("..activity.Panels.PtAwardWindow"))
+local var_0_0 = class("TaskPtAwardWindow", import("..activity.Panels.PtAwardWindow"))
 
 function var_0_0.UpdateList(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	assert(#arg_1_1 == #arg_1_2)

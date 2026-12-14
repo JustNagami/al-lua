@@ -1,1 +1,1 @@
-﻿return (class("StarSeaMainRePage", import(".TemplatePage.PreviewTemplatePage")))
+return (class("StarSeaMainRePage", import(".TemplatePage.PreviewTemplatePage")))

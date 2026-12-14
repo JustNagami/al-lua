@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("USDefTaskWindowView", import("...base.BaseSubView"))
+local var_0_0 = class("USDefTaskWindowView", import("...base.BaseSubView"))
 
 function var_0_0.Load(arg_1_0)
 	arg_1_0._tf = findTF(arg_1_0._parentTf, "USDefTaskWindow")

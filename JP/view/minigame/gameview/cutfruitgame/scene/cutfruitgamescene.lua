@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CutFruitGameScene")
+local var_0_0 = class("CutFruitGameScene")
 
 var_0_0.GET_SCORE = "CutFruitGameScene:get_score"
 

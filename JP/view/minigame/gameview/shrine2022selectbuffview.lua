@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Shrine2022SelectBuffView", import("...base.BaseSubView"))
+local var_0_0 = class("Shrine2022SelectBuffView", import("...base.BaseSubView"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "Shrine2022SelectBuffUI"

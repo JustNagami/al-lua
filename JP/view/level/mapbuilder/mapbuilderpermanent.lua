@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MapBuilderPermanent", import(".MapBuilder"))
+local var_0_0 = class("MapBuilderPermanent", import(".MapBuilder"))
 
 function var_0_0.OnLoaded(arg_1_0)
 	setParent(arg_1_0._tf, arg_1_0.float)

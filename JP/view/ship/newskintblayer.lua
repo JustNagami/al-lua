@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewSkinTBLayer", import("view.ship.NewSkinLayer"))
+local var_0_0 = class("NewSkinTBLayer", import("view.ship.NewSkinLayer"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "NewSkinUI"

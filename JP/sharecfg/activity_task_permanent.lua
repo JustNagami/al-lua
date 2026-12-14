@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.activity_task_permanent = rawget(pg, "activity_task_permanent") or setmetatable({
 	__name = "activity_task_permanent"
 }, confNEO)

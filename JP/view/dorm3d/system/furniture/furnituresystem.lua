@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FurnitureSystem", import("view.dorm3d.Core.BaseSystem"))
+local var_0_0 = class("FurnitureSystem", import("view.dorm3d.Core.BaseSystem"))
 
 var_0_0.REFRESH_SLOTS = "FurnitureSystem.REFRESH_SLOTS"
 var_0_0.REFRESH_SLOTS_DEFAULT = "FurnitureSystem.REFRESH_SLOTS_DEFAULT"

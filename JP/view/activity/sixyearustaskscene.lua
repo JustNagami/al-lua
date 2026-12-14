@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SixYearUsTaskScene", import("view.base.BaseUI"))
+local var_0_0 = class("SixYearUsTaskScene", import("view.base.BaseUI"))
 local var_0_1 = {
 	{
 		6,

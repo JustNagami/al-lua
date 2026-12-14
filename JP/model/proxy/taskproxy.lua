@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TaskProxy", import(".NetProxy"))
+local var_0_0 = class("TaskProxy", import(".NetProxy"))
 
 var_0_0.TASK_ADDED = "task added"
 var_0_0.TASK_UPDATED = "task updated"

@@ -1,4 +1,4 @@
-﻿PaintingfilteConst = {}
+PaintingfilteConst = {}
 
 local var_0_0 = PaintingfilteConst
 

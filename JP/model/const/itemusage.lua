@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ItemUsage")
+local var_0_0 = class("ItemUsage")
 
 var_0_0.UNDEFINED = "usage_undefined"
 var_0_0.BOOK = "usage_book"

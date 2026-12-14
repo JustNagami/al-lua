@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuessForkGameView", import("..BaseMiniGameView"))
+local var_0_0 = class("GuessForkGameView", import("..BaseMiniGameView"))
 local var_0_1 = {
 	100,
 	50

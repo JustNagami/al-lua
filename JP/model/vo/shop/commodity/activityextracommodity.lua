@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityExtraCommodity", import(".ActivityCommodity"))
+local var_0_0 = class("ActivityExtraCommodity", import(".ActivityCommodity"))
 
 function var_0_0.bindConfigTable(arg_1_0)
 	return pg.activity_shop_extra

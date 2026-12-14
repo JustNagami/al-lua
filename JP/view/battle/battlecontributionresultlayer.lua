@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BattleContributionResultLayer", import(".BattleActivityBossResultLayer"))
+local var_0_0 = class("BattleContributionResultLayer", import(".BattleActivityBossResultLayer"))
 
 function var_0_0.setActId(arg_1_0, arg_1_1)
 	arg_1_0._actID = arg_1_1

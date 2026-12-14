@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("UrExTrafalgarPage", import(".TemplatePage.UrExchangeTemplatePage"))
+local var_0_0 = class("UrExTrafalgarPage", import(".TemplatePage.UrExchangeTemplatePage"))
 local var_0_1 = pg.activity_holiday_site
 
 function var_0_0.OnInit(arg_1_0)

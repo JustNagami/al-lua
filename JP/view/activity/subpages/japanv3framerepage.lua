@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("JapanV3FrameRePage", import(".TemplatePage.FrameReTemplatePage"))
+local var_0_0 = class("JapanV3FrameRePage", import(".TemplatePage.FrameReTemplatePage"))
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.super.OnInit(arg_1_0)

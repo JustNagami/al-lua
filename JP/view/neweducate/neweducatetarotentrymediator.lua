@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateTarotEntryMediator", import("view.newEducate.base.NewEducateContextMediator"))
+local var_0_0 = class("NewEducateTarotEntryMediator", import("view.newEducate.base.NewEducateContextMediator"))
 
 var_0_0.ON_UPGRADE_ENTRY = "NewEducateTarotEntryMediator.ON_UPGRADE_ENTRY"
 var_0_0.ON_GIVE_UP_ENTRY_UP = "NewEducateTarotEntryMediator.ON_GIVE_UP_ENTRY_UP"

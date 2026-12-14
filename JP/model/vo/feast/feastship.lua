@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FeastShip", import("model.vo.Ship"))
+local var_0_0 = class("FeastShip", import("model.vo.Ship"))
 
 var_0_0.BUBBLE_TYPE_EMPTY = 0
 var_0_0.BUBBLE_TYPE_GREET = 1

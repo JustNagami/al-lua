@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.island_ship_level = {
 	{
 		exp = 120,

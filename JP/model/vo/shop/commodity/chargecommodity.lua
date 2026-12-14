@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChargeCommodity", import(".BaseCommodity"))
+local var_0_0 = class("ChargeCommodity", import(".BaseCommodity"))
 
 function var_0_0.bindConfigTable(arg_1_0)
 	return pg.pay_data_display

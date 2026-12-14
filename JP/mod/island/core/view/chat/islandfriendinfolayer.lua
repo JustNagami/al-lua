@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandFriendInfoLayer", import("view.friend.FriendInfoLayer"))
+local var_0_0 = class("IslandFriendInfoLayer", import("view.friend.FriendInfoLayer"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandFriendInfoUI"

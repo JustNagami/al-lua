@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReversePacmanTechnologyScene", import("view.base.BaseUI"))
+local var_0_0 = class("ReversePacmanTechnologyScene", import("view.base.BaseUI"))
 
 var_0_0.TOGGLE_TYPE = {
 	ROLE_SKILL = 2,

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.ConfigTablePreloadMgr = singletonClass("ConfigTablePreloadMgr")
 
 function pg.ConfigTablePreloadMgr.Init(arg_1_0, arg_1_1)

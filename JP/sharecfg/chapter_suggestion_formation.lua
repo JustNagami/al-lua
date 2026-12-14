@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.chapter_suggestion_formation = rawget(pg, "chapter_suggestion_formation") or setmetatable({
 	__name = "chapter_suggestion_formation"
 }, confNEO)

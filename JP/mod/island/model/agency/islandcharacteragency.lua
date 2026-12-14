@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCharacterAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandCharacterAgency", import(".IslandBaseAgency"))
 
 var_0_0.ADD_SHIP = "IslandCharacterAgency:ADD_SHIP"
 var_0_0.SHIP_LEVEL_UP = "IslandCharacterAgency:SHIP_LEVEL_UP"

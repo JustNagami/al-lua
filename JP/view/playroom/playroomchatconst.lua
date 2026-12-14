@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayRoomChatConst")
+local var_0_0 = class("PlayRoomChatConst")
 
 var_0_0.CHANNEL_PLAYROOM = 1
 var_0_0.CHANNEL_WORLD = 2

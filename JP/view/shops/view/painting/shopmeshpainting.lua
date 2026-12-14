@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShopMeshPainting")
+local var_0_0 = class("ShopMeshPainting")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0._painting = arg_1_1

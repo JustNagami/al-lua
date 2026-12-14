@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = "MALL_GUIDE",
 	events = {
 		{

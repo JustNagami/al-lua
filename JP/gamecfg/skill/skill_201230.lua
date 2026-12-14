@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2024春节共斗 牵引",
 	cd = 0,

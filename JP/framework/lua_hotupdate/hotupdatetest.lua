@@ -1,4 +1,4 @@
-﻿local var_0_0 = 0
+local var_0_0 = 0
 
 function HUT_Var1()
 	var_0_0 = var_0_0 + 2

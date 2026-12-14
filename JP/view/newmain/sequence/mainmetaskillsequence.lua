@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainMetaSkillSequence")
+local var_0_0 = class("MainMetaSkillSequence")
 
 function var_0_0.Execute(arg_1_0, arg_1_1)
 	arg_1_1 = arg_1_1 or function()

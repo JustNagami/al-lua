@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 960001,
 		say = "この島には絶対にお宝があるって気がする！"

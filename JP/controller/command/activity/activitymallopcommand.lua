@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityMallOPCommand", pm.SimpleCommand)
+local var_0_0 = class("ActivityMallOPCommand", pm.SimpleCommand)
 
 var_0_0.CMD = {
 	INPUT_GOLD = 4,

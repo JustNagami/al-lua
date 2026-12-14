@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("HelenaMainPage", import("view.activity.CorePage.DAL.DALMainPage"))
+local var_0_0 = class("HelenaMainPage", import("view.activity.CorePage.DAL.DALMainPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.AD = arg_1_0._tf:Find("bg")

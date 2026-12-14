@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Live2DPainting")
+local var_0_0 = class("Live2DPainting")
 
 var_0_0.STATE_LOADING = 0
 var_0_0.STATE_INITED = 1

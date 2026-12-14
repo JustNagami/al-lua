@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandOtherCardLayer", import(".IslandSelfCardLayer"))
+local var_0_0 = class("IslandOtherCardLayer", import(".IslandSelfCardLayer"))
 
 var_0_0.DOUBLE_CLICK_TIME = 0.5
 

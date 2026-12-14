@@ -1,4 +1,4 @@
-﻿ShareCfg = {
+ShareCfg = {
 	["ShareCfg.equip_skin_theme_template"] = true,
 	["ShareCfg.roll_attr"] = true,
 	["ShareCfg.island_interact_point"] = true,

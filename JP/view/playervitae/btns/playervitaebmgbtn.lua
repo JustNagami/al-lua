@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayerVitaeBMGBtn", import(".PlayerVitaeBaseBtn"))
+local var_0_0 = class("PlayerVitaeBMGBtn", import(".PlayerVitaeBaseBtn"))
 
 function var_0_0.GetBgName(arg_1_0)
 	return "AdmiralUI_atlas", "bgm"

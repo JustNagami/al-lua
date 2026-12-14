@@ -1,4 +1,4 @@
-﻿AssetBundleHelper = {}
+AssetBundleHelper = {}
 
 local var_0_0 = AssetBundleHelper
 

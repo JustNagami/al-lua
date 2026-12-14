@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSlotHandPlantAwardCommand", pm.SimpleCommand)
+local var_0_0 = class("IslandSlotHandPlantAwardCommand", pm.SimpleCommand)
 
 var_0_0.START_HANDPLANT_AWARD_DONE = "IslandSlotHandPlantCommand:START_HANDPLANT_AWARD_DONE"
 

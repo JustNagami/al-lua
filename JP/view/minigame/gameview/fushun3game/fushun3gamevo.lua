@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Fushun3GameVo")
+local var_0_0 = class("Fushun3GameVo")
 
 var_0_0.TimeType = Fushun3GameConst.day_type
 var_0_0.TimeFlag = true

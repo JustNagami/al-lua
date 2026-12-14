@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.battle_cost_template = rawget(pg, "battle_cost_template") or setmetatable({
 	__name = "battle_cost_template"
 }, confNEO)

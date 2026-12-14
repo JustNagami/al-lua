@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 3,
 	name = "2025白凤UR活动 EX 精神同步 攻击触发",
 	init_effect = "",

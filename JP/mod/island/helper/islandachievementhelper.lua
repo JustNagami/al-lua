@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandAchievementHelper")
+local var_0_0 = class("IslandAchievementHelper")
 
 function var_0_0.GetRuntimeData(arg_1_0, arg_1_1)
 	local var_1_0 = getProxy(IslandProxy):GetIsland()

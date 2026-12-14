@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateAssessState", import(".NewEducateStateBase"))
+local var_0_0 = class("NewEducateAssessState", import(".NewEducateStateBase"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.finishFlag = arg_1_1.is_finished == 1

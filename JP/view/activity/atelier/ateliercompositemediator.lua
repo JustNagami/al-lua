@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AtelierCompositeMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("AtelierCompositeMediator", import("view.base.ContextMediator"))
 
 var_0_0.OPEN_FORMULA = "OPEN_FORMULA"
 

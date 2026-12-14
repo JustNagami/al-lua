@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 20,
 	name = "2026伯利欣根活动 剧情战6 触发终结技",
 	init_effect = "",

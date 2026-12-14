@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BaseShop", import("..BaseVO"))
+local var_0_0 = class("BaseShop", import("..BaseVO"))
 
 function var_0_0.IsSameKind(arg_1_0, arg_1_1)
 	assert(false)

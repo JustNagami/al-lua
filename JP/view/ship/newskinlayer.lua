@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewSkinLayer", import("..base.BaseUI"))
+local var_0_0 = class("NewSkinLayer", import("..base.BaseUI"))
 
 var_0_0.PAINT_DURATION = 0.35
 var_0_0.STAR_DURATION = 0.5

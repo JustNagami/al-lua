@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201783,
 	name = "2026伯利欣根活动 EX 治疗窃取",
 	cd = 0,

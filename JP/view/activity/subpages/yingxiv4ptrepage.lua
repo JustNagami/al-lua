@@ -1,1 +1,1 @@
-﻿return (class("YingxiV4PtRePage", import(".TemplatePage.NewPtTemplatePage")))
+return (class("YingxiV4PtRePage", import(".TemplatePage.NewPtTemplatePage")))

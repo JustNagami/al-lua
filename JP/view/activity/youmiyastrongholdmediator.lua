@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("YoumiyaStrongholdMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("YoumiyaStrongholdMediator", import("view.base.ContextMediator"))
 
 var_0_0.MAKE_FURNITURE = "YoumiyaStrongholdMediator.MAKE_FURNITURE"
 var_0_0.GET_AWARD = "YoumiyaStrongholdMediator.GET_AWARD"

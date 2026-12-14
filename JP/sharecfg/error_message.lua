@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.error_message = rawget(pg, "error_message") or setmetatable({
 	__name = "error_message"
 }, confNEO)

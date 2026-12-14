@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandActivityCheateTavernDailySignPage", import("Mod.Island.View.page.activity.IslandBaseActivityPage"))
+local var_0_0 = class("IslandActivityCheateTavernDailySignPage", import("Mod.Island.View.page.activity.IslandBaseActivityPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	return

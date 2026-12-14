@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.gameset_language_client = rawget(pg, "gameset_language_client") or setmetatable({
 	__name = "gameset_language_client"
 }, confNEO)

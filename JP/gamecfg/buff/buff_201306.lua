@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2025拉斐尔活动 剧情战触发 真BOSS护盾",
 	time = 0,

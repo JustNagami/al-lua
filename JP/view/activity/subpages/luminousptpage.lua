@@ -1,1 +1,1 @@
-﻿return (class("LuminousPtPage", import(".TemplatePage.PtTemplatePage")))
+return (class("LuminousPtPage", import(".TemplatePage.PtTemplatePage")))

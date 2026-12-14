@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EquipmentItemTransformVer", import("view.equipment.EquipmentItem"))
+local var_0_0 = class("EquipmentItemTransformVer", import("view.equipment.EquipmentItem"))
 
 function var_0_0.update(arg_1_0, arg_1_1)
 	setActive(arg_1_0.equiped, false)

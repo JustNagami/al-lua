@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AimIKSystem", import("view.dorm3d.Core.BaseSystem"))
+local var_0_0 = class("AimIKSystem", import("view.dorm3d.Core.BaseSystem"))
 
 var_0_0.GET_TIP_SHOW_INFO = "AimIKSystem.GetTipShowInfo"
 var_0_0.ON_BEGIN_DRAG = "AimIKSystem.OnBeginDrag"

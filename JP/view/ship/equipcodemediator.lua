@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EquipCodeMediator", import("..base.ContextMediator"))
+local var_0_0 = class("EquipCodeMediator", import("..base.ContextMediator"))
 
 var_0_0.SHARE_EQUIP_CODE = "EquipCodeMediator.SHARE_EQUIP_CODE"
 var_0_0.IMPORT_SHIP_EQUIP = "EquipCodeMediator.IMPORT_SHIP_EQUIP"

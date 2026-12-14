@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CarWashBaseSystem", import("view.dorm3d.Core.BaseSystem"))
+local var_0_0 = class("CarWashBaseSystem", import("view.dorm3d.Core.BaseSystem"))
 
 function var_0_0.WrapContext(arg_1_0, arg_1_1)
 	return {

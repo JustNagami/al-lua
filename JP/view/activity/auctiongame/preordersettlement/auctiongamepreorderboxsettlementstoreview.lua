@@ -1,4 +1,4 @@
-﻿local var_0_0 = import("view.activity.AuctionGame.game.settlement.store.AuctionGameMainSettlementStoreView")
+local var_0_0 = import("view.activity.AuctionGame.game.settlement.store.AuctionGameMainSettlementStoreView")
 local var_0_1 = class("AuctionGamePreorderBoxSettlementStoreView", var_0_0)
 
 function var_0_1.Init(arg_1_0)

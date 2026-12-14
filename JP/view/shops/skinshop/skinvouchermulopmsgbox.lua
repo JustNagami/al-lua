@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SkinVoucherMulOpMsgBox", import(".SkinVoucherMsgBox"))
+local var_0_0 = class("SkinVoucherMulOpMsgBox", import(".SkinVoucherMsgBox"))
 local var_0_1 = SkinVoucherMsgBox.OPTION_TYPE_COMMOM_ITEM
 local var_0_2 = SkinVoucherMsgBox.OPTION_TYPE_MESH_IMAGE
 

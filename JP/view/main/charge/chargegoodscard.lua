@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChargeGoodsCard", import("...shops.cards.GoodsCard"))
+local var_0_0 = class("ChargeGoodsCard", import("...shops.cards.GoodsCard"))
 
 function var_0_0.update(arg_1_0, arg_1_1)
 	arg_1_0.goodsVO = arg_1_1

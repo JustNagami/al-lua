@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.activity_event_monopoly = rawget(pg, "activity_event_monopoly") or setmetatable({
 	__name = "activity_event_monopoly"
 }, confNEO)

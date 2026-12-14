@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"<color=#ff7d36>「母港」</color>をタップしよう！",
 	"みんなが住んでいる<color=#ff7d36>寮舎</color>はこっちよ",
 	"ここは指揮官の<color=#ff7d36>寮舎</color>ね…まだボロボロだけど、コホン！",

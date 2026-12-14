@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommanderHomeLayer", import("...base.BaseUI"))
+local var_0_0 = class("CommanderHomeLayer", import("...base.BaseUI"))
 
 var_0_0.DESC_PAGE_OPEN = "CommanderHomeLayer:DESC_PAGE_OPEN"
 var_0_0.DESC_PAGE_CLOSE = "CommanderHomeLayer:DESC_PAGE_CLOSE"

@@ -1,1 +1,1 @@
-﻿return (class("NasimovCatchupPage", import(".TemplatePage.TecCatchupTemplatePage")))
+return (class("NasimovCatchupPage", import(".TemplatePage.TecCatchupTemplatePage")))

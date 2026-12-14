@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ServerLoginCommand", pm.SimpleCommand)
+local var_0_0 = class("ServerLoginCommand", pm.SimpleCommand)
 
 var_0_0.LoginLastTime = 0
 var_0_0.LoginSafeLock = 0

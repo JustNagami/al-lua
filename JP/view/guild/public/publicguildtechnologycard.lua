@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PublicGuildTechnologyCard", import("..cards.GuildTechnologyCard"))
+local var_0_0 = class("PublicGuildTechnologyCard", import("..cards.GuildTechnologyCard"))
 
 function var_0_0.Update(arg_1_0, arg_1_1)
 	local var_1_0 = arg_1_1.group.id

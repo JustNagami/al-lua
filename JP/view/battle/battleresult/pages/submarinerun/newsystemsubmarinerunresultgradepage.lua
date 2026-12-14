@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewSystemSubmarineRunResultGradePage", import("..dodgem.NewDodgemResultGradePage"))
+local var_0_0 = class("NewSystemSubmarineRunResultGradePage", import("..dodgem.NewDodgemResultGradePage"))
 
 function var_0_0.GetFlagShip(arg_1_0)
 	return Ship.New({

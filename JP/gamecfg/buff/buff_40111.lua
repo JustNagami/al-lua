@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "航母-指挥-航空I+航母-指挥-装填I具体效果",
 	time = 0,

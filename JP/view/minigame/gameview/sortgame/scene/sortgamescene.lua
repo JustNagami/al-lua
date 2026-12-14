@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SortGameScene")
+local var_0_0 = class("SortGameScene")
 
 var_0_0.GET_SCORE = "SortGameScene:get_score"
 var_0_0.REMOVE_ITEM = "SortGameScene:remove_item"

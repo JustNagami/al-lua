@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("HolidayVillaHotSpringMediator", import("view.activity.BackHills.NewYearFestival.NewYearHotSpringMediator"))
+local var_0_0 = class("HolidayVillaHotSpringMediator", import("view.activity.BackHills.NewYearFestival.NewYearHotSpringMediator"))
 
 function var_0_0.register(arg_1_0)
 	arg_1_0:bind(var_0_0.UNLOCK_SLOT, function(arg_2_0, arg_2_1)

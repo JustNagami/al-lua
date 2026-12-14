@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RefluxScene", import("..base.BaseUI"))
+local var_0_0 = class("RefluxScene", import("..base.BaseUI"))
 
 var_0_0.Sign = 1
 var_0_0.Task = 2

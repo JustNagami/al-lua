@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RoomIKSystem", import("view.dorm3d.Core.BaseSystem"))
+local var_0_0 = class("RoomIKSystem", import("view.dorm3d.Core.BaseSystem"))
 
 var_0_0.ENTER_IK = "RoomIKSystem.ENTER_IK"
 var_0_0.REPLACE_IK_STATUS = "RoomIKSystem.REPLACE_IK_STATUS"

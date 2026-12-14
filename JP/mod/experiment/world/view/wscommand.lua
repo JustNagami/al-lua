@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSCommand", import(".WSBaseCommand"))
+local var_0_0 = class("WSCommand", import(".WSBaseCommand"))
 local var_0_1
 
 function var_0_0.Bind(arg_1_0)

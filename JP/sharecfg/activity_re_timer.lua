@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.activity_re_timer = rawget(pg, "activity_re_timer") or setmetatable({
 	__name = "activity_re_timer"
 }, confNEO)

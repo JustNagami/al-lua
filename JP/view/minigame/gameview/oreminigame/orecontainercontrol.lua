@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("OreContainerControl")
+local var_0_0 = class("OreContainerControl")
 
 var_0_0.BREAK_MOVE_TIME = 0.5
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTicketStoragePage", import("...base.IslandBasePage"))
+local var_0_0 = class("IslandTicketStoragePage", import("...base.IslandBasePage"))
 
 var_0_0.SORT_TYPES = {
 	VALID = 1,

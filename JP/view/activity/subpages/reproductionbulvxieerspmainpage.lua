@@ -1,1 +1,1 @@
-﻿return (class("ReproductionBulvxieerSPMainPage", import(".TemplatePage.PreviewTemplatePage")))
+return (class("ReproductionBulvxieerSPMainPage", import(".TemplatePage.PreviewTemplatePage")))

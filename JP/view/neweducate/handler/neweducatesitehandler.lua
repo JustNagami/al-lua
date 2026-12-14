@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateSiteHandler")
+local var_0_0 = class("NewEducateSiteHandler")
 
 var_0_0.TPL_TYPE = {
 	TEXT = 2,

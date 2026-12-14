@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSBaseCommand")
+local var_0_0 = class("WSBaseCommand")
 
 local function var_0_1(arg_1_0, arg_1_1)
 	return arg_1_0 ~= nil and type(arg_1_0) == arg_1_1

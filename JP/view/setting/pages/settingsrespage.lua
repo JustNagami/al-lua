@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SettingsResPage", import(".SettingsOptionPage"))
+local var_0_0 = class("SettingsResPage", import(".SettingsOptionPage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "SettingsCombinationWithBgPage"

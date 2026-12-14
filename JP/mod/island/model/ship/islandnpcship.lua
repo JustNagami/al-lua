@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandNpcShip", import(".IslandShip"))
+local var_0_0 = class("IslandNpcShip", import(".IslandShip"))
 
 function var_0_0.GetState(arg_1_0)
 	return var_0_0.STATE_NORMAL

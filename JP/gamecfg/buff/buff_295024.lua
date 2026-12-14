@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2025地错联动 剧情战处理",
 	time = 1,

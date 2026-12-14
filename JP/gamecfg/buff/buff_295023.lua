@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2025优米雅联动 EX BAN技能",
 	time = 0.5,

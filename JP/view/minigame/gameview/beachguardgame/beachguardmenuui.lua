@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BeachGuardMenuUI")
+local var_0_0 = class("BeachGuardMenuUI")
 local var_0_1 = "beach_guard_chaijun"
 local var_0_2 = "beach_guard_jianye"
 local var_0_3 = "beach_guard_lituoliao"

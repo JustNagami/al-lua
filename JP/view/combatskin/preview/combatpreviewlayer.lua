@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CombatPreviewLayer", import("view.base.BaseSubView"))
+local var_0_0 = class("CombatPreviewLayer", import("view.base.BaseSubView"))
 local var_0_1 = 12
 local var_0_2 = 3
 local var_0_3 = Vector3(0, 1, 40)

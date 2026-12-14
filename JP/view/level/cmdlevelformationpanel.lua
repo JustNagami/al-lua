@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CmdLevelFormationPanel", import("..base.BasePanel"))
+local var_0_0 = class("CmdLevelFormationPanel", import("..base.BasePanel"))
 
 function var_0_0.init(arg_1_0)
 	arg_1_0.descPanel = arg_1_0._tf:Find("desc")

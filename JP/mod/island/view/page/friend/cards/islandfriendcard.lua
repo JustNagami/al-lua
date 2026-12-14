@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandFriendCard")
+local var_0_0 = class("IslandFriendCard")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.iconTr = arg_1_1.transform:Find("icon"):GetComponent(typeof(Image))

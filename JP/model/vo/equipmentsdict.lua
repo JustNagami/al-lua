@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EquipmentsDict")
+local var_0_0 = class("EquipmentsDict")
 
 function var_0_0.Ctor(arg_1_0)
 	local var_1_0 = {}

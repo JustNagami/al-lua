@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GameRoomMusicView", import("..BaseMiniGameView"))
+local var_0_0 = class("GameRoomMusicView", import("..BaseMiniGameView"))
 local var_0_1 = true
 local var_0_2 = 0.95
 local var_0_3 = 0

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackYardGarnitureLayer", import("..base.BaseUI"))
+local var_0_0 = class("BackYardGarnitureLayer", import("..base.BaseUI"))
 
 function var_0_0.preload(arg_1_0, arg_1_1)
 	PoolMgr.GetInstance():GetUI("BackYardIndexUI", true, function(arg_2_0)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandBuildingAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandBuildingAgency", import(".IslandBaseAgency"))
 
 var_0_0.COLLECT_SlOT_UNIT_INIT = "IslandBuildingAgency:COLLECT_SlOT_UNIT_INIT"
 var_0_0.COLLECT_SlOT_UNIT_UPDATE = "IslandBuildingAgency:COLLECT_SlOT_UNIT_UPDATE"

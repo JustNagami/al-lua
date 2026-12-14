@@ -1,1 +1,1 @@
-﻿return (class("Japan2024AnniversaryMainPage", import(".TemplatePage.PreviewTemplatePage")))
+return (class("Japan2024AnniversaryMainPage", import(".TemplatePage.PreviewTemplatePage")))

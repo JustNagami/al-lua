@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateTalentMediator", import("view.newEducate.base.NewEducateContextMediator"))
+local var_0_0 = class("NewEducateTalentMediator", import("view.newEducate.base.NewEducateContextMediator"))
 
 var_0_0.ON_REFRESH_TALENT = "NewEducateTalentMediator:ON_REFRESH_TALENT"
 var_0_0.ON_SELECT_TALENT = "NewEducateTalentMediator:ON_SELECT_TALENT"

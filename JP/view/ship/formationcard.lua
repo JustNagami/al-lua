@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FormationCard")
+local var_0_0 = class("FormationCard")
 local var_0_1 = 0
 local var_0_2 = 1
 local var_0_3 = 2

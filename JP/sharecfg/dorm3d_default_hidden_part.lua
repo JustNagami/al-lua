@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.dorm3d_default_hidden_part = rawget(pg, "dorm3d_default_hidden_part") or setmetatable({
 	__name = "dorm3d_default_hidden_part"
 }, confNEO)

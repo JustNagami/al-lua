@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SettingsOtherPanel", import(".SettingsBasePanel"))
+local var_0_0 = class("SettingsOtherPanel", import(".SettingsBasePanel"))
 
 var_0_0.GRAPHI_API_SWITCH_OPTION_TYPE = 3
 

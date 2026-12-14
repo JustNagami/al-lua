@@ -1,4 +1,4 @@
-﻿return {
+return {
 	bgName = "bg_bianzhihua_cg4",
 	shipGroup = 20220,
 	id = "ACTRUYUE01",

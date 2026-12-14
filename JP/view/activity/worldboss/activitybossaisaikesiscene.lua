@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityBossAisaikesiScene", import(".ActivityBossSceneTemplate"))
+local var_0_0 = class("ActivityBossAisaikesiScene", import(".ActivityBossSceneTemplate"))
 
 var_0_0.ASKSRemasterStage = 1201204
 

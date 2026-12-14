@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReversePacmanDormProxy", import("model.proxy.NetProxy"))
+local var_0_0 = class("ReversePacmanDormProxy", import("model.proxy.NetProxy"))
 
 function var_0_0.register(arg_1_0)
 	return

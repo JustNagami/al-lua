@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossRushEXBattleResultLayer", import("view.base.BaseUI"))
+local var_0_0 = class("BossRushEXBattleResultLayer", import("view.base.BaseUI"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "BattleResultBossRushEXUI"

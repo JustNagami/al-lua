@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.dorm3d_ik_timeline_status = rawget(pg, "dorm3d_ik_timeline_status") or setmetatable({
 	__name = "dorm3d_ik_timeline_status"
 }, confNEO)

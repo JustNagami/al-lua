@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildMission", import("...BaseVO"))
+local var_0_0 = class("GuildMission", import("...BaseVO"))
 
 function var_0_0.CompleteData2FullData(arg_1_0)
 	local var_1_0 = pg.TimeMgr.GetInstance():GetServerTime()

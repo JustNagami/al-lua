@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TaskScene", import("..base.BaseUI"))
+local var_0_0 = class("TaskScene", import("..base.BaseUI"))
 
 var_0_0.PAGE_TYPE_SCENARIO = "scenario"
 var_0_0.PAGE_TYPE_BRANCH = "branch"

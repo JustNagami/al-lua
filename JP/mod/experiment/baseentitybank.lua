@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BaseEntityBank", import(".BaseEntityPool"))
+local var_0_0 = class("BaseEntityBank", import(".BaseEntityPool"))
 
 var_0_0.Fields = {
 	marks = "table"

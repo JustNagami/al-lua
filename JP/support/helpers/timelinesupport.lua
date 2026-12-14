@@ -1,4 +1,4 @@
-﻿TimelineSupport = {}
+TimelineSupport = {}
 
 local var_0_0 = TimelineSupport
 

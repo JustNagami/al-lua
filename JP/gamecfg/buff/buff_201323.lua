@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 3,
 	name = "2025医院活动 特别问诊",
 	init_effect = "",

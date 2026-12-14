@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityGoodsCard", import(".BaseGoodsCard"))
+local var_0_0 = class("ActivityGoodsCard", import(".BaseGoodsCard"))
 
 var_0_0.Color = {}
 var_0_0.DefaultColor = {

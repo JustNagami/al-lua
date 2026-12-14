@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BeatGameMapPlane", import(".BeatGameMapBase"))
+local var_0_0 = class("BeatGameMapPlane", import(".BeatGameMapBase"))
 local var_0_1 = 500
 local var_0_2 = 0.1
 local var_0_3 = 20

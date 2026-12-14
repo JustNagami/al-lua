@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IndexMediator", import("..base.ContextMediator"))
+local var_0_0 = class("IndexMediator", import("..base.ContextMediator"))
 
 function var_0_0.register(arg_1_0)
 	assert(arg_1_0.contextData.display)

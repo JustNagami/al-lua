@@ -1,4 +1,4 @@
-﻿local var_0_0 = math
+local var_0_0 = math
 local var_0_1 = var_0_0.acos
 local var_0_2 = var_0_0.sqrt
 local var_0_3 = var_0_0.max

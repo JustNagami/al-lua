@@ -1,1 +1,1 @@
-﻿return (class("YidaliV3MainRePage", import(".TemplatePage.PreviewTemplatePage")))
+return (class("YidaliV3MainRePage", import(".TemplatePage.PreviewTemplatePage")))

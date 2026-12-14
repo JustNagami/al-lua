@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildOfficeLogPage", import("....base.BaseSubView"))
+local var_0_0 = class("GuildOfficeLogPage", import("....base.BaseSubView"))
 local var_0_1 = {
 	{
 		GuildConst.TYPE_SUPPLY,

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	fadeOut = 1.5,
 	dialogbox = 2,
 	hideRecord = true,

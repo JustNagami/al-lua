@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSAtlasOverall", import(".WSAtlas"))
+local var_0_0 = class("WSAtlasOverall", import(".WSAtlas"))
 
 var_0_0.windowSize = Vector2(1747, 776)
 var_0_0.Fields = {

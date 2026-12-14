@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AnniversaryEightInvitePage", import("view.activity.CorePage.CoreActivityPage"))
+local var_0_0 = class("AnniversaryEightInvitePage", import("view.activity.CorePage.CoreActivityPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.rtMarks = arg_1_0._tf:Find("AD/image_02/progress")

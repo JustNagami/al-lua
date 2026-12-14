@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewBossExperimentResultStatisticsPage", import("..hpShareActBoss.NewHpShareActBossResultStatisticsPage"))
+local var_0_0 = class("NewBossExperimentResultStatisticsPage", import("..hpShareActBoss.NewHpShareActBossResultStatisticsPage"))
 
 function var_0_0.GetTicketUseCount(arg_1_0)
 	return 0

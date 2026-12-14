@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ClueGroupSingleView", import("view.base.BaseUI"))
+local var_0_0 = class("ClueGroupSingleView", import("view.base.BaseUI"))
 local var_0_1 = pg.activity_clue
 local var_0_2 = pg.activity_clue_group
 local var_0_3 = 0.6

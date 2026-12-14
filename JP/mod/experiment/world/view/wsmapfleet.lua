@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSMapFleet", import(".WSMapTransform"))
+local var_0_0 = class("WSMapFleet", import(".WSMapTransform"))
 
 var_0_0.Fields = {
 	rtShadow = "userdata",

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("HolidayVillaMapMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("HolidayVillaMapMediator", import("view.base.ContextMediator"))
 
 var_0_0.EXCHANGE_RESOURCES = "HolidayVillaMapMediator.EXCHANGE_RESOURCES"
 var_0_0.SITE_CLICKED = "HolidayVillaMapMediator.SITE_CLICKED"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandProductCostHelper")
+local var_0_0 = class("IslandProductCostHelper")
 
 function var_0_0.GetReducePercentInPlace(arg_1_0, arg_1_1)
 	local var_1_0 = getProxy(IslandProxy):GetIsland():GetCharacterAgency():GetShipById(arg_1_0)

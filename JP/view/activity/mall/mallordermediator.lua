@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MallOrderMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("MallOrderMediator", import("view.base.ContextMediator"))
 
 var_0_0.START_ORDER = "MallOrderMediator.START_ORDER"
 var_0_0.COMPLETE_ORDER = "MallOrderMediator.COMPLETE_ORDER"

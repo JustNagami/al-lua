@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AttireCombatUIPanel", import(".AttireFramePanel"))
+local var_0_0 = class("AttireCombatUIPanel", import(".AttireFramePanel"))
 local var_0_1 = setmetatable
 
 local function var_0_2(arg_1_0, arg_1_1)

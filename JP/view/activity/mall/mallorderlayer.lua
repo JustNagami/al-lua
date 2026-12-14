@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MallOrderLayer", import("view.base.BaseUI"))
+local var_0_0 = class("MallOrderLayer", import("view.base.BaseUI"))
 
 var_0_0.STATUS = {
 	EMPTY = 5,

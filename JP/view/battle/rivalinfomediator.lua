@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RivalInfoMediator", import("..base.ContextMediator"))
+local var_0_0 = class("RivalInfoMediator", import("..base.ContextMediator"))
 
 var_0_0.START_BATTLE = "RivalInfoMediator:START_BATTLE"
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandNpcFeedbackAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandNpcFeedbackAgency", import(".IslandBaseAgency"))
 
 var_0_0.NPC_ACTION_CHANGE = "IslandNpcFeedbackAgency:NPC_ACTION_CHANGE"
 var_0_0.RESET_NPC_ACTIONS = "IslandNpcFeedbackAgency:RESET_NPC_ACTIONS"

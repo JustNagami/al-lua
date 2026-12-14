@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AutoLoader")
+local var_0_0 = class("AutoLoader")
 local var_0_1 = false
 local var_0_2 = false
 local var_0_3 = import("view.util.RequestPackages.LoadPrefabRequestPackage")

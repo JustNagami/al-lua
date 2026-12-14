@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.dorm3D_collect = {
 	[20220] = {
 		decal = "",

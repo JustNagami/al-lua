@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CardPuzzleCardView")
+local var_0_0 = class("CardPuzzleCardView")
 
 var_0_0.AFFIX_TYPE = {
 	TAG = 0,

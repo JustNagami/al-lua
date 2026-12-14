@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandFollowerAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandFollowerAgency", import(".IslandBaseAgency"))
 
 var_0_0.ADD_FOLLOWER = "IslandFollowerAgency:ADD_FOLLOWER"
 var_0_0.DEL_FOLLOWER = "IslandFollowerAgency:DEL_FOLLOWER"

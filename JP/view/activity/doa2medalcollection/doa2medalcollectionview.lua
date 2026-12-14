@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Doa2MedalCollectionView", import("view.base.BaseUI"))
+local var_0_0 = class("Doa2MedalCollectionView", import("view.base.BaseUI"))
 
 var_0_0.FADE_OUT_TIME = 1
 var_0_0.PAGE_NUM = 9

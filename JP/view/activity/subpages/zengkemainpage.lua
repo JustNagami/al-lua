@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ZengKeMainPage", import("...base.BaseActivityPage"))
+local var_0_0 = class("ZengKeMainPage", import("...base.BaseActivityPage"))
 local var_0_1 = 71151
 local var_0_2 = 50013
 local var_0_3 = 50013

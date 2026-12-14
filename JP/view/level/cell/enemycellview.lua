@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EnemyCellView")
+local var_0_0 = class("EnemyCellView")
 
 function var_0_0.Ctor(arg_1_0)
 	arg_1_0._extraEffectList = {}

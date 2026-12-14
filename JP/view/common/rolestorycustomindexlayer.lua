@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RoleStoryCustomIndexLayer", import("..common.CustomIndexLayer"))
+local var_0_0 = class("RoleStoryCustomIndexLayer", import("..common.CustomIndexLayer"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "RoleStoryCustomIndexUI"

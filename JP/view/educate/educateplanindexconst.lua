@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducatePlanIndexConst")
+local var_0_0 = class("EducatePlanIndexConst")
 
 var_0_0.TypeScholl = bit.lshift(1, 0)
 var_0_0.TypeInterest = bit.lshift(1, 1)

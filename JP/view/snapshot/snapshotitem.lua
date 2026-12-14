@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SnapshotItem")
+local var_0_0 = class("SnapshotItem")
 
 var_0_0.NAME_COLOR = {
 	"#FFFFFFFF",

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 3,
 	name = "2026信标BOSS 雷根斯堡meta 单独印记施加判断",
 	init_effect = "",

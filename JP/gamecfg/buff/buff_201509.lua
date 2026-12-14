@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2025信标BOSS 夕立meta 点燃带来的减伤（附带特效用于显示点燃单位存在个数）",
 	init_effect = "",

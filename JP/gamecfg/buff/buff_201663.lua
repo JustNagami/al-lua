@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 5,
 	name = "2025列克星敦II活动 B3/D3 音波弹幕减速",
 	init_effect = "",

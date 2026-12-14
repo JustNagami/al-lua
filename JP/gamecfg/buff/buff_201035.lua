@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024瑞凤活动 TP 假面赤城召唤物 开场召唤",
 	time = 3,

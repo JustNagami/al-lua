@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayerVitaeBaseCard")
+local var_0_0 = class("PlayerVitaeBaseCard")
 local var_0_1 = 160
 local var_0_2 = 25
 

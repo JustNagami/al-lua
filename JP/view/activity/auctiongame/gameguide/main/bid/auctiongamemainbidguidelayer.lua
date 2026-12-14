@@ -1,4 +1,4 @@
-﻿AuctionGameMainBidLayer = import("view.activity.AuctionGame.game.main.bid.AuctionGameMainBidLayer")
+AuctionGameMainBidLayer = import("view.activity.AuctionGame.game.main.bid.AuctionGameMainBidLayer")
 
 local var_0_0 = class("AuctionGameMainBidGuideLayer", AuctionGameMainBidLayer)
 

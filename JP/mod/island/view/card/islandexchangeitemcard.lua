@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandExchangeItemCard", import(".IslandItemCard"))
+local var_0_0 = class("IslandExchangeItemCard", import(".IslandItemCard"))
 
 function var_0_0.Update(arg_1_0, arg_1_1, arg_1_2)
 	arg_1_0.item = arg_1_1

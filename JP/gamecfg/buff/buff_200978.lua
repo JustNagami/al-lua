@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024 斯特拉斯堡活动EX 修改白鹰精英损管效果",
 	time = 3,

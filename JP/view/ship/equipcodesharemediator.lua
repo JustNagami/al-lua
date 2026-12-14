@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EquipCodeShareMediator", import("..base.ContextMediator"))
+local var_0_0 = class("EquipCodeShareMediator", import("..base.ContextMediator"))
 
 var_0_0.OPEN_TAG_INDEX = "EquipCodeShareMediator.OPEN_TAG_INDEX"
 var_0_0.LIKE_EQUIP_CODE = "EquipCodeShareMediator.LIKE_EQUIP_CODE"

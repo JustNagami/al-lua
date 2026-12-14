@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "判别法系装备触发弹幕，若识别到10秒tag，删除20秒cd，换上10秒cd",
 	time = 2,

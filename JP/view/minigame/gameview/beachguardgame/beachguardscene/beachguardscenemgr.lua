@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BeachGuardSceneMgr")
+local var_0_0 = class("BeachGuardSceneMgr")
 
 local function var_0_1(arg_1_0, arg_1_1, arg_1_2)
 	local var_1_0 = {

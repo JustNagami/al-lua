@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RyzaTaskScene", import("..base.BaseUI"))
+local var_0_0 = class("RyzaTaskScene", import("..base.BaseUI"))
 local var_0_1 = "ryza_task_level_desc"
 local var_0_2 = "ryza_task_tag_explore"
 local var_0_3 = "ryza_task_tag_battle"

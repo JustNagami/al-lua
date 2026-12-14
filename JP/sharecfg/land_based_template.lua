@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.land_based_template = rawget(pg, "land_based_template") or setmetatable({
 	__name = "land_based_template"
 }, confNEO)

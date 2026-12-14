@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MallAwardMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("MallAwardMediator", import("view.base.ContextMediator"))
 
 var_0_0.INPUT_GOLD = "MallAwardMediator.INPUT_GOLD"
 var_0_0.GET_PT_AWARD = "MallAwardMediator.GET_PT_AWARD"

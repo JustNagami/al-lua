@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 local var_0_1 = YongshiSdkMgr.inst
 local var_0_2 = "com.hkmanjuu.azurlane.gp.mc"
 local var_0_3 = "com.hkmanjuu.azurlane.gp"

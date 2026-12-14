@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewBackYardShipInfoMediator", import("...base.ContextMediator"))
+local var_0_0 = class("NewBackYardShipInfoMediator", import("...base.ContextMediator"))
 
 var_0_0.EXTEND = "NewBackYardShipInfoMediator:EXTEND"
 var_0_0.OPEN_CHUANWU = "NewBackYardShipInfoMediator:OPEN_CHUANWU"

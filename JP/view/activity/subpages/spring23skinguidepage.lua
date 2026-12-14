@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Spring23SkinGuidePage", import("...base.BaseActivityPage"))
+local var_0_0 = class("Spring23SkinGuidePage", import("...base.BaseActivityPage"))
 local var_0_1 = "ui/activityuipage/spring23skinguidepage_atlas"
 
 function var_0_0.OnInit(arg_1_0)

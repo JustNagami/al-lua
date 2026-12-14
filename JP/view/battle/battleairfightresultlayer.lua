@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BattleAirFightResultLayer", import(".BattleResultLayer"))
+local var_0_0 = class("BattleAirFightResultLayer", import(".BattleResultLayer"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "BattleAirFightResultUI"

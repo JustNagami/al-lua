@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCore", import("..IslandDispatcher"))
+local var_0_0 = class("IslandCore", import("..IslandDispatcher"))
 
 var_0_0.STATE_LOAD = 1
 var_0_0.STATE_INIT = 2

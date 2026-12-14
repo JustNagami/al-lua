@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSeekGameSystem", import("Mod.Island.Core.View.SceneObject.IslandSceneUnit"))
+local var_0_0 = class("IslandSeekGameSystem", import("Mod.Island.Core.View.SceneObject.IslandSceneUnit"))
 
 function var_0_0.OnSceneInitEnd(arg_1_0)
 	arg_1_0.MONITOR_LIST = arg_1_0.data:GetInteractiveObjects()

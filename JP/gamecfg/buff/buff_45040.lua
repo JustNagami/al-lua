@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "jinengchufared",
 	name = "指挥喵天赋-碧海亲和",
 	time = 0,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewBulletinBoardMediator", import("..base.ContextMediator"))
+local var_0_0 = class("NewBulletinBoardMediator", import("..base.ContextMediator"))
 
 var_0_0.SET_STOP_REMIND = "set_stop_remind"
 var_0_0.GO_SCENE = "go_scene"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SeaStarsPage", import(".TemplatePage.NewFrameTemplatePage"))
+local var_0_0 = class("SeaStarsPage", import(".TemplatePage.NewFrameTemplatePage"))
 
 function var_0_0.OnFirstFlush(arg_1_0)
 	SetActive(arg_1_0.switchBtn, false)

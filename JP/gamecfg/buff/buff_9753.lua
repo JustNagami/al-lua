@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "迷雾强化III",
 	init_effect = "",

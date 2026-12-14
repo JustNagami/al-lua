@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BubbleStep", import(".IslandBaseStep"))
+local var_0_0 = class("BubbleStep", import(".IslandBaseStep"))
 
 var_0_0.HIDE_TYPE_IMMEDIATELY = 0
 var_0_0.HIDE_TYPE_NEVER = 1

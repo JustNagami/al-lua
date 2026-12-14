@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChapterAutoPanelTypeWorldSingle", import(".ChapterAutoPanelTypeWorld"))
+local var_0_0 = class("ChapterAutoPanelTypeWorldSingle", import(".ChapterAutoPanelTypeWorld"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "ChapterAutoPanelTypeWorldSingle"

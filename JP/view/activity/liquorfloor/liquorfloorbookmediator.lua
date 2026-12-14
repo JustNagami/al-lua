@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LiquorFloorBookMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("LiquorFloorBookMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_GET_TASK = "LiquorFloorBookMediator:ON_GET_TASK"
 var_0_0.ACT_ID = ActivityConst.LiquorFloor_ACT_ID

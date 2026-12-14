@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PSSSkinPage", import("view.activity.CorePage.CoreLoginTemplatePage"))
+local var_0_0 = class("PSSSkinPage", import("view.activity.CorePage.CoreLoginTemplatePage"))
 
 function var_0_0.OnInit(arg_1_0)
 	var_0_0.super.OnInit(arg_1_0)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommanderSkillMediator", import("..base.ContextMediator"))
+local var_0_0 = class("CommanderSkillMediator", import("..base.ContextMediator"))
 
 function var_0_0.register(arg_1_0)
 	if arg_1_0.contextData.isWorld then

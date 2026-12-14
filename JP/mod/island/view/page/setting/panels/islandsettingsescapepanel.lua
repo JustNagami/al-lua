@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSettingsEscapePanel", import("view.Setting.panels.SettingsBasePanel"))
+local var_0_0 = class("IslandSettingsEscapePanel", import("view.Setting.panels.SettingsBasePanel"))
 
 function var_0_0.GetUIName(arg_1_0)
 	return "IslandSettingsEscape"

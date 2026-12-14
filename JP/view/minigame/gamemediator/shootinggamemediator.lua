@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShootingGameMediator", import(".MiniHubMediator"))
+local var_0_0 = class("ShootingGameMediator", import(".MiniHubMediator"))
 
 function var_0_0.handleNotification(arg_1_0, arg_1_1)
 	local var_1_0 = arg_1_1:getName()

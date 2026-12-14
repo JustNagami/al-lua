@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardFeastPoolMgr", import(".CourtYardPoolMgr"))
+local var_0_0 = class("CourtYardFeastPoolMgr", import(".CourtYardPoolMgr"))
 
 function var_0_0.GenPool(arg_1_0, arg_1_1)
 	local var_1_0 = var_0_0.super.GenPool(arg_1_0, arg_1_1)

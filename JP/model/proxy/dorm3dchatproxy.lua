@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dChatProxy", import(".NetProxy"))
+local var_0_0 = class("Dorm3dChatProxy", import(".NetProxy"))
 local var_0_1 = pg.dorm3d_ins_chat_group
 
 var_0_0.APARTMENT_CHAT_REPLY = 1

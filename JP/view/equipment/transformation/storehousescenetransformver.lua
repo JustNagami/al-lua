@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("StoreHouseSceneTransformVer", import("view.base.BaseUI"))
+local var_0_0 = class("StoreHouseSceneTransformVer", import("view.base.BaseUI"))
 local var_0_1 = require("view.equipment.EquipmentSortCfg")
 local var_0_2 = 0
 

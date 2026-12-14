@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldBuff", import("...BaseEntity"))
+local var_0_0 = class("WorldBuff", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	config = "table",

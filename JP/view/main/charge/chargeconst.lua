@@ -1,4 +1,4 @@
-﻿ChargeConst = {}
+ChargeConst = {}
 
 local var_0_0 = ChargeConst
 

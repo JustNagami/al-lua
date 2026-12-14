@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BuildShipPoolsPage", import("...base.BaseSubView"))
+local var_0_0 = class("BuildShipPoolsPage", import("...base.BaseSubView"))
 
 function var_0_0.getResource(arg_1_0)
 	local var_1_0 = {

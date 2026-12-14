@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.guildset = rawget(pg, "guildset") or setmetatable({
 	__name = "guildset"
 }, confNEO)

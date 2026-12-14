@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EasterEggView", import("view.base.BasePanel"))
+local var_0_0 = class("EasterEggView", import("view.base.BasePanel"))
 
 var_0_0.ON_CLICK_EASTER_EGG = "EasterEggView::ON_CLICK_EASTER_EGG"
 

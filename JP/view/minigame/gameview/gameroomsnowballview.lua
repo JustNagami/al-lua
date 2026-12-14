@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GameRoomSnowballView", import("..BaseMiniGameView"))
+local var_0_0 = class("GameRoomSnowballView", import("..BaseMiniGameView"))
 local var_0_1 = {
 	-1920,
 	-1080,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BoatAdGameConst")
+local var_0_0 = class("BoatAdGameConst")
 
 var_0_0.battle_sub_hp = 15
 var_0_0.battle_sub_hp_boss = 30

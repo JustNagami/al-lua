@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024风帆二期活动 寂静之海",
 	time = 0,

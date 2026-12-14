@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.frame_resource = rawget(pg, "frame_resource") or setmetatable({
 	__name = "frame_resource"
 }, confNEO)

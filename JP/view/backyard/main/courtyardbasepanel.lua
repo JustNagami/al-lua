@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardBasePanel", import("...base.BasePanel"))
+local var_0_0 = class("CourtYardBasePanel", import("...base.BasePanel"))
 local var_0_1 = 0.5
 local var_0_2 = 0
 local var_0_3 = 1

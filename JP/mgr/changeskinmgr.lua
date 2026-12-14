@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.ChangeSkinMgr = singletonClass("ChangeSkinMgr")
 
 local var_0_0 = pg.ChangeSkinMgr

@@ -1,4 +1,4 @@
-﻿local var_0_0 = import(".LevelGrid")
+local var_0_0 = import(".LevelGrid")
 local var_0_1 = Vector2(-60, 84.8)
 local var_0_2 = Vector2(-50, 20)
 

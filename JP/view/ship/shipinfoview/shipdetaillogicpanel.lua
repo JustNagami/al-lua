@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipDetailLogicPanel", import("...base.BasePanel"))
+local var_0_0 = class("ShipDetailLogicPanel", import("...base.BasePanel"))
 local var_0_1 = {
 	durability = AttributeType.Durability,
 	armor = AttributeType.Armor,

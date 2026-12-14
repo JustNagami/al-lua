@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2024tolove联动 EX BOSS随时间流逝受到伤害增加",
 	init_effect = "",

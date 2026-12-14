@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RecordableSearchBar")
+local var_0_0 = class("RecordableSearchBar")
 
 function var_0_0.CreateData(arg_1_0)
 	local var_1_0 = {}

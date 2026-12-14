@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BattleWorldBossResultLayer", import("..base.BaseUI"))
+local var_0_0 = class("BattleWorldBossResultLayer", import("..base.BaseUI"))
 
 var_0_0.DURATION_MOVE = 0.35
 var_0_0.DURATION_WIN_SCALE = 0.4

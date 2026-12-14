@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SubPageStep", import(".StoryStep"))
+local var_0_0 = class("SubPageStep", import(".StoryStep"))
 local var_0_1 = "MonopolyCar2026SetNamePage"
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)

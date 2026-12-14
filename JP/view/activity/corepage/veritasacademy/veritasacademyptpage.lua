@@ -1,1 +1,1 @@
-﻿return (class("VeritasAcademyPtPage", import("view.activity.CorePage.Helena.HelenaPtNewPage")))
+return (class("VeritasAcademyPtPage", import("view.activity.CorePage.Helena.HelenaPtNewPage")))

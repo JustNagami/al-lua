@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TouchCakeGameView", import("..BaseMiniGameView"))
+local var_0_0 = class("TouchCakeGameView", import("..BaseMiniGameView"))
 local var_0_1 = import("view.miniGame.gameView.TouchCakeGame.TouchCakeGameVo")
 local var_0_2 = import("view.miniGame.gameView.TouchCakeGame.TouchCakeGameConst")
 local var_0_3 = import("view.miniGame.gameView.TouchCakeGame.TouchCakeGameEvent")

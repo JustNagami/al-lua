@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dSlideScene", import("view.dorm3d.Game.Dorm3dGameTemplate"))
+local var_0_0 = class("Dorm3dSlideScene", import("view.dorm3d.Game.Dorm3dGameTemplate"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "Dorm3dSlideUI"

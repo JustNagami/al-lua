@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewWorldMediaCollectionMemoryDetailLayer", import(".WorldMediaCollectionSubLayer"))
+local var_0_0 = class("NewWorldMediaCollectionMemoryDetailLayer", import(".WorldMediaCollectionSubLayer"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "NewWorldMediaCollectionMemoryDetailUI"

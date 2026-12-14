@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.child_resource = rawget(pg, "child_resource") or setmetatable({
 	__name = "child_resource"
 }, confNEO)

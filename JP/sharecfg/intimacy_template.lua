@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.intimacy_template = rawget(pg, "intimacy_template") or setmetatable({
 	__name = "intimacy_template"
 }, confNEO)

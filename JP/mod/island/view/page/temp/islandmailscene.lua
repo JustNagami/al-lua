@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandMailScene", import("view.main.Mail.MailScene"))
+local var_0_0 = class("IslandMailScene", import("view.main.Mail.MailScene"))
 
 function var_0_0.didEnter(arg_1_0)
 	var_0_0.super.didEnter(arg_1_0)

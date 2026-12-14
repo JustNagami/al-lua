@@ -1,4 +1,4 @@
-﻿HybridCLRConst = {}
+HybridCLRConst = {}
 
 local var_0_0 = HybridCLRConst
 

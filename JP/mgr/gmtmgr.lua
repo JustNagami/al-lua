@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.GMTMgr = singletonClass("GMTMgr")
 
 local var_0_0 = pg.GMTMgr

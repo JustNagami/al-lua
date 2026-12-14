@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCheaterTavernGameView", import("Mod.Island.Core.View.IslandView"))
+local var_0_0 = class("IslandCheaterTavernGameView", import("Mod.Island.Core.View.IslandView"))
 
 function var_0_0.Init(arg_1_0)
 	var_0_0.super.Init(arg_1_0)

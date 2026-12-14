@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandManageSystem", import("Mod.Island.Core.View.SceneObject.IslandSceneUnit"))
+local var_0_0 = class("IslandManageSystem", import("Mod.Island.Core.View.SceneObject.IslandSceneUnit"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)
 	var_0_0.super.Ctor(arg_1_0, arg_1_1, arg_1_2)

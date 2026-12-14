@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSelectableDescPanel")
+local var_0_0 = class("IslandSelectableDescPanel")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)
 	arg_1_0.isShowItemCount = arg_1_2

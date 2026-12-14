@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"<color=#ff7d36>編成</color>ボタンで艦隊を編成するわ",
 	"編成のやり方は覚えてる？",
 	"出撃画面の<color=#ff7d36>追加</color>をタップしてね",

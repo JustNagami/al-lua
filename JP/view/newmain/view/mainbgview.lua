@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainBGView", import("..base.MainBaseView"))
+local var_0_0 = class("MainBGView", import("..base.MainBaseView"))
 local var_0_1 = {
 	{
 		{

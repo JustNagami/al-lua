@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 3,
 	name = "2026信标BOSS 雷根斯堡meta 印记未能成功施加给角色的情况下转移至BOSS",
 	init_effect = "",

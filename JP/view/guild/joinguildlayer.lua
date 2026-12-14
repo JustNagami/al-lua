@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("JoinGuildLayer", import("..base.BaseUI"))
+local var_0_0 = class("JoinGuildLayer", import("..base.BaseUI"))
 local var_0_1 = 30
 local var_0_2 = i18n("guild_search_list_max_count", var_0_1)
 

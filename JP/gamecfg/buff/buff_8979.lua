@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024中飞联动 敌机雷达",
 	time = 0,

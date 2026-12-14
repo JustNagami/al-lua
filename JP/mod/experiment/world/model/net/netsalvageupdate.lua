@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NetSalvageUpdate", import("....BaseEntity"))
+local var_0_0 = class("NetSalvageUpdate", import("....BaseEntity"))
 
 var_0_0.Fields = {
 	id = "number",

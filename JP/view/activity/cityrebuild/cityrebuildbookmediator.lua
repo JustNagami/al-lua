@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CityRebuildBookMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("CityRebuildBookMediator", import("view.base.ContextMediator"))
 
 var_0_0.REBUILD_OR_START_RECRUIT = "CityRebuildBookMediator.REBUILD_OR_START_RECRUIT"
 var_0_0.END_RECRUIT = "CityRebuildBookMediator.END_RECRUIT"

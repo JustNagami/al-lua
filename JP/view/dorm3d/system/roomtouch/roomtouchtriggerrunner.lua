@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RoomTouchTriggerRunner")
+local var_0_0 = class("RoomTouchTriggerRunner")
 
 var_0_0.TRIGGER_CLICK = 1
 var_0_0.TRIGGER_LONG_PRESS = 2

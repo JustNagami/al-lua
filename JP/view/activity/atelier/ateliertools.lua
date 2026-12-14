@@ -1,4 +1,4 @@
-﻿return {
+return {
 	IsUnlockAtelier = function(arg_1_0, arg_1_1)
 		local var_1_0 = arg_1_0:getConfig("config_client")[arg_1_1]
 		local var_1_1 = tonumber(var_1_0.unlockStageID)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PreCombatLayer", import("..base.BaseUI"))
+local var_0_0 = class("PreCombatLayer", import("..base.BaseUI"))
 local var_0_1 = import("..ship.FormationUI")
 local var_0_2 = {
 	[99] = true

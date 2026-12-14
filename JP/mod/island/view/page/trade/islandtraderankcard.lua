@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTradeRankCard")
+local var_0_0 = class("IslandTradeRankCard")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0._tf = arg_1_1.transform

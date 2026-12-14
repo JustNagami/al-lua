@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DormProxy", import(".NetProxy"))
+local var_0_0 = class("DormProxy", import(".NetProxy"))
 
 var_0_0.DORM_UPDATEED = "DormProxy updated"
 var_0_0.LEVEL_UP = "DormProxy level up"

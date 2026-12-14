@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AttachmentSupplyCell", import("view.level.cell.StaticCellView"))
+local var_0_0 = class("AttachmentSupplyCell", import("view.level.cell.StaticCellView"))
 
 function var_0_0.GetOrder(arg_1_0)
 	return ChapterConst.CellPriorityAttachment

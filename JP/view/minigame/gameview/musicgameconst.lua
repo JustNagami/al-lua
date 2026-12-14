@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MusicGameConst")
+local var_0_0 = class("MusicGameConst")
 
 var_0_0.music_game_data = {
 	{

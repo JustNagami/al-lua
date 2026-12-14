@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandRoleDelegationPage", import("...base.IslandBasePage"))
+local var_0_0 = class("IslandRoleDelegationPage", import("...base.IslandBasePage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandRoleDelegationUI"

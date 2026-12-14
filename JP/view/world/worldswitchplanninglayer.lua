@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldSwitchPlanningLayer", import("view.base.BaseUI"))
+local var_0_0 = class("WorldSwitchPlanningLayer", import("view.base.BaseUI"))
 
 var_0_0.MODE_DIFFICULT = 0
 var_0_0.MODE_SAFE = 1

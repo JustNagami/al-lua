@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.split_pack_config = {
 	LoginMediator = {
 		res_list = {}

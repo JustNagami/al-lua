@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 
 function var_0_0.FailNotify(...)
 	if var_0_0.NotifyFunc then

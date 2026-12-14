@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldMediaCollectionMediator", ContextMediator)
+local var_0_0 = class("WorldMediaCollectionMediator", ContextMediator)
 
 var_0_0.BEGIN_STAGE = "WorldMediaCollectionMediator BEGIN_STAGE"
 var_0_0.ON_ADD_SUBLAYER = "WorldMediaCollectionMediator.ON_ADD_SUBLAYER"

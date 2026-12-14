@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EquipmentSkinPanel", import("..base.BasePanel"))
+local var_0_0 = class("EquipmentSkinPanel", import("..base.BasePanel"))
 local var_0_1 = 0.2
 
 function var_0_0.init(arg_1_0)

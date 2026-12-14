@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024鲁梅活动 怪群 刷新随机位置 靠右",
 	time = 3,

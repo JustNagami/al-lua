@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MsgboxSubPanel", BaseSubPanel)
+local var_0_0 = class("MsgboxSubPanel", BaseSubPanel)
 
 function var_0_0.Load(arg_1_0)
 	if arg_1_0._state ~= var_0_0.STATES.NONE then

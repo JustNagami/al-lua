@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSInventoryItem")
+local var_0_0 = class("WSInventoryItem")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.go = arg_1_1

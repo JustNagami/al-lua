@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NavalAcademyScene", import("..base.BaseUI"))
+local var_0_0 = class("NavalAcademyScene", import("..base.BaseUI"))
 
 var_0_0.WARP_TO_TACTIC = "WARP_TO_TACTIC"
 

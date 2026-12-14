@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LoginMediator", import("..base.ContextMediator"))
+local var_0_0 = class("LoginMediator", import("..base.ContextMediator"))
 
 var_0_0.ON_LOGIN = "LoginMediator:ON_LOGIN"
 var_0_0.ON_REGISTER = "LoginMediator:ON_REGISTER"

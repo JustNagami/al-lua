@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.bar_card = rawget(pg, "bar_card") or setmetatable({
 	__name = "bar_card"
 }, confNEO)

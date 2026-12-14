@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SkinAtlasScene", import("...base.BaseUI"))
+local var_0_0 = class("SkinAtlasScene", import("...base.BaseUI"))
 
 var_0_0.PAGE_ALL = -1
 var_0_0.ON_NEXT_SKIN = "SkinAtlasScene:ON_NEXT_SKIN"

@@ -1,1 +1,1 @@
-﻿return (class("TianYuTianYuanLoginPage", import("view.activity.CorePage.CoreLoginTemplatePage")))
+return (class("TianYuTianYuanLoginPage", import("view.activity.CorePage.CoreLoginTemplatePage")))

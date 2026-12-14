@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TimelinePlayer")
+local var_0_0 = class("TimelinePlayer")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)
 	arg_1_0.comDirector = arg_1_1:GetComponent(typeof(UnityEngine.Playables.PlayableDirector))

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("JiuJiuExpeditionGameView", import("...base.BaseUI"))
+local var_0_0 = class("JiuJiuExpeditionGameView", import("...base.BaseUI"))
 local var_0_1 = 50
 local var_0_2 = 153
 local var_0_3 = 175

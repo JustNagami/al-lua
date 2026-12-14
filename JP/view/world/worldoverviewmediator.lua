@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldOverviewMediator", import("..base.ContextMediator"))
+local var_0_0 = class("WorldOverviewMediator", import("..base.ContextMediator"))
 
 var_0_0.OnAchieveStar = "WorldOverviewMediator.OnAchieveStar"
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MonopolyWorldScene", import("..base.BaseUI"))
+local var_0_0 = class("MonopolyWorldScene", import("..base.BaseUI"))
 
 var_0_0.ON_START = "MonopolyGame:ON_START"
 var_0_0.ON_MOVE = "MonopolyGame:ON_MOVE"

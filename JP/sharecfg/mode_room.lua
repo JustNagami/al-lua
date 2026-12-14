@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.mode_room = rawget(pg, "mode_room") or setmetatable({
 	__name = "mode_room"
 }, confNEO)

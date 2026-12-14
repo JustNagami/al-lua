@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SecondaryPasswordMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("SecondaryPasswordMediator", import("view.base.ContextMediator"))
 
 var_0_0.CONFIRM_PASSWORD = "SecondaryPasswordMediator:CONFIRM_PASSWORD"
 var_0_0.SET_PASSWORD = "SecondaryPasswordMediator:SET_PASSWORD"

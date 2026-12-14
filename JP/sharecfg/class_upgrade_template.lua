@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.class_upgrade_template = rawget(pg, "class_upgrade_template") or setmetatable({
 	__name = "class_upgrade_template"
 }, confNEO)

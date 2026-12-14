@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201705,
 	name = "2026莫斯科活动 日进斗金",
 	cd = 0,

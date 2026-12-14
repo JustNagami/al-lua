@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SwitchSkinLayer", import("..base.BaseUI"))
+local var_0_0 = class("SwitchSkinLayer", import("..base.BaseUI"))
 
 function var_0_0.setShip(arg_1_0, arg_1_1)
 	arg_1_0.shipVO = arg_1_1

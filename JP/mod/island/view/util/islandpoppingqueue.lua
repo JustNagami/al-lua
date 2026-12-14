@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandPoppingQueue")
+local var_0_0 = class("IslandPoppingQueue")
 
 var_0_0.PERFORMANCE = 1
 var_0_0.DISPLAY_AWARD = 2

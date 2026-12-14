@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AttachmentBombEnemyCell", import("view.level.cell.StaticCellView"))
+local var_0_0 = class("AttachmentBombEnemyCell", import("view.level.cell.StaticCellView"))
 
 var_0_0.StateLive = 1
 var_0_0.StateDead = 2

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RefluxRequestDataCommand", pm.SimpleCommand)
+local var_0_0 = class("RefluxRequestDataCommand", pm.SimpleCommand)
 
 function var_0_0.execute(arg_1_0)
 	pg.ConnectionMgr.GetInstance():Send(11751, {

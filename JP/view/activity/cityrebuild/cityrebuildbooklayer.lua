@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CityRebuildBookLayer", import("view.base.BaseUI"))
+local var_0_0 = class("CityRebuildBookLayer", import("view.base.BaseUI"))
 
 var_0_0.Building = "building"
 var_0_0.Chara = "chara"

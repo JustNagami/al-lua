@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("InstagramProxy", import(".NetProxy"))
+local var_0_0 = class("InstagramProxy", import(".NetProxy"))
 local var_0_1 = pg.activity_ins_language
 local var_0_2 = pg.activity_ins_npc_template
 

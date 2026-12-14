@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SettingsWorldPanle", import(".SettingsBasePanel"))
+local var_0_0 = class("SettingsWorldPanle", import(".SettingsBasePanel"))
 
 function var_0_0.GetUIName(arg_1_0)
 	return "SettingsWorld"

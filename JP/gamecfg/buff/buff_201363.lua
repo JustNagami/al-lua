@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 10,
 	name = "2025荷兰活动 扬起郁金之旗",
 	init_effect = "",

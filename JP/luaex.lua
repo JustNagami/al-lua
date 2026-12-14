@@ -1,4 +1,4 @@
-﻿XANA = 4052370
+XANA = 4052370
 
 local function var_0_0()
 	local var_1_0 = 1 - (PlayerPrefs.GetInt("stage_scratch") or 0)

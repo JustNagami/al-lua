@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	SCENE = {
 		InstagramMainUI = 3,
 		LevelScene = 1,

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.activity_ryza_item = rawget(pg, "activity_ryza_item") or setmetatable({
 	__name = "activity_ryza_item"
 }, confNEO)

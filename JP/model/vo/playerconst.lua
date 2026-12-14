@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayerConst")
+local var_0_0 = class("PlayerConst")
 
 var_0_0.ResGold = 1
 var_0_0.ResOil = 2

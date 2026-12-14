@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PathFinding")
+local var_0_0 = class("PathFinding")
 
 PathFinding = var_0_0
 var_0_0.PrioNormal = 1

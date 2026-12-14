@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipModAttr")
+local var_0_0 = class("ShipModAttr")
 
 var_0_0.ID_TO_ATTR = {
 	[2] = AttributeType.Cannon,

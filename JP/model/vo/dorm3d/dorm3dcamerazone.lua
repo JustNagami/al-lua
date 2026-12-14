@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dCameraZone", import("model.vo.BaseVO"))
+local var_0_0 = class("Dorm3dCameraZone", import("model.vo.BaseVO"))
 
 function var_0_0.bindConfigTable(arg_1_0)
 	return pg.dorm3d_camera_zone_template

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MallMapScene", import("view.base.BaseUI"))
+local var_0_0 = class("MallMapScene", import("view.base.BaseUI"))
 
 var_0_0.TYPE2INFOS = {
 	[MallActivity.POINT_TYPE.SITE] = {

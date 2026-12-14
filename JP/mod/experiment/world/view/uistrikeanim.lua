@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("UIStrikeAnim", import(".UIAnim"))
+local var_0_0 = class("UIStrikeAnim", import(".UIAnim"))
 
 var_0_0.Fields = {
 	playing = "boolean",

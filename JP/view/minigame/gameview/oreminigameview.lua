@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("OreMiniGameView", import("view.miniGame.MiniGameTemplateView"))
+local var_0_0 = class("OreMiniGameView", import("view.miniGame.MiniGameTemplateView"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "OreMiniGameUI"

@@ -1,1 +1,1 @@
-﻿return (class("LatestSkinGiftPackMediator", import(".LatestSkinShopMediator")))
+return (class("LatestSkinGiftPackMediator", import(".LatestSkinShopMediator")))

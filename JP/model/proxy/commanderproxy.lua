@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommanderProxy", import(".NetProxy"))
+local var_0_0 = class("CommanderProxy", import(".NetProxy"))
 
 var_0_0.COMMANDER_UPDATED = "CommanderProxy:COMMANDER_UPDATED"
 var_0_0.COMMANDER_ADDED = "CommanderProxy:COMMANDER_ADDED"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AtelierStoreYumiaScene", import("view.activity.Atelier.Store.AtelierStoreBaseScene"))
+local var_0_0 = class("AtelierStoreYumiaScene", import("view.activity.Atelier.Store.AtelierStoreBaseScene"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "AtelierStoreYumiaUI"

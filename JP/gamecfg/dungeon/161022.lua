@@ -1,4 +1,4 @@
-﻿return {
+return {
 	beginStoy = "SHILIUZHANG1",
 	id = 161022,
 	stages = {

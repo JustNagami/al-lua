@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SlideCommand", import("model.vo.BaseVO"))
+local var_0_0 = class("SlideCommand", import("model.vo.BaseVO"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)
 	local var_1_0 = pg.dorm3d_slide_command[arg_1_1]

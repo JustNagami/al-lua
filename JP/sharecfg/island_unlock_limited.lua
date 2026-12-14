@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.island_unlock_limited = {
 	[100000] = {
 		param = 0,

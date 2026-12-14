@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PublicGuildResPage", import("..subPages.main.GuildResPage"))
+local var_0_0 = class("PublicGuildResPage", import("..subPages.main.GuildResPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	local var_1_0 = "blue"

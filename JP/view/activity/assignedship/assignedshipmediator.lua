@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AssignedShipMediator", import("...base.ContextMediator"))
+local var_0_0 = class("AssignedShipMediator", import("...base.ContextMediator"))
 
 var_0_0.ON_USE_ITEM = "AssignedShipMediator:ON_USE_ITEM"
 

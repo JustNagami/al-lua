@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LanternRiddlesModel")
+local var_0_0 = class("LanternRiddlesModel")
 local var_0_1 = pg.activity_event_question
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)

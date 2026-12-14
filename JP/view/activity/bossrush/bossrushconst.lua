@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossRushConst")
+local var_0_0 = class("BossRushConst")
 
 function var_0_0.GetPassedLayer(arg_1_0)
 	return switch(arg_1_0, {

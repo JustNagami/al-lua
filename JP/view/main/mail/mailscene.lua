@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MailScene", import("view.base.BaseUI"))
+local var_0_0 = class("MailScene", import("view.base.BaseUI"))
 local var_0_1 = 592
 local var_0_2 = 125
 local var_0_3 = 9

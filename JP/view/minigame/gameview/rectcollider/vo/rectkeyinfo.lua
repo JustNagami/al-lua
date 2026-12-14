@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RectKeyInfo")
+local var_0_0 = class("RectKeyInfo")
 
 function var_0_0.Ctor(arg_1_0)
 	arg_1_0._inPutKeyDic = {}

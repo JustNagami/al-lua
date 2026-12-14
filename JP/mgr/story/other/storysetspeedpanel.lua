@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("StorySetSpeedPanel")
+local var_0_0 = class("StorySetSpeedPanel")
 local var_0_1 = Color.New(1, 0.8705, 0.4196, 1)
 local var_0_2 = Color.New(1, 1, 1, 1)
 local var_0_3 = 0

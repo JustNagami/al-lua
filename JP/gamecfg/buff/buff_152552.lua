@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "20秒",
 	time = 0,

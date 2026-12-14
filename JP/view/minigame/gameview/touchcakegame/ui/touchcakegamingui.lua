@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TouchCakeGamingUI")
+local var_0_0 = class("TouchCakeGamingUI")
 local var_0_1
 local var_0_2
 local var_0_3

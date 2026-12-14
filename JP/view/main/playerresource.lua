@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayerResource", import("..base.BaseUI"))
+local var_0_0 = class("PlayerResource", import("..base.BaseUI"))
 local var_0_1 = 12
 
 var_0_0.GO_MALL = "PlayerResource:GO_MALL"

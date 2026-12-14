@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TechnologyScene", import("..base.BaseUI"))
+local var_0_0 = class("TechnologyScene", import("..base.BaseUI"))
 
 var_0_0.PageBase = 1
 var_0_0.PageQueue = 2

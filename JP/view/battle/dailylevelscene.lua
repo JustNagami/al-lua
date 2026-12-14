@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DailyLevelScene", import("..base.BaseUI"))
+local var_0_0 = class("DailyLevelScene", import("..base.BaseUI"))
 local var_0_1 = 3
 local var_0_2 = 4
 local var_0_3 = 101

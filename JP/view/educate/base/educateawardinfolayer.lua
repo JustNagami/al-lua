@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateAwardInfoLayer", import("..base.EducateBaseUI"))
+local var_0_0 = class("EducateAwardInfoLayer", import("..base.EducateBaseUI"))
 local var_0_1 = {
 	Vector2(0, 115),
 	Vector2(0, 162)

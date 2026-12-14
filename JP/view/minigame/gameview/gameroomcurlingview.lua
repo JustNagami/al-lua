@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GameRoomCurlingView", import("..BaseMiniGameView"))
+local var_0_0 = class("GameRoomCurlingView", import("..BaseMiniGameView"))
 local var_0_1 = "event:/ui/ddldaoshu2"
 local var_0_2 = "event:/ui/taosheng"
 local var_0_3 = "event:/ui/minigame_hitcake"

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2024大凤meta 召唤物 传达伤害到本体",
 	init_effect = "",

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTradeActivityPage", import("Mod.Island.View.page.activity.IslandBaseActivityPage"))
+local var_0_0 = class("IslandTradeActivityPage", import("Mod.Island.View.page.activity.IslandBaseActivityPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	setText(arg_1_0._tf:Find("bg/desc_1"), i18n("island_trade_activity_desc_1"))

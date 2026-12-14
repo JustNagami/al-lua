@@ -1,4 +1,4 @@
-﻿return {
+return {
 	focus_duration = 1,
 	name = "2026撒丁SP活动 皮肤展示",
 	cd = 0,

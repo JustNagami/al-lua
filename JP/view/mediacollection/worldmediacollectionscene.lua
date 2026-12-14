@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldMediaCollectionScene", require("view.base.BaseUI"))
+local var_0_0 = class("WorldMediaCollectionScene", require("view.base.BaseUI"))
 
 var_0_0.PAGE_MEMORTY = 1
 var_0_0.PAGE_FILE = 2

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 29903,
 		say = "可愛い耳～チェシャーにもちょっと触らせて？"

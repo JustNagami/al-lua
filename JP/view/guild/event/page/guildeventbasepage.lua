@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildEventBasePage", import("....base.BaseSubView"))
+local var_0_0 = class("GuildEventBasePage", import("....base.BaseSubView"))
 
 function var_0_0.Show(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	arg_1_0:UpdateData(arg_1_1, arg_1_2, arg_1_3)

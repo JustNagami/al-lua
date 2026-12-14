@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.gallery_config = rawget(pg, "gallery_config") or setmetatable({
 	__name = "gallery_config"
 }, confNEO)

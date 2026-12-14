@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardWallGridAgent", import(".CourtYardGridAgent"))
+local var_0_0 = class("CourtYardWallGridAgent", import(".CourtYardGridAgent"))
 
 function var_0_0.Reset(arg_1_0, arg_1_1)
 	table.clear(arg_1_0.grids)

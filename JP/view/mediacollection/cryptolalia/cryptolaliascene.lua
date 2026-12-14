@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CryptolaliaScene", import("view.base.BaseUI"))
+local var_0_0 = class("CryptolaliaScene", import("view.base.BaseUI"))
 
 var_0_0.ON_UNLOCK = "CryptolaliaScene:ON_UNLOCK"
 var_0_0.ON_DELETE = "CryptolaliaScene:ON_DELETE"

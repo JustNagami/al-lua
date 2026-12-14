@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "高级魔法书",
 	time = 5,

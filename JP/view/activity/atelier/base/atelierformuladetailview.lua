@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AtelierFormulaDetailView", import("view.base.BasePanel"))
+local var_0_0 = class("AtelierFormulaDetailView", import("view.base.BasePanel"))
 local var_0_1 = import("Mgr.Pool.PoolPlural")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)

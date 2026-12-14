@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShamShoppingCommand", pm.SimpleCommand)
+local var_0_0 = class("ShamShoppingCommand", pm.SimpleCommand)
 
 var_0_0.SHAM_SHOP = 1
 

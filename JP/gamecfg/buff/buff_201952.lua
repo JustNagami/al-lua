@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 2,
 	name = "2026二点五次元联动 剧情战 欧根登场技能",
 	init_effect = "",

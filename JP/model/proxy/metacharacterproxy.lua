@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MetaCharacterProxy", import(".NetProxy"))
+local var_0_0 = class("MetaCharacterProxy", import(".NetProxy"))
 
 var_0_0.METAPROGRESS_UPDATED = "MetaCharacterProxy:METAPROGRESS_UPDATED"
 

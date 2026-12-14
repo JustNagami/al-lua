@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BuildShipDetailLayer", import("...base.BaseUI"))
+local var_0_0 = class("BuildShipDetailLayer", import("...base.BaseUI"))
 local var_0_1 = 10
 local var_0_2 = 2
 local var_0_3 = 1

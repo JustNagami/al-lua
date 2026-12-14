@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2025狮UR活动 EX 困难 狮子召唤物",
 	cd = 0,

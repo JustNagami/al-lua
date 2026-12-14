@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AprilFoolDiscovery2023Page", import(".AprilFoolDiscoveryRePage"))
+local var_0_0 = class("AprilFoolDiscovery2023Page", import(".AprilFoolDiscoveryRePage"))
 local var_0_1 = "superburin"
 
 function var_0_0.OnInit(arg_1_0)

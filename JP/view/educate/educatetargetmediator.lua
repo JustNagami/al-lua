@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateTargetMediator", import(".base.EducateContextMediator"))
+local var_0_0 = class("EducateTargetMediator", import(".base.EducateContextMediator"))
 
 var_0_0.ON_TASK_SUBMIT = "EducateTargetMediator:ON_TASK_SUBMIT"
 var_0_0.ON_GET_TARGET_AWARD = "EducateTargetMediator:ON_GET_TARGET_AWARD"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PuzzleConnectLayer", import("..base.BaseUI"))
+local var_0_0 = class("PuzzleConnectLayer", import("..base.BaseUI"))
 
 var_0_0.OPEN_DETAIL = "open detail panel"
 var_0_0.OPEN_MENU = "open menu panel"

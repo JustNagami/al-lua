@@ -1,4 +1,4 @@
-﻿local var_0_0 = string
+local var_0_0 = string
 local var_0_1 = math
 local var_0_2 = print
 local var_0_3 = getmetatable

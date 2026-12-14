@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AnniversaryIslandSpringShipSelectMediator", import("view.activity.BackHills.NewYearFestival.NewYearHotSpringShipSelectMediator"))
+local var_0_0 = class("AnniversaryIslandSpringShipSelectMediator", import("view.activity.BackHills.NewYearFestival.NewYearHotSpringShipSelectMediator"))
 
 function var_0_0.register(arg_1_0)
 	arg_1_0:bind(var_0_0.LOOG_PRESS_SHIP, function(arg_2_0, arg_2_1, arg_2_2)

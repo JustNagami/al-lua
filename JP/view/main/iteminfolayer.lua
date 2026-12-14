@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ItemInfoLayer", import("..base.BaseUI"))
+local var_0_0 = class("ItemInfoLayer", import("..base.BaseUI"))
 local var_0_1 = 5
 local var_0_2 = 11
 local var_0_3 = 100

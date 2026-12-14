@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackYardBaseThemeTemplate", import("..BaseVO"))
+local var_0_0 = class("BackYardBaseThemeTemplate", import("..BaseVO"))
 
 function var_0_0.BuildId(arg_1_0)
 	return getProxy(PlayerProxy):getRawData().id .. arg_1_0

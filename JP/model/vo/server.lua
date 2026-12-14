@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Server", import(".BaseVO"))
+local var_0_0 = class("Server", import(".BaseVO"))
 
 var_0_0.STATUS = {
 	REGISTER_FULL = 3,

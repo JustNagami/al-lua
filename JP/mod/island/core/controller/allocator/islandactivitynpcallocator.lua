@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandActivityNpcAllocator", import(".IslandComparableAllocator"))
+local var_0_0 = class("IslandActivityNpcAllocator", import(".IslandComparableAllocator"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.npcList = arg_1_1:GetIsland():GetActivityNpcAgency():GetNpcObjects()

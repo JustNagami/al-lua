@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandBasePage", import("view.base.BaseSubView"))
+local var_0_0 = class("IslandBasePage", import("view.base.BaseSubView"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)
 	local var_1_0 = arg_1_1.event

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SailingShip3SkinMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("SailingShip3SkinMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_TASK_SUBMIT = "SailingShip3SkinMediator.eventOnTaskSubmit"
 var_0_0.ON_TASK_GO = "SailingShip3SkinMediator.eventOnTaskGo"

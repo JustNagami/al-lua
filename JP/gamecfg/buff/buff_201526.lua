@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 7,
 	name = "2025白凤UR活动 天原加护-白凤",
 	init_effect = "",

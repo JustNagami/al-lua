@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FireworkFactoryView", import("..BaseMiniGameView"))
+local var_0_0 = class("FireworkFactoryView", import("..BaseMiniGameView"))
 local var_0_1 = Mathf
 
 function var_0_0.getUIName(arg_1_0)

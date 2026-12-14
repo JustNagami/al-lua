@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateCharDockScene", import("view.base.BaseUI"))
+local var_0_0 = class("EducateCharDockScene", import("view.base.BaseUI"))
 
 var_0_0.ON_CLOSE_VIEW = "EducateCharDockScene.ON_CLOSE_VIEW"
 var_0_0.ON_SELECT = "EducateCharDockScene.ON_SELECT"

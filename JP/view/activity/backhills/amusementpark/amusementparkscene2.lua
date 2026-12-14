@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AmusementParkScene2", import("..TemplateMV.BackHillTemplate"))
+local var_0_0 = class("AmusementParkScene2", import("..TemplateMV.BackHillTemplate"))
 
 var_0_0.UIName = "AmusementParkUI2"
 var_0_0.edge2area = {

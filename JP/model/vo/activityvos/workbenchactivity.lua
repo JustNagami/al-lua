@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorkBenchActivity", import("model.vo.Activity"))
+local var_0_0 = class("WorkBenchActivity", import("model.vo.Activity"))
 
 function var_0_0.GetFormulaUseCount(arg_1_0, arg_1_1)
 	return arg_1_0.data1KeyValueList[1][arg_1_1] or 0

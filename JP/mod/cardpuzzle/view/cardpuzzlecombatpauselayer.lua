@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CardPuzzleCombatPauseLayer", BaseUI)
+local var_0_0 = class("CardPuzzleCombatPauseLayer", BaseUI)
 
 function var_0_0.getUIName(arg_1_0)
 	return "CardTowerCombatPause"

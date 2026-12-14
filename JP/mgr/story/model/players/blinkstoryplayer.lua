@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BlinkStoryPlayer", import(".StoryPlayer"))
+local var_0_0 = class("BlinkStoryPlayer", import(".StoryPlayer"))
 
 function var_0_0.UpdateBg(arg_1_0, arg_1_1)
 	var_0_0.super.UpdateBg(arg_1_0, arg_1_1)

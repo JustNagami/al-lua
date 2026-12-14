@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommonCommodity", import(".BaseCommodity"))
+local var_0_0 = class("CommonCommodity", import(".BaseCommodity"))
 
 function var_0_0.InCommodityDiscountTime(arg_1_0)
 	local var_1_0 = ShopConst.GetShopConfig(arg_1_0).discount_time

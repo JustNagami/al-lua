@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityBossMediatorTemplate", import("view.base.ContextMediator"))
+local var_0_0 = class("ActivityBossMediatorTemplate", import("view.base.ContextMediator"))
 
 var_0_0.ON_SUBMIT_TASK = "ActivityBossMediatorTemplate ON_SUBMIT_TASK"
 var_0_0.ON_RANK = "ActivityBossMediatorTemplate ON_RANK"

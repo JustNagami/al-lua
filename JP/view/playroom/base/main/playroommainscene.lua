@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayRoomMainScene", import("view.base.BaseUI"))
+local var_0_0 = class("PlayRoomMainScene", import("view.base.BaseUI"))
 
 var_0_0.ON_CLICK_ITEM_BTN = "PlayRoomMainScene:ON_CLICK_ITEM_BTN"
 

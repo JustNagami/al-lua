@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewNavalTacticsAdditionSkillCard", import(".NewNavalTacticsSkillCard"))
+local var_0_0 = class("NewNavalTacticsAdditionSkillCard", import(".NewNavalTacticsSkillCard"))
 
 function var_0_0.Update(arg_1_0, arg_1_1, arg_1_2)
 	local var_1_0 = arg_1_1.level

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.illustrator = rawget(pg, "illustrator") or setmetatable({
 	__name = "illustrator"
 }, confNEO)

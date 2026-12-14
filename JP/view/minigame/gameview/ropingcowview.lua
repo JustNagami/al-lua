@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IdolMasterView", import("..BaseMiniGameView"))
+local var_0_0 = class("IdolMasterView", import("..BaseMiniGameView"))
 local var_0_1 = "backyard"
 local var_0_2 = "event:/ui/ddldaoshu2"
 local var_0_3 = "event:/ui/sou"

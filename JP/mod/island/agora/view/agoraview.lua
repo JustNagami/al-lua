@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AgoraView", import(".BaseAgoraView"))
+local var_0_0 = class("AgoraView", import(".BaseAgoraView"))
 
 var_0_0.MODE_OVERVIEW = 1
 var_0_0.MODE_EDIT = 2

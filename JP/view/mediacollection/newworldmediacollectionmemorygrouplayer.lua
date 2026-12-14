@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewWorldMediaCollectionMemoryGroupLayer", import(".WorldMediaCollectionSubLayer"))
+local var_0_0 = class("NewWorldMediaCollectionMemoryGroupLayer", import(".WorldMediaCollectionSubLayer"))
 
 var_0_0.Role = 3
 var_0_0.FORM_MODE = 1

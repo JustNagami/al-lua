@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BaseWorldBossDetailPage", import("....base.BaseSubView"))
+local var_0_0 = class("BaseWorldBossDetailPage", import("....base.BaseSubView"))
 local var_0_1 = {
 	[970701] = {
 		-36.45481,

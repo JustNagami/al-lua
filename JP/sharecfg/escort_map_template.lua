@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.escort_map_template = rawget(pg, "escort_map_template") or setmetatable({
 	__name = "escort_map_template"
 }, confNEO)

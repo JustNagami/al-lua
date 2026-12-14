@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossRushDALBattleResultLayer", import("..BossRushBattleResultLayer"))
+local var_0_0 = class("BossRushDALBattleResultLayer", import("..BossRushBattleResultLayer"))
 
 function var_0_0.didEnter(arg_1_0)
 	var_0_0.super.didEnter(arg_1_0)

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "I404",
 	cd = 0,

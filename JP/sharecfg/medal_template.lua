@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.medal_template = rawget(pg, "medal_template") or setmetatable({
 	__name = "medal_template"
 }, confNEO)

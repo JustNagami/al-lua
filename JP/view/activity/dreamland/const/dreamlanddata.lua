@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DreamlandData")
+local var_0_0 = class("DreamlandData")
 
 var_0_0.OP_GET_MAP_AWARD = 1
 var_0_0.OP_GET_EXPLORE_AWARD = 2

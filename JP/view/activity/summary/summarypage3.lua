@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SummaryPage3", import(".SummaryAnimationPage"))
+local var_0_0 = class("SummaryPage3", import(".SummaryAnimationPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	setActive(arg_1_0._go, false)

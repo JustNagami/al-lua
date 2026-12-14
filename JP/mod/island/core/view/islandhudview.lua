@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandHudView")
+local var_0_0 = class("IslandHudView")
 
 var_0_0.LuaName2ContainerName = {
 	IslandVisitorHudPanel = "visitorContainer",

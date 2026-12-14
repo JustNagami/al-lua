@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldBossFormationLayer", import("..base.BaseUI"))
+local var_0_0 = class("WorldBossFormationLayer", import("..base.BaseUI"))
 local var_0_1 = import("..ship.FormationUI")
 
 var_0_0.FORM_EDIT = "EDIT"

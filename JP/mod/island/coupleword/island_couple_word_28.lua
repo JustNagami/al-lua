@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 50107,
 		say = "長風姉さんに捕まった夢を見た…すっごく怖かった…"

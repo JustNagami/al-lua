@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dStockingView", import("view.dorm3d.Game.Dorm3dGameBaseSubView"))
+local var_0_0 = class("Dorm3dStockingView", import("view.dorm3d.Game.Dorm3dGameBaseSubView"))
 
 var_0_0.TIP_WAIT_TIME = 5
 

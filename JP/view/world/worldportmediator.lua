@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldPortMediator", import("..base.ContextMediator"))
+local var_0_0 = class("WorldPortMediator", import("..base.ContextMediator"))
 
 var_0_0.OnOpenBay = "WorldPortMediator.OnOpenBay"
 var_0_0.OnTaskGoto = "WorldPortMediator.OnTaskGoto"

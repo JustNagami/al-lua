@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0.1,
 	name = "回避本次伤害",
 	init_effect = "jinengchufablue",

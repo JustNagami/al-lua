@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = "NG0045",
 	events = {
 		{

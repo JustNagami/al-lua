@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSceneLoader")
+local var_0_0 = class("IslandSceneLoader")
 
 function var_0_0.Load(arg_1_0, arg_1_1, arg_1_2, arg_1_3, arg_1_4)
 	arg_1_0.sceneIndex = arg_1_4 or 1

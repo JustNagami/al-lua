@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldDetailMediator", import("..base.ContextMediator"))
+local var_0_0 = class("WorldDetailMediator", import("..base.ContextMediator"))
 
 var_0_0.OnShipInfo = "WorldDetailMediator:OnShipInfo"
 var_0_0.OnCmdSkill = "WorldDetailMediator.OnCmdSkill"

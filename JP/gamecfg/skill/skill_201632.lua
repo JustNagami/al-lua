@@ -1,4 +1,4 @@
-﻿return {
+return {
 	focus_duration = 1,
 	name = "2025信标BOSS 约克城meta 领域展开弹条",
 	cd = 0,

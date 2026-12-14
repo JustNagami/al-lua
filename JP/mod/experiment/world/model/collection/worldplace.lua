@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldPlace")
+local var_0_0 = class("WorldPlace")
 local var_0_1 = {
 	i18n1("碧蓝"),
 	i18n1("铁血"),

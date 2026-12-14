@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201440,
 	name = "2025信标BOSS 江风meta 召唤血影",
 	cd = 0,

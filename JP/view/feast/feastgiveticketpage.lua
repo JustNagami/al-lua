@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FeastGiveTicketPage", import(".FeastGiveGiftPage"))
+local var_0_0 = class("FeastGiveTicketPage", import(".FeastGiveGiftPage"))
 
 function var_0_0.BindEvents(arg_1_0)
 	arg_1_0.eventId = arg_1_0:bind(FeastScene.ON_GOT_TICKET, function(arg_2_0, arg_2_1)

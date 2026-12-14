@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateTarotCard")
+local var_0_0 = class("NewEducateTarotCard")
 
 var_0_0.TYPE = {
 	CURRENT = 1,

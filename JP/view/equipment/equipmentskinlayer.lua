@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EquipmentSkinLayer", import("..base.BaseUI"))
+local var_0_0 = class("EquipmentSkinLayer", import("..base.BaseUI"))
 
 var_0_0.DISPLAY = 1
 var_0_0.REPLACE = 2

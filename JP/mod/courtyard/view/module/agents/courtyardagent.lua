@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardAgent")
+local var_0_0 = class("CourtYardAgent")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	setmetatable(arg_1_0, {

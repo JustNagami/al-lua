@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityShopPurchasePanel", import(".GuildShopPurchasePanel"))
+local var_0_0 = class("ActivityShopPurchasePanel", import(".GuildShopPurchasePanel"))
 
 function var_0_0.Show(arg_1_0, arg_1_1)
 	var_0_0.super.Show(arg_1_0, arg_1_1)

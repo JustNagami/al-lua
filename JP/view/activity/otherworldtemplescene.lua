@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("OtherWorldTempleScene", import("..base.BaseUI"))
+local var_0_0 = class("OtherWorldTempleScene", import("..base.BaseUI"))
 local var_0_1 = 3
 local var_0_2 = "other_world_temple_toggle_1"
 local var_0_3 = "other_world_temple_toggle_2"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipBluePrintMediator", import("..base.ContextMediator"))
+local var_0_0 = class("ShipBluePrintMediator", import("..base.ContextMediator"))
 
 var_0_0.ON_CLICK_SPEEDUP_BTN = "ShipBluePrintMediator:ON_CLICK_SPEEDUP_BTN"
 var_0_0.ON_START = "ShipBluePrintMediator:ON_START"

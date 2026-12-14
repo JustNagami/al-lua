@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandFriendPage", import("...base.IslandBasePage"))
+local var_0_0 = class("IslandFriendPage", import("...base.IslandBasePage"))
 
 var_0_0.EVENT_MSG = "IslandFriendPage:EVENT_MSG"
 

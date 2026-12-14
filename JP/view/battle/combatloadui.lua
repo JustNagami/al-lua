@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CombatLoadUI", import("..base.BaseUI"))
+local var_0_0 = class("CombatLoadUI", import("..base.BaseUI"))
 
 var_0_0._loadObs = nil
 var_0_0.LOADING_ANIMA_DISTANCE = 1820

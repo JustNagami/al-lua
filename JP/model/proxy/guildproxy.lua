@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildProxy", import(".NetProxy"))
+local var_0_0 = class("GuildProxy", import(".NetProxy"))
 
 var_0_0.NEW_GUILD_ADDED = "GuildProxy:NEW_GUILD_ADDED"
 var_0_0.GUILD_UPDATED = "GuildProxy:GUILD_UPDATED"

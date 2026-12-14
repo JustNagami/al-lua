@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.activity_liner_time = rawget(pg, "activity_liner_time") or setmetatable({
 	__name = "activity_liner_time"
 }, confNEO)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("KindergartenMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("KindergartenMediator", import("view.base.ContextMediator"))
 
 var_0_0.GO_SCENE = "KindergartenMediator.GO_SCENE"
 var_0_0.GO_SUBLAYER = "KindergartenMediator.GO_SUBLAYER"

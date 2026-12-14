@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandwithoutBtnMsgboxWindow", import(".IslandCommonMsgboxWindow"))
+local var_0_0 = class("IslandwithoutBtnMsgboxWindow", import(".IslandCommonMsgboxWindow"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandCommonMsgBoxWhitoutBtn"

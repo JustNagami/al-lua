@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.chapter_model_fog = rawget(pg, "chapter_model_fog") or setmetatable({
 	__name = "chapter_model_fog"
 }, confNEO)

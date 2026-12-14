@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSelectShipCard")
+local var_0_0 = class("IslandSelectShipCard")
 
 var_0_0.SHOW_TYPE = {
 	PLACE = 1,

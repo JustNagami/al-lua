@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.task_meta_data_template = rawget(pg, "task_meta_data_template") or setmetatable({
 	__name = "task_meta_data_template"
 }, confNEO)

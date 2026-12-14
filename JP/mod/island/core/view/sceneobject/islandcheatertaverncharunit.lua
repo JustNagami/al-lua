@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCheaterTavernCharUnit", import(".IslandSceneUnit"))
+local var_0_0 = class("IslandCheaterTavernCharUnit", import(".IslandSceneUnit"))
 
 function var_0_0.OnAttach(arg_1_0, arg_1_1)
 	var_0_0.super.OnAttach(arg_1_0, arg_1_1)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AtelierFormulaDetailYumiaView", import("view.activity.Atelier.base.AtelierFormulaDetailView"))
+local var_0_0 = class("AtelierFormulaDetailYumiaView", import("view.activity.Atelier.base.AtelierFormulaDetailView"))
 local var_0_1 = import("Mgr.Pool.PoolPlural")
 
 function var_0_0.InitCustom(arg_1_0)

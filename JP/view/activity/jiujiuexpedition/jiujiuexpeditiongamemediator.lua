@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("JiuJiuExpeditionGameMediator", import("...base.ContextMediator"))
+local var_0_0 = class("JiuJiuExpeditionGameMediator", import("...base.ContextMediator"))
 
 var_0_0.OPEN_LAYER = "OPEN_LAYER"
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MarseillaiseSpRePage", import(".TemplatePage.SpTemplatePage"))
+local var_0_0 = class("MarseillaiseSpRePage", import(".TemplatePage.SpTemplatePage"))
 local var_0_1 = Vector2(225, -270)
 local var_0_2 = Vector2(515, -270)
 

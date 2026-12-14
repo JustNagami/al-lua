@@ -1,1 +1,1 @@
-﻿return (class("GeZiURPTPage", import("view.activity.CorePage.Helena.HelenaPtNewPage")))
+return (class("GeZiURPTPage", import("view.activity.CorePage.Helena.HelenaPtNewPage")))

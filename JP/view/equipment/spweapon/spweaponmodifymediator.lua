@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SpWeaponModifyMediator", ContextMediator)
+local var_0_0 = class("SpWeaponModifyMediator", ContextMediator)
 
 var_0_0.ON_REFORGE = "ON_REFORGE"
 var_0_0.ON_CONFIRM_REFORGE = "ON_CONFIRM_REFORGE"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AnniversaryIslandHotSpringScene", import("view.activity.BackHills.NewYearFestival.NewYearHotSpringScene"))
+local var_0_0 = class("AnniversaryIslandHotSpringScene", import("view.activity.BackHills.NewYearFestival.NewYearHotSpringScene"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "AnniversaryIslandHotSpringUI"

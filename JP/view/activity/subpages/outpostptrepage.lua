@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("OutPostPtRePage", import(".TemplatePage.NewFrameTemplatePage"))
+local var_0_0 = class("OutPostPtRePage", import(".TemplatePage.NewFrameTemplatePage"))
 local var_0_1 = {
 	16851,
 	16852,

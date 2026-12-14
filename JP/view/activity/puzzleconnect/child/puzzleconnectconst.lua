@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PuzzleConnectConst")
+local var_0_0 = class("PuzzleConnectConst")
 
 var_0_0.item_bound = {
 	138,

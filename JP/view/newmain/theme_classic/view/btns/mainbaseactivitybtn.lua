@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainBaseActivityBtn")
+local var_0_0 = class("MainBaseActivityBtn")
 
 var_0_0.UPDATED_TIP = "MainBaseActivityBtn::UPDATED_TIP"
 

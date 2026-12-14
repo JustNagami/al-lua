@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	GetActivity = function()
 		local var_1_0 = getProxy(ActivityProxy):getActivityByType(ActivityConst.ACTIVITY_TYPE_PUZZLA)
 

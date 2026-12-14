@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 20403,
 		say = "ビスマルク……あら、オイゲンさんでしたわね。失礼しましたわ"

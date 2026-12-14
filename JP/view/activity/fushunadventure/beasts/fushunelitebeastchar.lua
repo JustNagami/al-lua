@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FushunEliteBeastChar", import(".FushunBeastChar"))
+local var_0_0 = class("FushunEliteBeastChar", import(".FushunBeastChar"))
 
 function var_0_0.Hurt(arg_1_0, arg_1_1)
 	if arg_1_0:IsDeath() or arg_1_0:IsEscape() then

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipBluePrintScene", import("..base.BaseUI"))
+local var_0_0 = class("ShipBluePrintScene", import("..base.BaseUI"))
 local var_0_1 = pg.ship_data_blueprint
 local var_0_2 = pg.ship_data_template
 local var_0_3 = pg.ship_data_breakout

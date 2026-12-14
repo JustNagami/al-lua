@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandRestaurantSettlePage4Event", import(".IslandRestaurantSettlePage"))
+local var_0_0 = class("IslandRestaurantSettlePage4Event", import(".IslandRestaurantSettlePage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandRestaurantSettle4EventUI"

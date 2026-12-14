@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "碧海亲和V",
 	time = 0,

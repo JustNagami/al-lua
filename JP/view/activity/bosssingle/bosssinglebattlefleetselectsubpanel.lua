@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossSingleBattleFleetSelectSubPanel", import("view.base.BaseSubPanel"))
+local var_0_0 = class("BossSingleBattleFleetSelectSubPanel", import("view.base.BaseSubPanel"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "BossSingleFleetSelectView"

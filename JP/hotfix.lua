@@ -1,4 +1,4 @@
-﻿function hotfix(arg_1_0)
+function hotfix(arg_1_0)
 	local var_1_0
 
 	if package.loaded[arg_1_0] then

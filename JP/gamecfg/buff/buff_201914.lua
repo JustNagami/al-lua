@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 1,
 	name = "2026虎UR活动 金鹿号旋涡发射器",
 	init_effect = "",

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReturnerActivity", import(".Activity"))
+local var_0_0 = class("ReturnerActivity", import(".Activity"))
 
 var_0_0.TYPE_INVITER = 1
 var_0_0.TYPE_RETURNER = 2

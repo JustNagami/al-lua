@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dHxHelper")
+local var_0_0 = class("Dorm3dHxHelper")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.loader = arg_1_1

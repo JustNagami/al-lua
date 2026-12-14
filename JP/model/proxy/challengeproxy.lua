@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChallengeProxy", import(".NetProxy"))
+local var_0_0 = class("ChallengeProxy", import(".NetProxy"))
 
 var_0_0.MODE_CASUAL = 0
 var_0_0.MODE_INFINITE = 1

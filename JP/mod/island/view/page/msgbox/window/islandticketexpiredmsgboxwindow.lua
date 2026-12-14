@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTicketExpiredMsgBoxWindow", import(".IslandCommonMsgboxWindow"))
+local var_0_0 = class("IslandTicketExpiredMsgBoxWindow", import(".IslandCommonMsgboxWindow"))
 
 var_0_0.TYPES = {
 	EXPIRED = 1,

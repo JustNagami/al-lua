@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2026伯利欣根活动 神光之网 触发间隔",
 	init_effect = "",

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MakeTeaPtPage", import(".TemplatePage.SkinTemplatePage"))
+local var_0_0 = class("MakeTeaPtPage", import(".TemplatePage.SkinTemplatePage"))
 local var_0_1 = 5
 local var_0_2 = {
 	"caizhai",

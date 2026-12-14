@@ -1,4 +1,4 @@
-﻿local var_0_0 = Mathf.Clamp
+local var_0_0 = Mathf.Clamp
 local var_0_1 = Mathf.Sqrt
 local var_0_2 = Mathf.Min
 local var_0_3 = Mathf.Max

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSMapOut", import("...BaseEntity"))
+local var_0_0 = class("WSMapOut", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	map = "table",

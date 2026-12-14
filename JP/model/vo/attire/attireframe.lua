@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AttireFrame", import("..BaseVO"))
+local var_0_0 = class("AttireFrame", import("..BaseVO"))
 
 var_0_0.STATE_LOCK = 1
 var_0_0.STATE_UNLOCKABLE = 2

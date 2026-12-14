@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BeachGuardAsset")
+local var_0_0 = class("BeachGuardAsset")
 
 var_0_0.ignore_damage = false
 var_0_0.ignore_enemy_skill = false

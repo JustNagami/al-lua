@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2025白凤UR活动 天原加护-三色蝴蝶 金色",
 	cd = 0,

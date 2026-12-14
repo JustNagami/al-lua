@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TrophyView")
+local var_0_0 = class("TrophyView")
 
 var_0_0.GRAY_COLOR = Color(0.764, 0.764, 0.764, 0.784)
 

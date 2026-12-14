@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CollectionMediator", import("..base.ContextMediator"))
+local var_0_0 = class("CollectionMediator", import("..base.ContextMediator"))
 
 var_0_0.EVENT_OBTAIN_SKIP = "CollectionMediator:EVENT_OBTAIN_SKIP"
 

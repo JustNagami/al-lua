@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldMediaCollectionRecordGroupLayer", import(".WorldMediaCollectionTemplateLayer"))
+local var_0_0 = class("WorldMediaCollectionRecordGroupLayer", import(".WorldMediaCollectionTemplateLayer"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "WorldMediaCollectionRecordGroupUI"

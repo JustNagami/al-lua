@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = "ISLAND1001000",
 	mode = 2,
 	fadeOut = 1.5,

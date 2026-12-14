@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ArchivesWorldBossHelpPage", import(".WorldBossHelpPage"))
+local var_0_0 = class("ArchivesWorldBossHelpPage", import(".WorldBossHelpPage"))
 
 function var_0_0.OnLoaded(arg_1_0)
 	var_0_0.super.OnLoaded(arg_1_0)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RyzaMiniGameView", import("view.miniGame.BaseMiniGameView"))
+local var_0_0 = class("RyzaMiniGameView", import("view.miniGame.BaseMiniGameView"))
 
 var_0_0.EVENT_CREATE = "RyzaMiniGameView.EVENT_CREATE"
 var_0_0.EVENT_DESTROY = "RyzaMiniGameView.EVENT_DESTROY"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossRushTotalRewardPanelMediator", import("view.activity.worldboss.ActivityBossTotalRewardPanelMediator"))
+local var_0_0 = class("BossRushTotalRewardPanelMediator", import("view.activity.worldboss.ActivityBossTotalRewardPanelMediator"))
 
 var_0_0.ON_WILL_EXIT = "BossRushTotalRewardPanelMediator:ON_WILL_EXIT"
 var_0_0.GET_NEW_SHIP = "BossRushTotalRewardPanelMediator:GET_NEW_SHIP"

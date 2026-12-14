@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Equipment", import(".BaseVO"))
+local var_0_0 = class("Equipment", import(".BaseVO"))
 
 var_0_0.EQUIPMENT_STATE_LOCK = 1
 var_0_0.EQUIPMENT_STATE_EMPTY = 0

@@ -1,4 +1,4 @@
-﻿local var_0_0 = require("socket")
+local var_0_0 = require("socket")
 
 var_0_0.headers = {}
 

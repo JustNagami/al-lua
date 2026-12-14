@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTaskPage")
+local var_0_0 = class("IslandTaskPage")
 local var_0_1 = {
 	5,
 	6,

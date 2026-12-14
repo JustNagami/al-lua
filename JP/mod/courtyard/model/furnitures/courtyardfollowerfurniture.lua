@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardFollowerFurniture", import(".CourtYardFurniture"))
+local var_0_0 = class("CourtYardFollowerFurniture", import(".CourtYardFurniture"))
 
 function var_0_0.InitSlots(arg_1_0)
 	arg_1_0.ratios = {}

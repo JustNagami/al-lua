@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewPlayerScene", import("..base.BaseUI"))
+local var_0_0 = class("NewPlayerScene", import("..base.BaseUI"))
 local var_0_1 = 0.5
 local var_0_2 = -300
 local var_0_3 = Vector3(-380, 265, 0)

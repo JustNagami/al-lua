@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CoreAwardTemplatePage", import("view.activity.CorePage.CoreActivityPage"))
+local var_0_0 = class("CoreAwardTemplatePage", import("view.activity.CorePage.CoreActivityPage"))
 
 var_0_0.DropType2Name = {
 	[DROP_TYPE_EQUIP] = "equip",

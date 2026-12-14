@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackYardRequestShipExpCommand", pm.SimpleCommand)
+local var_0_0 = class("BackYardRequestShipExpCommand", pm.SimpleCommand)
 
 var_0_0.isTipSettle = true
 

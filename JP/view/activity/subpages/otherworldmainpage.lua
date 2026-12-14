@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("OtherWorldMainPage", import(".TemplatePage.PreviewTemplatePage"))
+local var_0_0 = class("OtherWorldMainPage", import(".TemplatePage.PreviewTemplatePage"))
 local var_0_1 = 0.45
 local var_0_2 = 0.2
 local var_0_3 = 1.2

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.CameraRTMgr = singletonClass("CameraRTMgr")
 
 local var_0_0 = pg.CameraRTMgr

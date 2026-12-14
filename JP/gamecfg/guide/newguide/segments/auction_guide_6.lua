@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = "AUCTION_GUIDE_6",
 	events = {
 		{

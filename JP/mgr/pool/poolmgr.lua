@@ -1,4 +1,4 @@
-﻿local var_0_0 = singletonClass("PoolMgr")
+local var_0_0 = singletonClass("PoolMgr")
 
 pg = pg or {}
 pg.PoolMgr = var_0_0

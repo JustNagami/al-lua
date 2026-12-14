@@ -1,4 +1,4 @@
-﻿local var_0_0 = setmetatable({}, {
+local var_0_0 = setmetatable({}, {
 	__index = function(arg_1_0, arg_1_1)
 		assert(pg.activity_const[arg_1_1], "activity_const without key:" .. arg_1_1)
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ObjectBush", import("view.miniGame.gameView.RyzaMiniGame.object.TargetObject"))
+local var_0_0 = class("ObjectBush", import("view.miniGame.gameView.RyzaMiniGame.object.TargetObject"))
 
 function var_0_0.GetBaseOrder(arg_1_0)
 	return 3

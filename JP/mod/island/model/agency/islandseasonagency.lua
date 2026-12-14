@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSeasonAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandSeasonAgency", import(".IslandBaseAgency"))
 
 var_0_0.ADD_PT = "IslandSeasonAgency.ADD_PT"
 var_0_0.TW_SEASON_START = 4

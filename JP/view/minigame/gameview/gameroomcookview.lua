@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GameRoomCookView", import("..BaseMiniGameView"))
+local var_0_0 = class("GameRoomCookView", import("..BaseMiniGameView"))
 local var_0_1 = "bar-soft"
 local var_0_2 = "event:/ui/ddldaoshu2"
 local var_0_3 = "event:/ui/break_out_full"

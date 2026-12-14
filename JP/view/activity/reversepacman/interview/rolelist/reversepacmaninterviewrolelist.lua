@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReversePacmanInterviewList", import("view.base.BasePanel"))
+local var_0_0 = class("ReversePacmanInterviewList", import("view.base.BasePanel"))
 
 var_0_0.ON_CLICK_TOGGLE = "ReversePacmanInterviewList::ON_CLICK_TOGGLE"
 

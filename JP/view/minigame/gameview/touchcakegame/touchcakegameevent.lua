@@ -1,4 +1,4 @@
-﻿this = class("TouchCakeGameEvent")
+this = class("TouchCakeGameEvent")
 this.LEVEL_GAME = "leavel game"
 this.PAUSE_GAME = "pause game "
 this.OPEN_PAUSE_UI = "open pause ui"

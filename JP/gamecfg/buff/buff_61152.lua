@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "员工通行卡-标枪增伤",
 	time = 60,

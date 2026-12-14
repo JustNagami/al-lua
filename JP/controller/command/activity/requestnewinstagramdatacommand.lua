@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RequestNewInstagramDataCommand", pm.SimpleCommand)
+local var_0_0 = class("RequestNewInstagramDataCommand", pm.SimpleCommand)
 local var_0_1 = 10
 
 function var_0_0.execute(arg_1_0, arg_1_1)

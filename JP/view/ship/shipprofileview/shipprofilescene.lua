@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipProfileScene", import("...base.BaseUI"))
+local var_0_0 = class("ShipProfileScene", import("...base.BaseUI"))
 
 var_0_0.SHOW_SKILL_INFO = "event show skill info"
 var_0_0.SHOW_EVALUATION = "event show evalution"

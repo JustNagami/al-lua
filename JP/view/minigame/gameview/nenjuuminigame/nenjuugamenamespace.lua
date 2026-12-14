@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 local var_0_1 = {
 	TargetObject = function()
 		local var_1_0 = class("TargetObject")

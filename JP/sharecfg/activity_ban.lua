@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.activity_ban = rawget(pg, "activity_ban") or setmetatable({
 	__name = "activity_ban"
 }, confNEO)

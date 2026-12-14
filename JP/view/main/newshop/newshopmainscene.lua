@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewShopMainScene", import("...base.BaseUI"))
+local var_0_0 = class("NewShopMainScene", import("...base.BaseUI"))
 
 var_0_0.CLOSE_ALL_LAYER = "NewShopMainScene.CLOSE_ALL_LAYER"
 var_0_0.SHOW_OR_HIDE_UI = "NewShopMainScene.SHOW_OR_HIDE_UI"

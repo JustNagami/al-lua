@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandBaseMapPage", import("...base.IslandBasePage"))
+local var_0_0 = class("IslandBaseMapPage", import("...base.IslandBasePage"))
 
 var_0_0.HIDE_DESC = "IslandBaseMapPage:HIDE_DESC"
 var_0_0.CLOSE = "IslandBaseMapPage:CLOSE"

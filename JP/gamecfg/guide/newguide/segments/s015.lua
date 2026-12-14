@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"<color=#ff7d36>倉庫</color>をタップするわ",
 	"次は<color=#ff7d36>設計図</color>を確認するね",
 	"<color=#ff7d36>製作</color>で装備を製作するわよ！",

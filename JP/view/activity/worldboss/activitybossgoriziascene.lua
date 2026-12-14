@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityBossGoriziaScene", import(".ActivityBossSceneTemplate"))
+local var_0_0 = class("ActivityBossGoriziaScene", import(".ActivityBossSceneTemplate"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "ActivityBossGoriziaUI"

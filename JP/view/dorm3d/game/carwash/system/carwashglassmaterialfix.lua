@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CarWashGlassMaterialFix", import("view.dorm3d.Game.CarWash.CarWashBaseSystem"))
+local var_0_0 = class("CarWashGlassMaterialFix", import("view.dorm3d.Game.CarWash.CarWashBaseSystem"))
 
 var_0_0.MATERIAL_INDEX = 0
 var_0_0.OPAQUE_INDEX = 1

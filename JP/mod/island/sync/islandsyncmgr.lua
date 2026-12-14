@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSyncMgr")
+local var_0_0 = class("IslandSyncMgr")
 
 var_0_0.ISLAND_SYNC_DATA_UPDATE = "IslandSyncMgr.ISLAND_SYNC_DATA_UPDATE"
 

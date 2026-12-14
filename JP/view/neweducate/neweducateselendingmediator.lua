@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateSelEndingMediator", import("view.newEducate.base.NewEducateContextMediator"))
+local var_0_0 = class("NewEducateSelEndingMediator", import("view.newEducate.base.NewEducateContextMediator"))
 
 var_0_0.ON_SELECT_ENDING = "NewEducateSelEndingMediator:ON_SELECT_ENDING"
 

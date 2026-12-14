@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("VoteAwardPtWindow", import("view.activity.Panels.PtAwardWindow"))
+local var_0_0 = class("VoteAwardPtWindow", import("view.activity.Panels.PtAwardWindow"))
 
 var_0_0.TYPE_CURR = 1
 var_0_0.TYPE_ACC = 2

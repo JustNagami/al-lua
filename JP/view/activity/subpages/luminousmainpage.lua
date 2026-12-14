@@ -1,1 +1,1 @@
-﻿return (class("LuminousMainPage", import(".TemplatePage.PreviewTemplatePage")))
+return (class("LuminousMainPage", import(".TemplatePage.PreviewTemplatePage")))

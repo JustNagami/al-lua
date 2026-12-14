@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AsyncExcutionRequestLitePackage", import(".RequestPackage"))
+local var_0_0 = class("AsyncExcutionRequestLitePackage", import(".RequestPackage"))
 
 var_0_0.STATUS = {
 	SUSPEND = 2,

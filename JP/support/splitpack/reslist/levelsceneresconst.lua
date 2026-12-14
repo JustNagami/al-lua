@@ -1,4 +1,4 @@
-﻿ResList = ResList or {}
+ResList = ResList or {}
 ResList.LevelSceneResConst = {}
 
 local var_0_0 = ResList.LevelSceneResConst

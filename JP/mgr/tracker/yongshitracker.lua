@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("YongshiTracker")
+local var_0_0 = class("YongshiTracker")
 
 function var_0_0.Ctor(arg_1_0)
 	arg_1_0.mapping = {}

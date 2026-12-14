@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("JiuJiuExpeditionCollectionMediator", import("...base.ContextMediator"))
+local var_0_0 = class("JiuJiuExpeditionCollectionMediator", import("...base.ContextMediator"))
 
 var_0_0.ON_GET = "JiuJiuExpeditionCollectionMediator:ON_GET"
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EquipmentInfoMediator", import("..base.ContextMediator"))
+local var_0_0 = class("EquipmentInfoMediator", import("..base.ContextMediator"))
 
 var_0_0.TYPE_DEFAULT = 1
 var_0_0.TYPE_SHIP = 2

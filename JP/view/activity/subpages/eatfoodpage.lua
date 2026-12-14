@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EatFoodPage", import("...base.BaseActivityPage"))
+local var_0_0 = class("EatFoodPage", import("...base.BaseActivityPage"))
 local var_0_1 = 35
 local var_0_2 = 31
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RefluxProxy", import(".NetProxy"))
+local var_0_0 = class("RefluxProxy", import(".NetProxy"))
 
 var_0_0.LOCAL_KEY_STOP_REMIND = "RefluxProxy.LOCAL_KEY_STOP_REMIND"
 

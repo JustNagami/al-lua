@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RoomTouchSystem", import("view.dorm3d.Core.BaseSystem"))
+local var_0_0 = class("RoomTouchSystem", import("view.dorm3d.Core.BaseSystem"))
 local var_0_1 = import("view.dorm3d.System.RoomTouch.RoomTouchTriggerRunner")
 
 var_0_0.ENTER_TOUCH_MODE = "RoomTouchSystem.ENTER_TOUCH_MODE"

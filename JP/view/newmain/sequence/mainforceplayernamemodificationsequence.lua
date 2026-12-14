@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainForcePlayerNameModificationSequence")
+local var_0_0 = class("MainForcePlayerNameModificationSequence")
 
 function var_0_0.Execute(arg_1_0, arg_1_1)
 	if getProxy(PlayerProxy):getRawData():WhetherServerModifiesName() then

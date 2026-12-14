@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardFeastStoreyModule", import(".CourtYardStoreyModule"))
+local var_0_0 = class("CourtYardFeastStoreyModule", import(".CourtYardStoreyModule"))
 
 function var_0_0.GetDefaultBgm(arg_1_0)
 	return pg.voice_bgm.FeastScene.default_bgm

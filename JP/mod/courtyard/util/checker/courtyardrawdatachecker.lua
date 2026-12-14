@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardRawDataChecker")
+local var_0_0 = class("CourtYardRawDataChecker")
 
 function var_0_0.Check(arg_1_0, arg_1_1)
 	local var_1_0 = {}

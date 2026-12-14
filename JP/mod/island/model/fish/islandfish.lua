@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandFish", import("model.vo.BaseVO"))
+local var_0_0 = class("IslandFish", import("model.vo.BaseVO"))
 
 var_0_0.CUP_STATE_NONE = 0
 var_0_0.CUP_STATE_MIN = 1

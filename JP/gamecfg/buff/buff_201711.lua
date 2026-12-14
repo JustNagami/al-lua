@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2026莫斯科活动 EX 困难 白棋",
 	init_effect = "",

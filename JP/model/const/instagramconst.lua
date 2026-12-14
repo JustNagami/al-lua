@@ -1,4 +1,4 @@
-﻿return {
+return {
 	INSTAGRAM_CHAT_TYPE = {
 		OFFICIAL_ACCOUNT = 1,
 		CHAT = 2

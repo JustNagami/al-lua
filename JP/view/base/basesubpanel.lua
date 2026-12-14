@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BaseSubPanel", import("view.base.BaseSubView"))
+local var_0_0 = class("BaseSubPanel", import("view.base.BaseSubView"))
 local var_0_1 = import("view.util.FuncBuffer")
 local var_0_2 = import("view.util.AutoLoader")
 

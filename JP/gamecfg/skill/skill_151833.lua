@@ -1,4 +1,4 @@
-﻿return {
+return {
 	painting = 1,
 	name = "",
 	cd = 0,

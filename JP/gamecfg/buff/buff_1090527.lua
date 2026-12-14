@@ -1,4 +1,4 @@
-﻿return {
+return {
 	desc_get = "进水伤害依据雷击属性，持续24秒",
 	name = "进水",
 	init_effect = "",

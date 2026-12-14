@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GameHallContainerUI")
+local var_0_0 = class("GameHallContainerUI")
 local var_0_1 = 4
 local var_0_2 = Vector3(0.7, 0.7, 0.7)
 local var_0_3 = "mingshi"

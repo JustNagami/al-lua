@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SixthAnniversaryIslandFlowerWindowLayer", import("..base.BaseUI"))
+local var_0_0 = class("SixthAnniversaryIslandFlowerWindowLayer", import("..base.BaseUI"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "SixthAnniversaryIslandFlowerWindow"

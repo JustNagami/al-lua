@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandActivityNpcAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandActivityNpcAgency", import(".IslandBaseAgency"))
 
 var_0_0.ACTIVITY_NPC_ADD = "IslandActivityNpcAgency:ACTIVITY_NPC_ADD"
 var_0_0.ACTIVITY_NPC_UPDATE = "IslandActivityNpcAgency:ACTIVITY_NPC_UPDATE"

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201666,
 	name = "2025列克星敦II活动 EX普通 BOSS拟态3",
 	cd = 0,

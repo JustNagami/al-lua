@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandUseTicketCommand", pm.SimpleCommand)
+local var_0_0 = class("IslandUseTicketCommand", pm.SimpleCommand)
 
 var_0_0.TYPES = {
 	MANAGE = 3,

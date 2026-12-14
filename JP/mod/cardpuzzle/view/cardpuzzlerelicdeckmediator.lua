@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CardPuzzleRelicDeckMediator", ContextMediator)
+local var_0_0 = class("CardPuzzleRelicDeckMediator", ContextMediator)
 
 var_0_0.SHOW_GIFT = "SHOW_GIFT"
 var_0_0.CLOSE_LAYER = "CLOSE_LAYER"

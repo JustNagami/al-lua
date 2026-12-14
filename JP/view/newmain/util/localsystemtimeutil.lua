@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LocalSystemTimeUtil", import(".SystemTimeUtil"))
+local var_0_0 = class("LocalSystemTimeUtil", import(".SystemTimeUtil"))
 
 function var_0_0.Flush(arg_1_0)
 	local var_1_0 = os.date("%H:%M:%S")

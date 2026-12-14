@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CollectionShipCard")
+local var_0_0 = class("CollectionShipCard")
 
 var_0_0.TypeCard = 1
 var_0_0.TypeTrans = 2

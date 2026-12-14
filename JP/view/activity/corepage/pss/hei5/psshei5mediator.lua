@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PSSHei5Mediator", import("view.base.ContextMediator"))
+local var_0_0 = class("PSSHei5Mediator", import("view.base.ContextMediator"))
 
 var_0_0.EVENT_GET_AWARD_ALL = "PSSHei5Mediator.EVENT_GET_AWARD_ALL"
 var_0_0.EVENT_OPEN_BIRTHDAY = "PSSHei5Mediator.EVENT_OPEN_BIRTHDAY"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossSinglePreCombatLiteLayer", import(".BossSinglePreCombatLayer"))
+local var_0_0 = class("BossSinglePreCombatLiteLayer", import(".BossSinglePreCombatLayer"))
 local var_0_1 = import("view.ship.FormationUI")
 local var_0_2 = {
 	[99] = true

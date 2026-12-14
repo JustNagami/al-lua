@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FeastTaskCard")
+local var_0_0 = class("FeastTaskCard")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)
 	arg_1_0.binder = arg_1_2

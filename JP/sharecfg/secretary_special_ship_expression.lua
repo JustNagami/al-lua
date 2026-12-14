@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.secretary_special_ship_expression = rawget(pg, "secretary_special_ship_expression") or setmetatable({
 	__name = "secretary_special_ship_expression"
 }, confNEO)

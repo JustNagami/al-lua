@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldBossHPAwardPanel", import("view.base.BaseSubView"))
+local var_0_0 = class("WorldBossHPAwardPanel", import("view.base.BaseSubView"))
 
 function var_0_0.Ctor(arg_1_0, ...)
 	var_0_0.super.Ctor(arg_1_0, ...)

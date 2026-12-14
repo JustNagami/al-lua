@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "小暗弹幕减速",
 	time = 6,

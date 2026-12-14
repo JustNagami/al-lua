@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateMsgBoxLayer", import("..base.EducateBaseUI"))
+local var_0_0 = class("EducateMsgBoxLayer", import("..base.EducateBaseUI"))
 
 var_0_0.TYPE_NORMAL = 1
 var_0_0.TYPE_SINGLE_ITEM = 2

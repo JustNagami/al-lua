@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TwoPointFiveAwardPage", import("view.activity.CorePage.CoreActivityPage"))
+local var_0_0 = class("TwoPointFiveAwardPage", import("view.activity.CorePage.CoreActivityPage"))
 
 var_0_0.roleName1 = "twopointfive_role_name_1"
 var_0_0.roleName2 = "twopointfive_role_name_2"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DOACoreActivityUI", import("view.activity.CorePage.MoscowUR.MoscowURCoreActivityUI"))
+local var_0_0 = class("DOACoreActivityUI", import("view.activity.CorePage.MoscowUR.MoscowURCoreActivityUI"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "DOACoreActivityUI"

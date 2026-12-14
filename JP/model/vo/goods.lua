@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Goods", import(".BaseVO"))
+local var_0_0 = class("Goods", import(".BaseVO"))
 
 var_0_0.TYPE_SHOPSTREET = 1
 var_0_0.TYPE_MILITARY = 2

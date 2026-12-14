@@ -1,4 +1,4 @@
-﻿local var_0_0 = tonumber
+local var_0_0 = tonumber
 local var_0_1 = type
 local var_0_2 = print
 local var_0_3 = error

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateRankMediator", import("view.newEducate.base.NewEducateContextMediator"))
+local var_0_0 = class("NewEducateRankMediator", import("view.newEducate.base.NewEducateContextMediator"))
 
 var_0_0.ON_GET_RANK = "NewEducateRankMediator.ON_GET_RANK"
 

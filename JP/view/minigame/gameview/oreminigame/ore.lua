@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Ore")
+local var_0_0 = class("Ore")
 
 var_0_0.TYPE_SMALL = 1
 var_0_0.TYPE_LA = 2

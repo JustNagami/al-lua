@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.dorm3d_gift = rawget(pg, "dorm3d_gift") or setmetatable({
 	__name = "dorm3d_gift"
 }, confNEO)

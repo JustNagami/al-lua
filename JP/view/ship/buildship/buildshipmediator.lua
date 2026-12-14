@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BuildShipMediator", import("...base.ContextMediator"))
+local var_0_0 = class("BuildShipMediator", import("...base.ContextMediator"))
 
 var_0_0.OPEN_DESTROY = "BuildShipMediator OPEN_CHUANWUSTART"
 var_0_0.OPEN_START_PROJECT = "BuildShipMediator OPEN_START_PROJECT"

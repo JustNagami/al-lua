@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "信标BOSS用 TAG标记LV",
 	init_effect = "",

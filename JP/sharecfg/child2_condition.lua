@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.child2_condition = rawget(pg, "child2_condition") or setmetatable({
 	__name = "child2_condition"
 }, confNEO)

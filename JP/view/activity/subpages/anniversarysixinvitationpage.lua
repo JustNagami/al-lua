@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AnniversarySixInvitationPage", import("...base.BaseActivityPage"))
+local var_0_0 = class("AnniversarySixInvitationPage", import("...base.BaseActivityPage"))
 
 function var_0_0.OnDataSetting(arg_1_0)
 	if arg_1_0.ptData then

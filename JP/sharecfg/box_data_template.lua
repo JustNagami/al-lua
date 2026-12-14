@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.box_data_template = rawget(pg, "box_data_template") or setmetatable({
 	__name = "box_data_template"
 }, confNEO)

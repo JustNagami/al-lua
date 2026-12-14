@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BlackFriday2026Page", import("view.activity.CorePage.PSS.PSSHei5Page"))
+local var_0_0 = class("BlackFriday2026Page", import("view.activity.CorePage.PSS.PSSHei5Page"))
 
 function var_0_0.OnFirstFlush(arg_1_0)
 	var_0_0.super.OnFirstFlush(arg_1_0)

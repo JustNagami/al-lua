@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSeasonRedDotHelper")
+local var_0_0 = class("IslandSeasonRedDotHelper")
 local var_0_1 = "IslandSeasonRedDotHelper.FirstEnter_11111"
 local var_0_2 = "IslandSeasonRedDotHelper.FirstEnterShopPhase_1111111"
 local var_0_3 = "IslandSeasonRedDotHelper.FirstEnterReview_1111111"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewYearHotSpringShopMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("NewYearHotSpringShopMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_ACT_SHOPPING = "NewYearHotSpringShopMediator:ON_ACT_SHOPPING"
 

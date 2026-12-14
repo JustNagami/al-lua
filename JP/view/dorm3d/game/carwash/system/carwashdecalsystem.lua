@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CarWashDecalSystem", import("view.dorm3d.Game.CarWash.CarWashBaseSystem"))
+local var_0_0 = class("CarWashDecalSystem", import("view.dorm3d.Game.CarWash.CarWashBaseSystem"))
 
 var_0_0.GENERATE_DECALS = "CarWashDecalSystem.GENERATE_DECALS"
 var_0_0.GENERATOR_NAME = "[DECALROOT]/[DECAL GENERATOR]"

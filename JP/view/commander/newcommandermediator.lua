@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewCommanderMediator", import("..base.ContextMediator"))
+local var_0_0 = class("NewCommanderMediator", import("..base.ContextMediator"))
 
 var_0_0.ON_LOCK = "NewCommanderMediator:ON_LOCK"
 

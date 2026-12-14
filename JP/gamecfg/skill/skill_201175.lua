@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201175,
 	name = "2024大凤meta 领域触发",
 	cd = 0,

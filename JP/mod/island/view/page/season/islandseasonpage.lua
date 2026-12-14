@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSeasonPage", import("...base.IslandBasePage"))
+local var_0_0 = class("IslandSeasonPage", import("...base.IslandBasePage"))
 
 var_0_0.CLOSE = "IslandSeasonPage:CLOSE"
 var_0_0.UPDATE_REDDOT = "IslandSeasonPage:UPDATE_REDDOT"

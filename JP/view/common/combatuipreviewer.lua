@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CombatUIPreviewer")
+local var_0_0 = class("CombatUIPreviewer")
 local var_0_1 = {
 	LOOP = 3,
 	FILLED = 2,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateContextMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("EducateContextMediator", import("view.base.ContextMediator"))
 
 function var_0_0.onRegister(arg_1_0)
 	var_0_0.super.onRegister(arg_1_0)

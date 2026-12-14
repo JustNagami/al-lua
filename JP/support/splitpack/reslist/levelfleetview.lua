@@ -1,4 +1,4 @@
-﻿ResList = ResList or {}
+ResList = ResList or {}
 ResList.LevelFleetView = {}
 
 local var_0_0 = ResList.LevelFleetView

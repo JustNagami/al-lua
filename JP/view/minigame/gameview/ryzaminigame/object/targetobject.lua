@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TargetObject", import("view.miniGame.gameView.RyzaMiniGame.Reactor"))
+local var_0_0 = class("TargetObject", import("view.miniGame.gameView.RyzaMiniGame.Reactor"))
 
 function var_0_0.CellPassability(arg_1_0)
 	return false

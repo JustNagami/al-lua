@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SettingsDownloadableBtn")
+local var_0_0 = class("SettingsDownloadableBtn")
 
 function var_0_0.InitTpl(arg_1_0, arg_1_1)
 	local var_1_0 = arg_1_1.tpl

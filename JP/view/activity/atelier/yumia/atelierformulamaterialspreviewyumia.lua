@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AtelierFormulaMaterialsYumiaPreview", import("view.activity.Atelier.base.AtelierFormulaMaterialsPreview"))
+local var_0_0 = class("AtelierFormulaMaterialsYumiaPreview", import("view.activity.Atelier.base.AtelierFormulaMaterialsPreview"))
 
 function var_0_0.InitCustom(arg_1_0)
 	setText(arg_1_0._tf:Find("Frame/closeText"), i18n("yumia_atelier_tip13"))

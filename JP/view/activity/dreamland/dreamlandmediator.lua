@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DreamlandMediator", import("view.activity.BackHills.AnniversaryIsland2023.AnniversaryIslandHotSpringMediator"))
+local var_0_0 = class("DreamlandMediator", import("view.activity.BackHills.AnniversaryIsland2023.AnniversaryIslandHotSpringMediator"))
 
 var_0_0.GET_MAP_AWARD = "DreamlandMediator:GET_MAP_AWARD"
 var_0_0.GET_EXPLORE_AWARD = "DreamlandMediator:GET_EXPLORE_AWARD"

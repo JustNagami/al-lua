@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.challenge_rate_template = rawget(pg, "challenge_rate_template") or setmetatable({
 	__name = "challenge_rate_template"
 }, confNEO)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackYardLargeSpriteLoader")
+local var_0_0 = class("BackYardLargeSpriteLoader")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.cnt = arg_1_1 or 6

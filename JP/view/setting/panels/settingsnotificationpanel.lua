@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SettingsNotificationPanel", import(".SettingsBasePanel"))
+local var_0_0 = class("SettingsNotificationPanel", import(".SettingsBasePanel"))
 
 var_0_0.UPDATE_ALARM_PANEL = "SettingsNotificationPanel.UPDATE_ALARM_PANEL"
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SkinGuide5Page", import("...base.BaseActivityPage"))
+local var_0_0 = class("SkinGuide5Page", import("...base.BaseActivityPage"))
 local var_0_1 = {
 	"guandao",
 	"lafei2",

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSyncDataMonitor", import(".IslandBaseMonitor"))
+local var_0_0 = class("IslandSyncDataMonitor", import(".IslandBaseMonitor"))
 
 function var_0_0.register(arg_1_0)
 	arg_1_0:on(21212, function(arg_2_0)

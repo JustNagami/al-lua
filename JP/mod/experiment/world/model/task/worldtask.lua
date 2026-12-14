@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldTask")
+local var_0_0 = class("WorldTask")
 
 var_0_0.STATE_INACTIVE = 0
 var_0_0.STATE_ONGOING = 1

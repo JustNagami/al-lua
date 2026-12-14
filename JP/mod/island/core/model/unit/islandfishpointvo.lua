@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandFishPointVO", import(".IslandUnitVO"))
+local var_0_0 = class("IslandFishPointVO", import(".IslandUnitVO"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)
 	local var_1_0 = pg.island_world_objects[arg_1_2]

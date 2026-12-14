@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossSingleBattleFleetSelectViewComponent")
+local var_0_0 = class("BossSingleBattleFleetSelectViewComponent")
 
 var_0_0.FUNC_NAME_GET_FLEET_EDIT_PANEL = "GetFleetEditPanel"
 var_0_0.FUNC_NAME_DESTROY_FLEET_EDIT_PANEL = "DestroyFleetEditPanel"

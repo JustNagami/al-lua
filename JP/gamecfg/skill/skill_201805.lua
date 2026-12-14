@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201805,
 	name = "2026尼尔联动 A2近身斩击大招",
 	cd = 0,

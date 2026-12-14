@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WinConditionDisplayPanel", BaseSubView)
+local var_0_0 = class("WinConditionDisplayPanel", BaseSubView)
 
 function var_0_0.getUIName(arg_1_0)
 	return "WinConditionDisplayPanel"

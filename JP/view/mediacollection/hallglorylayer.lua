@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("HallGloryLayer", import(".WorldMediaCollectionSubLayer"))
+local var_0_0 = class("HallGloryLayer", import(".WorldMediaCollectionSubLayer"))
 
 var_0_0.type = 4
 

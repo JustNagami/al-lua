@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateScheduleScene", import(".base.EducateBaseUI"))
+local var_0_0 = class("EducateScheduleScene", import(".base.EducateBaseUI"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "EducateScheduleUI"

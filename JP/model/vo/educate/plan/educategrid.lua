@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateGrid")
+local var_0_0 = class("EducateGrid")
 
 var_0_0.TYPE_LOCK = -1
 var_0_0.TYPE_EMPTY = 0

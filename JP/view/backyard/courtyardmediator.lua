@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardMediator", import("..base.ContextMediator"))
+local var_0_0 = class("CourtYardMediator", import("..base.ContextMediator"))
 
 var_0_0.SET_UP = "CourtYardMediator:SET_UP"
 var_0_0.RENAME = "CourtYardMediator:RENAME"

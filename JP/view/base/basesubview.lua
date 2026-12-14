@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BaseSubView", import("view.base.BaseEventLogic"))
+local var_0_0 = class("BaseSubView", import("view.base.BaseEventLogic"))
 
 var_0_0.STATES = {
 	DESTROY = 5,

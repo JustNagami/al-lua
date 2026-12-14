@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateCollectEntranceMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("NewEducateCollectEntranceMediator", import("view.base.ContextMediator"))
 
 var_0_0.GO_SUBLAYER = "NewEducateCollectEntranceMediator.GO_SUBLAYER"
 

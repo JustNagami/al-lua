@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateChar", import("model.vo.BaseVO"))
+local var_0_0 = class("NewEducateChar", import("model.vo.BaseVO"))
 
 var_0_0.RES_TYPE = {
 	REFRESH_SHOP = 5,

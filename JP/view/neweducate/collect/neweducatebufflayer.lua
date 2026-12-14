@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateBuffLayer", import("view.base.BaseUI"))
+local var_0_0 = class("NewEducateBuffLayer", import("view.base.BaseUI"))
 local var_0_1 = {
 	[NewEducateBuff.TYPE.TAROT] = i18n("child2_collect_tarot_progress"),
 	[NewEducateBuff.TYPE.ENTRY] = i18n("child2_collect_entry_progress"),

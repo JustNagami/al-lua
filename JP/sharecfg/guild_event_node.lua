@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.guild_event_node = rawget(pg, "guild_event_node") or setmetatable({
 	__name = "guild_event_node"
 }, confNEO)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MallMapMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("MallMapMediator", import("view.base.ContextMediator"))
 
 var_0_0.CHANGE_SCENE = "MallMapMediator.CHANGE_SCENE"
 var_0_0.GO_SCENE = "MallMapMediator.GO_SCENE"

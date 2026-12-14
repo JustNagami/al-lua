@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.guardian_template = rawget(pg, "guardian_template") or setmetatable({
 	__name = "guardian_template"
 }, confNEO)

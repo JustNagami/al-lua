@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.EasyRedDotMgr = singletonClass("EasyRedDotMgr")
 
 local var_0_0 = pg.EasyRedDotMgr

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("JavelinComicSkinPage", import(".TemplatePage.SkinTemplatePage"))
+local var_0_0 = class("JavelinComicSkinPage", import(".TemplatePage.SkinTemplatePage"))
 
 var_0_0.FADE_OUT_TIME = 1
 

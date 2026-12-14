@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommanderCatDockPage", import("view.base.BaseSubView"))
+local var_0_0 = class("CommanderCatDockPage", import("view.base.BaseSubView"))
 
 var_0_0.ON_SORT = "CommanderCatDockPage:ON_SORT"
 

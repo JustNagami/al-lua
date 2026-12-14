@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "取消敌人移动范围限制",
 	init_effect = "",

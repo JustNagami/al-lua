@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShadowCityMedalDetailPanel", import("view.mediaCollection.album.MedalDetailPanel"))
+local var_0_0 = class("ShadowCityMedalDetailPanel", import("view.mediaCollection.album.MedalDetailPanel"))
 
 function var_0_0.InitUI(arg_1_0)
 	var_0_0.super.InitUI(arg_1_0)

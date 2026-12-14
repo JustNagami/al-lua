@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayerVitaeEducateAddCard", import(".PlayerVitaeEducateBaseCard"))
+local var_0_0 = class("PlayerVitaeEducateAddCard", import(".PlayerVitaeEducateBaseCard"))
 
 function var_0_0.Flush(arg_1_0)
 	onButton(arg_1_0, arg_1_0._tf, function()

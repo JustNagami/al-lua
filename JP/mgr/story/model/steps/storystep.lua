@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("StoryStep")
+local var_0_0 = class("StoryStep")
 
 var_0_0.OPTION_ANIM_ONLY_BTN = 1
 var_0_0.OPTION_ANIM_ONLY_ICON = 2

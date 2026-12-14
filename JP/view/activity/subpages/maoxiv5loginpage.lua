@@ -1,1 +1,1 @@
-﻿return (class("MaoxiV5LoginPage", import(".TemplatePage.LightLoginTemplatePage")))
+return (class("MaoxiV5LoginPage", import(".TemplatePage.LightLoginTemplatePage")))

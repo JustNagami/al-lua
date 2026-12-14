@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSetNamePage", import(".IslandEditNamePage"))
+local var_0_0 = class("IslandSetNamePage", import(".IslandEditNamePage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandNewNameUI"

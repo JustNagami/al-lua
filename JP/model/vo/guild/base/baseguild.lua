@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BaseGuild", import("...BaseVO"))
+local var_0_0 = class("BaseGuild", import("...BaseVO"))
 
 function var_0_0.GetTechnologys(arg_1_0)
 	assert(false)

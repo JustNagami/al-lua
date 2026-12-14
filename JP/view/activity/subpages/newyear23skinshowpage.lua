@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewYear23SkinShowPage", import("...base.BaseActivityPage"))
+local var_0_0 = class("NewYear23SkinShowPage", import("...base.BaseActivityPage"))
 
 function var_0_0.OnLoaded(arg_1_0)
 	return

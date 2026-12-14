@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("StrategyPanel", import("..base.BasePanel"))
+local var_0_0 = class("StrategyPanel", import("..base.BasePanel"))
 
 function var_0_0.init(arg_1_0)
 	var_0_0.super.init(arg_1_0)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dRoomTemplateScene", import("view.dorm3d.Core.Dorm3dBaseScene"))
+local var_0_0 = class("Dorm3dRoomTemplateScene", import("view.dorm3d.Core.Dorm3dBaseScene"))
 
 var_0_0.CAMERA = {
 	GIFT = 8,

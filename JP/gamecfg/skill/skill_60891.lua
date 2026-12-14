@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "神药球-普通",
 	name = "",
 	cd = 0,

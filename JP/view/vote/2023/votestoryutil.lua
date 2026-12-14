@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("VoteStoryUtil")
+local var_0_0 = class("VoteStoryUtil")
 
 var_0_0.ENTER_SCENE = 1
 var_0_0.ENTER_MAIN_STAGE = 2

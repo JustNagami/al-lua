@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateStateBase")
+local var_0_0 = class("NewEducateStateBase")
 
 function var_0_0.Ctor(arg_1_0)
 	return

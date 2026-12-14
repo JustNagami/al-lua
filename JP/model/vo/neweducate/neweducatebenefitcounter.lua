@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateBenefitCounter")
+local var_0_0 = class("NewEducateBenefitCounter")
 
 var_0_0.TYPE = {
 	GAIN = 1,

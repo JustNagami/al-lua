@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RyzaMGPage", import("view.activity.CorePage.CoreActivityPage"))
+local var_0_0 = class("RyzaMGPage", import("view.activity.CorePage.CoreActivityPage"))
 local var_0_1 = 43
 local var_0_2 = "temp"
 

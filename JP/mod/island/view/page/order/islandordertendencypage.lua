@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandOrderTendencyPage", import("Mod.Island.View.page.msgbox.window.IslandCommonMsgboxWindow"))
+local var_0_0 = class("IslandOrderTendencyPage", import("Mod.Island.View.page.msgbox.window.IslandCommonMsgboxWindow"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandOrderTendencyUI"

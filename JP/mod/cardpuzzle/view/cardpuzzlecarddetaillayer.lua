@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CardPuzzleCardDetailLayer", BaseUI)
+local var_0_0 = class("CardPuzzleCardDetailLayer", BaseUI)
 
 function var_0_0.getUIName(arg_1_0)
 	return "CardTowerCardDetailUI"

@@ -1,4 +1,4 @@
-﻿AlgorithmHelper = {}
+AlgorithmHelper = {}
 
 local var_0_0 = AlgorithmHelper
 local var_0_1 = 1e+18

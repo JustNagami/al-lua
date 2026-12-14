@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandConst")
+local var_0_0 = class("IslandConst")
 local var_0_1 = require("Framework.toLua.UnityEngine.Vector3")
 
 var_0_0.TAG_PLAYER = "Player"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MiniGameOPCommand", pm.SimpleCommand)
+local var_0_0 = class("MiniGameOPCommand", pm.SimpleCommand)
 
 var_0_0.CMD_COMPLETE = 1
 var_0_0.CMD_ULTIMATE = 2

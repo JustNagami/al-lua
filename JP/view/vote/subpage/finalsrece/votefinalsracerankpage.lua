@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("VoteFinalsRaceRankPage", import("..GroupRace.VoteGroupRaceRankPage"))
+local var_0_0 = class("VoteFinalsRaceRankPage", import("..GroupRace.VoteGroupRaceRankPage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "FinalsRaceRank"

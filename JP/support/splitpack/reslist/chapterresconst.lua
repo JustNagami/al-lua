@@ -1,4 +1,4 @@
-﻿ResList = ResList or {}
+ResList = ResList or {}
 ResList.ChapterResConst = {}
 
 local var_0_0 = ResList.ChapterResConst

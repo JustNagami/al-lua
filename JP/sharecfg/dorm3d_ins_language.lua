@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.dorm3d_ins_language = rawget(pg, "dorm3d_ins_language") or setmetatable({
 	__name = "dorm3d_ins_language"
 }, confNEO)

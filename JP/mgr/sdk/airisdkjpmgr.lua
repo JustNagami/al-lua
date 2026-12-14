@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 local var_0_1 = AiriJPSdkMgr.inst
 local var_0_2 = AiriJPSdkMgr.AiriSDKInst
 local var_0_3 = AiriJPSdkMgr.AiriSdkDataInst

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipStatus")
+local var_0_0 = class("ShipStatus")
 
 var_0_0.flagList = {
 	"inChapter",

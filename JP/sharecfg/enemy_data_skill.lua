@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.enemy_data_skill = rawget(pg, "enemy_data_skill") or setmetatable({
 	__name = "enemy_data_skill"
 }, confNEO)

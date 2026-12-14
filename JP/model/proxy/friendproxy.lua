@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FriendProxy", import(".NetProxy"))
+local var_0_0 = class("FriendProxy", import(".NetProxy"))
 
 var_0_0.FRIEND_ADDED = "FriendProxy friend added"
 var_0_0.FRIEND_REMOVED = "FriendProxy friend removed"

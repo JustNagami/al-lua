@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BattleGateDuel")
+local var_0_0 = class("BattleGateDuel")
 
 ys.Battle.BattleGateDuel = var_0_0
 var_0_0.__name = "BattleGateDuel"

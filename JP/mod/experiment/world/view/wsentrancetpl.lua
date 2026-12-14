@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSEntranceTpl", import("...BaseEntity"))
+local var_0_0 = class("WSEntranceTpl", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	markSigns = "table",

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2024鲁梅活动 EX 希佩尔支援",
 	cd = 0,

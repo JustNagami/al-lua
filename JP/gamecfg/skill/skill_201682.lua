@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201682,
 	name = "2025列克星敦II活动 剧情战6 我方回血",
 	cd = 0,

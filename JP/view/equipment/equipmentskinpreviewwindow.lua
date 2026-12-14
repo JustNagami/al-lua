@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EquipmentSkinPreviewWindow", import("view.ship.ShipPreviewLayer"))
+local var_0_0 = class("EquipmentSkinPreviewWindow", import("view.ship.ShipPreviewLayer"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "EquipSkinPreviewUI"

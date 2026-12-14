@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSystemDelegationUnit", import(".IslandNpcUnit"))
+local var_0_0 = class("IslandSystemDelegationUnit", import(".IslandNpcUnit"))
 
 function var_0_0.OnLaterAttach(arg_1_0, arg_1_1)
 	arg_1_0.agent = GetOrAddComponent(arg_1_1, typeof(UnityEngine.AI.NavMeshAgent))

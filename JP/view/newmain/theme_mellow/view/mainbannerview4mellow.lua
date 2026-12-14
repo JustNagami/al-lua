@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainBannerView4Mellow", import("...theme_classic.view.MainBannerView"))
+local var_0_0 = class("MainBannerView4Mellow", import("...theme_classic.view.MainBannerView"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)
 	var_0_0.super.Ctor(arg_1_0, arg_1_1, arg_1_2)

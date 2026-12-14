@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("HurricaneTreasureGiftPage", import("view.activity.CorePage.CoreActivityPage"))
+local var_0_0 = class("HurricaneTreasureGiftPage", import("view.activity.CorePage.CoreActivityPage"))
 
 function var_0_0.getResource(arg_1_0, arg_1_1)
 	local var_1_0 = {

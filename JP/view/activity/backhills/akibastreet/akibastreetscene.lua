@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AkibaStreetScene", import("..TemplateMV.BackHillTemplate"))
+local var_0_0 = class("AkibaStreetScene", import("..TemplateMV.BackHillTemplate"))
 
 var_0_0.UIName = "AkibaStreetUI"
 var_0_0.edge2area = {

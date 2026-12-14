@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AtelierCompositeConfirmYumiaView", import("view.activity.Atelier.base.AtelierCompositeConfirmView"))
+local var_0_0 = class("AtelierCompositeConfirmYumiaView", import("view.activity.Atelier.base.AtelierCompositeConfirmView"))
 
 function var_0_0.InitCustom(arg_1_0)
 	setText(arg_1_0._tf:Find("Window/titleBg/Name"), i18n("yumia_atelier_tip14"))

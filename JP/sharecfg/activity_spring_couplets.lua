@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.activity_spring_couplets = rawget(pg, "activity_spring_couplets") or setmetatable({
 	__name = "activity_spring_couplets"
 }, confNEO)

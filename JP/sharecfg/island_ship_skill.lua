@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.island_ship_skill = {
 	[100101] = {
 		upgrade_unlock = 5,

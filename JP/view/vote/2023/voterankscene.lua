@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("VoteRankScene", import("..VoteScene"))
+local var_0_0 = class("VoteRankScene", import("..VoteScene"))
 
 function var_0_0.init(arg_1_0)
 	var_0_0.super.init(arg_1_0)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardBaseSubPage")
+local var_0_0 = class("CourtYardBaseSubPage")
 
 var_0_0.STATES = {
 	DESTROY = 5,

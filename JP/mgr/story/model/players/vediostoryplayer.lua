@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("VedioStoryPlayer", import(".StoryPlayer"))
+local var_0_0 = class("VedioStoryPlayer", import(".StoryPlayer"))
 
 function var_0_0.OnReset(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	arg_1_3()

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SecretsAbyssCoreActivityReUI", import("view.activity.CorePage.SecretsAbyss.SecretsAbyssCoreActivityUI"))
+local var_0_0 = class("SecretsAbyssCoreActivityReUI", import("view.activity.CorePage.SecretsAbyss.SecretsAbyssCoreActivityUI"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "SecretsAbyssCoreActivityReUI"

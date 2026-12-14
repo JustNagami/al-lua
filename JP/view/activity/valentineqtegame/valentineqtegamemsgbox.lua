@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ValentineQteGameMsgBox")
+local var_0_0 = class("ValentineQteGameMsgBox")
 
 var_0_0.EXIT_TXT = 1
 var_0_0.PAUSE_TXT = 2

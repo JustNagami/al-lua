@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RefluxShopView", import("..base.BaseSubView"))
+local var_0_0 = class("RefluxShopView", import("..base.BaseSubView"))
 
 var_0_0.GiftPackType = {
 	Gold = 3,

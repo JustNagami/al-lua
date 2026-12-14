@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandProductTimeHelper")
+local var_0_0 = class("IslandProductTimeHelper")
 
 function var_0_0.GetSpeedAddtionTypeByPlaceId(arg_1_0)
 	return switch(arg_1_0, {

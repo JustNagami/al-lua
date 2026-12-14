@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 10,
 	name = "2026尼尔联动 A2近身斩击",
 	init_effect = "",

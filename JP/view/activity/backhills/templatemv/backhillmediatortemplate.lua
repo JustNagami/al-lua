@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackHillMediatorTemplate", import("view.base.ContextMediator"))
+local var_0_0 = class("BackHillMediatorTemplate", import("view.base.ContextMediator"))
 
 var_0_0.MINI_GAME_OPERATOR = "MINI_GAME_OPERATOR"
 var_0_0.GO_SCENE = "GO_SCENE"

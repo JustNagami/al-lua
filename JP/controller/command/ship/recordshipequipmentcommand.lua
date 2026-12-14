@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RecordShipEquipmentCommand", pm.SimpleCommand)
+local var_0_0 = class("RecordShipEquipmentCommand", pm.SimpleCommand)
 local var_0_1 = {
 	"#CFCFCF",
 	"#9FECFF",

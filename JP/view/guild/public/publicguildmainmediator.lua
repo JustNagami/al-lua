@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PublicGuildMainMediator", import("...base.ContextMediator"))
+local var_0_0 = class("PublicGuildMainMediator", import("...base.ContextMediator"))
 
 var_0_0.ON_COMMIT = "PublicGuildMainMediator:ON_COMMIT"
 var_0_0.UPGRADE_TECH = "PublicGuildMainMediator:UPGRADE_TECH"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WeaponPreviewer")
+local var_0_0 = class("WeaponPreviewer")
 local var_0_1 = Vector3(0, 1, 40)
 local var_0_2 = Vector3(40, 1, 40)
 local var_0_3 = Vector3(30, 0, 0)

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.crossroad_ship = rawget(pg, "crossroad_ship") or setmetatable({
 	__name = "crossroad_ship"
 }, confNEO)

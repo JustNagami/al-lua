@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandNpcUnit", import(".IslandNavigableUnit"))
+local var_0_0 = class("IslandNpcUnit", import(".IslandNavigableUnit"))
 local var_0_1 = {
 	JumpHandle = 1,
 	LoadToolHandle = 2

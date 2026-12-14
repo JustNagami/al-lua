@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldFleetSelectMediator", import("..base.ContextMediator"))
+local var_0_0 = class("WorldFleetSelectMediator", import("..base.ContextMediator"))
 
 var_0_0.OnSelectShip = "WorldFleetSelectMediator.OnSelectShip"
 var_0_0.OnGO = "WorldFleetSelectMediator.OnGO"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateHelper")
+local var_0_0 = class("NewEducateHelper")
 
 function var_0_0.Config2Drop(arg_1_0)
 	return {

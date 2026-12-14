@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CatteryDescPage", import("...base.BaseSubView"))
+local var_0_0 = class("CatteryDescPage", import("...base.BaseSubView"))
 
 var_0_0.CHANGE_STYLE = "CatteryDescPage:CHANGE_STYLE"
 var_0_0.CHANGE_COMMANDER = "CatteryDescPage:CHANGE_COMMANDER"

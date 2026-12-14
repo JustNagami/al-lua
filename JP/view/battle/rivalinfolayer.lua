@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RivalInfoLayer", import("..base.BaseUI"))
+local var_0_0 = class("RivalInfoLayer", import("..base.BaseUI"))
 
 var_0_0.TYPE_DISPLAY = 1
 var_0_0.TYPE_BATTLE = 2

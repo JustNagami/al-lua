@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackYardThemeMsgBoxForAllPage", import(".BackYardThemeMsgBoxPage"))
+local var_0_0 = class("BackYardThemeMsgBoxForAllPage", import(".BackYardThemeMsgBoxPage"))
 
 function var_0_0.SetUp(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	var_0_0.super.SetUp(arg_1_0, arg_1_1, arg_1_2, arg_1_3)

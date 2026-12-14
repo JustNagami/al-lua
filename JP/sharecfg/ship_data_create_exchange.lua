@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.ship_data_create_exchange = rawget(pg, "ship_data_create_exchange") or setmetatable({
 	__name = "ship_data_create_exchange"
 }, confNEO)

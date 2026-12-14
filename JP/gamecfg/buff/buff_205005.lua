@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "通用 章节判断标记",
 	time = 0,

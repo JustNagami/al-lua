@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TianYuTianYuanCoreActivityReUI", import("view.activity.CorePage.TianYuTianYuan.TianYuTianYuanCoreActivityUI"))
+local var_0_0 = class("TianYuTianYuanCoreActivityReUI", import("view.activity.CorePage.TianYuTianYuan.TianYuTianYuanCoreActivityUI"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "TianYuTianYuanCoreActivityReUI"

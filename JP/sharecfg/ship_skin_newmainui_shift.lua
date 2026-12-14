@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.ship_skin_newmainui_shift = rawget(pg, "ship_skin_newmainui_shift") or setmetatable({
 	__name = "ship_skin_newmainui_shift"
 }, confNEO)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WinterFestival2025CruiseChargePage", import("...PSS.Hei5.PSSCruiseChargePage"))
+local var_0_0 = class("WinterFestival2025CruiseChargePage", import("...PSS.Hei5.PSSCruiseChargePage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "WinterFestival2025CruiseChargePage"

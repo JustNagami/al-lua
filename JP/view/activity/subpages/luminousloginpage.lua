@@ -1,1 +1,1 @@
-﻿return (class("LuminousLoginPage", import(".TemplatePage.LightLoginTemplatePage")))
+return (class("LuminousLoginPage", import(".TemplatePage.LightLoginTemplatePage")))

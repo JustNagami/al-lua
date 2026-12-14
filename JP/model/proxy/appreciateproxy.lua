@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AppreciateProxy", import(".NetProxy"))
+local var_0_0 = class("AppreciateProxy", import(".NetProxy"))
 
 function var_0_0.register(arg_1_0)
 	arg_1_0:initData()

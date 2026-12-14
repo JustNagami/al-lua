@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildAppiontPage", import(".GuildMemberBasePage"))
+local var_0_0 = class("GuildAppiontPage", import(".GuildMemberBasePage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "GuildAppiontPage"

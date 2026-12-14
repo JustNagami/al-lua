@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SettingsRedDotNode", import(".RedDotNode"))
+local var_0_0 = class("SettingsRedDotNode", import(".RedDotNode"))
 
 var_0_0.CVChecked = false
 var_0_0.CanUpdateCV = false

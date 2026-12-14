@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.activity_liner_event = rawget(pg, "activity_liner_event") or setmetatable({
 	__name = "activity_liner_event"
 }, confNEO)

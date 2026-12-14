@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MonopolyWorldGame")
+local var_0_0 = class("MonopolyWorldGame")
 local var_0_1 = 117
 local var_0_2 = 60
 local var_0_3 = {

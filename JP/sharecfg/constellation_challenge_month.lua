@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.constellation_challenge_month = rawget(pg, "constellation_challenge_month") or setmetatable({
 	__name = "constellation_challenge_month"
 }, confNEO)

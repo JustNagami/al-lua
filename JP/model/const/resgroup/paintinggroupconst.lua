@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 
 var_0_0.PaintingGroupName = "PAINTING"
 var_0_0.PaintingMgr = nil

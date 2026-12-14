@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MilitaryExerciseMediator", import("..base.ContextMediator"))
+local var_0_0 = class("MilitaryExerciseMediator", import("..base.ContextMediator"))
 
 var_0_0.OPEN_RANK = "MilitaryExerciseMediator:OPEN_RANK"
 var_0_0.OPEN_SHOP = "MilitaryExerciseMediator:OPEN_SHOP"

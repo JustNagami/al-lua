@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardMonglineInteraction", import(".CourtYardInteraction"))
+local var_0_0 = class("CourtYardMonglineInteraction", import(".CourtYardInteraction"))
 
 function var_0_0.DoStep(arg_1_0)
 	arg_1_0.statesCnt[arg_1_0.host.user] = 1

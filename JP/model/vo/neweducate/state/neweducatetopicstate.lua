@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateTopicState", import(".NewEducateStateBase"))
+local var_0_0 = class("NewEducateTopicState", import(".NewEducateStateBase"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.topics = arg_1_1.chats or {}

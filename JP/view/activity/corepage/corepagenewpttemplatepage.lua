@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CorePageNewPtTemplatePage", import("view.activity.CorePage.CoreActivityPage"))
+local var_0_0 = class("CorePageNewPtTemplatePage", import("view.activity.CorePage.CoreActivityPage"))
 
 var_0_0.OFFSET = 0.00042
 var_0_0.SHOW_COUNT = 8

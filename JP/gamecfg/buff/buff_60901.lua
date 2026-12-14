@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "地狱立方体",
 	time = 0,

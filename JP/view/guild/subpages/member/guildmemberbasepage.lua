@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildMemberBasePage", import("....base.BaseSubView"))
+local var_0_0 = class("GuildMemberBasePage", import("....base.BaseSubView"))
 
 function var_0_0.SetCallBack(arg_1_0, arg_1_1, arg_1_2)
 	arg_1_0.onShowCallBack = arg_1_1

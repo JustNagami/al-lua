@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChapterAutoProxy", import("model.proxy.NetProxy"))
+local var_0_0 = class("ChapterAutoProxy", import("model.proxy.NetProxy"))
 
 var_0_0.FINISH_UPDATE = "ChapterAutoProxy.FINISH_UPDATE"
 var_0_0.EXPIRED_TIP_MARK = "ChapterAutoProxy.EXPIRED_TIP_MARK"

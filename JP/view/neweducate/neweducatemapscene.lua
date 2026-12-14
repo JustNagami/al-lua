@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateMapScene", import("view.newEducate.base.NewEducateBaseUI"))
+local var_0_0 = class("NewEducateMapScene", import("view.newEducate.base.NewEducateBaseUI"))
 
 var_0_0.DEFAULT_SCALE = 1
 var_0_0.SCALE = 1.15

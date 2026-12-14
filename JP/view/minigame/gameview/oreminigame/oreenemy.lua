@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("OreEnemy")
+local var_0_0 = class("OreEnemy")
 
 var_0_0.TYPE_RIGHT_TO_LEFT = 1
 var_0_0.TYPE_LEFT_TO_RIGHT = 2

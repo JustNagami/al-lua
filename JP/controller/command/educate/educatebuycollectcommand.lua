@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateBuyCollectCommand", pm.SimpleCommand)
+local var_0_0 = class("EducateBuyCollectCommand", pm.SimpleCommand)
 
 var_0_0.TYPE = {
 	ENDING = 1,

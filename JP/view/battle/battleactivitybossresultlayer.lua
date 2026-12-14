@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BattleActivityBossResultLayer", import(".BattleResultLayer"))
+local var_0_0 = class("BattleActivityBossResultLayer", import(".BattleResultLayer"))
 
 function var_0_0.showRightBottomPanel(arg_1_0)
 	local var_1_0 = arg_1_0._blurConatiner:Find("activitybossConfirmPanel")

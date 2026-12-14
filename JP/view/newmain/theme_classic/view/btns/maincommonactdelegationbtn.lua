@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainCommonActDelegationBtn", import(".MainBaseSpcailActBtn"))
+local var_0_0 = class("MainCommonActDelegationBtn", import(".MainBaseSpcailActBtn"))
 
 function var_0_0.GetEventName(arg_1_0)
 	return "event_old_act"

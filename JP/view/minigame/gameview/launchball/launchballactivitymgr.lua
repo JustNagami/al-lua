@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LaunchBallActivityMgr")
+local var_0_0 = class("LaunchBallActivityMgr")
 
 function var_0_0.GetRoundCount(arg_1_0)
 	local var_1_0 = LaunchBallActivityMgr.GetActivityById(arg_1_0)

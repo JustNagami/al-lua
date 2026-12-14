@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.activity_coloring_template = rawget(pg, "activity_coloring_template") or setmetatable({
 	__name = "activity_coloring_template"
 }, confNEO)

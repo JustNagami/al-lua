@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CityRebuildTasksMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("CityRebuildTasksMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_SUBMIT_TASK = "CityRebuildTasksMediator.ON_SUBMIT_TASK"
 var_0_0.ON_TASK_SUBMIT_ONESTEP = "CityRebuildTasksMediator.ON_TASK_SUBMIT_ONESTEP"

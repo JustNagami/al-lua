@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.world_chapter_random = rawget(pg, "world_chapter_random") or setmetatable({
 	__name = "world_chapter_random"
 }, confNEO)

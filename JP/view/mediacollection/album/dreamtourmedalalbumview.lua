@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DreamTourMedalAlbumView", import("view.mediaCollection.album.FujinBayMedalAlbumView"))
+local var_0_0 = class("DreamTourMedalAlbumView", import("view.mediaCollection.album.FujinBayMedalAlbumView"))
 
 var_0_0.GROUP_ID = 50659
 var_0_0.MEDAL_COUNT = 8

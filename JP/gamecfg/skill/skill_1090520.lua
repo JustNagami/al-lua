@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "狼群战术-U522",
 	cd = 0,

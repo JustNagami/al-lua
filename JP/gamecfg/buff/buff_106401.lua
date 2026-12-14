@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "收获节主持-全队回血",
 	time = 31,

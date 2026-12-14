@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LiquorFloorMapMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("LiquorFloorMapMediator", import("view.base.ContextMediator"))
 
 var_0_0.ADD_WORKPLACE = "LiquorFloorMapMediator:ADD_WORKPLACE"
 var_0_0.ALL_WORKPLACE = "LiquorFloorMapMediator:ALL_WORKPLACE"

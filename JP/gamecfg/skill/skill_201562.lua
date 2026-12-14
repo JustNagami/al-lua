@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201562,
 	name = "2025约战联动 飞船组件升级 白鹰 LV2",
 	cd = 0,

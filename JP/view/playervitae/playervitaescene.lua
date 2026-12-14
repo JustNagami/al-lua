@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayerVitaeScene", import("..base.BaseUI"))
+local var_0_0 = class("PlayerVitaeScene", import("..base.BaseUI"))
 
 var_0_0.ON_PAGE_SWTICH = "PlayerVitaeScene:ON_PAGE_SWTICH"
 var_0_0.PAGE_DEFAULT = 1

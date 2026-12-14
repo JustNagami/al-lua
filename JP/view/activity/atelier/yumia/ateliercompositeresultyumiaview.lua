@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AtelierCompositeResultYumiaView", import("view.activity.Atelier.base.AtelierCompositeResultView"))
+local var_0_0 = class("AtelierCompositeResultYumiaView", import("view.activity.Atelier.base.AtelierCompositeResultView"))
 
 function var_0_0.ShowCompositeResult(arg_1_0, arg_1_1)
 	GetComponent(arg_1_0._tf, typeof(Animation)):Play("Anim_AtelierCompositeYumiaUI_ConfirmWindow_Resultwindow_In")

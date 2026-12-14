@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SailBoatGameEvent")
+local var_0_0 = class("SailBoatGameEvent")
 
 var_0_0.PLAYER_EVENT_DAMAGE = "player event damage"
 var_0_0.BOAT_EVENT_FIRE = "boat event fire"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossRushAlvitReScene", import("view.activity.BossRush.Alvit.BossRushAlvitScene"))
+local var_0_0 = class("BossRushAlvitReScene", import("view.activity.BossRush.Alvit.BossRushAlvitScene"))
 local var_0_1 = {
 	buff_time = "stop",
 	unlock_story = "",

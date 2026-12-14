@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardPedestalWallPaper", import(".CourtYardPedestalStructure"))
+local var_0_0 = class("CourtYardPedestalWallPaper", import(".CourtYardPedestalStructure"))
 
 function var_0_0.Update(arg_1_0, arg_1_1, arg_1_2)
 	arg_1_0.paper = arg_1_1

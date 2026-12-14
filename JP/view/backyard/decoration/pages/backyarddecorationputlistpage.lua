@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackYardDecorationPutlistPage", import(".BackYardDecorationBasePage"))
+local var_0_0 = class("BackYardDecorationPutlistPage", import(".BackYardDecorationBasePage"))
 
 var_0_0.SELECTED_FURNITRUE = "BackYardDecorationPutlistPage:SELECTED_FURNITRUE"
 

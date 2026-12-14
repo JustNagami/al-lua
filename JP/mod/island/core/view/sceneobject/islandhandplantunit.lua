@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandHandPlantUnit", import(".IslandSlotBaseUnit"))
+local var_0_0 = class("IslandHandPlantUnit", import(".IslandSlotBaseUnit"))
 
 PlantStateType = {
 	Planting = 3,

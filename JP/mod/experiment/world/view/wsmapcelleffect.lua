@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WSMapCellEffect", import(".WSMapEffect"))
+local var_0_0 = class("WSMapCellEffect", import(".WSMapEffect"))
 
 var_0_0.Fields = {
 	cell = "table",

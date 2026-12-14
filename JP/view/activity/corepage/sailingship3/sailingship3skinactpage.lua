@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SailingShip3SkinActPage", import("view.activity.CorePage.CorePreviewTemplatePage"))
+local var_0_0 = class("SailingShip3SkinActPage", import("view.activity.CorePage.CorePreviewTemplatePage"))
 
 function var_0_0.OnFirstFlush(arg_1_0)
 	arg_1_0.super.OnFirstFlush(arg_1_0)

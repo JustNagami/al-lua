@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SecondSummaryPage1", import(".SummaryAnimationPage"))
+local var_0_0 = class("SecondSummaryPage1", import(".SummaryAnimationPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	return

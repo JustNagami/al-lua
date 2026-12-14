@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024匹兹堡活动 EX挑战 我方召唤导弹船",
 	time = 3,

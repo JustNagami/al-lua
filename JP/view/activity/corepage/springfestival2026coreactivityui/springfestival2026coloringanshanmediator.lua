@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SpringFestival2026ColoringAnshanMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("SpringFestival2026ColoringAnshanMediator", import("view.base.ContextMediator"))
 
 var_0_0.EVENT_GO_SCENE = "event go scene"
 var_0_0.EVENT_COLORING_CELL = "event coloring cell"

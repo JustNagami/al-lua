@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.arena_data_rank = rawget(pg, "arena_data_rank") or setmetatable({
 	__name = "arena_data_rank"
 }, confNEO)

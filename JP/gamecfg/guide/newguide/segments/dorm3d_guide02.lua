@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = "DORM3D_GUIDE02",
 	events = {
 		{

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandDropHelper")
+local var_0_0 = class("IslandDropHelper")
 
 function var_0_0.AddItems(arg_1_0, arg_1_1)
 	local var_1_0 = arg_1_0.drop_list or {}

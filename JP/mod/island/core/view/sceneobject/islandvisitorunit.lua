@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandVisitorUnit", import(".IslandNavigableUnit"))
+local var_0_0 = class("IslandVisitorUnit", import(".IslandNavigableUnit"))
 local var_0_1 = 3
 local var_0_2 = 6
 

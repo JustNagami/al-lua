@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReversePacmanTechnologyHrView", import("view.base.BasePanel"))
+local var_0_0 = class("ReversePacmanTechnologyHrView", import("view.base.BasePanel"))
 
 var_0_0.GIFT_SUCCESS = "ReversePacmanTechnologyHrView::GIFT_SUCCESS"
 var_0_0.STORY_SELECTED_OPTIONAL = "ReversePacmanTechnologyHrView::STORY_SELECTED_OPTIONAL"

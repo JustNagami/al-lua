@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EnemyBossSmasher", import("view.miniGame.gameView.RyzaMiniGame.character.EnemySmasher"))
+local var_0_0 = class("EnemyBossSmasher", import("view.miniGame.gameView.RyzaMiniGame.character.EnemySmasher"))
 
 var_0_0.ConfigSkillCount = 5
 

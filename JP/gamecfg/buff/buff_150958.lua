@@ -1,4 +1,4 @@
-﻿return {
+return {
 	last_effect_stack_list = {
 		[2] = "lafeier_tiaosepan_02",
 		[3] = "lafeier_tiaosepan_03"

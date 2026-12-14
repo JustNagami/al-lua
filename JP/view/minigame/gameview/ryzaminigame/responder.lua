@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Responder")
+local var_0_0 = class("Responder")
 local var_0_1 = {
 	__index = function(arg_1_0, arg_1_1)
 		arg_1_0[arg_1_1] = {}

@@ -1,4 +1,4 @@
-﻿AuctionGameMainRightView = import("view.activity.AuctionGame.game.main.right.AuctionGameMainRightView")
+AuctionGameMainRightView = import("view.activity.AuctionGame.game.main.right.AuctionGameMainRightView")
 
 local var_0_0 = class("AuctionGameMainRightGuideView", AuctionGameMainRightView)
 

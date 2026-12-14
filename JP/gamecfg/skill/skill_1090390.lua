@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "防空模式·哥伦比亚",
 	cd = 0,

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 5,
 	name = "紧急回避",
 	init_effect = "jinengchufablue",

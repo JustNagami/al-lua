@@ -1,1 +1,1 @@
-﻿return (class("AnniversaryNinthReturnAwardPage", import("view.activity.CorePage.8thAnniversaryJp.AnniversaryEightJpReturnAwardPage")))
+return (class("AnniversaryNinthReturnAwardPage", import("view.activity.CorePage.8thAnniversaryJp.AnniversaryEightJpReturnAwardPage")))

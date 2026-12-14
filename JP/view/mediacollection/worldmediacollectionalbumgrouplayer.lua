@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldMediaCollectionAlbumGroupLayer", import(".WorldMediaCollectionSubLayer"))
+local var_0_0 = class("WorldMediaCollectionAlbumGroupLayer", import(".WorldMediaCollectionSubLayer"))
 
 var_0_0.ALBUM_TYPE_BASE = 1
 var_0_0.ALBUM_TYPE_LOVE_LETTER = 2

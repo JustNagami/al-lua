@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2025白凤UR活动 EX 烟雾玉烟雾 效果逐渐消失",
 	cd = 0,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MonopolyCar2024Scene", import("view.base.BaseUI"))
+local var_0_0 = class("MonopolyCar2024Scene", import("view.base.BaseUI"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "MonopolyCar2024UI"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CastleGameRemind")
+local var_0_0 = class("CastleGameRemind")
 
 var_0_0.remind_type_1 = "remind_type_1"
 var_0_0.remind_type_2 = "remind_type_2"

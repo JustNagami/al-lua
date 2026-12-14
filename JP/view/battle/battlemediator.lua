@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BattleMediator", import("..base.ContextMediator"))
+local var_0_0 = class("BattleMediator", import("..base.ContextMediator"))
 
 var_0_0.ON_BATTLE_RESULT = "BattleMediator:ON_BATTLE_RESULT"
 var_0_0.ON_PAUSE = "BattleMediator:ON_PAUSE"

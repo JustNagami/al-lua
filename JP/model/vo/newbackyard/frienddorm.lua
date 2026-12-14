@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FriendDorm", import(".Dorm"))
+local var_0_0 = class("FriendDorm", import(".Dorm"))
 
 function var_0_0.GetName(arg_1_0)
 	if getProxy(PlayerProxy):getRawData():ShouldCheckCustomName() then

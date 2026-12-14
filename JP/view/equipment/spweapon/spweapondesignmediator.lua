@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SpWeaponDesignMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("SpWeaponDesignMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_COMPOSITE = "SpWeaponDesignMediator:ON_COMPOSITE"
 var_0_0.OPEN_EQUIPMENTDESIGN_INDEX = "SpWeaponDesignMediator:OPEN_EQUIPMENTDESIGN_INDEX"

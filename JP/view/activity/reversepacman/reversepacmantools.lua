@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 
 function var_0_0.GetRoleListByType(arg_1_0)
 	local var_1_0 = var_0_0.GetActivity()

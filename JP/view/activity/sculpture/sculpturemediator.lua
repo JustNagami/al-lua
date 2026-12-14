@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SculptureMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("SculptureMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_UNLOCK_SCULPTURE = "SculptureMediator:ON_UNLOCK_SCULPTURE"
 var_0_0.ON_DRAW_SCULPTURE = "SculptureMediator:ON_DRAW_SCULPTURE"

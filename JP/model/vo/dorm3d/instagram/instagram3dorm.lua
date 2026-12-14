@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Instagram3Dorm", import("...BaseVO"))
+local var_0_0 = class("Instagram3Dorm", import("...BaseVO"))
 
 var_0_0.OP_DISCUSS = 2
 var_0_0.OP_READ = 3

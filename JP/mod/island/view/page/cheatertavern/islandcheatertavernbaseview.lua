@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCheaterTavernBaseView", import("view.base.BasePanel"))
+local var_0_0 = class("IslandCheaterTavernBaseView", import("view.base.BasePanel"))
 
 function var_0_0.AddListeners(arg_1_0)
 	return

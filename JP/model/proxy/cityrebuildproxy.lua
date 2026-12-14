@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CityRebuildProxy", import(".NetProxy"))
+local var_0_0 = class("CityRebuildProxy", import(".NetProxy"))
 
 var_0_0.GET_DATA = 1
 var_0_0.REBUILD_OR_START_RECRUIT = 2

@@ -1,4 +1,4 @@
-﻿NewServerPTShopConst = {}
+NewServerPTShopConst = {}
 
 local var_0_0 = NewServerPTShopConst
 

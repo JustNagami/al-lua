@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 3,
 	name = "2025风帆三期 T6/SP BOSS召唤自爆 初始位置随机",
 	init_effect = "",

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FeastDorm", import("model.vo.Dorm.Dorm"))
+local var_0_0 = class("FeastDorm", import("model.vo.Dorm.Dorm"))
 
 var_0_0.OP_RANDOM_SHIPS = 0
 var_0_0.OP_ENTER = 1

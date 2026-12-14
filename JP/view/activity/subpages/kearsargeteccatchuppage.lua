@@ -1,1 +1,1 @@
-﻿return (class("KearsargeTecCatchUpPage", import(".TemplatePage.TecCatchupTemplatePage")))
+return (class("KearsargeTecCatchUpPage", import(".TemplatePage.TecCatchupTemplatePage")))

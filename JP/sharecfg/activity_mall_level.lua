@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.activity_mall_level = rawget(pg, "activity_mall_level") or setmetatable({
 	__name = "activity_mall_level"
 }, confNEO)

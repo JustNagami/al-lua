@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 3,
 	name = "2025医院活动 无限循环回廊",
 	init_effect = "",

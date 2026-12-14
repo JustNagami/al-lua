@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 45,
 	name = "2026虎UR活动 EX困难 暴走冷却",
 	init_effect = "",

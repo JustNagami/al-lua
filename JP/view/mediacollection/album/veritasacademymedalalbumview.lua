@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("VeritasAcademyMedalAlbumView", import(".MedalAlbumTemplateView"))
+local var_0_0 = class("VeritasAcademyMedalAlbumView", import(".MedalAlbumTemplateView"))
 
 var_0_0.GROUP_ID = 51409
 var_0_0.setColorstateText = "#B6B9C3"

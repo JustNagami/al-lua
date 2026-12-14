@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayerVitaeDockyardScene", import("view.ship.DockyardScene"))
+local var_0_0 = class("PlayerVitaeDockyardScene", import("view.ship.DockyardScene"))
 
 function var_0_0.SortShips(arg_1_0, arg_1_1)
 	local var_1_0 = getProxy(PlayerProxy):getRawData().characters

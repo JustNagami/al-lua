@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.SystemOpenMgr = singletonClass("SystemOpenMgr")
 
 local var_0_0 = pg.SystemOpenMgr

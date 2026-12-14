@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CardPuzzleCardDetailMediator", ContextMediator)
+local var_0_0 = class("CardPuzzleCardDetailMediator", ContextMediator)
 
 var_0_0.DISPLAY_CARD_EFFECT = "DISPLAY_CARD_EFFECT"
 

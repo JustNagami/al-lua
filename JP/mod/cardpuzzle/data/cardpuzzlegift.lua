@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CardPuzzleGift", BaseVO)
+local var_0_0 = class("CardPuzzleGift", BaseVO)
 
 var_0_0.TYPE = {
 	GLOBAL = 1,

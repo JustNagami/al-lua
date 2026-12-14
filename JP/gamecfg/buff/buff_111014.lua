@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "吸引附加BUFF",
 	time = 8,

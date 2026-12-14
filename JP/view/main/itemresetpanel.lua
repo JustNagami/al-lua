@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ItemResetPanel")
+local var_0_0 = class("ItemResetPanel")
 
 var_0_0.SINGLE = 1
 var_0_0.BATCH = 2

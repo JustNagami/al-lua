@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSyncCommand", pm.SimpleCommand)
+local var_0_0 = class("IslandSyncCommand", pm.SimpleCommand)
 
 local function var_0_1(...)
 	if false then

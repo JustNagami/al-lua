@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandDelayRecycleUnitBuilder", import(".IslandBaseBuilder"))
+local var_0_0 = class("IslandDelayRecycleUnitBuilder", import(".IslandBaseBuilder"))
 
 var_0_0.RecycleType = {
 	NormalSceneItem = 1,

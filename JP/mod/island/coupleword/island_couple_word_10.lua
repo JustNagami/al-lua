@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 70104,
 		say = "サディアのパエリア……確かにちょっと懐かしいわ"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipDialog")
+local var_0_0 = class("ShipDialog")
 local var_0_1 = 0.3
 local var_0_2 = 2
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NotificationMediator", import("..base.ContextMediator"))
+local var_0_0 = class("NotificationMediator", import("..base.ContextMediator"))
 
 var_0_0.ON_SEND_PUBLIC = "NotificationMediator:ON_SEND_PUBLIC"
 var_0_0.CHANGE_ROOM = "NotificationMediator:CHANGE_ROOM"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CoreActivityMainMediator", import("view.activity.ActivityMediator"))
+local var_0_0 = class("CoreActivityMainMediator", import("view.activity.ActivityMediator"))
 
 var_0_0.OPEN_CHUANWU = "CoreActivityMainMediator:Open chuanwu"
 

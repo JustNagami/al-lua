@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackYardShopBasePage", import("....base.BaseSubView"))
+local var_0_0 = class("BackYardShopBasePage", import("....base.BaseSubView"))
 
 function var_0_0.PlayerUpdated(arg_1_0, arg_1_1)
 	arg_1_0.player = arg_1_1

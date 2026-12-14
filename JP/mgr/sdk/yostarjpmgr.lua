@@ -1,4 +1,4 @@
-﻿local var_0_0 = {}
+local var_0_0 = {}
 local var_0_1 = YoStarSDKMgr.inst
 
 function var_0_0.CheckAudit()

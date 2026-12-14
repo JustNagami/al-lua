@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LanternFestivalView", import("..BaseMiniGameView"))
+local var_0_0 = class("LanternFestivalView", import("..BaseMiniGameView"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "LanternFestivalUI"

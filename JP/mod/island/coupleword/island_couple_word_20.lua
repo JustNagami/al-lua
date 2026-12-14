@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 20121,
 		say = "指揮官、一緒に商店街に行きませんか？"

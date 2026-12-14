@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 2,
 	name = "2025黑岩联动 死亡主宰鱼雷定身",
 	init_effect = "",

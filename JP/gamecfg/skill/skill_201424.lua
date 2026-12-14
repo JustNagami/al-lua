@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2025信标BOSS 江风meta 累计命中触发次数",
 	cd = 0,

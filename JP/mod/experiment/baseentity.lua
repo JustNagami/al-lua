@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BaseEntity", import(".BaseDispatcher"))
+local var_0_0 = class("BaseEntity", import(".BaseDispatcher"))
 
 var_0_0.Fields = {}
 var_0_0.Listeners = {}

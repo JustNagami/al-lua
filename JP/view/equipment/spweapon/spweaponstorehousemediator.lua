@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SpWeaponStoreHouseMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("SpWeaponStoreHouseMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_COMPOSITE = "SpWeaponStoreHouseMediator:ON_COMPOSITE"
 var_0_0.ON_UNEQUIP = "SpWeaponStoreHouseMediator:ON_UNEQUIP"

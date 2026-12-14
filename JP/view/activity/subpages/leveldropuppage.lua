@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LevelDropUpPage", import("...base.BaseActivityPage"))
+local var_0_0 = class("LevelDropUpPage", import("...base.BaseActivityPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	onButton(arg_1_0, arg_1_0._tf:Find("go"), function()

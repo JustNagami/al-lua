@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "博格专武开局处理",
 	cd = 0,

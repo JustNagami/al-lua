@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AgoraDecorationThemeCard")
+local var_0_0 = class("AgoraDecorationThemeCard")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.tr = arg_1_1.transform

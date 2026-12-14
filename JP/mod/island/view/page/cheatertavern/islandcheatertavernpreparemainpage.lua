@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCheaterTavernPrepareMainPage", import("...base.IslandBasePage"))
+local var_0_0 = class("IslandCheaterTavernPrepareMainPage", import("...base.IslandBasePage"))
 
 var_0_0.OPEN_SELECT_SHIP = "IslandCheaterTavernPrepareMainPage:OPEN_SELECT_SHIP"
 

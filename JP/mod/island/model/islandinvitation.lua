@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandInvitation", import(".IslandItem"))
+local var_0_0 = class("IslandInvitation", import(".IslandItem"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0.shipId = arg_1_1

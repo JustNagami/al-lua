@@ -1,4 +1,4 @@
-﻿local var_0_0 = type
+local var_0_0 = type
 local var_0_1 = string.byte
 local var_0_2 = string.format
 local var_0_3 = string.match

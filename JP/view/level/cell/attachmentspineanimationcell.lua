@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AttachmentSpineAnimationCell", import(".StaticCellView"))
+local var_0_0 = class("AttachmentSpineAnimationCell", import(".StaticCellView"))
 
 var_0_0.SDPosition = Vector2(0, -15)
 var_0_0.SDScale = Vector3(0.4, 0.4, 0.4)

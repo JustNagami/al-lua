@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ToLoveMainPage", import(".TemplatePage.PreviewTemplatePage"))
+local var_0_0 = class("ToLoveMainPage", import(".TemplatePage.PreviewTemplatePage"))
 
 var_0_0.CHARIMG_NUM = 6
 

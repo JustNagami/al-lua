@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSceneSwitcher", import(".IslandSceneLoader"))
+local var_0_0 = class("IslandSceneSwitcher", import(".IslandSceneLoader"))
 
 function var_0_0.LoadProgressUI(arg_1_0, arg_1_1, arg_1_2)
 	seriesAsync({

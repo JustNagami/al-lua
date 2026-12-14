@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainNoticeBtn", import(".MainBaseBtn"))
+local var_0_0 = class("MainNoticeBtn", import(".MainBaseBtn"))
 
 function var_0_0.OnClick(arg_1_0)
 	if #getProxy(ServerNoticeProxy):getServerNotices(false) > 0 then

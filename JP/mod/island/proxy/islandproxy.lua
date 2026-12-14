@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandProxy", import("model.proxy.NetProxy"))
+local var_0_0 = class("IslandProxy", import("model.proxy.NetProxy"))
 
 var_0_0.STORY_START = "IslandProxy:STORY_START"
 var_0_0.STORY_END = "IslandProxy:STORY_END"

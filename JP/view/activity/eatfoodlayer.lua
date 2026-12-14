@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EatFoodLayer", import("..base.BaseUI"))
+local var_0_0 = class("EatFoodLayer", import("..base.BaseUI"))
 local var_0_1 = {
 	"ui-mini_throw",
 	"ui-paishou_qing",

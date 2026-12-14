@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 30129,
 		say = "タシュケント殿、海辺まで勝負してみませんか？"

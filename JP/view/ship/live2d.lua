@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Live2D")
+local var_0_0 = class("Live2D")
 
 var_0_0.STATE_LOADING = 0
 var_0_0.STATE_INITED = 1

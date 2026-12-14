@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FragmentShop", import(".MonthlyShop"))
+local var_0_0 = class("FragmentShop", import(".MonthlyShop"))
 
 var_0_0.GoodsType = Goods.TYPE_FRAGMENT
 var_0_0.type = ShopArgs.ShopFragment

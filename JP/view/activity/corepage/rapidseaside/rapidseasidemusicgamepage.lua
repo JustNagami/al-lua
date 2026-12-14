@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RapidSeasideMusicGamePage", import("view.activity.CorePage.CoreActivityPage"))
+local var_0_0 = class("RapidSeasideMusicGamePage", import("view.activity.CorePage.CoreActivityPage"))
 local var_0_1 = 88
 local var_0_2 = "temp"
 

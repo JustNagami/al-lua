@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityTask", import(".Task"))
+local var_0_0 = class("ActivityTask", import(".Task"))
 
 function var_0_0.Ctor(arg_1_0, arg_1_1, arg_1_2)
 	arg_1_0.actId = arg_1_1

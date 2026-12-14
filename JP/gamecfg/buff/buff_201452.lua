@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 3,
 	name = "2025黑岩联动 剧情战 黑岩前排交替触发特殊弹幕",
 	init_effect = "",

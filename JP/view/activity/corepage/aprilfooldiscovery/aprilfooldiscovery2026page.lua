@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AprilFoolDiscovery2026Page", import("view.activity.CorePage.CoreActivityAprilFoolDiscoveryPage"))
+local var_0_0 = class("AprilFoolDiscovery2026Page", import("view.activity.CorePage.CoreActivityAprilFoolDiscoveryPage"))
 local var_0_1 = "magicbuli"
 
 function var_0_0.OnInit(arg_1_0)

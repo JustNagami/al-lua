@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainLoveLetterDelegationBtnMellowAdapt", import(".MainCommonSpActBtnAdapt"))
+local var_0_0 = class("MainLoveLetterDelegationBtnMellowAdapt", import(".MainCommonSpActBtnAdapt"))
 
 function var_0_0.GetContainer(arg_1_0)
 	return arg_1_0.root:Find("right")

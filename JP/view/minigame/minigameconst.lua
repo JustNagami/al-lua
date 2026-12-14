@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MiniGameConst")
+local var_0_0 = class("MiniGameConst")
 
 var_0_0.MG_TYPE_1 = 1
 var_0_0.MG_TYPE_2 = 2

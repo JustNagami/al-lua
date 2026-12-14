@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivitySelectableCommodity", import(".ActivityCommodity"))
+local var_0_0 = class("ActivitySelectableCommodity", import(".ActivityCommodity"))
 
 function var_0_0.Selectable(arg_1_0)
 	local var_1_0 = arg_1_0:getConfig("commodity_id_list")

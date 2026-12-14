@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TownActivity2", import("model.vo.Activity"))
+local var_0_0 = class("TownActivity2", import("model.vo.Activity"))
 
 var_0_0.Thousand = 1000
 var_0_0.Million = 1000000

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCheaterTavernAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandCheaterTavernAgency", import(".IslandBaseAgency"))
 
 function var_0_0.OnInit(arg_1_0, arg_1_1)
 	return

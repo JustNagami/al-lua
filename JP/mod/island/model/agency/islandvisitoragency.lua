@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandVisitorAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandVisitorAgency", import(".IslandBaseAgency"))
 
 var_0_0.PLAYER_ADD = "IslandVisitorAgency:PLAYER_ADD"
 var_0_0.PLAYER_EXIT = "IslandVisitorAgency:PLAYER_EXIT"

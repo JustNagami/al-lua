@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "2024鲁梅活动 星空之下 敌方支援弹幕 标记",
 	time = 0,

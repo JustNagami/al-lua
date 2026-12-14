@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MonopolyPtScene", import("..base.BaseUI"))
+local var_0_0 = class("MonopolyPtScene", import("..base.BaseUI"))
 
 var_0_0.story = false
 

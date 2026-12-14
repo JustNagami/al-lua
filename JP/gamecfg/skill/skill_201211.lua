@@ -1,4 +1,4 @@
-﻿return {
+return {
 	id = 201211,
 	name = "2024鲁梅活动 BOSS星之兽召唤小怪 D3",
 	cd = 0,

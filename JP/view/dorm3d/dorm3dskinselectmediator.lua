@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dSkinSelectMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("Dorm3dSkinSelectMediator", import("view.base.ContextMediator"))
 
 var_0_0.CHANGE_SKIN = "Dorm3dSkinSelectMediator:CHANGE_SKIN"
 var_0_0.SWITCH_SKIN = "Dorm3dSkinSelectMediator:SWITCH_SKIN"

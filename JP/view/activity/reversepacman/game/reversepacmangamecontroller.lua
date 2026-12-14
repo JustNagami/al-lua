@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReversePacmanGameController")
+local var_0_0 = class("ReversePacmanGameController")
 
 var_0_0.MAX_DIALOGUE_CNT = 30
 

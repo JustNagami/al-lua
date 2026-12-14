@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DOAYearHotSpringShipSelectLayer", import("view.base.BaseUI"))
+local var_0_0 = class("DOAYearHotSpringShipSelectLayer", import("view.base.BaseUI"))
 local var_0_1 = import("view.activity.BackHills.NewYearFestival.NewYearHotSpringFormationCard")
 
 function var_0_0.getUIName(arg_1_0)

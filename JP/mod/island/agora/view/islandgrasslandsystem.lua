@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandGrassLandSystem", import("Mod.Island.Core.View.SceneObject.IslandSceneUnit"))
+local var_0_0 = class("IslandGrassLandSystem", import("Mod.Island.Core.View.SceneObject.IslandSceneUnit"))
 
 function var_0_0.OnLaterAttach(arg_1_0, arg_1_1)
 	local var_1_0 = arg_1_0._go.transform.position

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.formation_template = rawget(pg, "formation_template") or setmetatable({
 	__name = "formation_template"
 }, confNEO)

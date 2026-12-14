@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("TrophyGalleryMediator", import("..base.ContextMediator"))
+local var_0_0 = class("TrophyGalleryMediator", import("..base.ContextMediator"))
 
 var_0_0.ON_TROPHY_CLAIM = "TrophyGalleryMediator:ON_TROPHY_CLAIM"
 var_0_0.ON_GET_ALL_LOVE_LETTER_REWARD = "TrophyGalleryMediator.ON_GET_ALL_LOVE_LETTER_REWARD"

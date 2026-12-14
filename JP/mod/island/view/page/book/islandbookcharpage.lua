@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandBookCharPage", import(".IslandBookItemPage"))
+local var_0_0 = class("IslandBookCharPage", import(".IslandBookItemPage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "IslandBookCharUI"

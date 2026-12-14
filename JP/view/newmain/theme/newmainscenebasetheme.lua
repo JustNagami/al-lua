@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewMainSceneBaseTheme", import("view.base.BaseSubView"))
+local var_0_0 = class("NewMainSceneBaseTheme", import("view.base.BaseSubView"))
 
 function var_0_0.OnLoaded(arg_1_0)
 	arg_1_0.mainCG = GetOrAddComponent(arg_1_0._tf, typeof(CanvasGroup))

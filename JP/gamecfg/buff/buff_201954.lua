@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 10,
 	name = "2026二点五次元联动 剧情战 柴郡登场技能",
 	init_effect = "",

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GameRoomSnackView", import(".GameRoomBaseSnackView"))
+local var_0_0 = class("GameRoomSnackView", import(".GameRoomBaseSnackView"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "GameRoomSnackUI"

@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.backyard_theme_template = rawget(pg, "backyard_theme_template") or setmetatable({
 	__name = "backyard_theme_template"
 }, confNEO)

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dChatMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("Dorm3dChatMediator", import("view.base.ContextMediator"))
 
 var_0_0.CHANGE_CARE = "Dorm3dChatMediator:CHANGE_CARE"
 var_0_0.REPLY = "Dorm3dChatMediator:REPLY"

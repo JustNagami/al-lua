@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewPtAccuPage", import(".TemplatePage.PtTemplatePage"))
+local var_0_0 = class("NewPtAccuPage", import(".TemplatePage.PtTemplatePage"))
 
 var_0_0.TIME = 300
 

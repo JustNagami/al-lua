@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityBossTotalRewardPanelMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("ActivityBossTotalRewardPanelMediator", import("view.base.ContextMediator"))
 
 var_0_0.GET_NEW_SHIP = "ActivityBossTotalRewardPanelMediator:GET_NEW_SHIP"
 

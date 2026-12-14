@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MusicFestivalScene2", import("..TemplateMV.BackHillTemplate"))
+local var_0_0 = class("MusicFestivalScene2", import("..TemplateMV.BackHillTemplate"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "MusicFestivalUI2"

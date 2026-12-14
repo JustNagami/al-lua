@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldConst")
+local var_0_0 = class("WorldConst")
 
 var_0_0.Debug = false
 

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSettingsOtherGraphicsPanle", import("view.Setting.panels.SettingsBasePanel"))
+local var_0_0 = class("IslandSettingsOtherGraphicsPanle", import("view.Setting.panels.SettingsBasePanel"))
 
 var_0_0.EVT_UPDTAE = "IslandSettingsOtherGraphicsPanle:EVT_UPDTAE"
 

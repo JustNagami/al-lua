@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainActRemasterActivaingBtn", import(".MainActRemasterBtn"))
+local var_0_0 = class("MainActRemasterActivaingBtn", import(".MainActRemasterBtn"))
 
 function var_0_0.GetLinkConfig(arg_1_0)
 	local var_1_0 = getProxy(ActivityRemasterProxy).activeActID

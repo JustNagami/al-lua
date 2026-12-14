@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LevelSecondMapBtn", import(".MainBaseActivityBtn"))
+local var_0_0 = class("LevelSecondMapBtn", import(".MainBaseActivityBtn"))
 
 function var_0_0.GetEventName(arg_1_0)
 	return "event_second_map"

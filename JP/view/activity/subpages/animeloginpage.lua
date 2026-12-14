@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AnimeLoginPage", import(".TemplatePage.LoginTemplatePage"))
+local var_0_0 = class("AnimeLoginPage", import(".TemplatePage.LoginTemplatePage"))
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.dayProgressImg = arg_1_0._tf:Find("DayProgress")

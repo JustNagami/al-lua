@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldMediaCollectionFilePreviewLayer", import("view.base.BaseUI"))
+local var_0_0 = class("WorldMediaCollectionFilePreviewLayer", import("view.base.BaseUI"))
 
 function var_0_0.__index(arg_1_0, arg_1_1)
 	local var_1_0 = rawget(var_0_0, arg_1_1) or var_0_0.super[arg_1_1]

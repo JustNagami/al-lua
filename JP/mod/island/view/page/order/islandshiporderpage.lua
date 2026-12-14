@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandShipOrderPage", import("...base.IslandBasePage"))
+local var_0_0 = class("IslandShipOrderPage", import("...base.IslandBasePage"))
 
 var_0_0.MODE_REQUEST_VIEW = 0
 var_0_0.MODE_AWARD_VIEW = 1

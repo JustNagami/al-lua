@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MailProxy", import(".NetProxy"))
+local var_0_0 = class("MailProxy", import(".NetProxy"))
 
 var_0_0.MAIL_TOTAL = "mail total"
 var_0_0.MAIL_OPENNED = "mail openned"

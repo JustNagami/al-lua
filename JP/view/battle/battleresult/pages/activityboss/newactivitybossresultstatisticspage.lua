@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewActivityBossResultStatisticsPage", import("..NewBattleResultStatisticsPage"))
+local var_0_0 = class("NewActivityBossResultStatisticsPage", import("..NewBattleResultStatisticsPage"))
 
 function var_0_0.UpdateCommanders(arg_1_0, arg_1_1)
 	parallelAsync({

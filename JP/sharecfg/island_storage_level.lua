@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.island_storage_level = rawget(pg, "island_storage_level") or setmetatable({
 	__name = "island_storage_level"
 }, confNEO)

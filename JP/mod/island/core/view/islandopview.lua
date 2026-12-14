@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandOpView", import(".IslandBaseOpView"))
+local var_0_0 = class("IslandOpView", import(".IslandBaseOpView"))
 
 var_0_0.OperationType = {
 	Harvest = 4,

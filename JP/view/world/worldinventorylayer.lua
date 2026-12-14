@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldInventoryLayer", import("..base.BaseUI"))
+local var_0_0 = class("WorldInventoryLayer", import("..base.BaseUI"))
 local var_0_1 = require("view.equipment.EquipmentSortCfg")
 
 var_0_0.PAGE = {

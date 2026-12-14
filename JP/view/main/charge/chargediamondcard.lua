@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChargeDiamondCard")
+local var_0_0 = class("ChargeDiamondCard")
 
 var_0_0.NewTagType = 2
 var_0_0.DoubleTagType = 4

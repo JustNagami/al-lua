@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandMechaTaskPage", import("view.base.BaseActivityPage"))
+local var_0_0 = class("IslandMechaTaskPage", import("view.base.BaseActivityPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.item = arg_1_0._tf:Find("bg/tasks/task")

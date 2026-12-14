@@ -1,4 +1,4 @@
-﻿ys = ys or {}
+ys = ys or {}
 
 local var_0_0 = ys
 local var_0_1 = singletonClass("BattlePlayerCharacterFactory", var_0_0.Battle.BattleCharacterFactory)

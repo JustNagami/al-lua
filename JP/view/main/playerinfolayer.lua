@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayerInfoLayer", import("..base.BaseUI"))
+local var_0_0 = class("PlayerInfoLayer", import("..base.BaseUI"))
 
 var_0_0.MAX_MEDAL_DISPLAY = 5
 var_0_0.SECRETARY_MAX = 1

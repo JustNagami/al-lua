@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtyardPlayTheLutePage", import(".CourtYardBaseSubPage"))
+local var_0_0 = class("CourtyardPlayTheLutePage", import(".CourtYardBaseSubPage"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "CourtyardPlayTheLuteui"

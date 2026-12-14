@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dInsPublicRoom", import(".Dorm3dInsRoom"))
+local var_0_0 = class("Dorm3dInsPublicRoom", import(".Dorm3dInsRoom"))
 
 function var_0_0.GetWelcomeCharList(arg_1_0)
 	local var_1_0 = _.map(arg_1_0:GetConfig("character_welcome"), function(arg_2_0)

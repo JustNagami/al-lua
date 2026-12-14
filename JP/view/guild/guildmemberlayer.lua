@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildMemberLayer", import("..base.BaseUI"))
+local var_0_0 = class("GuildMemberLayer", import("..base.BaseUI"))
 
 function var_0_0.setGuildVO(arg_1_0, arg_1_1)
 	arg_1_0.guildVO = arg_1_1

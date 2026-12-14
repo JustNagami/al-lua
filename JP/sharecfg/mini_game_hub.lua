@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.mini_game_hub = rawget(pg, "mini_game_hub") or setmetatable({
 	__name = "mini_game_hub"
 }, confNEO)

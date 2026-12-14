@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SummaryAnimationPage", import(".SummaryPage"))
+local var_0_0 = class("SummaryAnimationPage", import(".SummaryPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	assert(false, "must be overwrite")

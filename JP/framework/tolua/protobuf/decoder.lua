@@ -1,4 +1,4 @@
-﻿local var_0_0 = string
+local var_0_0 = string
 local var_0_1 = table
 local var_0_2 = assert
 local var_0_3 = ipairs

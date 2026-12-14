@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildEventBaseCommand", pm.SimpleCommand)
+local var_0_0 = class("GuildEventBaseCommand", pm.SimpleCommand)
 
 function var_0_0.ExistGuild(arg_1_0)
 	if not getProxy(GuildProxy):getRawData() then

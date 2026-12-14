@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	TIME_INTERVAL = 0.016666666666666666,
 	GRASS_CHAGNE_RATE = 0.2,
 	ALL_GAME_TIME = 120,

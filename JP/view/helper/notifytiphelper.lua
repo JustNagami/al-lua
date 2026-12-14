@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NotifyTipHelper")
+local var_0_0 = class("NotifyTipHelper")
 
 function var_0_0.ShouldShowUrTip()
 	return false

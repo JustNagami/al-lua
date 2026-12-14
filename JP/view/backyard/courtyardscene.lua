@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CourtYardScene", import("..base.BaseUI"))
+local var_0_0 = class("CourtYardScene", import("..base.BaseUI"))
 
 function var_0_0.forceGC(arg_1_0)
 	return true

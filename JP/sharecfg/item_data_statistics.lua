@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.item_data_statistics = rawget(pg, "item_data_statistics") or setmetatable({
 	__name = "item_data_statistics"
 }, confNEO)

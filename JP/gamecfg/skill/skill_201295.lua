@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2025拉斐尔活动 剧情战触发 马可波罗弹幕+回血",
 	cd = 0,

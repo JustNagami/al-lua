@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildAssaultShip", import(".CheckCustomNameShip"))
+local var_0_0 = class("GuildAssaultShip", import(".CheckCustomNameShip"))
 
 function var_0_0.IsOwner(arg_1_0)
 	return tonumber(GuildAssaultFleet.GetUserId(arg_1_0.id)) == getProxy(PlayerProxy):getRawData().id

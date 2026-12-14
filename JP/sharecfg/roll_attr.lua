@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.roll_attr = rawget(pg, "roll_attr") or setmetatable({
 	__name = "roll_attr"
 }, confNEO)

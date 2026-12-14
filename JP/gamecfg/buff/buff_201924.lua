@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 3,
 	name = "2026风帆四期 雾霭回廊",
 	init_effect = "",

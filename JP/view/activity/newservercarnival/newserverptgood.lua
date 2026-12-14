@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewServerPTGood", import(".....model.vo.BaseVO"))
+local var_0_0 = class("NewServerPTGood", import(".....model.vo.BaseVO"))
 
 var_0_0.GoodType = {
 	MultiTotalLimit = 2,

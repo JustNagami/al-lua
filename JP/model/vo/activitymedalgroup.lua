@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ActivityMedalGroup", import("model.vo.BaseVO"))
+local var_0_0 = class("ActivityMedalGroup", import("model.vo.BaseVO"))
 
 var_0_0.STATE_EXPIRE = -1
 var_0_0.STATE_CLOSE = 0

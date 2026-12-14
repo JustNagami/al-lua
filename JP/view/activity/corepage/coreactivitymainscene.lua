@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CoreActivityMainScene", import("view.activity.ActivityMainScene"))
+local var_0_0 = class("CoreActivityMainScene", import("view.activity.ActivityMainScene"))
 
 function var_0_0.getUIName(arg_1_0)
 	return nil

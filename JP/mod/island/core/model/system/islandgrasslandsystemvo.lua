@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandGrassLandSystemVO", import(".IslandGroundSystemVO"))
+local var_0_0 = class("IslandGrassLandSystemVO", import(".IslandGroundSystemVO"))
 
 function var_0_0.GetType(arg_1_0)
 	return IslandConst.SYSTEM_TYPE_GRASSLAND

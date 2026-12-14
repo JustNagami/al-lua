@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"<color=#ff7d36>倉庫</color>を確認するわ",
 	"<color=#ff7d36>装備箱</color>を選んでね",
 	"<color=#ff7d36>使う</color>で装備箱を開けるのよ"

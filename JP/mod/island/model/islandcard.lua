@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandCard")
+local var_0_0 = class("IslandCard")
 
 var_0_0.PHOTO_TYPE_ID = 1
 var_0_0.PHOTO_TYPE_ADDRESS = 2

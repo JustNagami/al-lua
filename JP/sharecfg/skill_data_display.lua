@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.skill_data_display = rawget(pg, "skill_data_display") or setmetatable({
 	__name = "skill_data_display"
 }, confNEO)

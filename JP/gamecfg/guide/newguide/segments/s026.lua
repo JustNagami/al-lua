@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	"<color=#ff7d36>出撃</color>をタップしてね",
 	"今の艦隊ならきっとホーネットを倒せる！",
 	"<color=#ff7d36>出撃</color>をタップして戦闘準備！"

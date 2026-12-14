@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayRoomInfoViewerMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("PlayRoomInfoViewerMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_CLICK_SWITCH = "PlayRoomInfoViewerMediator::ON_CLICK_SWITCH"
 var_0_0.ON_CLICK_KICK = "PlayRoomInfoViewerMediator::ON_CLICK_KICK"

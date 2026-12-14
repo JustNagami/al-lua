@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandWeatherSystem")
+local var_0_0 = class("IslandWeatherSystem")
 local var_0_1 = 60
 local var_0_2 = 240
 local var_0_3 = 86400

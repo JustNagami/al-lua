@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SenrankaguraTrainMediator", import("..base.ContextMediator"))
+local var_0_0 = class("SenrankaguraTrainMediator", import("..base.ContextMediator"))
 
 var_0_0.LEVEL_UP = "level up"
 var_0_0.GET_REWARD = "get reward"

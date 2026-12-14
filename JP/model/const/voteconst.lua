@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("VoteConst")
+local var_0_0 = class("VoteConst")
 
 var_0_0.RacePrimary = 1
 var_0_0.RaceFinal = 2

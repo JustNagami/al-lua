@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandInteractionView", import("..IslandBaseOpView"))
+local var_0_0 = class("IslandInteractionView", import("..IslandBaseOpView"))
 
 function var_0_0.GetUIName(arg_1_0)
 	return "IslandInteractionUI"

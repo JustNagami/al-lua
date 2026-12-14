@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "千雷装饰笔-更换BGM",
 	time = 0,

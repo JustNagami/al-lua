@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GiftActCommodity", import(".CommonCommodity"))
+local var_0_0 = class("GiftActCommodity", import(".CommonCommodity"))
 
 function var_0_0.canPurchase(arg_1_0)
 	assert(arg_1_0:getConfig("genre") == ShopArgs.GiftActPackage)

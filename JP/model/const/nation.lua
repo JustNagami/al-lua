@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Nation")
+local var_0_0 = class("Nation")
 
 var_0_0.CM = 0
 var_0_0.US = 1

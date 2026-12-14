@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("HMSFramePage", import(".TemplatePage.NewFrameTemplatePage"))
+local var_0_0 = class("HMSFramePage", import(".TemplatePage.NewFrameTemplatePage"))
 
 function var_0_0.Switch(arg_1_0, arg_1_1)
 	local var_1_0

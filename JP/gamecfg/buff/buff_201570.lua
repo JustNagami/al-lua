@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2025约战联动 飞船组件升级 鸢尾LV3",
 	init_effect = "",

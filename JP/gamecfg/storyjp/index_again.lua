@@ -1,4 +1,4 @@
-﻿return {
+return {
 	[242400] = "FUYINGYINGHUA24",
 	[251100] = "MIWUZHIXIA1",
 	[247500] = "MAOZIHUODONG16",

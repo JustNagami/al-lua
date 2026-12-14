@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SecretsAbyssMainPage", import("view.activity.CorePage.CoreActivityPage"))
+local var_0_0 = class("SecretsAbyssMainPage", import("view.activity.CorePage.CoreActivityPage"))
 local var_0_1 = 71165
 local var_0_2 = 50081
 local var_0_3 = 50081

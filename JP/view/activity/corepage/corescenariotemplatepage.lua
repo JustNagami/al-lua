@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CoreScenarioTemplatePage", import("view.base.BaseSubView"))
+local var_0_0 = class("CoreScenarioTemplatePage", import("view.base.BaseSubView"))
 local var_0_1 = import("Mgr/Pool/PoolPlural")
 
 var_0_0.LINE_COLOR = {

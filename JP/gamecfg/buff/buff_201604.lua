@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 3,
 	name = "2025约战联动 角色支援 夜刀神十香",
 	init_effect = "",

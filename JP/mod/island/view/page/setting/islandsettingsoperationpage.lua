@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandSettingsOperationPage", import("view.base.BaseSubView"))
+local var_0_0 = class("IslandSettingsOperationPage", import("view.base.BaseSubView"))
 
 var_0_0.CLD_RED = Color.New(0.6, 0.05, 0.05, 0.5)
 var_0_0.DEFAULT_GREY = Color.New(0.5, 0.5, 0.5, 0.5)

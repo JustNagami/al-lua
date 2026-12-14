@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SecondSummaryPage3", import(".SummaryAnimationPage"))
+local var_0_0 = class("SecondSummaryPage3", import(".SummaryAnimationPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	setActive(arg_1_0._tf:Find("propose_panel"), arg_1_0.summaryInfoVO.isProPose)

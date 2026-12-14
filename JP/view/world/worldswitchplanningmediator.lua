@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldSwitchPlanningMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("WorldSwitchPlanningMediator", import("view.base.ContextMediator"))
 
 var_0_0.OnConfirm = "WorldSwitchPlanningMediator.OnConfirm"
 var_0_0.OnMove = "WorldSwitchPlanningMediator.OnMove"

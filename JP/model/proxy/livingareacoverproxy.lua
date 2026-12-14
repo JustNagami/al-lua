@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LivingAreaCoverProxy", import(".NetProxy"))
+local var_0_0 = class("LivingAreaCoverProxy", import(".NetProxy"))
 
 var_0_0.ON_UPDATE = "LivingAreaCoverProxy:ON_UPDATE"
 

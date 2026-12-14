@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("HuanMengMainPtHybridPage", import(".TemplatePage.PreviewPtHybridTemplatePage"))
+local var_0_0 = class("HuanMengMainPtHybridPage", import(".TemplatePage.PreviewPtHybridTemplatePage"))
 
 function var_0_0.OnUpdateFlush(arg_1_0)
 	var_0_0.super.OnUpdateFlush(arg_1_0)

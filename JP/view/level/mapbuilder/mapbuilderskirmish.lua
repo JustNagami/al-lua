@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MapBuilderSkirmish", import(".MapBuilderPermanent"))
+local var_0_0 = class("MapBuilderSkirmish", import(".MapBuilderPermanent"))
 
 function var_0_0.GetType(arg_1_0)
 	return MapBuilder.TYPESKIRMISH

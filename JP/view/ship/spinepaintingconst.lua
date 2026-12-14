@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SpinePaintingConst")
+local var_0_0 = class("SpinePaintingConst")
 
 var_0_0.painting_lit_data = {
 	qisheng_3 = {

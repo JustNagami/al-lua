@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FetchSecondaryPasswordCommand", pm.SimpleCommand)
+local var_0_0 = class("FetchSecondaryPasswordCommand", pm.SimpleCommand)
 
 function var_0_0.execute(arg_1_0, arg_1_1)
 	pg.UIMgr.GetInstance():LoadingOn()

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("StarSeaFramePage", import(".TemplatePage.NewFrameTemplatePage"))
+local var_0_0 = class("StarSeaFramePage", import(".TemplatePage.NewFrameTemplatePage"))
 
 function var_0_0.OnFirstFlush(arg_1_0)
 	for iter_1_0, iter_1_1 in ipairs(arg_1_0.phases) do

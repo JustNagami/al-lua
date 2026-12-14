@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "召唤物飞剑龙持续时间",
 	time = 12,

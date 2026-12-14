@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SenrankaguraPtPage", import(".TemplatePage.PtTemplatePage"))
+local var_0_0 = class("SenrankaguraPtPage", import(".TemplatePage.PtTemplatePage"))
 local var_0_1 = {
 	1,
 	9,

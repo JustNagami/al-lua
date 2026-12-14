@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateSchedulePlanCard")
+local var_0_0 = class("EducateSchedulePlanCard")
 local var_0_1 = {
 	top = 0,
 	spacing = 8,

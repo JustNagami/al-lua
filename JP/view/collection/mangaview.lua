@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MangaView", import("..base.BaseSubView"))
+local var_0_0 = class("MangaView", import("..base.BaseSubView"))
 
 var_0_0.MangaGroupName = "MANGA"
 

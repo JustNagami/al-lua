@@ -1,4 +1,4 @@
-﻿return {
+return {
 	dialogbox = 3,
 	mode = 2,
 	once = true,

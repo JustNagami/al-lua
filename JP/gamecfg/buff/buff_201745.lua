@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 30,
 	name = "2026DOA三期 EX普通 召唤激光发射器",
 	init_effect = "",

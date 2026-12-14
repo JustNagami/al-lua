@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "二刀流·夕照",
 	time = 5,

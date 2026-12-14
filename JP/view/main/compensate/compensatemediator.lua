@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CompensateMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("CompensateMediator", import("view.base.ContextMediator"))
 
 var_0_0.ON_GET_REWARD = "CompensateMediator.ON_GET_REWARD"
 

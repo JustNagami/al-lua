@@ -1,1 +1,1 @@
-﻿return (class("ExpoTicketTaskRePage", import("view.activity.subPages.ExpoTicketTaskPage")))
+return (class("ExpoTicketTaskRePage", import("view.activity.subPages.ExpoTicketTaskPage")))

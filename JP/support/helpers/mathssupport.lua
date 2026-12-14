@@ -1,4 +1,4 @@
-﻿function uuid()
+function uuid()
 	local var_1_0 = "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx"
 
 	return string.gsub(var_1_0, "[xy]", function(arg_2_0)

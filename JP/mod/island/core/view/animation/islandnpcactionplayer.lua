@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandNpcActionPlayer", import("..IslandBaseUnit"))
+local var_0_0 = class("IslandNpcActionPlayer", import("..IslandBaseUnit"))
 
 function var_0_0.Resopon(arg_1_0, arg_1_1, arg_1_2, arg_1_3)
 	if not arg_1_1 or not arg_1_2 then

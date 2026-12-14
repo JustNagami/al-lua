@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 3,
 	name = "EX使我方后排不受触底伤害",
 	init_effect = "",

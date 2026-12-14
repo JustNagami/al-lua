@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldMapCell", import("...BaseEntity"))
+local var_0_0 = class("WorldMapCell", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	terrainDir = "number",

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandInventoryPage", import("...base.IslandBasePage"))
+local var_0_0 = class("IslandInventoryPage", import("...base.IslandBasePage"))
 local var_0_1 = 101
 local var_0_2 = 102
 local var_0_3 = 103

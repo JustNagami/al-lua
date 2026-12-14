@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReversePacmanRouteGraph")
+local var_0_0 = class("ReversePacmanRouteGraph")
 local var_0_1 = {
 	ReversePacmanConst.DIR.UP,
 	ReversePacmanConst.DIR.RIGHT,

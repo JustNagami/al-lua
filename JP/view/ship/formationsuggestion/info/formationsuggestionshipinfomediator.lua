@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("FormationSuggestionShipInfoMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("FormationSuggestionShipInfoMediator", import("view.base.ContextMediator"))
 
 var_0_0.JUMP_TO_SCENE = "FormationSuggestionShipInfoMediator::JUMP_TO_SCENE"
 

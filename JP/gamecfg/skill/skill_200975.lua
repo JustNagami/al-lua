@@ -1,4 +1,4 @@
-﻿return {
+return {
 	uiEffect = "",
 	name = "2024 斯特拉斯堡活动EX 开场提示语",
 	painting = 0,

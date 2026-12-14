@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.world_joint_boss_template = rawget(pg, "world_joint_boss_template") or setmetatable({
 	__name = "world_joint_boss_template"
 }, confNEO)

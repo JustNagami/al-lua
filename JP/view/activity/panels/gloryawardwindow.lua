@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GloryAwardWindow", import(".PtAwardWindow"))
+local var_0_0 = class("GloryAwardWindow", import(".PtAwardWindow"))
 
 local function var_0_1(arg_1_0)
 	local var_1_0 = arg_1_0.taskList

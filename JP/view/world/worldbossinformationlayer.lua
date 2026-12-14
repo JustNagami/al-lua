@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldBossInformationLayer", import("view.base.BaseUI"))
+local var_0_0 = class("WorldBossInformationLayer", import("view.base.BaseUI"))
 local var_0_1 = 25
 local var_0_2 = 7.2
 

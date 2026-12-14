@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildThemePage", import("...base.GuildBasePage"))
+local var_0_0 = class("GuildThemePage", import("...base.GuildBasePage"))
 
 function var_0_0.getTargetUI(arg_1_0)
 	if getProxy(SettingsProxy):IsMellowStyle() then

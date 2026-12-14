@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DockyardShipItem")
+local var_0_0 = class("DockyardShipItem")
 
 var_0_0.DetailType0 = 0
 var_0_0.DetailType1 = 1

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MonopolyCar2024Const")
+local var_0_0 = class("MonopolyCar2024Const")
 
 var_0_0.mapDic = {
 	{

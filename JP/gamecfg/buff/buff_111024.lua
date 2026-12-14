@@ -1,4 +1,4 @@
-﻿return {
+return {
 	color = "yellow",
 	name = "",
 	time = 1,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PlayerProxy", import(".NetProxy"))
+local var_0_0 = class("PlayerProxy", import(".NetProxy"))
 
 var_0_0.UPDATED = "PlayerProxy.UPDATED"
 

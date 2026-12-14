@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandFirmOrder", import(".IslandOrder"))
+local var_0_0 = class("IslandFirmOrder", import(".IslandOrder"))
 
 var_0_0.FIRM_ORDER_TYPE_COMMON = 1
 var_0_0.FIRM_ORDER_TYPE_URGENCY = 2

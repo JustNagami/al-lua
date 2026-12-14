@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("LevelEliteFleetPanel", import("..base.BasePanel"))
+local var_0_0 = class("LevelEliteFleetPanel", import("..base.BasePanel"))
 local var_0_1 = {
 	vanguard = 1,
 	submarine = 3,

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dInsMainLayer", import("...base.BaseUI"))
+local var_0_0 = class("Dorm3dInsMainLayer", import("...base.BaseUI"))
 
 var_0_0.OPEN_INS = "Dorm3dInsMainLayer.OPEN_INS"
 var_0_0.OPEN_CHAT = "Dorm3dInsMainLayer.OPEN_CHAT"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CutFruitGameView", import("..BaseMiniGameView"))
+local var_0_0 = class("CutFruitGameView", import("..BaseMiniGameView"))
 
 var_0_0.EVENT_DIRECT = "CutFruitGameView:EVENT_DIRECT"
 

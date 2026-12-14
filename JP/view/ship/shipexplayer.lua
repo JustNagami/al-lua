@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipExpLayer", import("..base.BaseUI"))
+local var_0_0 = class("ShipExpLayer", import("..base.BaseUI"))
 
 var_0_0.TypeDefault = 0
 var_0_0.TypeClass = 1

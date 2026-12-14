@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewEducateFSM")
+local var_0_0 = class("NewEducateFSM")
 
 var_0_0.STYSTEM = {
 	PLAN = 5,

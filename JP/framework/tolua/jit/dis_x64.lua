@@ -1,4 +1,4 @@
-﻿local var_0_0 = require((string.match(..., ".*%.") or "") .. "dis_x86")
+local var_0_0 = require((string.match(..., ".*%.") or "") .. "dis_x86")
 
 return {
 	create = var_0_0.create64,

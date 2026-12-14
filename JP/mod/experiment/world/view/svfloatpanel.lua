@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SVFloatPanel", import("view.base.BaseSubView"))
+local var_0_0 = class("SVFloatPanel", import("view.base.BaseSubView"))
 
 var_0_0.ShowView = "SVFloatPanel.ShowView"
 var_0_0.HideView = "SVFloatPanel.HideView"

@@ -1,1 +1,1 @@
-﻿return (class("LuminousFramePage", import("view.activity.subPages.SaDingFrameRePage")))
+return (class("LuminousFramePage", import("view.activity.subPages.SaDingFrameRePage")))

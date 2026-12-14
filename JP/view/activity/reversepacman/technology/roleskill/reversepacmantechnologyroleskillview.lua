@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReversePacmanTechnologyRoleSkillView", import("view.base.BasePanel"))
+local var_0_0 = class("ReversePacmanTechnologyRoleSkillView", import("view.base.BasePanel"))
 
 var_0_0.BUY_SHOP_ITEM_SUCCESS = "ReversePacmanTechnologyRoleSkillView::BUY_SHOP_ITEM_SUCCESS"
 var_0_0.REFRESH_ITEM_CNT = "ReversePacmanTechnologyRoleSkillView::REFRESH_ITEM_CNT"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandMainBtnTipHelper")
+local var_0_0 = class("IslandMainBtnTipHelper")
 
 function var_0_0.IsTip(arg_1_0)
 	return switch(arg_1_0, {

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	init_effect = "",
 	name = "ERROR十三世-检查装备人",
 	time = 0,

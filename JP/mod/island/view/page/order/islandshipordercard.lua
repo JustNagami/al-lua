@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandShipOrderCard")
+local var_0_0 = class("IslandShipOrderCard")
 local var_0_1 = Color.New(0.2235294117647059, 0.7450980392156863, 1, 1)
 local var_0_2 = Color.New(0.8274509803921568, 0.8274509803921568, 0.8274509803921568, 1)
 local var_0_3 = Color.New(0.8588235294117647, 0.8588235294117647, 0.8588235294117647, 1)

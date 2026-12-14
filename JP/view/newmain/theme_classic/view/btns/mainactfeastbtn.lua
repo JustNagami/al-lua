@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MainActFeastBtn", import(".MainBaseActivityBtn"))
+local var_0_0 = class("MainActFeastBtn", import(".MainBaseActivityBtn"))
 
 function var_0_0.InShowTime(arg_1_0)
 	local var_1_0 = getProxy(ActivityProxy):getActivityByType(ActivityConst.ACTIVITY_TYPE_FEAST)

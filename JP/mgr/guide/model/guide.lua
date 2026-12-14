@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Guide")
+local var_0_0 = class("Guide")
 
 function var_0_0.Data2GuideStep(arg_1_0, arg_1_1)
 	if arg_1_1.hideui then

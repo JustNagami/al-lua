@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DecodeGameModel")
+local var_0_0 = class("DecodeGameModel")
 
 function var_0_0.SetData(arg_1_0, arg_1_1)
 	arg_1_0.data = arg_1_1

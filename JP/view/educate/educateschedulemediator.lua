@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EducateScheduleMediator", import(".base.EducateContextMediator"))
+local var_0_0 = class("EducateScheduleMediator", import(".base.EducateContextMediator"))
 
 var_0_0.GET_PLANS = "GET_PLANS"
 var_0_0.OPEN_FILTER_LAYER = "OPEN_FILTER_LAYER"

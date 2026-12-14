@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.chapter_boom = rawget(pg, "chapter_boom") or setmetatable({
 	__name = "chapter_boom"
 }, confNEO)

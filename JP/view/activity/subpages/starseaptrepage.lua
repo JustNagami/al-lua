@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("StarSeaPtRePage", import(".TemplatePage.NewPtTemplatePage"))
+local var_0_0 = class("StarSeaPtRePage", import(".TemplatePage.NewPtTemplatePage"))
 
 function var_0_0.UpdateAward(arg_1_0, arg_1_1, arg_1_2)
 	local var_1_0 = arg_1_1 + 1

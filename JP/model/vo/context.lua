@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Context")
+local var_0_0 = class("Context")
 
 var_0_0.TRANS_TYPE = {
 	CROSS = 1,

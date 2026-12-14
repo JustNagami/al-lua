@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PopularityVoteAwardMainTaskPanel", import("view.base.BaseSubView"))
+local var_0_0 = class("PopularityVoteAwardMainTaskPanel", import("view.base.BaseSubView"))
 local var_0_1 = Vector2(23.7, 0)
 local var_0_2 = Color.NewHex("#4172FF")
 local var_0_3 = Color.NewHex("#5C83AC")

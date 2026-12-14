@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BillboardScene", import("..base.BaseUI"))
+local var_0_0 = class("BillboardScene", import("..base.BaseUI"))
 
 var_0_0.SINGLE_SHOW = {
 	PowerRank.TYPE_EXTRA_CHAPTER,

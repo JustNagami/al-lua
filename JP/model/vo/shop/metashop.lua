@@ -1,1 +1,1 @@
-﻿return (class("MetaShop", import(".ActivitySelectableShop")))
+return (class("MetaShop", import(".ActivitySelectableShop")))

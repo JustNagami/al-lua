@@ -1,4 +1,4 @@
-﻿local var_0_0 = {
+local var_0_0 = {
 	GetTaskIDList = function()
 		local var_1_0 = {}
 

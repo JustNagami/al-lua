@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChargeItemPanelLayer", import("...base.BaseUI"))
+local var_0_0 = class("ChargeItemPanelLayer", import("...base.BaseUI"))
 
 function var_0_0.getUIName(arg_1_0)
 	local var_1_0 = arg_1_0.contextData.panelConfig

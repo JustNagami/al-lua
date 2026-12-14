@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("PaintingFadeManager")
+local var_0_0 = class("PaintingFadeManager")
 local var_0_1 = 1
 local var_0_2 = 0.3
 local var_0_3 = 0.3

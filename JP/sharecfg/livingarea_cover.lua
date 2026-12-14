@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.livingarea_cover = rawget(pg, "livingarea_cover") or setmetatable({
 	__name = "livingarea_cover"
 }, confNEO)

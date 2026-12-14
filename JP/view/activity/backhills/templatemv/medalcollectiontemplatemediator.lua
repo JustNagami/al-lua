@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MedalCollectionTemplateMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("MedalCollectionTemplateMediator", import("view.base.ContextMediator"))
 
 var_0_0.MEMORYBOOK_UNLOCK = "MEMORYBOOK_UNLOCK"
 var_0_0.MEMORYBOOK_GO = "MEMORYBOOK_GO"

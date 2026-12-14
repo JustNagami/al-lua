@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BeachGamePage", import("view.base.BaseActivityPage"))
+local var_0_0 = class("BeachGamePage", import("view.base.BaseActivityPage"))
 
 var_0_0.MINIGAME_HUB_ID = 37
 var_0_0.MINIGAME_ID = 44

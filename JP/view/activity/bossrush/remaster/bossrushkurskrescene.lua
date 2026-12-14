@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossRushKurskReScene", import("..BossRushKurskScene"))
+local var_0_0 = class("BossRushKurskReScene", import("..BossRushKurskScene"))
 local var_0_1 = {
 	buff_time = "stop",
 	unlock_story = "",

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EquipmentTransformTreeScene", import("view.base.BaseUI"))
+local var_0_0 = class("EquipmentTransformTreeScene", import("view.base.BaseUI"))
 local var_0_1 = require("Mgr/Pool/PoolPlural")
 local var_0_2 = "ui/EquipmentTransformTreeUI_atlas"
 

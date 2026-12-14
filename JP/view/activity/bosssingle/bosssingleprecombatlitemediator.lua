@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BossSinglePreCombatLiteMediator", import(".BossSinglePreCombatMediator"))
+local var_0_0 = class("BossSinglePreCombatLiteMediator", import(".BossSinglePreCombatMediator"))
 
 var_0_0.ON_START = "PreCombatMediator:ON_START"
 var_0_0.ON_COMMIT_EDIT = "PreCombatMediator:ON_COMMIT_EDIT"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ManualSignActivity", import("model.vo.Activity"))
+local var_0_0 = class("ManualSignActivity", import("model.vo.Activity"))
 
 var_0_0.OP_SIGN = 1
 var_0_0.OP_GET_AWARD = 2

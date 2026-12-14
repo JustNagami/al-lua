@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MonopolyCar2024Page", import("view.base.BaseActivityPage"))
+local var_0_0 = class("MonopolyCar2024Page", import("view.base.BaseActivityPage"))
 
 function var_0_0.OnInit(arg_1_0)
 	arg_1_0.startBtn = arg_1_0._tf:Find("AD/start")

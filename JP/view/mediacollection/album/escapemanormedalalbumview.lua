@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("EscapeManorMedalAlbumView", import(".MedalAlbumTemplateView"))
+local var_0_0 = class("EscapeManorMedalAlbumView", import(".MedalAlbumTemplateView"))
 
 var_0_0.GROUP_ID = 51078
 var_0_0.setColorstateText = "#817678"

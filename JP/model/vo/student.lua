@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Student", import(".BaseVO"))
+local var_0_0 = class("Student", import(".BaseVO"))
 
 var_0_0.WAIT = 1
 var_0_0.ATTEND = 2

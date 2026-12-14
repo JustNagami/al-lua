@@ -1,1 +1,1 @@
-﻿return (class("ReproductionHornetLoginRePage", import(".TemplatePage.LightLoginTemplatePage")))
+return (class("ReproductionHornetLoginRePage", import(".TemplatePage.LightLoginTemplatePage")))

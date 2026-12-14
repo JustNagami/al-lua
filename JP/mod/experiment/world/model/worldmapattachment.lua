@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("WorldMapAttachment", import("...BaseEntity"))
+local var_0_0 = class("WorldMapAttachment", import("...BaseEntity"))
 
 var_0_0.Fields = {
 	config = "table",

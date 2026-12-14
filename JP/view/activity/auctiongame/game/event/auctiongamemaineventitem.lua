@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AuctionGameMainEventItem", import("view.base.BasePanel"))
+local var_0_0 = class("AuctionGameMainEventItem", import("view.base.BasePanel"))
 
 var_0_0.AUCTION_GAME_SELECTED_EVENT = "AuctionGameMainEventItem::AUCTION_GAME_SELECTED_EVENT"
 

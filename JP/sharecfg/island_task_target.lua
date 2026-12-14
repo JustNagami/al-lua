@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.island_task_target = rawget(pg, "island_task_target") or setmetatable({
 	__name = "island_task_target"
 }, confNEO)

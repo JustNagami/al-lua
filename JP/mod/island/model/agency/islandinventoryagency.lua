@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandInventoryAgency", import(".IslandBaseAgency"))
+local var_0_0 = class("IslandInventoryAgency", import(".IslandBaseAgency"))
 
 var_0_0.ADD_ITEM = "IslandInventoryAgency.ADD_ITEM"
 var_0_0.REMOVE_ITEM = "IslandInventoryAgency.REMOVE_ITEM"

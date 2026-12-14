@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewCommanderSkillLayer", import(".CommanderSkillLayer"))
+local var_0_0 = class("NewCommanderSkillLayer", import(".CommanderSkillLayer"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "NewCommanderSkillUI"

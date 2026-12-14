@@ -1,4 +1,4 @@
-﻿local var_0_0 = import("...patterns.observer.Notifier")
+local var_0_0 = import("...patterns.observer.Notifier")
 local var_0_1 = class("FSMInjector", var_0_0)
 local var_0_2 = import(".StateMachine")
 local var_0_3 = import(".State")

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewYearShrineBuffView", import(".ShrineBuffView"))
+local var_0_0 = class("NewYearShrineBuffView", import(".ShrineBuffView"))
 
 function var_0_0.getUIName(arg_1_0)
 	return "NewYearShrineBuff"

@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("RoomIKSessionBuilder")
+local var_0_0 = class("RoomIKSessionBuilder")
 
 local function var_0_1(arg_1_0, arg_1_1)
 	if arg_1_1 then

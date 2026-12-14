@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dInsProxy", import(".NetProxy"))
+local var_0_0 = class("Dorm3dInsProxy", import(".NetProxy"))
 
 var_0_0.UNLOCK_TYPE_CHAT = 1
 var_0_0.UNLOCK_TYPE_PHONE = 2

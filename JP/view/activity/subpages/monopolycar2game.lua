@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("MonopolyCar2Game")
+local var_0_0 = class("MonopolyCar2Game")
 local var_0_1 = 100
 local var_0_2 = 50
 local var_0_3 = "xinnongpaoche"

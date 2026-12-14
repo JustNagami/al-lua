@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ReversePacmanRole")
+local var_0_0 = class("ReversePacmanRole")
 
 var_0_0.MAX_SPEED = 400
 var_0_0.MOVE_TYPE = {

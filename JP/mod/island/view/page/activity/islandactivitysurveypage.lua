@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandActivitySurveyPage", import("Mod.Island.View.page.activity.IslandBaseActivityPage"))
+local var_0_0 = class("IslandActivitySurveyPage", import("Mod.Island.View.page.activity.IslandBaseActivityPage"))
 
 function var_0_0.SetEnterTag(arg_1_0)
 	PlayerPrefs.SetInt("survey_enter_" .. tostring(arg_1_0), 1)

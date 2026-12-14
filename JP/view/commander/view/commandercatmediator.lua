@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("CommanderCatMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("CommanderCatMediator", import("view.base.ContextMediator"))
 
 var_0_0.RESERVE_BOX = "CommanderCatMediator:RESERVE_BOX"
 var_0_0.OPEN_HOME = "CommanderCatMediator:OPEN_HOME"

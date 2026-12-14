@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2026信标BOSS 布里斯托尔meta 维度追猎 清除跟随效果及改变自身显示",
 	init_effect = "",

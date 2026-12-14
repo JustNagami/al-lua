@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandOtherCardMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("IslandOtherCardMediator", import("view.base.ContextMediator"))
 
 var_0_0.GIVE_CARD_LIKE = "IslandOtherCardMediator.GIVE_CARD_LIKE"
 var_0_0.GIVE_CARD_LABEL = "IslandOtherCardMediator.GIVE_CARD_LABEL"

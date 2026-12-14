@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("NewBattleResultDisplayPaintingsPage", import("view.base.BaseSubView"))
+local var_0_0 = class("NewBattleResultDisplayPaintingsPage", import("view.base.BaseSubView"))
 local var_0_1 = 6
 local var_0_2 = 295
 

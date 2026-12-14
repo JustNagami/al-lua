@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("SharedIslandOtherCardPage", import("Mod.Island.View.page.card.IslandOtherCardPage"))
+local var_0_0 = class("SharedIslandOtherCardPage", import("Mod.Island.View.page.card.IslandOtherCardPage"))
 
 function var_0_0.AddSubLayers(arg_1_0, arg_1_1)
 	local var_1_0 = getProxy(ContextProxy):getCurrentContext():getContextByMediator(SharedIslandMediator)

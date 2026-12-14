@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChapterAutoCommission", import("model.vo.BaseVO"))
+local var_0_0 = class("ChapterAutoCommission", import("model.vo.BaseVO"))
 
 var_0_0.EXP_BOOK_ID = 16501
 

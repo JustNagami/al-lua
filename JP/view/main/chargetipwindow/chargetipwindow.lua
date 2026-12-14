@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ChargeTipWindow", import("view.base.BaseSubView"))
+local var_0_0 = class("ChargeTipWindow", import("view.base.BaseSubView"))
 
 var_0_0.TYPE_MONTH_CARD = "MonthCard"
 var_0_0.TYPE_GIFTPACKAGE = "GiftPackage"

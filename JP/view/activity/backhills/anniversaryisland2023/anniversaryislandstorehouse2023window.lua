@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AnniversaryIslandStoreHouse2023Window", import("view.base.BaseUI"))
+local var_0_0 = class("AnniversaryIslandStoreHouse2023Window", import("view.base.BaseUI"))
 
 function var_0_0.Ctor(arg_1_0)
 	var_0_0.super.Ctor(arg_1_0)

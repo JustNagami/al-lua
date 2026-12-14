@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("HelenaLoginPage", import("view.activity.CorePage.CoreLoginTemplatePage"))
+local var_0_0 = class("HelenaLoginPage", import("view.activity.CorePage.CoreLoginTemplatePage"))
 
 function var_0_0.OnDataSetting(arg_1_0)
 	arg_1_0.nday = 0

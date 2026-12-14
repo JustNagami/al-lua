@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandBuffType")
+local var_0_0 = class("IslandBuffType")
 
 var_0_0.SHIP_ATTR = 1
 var_0_0.SHIP_POWER_RECOVER = 2

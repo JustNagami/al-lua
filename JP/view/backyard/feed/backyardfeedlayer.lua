@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("BackyardFeedLayer", import("...base.BaseUI"))
+local var_0_0 = class("BackyardFeedLayer", import("...base.BaseUI"))
 local var_0_1 = {
 	50001,
 	50002,

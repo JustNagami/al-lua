@@ -1,4 +1,4 @@
-﻿return {
+return {
 	{
 		characterId = 30311,
 		say = "指揮官、釣りに適した渓流を見つけた"

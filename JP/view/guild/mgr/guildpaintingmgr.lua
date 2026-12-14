@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.GuildPaintingMgr = singletonClass("GuildPaintingMgr")
 
 local var_0_0 = pg.GuildPaintingMgr

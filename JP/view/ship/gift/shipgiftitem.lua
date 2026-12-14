@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ShipGiftItem", import("view.base.BasePanel"))
+local var_0_0 = class("ShipGiftItem", import("view.base.BasePanel"))
 
 var_0_0.SELECT_ITEM = "ShipGiftItem::selectItem"
 var_0_0.REFRESH_USE_ITEM_CNT = "ShipGiftItem::refreshUseItemCnt"

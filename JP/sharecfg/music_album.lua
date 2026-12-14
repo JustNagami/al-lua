@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.music_album = rawget(pg, "music_album") or setmetatable({
 	__name = "music_album"
 }, confNEO)

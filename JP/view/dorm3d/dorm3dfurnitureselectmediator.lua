@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("Dorm3dFurnitureSelectMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("Dorm3dFurnitureSelectMediator", import("view.base.ContextMediator"))
 
 var_0_0.SHOW_CONFIRM_WINDOW = "SHOW_CONFIRM_WINDOW"
 var_0_0.SHOW_FURNITURE_ACESSES = "SHOW_FURNITURE_ACESSES"

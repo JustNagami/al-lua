@@ -1,4 +1,4 @@
-﻿function tf(arg_1_0)
+function tf(arg_1_0)
 	return arg_1_0.transform
 end
 

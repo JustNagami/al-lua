@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("AterialYumiaCoreBuffMediator", import("view.base.ContextMediator"))
+local var_0_0 = class("AterialYumiaCoreBuffMediator", import("view.base.ContextMediator"))
 
 var_0_0.SUBMIT_TASK = "AterialYumiaCoreBuffMediator.SUBMIT_TASK"
 

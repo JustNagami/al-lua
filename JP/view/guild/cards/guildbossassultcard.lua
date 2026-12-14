@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildBossAssultCard")
+local var_0_0 = class("GuildBossAssultCard")
 
 function var_0_0.Ctor(arg_1_0, arg_1_1)
 	arg_1_0._tr = tf(arg_1_1)

@@ -1,4 +1,4 @@
-﻿return {
+return {
 	time = 0,
 	name = "2026虎UR活动 剧情战 无限回血",
 	init_effect = "",

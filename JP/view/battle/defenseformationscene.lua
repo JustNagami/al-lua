@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("DefenseFormationScene", import("..base.BaseUI"))
+local var_0_0 = class("DefenseFormationScene", import("..base.BaseUI"))
 
 var_0_0.RADIUS = 60
 var_0_0.LONGPRESS_Y = 30

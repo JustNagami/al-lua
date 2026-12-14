@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("ArmorType")
+local var_0_0 = class("ArmorType")
 
 var_0_0.Light = 1
 var_0_0.Medium = 2

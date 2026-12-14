@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("GuildTask", import("..BaseVO"))
+local var_0_0 = class("GuildTask", import("..BaseVO"))
 
 var_0_0.STATE_EMPTY = 0
 var_0_0.STATE_ONGOING = 2

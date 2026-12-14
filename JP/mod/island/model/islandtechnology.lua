@@ -1,4 +1,4 @@
-﻿local var_0_0 = class("IslandTechnology", import("model.vo.BaseVO"))
+local var_0_0 = class("IslandTechnology", import("model.vo.BaseVO"))
 
 var_0_0.STATUS = {
 	NORMAL = "normal",

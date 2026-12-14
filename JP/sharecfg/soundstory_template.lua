@@ -1,4 +1,4 @@
-﻿pg = pg or {}
+pg = pg or {}
 pg.soundstory_template = rawget(pg, "soundstory_template") or setmetatable({
 	__name = "soundstory_template"
 }, confNEO)

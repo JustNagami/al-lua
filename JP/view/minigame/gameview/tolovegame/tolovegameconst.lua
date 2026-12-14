@@ -1,4 +1,4 @@
-﻿this = class("ToLoveGameConst")
+this = class("ToLoveGameConst")
 this.gameTime = 117
 this.motionTime = 4
 this.bombBlastTime = 0.3
