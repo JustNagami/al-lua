@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -24,20 +24,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_2",
 			hidePaintObj = true,
-			say = "离开凉亭后，我们在{namecode:91:赤城}的带领下再度出发了。",
 			bgm = "story-tiancheng",
+			say = "离开凉亭后，我们在{namecode:91:赤城}的带领下再度出发了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_2",
 			hidePaintObj = true,
 			say = "这一次她没有再绕路，而是径直进入了颇具规模的{namecode:161:天城}宅邸中。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_2",
 			hidePaintObj = true,
 			say = "一路之上，{namecode:96:瑞鹤}和{namecode:179:龙凤}对所有见到的景象都感到非常好奇。",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_2",
 			hidePaintObj = true,
 			say = "毕竟进入世界切片之中，就如同回到了过去的世界一般。",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_2",
 			hidePaintObj = true,
 			say = "不过因为{namecode:91:赤城}散发出的气压愈发强大，二人总算是勉强维持着表面上的认真与严肃。",
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_2",
 			hidePaintObj = true,
 			say = "孟菲斯和海伦娜则继续维持着进入世界切片后就不自觉间形成的默契——走在一个离我最近又距离{namecode:91:赤城}最远的位置。",
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_2",
 			hidePaintObj = true,
 			say = "穿过几道围墙，又经过一段宽广的道路后，{namecode:91:赤城}突然停了下来。",
@@ -115,27 +115,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_191",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_191",
 			say = "门内，依稀有两个不同的声音传出。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "一个柔和而沉稳，另一个则凌厉中带着几分不甘。",
@@ -173,10 +173,10 @@ return {
 			portrait = 305070,
 			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
+			bgName = "star_level_bg_191",
 			actor = 305070,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_191",
+			hidePaintObj = true,
 			say = "可恶……又败给你的诡计了！",
 			typewriter = {
 				speed = 0.05,
@@ -192,10 +192,10 @@ return {
 			portrait = 305070,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 305070,
 			nameColor = "#A9F548FF",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "再来——！",
 			typewriter = {
 				speed = 0.05,
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_191",
 			hidePaintObj = true,
 			say = "虽然是陌生的声音，不过在看到{namecode:91:赤城}如同触电般僵住的表情时，答案已经呼之欲出了。",
@@ -282,9 +282,9 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
-			mode = 1,
 			bgName = "bg_canghongzhiyan_cg4",
+			mode = 1,
+			hidePainting = true,
 			bgm = "main-newyear",
 			sequence = {
 				{
@@ -293,17 +293,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -311,8 +311,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg4",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -328,8 +328,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg4",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -340,8 +340,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg4",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -397,8 +397,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg4",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -409,8 +409,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg4",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -421,29 +421,29 @@ return {
 			}
 		},
 		{
-			actor = 305070,
-			side = 2,
 			bgName = "bg_canghongzhiyan_cg5",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
+			side = 2,
 			hidePainting = true,
+			actor = 305070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "喂——你这人怎么回事！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -469,13 +469,13 @@ return {
 			}
 		},
 		{
-			actor = 307010,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg5",
+			dir = 1,
+			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呜……呜呜……呜呜呜……",
 			typewriter = {
 				speed = 0.05,
@@ -576,8 +576,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg5",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -588,8 +588,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg5",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -600,8 +600,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg5",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -612,8 +612,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg5",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -624,8 +624,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg5",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -636,8 +636,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg5",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -773,8 +773,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg5",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -785,8 +785,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg5",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -797,8 +797,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg5",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -809,8 +809,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg5",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -824,10 +824,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_cg5",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 305070,
 			nameColor = "#A9F548FF",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "呃……我今天是不是来得不是时候？",
 			typewriter = {
 				speed = 0.05,
@@ -838,10 +838,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_canghongzhiyan_cg5",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 305070,
 			nameColor = "#A9F548FF",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "要不……你们先忙，我先走啦？",
 			typewriter = {
 				speed = 0.05,
@@ -849,8 +849,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg5",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -861,8 +861,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg5",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -928,12 +928,12 @@ return {
 			}
 		},
 		{
-			actor = 305070,
-			side = 2,
 			bgName = "bg_canghongzhiyan_cg5",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
+			side = 2,
 			hidePainting = true,
+			actor = 305070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "喂、你是睡坏脑子了么，你说的话我一句都听不懂！",
 			typewriter = {
 				speed = 0.05,
@@ -949,10 +949,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_cg5",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 305070,
 			nameColor = "#A9F548FF",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "{namecode:161:天城}……快来管管这个疯女人！",
 			typewriter = {
 				speed = 0.05,
@@ -968,10 +968,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_cg5",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 305070,
 			nameColor = "#A9F548FF",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "黏着你就算了，怎么还黏到我身上来了！",
 			typewriter = {
 				speed = 0.05,
@@ -1014,8 +1014,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg5",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -1029,10 +1029,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_cg5",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 305070,
 			nameColor = "#A9F548FF",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "（她竟悲伤至此……？）",
 			typewriter = {
 				speed = 0.05,
@@ -1043,10 +1043,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_cg5",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 305070,
 			nameColor = "#A9F548FF",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "好了，好了。我不走了就是了……",
 			typewriter = {
 				speed = 0.05,
@@ -1057,10 +1057,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_cg5",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 305070,
 			nameColor = "#A9F548FF",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "你去你姐姐那边哭吧……我的衣服都被你弄湿了……",
 			typewriter = {
 				speed = 0.05,
@@ -1083,8 +1083,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg5",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -1095,8 +1095,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg5",
 			hidePaintObj = true,
 			hidePainting = true,

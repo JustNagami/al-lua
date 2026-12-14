@@ -9,9 +9,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			bgName = "star_level_bg_504",
 			bgm = "theme-tempest-up",
 			actor = 9600010,
 			nameColor = "#A9F548FF",
@@ -22,17 +22,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "“伟大的皇家财富”号上，皇家财富号发出了灵魂提问。",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "这时候我们才注意到了那个与维达一同被丢上甲板，然后自然而然混入人群的少女。",
@@ -92,11 +92,11 @@ return {
 			}
 		},
 		{
-			actor = 9600020,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "云墙守卫",
 			dir = 1,
+			actor = 9600020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯……？",
@@ -106,11 +106,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哦？我们居然有新人了？",
@@ -120,11 +120,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "竟然是新人……你好你好！我是皇家财富号，飓风船团的团长哦！",
@@ -134,11 +134,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "船团新人",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "原来是团长大人啊，你好你好！",
@@ -148,11 +148,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "寻宝猎人",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "海豚号……我记得寻宝猎人里有你这一号人物啊。",
@@ -162,11 +162,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我也听说过……没想到居然跟维达一样，也这么矮小呢~",
@@ -176,11 +176,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哇——！别碰我的帽子！",
@@ -205,11 +205,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "船团不是一直想扩员么……我看她千里迢迢而来，有诚意又可爱，就同意了。",
@@ -219,11 +219,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……千里迢迢而来？",
@@ -263,11 +263,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "船团新人",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "然后就被冈依沙瓦姐姐救下来了！",
@@ -277,11 +277,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "原来如此，没想到毫无干劲的维达成为了第一个为船团拓展成员的人呢。",
@@ -291,11 +291,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "啊——明明我一直有在到处发广告做宣传的……",
@@ -305,11 +305,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "倒不如说我们这些人里，第二难找到的就是维达了，亏你能找到！",
@@ -349,11 +349,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "最难找到的当然是——",
@@ -363,8 +363,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "在皇家财富号的引导下，活泼少女带着好奇的眼神看了过来。",
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "活泼少女激动地握住我的手，用力地晃了晃。",
@@ -445,8 +445,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "活泼少女歪了歪头，小小的眼睛，大大的疑惑。",
@@ -471,11 +471,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "总之你只要记住，我，皇家财富号，才是船团的大团长就是了！",
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "皇家财富号这次在介绍时，特意在“团长”前面加了一个“大”字。",
@@ -510,11 +510,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "船团新人",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "喔——",
@@ -524,8 +524,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "活泼少女似懂非懂地点了点头，然后被皇家财富号塞了一本厚厚的船团法典。",
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "就这样，规模得到扩大的船团重整队形，向着青春之泉遗迹的方向驶去了。",

@@ -1,22 +1,22 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DDAILYCONVERSATION21010",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DDAILYCONVERSATION21010",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 79902,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "尾巴？是线缆吧，它有很多功能的。",
 			typewriter = {
 				speed = 0.05,
@@ -52,11 +52,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 79902,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "不仅可以数据传输，还能做维修接口……",
 			typewriter = {
 				speed = 0.05,
@@ -92,11 +92,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 79902,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "缠住{dorm3d}？嗯……没有这样的特殊功能。",
 			typewriter = {
 				speed = 0.05,
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 79902,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "它就是，自己会这样。",
 			typewriter = {
 				speed = 0.05,

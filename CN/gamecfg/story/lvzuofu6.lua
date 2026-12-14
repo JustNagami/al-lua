@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"夺回甜蜜美梦！\n\n<size=45>六　深夜的守候</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "story-richang-8",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "港区·{namecode:461:吕佐夫}卧室",
-			bgm = "story-richang-8",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "躺在床上的{namecode:461:吕佐夫}，从黑暗中睁开了双眼。",
@@ -70,10 +70,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "因为不想再给指挥官添更多麻烦才选择了装睡什么的……",
 			typewriter = {
 				speed = 0.05,
@@ -84,10 +84,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "算了，再努力一下吧……",
 			typewriter = {
 				speed = 0.05,
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "也许是白天的散步起到了作用，少女在努力了一番后，终于陷入了朦胧之中。",
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "恍惚之中，好像又传来了房门被轻轻推开的声响。",
@@ -117,8 +117,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "隐约有熟悉的身影来到身边，又似乎只是不甚清醒的梦境。",
@@ -128,27 +128,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "又过了一会儿，{namecode:461:吕佐夫}再度睁开了双眼。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -172,10 +172,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过刚才我是做梦了吧……指挥官应该已经回去了……",
 			typewriter = {
 				speed = 0.05,
@@ -186,10 +186,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哎，要是刚才不装睡，直接开口让指挥官留下陪我会不会好一些呢。",
 			typewriter = {
 				speed = 0.05,
@@ -200,10 +200,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "要是指挥官在这里的话……",
 			typewriter = {
 				speed = 0.05,
@@ -211,8 +211,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "就在少女抱着鲨鱼抱枕胡思乱想时，忽然注意到门缝下透出的一丝光亮。",
@@ -225,10 +225,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸……这是……？",
 			typewriter = {
 				speed = 0.05,
@@ -236,8 +236,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "带着好奇和一丝期待，她轻手轻脚走出了卧室。",
@@ -247,27 +247,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_146",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_146",
 			say = "推开门的一瞬间，眼前的景象让{namecode:461:吕佐夫}怔住了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -278,10 +278,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（指……指挥官？）",
 			typewriter = {
 				speed = 0.05,
@@ -289,8 +289,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
 			hidePaintObj = true,
 			say = "台灯的暖光下，指挥官正趴在堆满文件的桌前沉沉睡去。",
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
 			hidePaintObj = true,
 			say = "平日里总是精神抖擞的面容此刻显得有些疲惫，却莫名让她感到安心。",
@@ -314,10 +314,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（原来……刚刚的不是梦吗？）",
 			typewriter = {
 				speed = 0.05,
@@ -328,10 +328,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（是在担心我又会睡不着，所以回去拿了文件又来守着吗……）",
 			typewriter = {
 				speed = 0.05,
@@ -342,10 +342,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（会有这么多工作，也都是因为要帮我解决失眠问题才积攒下来的……）",
 			typewriter = {
 				speed = 0.05,
@@ -356,10 +356,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……现在就换我来照顾你吧，指挥官~",
 			typewriter = {
 				speed = 0.05,
@@ -367,8 +367,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
 			hidePaintObj = true,
 			say = "她小声地说着，然后从沙发上拿起平时方便睡觉用的毯子，轻轻地盖在了指挥官身上。",
@@ -378,8 +378,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
 			hidePaintObj = true,
 			say = "随后小心翼翼地抽走未完成的文件，坐在了一旁开始处理。",
@@ -392,10 +392,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_146",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "虽然平时总是在偷懒……不过偶尔也要表现一下呢，这可是我自愿的哦♪",
 			typewriter = {
 				speed = 0.05,
@@ -403,8 +403,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
 			hidePaintObj = true,
 			say = "在月色与台灯的光芒之下，少女露出了连自己也不曾察觉的温柔微笑。",

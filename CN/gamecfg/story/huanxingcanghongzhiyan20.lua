@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -27,20 +27,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_192",
 			hidePaintObj = true,
-			say = "在决定变更计划后，我立刻告知了{namecode:161:天城}与{namecode:92:加贺}。",
 			bgm = "logo-amagi",
+			say = "在决定变更计划后，我立刻告知了{namecode:161:天城}与{namecode:92:加贺}。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_192",
 			hidePaintObj = true,
 			say = "{namecode:161:天城}在听到航空母舰的改装的计划后，表现出了浓厚的兴趣。",
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_192",
 			hidePaintObj = true,
 			say = "而{namecode:92:加贺}则表示现在这样的状态就挺好，还是不要改装成航空母舰了。",
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_192",
 			hidePaintObj = true,
 			say = "于是，时间来到了深夜，计划的准备工作已经完成了。",
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_192",
 			hidePaintObj = true,
 			say = "{namecode:182:信浓}正在调整神石的建造场地，进行着最后的准备工作。",
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_192",
 			hidePaintObj = true,
 			say = "这个时候，{namecode:161:天城}突然来访了——",
@@ -94,30 +94,30 @@ return {
 			}
 		},
 		{
-			actor = 304050,
-			side = 2,
 			bgName = "star_level_bg_192",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "指挥官，打扰到你了么？",
 			bgm = "theme-amagi-cv",
+			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "指挥官，打扰到你了么？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -140,10 +140,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_192",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "倒是没有。只是……突然有种心神不宁的感觉。",
 			typewriter = {
 				speed = 0.05,
@@ -204,10 +204,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_192",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "比逆转之前的世界，更多的悲伤……",
 			typewriter = {
 				speed = 0.05,
@@ -230,10 +230,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_192",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你真的相信有这样的世界存在么？",
 			typewriter = {
 				speed = 0.05,
@@ -256,10 +256,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_192",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……呵呵，还是相信，会比较好呢。",
 			typewriter = {
 				speed = 0.05,
@@ -283,10 +283,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_192",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而我在重生之后，也将尽我所能，与你们一同逆转更多人的命运。",
 			typewriter = {
 				speed = 0.05,
@@ -297,10 +297,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_192",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "直到世间的悲伤消失殆尽，直到这样一个完美世界出现的那一天。",
 			typewriter = {
 				speed = 0.05,
@@ -323,10 +323,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_192",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯。她既因我的离去而陷入深渊……那么，我就用重生后的双手，将她亲手拉回来。",
 			typewriter = {
 				speed = 0.05,
@@ -334,13 +334,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "star_level_bg_192",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "滴————",
 			soundeffect = "event:/ui/didi",
+			say = "滴————",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -350,10 +350,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_192",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官阁下，妾身这边的准备已经完成了。",
 			typewriter = {
 				speed = 0.05,
@@ -364,10 +364,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_192",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "看来心理准备的时间结束了呢。",
 			typewriter = {
 				speed = 0.05,

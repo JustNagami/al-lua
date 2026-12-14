@@ -9,11 +9,11 @@ return {
 		{
 			actor = 900520,
 			side = 2,
+			blackBg = true,
+			bgm = "story-darkplan",
 			nameColor = "#FEF15E",
 			hidePaintObj = true,
 			say = "怎么样，是不是和你想象中不一样？",
-			blackBg = true,
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -25,17 +25,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -115,12 +115,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "此处寂静无声，此处黯淡无光。",
-			hidePaintObj = true,
 			blackBg = true,
 			bgm = "story-startravel",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "此处寂静无声，此处黯淡无光。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -132,17 +132,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "此处广袤无际，此处浩瀚无疆。",
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "方位和时间似乎在此处失去了意义。",
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "我的意识，仿佛在被拉扯，被溶解……被塑造为无数细小的枝杈，分散在这片无垠的广袤与虚无中。",
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "在每一处细小枝杈的末端，我都看到了「毁灭」。",
@@ -194,27 +194,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_zhuiluo_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_zhuiluo_2",
 			say = "力竭的士兵，燃烧的战车，坠落的战舰，粉碎的高塔。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -222,8 +222,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "海啸、地震、幻光、火山、流星、毒雾。",
@@ -233,8 +233,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "还有那在大陆肆虐的黑色风暴，将海面与云层紧密相连的银色高墙……",
@@ -244,8 +244,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "枝杈彼此相连，编织出了整个世界。",
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "眼前的景色愈发清晰，我的意识正与这场浩劫融为一体——",
@@ -331,9 +331,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			blackBg = true,
 			rectOffset = {
 				700,
@@ -348,17 +348,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -369,11 +369,11 @@ return {
 			portrait = 102059,
 			side = 2,
 			bgName = "star_level_bg_493",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actorName = "海伦娜",
-			say = "这里是……",
 			bgm = "bgm-waterwave",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "这里是……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -383,17 +383,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 3,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 3,
 				dur = 3,
 				black = true,
+				delay = 3,
 				alpha = {
 					1,
 					0
@@ -417,9 +417,9 @@ return {
 			portrait = 102059,
 			side = 2,
 			bgName = "star_level_bg_493",
-			hidePaintObj = true,
-			actorName = "海伦娜",
 			nameColor = "#A9F548FF",
+			actorName = "海伦娜",
+			hidePaintObj = true,
 			say = "指挥官——！",
 			typewriter = {
 				speed = 0.05,

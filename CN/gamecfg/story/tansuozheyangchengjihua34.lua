@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
-			say = "开朗且热爱分享的性格，以及对美食的热情，让艾普洛选择成为一名美食主播。",
 			bgm = "qe-ova-13",
+			say = "开朗且热爱分享的性格，以及对美食的热情，让艾普洛选择成为一名美食主播。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg20",
 			mode = 1,
+			bgName = "bg_project_explorer_cg20",
 			sequence = {
 				{
 					"",
@@ -28,17 +28,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg20",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg20",
 			hidePaintObj = true,
 			say = "坐在我对面的艾普洛满足地舔了舔嘴角，将手中的汉堡凑到镜头前，金黄的肉汁正从夹层处溢出。",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg20",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg20",
 			hidePaintObj = true,
 			say = "我不断地将刚出炉的汉堡递给镜头前的她，等到直播结束时，桌面上的包装纸团已经堆成了一座小山。",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg20",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg20",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg20",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg20",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

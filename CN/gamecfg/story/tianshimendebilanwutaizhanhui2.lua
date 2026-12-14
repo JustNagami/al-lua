@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_570",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "随着漫研社茶话会的继续进行，理理沙不自觉间切换到了“传教”模式。",
+			bgName = "star_level_bg_570",
 			bgm = "theme-25ds-az",
+			say = "随着漫研社茶话会的继续进行，理理沙不自觉间切换到了“传教”模式。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "而美花莉正一边翻看着漫画和大家聊着，一边观察着兴致勃勃讨论着的众人。",
@@ -97,10 +97,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 331052,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "要是能配上新的装甲，肯定会更帅气的说……",
 			typewriter = {
 				speed = 0.05,
@@ -111,10 +111,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11800020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（不管到了哪儿，理理沙都还是一点都没变呢。而且这里的大家……也和平时的我们没什么不同。总觉得完全没有来到了异世界的感觉呢）",
 			typewriter = {
 				speed = 0.05,
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "正聊得火热时，走廊里传来了一阵充满活力的脚步声。",
@@ -136,10 +136,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "锵锵——！理理沙！美花莉！柴郡带着朋友来串门啦！有没有想柴郡呀！",
 			typewriter = {
 				speed = 0.05,
@@ -150,10 +150,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呀吼~！听说港区来了两位可爱的新人，利物浦第一时间就过来了！",
 			typewriter = {
 				speed = 0.05,
@@ -177,10 +177,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哎呀，这里还真是热闹呢。{namecode:401:Z2}，我们还真是来得正是时候。",
 			typewriter = {
 				speed = 0.05,
@@ -191,10 +191,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你不是说要找{namecode:408:Z23}去开会所以才绕路来……",
 			typewriter = {
 				speed = 0.05,
@@ -205,10 +205,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，开会的事不着急，来都来了，你也一起来玩吧~",
 			typewriter = {
 				speed = 0.05,
@@ -219,10 +219,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11800010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（是{namecode:427:欧根亲王}小姐和柴郡小姐……！）",
 			typewriter = {
 				speed = 0.05,
@@ -246,10 +246,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸——举手之劳而已，不谈这些了。",
 			typewriter = {
 				speed = 0.05,
@@ -260,10 +260,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "倒是两位可爱的访客小姐，参观的体验如何，我们这座港区还算有趣吧？",
 			typewriter = {
 				speed = 0.05,
@@ -300,10 +300,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11800010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以，那个……",
 			typewriter = {
 				speed = 0.05,
@@ -327,10 +327,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯？理理沙要和柴郡商量什么？",
 			typewriter = {
 				speed = 0.05,
@@ -393,10 +393,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11800020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唉，我就知道一旦要出cos你就会这么说。真是的，被这么一说，叫我还怎么拒绝嘛。",
 			typewriter = {
 				speed = 0.05,
@@ -407,10 +407,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "比如打扮成柴郡的样子拍照之类的吗？",
 			typewriter = {
 				speed = 0.05,
@@ -421,10 +421,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "穿上特别的漂亮衣服拍照？利物浦也想试试看呢！",
 			typewriter = {
 				speed = 0.05,
@@ -460,28 +460,28 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_570",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "原来如此~好的，要是帮上你们的话，我乐意提供支持。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -492,10 +492,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "喵呼呼呼……{namecode:98:明石}嗅到了其中蕴含着巨大的商机喵！",
 			typewriter = {
 				speed = 0.05,
@@ -545,10 +545,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11800010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "展示会？",
 			typewriter = {
 				speed = 0.05,
@@ -572,10 +572,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "舞台、灯光、道具、服装强化……这些都可以交给{namecode:98:明石}喵！",
 			typewriter = {
 				speed = 0.05,
@@ -599,10 +599,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好！那柴郡去通知其他人，大家现在就行动起来吧~",
 			typewriter = {
 				speed = 0.05,
@@ -613,10 +613,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11800010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等、等一下？！大家的话题怎么突然就飞跃到这步田地了？！",
 			typewriter = {
 				speed = 0.05,
@@ -640,10 +640,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "场地……资金……呵呵，这可是在港区~",
 			typewriter = {
 				speed = 0.05,

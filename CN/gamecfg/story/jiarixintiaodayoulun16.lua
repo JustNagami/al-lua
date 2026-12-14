@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_180",
+			bgm = "login_us_0401",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "今夜，是返航前的最后一夜。接到侦探埃塞克斯的联络，我来到了前甲板的转接区。",
-			bgm = "login_us_0401",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,11 +35,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_180",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，你终于来了。那，我们就开始今夜最后的调查吧？",
 			painting = {
 				alpha = 0.3,
@@ -50,17 +50,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_180",
 			hidePaintObj = true,
 			say = "侦探埃塞克斯面带微笑站在原地，等待着我的回复。",
@@ -85,12 +85,12 @@ return {
 			}
 		},
 		{
-			actor = 107094,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107094,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当然是七大不可思议事件的最后一环——",
 			painting = {
 				alpha = 0.3,
@@ -105,10 +105,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "——“真假埃塞克斯侦探事件”咯。",
 			painting = {
 				alpha = 0.3,
@@ -120,12 +120,12 @@ return {
 			}
 		},
 		{
-			actor = 107094,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107094,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "来，「解密助手」，说出你的推论吧——",
 			painting = {
 				alpha = 0.3,
@@ -195,12 +195,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "啊哈哈哈——不错不错~没想到你不但猜出来了，而且能分得那么清楚。",
 			painting = {
 				alpha = 0.3,
@@ -211,17 +211,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -325,12 +325,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "所以，你得出了我会在邮轮返航的前一夜单独约你出来的结论？",
 			painting = {
 				alpha = 0.3,
@@ -354,12 +354,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "呵呵~既然如此，你不叫同伴来么？",
 			painting = {
 				alpha = 0.3,
@@ -383,12 +383,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "你为什么会觉得我不希望你叫同伴来呢~？",
 			painting = {
 				alpha = 0.3,
@@ -400,12 +400,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "呵呵~露天水吧那件事确实在我的意料之外，没想到会在此处出现破绽。",
 			painting = {
 				alpha = 0.3,
@@ -417,12 +417,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "嗯——下次一定注意~",
 			painting = {
 				alpha = 0.3,
@@ -446,12 +446,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "你，难道不想有下次么？",
 			painting = {
 				alpha = 0.3,
@@ -463,12 +463,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			side = 2,
 			bgName = "star_level_bg_180",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900232,
 			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "遥远的观察者在此向你告别——这次我玩得很开心哦~指挥官~",
 			painting = {
 				alpha = 0.3,

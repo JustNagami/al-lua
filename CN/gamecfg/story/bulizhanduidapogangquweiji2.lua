@@ -4,9 +4,9 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			bgm = "login-20240401us",
 			sequence = {
 				{
@@ -40,27 +40,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_500",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_500",
 			say = "半山腰的古老山洞中——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -68,12 +68,12 @@ return {
 			}
 		},
 		{
-			actor = 100010,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼……真是好险purin……没想到这里居然会有个山洞purin！",
 			typewriter = {
 				speed = 0.05,
@@ -81,8 +81,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -104,12 +104,12 @@ return {
 			}
 		},
 		{
-			actor = 100020,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哇哦……这些被油包纸包裹起来整齐放在山洞中的……难道是什么远古时期的宝贝burin？！",
 			typewriter = {
 				speed = 0.05,
@@ -117,8 +117,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -153,8 +153,8 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_500",
 			mode = 1,
+			bgName = "star_level_bg_500",
 			sequence = {
 				{
 					"",
@@ -177,12 +177,12 @@ return {
 			}
 		},
 		{
-			actor = 100010,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这……这难道是传说中的……通天之匣purin！",
 			effects = {
 				{
@@ -196,8 +196,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -232,8 +232,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -263,8 +263,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -368,12 +368,12 @@ return {
 			}
 		},
 		{
-			actor = 100010,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "妹妹们，向着阿卡西塔出发purin！",
 			typewriter = {
 				speed = 0.05,
@@ -381,8 +381,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

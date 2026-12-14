@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
-			say = "安静的书店里，一个小小的身影忙碌着。",
 			bgm = "qe-ova-3",
+			say = "安静的书店里，一个小小的身影忙碌着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
 			say = "这就是艾普洛最后的选择——成为一名书店店员。这里安静、温馨，还有她熟悉的、与书相伴的日常。",
@@ -30,8 +30,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg12",
 			mode = 1,
+			bgName = "bg_project_explorer_cg12",
 			sequence = {
 				{
 					"",
@@ -39,17 +39,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg12",
 			hidePaintObj = true,
 			say = "艾普洛正踮着脚，努力把一本书推进最上层的空位。",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg12",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg12",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg12",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -156,8 +156,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg12",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -168,8 +168,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg12",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -180,8 +180,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg12",
 			hidePaintObj = true,
 			say = "艾普洛忽然靠了过来，紧紧抱住了我。",
@@ -191,8 +191,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg12",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

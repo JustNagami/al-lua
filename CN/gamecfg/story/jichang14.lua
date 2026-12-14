@@ -1,19 +1,19 @@
 return {
-	id = "JICHANG14",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "JICHANG14",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 312010,
-			side = 2,
 			bgName = "bg_jichang_1",
-			nameColor = "#a9f548",
+			side = 2,
 			dir = 1,
 			bgmDelay = 1,
-			say = "「μ兵装」实验暨偶像演唱会大赛还在进行中！",
 			bgm = "azumaster-ins",
+			actor = 312010,
+			nameColor = "#a9f548",
+			say = "「μ兵装」实验暨偶像演唱会大赛还在进行中！",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -81,12 +81,12 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "港区・演习海域",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -129,8 +129,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102240,
 			dir = 1,
+			actor = 102240,
 			say = "不去过分在意「偶像活动作为工作」这一点的话，你们的表现一定能更好。",
 			typewriter = {
 				speed = 0.05,
@@ -159,10 +159,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 202280,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202280,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "谢菲，刚才的话有点难懂……",
 			typewriter = {
 				speed = 0.05,
@@ -192,8 +192,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 403070,
 			dir = 1,
+			actor = 403070,
 			say = "这样无论是舞蹈还是唱歌都可以合拍在一起。",
 			typewriter = {
 				speed = 0.05,
@@ -207,10 +207,10 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 108050,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 108050,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "尤其是塔什干！",
 			typewriter = {
 				speed = 0.05,
@@ -224,10 +224,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 701050,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 701050,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "这样，我知道了。",
 			typewriter = {
 				speed = 0.05,
@@ -242,8 +242,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 403070,
 			dir = 1,
+			actor = 403070,
 			say = "（居然没有人来吐槽啊…感觉真微妙）",
 			typewriter = {
 				speed = 0.05,
@@ -258,8 +258,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102240,
 			dir = 1,
+			actor = 102240,
 			say = "啊，顺便提下，我们也一样遇到了恶毒和{namecode:97}她们，所以其实并不是给你们单独做培训啦。",
 			typewriter = {
 				speed = 0.05,
@@ -274,8 +274,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202250,
 			dir = 1,
+			actor = 202250,
 			say = "毕竟主人最不希望看到的事情，就是半途而废。",
 			typewriter = {
 				speed = 0.05,
@@ -304,9 +304,9 @@ return {
 		{
 			actor = 103250,
 			nameColor = "#a9f548",
-			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			side = 2,
 			say = "谢谢你们，我们也正烦恼这件事呢。",
 			typewriter = {
 				speed = 0.05,
@@ -320,9 +320,9 @@ return {
 		{
 			actor = 207110,
 			nameColor = "#a9f548",
-			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			side = 2,
 			say = "将「感情」融入到歌曲中，这件事确实很困难……",
 			typewriter = {
 				speed = 0.05,
@@ -351,9 +351,9 @@ return {
 		{
 			actor = 202280,
 			nameColor = "#a9f548",
-			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			side = 2,
 			say = "{namecode:91}？",
 			typewriter = {
 				speed = 0.05,
@@ -383,8 +383,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 307100,
 			dir = 1,
+			actor = 307100,
 			say = "一边是，对缔结羁绊的伙伴的感恩之情，以及让这种情感变得圣洁的高洁之心。",
 			typewriter = {
 				speed = 0.05,
@@ -414,8 +414,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102240,
 			dir = 1,
+			actor = 102240,
 			say = "（从{namecode:91}嘴里说出来的这话，非常地有说服力呢……）",
 			typewriter = {
 				speed = 0.05,

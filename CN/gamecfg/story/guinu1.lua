@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "GUINU1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "GUINU1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"凛冽如恶鬼\n\n<size=45>一  非常事态？！</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "与重樱的作战会议结束后回到了指挥室。不知为何，总感觉有徐徐微风吹来。",
 			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
+			say = "与重樱的作战会议结束后回到了指挥室。不知为何，总感觉有徐徐微风吹来。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -50,9 +50,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "这时注意到房间的窗帘鼓了起来……难道是出门时忘了关窗户？",
 			typewriter = {
 				speed = 0.05,
@@ -64,9 +64,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "——咚咚。",
 			typewriter = {
 				speed = 0.05,
@@ -94,9 +94,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "起身关窗时，{namecode:181}走进了指挥室。正当关好窗户转过身来的一瞬间——",
 			typewriter = {
 				speed = 0.05,
@@ -111,8 +111,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 302080,
 			dir = 1,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "……指挥官，站在原地不要乱动。",
 			effects = {
@@ -147,9 +147,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "听到{namecode:181}突如其来的危险预告，全身仿佛连同周围的空气都被一起凝固了。",
 			effects = {
 				{
@@ -186,8 +186,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 302080,
 			dir = 1,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "也不是什么大事，只不过现在有只胡蜂在你衣领上而————不是说了不要动么……",
 			typewriter = {
@@ -216,9 +216,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "{namecode:181}冷静的穿过了胡蜂的攻击范围，以最小的动静重新打开了指挥室的窗户。",
 			typewriter = {
 				speed = 0.05,
@@ -262,9 +262,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "{namecode:181}缓缓将衣领上的胡蜂转移到手心上，静静走到窗边。",
 			typewriter = {
 				speed = 0.05,
@@ -295,8 +295,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 302080,
 			dir = 1,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "唉……刚才你居然想把胡蜂甩开，真不知道你是胆量过人还是被吓破胆了。",
 			typewriter = {
@@ -312,8 +312,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 302080,
 			dir = 1,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "如果真的因为这种小事而乱了手脚可不行。为了跟得上我这个恶鬼，再变强一些吧。",
 			typewriter = {

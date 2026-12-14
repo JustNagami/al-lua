@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "港区·指挥室",
+			bgName = "bg_story_task_3",
 			bgm = "story-richang-quiet",
+			say = "港区·指挥室",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -72,10 +72,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是从葡萄园回来后……香槟开始写下的日记。",
 			typewriter = {
 				speed = 0.05,
@@ -86,10 +86,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "若指挥官愿意，我想请你……成为它的第一个读者。",
 			typewriter = {
 				speed = 0.05,
@@ -115,10 +115,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "或许……其中只是些不值一提的私语。",
 			typewriter = {
 				speed = 0.05,
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "我接过笔记，翻开扉页。上面是香槟工整而雅致的字迹——“始于与指挥官共赴葡萄园之日。”",
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "纸页间的文字如她本人一般，沉静、细腻，又流露着难以掩饰的温柔。",
@@ -203,10 +203,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……指挥官。",
 			typewriter = {
 				speed = 0.05,
@@ -232,10 +232,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这些琐碎的日常……真的值得被铭记么？",
 			typewriter = {
 				speed = 0.05,
@@ -259,10 +259,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我的……历史？",
 			typewriter = {
 				speed = 0.05,
@@ -286,10 +286,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "即使只是这样……相当普通的片段？",
 			typewriter = {
 				speed = 0.05,
@@ -326,10 +326,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……我们共同的证明。",
 			typewriter = {
 				speed = 0.05,
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "我继续往后翻，却发现中间有一页是空白的。",
@@ -364,10 +364,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这一页，香槟想与指挥官……共同书写。",
 			typewriter = {
 				speed = 0.05,
@@ -406,10 +406,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……是的。以你的目光、你的感受，为我的日记添上另一种声音，让它不再只是香槟一人的独白。",
 			typewriter = {
 				speed = 0.05,
@@ -430,10 +430,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那该写些什么呢？让我想想……",
 			typewriter = {
 				speed = 0.05,
@@ -444,10 +444,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可我不擅长写这种优美的句子，能行么？",
 			typewriter = {
 				speed = 0.05,
@@ -499,10 +499,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔……是这样吗？",
 			typewriter = {
 				speed = 0.05,
@@ -523,14 +523,14 @@ return {
 			}
 		},
 		{
-			actor = 899020,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "我将笔递还给她。接过笔后，她垂下眼睫，认真地在我的字迹下方继续写道——",
 			hideRecordIco = true,
+			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "我将笔递还给她。接过笔后，她垂下眼睫，认真地在我的字迹下方继续写道——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -540,10 +540,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "“我邀请指挥官与我共写日记，指挥官应允了。于是此刻，我终于知晓——”",
 			typewriter = {
 				speed = 0.05,
@@ -554,10 +554,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "“这一页原本虚白的纸，也已拥有了存在的形状。”",
 			typewriter = {
 				speed = 0.05,
@@ -565,22 +565,22 @@ return {
 			}
 		},
 		{
-			actor = 899020,
 			side = 2,
 			bgName = "bg_story_task_3",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "写完后，香槟珍重地看着那本日记，身体也微微朝我这边倾来。",
 			hideRecordIco = true,
+			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "写完后，香槟珍重地看着那本日记，身体也微微朝我这边倾来。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "窗外月光静静洒入室内，为纸页镀上一层银辉。笔尖划过纸面的沙沙轻响，也成了这一刻唯一的旋律。",

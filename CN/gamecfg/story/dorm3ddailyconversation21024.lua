@@ -1,22 +1,22 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DDAILYCONVERSATION21024",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DDAILYCONVERSATION21024",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 79902,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "{dorm3d}，看我制作了这个——“猫咪后颈肉抓取器”。",
 			typewriter = {
 				speed = 0.05,
@@ -52,11 +52,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 79902,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "外面的猫猫偶尔会跑到家里来舍不得走。",
 			typewriter = {
 				speed = 0.05,
@@ -92,11 +92,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 79902,
+			side = 2,
+			dir = 1,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "这个机器可以把它们安稳地抓到门外去。",
 			typewriter = {
 				speed = 0.05,
@@ -138,11 +138,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 79902,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "嗯，被抓住后的感觉……还挺舒服的。",
 			typewriter = {
 				speed = 0.05,

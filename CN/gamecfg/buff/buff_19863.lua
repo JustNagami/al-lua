@@ -45,12 +45,12 @@ return {
 	desc_get = "",
 	name = "锚定解除",
 	init_effect = "",
+	id = 19863,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "锚定",
 	stack = 1,
-	id = 19863,
+	color = "red",
 	icon = 19860,
 	last_effect = ""
 }

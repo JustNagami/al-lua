@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025信标BOSS 大黄蜂meta 光学迷彩",
 	init_effect = "",
+	name = "2025信标BOSS 大黄蜂meta 光学迷彩",
+	time = 0,
 	stack = 1,
 	id = 201312,
 	picture = "",

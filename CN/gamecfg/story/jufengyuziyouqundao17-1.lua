@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_504",
-			say = "飓风船团与寻宝猎人离开码头，在风暴中逆着残骸飘来的方向找去。",
+			side = 2,
 			bgm = "battle-nightmare-theme",
+			nameColor = "#A9F548FF",
+			say = "飓风船团与寻宝猎人离开码头，在风暴中逆着残骸飘来的方向找去。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "才离开自由群岛的外围岛礁不久，众人就遇到了骸骨兽群的袭击。",
 			typewriter = {

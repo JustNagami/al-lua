@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YINSEDANGAN2",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YINSEDANGAN2",
 	fadein = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			sequence = {
 				{
 					"<size=51>权限验证中————————————</size>",
@@ -82,8 +82,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "这几日PH港西南方的安全海域内也有零星的袭击报告传来……",
 			typewriter = {
@@ -99,8 +99,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "虽然都只是小股敌人，但应当引起足够重视。塞壬可能正在为一次大规模袭击做准备。",
 			typewriter = {
@@ -116,8 +116,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "现在的前线舰队光是应对重樱的进攻就已竭尽全力，如果塞壬再发动袭击的话……",
 			typewriter = {
@@ -133,8 +133,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "嗯……这次我可是尽力把所有能开出海的舰队都带上了，就算塞壬真发动袭击倒也能抵挡一阵子。",
 			typewriter = {
@@ -150,8 +150,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "问题在于时间。",
 			typewriter = {
@@ -167,8 +167,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "抵达前线的时间因为沿途的塞壬阻碍而不断延迟，实际到达时间可能会是明日下午或者深夜……",
 			typewriter = {
@@ -202,8 +202,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 900284,
 			dir = 1,
+			actor = 900284,
 			nameColor = "#a9f548",
 			say = "数据解析完毕————————————",
 			typewriter = {
@@ -219,9 +219,9 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 900284,
 			dir = 1,
 			blackBg = true,
+			actor = 900284,
 			nameColor = "#a9f548",
 			say = "播放结束————————————",
 			typewriter = {

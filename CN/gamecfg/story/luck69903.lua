@@ -1,15 +1,15 @@
 return {
-	id = "LUCK69903",
 	mode = 2,
-	fadein = 1.5,
 	once = true,
+	id = "LUCK69903",
+	fadein = 1.5,
 	scripts = {
 		{
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 699030,
 			dir = 1,
+			actor = 699030,
 			say = "验证完成！我已经成功导出了全新的进化公式哦~",
 			painting = {
 				alpha = 0.3,
@@ -39,8 +39,8 @@ return {
 			expression = 6,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 699030,
 			dir = 1,
+			actor = 699030,
 			say = "咳咳……之后不管是战斗还是学习，我都能找到让指挥官开心的最优解~",
 			painting = {
 				alpha = 0.3,
@@ -55,8 +55,8 @@ return {
 			expression = 6,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 699030,
 			dir = 1,
+			actor = 699030,
 			say = "……不知道这会对解答爱的谜题有帮助吗？（小声）",
 			painting = {
 				alpha = 0.3,

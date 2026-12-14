@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YONGYEZHICHENGDEMEIYING6",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YONGYEZHICHENGDEMEIYING6",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"永夜之城的魅影\n\n<size=45>六 猝不及防的攻势</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "来到了一处宽阔的大厅。",
 			side = 2,
 			bgName = "star_level_bg_156",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "theme-highseasfleet-reborn",
+			say = "来到了一处宽阔的大厅。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -50,12 +50,12 @@ return {
 			}
 		},
 		{
-			actor = 404041,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 404041,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "终于来到这里了啊，人类~多亏你的所作所为，现在城堡变得一团乱了哦。",
 			typewriter = {
 				speed = 0.05,
@@ -70,10 +70,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 404041,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "不过放心吧，我暂时不打算对你做些什么，毕竟我的目的和你一样——要离开这座城堡。",
 			typewriter = {
 				speed = 0.05,
@@ -88,10 +88,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 405041,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "大小姐每天都嚷嚷着要出去看看，但从来没有得到过许可。所以这次计划瞒着所有人趁乱逃出去。",
 			typewriter = {
 				speed = 0.05,
@@ -103,12 +103,12 @@ return {
 			}
 		},
 		{
-			actor = 404041,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 404041,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "理由是什么不重要吧？重要的是我们目的一致~",
 			typewriter = {
 				speed = 0.05,
@@ -123,10 +123,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 404041,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "你不知道出口在哪里，但是我知道，所以跟我走吧~",
 			typewriter = {
 				speed = 0.05,
@@ -138,13 +138,13 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
 			bgName = "star_level_bg_156",
+			side = 2,
+			dir = 1,
 			say = "跟着{namecode:461}与{namecode:466}二人一同宽敞的大厅中走着。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -169,9 +169,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
+			dir = 1,
 			say = "总感觉很安静呢……",
 			typewriter = {
 				speed = 0.05,
@@ -183,9 +183,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
+			dir = 1,
 			say = "？！",
 			dialogShake = {
 				speed = 0.08,
@@ -202,9 +202,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
+			dir = 1,
 			say = "肩膀突然被{namecode:461}抱住了。",
 			typewriter = {
 				speed = 0.05,
@@ -219,10 +219,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 404041,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "哎呀，带人类你走了这么久的路，突然有些饿了呢。不补充下体力的话，我可就没法离开这里了。",
 			typewriter = {
 				speed = 0.05,
@@ -237,10 +237,10 @@ return {
 			expression = 14,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 404041,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "所以呀，人类，对不起啦~变成我的食粮吧！",
 			typewriter = {
 				speed = 0.05,
@@ -252,8 +252,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -306,12 +306,12 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			optionFlag = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -334,14 +334,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			bgName = "star_level_bg_156",
+			side = 2,
 			dir = 1,
 			optionFlag = 1,
 			say = "虽说刚才都是脑海中想象出的画面，但实际上……好疼？！",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -642,16 +642,16 @@ return {
 			}
 		},
 		{
-			actor = 404041,
-			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 404041,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "人类，只要穿过这个很——长的走廊，就可以离开这座城堡了哦~",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -679,10 +679,10 @@ return {
 			expression = 13,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 404041,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "（不过——没记错的话，该到下一幕的角色登场的时候了呢~）",
 			typewriter = {
 				speed = 0.05,
@@ -694,11 +694,11 @@ return {
 			}
 		},
 		{
-			say = "砰————",
 			side = 2,
 			bgName = "star_level_bg_156",
 			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			say = "砰————",
 			flashN = {
 				color = {
 					1,
@@ -748,9 +748,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
+			dir = 1,
 			say = "不知从何处而来的烟雾弹在狭窄的走廊中爆炸了。",
 			typewriter = {
 				speed = 0.05,
@@ -762,9 +762,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
+			dir = 1,
 			say = "烟雾之中隐约出现了两个身影——是{namecode:460}和谢菲尔德。",
 			typewriter = {
 				speed = 0.05,
@@ -776,12 +776,12 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 404031,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "站住！你们要去哪里！",
 			dialogShake = {
 				speed = 0.08,
@@ -801,10 +801,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 405041,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "居然是吸血鬼猎人……趁乱进入城堡中的么，这下可麻烦了。",
 			typewriter = {
 				speed = 0.05,
@@ -816,12 +816,12 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 404031,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "不论是吸血鬼还是其眷属，所有的血族都应接受圣裁，做好觉悟吧！",
 			typewriter = {
 				speed = 0.05,
@@ -833,12 +833,12 @@ return {
 			}
 		},
 		{
-			actor = 202084,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202084,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "不会让你们逃跑的。",
 			typewriter = {
 				speed = 0.05,
@@ -850,12 +850,12 @@ return {
 			}
 		},
 		{
-			actor = 405041,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 405041,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "人类，看来与我们一同行动的你被吸血鬼猎人当成眷属了哦。",
 			typewriter = {
 				speed = 0.05,
@@ -870,10 +870,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 404041,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "别担心，跑就完事了~我才不会乖乖被她们抓住呢！",
 			typewriter = {
 				speed = 0.05,

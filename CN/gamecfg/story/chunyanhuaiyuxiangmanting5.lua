@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_522",
+			bgm = "story-zhangwu-china",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "万众瞩目下，新春拍卖会终于拉开了序幕。",
-			bgm = "story-zhangwu-china",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -56,10 +56,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "恶毒小姐第三次！成交！恭喜恶毒小姐成功拍下——“至尊帝王床垫”！",
 			typewriter = {
 				speed = 0.05,
@@ -83,10 +83,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呜……明明我也超想要的……为什么预算总是不够用……",
 			typewriter = {
 				speed = 0.05,
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_522",
 			hidePaintObj = true,
 			say = "随着一件件珍品亮相，会场内此起彼伏的叫价声不绝于耳，现场的气氛渐渐被炒至最高点——",
@@ -121,10 +121,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这件拍品，不仅是顶级的收藏品，更是凝聚了心血的艺术瑰宝~",
 			typewriter = {
 				speed = 0.05,
@@ -135,10 +135,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那就是由东煌琢玉人彰武，亲手雕琢的传世玉佩——“君子良佩”！",
 			typewriter = {
 				speed = 0.05,
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_522",
 			hidePaintObj = true,
 			say = "定安身后的大屏幕唰地亮起，多角度特写配合环拍展示，将玉佩的每一寸肌理展露无遗。",
@@ -170,8 +170,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_522",
 			hidePaintObj = true,
 			say = "被玉佩的魅力所吸引，我不禁发出赞叹……之后，忽然有好几道目光，骤然专注了起来。",
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_522",
 			hidePaintObj = true,
 			say = "话音未落，竞价牌已经哗啦啦地举起一片。不知为何，突然间所有人都想要将这块美玉收入囊中。",
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_522",
 			hidePaintObj = true,
 			say = "竞价一路飙涨，短短数轮后，只剩下最后两位竞争者仍在激烈交锋——",
@@ -245,10 +245,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 599010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这块玉佩，我要定了的！",
 			typewriter = {
 				speed = 0.05,
@@ -269,8 +269,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_522",
 			hidePaintObj = true,
 			say = "就在所有人都认为玉佩将被她们中的一人夺下时，角落忽然举起一面素净的竞价牌。",
@@ -283,10 +283,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "又有新的出价了！价格是——欸？？",
 			typewriter = {
 				speed = 0.05,
@@ -299,8 +299,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_522",
 			hidePaintObj = true,
 			say = "此时出现在大屏幕上的，是一串数不清有多少零的天文数字。",
@@ -310,8 +310,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_522",
 			hidePaintObj = true,
 			say = "现场所有人的目光，都瞬间汇聚在了那个举起竞价牌的身影上——",
@@ -324,10 +324,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "出价者是……委托人彰武小姐？",
 			typewriter = {
 				speed = 0.05,
@@ -338,10 +338,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯。",
 			typewriter = {
 				speed = 0.05,
@@ -352,10 +352,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -366,10 +366,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是不是有点冒昧了……",
 			typewriter = {
 				speed = 0.05,
@@ -393,10 +393,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那……咳。这枚玉佩，是我亲手雕琢。",
 			typewriter = {
 				speed = 0.05,
@@ -407,10 +407,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "从选材到确认工艺，再到落刀描绘，都倾注了不少心血。",
 			typewriter = {
 				speed = 0.05,
@@ -421,10 +421,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "思来想去，还是觉得无法放手。",
 			typewriter = {
 				speed = 0.05,
@@ -435,10 +435,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以，我必须感谢一直以来都对我怀抱信任的指挥官。",
 			typewriter = {
 				speed = 0.05,
@@ -446,8 +446,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_522",
 			hidePaintObj = true,
 			say = "她低下头，声音也低了下来，在我身边小声说着。",
@@ -460,10 +460,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "彰武向来说话算话，之前购置玉料向你预支的工资，肯定也会尽快还上的……",
 			typewriter = {
 				speed = 0.05,
@@ -487,10 +487,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咳……或者，下半年？",
 			typewriter = {
 				speed = 0.05,
@@ -501,10 +501,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "总、总之不会拖到明年的……",
 			typewriter = {
 				speed = 0.05,
@@ -528,10 +528,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "既然彰武已经下定决心，我们就按流程继续吧~",
 			typewriter = {
 				speed = 0.05,
@@ -555,10 +555,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "恭喜彰武小姐取回了心仪之物~",
 			typewriter = {
 				speed = 0.05,
@@ -569,10 +569,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "接下来是拍品展示环节，大家将一睹美玉真容！",
 			typewriter = {
 				speed = 0.05,
@@ -580,8 +580,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_522",
 			hidePaintObj = true,
 			say = "随着定安话语落下，传输装置发出吱呀声响，展示区却空无一物。",
@@ -594,10 +594,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……咦？抱歉，可能是机器出了些故障，我这就去检查——",
 			typewriter = {
 				speed = 0.05,
@@ -605,8 +605,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_522",
 			hidePaintObj = true,
 			say = "就在这时，三个小小的身影站了出来！",
@@ -645,10 +645,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "下一个遭殃的，可能就是你！",
 			typewriter = {
 				speed = 0.05,
@@ -669,14 +669,14 @@ return {
 			}
 		},
 		{
-			actor = 501020,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_522",
-			actorName = "抚顺&飞云&伏波",
 			dir = 1,
-			fontsize = 60,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			fontsize = 60,
+			actor = 501020,
+			actorName = "抚顺&飞云&伏波",
 			hidePaintObj = true,
 			say = "——相信糖葫芦大冒险小队！",
 			typewriter = {
@@ -718,14 +718,14 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "此时应响起一阵激动人心的音乐……糟糕，音乐播放器怎么坏了？",
 			fontsize = 24,
+			actor = 501020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "此时应响起一阵激动人心的音乐……糟糕，音乐播放器怎么坏了？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -745,13 +745,13 @@ return {
 			}
 		},
 		{
-			actor = 501020,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_522",
-			actorName = "抚顺&飞云&伏波",
 			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			actor = 501020,
+			actorName = "抚顺&飞云&伏波",
 			hidePaintObj = true,
 			say = "有追求正义和真相的勇气！",
 			typewriter = {
@@ -804,10 +804,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "成为糖葫芦的传人——",
 			typewriter = {
 				speed = 0.05,
@@ -818,10 +818,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "成为——创造奇迹的糖葫芦英雄！！",
 			typewriter = {
 				speed = 0.05,
@@ -845,10 +845,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_522",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "请大家现在看向展示区！失踪的珍宝已由我们糖葫芦大冒险小队找回！",
 			typewriter = {
 				speed = 0.05,
@@ -869,8 +869,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_522",
 			hidePaintObj = true,
 			say = "展示区依旧空无一物。",

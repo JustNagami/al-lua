@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "2025狮UR活动 塞壬支援 B图",
 	cd = 0,
-	painting = 0,
-	id = 201390,
 	picture = "0",
 	aniEffect = "",
 	desc = "",
+	painting = 0,
+	id = 201390,
 	effect_list = {
 		{
 			target_choise = "TargetNil",
@@ -28,17 +28,17 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 0.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 0.5,
 							setAI = 20006
 						},
 						{
-							switchParam = 300,
+							switchType = 1,
 							switchTo = 0,
 							index = 1,
-							switchType = 1,
+							switchParam = 300,
 							setAI = 70288
 						}
 					}

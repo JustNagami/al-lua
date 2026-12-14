@@ -1,22 +1,22 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DDAILYCONVERSATION22035",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DDAILYCONVERSATION22035",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 20707,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "你想先用餐，先沐浴，还是……其他什么都可以哦，尊敬的主人。",
 			typewriter = {
 				speed = 0.05,
@@ -52,11 +52,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 20707,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "嗯，是这样说的没错吧？",
 			typewriter = {
 				speed = 0.05,
@@ -92,11 +92,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 20707,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "只是心血来潮，想体验一下“侍奉”你的感觉呢~",
 			typewriter = {
 				speed = 0.05,
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 20707,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "那么，尊敬的主人……你的选择是？",
 			typewriter = {
 				speed = 0.05,

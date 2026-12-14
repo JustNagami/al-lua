@@ -189,18 +189,18 @@ pg.base.island_shop_template = {}
 
 ;(function()
 	pg.base.island_shop_template[10109] = {
-		top_resource = "",
 		first_shop = 0,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 2,
 		dress_type = 0,
 		shop_icon = "",
-		tag_type = 1,
+		order = 3,
+		goods_id = "",
 		shop_type = 0,
 		id = 10109,
-		order = 3,
+		tag_type = 1,
 		tag_icon = {
 			"种子",
 			"Seeds",
@@ -208,32 +208,32 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10110] = {
-		top_resource = "",
 		first_shop = 10109,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 2,
 		dress_type = 0,
 		shop_icon = "",
-		tag_type = 2,
+		order = 1,
+		goods_id = "",
 		shop_type = 0,
 		id = 10110,
-		order = 1,
+		tag_type = 2,
 		tag_icon = {
 			"种子"
 		}
 	}
 	pg.base.island_shop_template[10111] = {
-		tag_type = 3,
 		first_shop = 10109,
 		top_jump = "",
 		second_shop = 10110,
 		show_type = 2,
 		dress_type = 0,
+		order = 1,
 		shop_type = 1,
 		id = 10111,
-		order = 1,
+		tag_type = 3,
 		shop_icon = {
 			"种子商店",
 			"Seed Shop"
@@ -260,15 +260,15 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10112] = {
-		tag_type = 3,
 		first_shop = 10109,
 		top_jump = "",
 		second_shop = 10110,
 		show_type = 2,
 		dress_type = 0,
+		order = 1,
 		shop_type = 1,
 		id = 10112,
-		order = 1,
+		tag_type = 3,
 		shop_icon = {
 			"种子商店",
 			"Seed Shop"
@@ -298,15 +298,15 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10113] = {
-		tag_type = 3,
 		first_shop = 10109,
 		top_jump = "",
 		second_shop = 10110,
 		show_type = 2,
 		dress_type = 0,
+		order = 1,
 		shop_type = 1,
 		id = 10113,
-		order = 1,
+		tag_type = 3,
 		shop_icon = {
 			"种子商店",
 			"Seed Shop"
@@ -336,18 +336,18 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10130] = {
-		top_resource = "",
 		first_shop = 0,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 2,
 		dress_type = 0,
 		shop_icon = "",
-		tag_type = 1,
+		order = 1,
+		goods_id = "",
 		shop_type = 0,
 		id = 10130,
-		order = 1,
+		tag_type = 1,
 		tag_icon = {
 			"道具",
 			"Items",
@@ -355,32 +355,32 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10131] = {
-		top_resource = "",
 		first_shop = 10130,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 2,
 		dress_type = 0,
 		shop_icon = "",
-		tag_type = 2,
+		order = 1,
+		goods_id = "",
 		shop_type = 0,
 		id = 10131,
-		order = 1,
+		tag_type = 2,
 		tag_icon = {
 			"道具"
 		}
 	}
 	pg.base.island_shop_template[10132] = {
-		tag_type = 3,
 		first_shop = 10130,
 		top_jump = "",
 		second_shop = 10131,
 		show_type = 2,
 		dress_type = 0,
+		order = 2,
 		shop_type = 1,
 		id = 10132,
-		order = 2,
+		tag_type = 3,
 		shop_icon = {
 			"道具商店",
 			"Item Shop"
@@ -412,18 +412,18 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10010] = {
-		top_resource = "",
 		first_shop = 0,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 2,
 		dress_type = 0,
 		shop_icon = "",
-		tag_type = 1,
+		order = 1,
+		goods_id = "",
 		shop_type = 0,
 		id = 10010,
-		order = 1,
+		tag_type = 1,
 		tag_icon = {
 			"开发季",
 			"Season",
@@ -431,31 +431,31 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10011] = {
-		top_resource = "",
 		first_shop = 10010,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 2,
 		dress_type = 0,
 		shop_icon = "",
-		tag_type = 2,
+		order = 1,
+		goods_id = "",
 		shop_type = 0,
 		id = 10011,
-		order = 1,
+		tag_type = 2,
 		tag_icon = {
 			"开发季商品"
 		}
 	}
 	pg.base.island_shop_template[10012] = {
-		id = 10012,
 		first_shop = 10010,
-		tag_type = 3,
-		shop_type = 1,
 		second_shop = 10011,
 		show_type = 2,
 		dress_type = 0,
 		order = 1,
+		shop_type = 1,
+		id = 10012,
+		tag_type = 3,
 		shop_icon = {
 			"开发季商店",
 			"mystery"
@@ -504,14 +504,14 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10013] = {
-		id = 10013,
 		first_shop = 10010,
-		tag_type = 3,
-		shop_type = 1,
 		second_shop = 10011,
 		show_type = 2,
 		dress_type = 0,
 		order = 1,
+		shop_type = 1,
+		id = 10013,
+		tag_type = 3,
 		shop_icon = {
 			"开发季商店",
 			"mystery"
@@ -549,14 +549,14 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10014] = {
-		id = 10014,
 		first_shop = 10010,
-		tag_type = 3,
-		shop_type = 1,
 		second_shop = 10011,
 		show_type = 2,
 		dress_type = 0,
 		order = 1,
+		shop_type = 1,
+		id = 10014,
+		tag_type = 3,
 		shop_icon = {
 			"开发季商店",
 			"mystery"
@@ -594,14 +594,14 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10015] = {
-		id = 10015,
 		first_shop = 10010,
-		tag_type = 3,
-		shop_type = 1,
 		second_shop = 10011,
 		show_type = 2,
 		dress_type = 0,
 		order = 1,
+		shop_type = 1,
+		id = 10015,
+		tag_type = 3,
 		shop_icon = {
 			"开发季商店",
 			"mystery"
@@ -667,14 +667,14 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10016] = {
-		id = 10016,
 		first_shop = 10010,
-		tag_type = 3,
-		shop_type = 1,
 		second_shop = 10011,
 		show_type = 2,
 		dress_type = 0,
 		order = 1,
+		shop_type = 1,
+		id = 10016,
+		tag_type = 3,
 		shop_icon = {
 			"开发季商店",
 			"mystery"
@@ -712,14 +712,14 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10017] = {
-		id = 10017,
 		first_shop = 10010,
-		tag_type = 3,
-		shop_type = 1,
 		second_shop = 10011,
 		show_type = 2,
 		dress_type = 0,
 		order = 1,
+		shop_type = 1,
+		id = 10017,
+		tag_type = 3,
 		shop_icon = {
 			"开发季商店",
 			"mystery"
@@ -757,18 +757,18 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10019] = {
-		top_resource = "",
 		first_shop = 0,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 2,
 		dress_type = 0,
 		shop_icon = "",
-		tag_type = 1,
+		order = 4,
+		goods_id = "",
 		shop_type = 0,
 		id = 10019,
-		order = 4,
+		tag_type = 1,
 		tag_icon = {
 			"磨坊",
 			"Mill",
@@ -776,32 +776,32 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10020] = {
-		top_resource = "",
 		first_shop = 10019,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 2,
 		dress_type = 0,
 		shop_icon = "",
-		tag_type = 2,
+		order = 10,
+		goods_id = "",
 		shop_type = 0,
 		id = 10020,
-		order = 10,
+		tag_type = 2,
 		tag_icon = {
 			"加工"
 		}
 	}
 	pg.base.island_shop_template[10021] = {
-		tag_type = 3,
 		first_shop = 10019,
 		top_jump = "",
 		second_shop = 10020,
 		show_type = 2,
 		dress_type = 0,
+		order = 10,
 		shop_type = 1,
 		id = 10021,
-		order = 10,
+		tag_type = 3,
 		shop_icon = {
 			"磨坊",
 			"Mill"
@@ -835,18 +835,18 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10022] = {
-		top_resource = "",
 		first_shop = 0,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 2,
 		dress_type = 0,
 		shop_icon = "",
-		tag_type = 1,
+		order = 1,
+		goods_id = "",
 		shop_type = 0,
 		id = 10022,
-		order = 1,
+		tag_type = 1,
 		tag_icon = {
 			"种子",
 			"Seeds",
@@ -854,32 +854,32 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10023] = {
-		top_resource = "",
 		first_shop = 10022,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 2,
 		dress_type = 0,
 		shop_icon = "",
-		tag_type = 2,
+		order = 1,
+		goods_id = "",
 		shop_type = 0,
 		id = 10023,
-		order = 1,
+		tag_type = 2,
 		tag_icon = {
 			"种子"
 		}
 	}
 	pg.base.island_shop_template[10024] = {
-		tag_type = 3,
 		first_shop = 10022,
 		top_jump = "",
 		second_shop = 10023,
 		show_type = 2,
 		dress_type = 0,
+		order = 1,
 		shop_type = 1,
 		id = 10024,
-		order = 1,
+		tag_type = 3,
 		shop_icon = {
 			"种子商店",
 			"Seed Shop"
@@ -906,18 +906,18 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10025] = {
-		top_resource = "",
 		first_shop = 0,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 2,
 		dress_type = 0,
 		shop_icon = "",
-		tag_type = 1,
+		order = 1,
+		goods_id = "",
 		shop_type = 0,
 		id = 10025,
-		order = 1,
+		tag_type = 1,
 		tag_icon = {
 			"种子",
 			"Seeds",
@@ -925,32 +925,32 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10026] = {
-		top_resource = "",
 		first_shop = 10025,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 2,
 		dress_type = 0,
 		shop_icon = "",
-		tag_type = 2,
+		order = 1,
+		goods_id = "",
 		shop_type = 0,
 		id = 10026,
-		order = 1,
+		tag_type = 2,
 		tag_icon = {
 			"种子"
 		}
 	}
 	pg.base.island_shop_template[10027] = {
-		tag_type = 3,
 		first_shop = 10025,
 		top_jump = "",
 		second_shop = 10026,
 		show_type = 2,
 		dress_type = 0,
+		order = 1,
 		shop_type = 1,
 		id = 10027,
-		order = 1,
+		tag_type = 3,
 		shop_icon = {
 			"种子商店",
 			"Seed Shop"
@@ -980,18 +980,18 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10028] = {
-		top_resource = "",
 		first_shop = 0,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 2,
 		dress_type = 0,
 		shop_icon = "",
-		tag_type = 1,
+		order = 1,
+		goods_id = "",
 		shop_type = 0,
 		id = 10028,
-		order = 1,
+		tag_type = 1,
 		tag_icon = {
 			"种子",
 			"Seeds",
@@ -999,32 +999,32 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10029] = {
-		top_resource = "",
 		first_shop = 10028,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 2,
 		dress_type = 0,
 		shop_icon = "",
-		tag_type = 2,
+		order = 1,
+		goods_id = "",
 		shop_type = 0,
 		id = 10029,
-		order = 1,
+		tag_type = 2,
 		tag_icon = {
 			"种子"
 		}
 	}
 	pg.base.island_shop_template[10030] = {
-		tag_type = 3,
 		first_shop = 10028,
 		top_jump = "",
 		second_shop = 10029,
 		show_type = 2,
 		dress_type = 0,
+		order = 1,
 		shop_type = 1,
 		id = 10030,
-		order = 1,
+		tag_type = 3,
 		shop_icon = {
 			"种子商店",
 			"Seed Shop"
@@ -1054,18 +1054,18 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10031] = {
-		top_resource = "",
 		first_shop = 0,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 2,
 		dress_type = 0,
 		shop_icon = "",
-		tag_type = 1,
+		order = 5,
+		goods_id = "",
 		shop_type = 0,
 		id = 10031,
-		order = 5,
+		tag_type = 1,
 		tag_icon = {
 			"渔具",
 			"Gear",
@@ -1073,32 +1073,32 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10032] = {
-		top_resource = "",
 		first_shop = 10031,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 2,
 		dress_type = 0,
 		shop_icon = "",
-		tag_type = 2,
+		order = 1,
+		goods_id = "",
 		shop_type = 0,
 		id = 10032,
-		order = 1,
+		tag_type = 2,
 		tag_icon = {
 			"鱼苗"
 		}
 	}
 	pg.base.island_shop_template[10033] = {
-		tag_type = 3,
 		first_shop = 10031,
 		top_jump = "",
 		second_shop = 10032,
 		show_type = 2,
 		dress_type = 0,
+		order = 1,
 		shop_type = 1,
 		id = 10033,
-		order = 1,
+		tag_type = 3,
 		shop_icon = {
 			"鱼苗商店",
 			"Fish Fry Shop"
@@ -1121,15 +1121,15 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10034] = {
-		tag_type = 3,
 		first_shop = 10031,
 		top_jump = "",
 		second_shop = 10032,
 		show_type = 2,
 		dress_type = 0,
+		order = 2,
 		shop_type = 1,
 		id = 10034,
-		order = 2,
+		tag_type = 3,
 		shop_icon = {
 			"鱼苗商店",
 			"Fish Fry Shop"
@@ -1154,15 +1154,15 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10035] = {
-		tag_type = 3,
 		first_shop = 10031,
 		top_jump = "",
 		second_shop = 10032,
 		show_type = 2,
 		dress_type = 0,
+		order = 3,
 		shop_type = 1,
 		id = 10035,
-		order = 3,
+		tag_type = 3,
 		shop_icon = {
 			"鱼苗商店",
 			"Fish Fry Shop"
@@ -1187,32 +1187,32 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[10036] = {
-		top_resource = "",
 		first_shop = 10031,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 2,
 		dress_type = 0,
 		shop_icon = "",
-		tag_type = 2,
+		order = 2,
+		goods_id = "",
 		shop_type = 0,
 		id = 10036,
-		order = 2,
+		tag_type = 2,
 		tag_icon = {
 			"鱼饵"
 		}
 	}
 	pg.base.island_shop_template[10037] = {
-		tag_type = 3,
 		first_shop = 10031,
 		top_jump = "",
 		second_shop = 10036,
 		show_type = 2,
 		dress_type = 0,
+		order = 3,
 		shop_type = 1,
 		id = 10037,
-		order = 3,
+		tag_type = 3,
 		shop_icon = {
 			"鱼饵商店",
 			"Fish Lure Shop"
@@ -1234,18 +1234,18 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[50111] = {
-		top_resource = "",
 		first_shop = 0,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 5,
 		dress_type = 0,
 		shop_icon = "",
-		tag_type = 1,
+		order = 2,
+		goods_id = "",
 		shop_type = 0,
 		id = 50111,
-		order = 2,
+		tag_type = 1,
 		tag_icon = {
 			"装扮",
 			"Appearance",
@@ -1253,32 +1253,32 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[50121] = {
-		top_resource = "",
 		first_shop = 50111,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 5,
 		dress_type = 0,
 		shop_icon = "",
-		tag_type = 2,
+		order = 2,
+		goods_id = "",
 		shop_type = 0,
 		id = 50121,
-		order = 2,
+		tag_type = 2,
 		tag_icon = {
 			"配饰"
 		}
 	}
 	pg.base.island_shop_template[50131] = {
-		tag_type = 3,
 		first_shop = 50111,
 		top_jump = "",
 		second_shop = 50121,
 		show_type = 5,
 		dress_type = 1,
+		order = 10,
 		shop_type = 1,
 		id = 50131,
-		order = 10,
+		tag_type = 3,
 		shop_icon = {
 			"配饰商店",
 			"‌Accessory Shop"
@@ -1302,15 +1302,15 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[50132] = {
-		tag_type = 3,
 		first_shop = 50111,
 		top_jump = "",
 		second_shop = 50121,
 		show_type = 5,
 		dress_type = 1,
+		order = 10,
 		shop_type = 1,
 		id = 50132,
-		order = 10,
+		tag_type = 3,
 		shop_icon = {
 			"配饰商店",
 			"‌Accessory Shop"
@@ -1334,15 +1334,15 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[50133] = {
-		tag_type = 3,
 		first_shop = 50111,
 		top_jump = "",
 		second_shop = 50121,
 		show_type = 5,
 		dress_type = 1,
+		order = 10,
 		shop_type = 1,
 		id = 50133,
-		order = 10,
+		tag_type = 3,
 		shop_icon = {
 			"配饰商店",
 			"‌Accessory Shop"
@@ -1366,32 +1366,32 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[50122] = {
-		top_resource = "",
 		first_shop = 50111,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 5,
 		dress_type = 0,
 		shop_icon = "",
-		tag_type = 2,
+		order = 1,
+		goods_id = "",
 		shop_type = 0,
 		id = 50122,
-		order = 1,
+		tag_type = 2,
 		tag_icon = {
 			"服装"
 		}
 	}
 	pg.base.island_shop_template[50123] = {
-		tag_type = 3,
 		first_shop = 50111,
 		top_jump = "",
 		second_shop = 50122,
 		show_type = 5,
 		dress_type = 2,
+		order = 10,
 		shop_type = 1,
 		id = 50123,
-		order = 10,
+		tag_type = 3,
 		shop_icon = {
 			"服装商店",
 			"Costume Shop"
@@ -1433,15 +1433,15 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[50124] = {
-		tag_type = 3,
 		first_shop = 50111,
 		top_jump = "",
 		second_shop = 50122,
 		show_type = 5,
 		dress_type = 0,
+		order = 1,
 		shop_type = 1,
 		id = 50124,
-		order = 1,
+		tag_type = 3,
 		shop_icon = {
 			"服装商店",
 			"Costume Shop"
@@ -1466,17 +1466,17 @@ pg.base.island_shop_template = {}
 		}
 	}
 	pg.base.island_shop_template[90001] = {
-		top_resource = "",
 		first_shop = 0,
-		goods_id = "",
 		top_jump = "",
+		top_resource = "",
 		second_shop = 0,
 		show_type = 6,
 		dress_type = 0,
-		tag_type = 1,
+		order = 1,
+		goods_id = "",
 		shop_type = 1,
 		id = 90001,
-		order = 1,
+		tag_type = 1,
 		shop_icon = {
 			"推荐",
 			"Recommend"

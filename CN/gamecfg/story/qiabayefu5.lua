@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"独占时光\n\n<size=45>五 换装难题</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_173",
+			bgm = "story-richang-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "纪念品商店内，货架上摆满了各式各样的动物周边。",
-			bgm = "story-richang-11",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,10 +72,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "因为这里是动物园呀，指挥官难道还指望着找到一件“战术风”的T恤吗？",
 			typewriter = {
 				speed = 0.05,
@@ -125,10 +125,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这么说来，指挥官的偏好是“低调而深沉”？",
 			typewriter = {
 				speed = 0.05,
@@ -152,10 +152,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "日常形象……指挥官是在意别人眼中的自己呢，还是——在意某个人的目光？",
 			typewriter = {
 				speed = 0.05,
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_173",
 			hidePaintObj = true,
 			say = "我翻看了一圈，最终选了一件黑底白色剪影的款式，虽然有企鹅图案，但至少没有那么显眼。",
@@ -190,10 +190,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官选了一件最无趣的呢。",
 			typewriter = {
 				speed = 0.05,
@@ -217,10 +217,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "未必哦，指挥官的“隐藏风格”……说不定连指挥官自己都不了解呢~",
 			typewriter = {
 				speed = 0.05,
@@ -244,10 +244,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不急，等我找机会验证一下。",
 			typewriter = {
 				speed = 0.05,
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_173",
 			hidePaintObj = true,
 			say = "结账后，我拿着衣服走向更衣室，换掉了因企鹅恶作剧而湿透的上衣。",
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_173",
 			hidePaintObj = true,
 			say = "走出更衣室时，恰巴耶夫已经等在门口，她身侧的口袋微微鼓起，似乎塞了什么东西。",
@@ -293,10 +293,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "秘密。",
 			typewriter = {
 				speed = 0.05,
@@ -320,10 +320,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如果指挥官忍不住想知道的话，也可以……回去后再问问看？",
 			typewriter = {
 				speed = 0.05,
@@ -347,10 +347,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怎么会呢，我只是觉得——",
 			typewriter = {
 				speed = 0.05,
@@ -361,10 +361,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "惊喜，只有在合适的时机揭晓，才会更加有趣。",
 			typewriter = {
 				speed = 0.05,
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_173",
 			hidePaintObj = true,
 			say = "恰巴耶夫伸手拂过我的衣领，指尖摩挲着我的脖颈，带起一阵酥麻。",
@@ -438,10 +438,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那要不要来搜身检查一下？",
 			typewriter = {
 				speed = 0.05,
@@ -452,10 +452,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官愿意亲自搜查的话，我可是很乐意配合的。",
 			typewriter = {
 				speed = 0.05,
@@ -463,8 +463,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_173",
 			hidePaintObj = true,
 			say = "恰巴耶夫拉起我的手按在她的胸口。感受着她的心跳，我迟疑了一下，还是抽回了手。",
@@ -490,10 +490,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那就这么说好了哟~",
 			typewriter = {
 				speed = 0.05,

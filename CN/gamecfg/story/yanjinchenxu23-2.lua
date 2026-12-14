@@ -6,11 +6,11 @@ return {
 			paintingNoise = true,
 			side = 2,
 			nameColor = "#ffa500",
-			actor = 900353,
 			dir = 1,
+			bgm = "battle-whaling-normal",
+			actor = 900353,
 			stopbgm = true,
 			say = "诸位，我已经追踪到饥荒的踪迹了哦。",
-			bgm = "battle-whaling-normal",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -24,8 +24,8 @@ return {
 			expression = 4,
 			side = 2,
 			paintingNoise = true,
-			actor = 900353,
 			dir = 1,
+			actor = 900353,
 			nameColor = "#ffa500",
 			say = "受损程度大约……四五成？",
 			painting = {
@@ -41,8 +41,8 @@ return {
 			expression = 3,
 			side = 2,
 			paintingNoise = true,
-			actor = 900353,
 			dir = 1,
+			actor = 900353,
 			nameColor = "#ffa500",
 			say = "跟战争纠缠了这么久还能维持这个状态，它的生存能力真是惊人啊。",
 			painting = {
@@ -58,8 +58,8 @@ return {
 			actor = 900353,
 			side = 2,
 			nameColor = "#ffa500",
-			paintingNoise = true,
 			dir = 1,
+			paintingNoise = true,
 			say = "你们怎么说？现在它一个人在水面上移动，要将其消灭的话就是最好时机了哦。",
 			painting = {
 				alpha = 0.3,
@@ -89,8 +89,8 @@ return {
 			expression = 1,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "怨仇女士，接下来我前往一线战斗，贝亚恩可以暂时与你同行么？",
 			painting = {
 				alpha = 0.3,
@@ -105,8 +105,8 @@ return {
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 207070,
 			dir = 1,
+			actor = 207070,
 			say = "当然没问题~皇家橡树，火力战环节就由你来指挥了，协助黎塞留主教和余烬的拉·加利索尼埃进行作战。",
 			painting = {
 				alpha = 0.3,
@@ -150,9 +150,9 @@ return {
 		{
 			expression = 6,
 			side = 2,
+			dir = 1,
 			actor = 205140,
 			nameColor = "#A9F548FF",
-			dir = 1,
 			say = "没……没问题！我不会辜负你们的信任的！",
 			painting = {
 				alpha = 0.3,
@@ -164,8 +164,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

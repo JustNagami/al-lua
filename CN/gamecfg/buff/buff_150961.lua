@@ -160,14 +160,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 5,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 150961,
 	picture = "",
 	desc = "概率触发器",
 	stack = 2,
-	id = 150961,
+	color = "red",
 	icon = 150960,
 	last_effect = ""
 }

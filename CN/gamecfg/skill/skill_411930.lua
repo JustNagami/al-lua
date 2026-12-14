@@ -2,16 +2,16 @@ return {
 	uiEffect = "",
 	name = "驱逐-后勤-机动I",
 	cd = 0,
-	painting = 1,
-	id = 411930,
 	picture = "0",
 	aniEffect = "",
 	desc = "驱逐-后勤-机动I",
+	painting = 1,
+	id = 411930,
 	effect_list = {
 		{
-			type = "BattleSkillAddBuff",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillAddBuff",
 			target_choise = {
 				"TargetAllHelp",
 				"TargetShipType"

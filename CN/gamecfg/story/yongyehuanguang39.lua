@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YONGYEHUANGUANG39",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YONGYEHUANGUANG39",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "位于陆间海的马耳他岛上，一场皇家的宴会正在举办。",
 			side = 2,
 			bgName = "bg_italy_cg6",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-italy",
+			say = "位于陆间海的马耳他岛上，一场皇家的宴会正在举办。",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -32,9 +32,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_italy_cg6",
+			dir = 1,
 			say = "宴会的目的一方面是庆祝不久前自由鸢尾夺回圣堂的胜利，另一方面，则是为了邀请某位宾客——",
 			typewriter = {
 				speed = 0.05,
@@ -49,8 +49,8 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_italy_cg6",
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			nameColor = "#ffff4d",
 			say = "啊~美丽的陆间海风情，可口的红茶，再加上光辉女士！好久没来皇家的宴会了，还是如记忆中一样美好啊~",
 			typewriter = {
@@ -82,8 +82,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_italy_cg6",
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#a9f548",
 			say = "利托里奥，十分感谢你能接受皇家的邀请参加本次宴会。同为这次宴会的主宾，来，干杯~",
 			typewriter = {
@@ -99,8 +99,8 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_italy_cg6",
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			nameColor = "#ffff4d",
 			say = "Salute（干杯）~黎塞留，鸢尾教国也算在你的带领下走向了一个新的开始呢，向你表示祝贺。",
 			typewriter = {
@@ -116,8 +116,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_italy_cg6",
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#a9f548",
 			say = "现在作为自由鸢尾的一员，我们将全力对抗铁血和塞壬，奋战到最后一刻。不知道撒丁帝国之后是什么打算？",
 			typewriter = {
@@ -133,8 +133,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_italy_cg6",
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			nameColor = "#ffff4d",
 			say = "这个嘛…我和维内托还在为了“改变”而努力，不过元老院天天都在争论不休的，短期内帝国的行动方针大概不会有什么变化吧…",
 			typewriter = {
@@ -166,8 +166,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_italy_cg6",
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			nameColor = "#ffff4d",
 			say = "没错，暂时是这样~所以千万别在我回去的路上偷袭我哦，美丽的女士们~",
 			typewriter = {
@@ -292,11 +292,11 @@ return {
 			}
 		},
 		{
-			actor = 207031,
 			nameColor = "#a9f548",
-			bgName = "bg_italy_cg6",
 			side = 2,
+			bgName = "bg_italy_cg6",
 			dir = 1,
+			actor = 207031,
 			stopbgm = true,
 			say = "…哎？",
 			typewriter = {
@@ -312,8 +312,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_italy_cg6",
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#a9f548",
 			say = "怎么可能！……伊丽莎白居然被摆了一道么？",
 			typewriter = {
@@ -329,8 +329,8 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_italy_cg6",
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			nameColor = "#ffff4d",
 			say = "有一手啊，铁血的{namecode:440}……看样子接下来的局势又要大变了啊…",
 			typewriter = {
@@ -343,15 +343,15 @@ return {
 			}
 		},
 		{
-			say = "白鹰·NY司令部 同一时刻",
 			side = 2,
 			bgName = "bg_story_newyork",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "level02",
+			say = "白鹰·NY司令部 同一时刻",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -379,8 +379,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_newyork",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "企业，华盛顿，你们都收到消息了吧！",
 			typewriter = {
@@ -396,8 +396,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_newyork",
-			actor = 107060,
 			dir = 1,
+			actor = 107060,
 			nameColor = "#a9f548",
 			say = "嗯，情况我已经知道了。铁血舰队终于抓住机会突破了皇家长期以来的封锁跑出北海了么......",
 			typewriter = {
@@ -413,8 +413,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_newyork",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "就连斯卡帕湾也被彻底摧毁了…！那里可不止是一个本土舰队的锚地怎么简单啊！",
 			typewriter = {
@@ -430,8 +430,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_newyork",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "真是的…皇家那边怎么搞的嘛！",
 			typewriter = {
@@ -444,8 +444,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -473,8 +473,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_newyork",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "感觉两者的可能性都很高啊…",
 			typewriter = {
@@ -487,12 +487,12 @@ return {
 			}
 		},
 		{
-			actor = 107060,
 			side = 2,
 			bgName = "bg_story_newyork",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 107060,
+			nameColor = "#a9f548",
 			say = "看来…我们得做好在东海岸面直面铁血舰队袭击的准备了，立刻向各个海军基地，以及我们所有在NA海域中的舰队发出警报！",
 			typewriter = {
 				speed = 0.05,

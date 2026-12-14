@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-antix-past",
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "轰——————！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "story-antix-past",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -154,10 +154,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哇哦，助手助手你快看！天上有金色的狮子在飞哦！",
 			typewriter = {
 				speed = 0.05,
@@ -178,8 +178,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "我抬头看向天空，除了双方交战的飞行单位外，并没有看到金色的狮子。",
@@ -202,10 +202,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔……反正就是能看到嘛！",
 			typewriter = {
 				speed = 0.05,
@@ -216,10 +216,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "助手你看不到没关系呀，等我把狮子叫过来就好啦~",
 			typewriter = {
 				speed = 0.05,
@@ -230,10 +230,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大鲸鱼，冲呀————！",
 			typewriter = {
 				speed = 0.05,
@@ -241,8 +241,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 1,
 					dur = 1,
 					x = -2500

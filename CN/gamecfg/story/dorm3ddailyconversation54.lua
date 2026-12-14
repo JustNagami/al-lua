@@ -1,22 +1,22 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DDAILYCONVERSATION54",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DDAILYCONVERSATION54",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 20220,
+			side = 2,
+			dir = 1,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "{dorm3d}，您看，天狼星把我们一起在沙滩上找到的贝壳串成项链了",
 			typewriter = {
 				speed = 0.05,
@@ -57,11 +57,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 20220,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "嗯……其实天狼星是打算把它放在房间里观赏。",
 			typewriter = {
 				speed = 0.05,
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 20220,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			dir = 1,

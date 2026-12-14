@@ -6,8 +6,8 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_600",
 			dir = 1,
+			bgName = "star_level_bg_600",
 			bgm = "story-italy",
 			actor = 605020,
 			nameColor = "#A9F548FF",
@@ -22,17 +22,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,10 +43,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "让我们一同为了我们的外交成就，干杯~！",
 			painting = {
 				alpha = 0.3,
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "撒丁帝国众人",
+			side = 2,
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			say = "装饰华丽的大厅中，一场属于撒丁帝国内部的宴会正在热烈进行着。",
@@ -148,12 +148,12 @@ return {
 			}
 		},
 		{
-			actor = 605020,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 605020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼哼~这样一来，不论今后局势如何变化，我们都有应对的把握了。",
 			painting = {
 				alpha = 0.3,
@@ -193,10 +193,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这还用问，肯定是看到了我们撒丁帝国的潜力。",
 			painting = {
 				alpha = 0.3,
@@ -211,10 +211,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "自从博览会之后，随着我们在国际舞台上的频繁亮相，我们的影响力是蒸蒸日上。",
 			painting = {
 				alpha = 0.3,
@@ -229,10 +229,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好事也是一件接一件。",
 			painting = {
 				alpha = 0.3,
@@ -247,10 +247,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今后，说不定能在合并后的联盟内成为举足轻重的一极呢。",
 			painting = {
 				alpha = 0.3,
@@ -290,10 +290,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那是自然，那是自然~",
 			painting = {
 				alpha = 0.3,
@@ -332,10 +332,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "干杯~！",
 			painting = {
 				alpha = 0.3,
@@ -347,8 +347,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "撒丁帝国众人",
+			side = 2,
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

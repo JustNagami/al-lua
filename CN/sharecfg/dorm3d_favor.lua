@@ -267,8 +267,8 @@ pg.base.dorm3d_favor = {}
 
 ;(function()
 	pg.base.dorm3d_favor[1001] = {
-		levelup_trigger_type = 1,
 		char_id = 20220,
+		levelup_trigger_type = 1,
 		id = 1001,
 		levelup_trigger_param = "10001",
 		favor_exp = 0,
@@ -289,8 +289,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[1002] = {
-		levelup_trigger_type = 2,
 		char_id = 20220,
+		levelup_trigger_type = 2,
 		id = 1002,
 		levelup_trigger_param = "10002",
 		favor_exp = 40,
@@ -305,8 +305,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[1003] = {
-		levelup_trigger_type = 2,
 		char_id = 20220,
+		levelup_trigger_type = 2,
 		id = 1003,
 		levelup_trigger_param = "10003",
 		favor_exp = 200,
@@ -321,8 +321,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[1004] = {
-		levelup_trigger_type = 2,
 		char_id = 20220,
+		levelup_trigger_type = 2,
 		id = 1004,
 		levelup_trigger_param = "10004",
 		favor_exp = 400,
@@ -343,8 +343,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[1005] = {
-		levelup_trigger_type = 1,
 		char_id = 20220,
+		levelup_trigger_type = 1,
 		id = 1005,
 		levelup_trigger_param = "10005",
 		favor_exp = 800,
@@ -359,8 +359,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[1006] = {
-		levelup_trigger_type = 2,
 		char_id = 20220,
+		levelup_trigger_type = 2,
 		id = 1006,
 		levelup_trigger_param = "10006",
 		favor_exp = 1000,
@@ -375,8 +375,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[1007] = {
-		levelup_trigger_type = 1,
 		char_id = 20220,
+		levelup_trigger_type = 1,
 		id = 1007,
 		levelup_trigger_param = "10007",
 		favor_exp = 1500,
@@ -396,8 +396,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[1008] = {
-		levelup_trigger_type = 1,
 		char_id = 20220,
+		levelup_trigger_type = 1,
 		id = 1008,
 		levelup_trigger_param = "10008",
 		favor_exp = 2000,
@@ -412,8 +412,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[1009] = {
-		levelup_trigger_type = 3,
 		char_id = 20220,
+		levelup_trigger_type = 3,
 		id = 1009,
 		levelup_trigger_param = "10009",
 		favor_exp = 3000,
@@ -428,8 +428,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[1010] = {
-		levelup_trigger_type = 3,
 		char_id = 20220,
+		levelup_trigger_type = 3,
 		id = 1010,
 		levelup_trigger_param = "10010",
 		favor_exp = 4000,
@@ -450,8 +450,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[1011] = {
-		levelup_trigger_type = 3,
 		char_id = 20220,
+		levelup_trigger_type = 3,
 		id = 1011,
 		levelup_trigger_param = "10011",
 		favor_exp = 5000,
@@ -466,8 +466,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[1012] = {
-		levelup_trigger_type = 1,
 		char_id = 20220,
+		levelup_trigger_type = 1,
 		id = 1012,
 		levelup_trigger_param = "10012",
 		favor_exp = 6000,
@@ -482,8 +482,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[1013] = {
-		levelup_trigger_type = 1,
 		char_id = 20220,
+		levelup_trigger_type = 1,
 		id = 1013,
 		levelup_trigger_param = "10013",
 		favor_exp = 7000,
@@ -503,8 +503,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[1014] = {
-		levelup_trigger_type = 4,
 		char_id = 20220,
+		levelup_trigger_type = 4,
 		id = 1014,
 		levelup_trigger_param = "10014",
 		favor_exp = 8000,
@@ -519,8 +519,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[1015] = {
-		levelup_trigger_type = 3,
 		char_id = 20220,
+		levelup_trigger_type = 3,
 		id = 1015,
 		levelup_trigger_param = "10015",
 		favor_exp = 9000,
@@ -535,8 +535,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[2001] = {
-		levelup_trigger_type = 1,
 		char_id = 30221,
+		levelup_trigger_type = 1,
 		id = 2001,
 		levelup_trigger_param = "10001",
 		favor_exp = 0,
@@ -545,8 +545,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[2002] = {
-		levelup_trigger_type = 2,
 		char_id = 30221,
+		levelup_trigger_type = 2,
 		id = 2002,
 		levelup_trigger_param = "10002",
 		favor_exp = 40,
@@ -566,8 +566,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[2003] = {
-		levelup_trigger_type = 2,
 		char_id = 30221,
+		levelup_trigger_type = 2,
 		id = 2003,
 		levelup_trigger_param = "10003",
 		favor_exp = 200,
@@ -582,8 +582,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[2004] = {
-		levelup_trigger_type = 2,
 		char_id = 30221,
+		levelup_trigger_type = 2,
 		id = 2004,
 		levelup_trigger_param = "10004",
 		favor_exp = 400,
@@ -604,8 +604,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[2005] = {
-		levelup_trigger_type = 1,
 		char_id = 30221,
+		levelup_trigger_type = 1,
 		id = 2005,
 		levelup_trigger_param = "10005",
 		favor_exp = 800,
@@ -620,8 +620,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[2006] = {
-		levelup_trigger_type = 2,
 		char_id = 30221,
+		levelup_trigger_type = 2,
 		id = 2006,
 		levelup_trigger_param = "10006",
 		favor_exp = 1000,
@@ -636,8 +636,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[2007] = {
-		levelup_trigger_type = 1,
 		char_id = 30221,
+		levelup_trigger_type = 1,
 		id = 2007,
 		levelup_trigger_param = "10007",
 		favor_exp = 1500,
@@ -652,8 +652,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[2008] = {
-		levelup_trigger_type = 1,
 		char_id = 30221,
+		levelup_trigger_type = 1,
 		id = 2008,
 		levelup_trigger_param = "10008",
 		favor_exp = 2000,
@@ -674,8 +674,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[2009] = {
-		levelup_trigger_type = 3,
 		char_id = 30221,
+		levelup_trigger_type = 3,
 		id = 2009,
 		levelup_trigger_param = "10009",
 		favor_exp = 3000,
@@ -690,8 +690,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[2010] = {
-		levelup_trigger_type = 3,
 		char_id = 30221,
+		levelup_trigger_type = 3,
 		id = 2010,
 		levelup_trigger_param = "10010",
 		favor_exp = 4000,
@@ -706,8 +706,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[2011] = {
-		levelup_trigger_type = 3,
 		char_id = 30221,
+		levelup_trigger_type = 3,
 		id = 2011,
 		levelup_trigger_param = "10011",
 		favor_exp = 5000,
@@ -722,8 +722,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[2012] = {
-		levelup_trigger_type = 1,
 		char_id = 30221,
+		levelup_trigger_type = 1,
 		id = 2012,
 		levelup_trigger_param = "10012",
 		favor_exp = 6000,
@@ -744,8 +744,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[2013] = {
-		levelup_trigger_type = 1,
 		char_id = 30221,
+		levelup_trigger_type = 1,
 		id = 2013,
 		levelup_trigger_param = "10013",
 		favor_exp = 7000,
@@ -760,8 +760,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[2014] = {
-		levelup_trigger_type = 4,
 		char_id = 30221,
+		levelup_trigger_type = 4,
 		id = 2014,
 		levelup_trigger_param = "10014",
 		favor_exp = 8000,
@@ -776,8 +776,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[2015] = {
-		levelup_trigger_type = 3,
 		char_id = 30221,
+		levelup_trigger_type = 3,
 		id = 2015,
 		levelup_trigger_param = "10015",
 		favor_exp = 9000,
@@ -792,8 +792,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[3001] = {
-		levelup_trigger_type = 1,
 		char_id = 19903,
+		levelup_trigger_type = 1,
 		id = 3001,
 		levelup_trigger_param = "10001",
 		favor_exp = 0,
@@ -802,8 +802,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[3002] = {
-		levelup_trigger_type = 2,
 		char_id = 19903,
+		levelup_trigger_type = 2,
 		id = 3002,
 		levelup_trigger_param = "10002",
 		favor_exp = 40,
@@ -823,8 +823,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[3003] = {
-		levelup_trigger_type = 2,
 		char_id = 19903,
+		levelup_trigger_type = 2,
 		id = 3003,
 		levelup_trigger_param = "10003",
 		favor_exp = 200,
@@ -839,8 +839,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[3004] = {
-		levelup_trigger_type = 2,
 		char_id = 19903,
+		levelup_trigger_type = 2,
 		id = 3004,
 		levelup_trigger_param = "10004",
 		favor_exp = 400,
@@ -861,8 +861,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[3005] = {
-		levelup_trigger_type = 1,
 		char_id = 19903,
+		levelup_trigger_type = 1,
 		id = 3005,
 		levelup_trigger_param = "10005",
 		favor_exp = 800,
@@ -877,8 +877,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[3006] = {
-		levelup_trigger_type = 2,
 		char_id = 19903,
+		levelup_trigger_type = 2,
 		id = 3006,
 		levelup_trigger_param = "10006",
 		favor_exp = 1000,
@@ -893,8 +893,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[3007] = {
-		levelup_trigger_type = 1,
 		char_id = 19903,
+		levelup_trigger_type = 1,
 		id = 3007,
 		levelup_trigger_param = "10007",
 		favor_exp = 1500,
@@ -909,8 +909,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[3008] = {
-		levelup_trigger_type = 1,
 		char_id = 19903,
+		levelup_trigger_type = 1,
 		id = 3008,
 		levelup_trigger_param = "10008",
 		favor_exp = 2000,
@@ -931,8 +931,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[3009] = {
-		levelup_trigger_type = 3,
 		char_id = 19903,
+		levelup_trigger_type = 3,
 		id = 3009,
 		levelup_trigger_param = "10009",
 		favor_exp = 3000,
@@ -947,8 +947,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[3010] = {
-		levelup_trigger_type = 3,
 		char_id = 19903,
+		levelup_trigger_type = 3,
 		id = 3010,
 		levelup_trigger_param = "10010",
 		favor_exp = 4000,
@@ -963,8 +963,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[3011] = {
-		levelup_trigger_type = 3,
 		char_id = 19903,
+		levelup_trigger_type = 3,
 		id = 3011,
 		levelup_trigger_param = "10011",
 		favor_exp = 5000,
@@ -979,8 +979,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[3012] = {
-		levelup_trigger_type = 1,
 		char_id = 19903,
+		levelup_trigger_type = 1,
 		id = 3012,
 		levelup_trigger_param = "10012",
 		favor_exp = 6000,
@@ -1001,8 +1001,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[3013] = {
-		levelup_trigger_type = 1,
 		char_id = 19903,
+		levelup_trigger_type = 1,
 		id = 3013,
 		levelup_trigger_param = "10013",
 		favor_exp = 7000,
@@ -1017,8 +1017,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[3014] = {
-		levelup_trigger_type = 4,
 		char_id = 19903,
+		levelup_trigger_type = 4,
 		id = 3014,
 		levelup_trigger_param = "10014",
 		favor_exp = 8000,
@@ -1033,8 +1033,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[3015] = {
-		levelup_trigger_type = 3,
 		char_id = 19903,
+		levelup_trigger_type = 3,
 		id = 3015,
 		levelup_trigger_param = "10015",
 		favor_exp = 9000,
@@ -1049,8 +1049,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[11001] = {
-		levelup_trigger_type = 1,
 		char_id = 10517,
+		levelup_trigger_type = 1,
 		id = 11001,
 		levelup_trigger_param = "10001",
 		favor_exp = 0,
@@ -1059,8 +1059,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[11002] = {
-		levelup_trigger_type = 2,
 		char_id = 10517,
+		levelup_trigger_type = 2,
 		id = 11002,
 		levelup_trigger_param = "10002",
 		favor_exp = 40,
@@ -1080,8 +1080,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[11003] = {
-		levelup_trigger_type = 2,
 		char_id = 10517,
+		levelup_trigger_type = 2,
 		id = 11003,
 		levelup_trigger_param = "10003",
 		favor_exp = 200,
@@ -1096,8 +1096,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[11004] = {
-		levelup_trigger_type = 2,
 		char_id = 10517,
+		levelup_trigger_type = 2,
 		id = 11004,
 		levelup_trigger_param = "10004",
 		favor_exp = 400,
@@ -1118,8 +1118,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[11005] = {
-		levelup_trigger_type = 1,
 		char_id = 10517,
+		levelup_trigger_type = 1,
 		id = 11005,
 		levelup_trigger_param = "10005",
 		favor_exp = 800,
@@ -1134,8 +1134,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[11006] = {
-		levelup_trigger_type = 2,
 		char_id = 10517,
+		levelup_trigger_type = 2,
 		id = 11006,
 		levelup_trigger_param = "10006",
 		favor_exp = 1000,
@@ -1150,8 +1150,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[11007] = {
-		levelup_trigger_type = 1,
 		char_id = 10517,
+		levelup_trigger_type = 1,
 		id = 11007,
 		levelup_trigger_param = "10007",
 		favor_exp = 1500,
@@ -1166,8 +1166,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[11008] = {
-		levelup_trigger_type = 1,
 		char_id = 10517,
+		levelup_trigger_type = 1,
 		id = 11008,
 		levelup_trigger_param = "10008",
 		favor_exp = 2000,
@@ -1188,8 +1188,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[11009] = {
-		levelup_trigger_type = 3,
 		char_id = 10517,
+		levelup_trigger_type = 3,
 		id = 11009,
 		levelup_trigger_param = "10009",
 		favor_exp = 3000,
@@ -1204,8 +1204,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[11010] = {
-		levelup_trigger_type = 3,
 		char_id = 10517,
+		levelup_trigger_type = 3,
 		id = 11010,
 		levelup_trigger_param = "10010",
 		favor_exp = 4000,
@@ -1220,8 +1220,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[11011] = {
-		levelup_trigger_type = 3,
 		char_id = 10517,
+		levelup_trigger_type = 3,
 		id = 11011,
 		levelup_trigger_param = "10011",
 		favor_exp = 5000,
@@ -1236,8 +1236,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[11012] = {
-		levelup_trigger_type = 1,
 		char_id = 10517,
+		levelup_trigger_type = 1,
 		id = 11012,
 		levelup_trigger_param = "10012",
 		favor_exp = 6000,
@@ -1258,8 +1258,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[11013] = {
-		levelup_trigger_type = 1,
 		char_id = 10517,
+		levelup_trigger_type = 1,
 		id = 11013,
 		levelup_trigger_param = "10013",
 		favor_exp = 7000,
@@ -1274,8 +1274,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[11014] = {
-		levelup_trigger_type = 4,
 		char_id = 10517,
+		levelup_trigger_type = 4,
 		id = 11014,
 		levelup_trigger_param = "10014",
 		favor_exp = 8000,
@@ -1290,8 +1290,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[11015] = {
-		levelup_trigger_type = 3,
 		char_id = 10517,
+		levelup_trigger_type = 3,
 		id = 11015,
 		levelup_trigger_param = "10015",
 		favor_exp = 9000,
@@ -1306,8 +1306,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[12001] = {
-		levelup_trigger_type = 1,
 		char_id = 30707,
+		levelup_trigger_type = 1,
 		id = 12001,
 		levelup_trigger_param = "10001",
 		favor_exp = 0,
@@ -1316,8 +1316,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[12002] = {
-		levelup_trigger_type = 2,
 		char_id = 30707,
+		levelup_trigger_type = 2,
 		id = 12002,
 		levelup_trigger_param = "10002",
 		favor_exp = 40,
@@ -1337,8 +1337,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[12003] = {
-		levelup_trigger_type = 2,
 		char_id = 30707,
+		levelup_trigger_type = 2,
 		id = 12003,
 		levelup_trigger_param = "10003",
 		favor_exp = 200,
@@ -1353,8 +1353,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[12004] = {
-		levelup_trigger_type = 2,
 		char_id = 30707,
+		levelup_trigger_type = 2,
 		id = 12004,
 		levelup_trigger_param = "10004",
 		favor_exp = 400,
@@ -1375,8 +1375,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[12005] = {
-		levelup_trigger_type = 1,
 		char_id = 30707,
+		levelup_trigger_type = 1,
 		id = 12005,
 		levelup_trigger_param = "10005",
 		favor_exp = 800,
@@ -1391,8 +1391,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[12006] = {
-		levelup_trigger_type = 2,
 		char_id = 30707,
+		levelup_trigger_type = 2,
 		id = 12006,
 		levelup_trigger_param = "10006",
 		favor_exp = 1000,
@@ -1407,8 +1407,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[12007] = {
-		levelup_trigger_type = 1,
 		char_id = 30707,
+		levelup_trigger_type = 1,
 		id = 12007,
 		levelup_trigger_param = "10007",
 		favor_exp = 1500,
@@ -1423,8 +1423,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[12008] = {
-		levelup_trigger_type = 1,
 		char_id = 30707,
+		levelup_trigger_type = 1,
 		id = 12008,
 		levelup_trigger_param = "10008",
 		favor_exp = 2000,
@@ -1445,8 +1445,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[12009] = {
-		levelup_trigger_type = 3,
 		char_id = 30707,
+		levelup_trigger_type = 3,
 		id = 12009,
 		levelup_trigger_param = "10009",
 		favor_exp = 3000,
@@ -1461,8 +1461,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[12010] = {
-		levelup_trigger_type = 3,
 		char_id = 30707,
+		levelup_trigger_type = 3,
 		id = 12010,
 		levelup_trigger_param = "10010",
 		favor_exp = 4000,
@@ -1477,8 +1477,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[12011] = {
-		levelup_trigger_type = 3,
 		char_id = 30707,
+		levelup_trigger_type = 3,
 		id = 12011,
 		levelup_trigger_param = "10011",
 		favor_exp = 5000,
@@ -1493,8 +1493,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[12012] = {
-		levelup_trigger_type = 1,
 		char_id = 30707,
+		levelup_trigger_type = 1,
 		id = 12012,
 		levelup_trigger_param = "10012",
 		favor_exp = 6000,
@@ -1515,8 +1515,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[12013] = {
-		levelup_trigger_type = 1,
 		char_id = 30707,
+		levelup_trigger_type = 1,
 		id = 12013,
 		levelup_trigger_param = "10013",
 		favor_exp = 7000,
@@ -1531,8 +1531,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[12014] = {
-		levelup_trigger_type = 4,
 		char_id = 30707,
+		levelup_trigger_type = 4,
 		id = 12014,
 		levelup_trigger_param = "10014",
 		favor_exp = 8000,
@@ -1547,8 +1547,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[12015] = {
-		levelup_trigger_type = 3,
 		char_id = 30707,
+		levelup_trigger_type = 3,
 		id = 12015,
 		levelup_trigger_param = "10015",
 		favor_exp = 9000,
@@ -1563,8 +1563,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[14001] = {
-		levelup_trigger_type = 1,
 		char_id = 49905,
+		levelup_trigger_type = 1,
 		id = 14001,
 		levelup_trigger_param = "10001",
 		favor_exp = 0,
@@ -1573,8 +1573,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[14002] = {
-		levelup_trigger_type = 2,
 		char_id = 49905,
+		levelup_trigger_type = 2,
 		id = 14002,
 		levelup_trigger_param = "10002",
 		favor_exp = 40,
@@ -1594,8 +1594,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[14003] = {
-		levelup_trigger_type = 2,
 		char_id = 49905,
+		levelup_trigger_type = 2,
 		id = 14003,
 		levelup_trigger_param = "10003",
 		favor_exp = 200,
@@ -1610,8 +1610,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[14004] = {
-		levelup_trigger_type = 2,
 		char_id = 49905,
+		levelup_trigger_type = 2,
 		id = 14004,
 		levelup_trigger_param = "10004",
 		favor_exp = 400,
@@ -1632,8 +1632,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[14005] = {
-		levelup_trigger_type = 1,
 		char_id = 49905,
+		levelup_trigger_type = 1,
 		id = 14005,
 		levelup_trigger_param = "10005",
 		favor_exp = 800,
@@ -1648,8 +1648,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[14006] = {
-		levelup_trigger_type = 2,
 		char_id = 49905,
+		levelup_trigger_type = 2,
 		id = 14006,
 		levelup_trigger_param = "10006",
 		favor_exp = 1000,
@@ -1664,8 +1664,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[14007] = {
-		levelup_trigger_type = 1,
 		char_id = 49905,
+		levelup_trigger_type = 1,
 		id = 14007,
 		levelup_trigger_param = "10007",
 		favor_exp = 1500,
@@ -1680,8 +1680,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[14008] = {
-		levelup_trigger_type = 1,
 		char_id = 49905,
+		levelup_trigger_type = 1,
 		id = 14008,
 		levelup_trigger_param = "10008",
 		favor_exp = 2000,
@@ -1702,8 +1702,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[14009] = {
-		levelup_trigger_type = 3,
 		char_id = 49905,
+		levelup_trigger_type = 3,
 		id = 14009,
 		levelup_trigger_param = "10009",
 		favor_exp = 3000,
@@ -1718,8 +1718,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[14010] = {
-		levelup_trigger_type = 3,
 		char_id = 49905,
+		levelup_trigger_type = 3,
 		id = 14010,
 		levelup_trigger_param = "10010",
 		favor_exp = 4000,
@@ -1734,8 +1734,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[14011] = {
-		levelup_trigger_type = 3,
 		char_id = 49905,
+		levelup_trigger_type = 3,
 		id = 14011,
 		levelup_trigger_param = "10011",
 		favor_exp = 5000,
@@ -1750,8 +1750,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[14012] = {
-		levelup_trigger_type = 1,
 		char_id = 49905,
+		levelup_trigger_type = 1,
 		id = 14012,
 		levelup_trigger_param = "10012",
 		favor_exp = 6000,
@@ -1772,8 +1772,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[14013] = {
-		levelup_trigger_type = 1,
 		char_id = 49905,
+		levelup_trigger_type = 1,
 		id = 14013,
 		levelup_trigger_param = "10013",
 		favor_exp = 7000,
@@ -1788,8 +1788,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[14014] = {
-		levelup_trigger_type = 4,
 		char_id = 49905,
+		levelup_trigger_type = 4,
 		id = 14014,
 		levelup_trigger_param = "10014",
 		favor_exp = 8000,
@@ -1804,8 +1804,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[14015] = {
-		levelup_trigger_type = 3,
 		char_id = 49905,
+		levelup_trigger_type = 3,
 		id = 14015,
 		levelup_trigger_param = "10015",
 		favor_exp = 9000,
@@ -1820,8 +1820,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[21001] = {
-		levelup_trigger_type = 1,
 		char_id = 79902,
+		levelup_trigger_type = 1,
 		id = 21001,
 		levelup_trigger_param = "10001",
 		favor_exp = 0,
@@ -1830,8 +1830,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[21002] = {
-		levelup_trigger_type = 2,
 		char_id = 79902,
+		levelup_trigger_type = 2,
 		id = 21002,
 		levelup_trigger_param = "10002",
 		favor_exp = 40,
@@ -1851,8 +1851,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[21003] = {
-		levelup_trigger_type = 2,
 		char_id = 79902,
+		levelup_trigger_type = 2,
 		id = 21003,
 		levelup_trigger_param = "10003",
 		favor_exp = 200,
@@ -1867,8 +1867,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[21004] = {
-		levelup_trigger_type = 2,
 		char_id = 79902,
+		levelup_trigger_type = 2,
 		id = 21004,
 		levelup_trigger_param = "10004",
 		favor_exp = 400,
@@ -1889,8 +1889,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[21005] = {
-		levelup_trigger_type = 1,
 		char_id = 79902,
+		levelup_trigger_type = 1,
 		id = 21005,
 		levelup_trigger_param = "10005",
 		favor_exp = 800,
@@ -1905,8 +1905,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[21006] = {
-		levelup_trigger_type = 2,
 		char_id = 79902,
+		levelup_trigger_type = 2,
 		id = 21006,
 		levelup_trigger_param = "10006",
 		favor_exp = 1000,
@@ -1921,8 +1921,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[21007] = {
-		levelup_trigger_type = 1,
 		char_id = 79902,
+		levelup_trigger_type = 1,
 		id = 21007,
 		levelup_trigger_param = "10007",
 		favor_exp = 1500,
@@ -1937,8 +1937,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[21008] = {
-		levelup_trigger_type = 1,
 		char_id = 79902,
+		levelup_trigger_type = 1,
 		id = 21008,
 		levelup_trigger_param = "10008",
 		favor_exp = 2000,
@@ -1959,8 +1959,8 @@ pg.base.dorm3d_favor = {}
 		}
 	}
 	pg.base.dorm3d_favor[21009] = {
-		levelup_trigger_type = 3,
 		char_id = 79902,
+		levelup_trigger_type = 3,
 		id = 21009,
 		levelup_trigger_param = "10009",
 		favor_exp = 3000,
@@ -1975,8 +1975,8 @@ pg.base.dorm3d_favor = {}
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[21010] = {
-		levelup_trigger_type = 3,
 		char_id = 79902,
+		levelup_trigger_type = 3,
 		id = 21010,
 		levelup_trigger_param = "10010",
 		favor_exp = 4000,
@@ -1993,8 +1993,8 @@ pg.base.dorm3d_favor = {}
 end)()
 ;(function()
 	pg.base.dorm3d_favor[21011] = {
-		levelup_trigger_type = 3,
 		char_id = 79902,
+		levelup_trigger_type = 3,
 		id = 21011,
 		levelup_trigger_param = "10011",
 		favor_exp = 5000,
@@ -2009,8 +2009,8 @@ end)()
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[21012] = {
-		levelup_trigger_type = 1,
 		char_id = 79902,
+		levelup_trigger_type = 1,
 		id = 21012,
 		levelup_trigger_param = "10012",
 		favor_exp = 6000,
@@ -2031,8 +2031,8 @@ end)()
 		}
 	}
 	pg.base.dorm3d_favor[21013] = {
-		levelup_trigger_type = 1,
 		char_id = 79902,
+		levelup_trigger_type = 1,
 		id = 21013,
 		levelup_trigger_param = "10013",
 		favor_exp = 7000,
@@ -2047,8 +2047,8 @@ end)()
 		}
 	}
 	pg.base.dorm3d_favor[21014] = {
-		levelup_trigger_type = 4,
 		char_id = 79902,
+		levelup_trigger_type = 4,
 		id = 21014,
 		levelup_trigger_param = "10014",
 		favor_exp = 8000,
@@ -2063,8 +2063,8 @@ end)()
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[21015] = {
-		levelup_trigger_type = 3,
 		char_id = 79902,
+		levelup_trigger_type = 3,
 		id = 21015,
 		levelup_trigger_param = "10015",
 		favor_exp = 9000,
@@ -2079,8 +2079,8 @@ end)()
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[22001] = {
-		levelup_trigger_type = 1,
 		char_id = 20707,
+		levelup_trigger_type = 1,
 		id = 22001,
 		levelup_trigger_param = "10001",
 		favor_exp = 0,
@@ -2089,8 +2089,8 @@ end)()
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[22002] = {
-		levelup_trigger_type = 2,
 		char_id = 20707,
+		levelup_trigger_type = 2,
 		id = 22002,
 		levelup_trigger_param = "10002",
 		favor_exp = 40,
@@ -2110,8 +2110,8 @@ end)()
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[22003] = {
-		levelup_trigger_type = 2,
 		char_id = 20707,
+		levelup_trigger_type = 2,
 		id = 22003,
 		levelup_trigger_param = "10003",
 		favor_exp = 200,
@@ -2126,8 +2126,8 @@ end)()
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[22004] = {
-		levelup_trigger_type = 2,
 		char_id = 20707,
+		levelup_trigger_type = 2,
 		id = 22004,
 		levelup_trigger_param = "10004",
 		favor_exp = 400,
@@ -2148,8 +2148,8 @@ end)()
 		}
 	}
 	pg.base.dorm3d_favor[22005] = {
-		levelup_trigger_type = 1,
 		char_id = 20707,
+		levelup_trigger_type = 1,
 		id = 22005,
 		levelup_trigger_param = "10005",
 		favor_exp = 800,
@@ -2164,8 +2164,8 @@ end)()
 		}
 	}
 	pg.base.dorm3d_favor[22006] = {
-		levelup_trigger_type = 2,
 		char_id = 20707,
+		levelup_trigger_type = 2,
 		id = 22006,
 		levelup_trigger_param = "10006",
 		favor_exp = 1000,
@@ -2180,8 +2180,8 @@ end)()
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[22007] = {
-		levelup_trigger_type = 1,
 		char_id = 20707,
+		levelup_trigger_type = 1,
 		id = 22007,
 		levelup_trigger_param = "10007",
 		favor_exp = 1500,
@@ -2196,8 +2196,8 @@ end)()
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[22008] = {
-		levelup_trigger_type = 1,
 		char_id = 20707,
+		levelup_trigger_type = 1,
 		id = 22008,
 		levelup_trigger_param = "10008",
 		favor_exp = 2000,
@@ -2218,8 +2218,8 @@ end)()
 		}
 	}
 	pg.base.dorm3d_favor[22009] = {
-		levelup_trigger_type = 3,
 		char_id = 20707,
+		levelup_trigger_type = 3,
 		id = 22009,
 		levelup_trigger_param = "10009",
 		favor_exp = 3000,
@@ -2234,8 +2234,8 @@ end)()
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[22010] = {
-		levelup_trigger_type = 3,
 		char_id = 20707,
+		levelup_trigger_type = 3,
 		id = 22010,
 		levelup_trigger_param = "10010",
 		favor_exp = 4000,
@@ -2250,8 +2250,8 @@ end)()
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[22011] = {
-		levelup_trigger_type = 3,
 		char_id = 20707,
+		levelup_trigger_type = 3,
 		id = 22011,
 		levelup_trigger_param = "10011",
 		favor_exp = 5000,
@@ -2266,8 +2266,8 @@ end)()
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[22012] = {
-		levelup_trigger_type = 1,
 		char_id = 20707,
+		levelup_trigger_type = 1,
 		id = 22012,
 		levelup_trigger_param = "10012",
 		favor_exp = 6000,
@@ -2288,8 +2288,8 @@ end)()
 		}
 	}
 	pg.base.dorm3d_favor[22013] = {
-		levelup_trigger_type = 1,
 		char_id = 20707,
+		levelup_trigger_type = 1,
 		id = 22013,
 		levelup_trigger_param = "10013",
 		favor_exp = 7000,
@@ -2304,8 +2304,8 @@ end)()
 		}
 	}
 	pg.base.dorm3d_favor[22014] = {
-		levelup_trigger_type = 4,
 		char_id = 20707,
+		levelup_trigger_type = 4,
 		id = 22014,
 		levelup_trigger_param = "10014",
 		favor_exp = 8000,
@@ -2320,8 +2320,8 @@ end)()
 		levelup_client_item = {}
 	}
 	pg.base.dorm3d_favor[22015] = {
-		levelup_trigger_type = 3,
 		char_id = 20707,
+		levelup_trigger_type = 3,
 		id = 22015,
 		levelup_trigger_param = "10015",
 		favor_exp = 9000,

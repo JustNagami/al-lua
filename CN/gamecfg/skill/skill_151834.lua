@@ -1,11 +1,11 @@
 return {
-	painting = 1,
 	name = "",
 	cd = 0,
-	castCV = "skill",
-	id = 151831,
 	picture = "0",
 	desc = "",
+	painting = 1,
+	id = 151831,
+	castCV = "skill",
 	aniEffect = {
 		effect = "jineng",
 		offset = {
@@ -16,18 +16,18 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillHeal",
-			casterAniEffect = "",
-			target_choise = "TargetAllHelp",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillHeal",
+			target_choise = "TargetAllHelp",
 			arg_list = {
 				maxHPRatio = 0.06
 			}
 		},
 		{
-			type = "BattleSkillAddBuff",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillAddBuff",
 			target_choise = {
 				"TargetAllHelp"
 			},
@@ -36,9 +36,9 @@ return {
 			}
 		},
 		{
-			type = "BattleSkillAddBuff",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillAddBuff",
 			target_choise = {
 				"TargetAllHelp"
 			},

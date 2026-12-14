@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-antix-past",
 			side = 2,
 			bgName = "star_level_bg_538",
+			soundeffect = "event:/battle/boom2",
+			bgm = "story-antix-past",
 			nameColor = "#A9F548FF",
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "拟态物并没有出现在我们的撤退线路上，因此我们不需要离开河道绕路。",
 			typewriter = {
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "负责殿后的II型量产型舰队虽然在拟态物前毫无抵抗能力，好在，它们作为障碍物的效果还不错。",
 			typewriter = {
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "加之声望·META与反击·META摧枯拉朽般地摧毁前方的天外之兽，撤退过程顺利又平稳。",
 			typewriter = {

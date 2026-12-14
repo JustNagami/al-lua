@@ -6,11 +6,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
+			bgm = "login-2022401us",
 			actor = 102200,
 			nameColor = "#A9F548FF",
-			dir = 1,
 			say = "大家开火的时候注意，不要打到甜品运输船了！",
-			bgm = "login-2022401us",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -24,8 +24,8 @@ return {
 			expression = 3,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 102190,
 			dir = 1,
+			actor = 102190,
 			say = "……那些裂缝好像不是我们打的……是小{namecode:432}自己在破坏那些运输船！",
 			painting = {
 				alpha = 0.3,
@@ -40,8 +40,8 @@ return {
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 102210,
 			dir = 1,
+			actor = 102210,
 			say = "啊啊啊啊，运输船都裂开了，甜品都流进海里了！",
 			painting = {
 				alpha = 0.3,
@@ -56,8 +56,8 @@ return {
 			expression = 3,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 207090,
 			dir = 1,
+			actor = 207090,
 			say = "……然后海水本身正在变成甜品？！",
 			painting = {
 				alpha = 0.3,
@@ -72,8 +72,8 @@ return {
 			expression = 7,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 304070,
 			dir = 1,
+			actor = 304070,
 			say = "…………好甜，好好喝……（咕噜）",
 			painting = {
 				alpha = 0.3,
@@ -88,8 +88,8 @@ return {
 			expression = 1,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 307090,
 			dir = 1,
+			actor = 307090,
 			say = "呜啊啊{namecode:161}姐姐，这个不能喝啊！",
 			painting = {
 				alpha = 0.3,
@@ -104,8 +104,8 @@ return {
 			expression = 4,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 107990,
 			dir = 1,
+			actor = 107990,
 			say = "这究竟是……你究竟做了什么？！",
 			painting = {
 				alpha = 0.3,
@@ -156,8 +156,8 @@ return {
 			expression = 1,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 102200,
 			dir = 1,
+			actor = 102200,
 			say = "……等！",
 			painting = {
 				alpha = 0.3,
@@ -181,25 +181,25 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			say = "就这样，甜品危机得到了解决。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -207,8 +207,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			say = "在小{namecode:432}自沉的地方，到现在也会涌出源源不断的甜品，成为了广受好评的旅游胜地。",
 			typewriter = {
 				speed = 0.05,
@@ -216,8 +216,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			say = "至于小{namecode:432}，有人说她已经前往甜品的世界了，有人说她被小{namecode:428}救了回去。",
 			typewriter = {
 				speed = 0.05,
@@ -225,8 +225,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			say = "不论如何，没有人再见过她的身影。",
 			typewriter = {
 				speed = 0.05,
@@ -234,8 +234,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			say = "总而言之，有些故事没有开端，有些故事没有结尾。而有些故事，就是这样结束了————",
 			typewriter = {
 				speed = 0.05,
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			say = "——THE END——",
 			typewriter = {
 				speed = 0.05,
@@ -252,8 +252,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			sequence = {
 				{
 					"主演：小{namecode:432}",

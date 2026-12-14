@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			say = "",
@@ -24,27 +24,27 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "（尤托比娅·萨伏伊与「Project：H」……）",
 			bgm = "theme-underheaven",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "（尤托比娅·萨伏伊与「Project：H」……）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "在门中的记录消散于无形后，映入眼帘的，依旧是一望无际的白色世界。",
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "我依然在此处，并未离开……而且，那种被人注视的感觉依然存在。",
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "我静静凝视着那个疑似视线传来的方向，恍然间，一望无际的纯白之中似乎发生了些许变化。",
@@ -111,27 +111,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "伴随着轮廓的出现，我隐约在一片纯白之中看到了一条蜿蜒的小路。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "在道路延伸的方向上，静静漂浮着又一扇门。",
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "我一边思索着，一边缓步走向了那扇新出现的门。",
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "伸手触碰门扉之后，眼前的世界随即改变——",
@@ -198,25 +198,25 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
+			blackBg = true,
+			bgm = "theme-starsea-core",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一望无际的黑色中，闪烁着星星点点的蓝光。",
-			blackBg = true,
-			bgm = "theme-starsea-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			oldPhoto = true,
 			hidePaintObj = true,
 			blackBg = true,
@@ -240,8 +240,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			oldPhoto = true,
 			hidePaintObj = true,
 			blackBg = true,
@@ -312,13 +312,13 @@ return {
 			}
 		},
 		{
-			actor = 900405,
 			oldPhoto = true,
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900405,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "现在，让我们开始交流吧。",
 			typewriter = {
 				speed = 0.05,
@@ -326,13 +326,13 @@ return {
 			}
 		},
 		{
-			actor = 900477,
 			oldPhoto = true,
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900477,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一如既往，公式化又生硬的开场白。",
 			typewriter = {
 				speed = 0.05,
@@ -340,13 +340,13 @@ return {
 			}
 		},
 		{
-			actor = 900477,
 			oldPhoto = true,
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900477,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我准备了五个话题，这次由我先开始好了。",
 			typewriter = {
 				speed = 0.05,

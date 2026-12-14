@@ -7,11 +7,11 @@ return {
 	},
 	scripts = {
 		{
-			fontsize = 60,
 			side = 2,
 			bgName = "star_level_bg_306",
 			dir = 1,
 			bgm = "story-worldα-brokenlight",
+			fontsize = 60,
 			actor = 900332,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -50,10 +50,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
+			side = 2,
 			say = "司令部指挥室中，安洁看着眼前的资料眉头直皱。",
 			typewriter = {
 				speed = 0.05,
@@ -252,10 +252,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			actor = 900451,
 			actorName = "{namecode:91:赤城}·META",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "或许，你们可以从外部调集支援。",
 			typewriter = {
 				speed = 0.05,
@@ -263,8 +263,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "眼前的空气中，突然出现了一个令人眼熟的红黑色身影。",
@@ -284,10 +284,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_306",
 			paintingNoise = true,
-			actorName = "{namecode:91:赤城}·META",
+			nameColor = "#C3ABFF",
 			bgm = "story-amahara-stage3",
 			actor = 900451,
-			nameColor = "#C3ABFF",
+			actorName = "{namecode:91:赤城}·META",
 			hidePaintObj = true,
 			say = "你好，熟悉的陌生人。",
 			typewriter = {
@@ -295,17 +295,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -355,10 +355,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			actor = 900451,
 			actorName = "{namecode:91:赤城}·META",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "天域管理机注意到了此处的异常，所以我来看看。",
 			typewriter = {
 				speed = 0.05,
@@ -408,10 +408,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "{namecode:91:赤城}·META",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "{namecode:91:赤城}·META",
 			hidePaintObj = true,
 			say = "有趣且异常。",
 			typewriter = {
@@ -423,10 +423,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "{namecode:91:赤城}·META",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "{namecode:91:赤城}·META",
 			hidePaintObj = true,
 			say = "我们已经了解了现状，并且想到了一个解决方案。",
 			typewriter = {
@@ -438,10 +438,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "{namecode:91:赤城}·META",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "{namecode:91:赤城}·META",
 			hidePaintObj = true,
 			say = "熟悉的陌生人，既然这片梦境是因你而诞生，那么你认为有谁在此时出现于此最为合理?",
 			typewriter = {
@@ -505,10 +505,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "{namecode:91:赤城}·META",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "{namecode:91:赤城}·META",
 			hidePaintObj = true,
 			say = "明白了，我这就返回「天原」舰，同天域管理机一起想想办法。",
 			typewriter = {
@@ -520,10 +520,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "{namecode:91:赤城}·META",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "{namecode:91:赤城}·META",
 			hidePaintObj = true,
 			say = "走之前，熟悉的陌生人，我要问您一个问题。",
 			typewriter = {
@@ -535,10 +535,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			actor = 900451,
 			actorName = "{namecode:91:赤城}·META",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "如果梦中的所有人都醒来了，梦却没有散，那这个梦——还是梦么？",
 			typewriter = {
 				speed = 0.05,
@@ -562,10 +562,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "{namecode:91:赤城}·META",
-			actor = 900451,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900451,
+			actorName = "{namecode:91:赤城}·META",
 			hidePaintObj = true,
 			say = "呵呵，您可以慢慢想，不着急。",
 			typewriter = {
@@ -577,10 +577,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
-			actorName = "{namecode:91:赤城}·META",
-			actor = 900448,
 			nameColor = "#C3ABFF",
+			paintingNoise = true,
+			actor = 900448,
+			actorName = "{namecode:91:赤城}·META",
 			hidePaintObj = true,
 			say = "等待日后有缘再见时，再告诉我你的回答吧。",
 			typewriter = {
@@ -589,28 +589,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_306",
+			side = 2,
+			bgm = "story-worldα-brokenlight",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "{namecode:91:赤城}·META消失了，留下了我、安洁与海伦娜面面相觑。",
-			bgm = "story-worldα-brokenlight",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -644,12 +644,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_306",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -24,20 +24,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_moran_3",
 			hidePaintObj = true,
-			say = "在击破了几轮阻挠的敌舰后，印第安纳一行人带领企业如法炮制，用符咒进入了幻境之中。",
 			bgm = "battle-eagleunion",
+			say = "在击破了几轮阻挠的敌舰后，印第安纳一行人带领企业如法炮制，用符咒进入了幻境之中。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_moran_3",
 			hidePaintObj = true,
 			say = "幻境之中，无边无际的樱花林在海域中延展着。视线的远方，还矗立着一棵枯萎的巨树。",
@@ -50,10 +50,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_moran_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "花朵……明明应该代表生机才对。",
 			typewriter = {
 				speed = 0.05,
@@ -64,10 +64,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_moran_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这里繁花似锦，可看上去却如此衰败……",
 			typewriter = {
 				speed = 0.05,
@@ -78,10 +78,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_moran_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这就是困住重樱众人的虚像幻境么……",
 			typewriter = {
 				speed = 0.05,
@@ -92,10 +92,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_moran_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……海域中有战斗的痕迹，很新。",
 			typewriter = {
 				speed = 0.05,
@@ -132,10 +132,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_moran_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "重樱舰队应该只是被困在幻境里了，但还在抵抗。",
 			typewriter = {
 				speed = 0.05,
@@ -146,10 +146,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_moran_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103280,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "说来也奇怪……我们能够在幻境中来去自如，多亏她们的帮助。",
 			typewriter = {
 				speed = 0.05,
@@ -160,10 +160,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_moran_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103280,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "为什么她们自己反而会被困其中呢？",
 			typewriter = {
 				speed = 0.05,
@@ -187,10 +187,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_moran_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "被幕后黑手专门针对……那她们的处境岂不是很糟糕啊！",
 			typewriter = {
 				speed = 0.05,
@@ -198,8 +198,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -224,10 +224,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_moran_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103280,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "太好了，来得还不算迟！我们快去支援她们吧~",
 			typewriter = {
 				speed = 0.05,
@@ -235,8 +235,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

@@ -1,13 +1,13 @@
 return {
-	id = "W860002",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W860002",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			nameColor = "#a9f548",
 			side = 2,
+			dir = 1,
 			say = "使用紫色区域控制装置可以改变海域中紫色标识区域上障碍物的状态，是否确认使用？",
 			typewriter = {
 				speed = 0.05,

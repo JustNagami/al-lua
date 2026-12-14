@@ -5,8 +5,8 @@ return {
 	fadein = 1,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			say = "众人在漆黑的曲折洞穴里走了许久，忽然——",
 			typewriter = {
 				speed = 0.05,
@@ -14,8 +14,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "绫波",
+			side = 2,
 			nameColor = "#A9F548FF",
 			say = "等等……大家先停一下，似乎有奇怪的声音……！",
 			typewriter = {
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			say = "——从洞穴的身处传来一声巨大的动物怒吼声。",
 			typewriter = {
 				speed = 0.05,
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "标枪",
+			side = 2,
 			nameColor = "#A9F548FF",
 			say = "好、好像惹到洞穴的主人了……！快跑呀！",
 			typewriter = {

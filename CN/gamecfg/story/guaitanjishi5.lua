@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -32,8 +32,8 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -48,10 +48,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "想不到那些护士居然拿镜子挡住了真正的出口……太狡猾了喵！",
 			typewriter = {
 				speed = 0.05,
@@ -74,11 +74,11 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_153",
 			factiontag = "护士长",
 			dir = 1,
+			actor = 299052,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "幸好指挥官及时发现，不然我们现在大概还在那条走廊上原地打转呢。",
@@ -91,10 +91,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过……山庄的正门被好复杂的东西锁住了……有指纹锁和密码锁，甚至有虹膜识别装置……？",
 			typewriter = {
 				speed = 0.05,
@@ -105,10 +105,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "总感觉是要我们收集好多道具才能打开的……我们这样直接从旁边出来，真的不要紧吗……？",
 			typewriter = {
 				speed = 0.05,
@@ -119,10 +119,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怎么可能有问题啦~你看，正门旁边那扇窗户根本没关，一翻就翻出来了~",
 			typewriter = {
 				speed = 0.05,
@@ -133,10 +133,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这么明显的线路指引，怎么看都在说“请走这里”吧？那个大门肯定只是装饰啦~",
 			typewriter = {
 				speed = 0.05,
@@ -146,11 +146,11 @@ return {
 		{
 			expression = 9,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "场务组长",
 			dir = 1,
 			actor = 401130,
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "到底是谁——没把窗户关好啊——！",
 			typewriter = {
@@ -158,17 +158,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -190,9 +190,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "护士",
 			dir = 1,
+			actorName = "独角兽",
 			paintingNoise = true,
 			nameColor = "#A9F548FF",
-			actorName = "独角兽",
 			hidePaintObj = true,
 			say = "窗户，是华丽让独角兽开的……她说，病院必须要时常开窗通风……",
 			typewriter = {
@@ -216,8 +216,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -246,9 +246,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "护士",
 			dir = 1,
+			actorName = "独角兽",
 			paintingNoise = true,
 			nameColor = "#A9F548FF",
-			actorName = "独角兽",
 			hidePaintObj = true,
 			say = "也、也就是说，指挥官哥哥现在已经通关啦？",
 			typewriter = {
@@ -272,28 +272,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_584",
+			bgm = "theme-hospitalnight-mystic",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "沿着山庄外围唯一一条道路前进后，我们很快来到了一条河流前。",
-			bgm = "theme-hospitalnight-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -305,8 +305,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_584",
 			hidePaintObj = true,
 			say = "原本横跨河面的木桥早已断裂，只剩下几截残破的桥板在水面上摇摇欲坠。",
@@ -316,8 +316,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_584",
 			hidePaintObj = true,
 			say = "想要前往对岸，显然只能另想办法。",
@@ -330,10 +330,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这也太像恐怖故事里会出现的展开了吧……",
 			typewriter = {
 				speed = 0.05,
@@ -344,10 +344,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "河上的雾气这么重，会不会藏着什么奇怪的东西！",
 			typewriter = {
 				speed = 0.05,
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_584",
 			hidePaintObj = true,
 			say = "顺着普利茅斯所指的方向走去，河边果然停着一条小船，而船上的人影，居然莫名有些眼熟……",
@@ -422,10 +422,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_584",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "萨里？！你、你不是被怪物抓走了吗……？",
 			typewriter = {
 				speed = 0.05,
@@ -512,10 +512,10 @@ return {
 			bgName = "star_level_bg_584",
 			factiontag = "场务组长",
 			dir = 1,
-			paintingNoise = true,
-			nameColor = "#A9F548FF",
-			fontsize = 24,
 			actorName = "{namecode:498:Z13}",
+			paintingNoise = true,
+			fontsize = 24,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "别慌，你按我说的念就行~",
 			typewriter = {
@@ -529,10 +529,10 @@ return {
 			bgName = "star_level_bg_584",
 			factiontag = "场务组长",
 			dir = 1,
-			paintingNoise = true,
-			nameColor = "#A9F548FF",
-			fontsize = 24,
 			actorName = "{namecode:498:Z13}",
+			paintingNoise = true,
+			fontsize = 24,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我的名字是里萨~",
 			typewriter = {
@@ -545,9 +545,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_584",
 			factiontag = "普通的摆渡人",
-			actorName = "里萨",
-			actor = 900547,
 			nameColor = "#A9F548FF",
+			actor = 900547,
+			actorName = "里萨",
 			hidePaintObj = true,
 			say = "我的名字是里萨~",
 			typewriter = {
@@ -561,10 +561,10 @@ return {
 			bgName = "star_level_bg_584",
 			factiontag = "场务组长",
 			dir = 1,
-			paintingNoise = true,
-			nameColor = "#A9F548FF",
-			fontsize = 24,
 			actorName = "{namecode:498:Z13}",
+			paintingNoise = true,
+			fontsize = 24,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你们大概是把我和我失散多年的妹妹弄混了~",
 			typewriter = {
@@ -577,9 +577,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_584",
 			factiontag = "普通的摆渡人",
-			actorName = "里萨",
-			actor = 900547,
 			nameColor = "#A9F548FF",
+			actor = 900547,
+			actorName = "里萨",
 			hidePaintObj = true,
 			say = "你们大概是把我和我失散多年的妹妹弄混了~",
 			typewriter = {
@@ -605,9 +605,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_584",
 			factiontag = "普通的摆渡人",
-			actorName = "里萨",
-			actor = 900547,
 			nameColor = "#A9F548FF",
+			actor = 900547,
+			actorName = "里萨",
 			hidePaintObj = true,
 			say = "这个解释是不是太勉强了。",
 			typewriter = {
@@ -633,9 +633,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_584",
 			factiontag = "普通的摆渡人",
-			actorName = "里萨",
-			actor = 900547,
 			nameColor = "#A9F548FF",
+			actor = 900547,
+			actorName = "里萨",
 			hidePaintObj = true,
 			say = "……",
 			typewriter = {
@@ -657,27 +657,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_598",
 			say = "就这样，我们登上了萨里的小船，沿着水流缓缓向对岸驶去。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -688,10 +688,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "太好啦~照这个节奏下去，我们很快就能顺利通关了吧！",
 			typewriter = {
 				speed = 0.05,
@@ -709,8 +709,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "话音未落，河面上的雾气忽然变得浓重起来。",
@@ -724,9 +724,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "普通的摆渡人",
-			actorName = "里萨",
-			actor = 900547,
 			nameColor = "#A9F548FF",
+			actor = 900547,
+			actorName = "里萨",
 			hidePaintObj = true,
 			say = "说起来，我以前听过一个和这条河有关的怪谈……是我朋友的朋友告诉我的——",
 			typewriter = {
@@ -739,9 +739,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "普通的摆渡人",
-			actorName = "里萨",
-			actor = 900547,
 			nameColor = "#A9F548FF",
+			actor = 900547,
+			actorName = "里萨",
 			hidePaintObj = true,
 			say = "很久以前，有个病人试图游过这条河，逃离白夜山庄。可她才游到一半，就沉进了水里，再也没有浮上来……",
 			typewriter = {
@@ -778,12 +778,12 @@ return {
 			}
 		},
 		{
-			actor = 102341,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "虽然很想知道后续但是……现在停下还来得及哦？",
 			typewriter = {
 				speed = 0.05,
@@ -791,8 +791,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -805,9 +805,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "普通的摆渡人",
-			actorName = "里萨",
-			actor = 900547,
 			nameColor = "#A9F548FF",
+			actor = 900547,
+			actorName = "里萨",
 			hidePaintObj = true,
 			say = "从那以后，每当有人想渡河离开这里时，就会在水雾深处，看见那个徘徊不去的——",
 			typewriter = {
@@ -816,8 +816,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = -2500,
+					type = "move",
 					delay = 1.2,
 					dur = 1,
 					x = 0
@@ -825,13 +825,13 @@ return {
 			}
 		},
 		{
-			actor = 408080,
 			nameColor = "#FF9B93",
-			bgName = "star_level_bg_598",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "？？？",
 			side = 2,
+			bgName = "star_level_bg_598",
+			dir = 1,
+			actor = 408080,
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "噶哦——！",
 			typewriter = {
 				speed = 0.05,
@@ -839,8 +839,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -854,8 +854,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "突然间，一道黑影从河水中跃起，还没等我们反应过来，摆渡人萨里就已经被黑影一把拖进了河里。",
@@ -868,10 +868,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哇——！一定是溺水病人的亡灵来复仇了……！",
 			typewriter = {
 				speed = 0.05,
@@ -897,10 +897,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "鲨、鲨鱼……？",
 			typewriter = {
 				speed = 0.05,
@@ -923,11 +923,11 @@ return {
 			}
 		},
 		{
-			actor = 408080,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "大白鲨",
 			dir = 1,
+			actor = 408080,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "有就是有啦！而且，{namecode:420:U-110}不会让你们就这样逃走的哦！",
@@ -937,8 +937,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "{namecode:420:U-110}高高扬起脑袋，对着船身就是一记头槌。",
@@ -948,12 +948,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_598",
+			soundeffect = "event:/ui/baozha1",
 			hidePaintObj = true,
 			say = "砰——！",
-			soundeffect = "event:/ui/baozha1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -999,8 +999,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "木船应声断成了两截，河水瞬间淹没了头顶……",
@@ -1012,9 +1012,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "场务",
 			dir = 1,
+			bgName = "star_level_bg_306",
 			actor = 201150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -1024,17 +1024,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1153,11 +1153,11 @@ return {
 		{
 			portrait = 403170,
 			side = 2,
-			bgName = "star_level_bg_138",
 			factiontag = "导演&编剧&制作人",
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_138",
 			actorName = "{namecode:559:莫里茨亲王}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嘿嘿嘿~之前的剧情怎么样都无所谓了，只要指挥官能体验到我最完美的杰作——“超超超终极恐怖怪谈”……",
 			typewriter = {
@@ -1165,17 +1165,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1192,8 +1192,8 @@ return {
 			bgName = "star_level_bg_138",
 			factiontag = "导演&编剧&制作人",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "{namecode:559:莫里茨亲王}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不过……指挥官怎么还没来？",
 			typewriter = {

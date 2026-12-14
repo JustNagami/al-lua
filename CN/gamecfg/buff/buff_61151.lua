@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "员工通行卡-皇家航速",
 	time = 0,
-	color = "blue",
+	name = "员工通行卡-皇家航速",
+	init_effect = "",
+	id = 61151,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 61151,
+	color = "blue",
 	icon = 61150,
 	last_effect = "",
 	effect_list = {

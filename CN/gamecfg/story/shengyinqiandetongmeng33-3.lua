@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_hrr_1",
+			nameColor = "#A9F548FF",
+			soundeffect = "event:/battle/boom2",
 			bgm = "battle-theemperoriv-question",
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			say = "神圣的光芒自天际倾泻而下，最后一座通天塔如预期般从世界上消失了。",
 			typewriter = {
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			say = "但是……",
 			typewriter = {
@@ -86,9 +86,9 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "star_level_bg_504",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			bgName = "star_level_bg_504",
 			actor = 9706050,
 			nameColor = "#FFC960",
 			say = "……恶念残影没有随之消失，反而进攻得更加疯狂了？！",
@@ -97,17 +97,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -156,8 +156,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			say = "局势正在重新变得复杂。",
 			typewriter = {
@@ -165,17 +165,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			say = "就算失去了所有的通天塔，就算覆盖世界的黑境已经近乎尽数化为了无害的灰。",
 			typewriter = {
@@ -193,8 +193,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			say = "其酝酿的最后一波反击终究还是奏效了。",
 			typewriter = {
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			say = "敌人的个体依旧如此弱小，可以在每一处战斗中被轻易消灭。",
 			typewriter = {
@@ -213,8 +213,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			say = "但是其庞大的数量如同末日蝗灾一般，遮天蔽日的攻势让帝国护壁濒临崩溃。",
 			typewriter = {
@@ -411,12 +411,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_hrr_1",
 			nameColor = "#A9F548FF",
-			say = "滴——",
 			soundeffect = "event:/ui/didi",
+			say = "滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026本宁顿活动 剧情战 锁血",
 	init_effect = "",
+	name = "2026本宁顿活动 剧情战 锁血",
+	time = 0,
 	stack = 1,
 	id = 201875,
 	picture = "",

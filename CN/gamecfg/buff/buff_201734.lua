@@ -8,12 +8,12 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					cloakExpose = 36,
-					number = 20,
-					time = 3,
+					k = 0,
 					exposeGroup = 1,
+					time = 3,
+					cloakExpose = 36,
 					dotType = 1,
-					k = 0
+					number = 20
 				}
 			}
 		}
@@ -26,12 +26,12 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					cloakExpose = 36,
-					number = 21,
-					time = 3,
+					k = 0,
 					exposeGroup = 1,
+					time = 3,
+					cloakExpose = 36,
 					dotType = 1,
-					k = 0
+					number = 21
 				}
 			}
 		}
@@ -44,12 +44,12 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					cloakExpose = 36,
-					number = 22,
-					time = 3,
+					k = 0,
 					exposeGroup = 1,
+					time = 3,
+					cloakExpose = 36,
 					dotType = 1,
-					k = 0
+					number = 22
 				}
 			}
 		}
@@ -62,12 +62,12 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					cloakExpose = 36,
-					number = 23,
-					time = 3,
+					k = 0,
 					exposeGroup = 1,
+					time = 3,
+					cloakExpose = 36,
 					dotType = 1,
-					k = 0
+					number = 23
 				}
 			}
 		}
@@ -80,12 +80,12 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					cloakExpose = 36,
-					number = 24,
-					time = 3,
+					k = 0,
 					exposeGroup = 1,
+					time = 3,
+					cloakExpose = 36,
 					dotType = 1,
-					k = 0
+					number = 24
 				}
 			}
 		}
@@ -98,12 +98,12 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					cloakExpose = 36,
-					number = 25,
-					time = 3,
+					k = 0,
 					exposeGroup = 1,
+					time = 3,
+					cloakExpose = 36,
 					dotType = 1,
-					k = 0
+					number = 25
 				}
 			}
 		}
@@ -116,12 +116,12 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					cloakExpose = 36,
-					number = 26,
-					time = 3,
+					k = 0,
 					exposeGroup = 1,
+					time = 3,
+					cloakExpose = 36,
 					dotType = 1,
-					k = 0
+					number = 26
 				}
 			}
 		}
@@ -134,12 +134,12 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					cloakExpose = 36,
-					number = 27,
-					time = 3,
+					k = 0,
 					exposeGroup = 1,
+					time = 3,
+					cloakExpose = 36,
 					dotType = 1,
-					k = 0
+					number = 27
 				}
 			}
 		}
@@ -152,12 +152,12 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					cloakExpose = 36,
-					number = 28,
-					time = 3,
+					k = 0,
 					exposeGroup = 1,
+					time = 3,
+					cloakExpose = 36,
 					dotType = 1,
-					k = 0
+					number = 28
 				}
 			}
 		}
@@ -170,12 +170,12 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					cloakExpose = 36,
-					number = 29,
-					time = 3,
+					k = 0,
 					exposeGroup = 1,
+					time = 3,
+					cloakExpose = 36,
 					dotType = 1,
-					k = 0
+					number = 29
 				}
 			}
 		}
@@ -188,12 +188,12 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					cloakExpose = 36,
-					number = 30,
-					time = 3,
+					k = 0,
 					exposeGroup = 1,
+					time = 3,
+					cloakExpose = 36,
 					dotType = 1,
-					k = 0
+					number = 30
 				}
 			}
 		}
@@ -206,12 +206,12 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					cloakExpose = 36,
-					number = 32,
-					time = 3,
+					k = 0,
 					exposeGroup = 1,
+					time = 3,
+					cloakExpose = 36,
 					dotType = 1,
-					k = 0
+					number = 32
 				}
 			}
 		}
@@ -224,12 +224,12 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					cloakExpose = 36,
-					number = 34,
-					time = 3,
+					k = 0,
 					exposeGroup = 1,
+					time = 3,
+					cloakExpose = 36,
 					dotType = 1,
-					k = 0
+					number = 34
 				}
 			}
 		}
@@ -242,12 +242,12 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					cloakExpose = 36,
-					number = 36,
-					time = 3,
+					k = 0,
 					exposeGroup = 1,
+					time = 3,
+					cloakExpose = 36,
 					dotType = 1,
-					k = 0
+					number = 36
 				}
 			}
 		}
@@ -260,19 +260,19 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					cloakExpose = 36,
-					number = 38,
-					time = 3,
+					k = 0,
 					exposeGroup = 1,
+					time = 3,
+					cloakExpose = 36,
 					dotType = 1,
-					k = 0
+					number = 38
 				}
 			}
 		}
 	},
-	time = 0,
-	name = "2026信标BOSS 雷根斯堡meta 印记施加给后排额外造成点燃",
 	init_effect = "",
+	name = "2026信标BOSS 雷根斯堡meta 印记施加给后排额外造成点燃",
+	time = 0,
 	stack = 1,
 	id = 201734,
 	picture = "",

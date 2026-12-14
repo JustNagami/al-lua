@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025信标BOSS 夕立meta 点燃TAG及表现效果",
 	init_effect = "",
+	name = "2025信标BOSS 夕立meta 点燃TAG及表现效果",
+	time = 0,
 	stack = 10,
 	id = 201508,
 	picture = "",

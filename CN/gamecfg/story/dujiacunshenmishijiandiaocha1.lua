@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DUJIACUNSHENMISHIJIANDIAOCHA1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DUJIACUNSHENMISHIJIANDIAOCHA1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"度假村神秘事件调查\n\n<size=45>序幕：夏日！温泉！怪谈！</size>",
@@ -56,11 +56,11 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "bg_story_task_2",
 			factiontag = "传奇调查员（自称）",
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "让我们一起去寻找海怪与失落之城吧！",
@@ -74,11 +74,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_story_task_2",
 			factiontag = "寻找本日的刺激",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "潜航器里根本活动不开……还是去大洋上追寻幽灵船的踪影更好！",
@@ -130,11 +130,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_story_task_2",
 			factiontag = "寻找本日的刺激",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这些事在港区就能做到嘛……既然是假日，去做些不一样的事不是更好？",
@@ -148,11 +148,11 @@ return {
 			}
 		},
 		{
-			actor = 102090,
 			side = 2,
 			bgName = "bg_story_task_2",
 			factiontag = "海上骑士",
 			dir = 1,
+			actor = 102090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "组织舰队去防区外巡逻，成为正义的海上骑士如何？",
@@ -166,11 +166,11 @@ return {
 			}
 		},
 		{
-			actor = 107070,
 			side = 2,
 			bgName = "bg_story_task_2",
 			factiontag = "热情高涨",
 			dir = 1,
+			actor = 107070,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呃……度假的要素呢？",
@@ -222,8 +222,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "指挥室内一片喧嚣，一场关于度假地的讨论正在热烈进行中——",
@@ -252,8 +252,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "{namecode:189}指向的似乎是……某个混杂在文件中的广告宣传单。",
@@ -273,11 +273,11 @@ return {
 			}
 		},
 		{
-			actor = 301890,
 			side = 2,
 			bgName = "bg_story_task_2",
 			factiontag = "独占欲强的小恶魔",
 			dir = 1,
+			actor = 301890,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没问题没问题，不过先让我看看哦。",
@@ -367,8 +367,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "不知何时，指挥室的讨论声停止了，所有人都望向正在阅读传单内容的{namecode:189}。",
@@ -416,8 +416,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "众人",
+			side = 2,
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -466,11 +466,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_story_task_2",
 			factiontag = "寻找本日的刺激",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "如果能见到妖怪的话，我赞成！",
@@ -484,8 +484,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					x = 0,
@@ -494,11 +494,11 @@ return {
 			}
 		},
 		{
-			actor = 107070,
 			side = 2,
 			bgName = "bg_story_task_2",
 			factiontag = "热情高涨",
 			dir = 1,
+			actor = 107070,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "重樱的妖怪传说么……听上去好有趣。",
@@ -531,8 +531,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					x = 0,
@@ -579,11 +579,11 @@ return {
 			}
 		},
 		{
-			actor = 307080,
 			side = 2,
 			bgName = "bg_story_task_2",
 			factiontag = "蝶海梦花",
 			dir = 1,
+			actor = 307080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "温泉……对抚慰积累已久的疲劳而言，确不失为良策。",
@@ -616,8 +616,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "很遗憾，{namecode:189}微弱的抗议声淹没在了众人的兴致高昂的讨论中。",
@@ -627,8 +627,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "不出意外的，温泉度假村以高票胜出，正式成为了本次港区度假目的地——",
@@ -638,9 +638,9 @@ return {
 			}
 		},
 		{
-			blackbg = true,
 			mode = 1,
 			stopbgm = true,
+			blackbg = true,
 			effects = {
 				{
 					active = true,

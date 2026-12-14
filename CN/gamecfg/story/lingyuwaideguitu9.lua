@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"领域外的归途\n\n<size=45>九　趋向性重组</size>",
@@ -17,28 +17,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_595",
+			bgm = "story-ironblood-strong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "星空之下，钢铁在轰鸣中燃烧着。",
-			bgm = "story-ironblood-strong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "——硝烟未尽，海上的战斗才刚结束不久。",
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "这是出现在我脑海中的第一个念头。",
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "我是……{playername}——这是出现在我脑海中的第二个念头。",
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "至于此处为何处，我又为什么会出现在这里……没有答案。",
@@ -90,8 +90,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "努力回忆，精神仿佛进入了一个充斥着浓雾的迷宫。",
@@ -101,8 +101,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "有些记忆清晰，有些暧昧，而有些则是完全无法回想。",
@@ -268,8 +268,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "一边在笔记本上勾勾画画，一边探索记忆迷宫。",
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "经过一段时间后，我终于凭借脑海中的琐碎信息，成功拼出了一副破碎的身份画。",
@@ -290,13 +290,13 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashin = {
-				delay = 0,
 				dur = 0.5,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -386,8 +386,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "尝试摆弄着身上携带的通讯器，可惜通讯器中没有记录任何频道。",
@@ -397,8 +397,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "就在一筹莫展之际，一个身影划破火焰，来到了我的面前。",
@@ -408,28 +408,28 @@ return {
 			}
 		},
 		{
-			actor = 9703050,
-			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
+			side = 2,
+			actor = 9703050,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -700,8 +700,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "少女来了一个潇洒的转身，而后头也不回的离开了。",
@@ -753,9 +753,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这究竟算是……什么事啊！",
 			typewriter = {
 				speed = 0.05,
@@ -768,21 +768,21 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 1,
+			mode = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

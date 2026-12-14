@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_147",
+			bgm = "theme-themagiciani",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "光芒消散后，永恒之星、抵抗军基地与天外之兽群一同消失了。",
-			bgm = "theme-themagiciani",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "我沐浴在阳光下，趴在课桌上，仿佛此前的一切都只是一场课堂美梦。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "当然，我很清楚此前经历的一切都是真实的，{namecode:427:欧根亲王}在消失前所说的话依然萦绕在我的耳边。",
@@ -74,10 +74,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "在想什么呢？这次没死回来不太适应了？",
 			typewriter = {
 				speed = 0.05,
@@ -101,10 +101,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "别想了，谜语人不想告诉你的事，你怎么能凭空想明白呢？",
 			typewriter = {
 				speed = 0.05,
@@ -141,10 +141,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "本次探索行动总算迎来了结局，你还满意么？",
 			typewriter = {
 				speed = 0.05,
@@ -181,10 +181,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我想验证一件事。",
 			typewriter = {
 				speed = 0.05,
@@ -195,10 +195,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "在剥离掉关于实验场β的记忆之后，关于“你是谁”和“你经历了什么”这两个问题的探寻，是不是更有成效了？",
 			typewriter = {
 				speed = 0.05,
@@ -235,10 +235,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但是你不认可我的这种做法？",
 			typewriter = {
 				speed = 0.05,
@@ -262,10 +262,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "纵使其中有虚假的部分和被刻意设计的部分？",
 			typewriter = {
 				speed = 0.05,
@@ -367,10 +367,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "说说你的理由？",
 			typewriter = {
 				speed = 0.05,
@@ -433,10 +433,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不论原本可能如何，在现实面前都没有意义了。",
 			typewriter = {
 				speed = 0.05,
@@ -460,10 +460,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "为什么要这么问？",
 			typewriter = {
 				speed = 0.05,
@@ -513,10 +513,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不论如何，我明白你的态度了。",
 			typewriter = {
 				speed = 0.05,
@@ -553,10 +553,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯——看我心情？",
 			typewriter = {
 				speed = 0.05,
@@ -580,10 +580,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可以。",
 			typewriter = {
 				speed = 0.05,
@@ -604,27 +604,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_yuhui_cg_8",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_yuhui_cg_8",
 			say = "转眼间，我与M女士来到了一座帐篷之中。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -632,13 +632,13 @@ return {
 			}
 		},
 		{
-			actor = 900465,
-			side = 2,
 			bgName = "bg_yuhui_cg_8",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			hidePainting = true,
+			dir = 1,
+			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "来选三张牌吧~",
 			typewriter = {
 				speed = 0.05,
@@ -646,8 +646,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_8",
 			hidePaintObj = true,
 			say = "紫色的桌布上，背面朝上摊开了一副塔罗牌。",
@@ -670,13 +670,13 @@ return {
 			}
 		},
 		{
-			actor = 900465,
-			side = 2,
 			bgName = "bg_yuhui_cg_8",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			hidePainting = true,
+			dir = 1,
+			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "三张牌，分别代表过去、现在和未来。",
 			typewriter = {
 				speed = 0.05,
@@ -684,13 +684,13 @@ return {
 			}
 		},
 		{
-			actor = 900465,
-			side = 2,
 			bgName = "bg_yuhui_cg_8",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			hidePainting = true,
+			dir = 1,
+			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "请——",
 			typewriter = {
 				speed = 0.05,
@@ -704,30 +704,30 @@ return {
 			}
 		},
 		{
-			actor = 900465,
 			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_9",
+			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "第一张，「星」——逆位。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -741,30 +741,30 @@ return {
 			}
 		},
 		{
-			actor = 900465,
 			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_10",
+			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "第二张，「月」——正位。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -778,30 +778,30 @@ return {
 			}
 		},
 		{
-			actor = 900465,
 			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_11",
+			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "第三张……呵呵，有趣。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -822,13 +822,13 @@ return {
 			}
 		},
 		{
-			actor = 900465,
-			side = 2,
 			bgName = "bg_yuhui_cg_11",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			hidePainting = true,
+			dir = 1,
+			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "先不告诉你，留个悬念吧~",
 			typewriter = {
 				speed = 0.05,
@@ -849,13 +849,13 @@ return {
 			}
 		},
 		{
-			actor = 900465,
-			side = 2,
 			bgName = "bg_yuhui_cg_11",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			hidePainting = true,
+			dir = 1,
+			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我说让你选，又没说要告诉你结果~",
 			typewriter = {
 				speed = 0.05,
@@ -863,13 +863,13 @@ return {
 			}
 		},
 		{
-			actor = 900465,
-			side = 2,
 			bgName = "bg_yuhui_cg_11",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			hidePainting = true,
+			dir = 1,
+			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "对于未来一片茫然，不就代表一切皆有可能么~？",
 			typewriter = {
 				speed = 0.05,
@@ -877,13 +877,13 @@ return {
 			}
 		},
 		{
-			actor = 900465,
-			side = 2,
 			bgName = "bg_yuhui_cg_11",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			hidePainting = true,
+			dir = 1,
+			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，这次我玩得很开心。",
 			typewriter = {
 				speed = 0.05,
@@ -891,13 +891,13 @@ return {
 			}
 		},
 		{
-			actor = 900465,
-			side = 2,
 			bgName = "bg_yuhui_cg_11",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			hidePainting = true,
+			dir = 1,
+			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，后会有期了~",
 			typewriter = {
 				speed = 0.05,

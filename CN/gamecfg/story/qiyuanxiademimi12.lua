@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_177",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "奇渊第一平台·寒冬要塞",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "离开古代遗迹后，我们沿着学院提供的地图上标注的密道顺利潜入了寒冬要塞中。",
@@ -50,10 +50,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今天是工作日，根据贝劳森林的新日程表，她现在应该在休假中才对。",
 			typewriter = {
 				speed = 0.05,
@@ -77,10 +77,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FF9B93",
 			actor = 806010,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -91,10 +91,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "冬将军为什么还在要塞里……？",
 			typewriter = {
 				speed = 0.05,
@@ -105,10 +105,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好像有点糟糕的样子……？",
 			typewriter = {
 				speed = 0.05,
@@ -119,10 +119,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怎么会这样……冬将军，今天不应该是你的休息日么！",
 			typewriter = {
 				speed = 0.05,
@@ -133,10 +133,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FF9B93",
 			actor = 806010,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "想起来有些工作没处理完，所以回来了。",
 			typewriter = {
 				speed = 0.05,
@@ -160,10 +160,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FF9B93",
 			actor = 806010,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "虽然不是正常的工作时间，不过既然看到你们了也不能就这样放你们过去。",
 			typewriter = {
 				speed = 0.05,
@@ -187,10 +187,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
-			side = 2,
-			actorName = "魔法圣典",
-			hideRecordIco = true,
 			say = "【人物】贝劳森林，奇渊第一平台中魔物军团的领袖，「冬将军」、寒冬要塞的主人。",
+			side = 2,
+			actorName = "魔法圣典",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -200,11 +200,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_177",
+			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "魔法圣典",
 			hidePaintObj = true,
-			actorName = "魔法圣典",
-			nameColor = "#A9F548FF",
 			say = "同时，她也是乌洛波洛斯魔法学院第1届优秀毕业生之一。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -214,10 +214,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
-			side = 2,
-			actorName = "魔法圣典",
-			hideRecordIco = true,
 			say = "冰霜般的少女，看似对一切漠不关心，但其实非常细心，很擅长照顾人和后勤工作。",
+			side = 2,
+			actorName = "魔法圣典",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -227,10 +227,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
-			side = 2,
-			actorName = "魔法圣典",
-			hideRecordIco = true,
 			say = "工作和休息分得很清楚，但是一旦投入工作就会强迫症式地全部完成。",
+			side = 2,
+			actorName = "魔法圣典",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -240,10 +240,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
-			side = 2,
-			actorName = "魔法圣典",
-			hideRecordIco = true,
 			say = "拥有能在任何时间任何地点快速睡着，又快速醒来的能力。",
+			side = 2,
+			actorName = "魔法圣典",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -253,10 +253,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
+			say = "曾经有过在水面行走时睡着，然后被你捞起来的经历。",
 			side = 2,
 			actorName = "魔法圣典",
 			hideRecordIco = true,
-			say = "曾经有过在水面行走时睡着，然后被你捞起来的经历。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -442,8 +442,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			say = "贝劳森林突然一震，身上涌现出狂乱气息。",
 			typewriter = {
@@ -452,8 +452,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			say = "而后，气息瞬间平息，贝劳森林也冷静了下来。",
 			typewriter = {

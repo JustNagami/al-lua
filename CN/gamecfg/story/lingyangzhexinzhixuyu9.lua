@@ -8,13 +8,13 @@ return {
 	},
 	scripts = {
 		{
-			actor = -2,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room3",
-			actorName = "娜比娅",
-			bgm = "qe-ova-3",
 			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
+			bgm = "qe-ova-3",
+			actor = -2,
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "我今天看了一个纸雕的制作教程，好想试试看哦。",
 			typewriter = {
@@ -22,17 +22,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,10 +43,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
 			actor = -2,
 			actorName = "娜比娅",
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			important = true,
 			hidePaintObj = true,
 			say = "不过层次稍微有点复杂呢……",
@@ -68,13 +68,13 @@ return {
 			}
 		},
 		{
-			actor = -2,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room3",
-			actorName = "娜比娅",
-			optionFlag = 1,
 			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
+			optionFlag = 1,
+			actor = -2,
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "好呀，跟着教程耐心地做应该不会有问题。",
 			typewriter = {
@@ -86,11 +86,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 1,
 			actor = -2,
 			actorName = "娜比娅",
-			optionFlag = 1,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "而且还有{tb}陪着我一起做，那我就更放心啦~",
 			typewriter = {
@@ -102,11 +102,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 2,
 			actor = -2,
 			actorName = "娜比娅",
-			optionFlag = 2,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "自己设计的话……也不是不行呢。",
 			typewriter = {
@@ -118,11 +118,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 2,
 			actor = -2,
 			actorName = "娜比娅",
-			optionFlag = 2,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "也许能做出最特别的纸雕送给{tb}……想想就很期待呢。",
 			typewriter = {

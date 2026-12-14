@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "BOYIXI5",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "BOYIXI5",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"香醇的提拉米苏\n\n<size=45>五  看不见的笑容</size>",
@@ -17,8 +17,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			bgName = "star_level_bg_103",
+			side = 2,
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
@@ -27,8 +27,8 @@ return {
 			hidePaintObj = true,
 			say = "选哪一件比较好呢，感觉看起来都差不多的样子哎……",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -56,10 +56,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_103",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102290,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "火奴鲁鲁……在挑新睡衣吗？",
 			typewriter = {
 				speed = 0.05,
@@ -86,17 +86,17 @@ return {
 			}
 		},
 		{
-			actor = 102120,
 			side = 2,
 			bgName = "star_level_bg_103",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102120,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "路易斯那家伙…总是说我穿的睡衣太土气了！{namecode:197}你来得正好，能帮我一起看一下么？！",
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -113,12 +113,12 @@ return {
 			}
 		},
 		{
-			actor = 102290,
 			side = 2,
 			bgName = "star_level_bg_103",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102290,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "可以哦，指挥官就趁机休息一下吧。",
 			typewriter = {
 				speed = 0.05,
@@ -130,12 +130,12 @@ return {
 			}
 		},
 		{
-			actor = 102120,
 			side = 2,
 			bgName = "star_level_bg_103",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102120,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "哎？！指挥官也要一起来挑……？哼，之后换衣服的时候不偷看的话倒是没关系…",
 			typewriter = {
 				speed = 0.05,
@@ -150,10 +150,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_103",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102290,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "唔，这件可爱风格的会比较好……过于成熟的风格感觉有些不太适合你……",
 			typewriter = {
 				speed = 0.05,
@@ -165,12 +165,12 @@ return {
 			}
 		},
 		{
-			actor = 102120,
 			side = 2,
 			bgName = "star_level_bg_103",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102120,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "真的么？！那就这件好了~比起爱说怪话的路易斯，还是和你一起买衣服开心一些~",
 			typewriter = {
 				speed = 0.05,
@@ -185,10 +185,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_103",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102290,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "虽然这么说……但是路易斯的衣品比我好很多哦……",
 			typewriter = {
 				speed = 0.05,
@@ -200,12 +200,12 @@ return {
 			}
 		},
 		{
-			actor = 102120,
 			side = 2,
 			bgName = "star_level_bg_103",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102120,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "和衣品什么的没关系啦！单纯是从心情上来说！还是{namecode:197}比较好~",
 			typewriter = {
 				speed = 0.05,
@@ -220,10 +220,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_103",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102290,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "哎……？谢谢……嗯，接下来来试试这件怎么样？",
 			typewriter = {
 				speed = 0.05,
@@ -250,14 +250,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			hidePaintObj = true,
 			say = "离开服装店后又与{namecode:197}闲逛了一会，最终选择了新开的甜品店作为最后一站。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -282,12 +282,12 @@ return {
 			}
 		},
 		{
-			actor = 102290,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102290,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "指挥官，听说这家店的甜品很不错……我们买一些带回去吧。",
 			typewriter = {
 				speed = 0.05,
@@ -317,10 +317,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102050,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "唔……买哪个比较好呢……",
 			typewriter = {
 				speed = 0.05,
@@ -350,10 +350,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102050,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "{namecode:197}，我想买些甜品回去给大家吃，不过口味上…太甜的话会不太好吧？",
 			typewriter = {
 				speed = 0.05,
@@ -368,10 +368,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102290,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "嗯…确实不是所有人都能接受太甜的口味……也许一些甜度适中的会比较好哦……",
 			typewriter = {
 				speed = 0.05,
@@ -383,12 +383,12 @@ return {
 			}
 		},
 		{
-			actor = 102050,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102050,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "我明白了……那就从甜度适中的焦糖布丁开始选好了……多谢。",
 			typewriter = {
 				speed = 0.05,
@@ -430,14 +430,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			bgName = "bg_night",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			hidePaintObj = true,
 			say = "从甜品店离开后，天色已经完全暗下来了。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -465,10 +465,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102290,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "本来是为了陪指挥官散心才出来的，结果我好像光顾着和姐妹们聊天了……对不起……",
 			typewriter = {
 				speed = 0.05,
@@ -525,12 +525,12 @@ return {
 			}
 		},
 		{
-			actor = 102290,
 			side = 2,
 			bgName = "bg_night",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102290,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "指挥官……？",
 			typewriter = {
 				speed = 0.05,
@@ -548,12 +548,12 @@ return {
 			}
 		},
 		{
-			actor = 102290,
 			side = 2,
 			bgName = "bg_night",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102290,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "……指挥官果然还是说出来了。",
 			typewriter = {
 				speed = 0.05,
@@ -568,10 +568,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102290,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "嗯，既然这是你的意思……我会好好考虑的，请给我一点时间…",
 			typewriter = {
 				speed = 0.05,
@@ -583,13 +583,13 @@ return {
 			}
 		},
 		{
-			actor = 102290,
 			side = 2,
 			bgName = "bg_night",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 102290,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "（……我当初为什么会想着去和路易斯打赌啊……不过，如果是指挥官想看的话……）",
 			typewriter = {
 				speed = 0.05,

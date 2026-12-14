@@ -14,10 +14,10 @@ pg.base.island_draw = {}
 
 ;(function()
 	pg.base.island_draw[999901] = {
-		cost_free = 170000,
+		id = 999901,
 		shop = 500000,
 		convert_language = "island_draw_convert",
-		id = 999901,
+		cost_free = 170000,
 		cost_charge = 170001,
 		clean_language = 4,
 		convert_language_title = "island_draw_convert_title",
@@ -218,10 +218,10 @@ pg.base.island_draw = {}
 		}
 	}
 	pg.base.island_draw[990009] = {
-		cost_free = 170002,
+		id = 990009,
 		shop = 500001,
 		convert_language = "island_draw_convert",
-		id = 990009,
+		cost_free = 170002,
 		cost_charge = 170003,
 		clean_language = 4,
 		convert_language_title = "island_draw_convert_title",
@@ -430,10 +430,10 @@ pg.base.island_draw = {}
 		}
 	}
 	pg.base.island_draw[990020] = {
-		cost_free = 170004,
+		id = 990020,
 		shop = 500002,
 		convert_language = "island_draw_convert",
-		id = 990020,
+		cost_free = 170004,
 		cost_charge = 170005,
 		clean_language = 4,
 		convert_language_title = "island_draw_convert_title",
@@ -646,10 +646,10 @@ pg.base.island_draw = {}
 		}
 	}
 	pg.base.island_draw[990026] = {
-		cost_free = 170006,
+		id = 990026,
 		shop = 500003,
 		convert_language = "island_draw_convert",
-		id = 990026,
+		cost_free = 170006,
 		cost_charge = 170007,
 		clean_language = 4,
 		convert_language_title = "island_draw_convert_title",
@@ -846,10 +846,10 @@ pg.base.island_draw = {}
 		}
 	}
 	pg.base.island_draw[990031] = {
-		cost_free = 170008,
+		id = 990031,
 		shop = 500004,
 		convert_language = "island_draw_convert",
-		id = 990031,
+		cost_free = 170008,
 		cost_charge = 170009,
 		clean_language = 4,
 		convert_language_title = "island_draw_convert_title",

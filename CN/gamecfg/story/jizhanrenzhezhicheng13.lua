@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_551",
-			say = "夜幕降临，一场演奏会即将步入尾声。",
 			bgm = "sk-az-pv2",
+			say = "夜幕降临，一场演奏会即将步入尾声。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_551",
 			say = "据{namecode:18:岛风}所说，新的支援者已经抵达城内……正是台上的乐者。",
 			typewriter = {
@@ -73,11 +73,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "孤月清辉下，布伦努斯身着一袭淡紫色的和服，长发垂落在腰间，发间别着一枚精致的金簪。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -87,11 +87,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "她似乎注意到了我的到来，停下了收琴的动作后直白地看向我，以眼神发出邀请。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -101,11 +101,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "于是，散场后的舞台上，只留下我与她独处。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -128,11 +128,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_551",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 803022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "绝妙的演出。",
 			typewriter = {
 				speed = 0.05,
@@ -143,11 +143,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_551",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 803022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "但感觉……你还没有使出全部技艺。",
 			typewriter = {
 				speed = 0.05,
@@ -184,11 +184,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "布伦努斯纤长的手指轻轻撩动琴弦，浪漫而缠绵的曲调悠然响起。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -198,11 +198,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "在琴声的牵引下，我仿佛坠入由琴声编织出的朦胧意象。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -212,11 +212,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "舞台的光影逐渐远去，我与她置身于无边无际的湖水中央，圆月的倒影在水镜的涟漪中碎作点点银光。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -265,11 +265,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "她依偎向我，发梢携着一缕熟悉的幽香。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -279,11 +279,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "耳畔的曲声仍在倾诉着扑朔迷离的情愫，我们的影子于月下重叠，直至完全融合为一……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -357,11 +357,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "最后的琴音落下，银月与湖泊随余韵缓缓消散。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -371,11 +371,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_551",
-			actor = 803022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 803022,
 			nameColor = "#A9F548FF",
 			say = "舞台上悬挂的灯笼随风摇晃，我与她之间的空气却粘稠得仿佛能捕捉到彼此的心跳。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -385,11 +385,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_551",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 803022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "刚才的幻境到底是……？",
 			typewriter = {
 				speed = 0.05,

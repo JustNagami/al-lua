@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatioKamikazeAir",
-				number = -0.5
+				number = -0.5,
+				attr = "injureRatioKamikazeAir"
 			}
 		}
 	},
@@ -28,8 +28,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioKamikazeAir",
-					number = -0.5
+					number = -0.5,
+					attr = "injureRatioKamikazeAir"
 				}
 			}
 		}
@@ -43,8 +43,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioKamikazeAir",
-					number = -0.555
+					number = -0.555,
+					attr = "injureRatioKamikazeAir"
 				}
 			}
 		}
@@ -58,8 +58,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioKamikazeAir",
-					number = -0.61
+					number = -0.61,
+					attr = "injureRatioKamikazeAir"
 				}
 			}
 		}
@@ -73,8 +73,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioKamikazeAir",
-					number = -0.665
+					number = -0.665,
+					attr = "injureRatioKamikazeAir"
 				}
 			}
 		}
@@ -88,8 +88,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioKamikazeAir",
-					number = -0.72
+					number = -0.72,
+					attr = "injureRatioKamikazeAir"
 				}
 			}
 		}
@@ -103,8 +103,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioKamikazeAir",
-					number = -0.775
+					number = -0.775,
+					attr = "injureRatioKamikazeAir"
 				}
 			}
 		}
@@ -118,8 +118,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioKamikazeAir",
-					number = -0.83
+					number = -0.83,
+					attr = "injureRatioKamikazeAir"
 				}
 			}
 		}
@@ -133,8 +133,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioKamikazeAir",
-					number = -0.885
+					number = -0.885,
+					attr = "injureRatioKamikazeAir"
 				}
 			}
 		}
@@ -148,8 +148,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioKamikazeAir",
-					number = -0.94
+					number = -0.94,
+					attr = "injureRatioKamikazeAir"
 				}
 			}
 		}
@@ -163,15 +163,15 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioKamikazeAir",
-					number = -1
+					number = -1,
+					attr = "injureRatioKamikazeAir"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
+	time = 0,
 	picture = "",
 	desc = "属性提升",
 	stack = 1,

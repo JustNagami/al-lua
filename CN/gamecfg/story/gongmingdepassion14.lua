@@ -22,17 +22,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,12 +40,12 @@ return {
 			}
 		},
 		{
-			actor = 107039,
 			side = 2,
 			bgName = "bg_ouxiangsanqi_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107039,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "让萨拉妹妹也来看看~！",
 			painting = {
 				alpha = 0.3,
@@ -60,10 +60,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_ouxiangsanqi_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "喵呼呼~在经历了各组舰船偶像们拼尽全力的Live之后，目前「红组」和「青组」的比分情况是——",
 			painting = {
 				alpha = 0.3,
@@ -78,10 +78,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_ouxiangsanqi_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "平局喵！",
 			painting = {
 				alpha = 0.3,
@@ -93,8 +93,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -103,12 +103,12 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "bg_ouxiangsanqi_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "现在压力完全来到了最后登台的两个组合身上喵~",
 			painting = {
 				alpha = 0.3,
@@ -123,10 +123,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_ouxiangsanqi_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哪一方能取得最终的胜利呢？",
 			painting = {
 				alpha = 0.3,
@@ -141,10 +141,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_ouxiangsanqi_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 599010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "——是激进、热烈，充满力量的「Alizarin」？",
 			painting = {
 				alpha = 0.3,
@@ -156,12 +156,12 @@ return {
 			}
 		},
 		{
-			actor = 107039,
 			side = 2,
 			bgName = "bg_ouxiangsanqi_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107039,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "——还是鲜活、元气，暖阳一般的「 Cyanidin」？",
 			painting = {
 				alpha = 0.3,
@@ -173,12 +173,12 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "bg_ouxiangsanqi_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "就让我们拭目以待吧喵！",
 			painting = {
 				alpha = 0.3,

@@ -6,8 +6,8 @@ return {
 				"onTakeDamage"
 			},
 			arg_list = {
-				maxHPRatio = 0.2,
-				countType = 152526
+				countType = 152526,
+				maxHPRatio = 0.2
 			}
 		},
 		{
@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 152522,
+				target = "TargetSelf",
 				countType = 152526
 			}
 		}
@@ -33,14 +33,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 152526,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152526,
+	color = "red",
 	icon = 152520,
 	last_effect = ""
 }

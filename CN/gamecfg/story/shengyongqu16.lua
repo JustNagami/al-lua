@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "SHENGYONGQU16",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "SHENGYONGQU16",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "鸢尾教国·土伦 数年前",
 			side = 2,
 			bgName = "bg_qiongding_8",
 			dir = 1,
 			bgmDelay = 0.5,
 			bgm = "story-richang",
+			say = "鸢尾教国·土伦 数年前",
 			flashin = {
 				delay = 0.5,
 				dur = 0.5,
@@ -38,12 +38,12 @@ return {
 			}
 		},
 		{
-			actor = 900237,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900237,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "阳光，青草，鲜花，和甜点，还有……硝烟与五颜六色的爆炸。",
 			typewriter = {
 				speed = 0.05,
@@ -58,10 +58,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 900237,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "今天的教国花园也一如既往的怡人么…",
 			typewriter = {
 				speed = 0.05,
@@ -76,8 +76,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 801040,
 			dir = 1,
+			actor = 801040,
 			nameColor = "#a9f548",
 			say = "魔、魔法失败了，还引发了爆炸，呜------",
 			typewriter = {
@@ -93,8 +93,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 901030,
 			dir = 1,
+			actor = 901030,
 			nameColor = "#a9f548",
 			say = "对不起啦，对不起啦，这次是我不好，别生气啦！",
 			typewriter = {
@@ -107,8 +107,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -120,8 +120,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 901020,
 			dir = 1,
+			actor = 901020,
 			nameColor = "#a9f548",
 			say = "沃克兰，成熟女性可不应该做这种恶作剧哦…",
 			typewriter = {
@@ -137,8 +137,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 901030,
 			dir = 1,
+			actor = 901030,
 			nameColor = "#a9f548",
 			say = "我这次有在拼命，认真的反省了！作为补偿，我现在就去给大家帮忙！",
 			typewriter = {
@@ -154,8 +154,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 801030,
 			dir = 1,
+			actor = 801030,
 			nameColor = "#a9f548",
 			say = "哇哦，沃克兰，有担当！",
 			typewriter = {
@@ -171,8 +171,8 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 901030,
 			dir = 1,
+			actor = 901030,
 			nameColor = "#a9f548",
 			say = "哎嘿嘿，敦刻尔克姐姐，我来帮你布置甜点，等我一下哦~！",
 			typewriter = {
@@ -185,8 +185,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 1,
 					dur = 0.5,
 					x = 2500
@@ -194,12 +194,12 @@ return {
 			}
 		},
 		{
-			actor = 900237,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900237,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "哈啊…………",
 			typewriter = {
 				speed = 0.05,
@@ -214,8 +214,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			nameColor = "#a9f548",
 			say = "算啦算啦，魔术表演也挺有趣的。除了把大家吓了一跳之外也没什么实际损害，就当做茶会的小插曲，随她去吧。",
 			typewriter = {
@@ -247,8 +247,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 903020,
 			dir = 1,
+			actor = 903020,
 			nameColor = "#a9f548",
 			say = "黎塞留的话…哎？我记得刚刚还在那边的餐桌边上…",
 			typewriter = {
@@ -261,12 +261,12 @@ return {
 			}
 		},
 		{
-			actor = 900237,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900237,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "黎塞留在不久之前就离开茶会，带着{namecode:523}向教堂方向去了哦。",
 			typewriter = {
 				speed = 0.05,
@@ -281,8 +281,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			nameColor = "#a9f548",
 			say = "谢啦，可怖~",
 			typewriter = {
@@ -311,12 +311,12 @@ return {
 			}
 		},
 		{
-			actor = 900237,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900237,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -331,10 +331,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 900237,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "茶好烫…",
 			typewriter = {
 				speed = 0.05,
@@ -349,13 +349,13 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 901110,
 			dir = 1,
+			actor = 901110,
 			nameColor = "#a9f548",
 			say = "谁在那里，现出身来…啊，是拉.加利索尼埃和阿尔及利亚，两位下午好。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -383,8 +383,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			nameColor = "#a9f548",
 			say = "哟，这不是恶毒么，你没去茶会玩么？",
 			typewriter = {
@@ -400,8 +400,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 901110,
 			dir = 1,
+			actor = 901110,
 			nameColor = "#a9f548",
 			say = "我也想…咳咳！今天恰好轮到我在这里执勤，无法擅离职守。",
 			typewriter = {
@@ -414,8 +414,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 15,
+					type = "shake",
 					delay = 0.2,
 					dur = 0.15,
 					x = 0,
@@ -427,8 +427,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 901110,
 			dir = 1,
+			actor = 901110,
 			nameColor = "#a9f548",
 			say = "不过不用担心我，属于我的那份点心可怖会帮我带回来。",
 			typewriter = {
@@ -444,8 +444,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			nameColor = "#a9f548",
 			say = "那就好那就好~难得大家有机会像这样聚在一起，不好好享受一下就太可惜了。",
 			typewriter = {
@@ -461,8 +461,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 903020,
 			dir = 1,
+			actor = 903020,
 			nameColor = "#a9f548",
 			say = "恶毒，我们正在找黎塞留，她在里面么？",
 			typewriter = {
@@ -478,8 +478,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 901110,
 			dir = 1,
+			actor = 901110,
 			nameColor = "#a9f548",
 			say = "黎塞留大人的话-----",
 			typewriter = {
@@ -511,8 +511,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			nameColor = "#a9f548",
 			say = "啊，{namecode:523}也在啊。其实也没有什么急事啦，只是看到茶会的主人在茶会期间离席不归，有点好奇而已。",
 			typewriter = {
@@ -557,15 +557,15 @@ return {
 			}
 		},
 		{
-			actor = 902010,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 902010,
+			nameColor = "#a9f548",
 			say = "你泡的红茶还是一如既往的好喝，我怎么就泡不出这么美味的茶水来呢…",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -593,8 +593,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 903020,
 			dir = 1,
+			actor = 903020,
 			nameColor = "#a9f548",
 			say = "茶水可以反应泡茶人的内心。心静如水，泡出来的茶才会透人心弦。你行动总是火急火燎的，泡出来的茶品质也会变差啦。",
 			typewriter = {
@@ -607,11 +607,11 @@ return {
 			}
 		},
 		{
-			actor = 902010,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 902010,
+			nameColor = "#a9f548",
 			say = "原来是这样么？！算啦，就算不会泡茶，只要一直来蹭你们的喝就行了~",
 			dialogShake = {
 				speed = 0.09,
@@ -663,8 +663,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			nameColor = "#a9f548",
 			say = "我们将情报上报教廷司令部之后，就如同泥牛入海，看来是被上面直接压下来了。",
 			typewriter = {
@@ -696,8 +696,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 903020,
 			dir = 1,
+			actor = 903020,
 			nameColor = "#a9f548",
 			say = "……什么八九不离十？你在暗示我们可能与铁血发生战争么。",
 			typewriter = {
@@ -713,8 +713,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 903020,
 			dir = 1,
+			actor = 903020,
 			nameColor = "#a9f548",
 			say = "唉…明明塞壬的攻势才刚刚放缓，真不想在这种时候节外生枝啊。",
 			typewriter = {
@@ -730,8 +730,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			nameColor = "#a9f548",
 			say = "我能闻出来哦，空气中充满了硝烟的味道。也许像这样和平的日子不会持续太久了吧…",
 			typewriter = {
@@ -747,8 +747,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 903020,
 			dir = 1,
+			actor = 903020,
 			nameColor = "#a9f548",
 			say = "你现在闻到的硝烟不是倔强刚刚弄出来的那些么…算啦，别想这么多了，还要喝茶么？",
 			typewriter = {
@@ -764,8 +764,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			nameColor = "#a9f548",
 			say = "嘿嘿，再给我来一杯~",
 			typewriter = {
@@ -778,12 +778,12 @@ return {
 			}
 		},
 		{
-			say = "莫桑比克海峡·圣堂中央 稍早前",
-			side = 2,
 			bgName = "bg_qiongding_6",
+			side = 2,
 			dir = 1,
 			bgmDelay = 1,
 			bgm = "bgm-cccp2",
+			say = "莫桑比克海峡·圣堂中央 稍早前",
 			effects = {
 				{
 					active = false,
@@ -791,8 +791,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -820,8 +820,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 903020,
 			dir = 1,
+			actor = 903020,
 			nameColor = "#ffff4d",
 			say = "啊，不好不好，居然在这种时候走神了。",
 			typewriter = {
@@ -837,8 +837,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 903020,
 			dir = 1,
+			actor = 903020,
 			nameColor = "#ffff4d",
 			say = "沃克兰和拉.加利索尼埃已经出发了，我也要快点准备才行。",
 			typewriter = {
@@ -851,9 +851,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_qiongding_6",
+			dir = 1,
 			say = "就在阿尔及利亚准备离开圣堂中央时，一个没有感情波动的声音叫住了她。",
 			typewriter = {
 				speed = 0.05,
@@ -868,8 +868,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 999010,
 			dir = 1,
+			actor = 999010,
 			nameColor = "#ffff4d",
 			say = "阿尔及利亚，司令部的密令，现在转达给你。",
 			typewriter = {
@@ -885,8 +885,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 903020,
 			dir = 1,
+			actor = 903020,
 			nameColor = "#ffff4d",
 			say = "…密令？果然…司令部在这时候不会无缘无故的派人过来。",
 			typewriter = {
@@ -899,9 +899,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_qiongding_6",
+			dir = 1,
 			say = "加斯科涅从高墙阴影中走到阿尔及利亚的面前，递来了一个精致的盒子。",
 			typewriter = {
 				speed = 0.05,
@@ -913,9 +913,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_qiongding_6",
+			dir = 1,
 			say = "盒子上维希教廷徽记的周边有些许撬动的痕迹，在红色的间隙可以看到一丝没有被完全覆盖的蓝色。",
 			typewriter = {
 				speed = 0.05,
@@ -930,8 +930,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 903020,
 			dir = 1,
+			actor = 903020,
 			nameColor = "#ffff4d",
 			say = "这个盒子，是鸢尾教国的时候留下来的东西…？！",
 			dialogShake = {
@@ -949,9 +949,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_qiongding_6",
+			dir = 1,
 			say = "盒子中，放有一封信、一个笔记本、还有一个更小的盒子。",
 			typewriter = {
 				speed = 0.05,
@@ -966,8 +966,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 903020,
 			dir = 1,
+			actor = 903020,
 			nameColor = "#ffff4d",
 			say = "这个就是，教廷司令部的密令…",
 			typewriter = {
@@ -983,9 +983,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 903020,
 			dir = 1,
 			blackBg = true,
+			actor = 903020,
 			nameColor = "#ffff4d",
 			say = "…………………嗯？",
 			typewriter = {

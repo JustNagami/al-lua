@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"谈心小屋，今日休假！\n\n<size=45>七　谈心小屋，今日休假!</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
-			say = "电影放映至最后，黑色的屏幕上滚动着工作人员列表。",
 			bgm = "story-richang-8",
+			say = "电影放映至最后，黑色的屏幕上滚动着工作人员列表。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "布莱默顿仍没醒来。",
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "轻手轻脚地将布莱默顿抱起，可即便动作再小，她还是迷迷糊糊地睁开了双眼。",
@@ -63,10 +63,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哈啊——嗯？指挥官，我睡着了……？",
 			typewriter = {
 				speed = 0.05,
@@ -77,10 +77,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怎么不叫醒我，难得我们两个人独处欸——！大好的时光怎么能这样被浪费！",
 			typewriter = {
 				speed = 0.05,
@@ -120,10 +120,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等等~！等下——",
 			typewriter = {
 				speed = 0.05,
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "布莱默顿从口袋中翻出手机，接着一手搂住了我的脖子，一手抬起手机。",
@@ -142,8 +142,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "她仰起脸凑近，温热而甜美的气息洒落在脸上，随后一个轻柔的吻也跟着落下。",
@@ -153,8 +153,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "咔嚓——手机拍下了这一刻。",
@@ -167,10 +167,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼哼~拍照留念结束~保存保存~",
 			typewriter = {
 				speed = 0.05,
@@ -178,8 +178,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "我将布莱默顿放下，看着她点击着手机屏幕。",
@@ -204,10 +204,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哦~那当然是——",
 			typewriter = {
 				speed = 0.05,
@@ -215,8 +215,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "布莱默顿将手机递到了我面前，她最新的一条动态上写着——",
@@ -229,10 +229,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "谈心小屋，今日休假！",
 			typewriter = {
 				speed = 0.05,
@@ -253,8 +253,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "少女一边说着，一边点开了手机的设置界面。",
@@ -277,8 +277,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "此时，电影放映结束，电视机短暂地进入了黑屏模式，房间陷入了黑暗。",
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "刚起身，少女柔软温热的身体便贴了上来，从背后紧紧地抱住了我。",
@@ -314,10 +314,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103244,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘿嘿~这样子心与心的距离也拉得更近啦~",
 			typewriter = {
 				speed = 0.05,

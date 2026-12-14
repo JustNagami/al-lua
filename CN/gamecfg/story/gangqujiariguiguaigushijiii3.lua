@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,27 +18,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
-			say = "夜色已深，出现在我眼前的，是一座位于偏僻荒原的古堡。",
 			bgm = "story-ghostnight-fascinsting",
+			say = "夜色已深，出现在我眼前的，是一座位于偏僻荒原的古堡。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			say = "我推开门，听着门轴发出悠长的呻吟，随后屏住呼吸，在陌生建筑中小心摸索着前进路线。",
 			typewriter = {
@@ -56,30 +56,30 @@ return {
 			}
 		},
 		{
-			actor = 9600161,
 			side = 2,
-			bgName = "star_level_bg_177",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_177",
+			hideRecordIco = true,
+			actor = 9600161,
 			nameColor = "#A9F548FF",
 			say = "轰隆——！！",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -87,14 +87,14 @@ return {
 			}
 		},
 		{
-			actor = 9600161,
 			side = 2,
 			bgName = "star_level_bg_177",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600161,
 			nameColor = "#A9F548FF",
 			say = "惊雷照亮了昏暗的主厅，白光乍现的同时，端坐在红酒喷泉下方的少女赫然出现在我面前。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -106,9 +106,9 @@ return {
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			actorName = "？？？",
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			actor = 9600161,
+			actorName = "？？？",
 			say = "隐蔽安全的古堡，无人知晓的晚宴……这处安全屋算是勉强合格吧~",
 			typewriter = {
 				speed = 0.05,
@@ -121,9 +121,9 @@ return {
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			actorName = "？？？",
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			actor = 9600161,
+			actorName = "？？？",
 			say = "欸……欸？！哇——你你你你、你是怎么进来的？！",
 			typewriter = {
 				speed = 0.05,
@@ -136,10 +136,10 @@ return {
 			bgName = "star_level_bg_177",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "抱歉，深夜来访，我是……",
 			typewriter = {
 				speed = 0.05,
@@ -147,14 +147,14 @@ return {
 			}
 		},
 		{
-			actor = 9600161,
 			side = 2,
 			bgName = "star_level_bg_177",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600161,
 			nameColor = "#A9F548FF",
 			say = "我试图让少女相信我只是迷路的冒险者，为了找个安全的地方过夜才冒昧前来打扰。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -166,9 +166,9 @@ return {
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			actorName = "？？？",
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			actor = 9600161,
+			actorName = "？？？",
 			say = "……你、你骗人！我在古堡外面布置了那么多陷阱和机关……你却能完美避开？",
 			typewriter = {
 				speed = 0.05,
@@ -181,9 +181,9 @@ return {
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			actorName = "？？？",
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			actor = 9600161,
+			actorName = "？？？",
 			say = "普通的冒险者可不会有这么好的身手！",
 			typewriter = {
 				speed = 0.05,
@@ -206,12 +206,12 @@ return {
 			}
 		},
 		{
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 9600161,
 			actorName = "？？？",
 			say = "你难道要说，你只是碰巧进入了我的安全古堡，又碰巧避开了所有陷阱和机关……",
 			typewriter = {
@@ -225,9 +225,9 @@ return {
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			actorName = "？？？",
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			actor = 9600161,
+			actorName = "？？？",
 			say = "最后碰巧走进了我所在的秘密主厅……",
 			typewriter = {
 				speed = 0.05,
@@ -235,12 +235,12 @@ return {
 			}
 		},
 		{
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 9600161,
 			actorName = "？？？",
 			say = "鬼鬼祟祟的入侵者，你以为我会相信你的说辞吗？",
 			typewriter = {
@@ -249,12 +249,12 @@ return {
 			}
 		},
 		{
-			actor = 9600161,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_177",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 9600161,
 			actorName = "？？？",
 			say = "我知道了……有这样的专业素养，你一定是个杀手！",
 			typewriter = {
@@ -465,10 +465,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_177",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "那么……",
 			typewriter = {
 				speed = 0.05,

@@ -3,8 +3,8 @@ return {
 		1
 	},
 	{
-		Image = "doa_virtual_buff",
 		IsVirtualIcon = true,
+		Image = "doa_virtual_buff",
 		CheckExist = function()
 			local var_1_0 = getProxy(ActivityProxy):getActivityById(ActivityConst.DOA_PT_ID)
 

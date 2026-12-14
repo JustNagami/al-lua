@@ -8,8 +8,8 @@ return {
 			asideType = 1,
 			bgm = "theme-amahara-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -39,20 +39,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_524",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "王座城邦，地处六条黄金商路的交汇处，亦是前往新世界的第一站点。",
+			bgName = "star_level_bg_524",
 			bgm = "theme-crownpolis",
+			say = "王座城邦，地处六条黄金商路的交汇处，亦是前往新世界的第一站点。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -60,8 +60,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
 			hidePaintObj = true,
 			say = "其以无与伦比的繁华冠绝诸城邦，无数人倾家荡产只为取得一份王座城邦的公民身份。",
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
 			hidePaintObj = true,
 			say = "而此刻，却有一个努力将自己放得不起眼的娇小身影，正借助着连绵不断的商船掩护，努力向外海的方向逃离着。",
@@ -84,9 +84,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_539",
 			factiontag = "王座城邦",
 			dir = 1,
+			bgName = "star_level_bg_539",
 			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -96,17 +96,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "少女回头看向已经被远远甩在身后的城邦宫殿，嘴角是压不住的笑意。",
@@ -204,8 +204,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "再次确认没有追兵赶来后，少女猛然提速，向着诗与自由的远方肆意驰骋。",
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "少女突然想起了临行前看到的一幕。",
@@ -241,11 +241,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_539",
 			factiontag = "王座城邦",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "繁星城邦派了一支最高规格的使节团来访，不知道是来说什么事的……",
@@ -315,8 +315,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "少女沉浸在对美好未来的遐想中，全然没注意到自己弄出了多大动静，也没注意到一道疾速接近的破浪声。",
@@ -331,8 +331,8 @@ return {
 			bgName = "star_level_bg_539",
 			factiontag = "云墙守卫",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "铁角号",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "已锁定任务目标，正在接近中。",
 			typewriter = {
@@ -346,8 +346,8 @@ return {
 			bgName = "star_level_bg_539",
 			factiontag = "云墙守卫",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "铁角号",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "预计拦截时间……五分钟后。",
 			typewriter = {
@@ -358,9 +358,9 @@ return {
 		{
 			expression = 9,
 			side = 2,
-			bgName = "star_level_bg_539",
 			factiontag = "王座城邦",
 			dir = 1,
+			bgName = "star_level_bg_539",
 			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -370,17 +370,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -388,8 +388,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "终于，少女还是注意到了迫近的“危险”。",
@@ -449,27 +449,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_504",
 			say = "少女的话音未落，天空间突然暗了下来。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -492,8 +492,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "并非云层遮住了太阳，而是整片天幕都在扭曲中发生改变。",
@@ -503,8 +503,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "本不该出现在白昼中的群星，正一点点浮现出来，随后缓缓坠向海面。",
@@ -553,8 +553,8 @@ return {
 			asideType = 1,
 			bgm = "theme-amahara-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -588,8 +588,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

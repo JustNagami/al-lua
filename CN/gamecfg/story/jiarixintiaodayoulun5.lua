@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_136",
+			bgm = "story-niceship-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "醒过来时，舱室内一片安静。",
-			bgm = "story-niceship-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
 			say = "{namecode:448:埃姆登}既没有出现在床边，也没有接到孟菲斯的通讯。",
@@ -56,12 +56,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
-			say = "此时，房间内的电话铃声也适时的响了起来。",
 			soundeffect = "event:/ui/bell",
+			say = "此时，房间内的电话铃声也适时的响了起来。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -152,10 +152,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_136",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "下一站的目的地是……长岛懒得翻记录所以不知道~反正指挥官到了就知道了！",
 			painting = {
 				alpha = 0.3,
@@ -198,8 +198,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
 			say = "电话被干净利落地挂断了。",
@@ -221,27 +221,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_179",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_179",
 			say = "洗漱完毕后离开舱室，到达了甲板的露天区域。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -249,8 +249,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_179",
 			hidePaintObj = true,
 			say = "正巧遇到了正在严肃商讨着什么事情的北方联合的众人。",
@@ -260,12 +260,12 @@ return {
 			}
 		},
 		{
-			actor = 718010,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 718010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……我们必须杜绝参与者直接Rush B的情况，让进攻方有秩序地进行进攻计划。",
 			painting = {
 				alpha = 0.3,
@@ -280,10 +280,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 718010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "尤其是不能出现5发爆弹连带保护目标一起击杀的情况，即使这样是为了爆破墙体！",
 			painting = {
 				alpha = 0.3,
@@ -298,10 +298,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这些确实是需要注意的部分，还有其他更多的内容吗，喀琅施塔得？",
 			painting = {
 				alpha = 0.3,
@@ -313,12 +313,12 @@ return {
 			}
 		},
 		{
-			actor = 718010,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 718010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这次的对手是皇家和白鹰的混成编队，为了模拟最真实的情况，在必要的时候即使顶着护盾把防守方撞飞也无所谓。",
 			painting = {
 				alpha = 0.3,
@@ -333,10 +333,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸~就不能用一个抱抱让指挥官心甘情愿过来嘛？",
 			painting = {
 				alpha = 0.3,
@@ -351,10 +351,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这可是在模拟战斗！抱抱怎么可能会管用啦！",
 			painting = {
 				alpha = 0.3,
@@ -369,10 +369,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，不过不论采用什么手段，只要把指挥官同志收容在我们的控制下就成功了。",
 			painting = {
 				alpha = 0.3,
@@ -387,10 +387,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "也就是说通过攻坚战术，用最快的速度冲散对方的队形随后收容并控制指挥官同志吗……值得一行的战术。",
 			painting = {
 				alpha = 0.3,
@@ -405,10 +405,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……？指挥官同志，你在那边听了多久？",
 			painting = {
 				alpha = 0.3,
@@ -423,10 +423,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 718010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸？作为本次的被保护对象，指挥官同志现在不是应该已经到达场地做准备了吗？",
 			painting = {
 				alpha = 0.3,
@@ -453,10 +453,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "看指挥官同志的样子，可能是传达工作出现了失误……具体是哪个环节出现问题之后再排查吧。",
 			painting = {
 				alpha = 0.3,
@@ -468,12 +468,12 @@ return {
 			}
 		},
 		{
-			actor = 705020,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "本次的安全演习，是针对指挥官同志被劫持或安全受到威胁的情况下紧急应对的演练。",
 			painting = {
 				alpha = 0.3,
@@ -488,10 +488,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当然~本次我们充当的就是“劫持”您的角色呢。",
 			painting = {
 				alpha = 0.3,
@@ -506,10 +506,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "作为被保护的目标对象，指挥官同志需要到达现场参加演习，同时确保自己知晓紧急情况下的应对手段。",
 			painting = {
 				alpha = 0.3,
@@ -524,10 +524,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……按照计划，您现在应该去找孟菲斯小姐。",
 			painting = {
 				alpha = 0.3,
@@ -542,10 +542,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 718010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "总之接下来的演习安排就交给我们吧，指挥官同志只需要确保自己能够熟悉流程就足够了。",
 			painting = {
 				alpha = 0.3,
@@ -572,10 +572,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过……看来我们要准备Plan B了。",
 			painting = {
 				alpha = 0.3,
@@ -590,10 +590,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 718010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "确实，指挥官同志刚刚听见了我们全部的战术呢，需要重新准备一个计划……",
 			painting = {
 				alpha = 0.3,
@@ -605,27 +605,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_503",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_503",
 			say = "在离开甲板区域准备去其他地方的时候，遇到了寻找自己的孟菲斯。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -636,10 +636,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官！原来你在这里呀，安全演习的事情长岛应该和你说了吧？",
 			painting = {
 				alpha = 0.3,
@@ -666,10 +666,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸？我准备好的日志长岛没有交给你吗……？",
 			painting = {
 				alpha = 0.3,
@@ -696,10 +696,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这样太马虎了！让指挥官漏过关键的信息怎么办……不行，下次还是我自己来汇报好了。",
 			painting = {
 				alpha = 0.3,
@@ -726,10 +726,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "秘密武器？嗯……那指挥官别忘了要准时过来哦！我先去准备演习相关的其它工作了。",
 			painting = {
 				alpha = 0.3,
@@ -741,8 +741,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "在和我又重新说完安全演习的大概后，孟菲斯抱着文件跑去邮轮的下层区域了。",

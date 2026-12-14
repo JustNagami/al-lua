@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "beverly_short_inst",
+			soundeffect = "event:/ui/dalei",
 			side = 2,
 			bgName = "star_level_bg_491",
+			bgm = "beverly_short_inst",
 			nameColor = "#A9F548FF",
 			shakeTime = 2,
 			say = "轰隆隆隆————",
-			soundeffect = "event:/ui/dalei",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -25,9 +25,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
+			side = 2,
 			say = "天空之上，某个始终处于视线中心的位置，出现了一团蓝色雷暴，从中依稀可见一座精巧庭院。",
 			typewriter = {
 				speed = 0.05,
@@ -44,8 +44,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_491",
-			actor = 9707080,
 			dir = 1,
+			actor = 9707080,
 			nameColor = "#C3ABFF",
 			say = "不要对——指挥官出手！",
 			typewriter = {
@@ -60,8 +60,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			say = "蓝色的身影裹挟着雷霆瞬间击碎了好人理查德飘浮在半空中的身影。",
 			typewriter = {
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			say = "只是片刻后，相同的身影便从黑雾中再次出现了。",
 			typewriter = {
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			say = "右手比成一个八字，轻轻一点，约克城·META的身影化为了飘散的灰，但下一刻又随着庭院中的第二道雷霆重新出现。",
 			typewriter = {
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			say = "雷霆再次击碎了好人理查德的身影，算是做出了回应。",
 			typewriter = {

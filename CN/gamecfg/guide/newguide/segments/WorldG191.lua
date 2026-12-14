@@ -10,9 +10,9 @@ return {
 			style = {
 				text = "刚刚解锁了新的功能，返回主界面查看一下吧",
 				mode = 2,
-				posY = -160,
-				char = "1",
 				dir = -1,
+				char = "1",
+				posY = -160,
 				posX = -460
 			},
 			showSign = {
@@ -49,9 +49,9 @@ return {
 			style = {
 				text = "信标·META作战已开启。在这个系统中指挥官可以与其他指挥官一同战斗",
 				mode = 2,
-				posY = -279.2,
-				char = "1",
 				dir = 1,
+				char = "1",
+				posY = -279.2,
 				posX = 498.7
 			},
 			ui = {
@@ -60,11 +60,11 @@ return {
 					1
 				},
 				fingerPos = {
-					posX = 128.2,
+					rotateY = 0,
 					posY = -42,
 					rotateX = 0,
 					rotateZ = 0,
-					rotateY = 0
+					posX = 128.2
 				}
 			}
 		},
@@ -83,9 +83,9 @@ return {
 			style = {
 				text = "选择本期信标",
 				mode = 2,
-				posY = -375.9,
-				char = "1",
 				dir = 1,
+				char = "1",
+				posY = -375.9,
 				posX = -776.6
 			},
 			ui = {
@@ -94,11 +94,11 @@ return {
 					1
 				},
 				fingerPos = {
-					posX = 0,
+					rotateY = 0,
 					posY = 0,
 					rotateX = 0,
 					rotateZ = 0,
-					rotateY = 0
+					posX = 0
 				}
 			}
 		},
@@ -107,9 +107,9 @@ return {
 			style = {
 				text = "信标·META作战将会周期性开启，这里显示的是当前信标·META作战的持续时间",
 				mode = 2,
-				posY = 294,
-				char = "1",
 				dir = 1,
+				char = "1",
+				posY = 294,
 				posX = -448.3,
 				ui = {
 					path = "/UICamera/Canvas/UIMain/WorldBossUI(Clone)/pages/CurrentWorldBossEmptyUI(Clone)/time"
@@ -120,9 +120,9 @@ return {
 			style = {
 				text = "时间结束后未解析的信标将会消失，也无法在大型作战中继续获得新的信标数据",
 				mode = 2,
-				posY = 1.5,
-				char = "1",
 				dir = 1,
+				char = "1",
+				posY = 1.5,
 				posX = -402.4,
 				ui = {
 					path = "/UICamera/Canvas/UIMain/WorldBossUI(Clone)/pages/CurrentWorldBossEmptyUI(Clone)/time"
@@ -133,9 +133,9 @@ return {
 			style = {
 				text = "点击情报解析按钮，以解析获取的信标数据",
 				mode = 2,
-				posY = -284,
-				char = "1",
 				dir = 1,
+				char = "1",
+				posY = -284,
 				posX = -495
 			},
 			ui = {
@@ -144,11 +144,11 @@ return {
 					1
 				},
 				fingerPos = {
-					posX = 0,
+					rotateY = 0,
 					posY = 0,
 					rotateX = 0,
 					rotateZ = 0,
-					rotateY = 0
+					posX = 0
 				}
 			}
 		}

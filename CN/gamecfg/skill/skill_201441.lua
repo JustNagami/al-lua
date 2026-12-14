@@ -1,8 +1,8 @@
 return {
-	id = 201441,
-	name = "2025信标BOSS 江风meta 召唤血影",
 	cd = 0,
+	name = "2025信标BOSS 江风meta 召唤血影",
 	painting = 0,
+	id = 201441,
 	effect_list = {
 		{
 			target_choise = "TargetNil",

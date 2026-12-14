@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
-			say = "翌日，在飓风船团参观自由群岛的同时，群妖海域的某处——",
 			bgm = "theme-tempest-up",
+			say = "翌日，在飓风船团参观自由群岛的同时，群妖海域的某处——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -67,11 +67,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "寻宝猎人",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嚯嚯嚯~又解决了一只！",
@@ -111,11 +111,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "寻宝猎人",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哼哼，我们可是自由的寻宝猎人，跟强敌硬碰硬才是笨蛋呢~",
@@ -290,11 +290,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "寻宝猎人",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "果然一样！所以邀请函上的星图，其实是为我们标出了这里的正确的航线吗！",
@@ -304,11 +304,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "寻宝猎人",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "神神秘秘的，有点意思。",
@@ -348,11 +348,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "寻宝猎人",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哈哈哈~同感。",
@@ -362,11 +362,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "寻宝猎人",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "看来复仇女王船团确实有了点不得了的发现，我已经等不及要去看看了~",

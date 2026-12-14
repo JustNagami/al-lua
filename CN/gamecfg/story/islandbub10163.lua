@@ -10,10 +10,10 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
-			characterId = 101600,
-			animation = "note",
+			say = "林场的这批木材品质很好……",
 			hideType = 2,
-			say = "林场的这批木材品质很好……"
+			characterId = 101600,
+			animation = "note"
 		}
 	}
 }

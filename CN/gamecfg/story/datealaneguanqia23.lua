@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_211",
+			bgm = "theme-dos",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在主力舰队发起全面进攻的同时，「佛拉克西纳斯AL」正在立体迷宫中艰难穿行着。",
-			bgm = "theme-dos",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -19,17 +19,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,10 +40,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500060,
 			actorName = "八舞耶俱矢",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔……这里我们刚才是不是来过？",
 			typewriter = {
 				speed = 0.05,
@@ -54,10 +54,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500060,
 			actorName = "八舞夕弦",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「赞同。熟悉的景色。」",
 			typewriter = {
 				speed = 0.05,
@@ -68,10 +68,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔……就算炸穿墙壁穿行的方法也不管用么。",
 			typewriter = {
 				speed = 0.05,
@@ -132,10 +132,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "莫非这个异常现象和狂三有关……？",
 			typewriter = {
 				speed = 0.05,
@@ -146,10 +146,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "有意思的假说。详细说来听听？",
 			typewriter = {
 				speed = 0.05,
@@ -160,10 +160,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "贸然进入未知区域调查并不理智。",
 			typewriter = {
 				speed = 0.05,
@@ -187,10 +187,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "异常区域刚出现，我们随机找了一个区域调查，就发现了她的尸体……这未免也太过于巧合了。",
 			typewriter = {
 				speed = 0.05,
@@ -201,10 +201,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好像确实有点太巧了……你认为她是想向我们传递某些信息？",
 			typewriter = {
 				speed = 0.05,
@@ -241,10 +241,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这样的话……大家一起来找狂三的分身吧……",
 			typewriter = {
 				speed = 0.05,

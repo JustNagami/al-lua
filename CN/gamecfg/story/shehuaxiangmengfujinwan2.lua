@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"奢华！享梦！浮金湾！\n\n<size=45>为你献上的礼物</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "夜晚，我依约来到海岸。海风吹拂着脸颊，远处的海面泛着细碎的月光。",
+			bgName = "star_level_bg_598",
 			bgm = "story-richang-wavelight",
+			say = "夜晚，我依约来到海岸。海风吹拂着脸颊，远处的海面泛着细碎的月光。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "而那片波光里，一道身影正随着波浪缓缓起伏，宛如一枚随波漂流、散发着微光的水母。",
@@ -49,10 +49,10 @@ return {
 			portrait = 408151,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "{namecode:558:U-2501}",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……指挥官……请到这边来……",
 			typewriter = {
 				speed = 0.05,
@@ -60,8 +60,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_fujinwan_cg3",
 			mode = 1,
+			bgName = "bg_fujinwan_cg3",
 			sequence = {
 				{
 					"",
@@ -69,17 +69,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg3",
 			hidePaintObj = true,
 			say = "我涉水向她走去。",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg3",
 			hidePaintObj = true,
 			say = "{namecode:558:U-2501}正仰面漂在海水中，长发在水中散开，眼眸在月光下倒映着星辰。",
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_fujinwan_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_fujinwan_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_fujinwan_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -148,8 +148,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_fujinwan_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_fujinwan_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_fujinwan_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_fujinwan_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -199,29 +199,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
-			bgName = "bg_fujinwan_cg4",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			bgName = "bg_fujinwan_cg4",
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "夜潜装备，已经穿戴好了……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_fujinwan_cg4",
 			hidePaintObj = true,
 			dir = 1,
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_fujinwan_cg4",
 			hidePaintObj = true,
 			dir = 1,
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg4",
 			hidePaintObj = true,
 			say = "她将脸颊轻轻贴在我肩头蹭了蹭，留下微凉湿润的触感。",
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg4",
 			hidePaintObj = true,
 			say = "下一秒便宛如熟知水性的鱼儿，从我怀中灵巧而安静地滑入水中。",
@@ -277,27 +277,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_598",
 			say = "轰鸣声中，直升机拔地而起。我透过舷窗，俯视着下方那片无垠的幽蓝。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -305,8 +305,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "海面平静如墨色的绸缎。忽然——",
@@ -316,8 +316,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "一点粉色的光，在深邃的墨蓝中悄然亮起。",
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "紧接着，第二点，第三点……无数光点次第浮现，无声地绽放着，如同落入海中的璀璨群星。",
@@ -338,8 +338,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg6",
 			hidePaintObj = true,
 			say = "光点摇曳着，移动着，慢慢在海面上编织出巨大的爱心形状——",
@@ -348,17 +348,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -369,10 +369,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_fujinwan_cg6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大家~该就位了哦~",
 			typewriter = {
 				speed = 0.05,
@@ -500,8 +500,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg6",
 			hidePaintObj = true,
 			say = "通讯器里，一道道熟悉的声音接连响起。",
@@ -511,8 +511,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg6",
 			hidePaintObj = true,
 			say = "海面上那起初略显单薄的轮廓，渐渐被不断汇入的暖光温柔填满——",
@@ -570,10 +570,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_fujinwan_cg6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900463,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "倒计时！3——",
 			typewriter = {
 				speed = 0.05,
@@ -611,8 +611,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg6",
 			hidePaintObj = true,
 			say = "海面上，那颗巨大的“爱心”缓缓跳动起来。",
@@ -712,13 +712,13 @@ return {
 			}
 		},
 		{
-			rectAlpha = 0,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
 			asideType = 4,
+			rectAlpha = 0,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

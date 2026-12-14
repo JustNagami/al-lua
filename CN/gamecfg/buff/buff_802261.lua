@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 8,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "标记&DOT",
 	stack = 1,
@@ -25,11 +25,11 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				k = 0,
 				attr = "cannonPower",
-				number = 42,
 				time = 1,
 				dotType = 10,
-				k = 0
+				number = 42
 			}
 		},
 		{
@@ -39,8 +39,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = -500
+				number = -500,
+				attr = "dodgeRate"
 			}
 		}
 	}

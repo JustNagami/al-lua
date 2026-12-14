@@ -1,22 +1,22 @@
 return {
-	id = "WORLD405A",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD405A",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 302010,
 			side = 2,
-			nameColor = "#a9f548",
-			say = "感谢各位的搭救.....这片海雾中绝对存在有某种致幻成分，才会让误入其中的我们全都陷入幻觉中。",
 			dir = 1,
 			bgm = "battle-boss-italy",
+			nameColor = "#a9f548",
+			say = "感谢各位的搭救.....这片海雾中绝对存在有某种致幻成分，才会让误入其中的我们全都陷入幻觉中。",
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_01",
-					center = true
+					active = true
 				}
 			},
 			typewriter = {
@@ -89,8 +89,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -129,14 +129,14 @@ return {
 			}
 		},
 		{
-			actor = 302130,
 			side = 2,
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 302130,
+			nameColor = "#a9f548",
 			say = "..........{namecode:81}她现在还..........现在时机还不成熟......",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -176,8 +176,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -246,8 +246,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					x = 0,
@@ -301,8 +301,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -371,8 +371,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

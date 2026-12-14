@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "小暗金色斩击",
 	time = 0,
+	name = "小暗金色斩击",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -15,9 +15,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 111230,
 				target = "TargetSelf",
-				time = 30,
-				skill_id = 111230
+				time = 30
 			}
 		}
 	}

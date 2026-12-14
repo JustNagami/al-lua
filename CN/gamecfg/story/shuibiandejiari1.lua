@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "SHUIBIANDEJIARI1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "SHUIBIANDEJIARI1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"水边的假日\n\n<size=45>驰骋的白浪骑士</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_106",
-			say = "一碧如洗的蓝天与大海，一股白浪伴随着引擎声扑面而来——",
+			side = 2,
 			bgmDelay = 2,
 			bgm = "story-richang-3",
+			nameColor = "#A9F548FF",
+			say = "一碧如洗的蓝天与大海，一股白浪伴随着引擎声扑面而来——",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
 			say = "——而后停在了我的身边。",
 			typewriter = {
@@ -56,11 +56,11 @@ return {
 			}
 		},
 		{
-			actor = 107121,
 			side = 2,
 			bgName = "star_level_bg_106",
 			spine = true,
 			dir = 1,
+			actor = 107121,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哟吼，指挥官~",
@@ -74,11 +74,11 @@ return {
 			}
 		},
 		{
-			actor = 107121,
 			side = 2,
 			bgName = "star_level_bg_106",
 			spine = true,
 			dir = 1,
+			actor = 107121,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "是来看大黄蜂冲过终点时的身姿，还是……想来和我一起体验下驰骋在波涛上的感觉的呢？",
@@ -92,11 +92,11 @@ return {
 			}
 		},
 		{
-			actor = 107121,
 			side = 2,
 			bgName = "star_level_bg_106",
 			spine = true,
 			dir = 1,
+			actor = 107121,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哈~这样灿烂的阳光，就该搭配紧张刺激的摩托艇冲浪才够味嘛~",
@@ -116,11 +116,11 @@ return {
 			}
 		},
 		{
-			actor = 107121,
 			side = 2,
 			bgName = "star_level_bg_106",
 			spine = true,
 			dir = 1,
+			actor = 107121,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "为了保持速度，特地穿了方便行动的一款！至于暴露度什么的……",
@@ -134,11 +134,11 @@ return {
 			}
 		},
 		{
-			actor = 107121,
 			side = 2,
 			bgName = "star_level_bg_106",
 			spine = true,
 			dir = 1,
+			actor = 107121,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嘿嘿~难道指挥官是被我迷住了嘛？",
@@ -152,11 +152,11 @@ return {
 			}
 		},
 		{
-			actor = 107121,
 			side = 2,
 			bgName = "star_level_bg_106",
 			spine = true,
 			dir = 1,
+			actor = 107121,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没关系没关系，直截了当地说出来也无所谓！不如说我正喜欢这种直来直去的感觉哟？",
@@ -170,11 +170,11 @@ return {
 			}
 		},
 		{
-			actor = 107121,
 			side = 2,
 			bgName = "star_level_bg_106",
 			spine = true,
 			dir = 1,
+			actor = 107121,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "好啦好啦，别管那么多了！快上来，我来带你领略一下海上的极速！",
@@ -188,12 +188,12 @@ return {
 			}
 		},
 		{
-			actor = 107121,
+			withoutActorName = true,
 			side = 2,
 			bgName = "star_level_bg_106",
 			spine = true,
-			withoutActorName = true,
 			dir = 1,
+			actor = 107121,
 			nameColor = "#A9F548FF",
 			say = "穿上大黄蜂递过来的救生衣与安全帽，坐到了摩托艇的后面。",
 			painting = {
@@ -206,11 +206,11 @@ return {
 			}
 		},
 		{
-			actor = 107121,
 			side = 2,
 			bgName = "star_level_bg_106",
 			spine = true,
 			dir = 1,
+			actor = 107121,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "准备好了吗？抱紧我，然后坐稳咯！我们这就出发！",
@@ -224,11 +224,11 @@ return {
 			}
 		},
 		{
-			actor = 107121,
 			side = 2,
 			bgName = "star_level_bg_106",
 			spine = true,
 			dir = 1,
+			actor = 107121,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "来和大黄蜂一起享受下在水上飞行的感觉吧~！",
@@ -242,12 +242,12 @@ return {
 			}
 		},
 		{
-			actor = 107121,
+			withoutActorName = true,
 			side = 2,
 			bgName = "star_level_bg_106",
 			spine = true,
-			withoutActorName = true,
 			dir = 1,
+			actor = 107121,
 			nameColor = "#A9F548FF",
 			say = "摩托艇猛地翘起，尾部激起巨大的浪花，随后向着无垠的海面冲刺而去——",
 			painting = {
@@ -260,11 +260,11 @@ return {
 			}
 		},
 		{
-			actor = 107121,
 			side = 2,
-			bgName = "bg_port_niuyue",
 			spine = true,
 			dir = 1,
+			bgName = "bg_port_niuyue",
+			actor = 107121,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呼——在海上迎着水花全速冲刺的感觉真棒！",
@@ -277,17 +277,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -295,11 +295,11 @@ return {
 			}
 		},
 		{
-			actor = 107121,
 			side = 2,
 			bgName = "bg_port_niuyue",
 			spine = true,
 			dir = 1,
+			actor = 107121,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官感觉怎么样？",
@@ -361,11 +361,11 @@ return {
 			}
 		},
 		{
-			actor = 107121,
 			side = 2,
 			bgName = "bg_port_niuyue",
 			spine = true,
 			dir = 1,
+			actor = 107121,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "正好也玩够了，我们这就以最快速度返航！",
@@ -379,11 +379,11 @@ return {
 			}
 		},
 		{
-			actor = 107121,
 			side = 2,
 			bgName = "bg_port_niuyue",
 			spine = true,
 			dir = 1,
+			actor = 107121,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……",
@@ -397,11 +397,11 @@ return {
 			}
 		},
 		{
-			actor = 107121,
 			side = 2,
 			bgName = "bg_port_niuyue",
 			spine = true,
 			dir = 1,
+			actor = 107121,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "奇怪？怎么启动不了了？",
@@ -415,11 +415,11 @@ return {
 			}
 		},
 		{
-			actor = 107121,
 			side = 2,
 			bgName = "bg_port_niuyue",
 			spine = true,
 			dir = 1,
+			actor = 107121,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "该不会是刚刚玩得太凶了，把摩托艇给玩坏了……",
@@ -439,11 +439,11 @@ return {
 			}
 		},
 		{
-			actor = 107121,
 			side = 2,
 			bgName = "bg_port_niuyue",
 			spine = true,
 			dir = 1,
+			actor = 107121,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哎呀，抱歉抱歉。这下只能安心等待巡逻的同伴来救援了呢。",
@@ -457,11 +457,11 @@ return {
 			}
 		},
 		{
-			actor = 107121,
 			side = 2,
 			bgName = "bg_port_niuyue",
 			spine = true,
 			dir = 1,
+			actor = 107121,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在那之前，就随波漂流，一起看下海上的风景吧？",
@@ -475,11 +475,11 @@ return {
 			}
 		},
 		{
-			actor = 107121,
 			side = 2,
 			bgName = "bg_port_niuyue",
 			spine = true,
 			dir = 1,
+			actor = 107121,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "既然大海舍不得我们，就心安理得地当做约会的下半场好了~",

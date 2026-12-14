@@ -1,21 +1,21 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "BIHAIGUANGLIN16",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "BIHAIGUANGLIN16",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "bg_daofeng_4",
-			soundeffect = "event:/battle/boom2",
+			bgm = "battle-boss-longgong",
 			dir = 1,
 			bgmDelay = 1,
-			bgm = "battle-boss-longgong",
+			soundeffect = "event:/battle/boom2",
 			actor = 307120,
 			nameColor = "#a9f548",
+			bgName = "bg_daofeng_4",
 			say = "我就知道会这样…………火果然出现了啊啊啊啊啊啊！！",
 			flashin = {
 				delay = 1,
@@ -78,8 +78,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			actor = 301480,
 			dir = 1,
+			actor = 301480,
 			nameColor = "#a9f548",
 			say = "毕竟就算我们不开火，敌人也不会手下留情嘛……",
 			typewriter = {
@@ -95,8 +95,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			actor = 307120,
 			dir = 1,
+			actor = 307120,
 			nameColor = "#a9f548",
 			say = "快后撤……后撤！我可不想葬身在大火里啊！",
 			typewriter = {
@@ -109,8 +109,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -121,14 +121,14 @@ return {
 		{
 			expression = 5,
 			side = 2,
+			dir = 1,
 			bgName = "bg_daofeng_4",
 			actor = 307120,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "搞什么啊这座龙宫城……自己在自己的城里放火很危险吧！",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -153,12 +153,12 @@ return {
 			}
 		},
 		{
-			actor = 301290,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301290,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "{namecode:208}阁下，让我再冲一次吧！",
 			typewriter = {
 				speed = 0.05,
@@ -170,8 +170,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -183,8 +183,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			actor = 307120,
 			dir = 1,
+			actor = 307120,
 			nameColor = "#a9f548",
 			say = "笨蛋！火势太猛烈了！就算是你的速度也避不开！",
 			typewriter = {
@@ -200,8 +200,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			actor = 307120,
 			dir = 1,
+			actor = 307120,
 			nameColor = "#a9f548",
 			say = "这时候还是交给可靠地正规航母吧！",
 			typewriter = {
@@ -214,11 +214,11 @@ return {
 			}
 		},
 		{
-			actor = 307120,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 307120,
+			nameColor = "#a9f548",
 			say = "既然海面已经引燃。我也不用束手束脚了，看我用轰炸直接解决掉远处的机关！",
 			effects = {
 				{
@@ -239,9 +239,9 @@ return {
 			actor = 301290,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "哦~！{namecode:208}阁下加油啊！",
 			effects = {
 				{
@@ -259,8 +259,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_daofeng_4",
 			dir = 1,
 			say = "成群的舰载机从浓烟之上飞向远处的机关，然后迎接它们的是穿烟而出的密集火力…",
@@ -277,10 +277,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 301290,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "……舰载机被全数拦截住了，{namecode:208}阁下！",
 			typewriter = {
 				speed = 0.05,
@@ -292,8 +292,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -305,8 +305,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			actor = 307120,
 			dir = 1,
+			actor = 307120,
 			nameColor = "#a9f548",
 			say = "这些防空炮又是从哪里冒出来啊！哼，搞偷袭不讲武德！",
 			typewriter = {
@@ -322,8 +322,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			actor = 307120,
 			dir = 1,
+			actor = 307120,
 			nameColor = "#a9f548",
 			say = "刚刚趁我大意了，没有闪避及时，看我再来一次攻击——！",
 			typewriter = {
@@ -336,8 +336,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_daofeng_4",
 			dir = 1,
 			say = "{namecode:208}发动了第二轮袭击，但依然无法突破密集的防空火力网。",
@@ -354,8 +354,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			actor = 307120,
 			dir = 1,
+			actor = 307120,
 			nameColor = "#a9f548",
 			say = "呼……还没有结束！看我的第三轮攻击————",
 			typewriter = {
@@ -371,10 +371,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 301290,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "{namecode:208}阁下暂停！暂停！前方的火力网怎么看都不像是能冲过去的！",
 			typewriter = {
 				speed = 0.05,
@@ -394,8 +394,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			actor = 307120,
 			dir = 1,
+			actor = 307120,
 			nameColor = "#a9f548",
 			say = "可恶……都怪结界内空间有限限制了舰载机的发挥！不然早就炸烂那个机关了！",
 			typewriter = {
@@ -411,10 +411,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 301290,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "果然我还是努力——",
 			typewriter = {
 				speed = 0.05,
@@ -429,8 +429,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			actor = 307120,
 			dir = 1,
+			actor = 307120,
 			nameColor = "#a9f548",
 			say = "给我老实下来静静地等火焰熄灭！",
 			typewriter = {
@@ -462,8 +462,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

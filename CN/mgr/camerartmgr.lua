@@ -4,13 +4,13 @@ pg.CameraRTMgr = singletonClass("CameraRTMgr")
 local var_0_0 = pg.CameraRTMgr
 
 var_0_0.CONFIG = {
-	posX = -500,
+	rotX = 0,
 	height = 500,
+	posX = -500,
 	autoResize = false,
-	camera = "TestCamera",
 	posY = 200,
 	rotY = 0,
-	rotX = 0,
+	camera = "TestCamera",
 	rotZ = 0,
 	id = 1,
 	width = 500

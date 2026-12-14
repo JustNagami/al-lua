@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "千雷装饰笔-更换BGM",
 	time = 0,
-	color = "red",
+	name = "千雷装饰笔-更换BGM",
+	init_effect = "",
+	id = 61070,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 61070,
+	color = "red",
 	icon = 61070,
 	last_effect = "",
 	effect_list = {

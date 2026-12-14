@@ -1,12 +1,12 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DDAILYCONVERSATION14050",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DDAILYCONVERSATION14050",
 	placeholder = {
 		"dorm3d"
 	},
@@ -24,11 +24,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 49905,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "你这副欲言又止的表情是怎么回事？有什么话不能直说？",
 			typewriter = {
 				speed = 0.05,
@@ -76,11 +76,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 49905,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "什么？太小声了，我没听见——",
 			typewriter = {
 				speed = 0.05,
@@ -128,11 +128,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 49905,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "………………",
 			typewriter = {
 				speed = 0.05,
@@ -168,11 +168,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 49905,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "转过去！现在！立刻！闭上眼睛！！",
 			typewriter = {
 				speed = 0.05,
@@ -208,11 +208,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 49905,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#FFFFFF",
 			say = "你要是敢把今天的事说出去……我、我就三天不叫你起床了！",
 			typewriter = {
 				speed = 0.05,

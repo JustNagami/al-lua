@@ -1,18 +1,18 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DDAILYCONVERSATION2045",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DDAILYCONVERSATION2045",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 30221,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			say = "{dorm3d}，其实我最近在练习茶道。",
@@ -22,10 +22,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 30221,
-			nameColor = "#FFFFFF",
+			side = 2,
 			hidePaintObj = true,
+			nameColor = "#FFFFFF",
 			say = "虽然感觉上可能没那么时髦……但其实挺有趣的。",
 			typewriter = {
 				speed = 0.05,
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 30221,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			say = "{dorm3d}是这么认为吗？太好了。",
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 30221,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			say = "等我再精进一点，就用这种方式来帮{dorm3d}泡茶吧。",

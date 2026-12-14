@@ -24,8 +24,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 500
+				number = 500,
+				attr = "loadSpeed"
 			}
 		}
 	},
@@ -48,33 +48,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 500
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffCleanse",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					buff_id_list = {
-						15470
-					}
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "loadSpeed",
-					number = 610
+					number = 500,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -98,8 +73,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 720
+					number = 610,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -123,8 +98,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 830
+					number = 720,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -148,8 +123,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 940
+					number = 830,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -173,8 +148,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1050
+					number = 940,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -198,8 +173,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1160
+					number = 1050,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -223,8 +198,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1270
+					number = 1160,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -248,8 +223,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1380
+					number = 1270,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -273,20 +248,45 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 1500
+					number = 1380,
+					attr = "loadSpeed"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffCleanse",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					buff_id_list = {
+						15470
+					}
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 1500,
+					attr = "loadSpeed"
+				}
+			}
+		}
+	},
 	name = "",
 	init_effect = "jinengchufared",
-	color = "yellow",
+	id = 15472,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 15472,
+	color = "yellow",
 	icon = 15470,
 	last_effect = ""
 }

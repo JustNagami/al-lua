@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			voice = "event:/educate/tb/educate-tb-story-33-11",
+			actorName = "领航员-TB",
 			side = 2,
 			bgName = "bg_project_tb_cg22",
-			nameColor = "#A9F548FF",
 			dir = 1,
 			bgm = "qe-ova-9",
-			actorName = "领航员-TB",
+			voice = "event:/educate/tb/educate-tb-story-33-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "快看，是枫叶！",
 			painting = {
@@ -22,17 +22,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg22",
 			hidePaintObj = true,
 			say = "她捡起温泉池水中的一片落叶，遮住了自己的一只眼睛。",
@@ -63,14 +63,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg22",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "嘿嘿，这种时候不是应该说那种台词嘛——",
 			voice = "event:/educate/tb/educate-tb-story-33-12",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "嘿嘿，这种时候不是应该说那种台词嘛——",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -81,14 +81,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg22",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "“寄宿在吾右眼中的禁忌之力啊，以这枚贤者之血铸就的红叶将汝封印……！”",
 			voice = "event:/educate/tb/educate-tb-story-33-13",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "“寄宿在吾右眼中的禁忌之力啊，以这枚贤者之血铸就的红叶将汝封印……！”",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -99,14 +99,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg22",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "怎么样？超cool的对吧？！是我从漫画书上学到的哦！",
 			voice = "event:/educate/tb/educate-tb-story-33-14",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "怎么样？超cool的对吧？！是我从漫画书上学到的哦！",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -129,14 +129,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg22",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "真是的，你这样会变成无趣的大人哦。",
 			voice = "event:/educate/tb/educate-tb-story-33-15",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "真是的，你这样会变成无趣的大人哦。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -159,14 +159,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg22",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "呀——！",
 			voice = "event:/educate/tb/educate-tb-story-33-16",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "呀——！",
 			painting = {
 				alpha = 0.3,
 				time = 1

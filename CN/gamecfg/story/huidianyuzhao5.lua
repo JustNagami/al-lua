@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,12 +15,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在将经过转译的预兆文本和解读整理成报告发给指挥部后，我开始编辑起发给伊丽莎白的邮件。",
-			bgm = "battle-eagleunion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -30,9 +30,9 @@ return {
 				3
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "不过没等编辑完成，我就收到了一场线上会议邀请。",
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "自然，我接受了会议邀请。",
@@ -77,28 +77,28 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_306",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，我们收到了指挥部发来的报告，你正在调查一系列关于自然现象的预兆对么？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -119,8 +119,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "克莱蒙梭、{namecode:435:俾斯麦}和{namecode:529:苏维埃同盟}三人对视了一眼，最后由克莱蒙梭继续说了下去。",
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "在托瓦展现的美好世界中，极地堡垒计划执行一切顺利。",
@@ -257,8 +257,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "——在排除了一切外部因素的干扰下，一切顺利。",
@@ -294,8 +294,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "思考片刻后，我做出了决定。",
@@ -321,10 +321,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们也是这么想的，指挥官同志。",
 			typewriter = {
 				speed = 0.05,
@@ -332,8 +332,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "在这件事上，所有人立刻达成了一致。",
@@ -374,10 +374,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "审判庭最近改进了作为审判的象征的「黑日」装置，我用它重现了{namecode:477:格奈森瑙·META}记忆中见到的幻象。",
 			typewriter = {
 				speed = 0.05,
@@ -476,10 +476,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们只能推测，这与她之前所看到的幻象有关……",
 			typewriter = {
 				speed = 0.05,
@@ -594,10 +594,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "已经开始了，但还没有得到进一步的发现，我们本来计划在得到确切结论后再联系你的。",
 			typewriter = {
 				speed = 0.05,

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv3_1",
+			bgm = "theme-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在寻宝猎人向着自由群岛全速前进的同时，自由群岛的某处——",
-			bgm = "theme-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "海豚号在地图上绘制了小岛的轮廓，然后干净利落地打了一个小叉。",
@@ -59,11 +59,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "二十一号小岛也没有吗，那我们继续出发去二十二号吧！",
@@ -88,27 +88,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_1",
 			say = "经过一夜修整后，第二天一大早，飓风船团就在自由群岛上开始了分头行动。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "金鹿号和玛丽·西莱斯特号去主岛和复仇女王船团拉近关系，皇家财富号则跟着海豚号一起开始逐个排查小岛。",
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "有了此前在青春之泉和沉眠之海的经验，就算是皇家财富号也能一眼看出来自由群岛上的遗迹群不简单。",
@@ -138,8 +138,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "只是……",
@@ -195,8 +195,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -211,9 +211,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_194",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "从一号到二十号，又从二十一号到四十号。",
 			typewriter = {
@@ -221,17 +221,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_194",
 			hidePaintObj = true,
 			say = "二人经过一天忙碌，总算在晚饭前排查完了大约五分之一的小岛。",
@@ -256,11 +256,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "star_level_bg_194",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "来~干杯！团长和海豚寻宝辛苦了~",
@@ -270,8 +270,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_194",
 			hidePaintObj = true,
 			say = "复仇女王船团修建的酒馆中，飓风船团一行人正聚在一起享受着丰盛的晚餐。",
@@ -311,11 +311,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "star_level_bg_194",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "多吃点好吃的吧，今天真是辛苦了哦~",
@@ -325,11 +325,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "star_level_bg_194",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "团长，排查有什么收获么？",
@@ -339,11 +339,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_194",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "岛上的遗迹里面真的有东西哦！",
@@ -368,11 +368,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "star_level_bg_194",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哦？真能有如此价值，那我们这次真是赚大了~",
@@ -382,11 +382,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "star_level_bg_194",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "小岛选好了么？我已经等不及上去看看了~",
@@ -426,11 +426,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_194",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我和海豚打算再找几天，把所有小岛都排查一遍再做决定！",
@@ -470,11 +470,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "star_level_bg_194",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "团长，我先送海豚回船舱休息好了。",

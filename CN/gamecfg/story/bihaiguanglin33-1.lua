@@ -1,14 +1,14 @@
 return {
-	id = "BIHAIGUANGLIN33-1",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "BIHAIGUANGLIN33-1",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
 			nameColor = "#a9f548",
 			side = 2,
+			dir = 1,
 			say = "龙宫城·中心区 稍早前",
 			typewriter = {
 				speed = 0.05,
@@ -20,9 +20,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			nameColor = "#a9f548",
 			side = 2,
+			dir = 1,
 			say = "掩护{namecode:18}离开后，战斗依然在激烈地进行着。",
 			typewriter = {
 				speed = 0.05,
@@ -36,11 +36,11 @@ return {
 		{
 			expression = 5,
 			side = 2,
+			dir = 1,
+			soundeffect = "event:/battle/boom2",
 			actor = 307120,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "那个{namecode:204}的舰装……明显是航空母舰吧！",
-			soundeffect = "event:/battle/boom2",
 			flashN = {
 				color = {
 					1,
@@ -93,8 +93,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 307120,
 			dir = 1,
+			actor = 307120,
 			say = "……同为航空母舰，为什么她的威力能到这么夸张啊！",
 			typewriter = {
 				speed = 0.05,
@@ -124,8 +124,8 @@ return {
 			expression = 5,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 301470,
 			dir = 1,
+			actor = 301470,
 			say = "那个……非常感谢你，{namecode:427}小姐。从战斗开始后就一直在保护我和{namecode:207}……",
 			typewriter = {
 				speed = 0.05,
@@ -200,8 +200,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 305140,
 			dir = 1,
+			actor = 305140,
 			say = "（……那个{namecode:486}更是连主炮都没有再发射过一次，这些铁血的人是怎么回事啊，一点紧张感都没有么！）",
 			typewriter = {
 				speed = 0.05,
@@ -215,9 +215,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			actor = 305140,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "（等等，这么说作为唯一的战列舰，战斗的火力不是只能靠我了么！）",
 			typewriter = {
 				speed = 0.05,
@@ -229,8 +229,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -242,8 +242,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 303060,
 			dir = 1,
+			actor = 303060,
 			say = "大家注意防空，不要急于取胜。",
 			typewriter = {
 				speed = 0.05,
@@ -258,8 +258,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 303060,
 			dir = 1,
+			actor = 303060,
 			say = "在{namecode:18}成功启动机关之前，尽可能长时间的拖下去！",
 			typewriter = {
 				speed = 0.05,

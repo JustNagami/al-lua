@@ -433,13 +433,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1] = {
 		target_type = 1,
 		name = "从零开始",
-		stage = 1,
 		target_value1 = 0,
 		group = 1,
 		show_type = 1,
+		target_num = 15,
 		desc = "岛屿开发等级达到<color=#cd7900><b>$2</b></color>级",
 		id = 1,
-		target_num = 15,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -458,13 +458,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[2] = {
 		target_type = 1,
 		name = "从零开始",
-		stage = 2,
 		target_value1 = 0,
 		group = 1,
 		show_type = 1,
+		target_num = 30,
 		desc = "岛屿开发等级达到<color=#cd7900><b>$2</b></color>级",
 		id = 2,
-		target_num = 30,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -483,13 +483,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[3] = {
 		target_type = 1,
 		name = "从零开始",
-		stage = 3,
 		target_value1 = 0,
 		group = 1,
 		show_type = 1,
+		target_num = 40,
 		desc = "岛屿开发等级达到<color=#cd7900><b>$2</b></color>级",
 		id = 3,
-		target_num = 40,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -508,13 +508,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[4] = {
 		target_type = 1,
 		name = "从零开始",
-		stage = 4,
 		target_value1 = 0,
 		group = 1,
 		show_type = 1,
+		target_num = 60,
 		desc = "岛屿开发等级达到<color=#cd7900><b>$2</b></color>级",
 		id = 4,
-		target_num = 60,
+		stage = 4,
 		award = {
 			{
 				44,
@@ -533,13 +533,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[5] = {
 		target_type = 1,
 		name = "从零开始",
-		stage = 5,
 		target_value1 = 0,
 		group = 1,
 		show_type = 1,
+		target_num = 80,
 		desc = "岛屿开发等级达到<color=#cd7900><b>$2</b></color>级",
 		id = 5,
-		target_num = 80,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -558,13 +558,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[6] = {
 		target_type = 1,
 		name = "从零开始",
-		stage = 6,
 		target_value1 = 0,
 		group = 1,
 		show_type = 1,
+		target_num = 100,
 		desc = "岛屿开发等级达到<color=#cd7900><b>$2</b></color>级",
 		id = 6,
-		target_num = 100,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -583,13 +583,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[21] = {
 		target_type = 27,
 		name = "迈向未来",
-		stage = 1,
 		target_value1 = 0,
 		group = 2,
 		show_type = 1,
+		target_num = 60,
 		desc = "累计研发<color=#cd7900><b>$2</b></color>项岛屿科技",
 		id = 21,
-		target_num = 60,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -608,13 +608,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[22] = {
 		target_type = 27,
 		name = "迈向未来",
-		stage = 2,
 		target_value1 = 0,
 		group = 2,
 		show_type = 1,
+		target_num = 80,
 		desc = "累计研发<color=#cd7900><b>$2</b></color>项岛屿科技",
 		id = 22,
-		target_num = 80,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -633,13 +633,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[23] = {
 		target_type = 27,
 		name = "迈向未来",
-		stage = 3,
 		target_value1 = 0,
 		group = 2,
 		show_type = 1,
+		target_num = 100,
 		desc = "累计研发<color=#cd7900><b>$2</b></color>项岛屿科技",
 		id = 23,
-		target_num = 100,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -658,13 +658,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[24] = {
 		target_type = 27,
 		name = "迈向未来",
-		stage = 4,
 		target_value1 = 0,
 		group = 2,
 		show_type = 1,
+		target_num = 120,
 		desc = "累计研发<color=#cd7900><b>$2</b></color>项岛屿科技",
 		id = 24,
-		target_num = 120,
+		stage = 4,
 		award = {
 			{
 				44,
@@ -683,13 +683,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[25] = {
 		target_type = 27,
 		name = "迈向未来",
-		stage = 5,
 		target_value1 = 0,
 		group = 2,
 		show_type = 1,
+		target_num = 150,
 		desc = "累计研发<color=#cd7900><b>$2</b></color>项岛屿科技",
 		id = 25,
-		target_num = 150,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -708,13 +708,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[26] = {
 		target_type = 27,
 		name = "迈向未来",
-		stage = 6,
 		target_value1 = 0,
 		group = 2,
 		show_type = 1,
+		target_num = 180,
 		desc = "累计研发<color=#cd7900><b>$2</b></color>项岛屿科技",
 		id = 26,
-		target_num = 180,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -733,13 +733,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[31] = {
 		target_type = 2,
 		name = "三好岛民",
-		stage = 1,
 		target_value1 = 3,
 		group = 3,
 		show_type = 1,
+		target_num = 50,
 		desc = "累计完成<color=#cd7900><b>$2</b></color>次每日计划",
 		id = 31,
-		target_num = 50,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -758,13 +758,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[32] = {
 		target_type = 2,
 		name = "三好岛民",
-		stage = 2,
 		target_value1 = 3,
 		group = 3,
 		show_type = 1,
+		target_num = 150,
 		desc = "累计完成<color=#cd7900><b>$2</b></color>次每日计划",
 		id = 32,
-		target_num = 150,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -783,13 +783,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[33] = {
 		target_type = 2,
 		name = "三好岛民",
-		stage = 3,
 		target_value1 = 3,
 		group = 3,
 		show_type = 1,
+		target_num = 300,
 		desc = "累计完成<color=#cd7900><b>$2</b></color>次每日计划",
 		id = 33,
-		target_num = 300,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -808,13 +808,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[34] = {
 		target_type = 2,
 		name = "三好岛民",
-		stage = 4,
 		target_value1 = 3,
 		group = 3,
 		show_type = 1,
+		target_num = 500,
 		desc = "累计完成<color=#cd7900><b>$2</b></color>次每日计划",
 		id = 34,
-		target_num = 500,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -833,13 +833,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[35] = {
 		target_type = 2,
 		name = "三好岛民",
-		stage = 5,
 		target_value1 = 3,
 		group = 3,
 		show_type = 1,
+		target_num = 1000,
 		desc = "累计完成<color=#cd7900><b>$2</b></color>次每日计划",
 		id = 35,
-		target_num = 1000,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -858,13 +858,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[36] = {
 		target_type = 2,
 		name = "三好岛民",
-		stage = 6,
 		target_value1 = 3,
 		group = 3,
 		show_type = 1,
+		target_num = 2000,
 		desc = "累计完成<color=#cd7900><b>$2</b></color>次每日计划",
 		id = 36,
-		target_num = 2000,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -883,13 +883,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[41] = {
 		target_type = 22,
 		name = "经济开发区",
-		stage = 1,
 		target_value1 = 1,
 		group = 4,
 		show_type = 1,
+		target_num = 100000,
 		desc = "累计获得<color=#cd7900><b>$2</b></color>岛屿开发资金",
 		id = 41,
-		target_num = 100000,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -908,13 +908,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[42] = {
 		target_type = 22,
 		name = "经济开发区",
-		stage = 2,
 		target_value1 = 1,
 		group = 4,
 		show_type = 1,
+		target_num = 1000000,
 		desc = "累计获得<color=#cd7900><b>$2</b></color>岛屿开发资金",
 		id = 42,
-		target_num = 1000000,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -933,13 +933,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[43] = {
 		target_type = 22,
 		name = "经济开发区",
-		stage = 3,
 		target_value1 = 1,
 		group = 4,
 		show_type = 1,
+		target_num = 5000000,
 		desc = "累计获得<color=#cd7900><b>$2</b></color>岛屿开发资金",
 		id = 43,
-		target_num = 5000000,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -958,13 +958,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[44] = {
 		target_type = 22,
 		name = "经济开发区",
-		stage = 4,
 		target_value1 = 1,
 		group = 4,
 		show_type = 1,
+		target_num = 10000000,
 		desc = "累计获得<color=#cd7900><b>$2</b></color>岛屿开发资金",
 		id = 44,
-		target_num = 10000000,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -983,13 +983,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[45] = {
 		target_type = 22,
 		name = "经济开发区",
-		stage = 5,
 		target_value1 = 1,
 		group = 4,
 		show_type = 1,
+		target_num = 20000000,
 		desc = "累计获得<color=#cd7900><b>$2</b></color>岛屿开发资金",
 		id = 45,
-		target_num = 20000000,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -1008,13 +1008,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[46] = {
 		target_type = 22,
 		name = "经济开发区",
-		stage = 6,
 		target_value1 = 1,
 		group = 4,
 		show_type = 1,
+		target_num = 50000000,
 		desc = "累计获得<color=#cd7900><b>$2</b></color>岛屿开发资金",
 		id = 46,
-		target_num = 50000000,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -1033,13 +1033,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[51] = {
 		target_type = 16,
 		name = "奇迹开发区",
-		stage = 1,
 		target_value1 = 6,
 		group = 5,
 		show_type = 1,
+		target_num = 3,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官服装",
 		id = 51,
-		target_num = 3,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -1058,13 +1058,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[52] = {
 		target_type = 16,
 		name = "奇迹开发区",
-		stage = 2,
 		target_value1 = 6,
 		group = 5,
 		show_type = 1,
+		target_num = 4,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官服装",
 		id = 52,
-		target_num = 4,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -1083,13 +1083,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[53] = {
 		target_type = 16,
 		name = "奇迹开发区",
-		stage = 3,
 		target_value1 = 6,
 		group = 5,
 		show_type = 1,
+		target_num = 6,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官服装",
 		id = 53,
-		target_num = 6,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -1108,13 +1108,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[54] = {
 		target_type = 16,
 		name = "奇迹开发区",
-		stage = 4,
 		target_value1 = 6,
 		group = 5,
 		show_type = 1,
+		target_num = 8,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官服装",
 		id = 54,
-		target_num = 8,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -1133,13 +1133,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[55] = {
 		target_type = 16,
 		name = "奇迹开发区",
-		stage = 5,
 		target_value1 = 6,
 		group = 5,
 		show_type = 1,
+		target_num = 10,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官服装",
 		id = 55,
-		target_num = 10,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -1158,13 +1158,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[56] = {
 		target_type = 16,
 		name = "奇迹开发区",
-		stage = 6,
 		target_value1 = 6,
 		group = 5,
 		show_type = 1,
+		target_num = 16,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官服装",
 		id = 56,
-		target_num = 16,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -1183,13 +1183,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[61] = {
 		target_type = 16,
 		name = "千变背影",
-		stage = 1,
 		target_value1 = 1,
 		group = 6,
 		show_type = 1,
+		target_num = 3,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官背饰",
 		id = 61,
-		target_num = 3,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -1208,13 +1208,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[62] = {
 		target_type = 16,
 		name = "千变背影",
-		stage = 2,
 		target_value1 = 1,
 		group = 6,
 		show_type = 1,
+		target_num = 4,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官背饰",
 		id = 62,
-		target_num = 4,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -1233,13 +1233,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[63] = {
 		target_type = 16,
 		name = "千变背影",
-		stage = 3,
 		target_value1 = 1,
 		group = 6,
 		show_type = 1,
+		target_num = 6,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官背饰",
 		id = 63,
-		target_num = 6,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -1258,13 +1258,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[64] = {
 		target_type = 16,
 		name = "千变背影",
-		stage = 4,
 		target_value1 = 1,
 		group = 6,
 		show_type = 1,
+		target_num = 8,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官背饰",
 		id = 64,
-		target_num = 8,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -1283,13 +1283,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[65] = {
 		target_type = 16,
 		name = "千变背影",
-		stage = 5,
 		target_value1 = 1,
 		group = 6,
 		show_type = 1,
+		target_num = 10,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官背饰",
 		id = 65,
-		target_num = 10,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -1308,13 +1308,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[66] = {
 		target_type = 16,
 		name = "千变背影",
-		stage = 6,
 		target_value1 = 1,
 		group = 6,
 		show_type = 1,
+		target_num = 16,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官背饰",
 		id = 66,
-		target_num = 16,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -1333,13 +1333,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[71] = {
 		target_type = 16,
 		name = "踩下我的印记",
-		stage = 1,
 		target_value1 = 3,
 		group = 7,
 		show_type = 1,
+		target_num = 3,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官脚印",
 		id = 71,
-		target_num = 3,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -1358,13 +1358,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[72] = {
 		target_type = 16,
 		name = "踩下我的印记",
-		stage = 2,
 		target_value1 = 3,
 		group = 7,
 		show_type = 1,
+		target_num = 4,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官脚印",
 		id = 72,
-		target_num = 4,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -1383,13 +1383,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[73] = {
 		target_type = 16,
 		name = "踩下我的印记",
-		stage = 3,
 		target_value1 = 3,
 		group = 7,
 		show_type = 1,
+		target_num = 6,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官脚印",
 		id = 73,
-		target_num = 6,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -1408,13 +1408,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[74] = {
 		target_type = 16,
 		name = "踩下我的印记",
-		stage = 4,
 		target_value1 = 3,
 		group = 7,
 		show_type = 1,
+		target_num = 8,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官脚印",
 		id = 74,
-		target_num = 8,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -1433,13 +1433,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[75] = {
 		target_type = 16,
 		name = "踩下我的印记",
-		stage = 5,
 		target_value1 = 3,
 		group = 7,
 		show_type = 1,
+		target_num = 10,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官脚印",
 		id = 75,
-		target_num = 10,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -1458,13 +1458,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[76] = {
 		target_type = 16,
 		name = "踩下我的印记",
-		stage = 6,
 		target_value1 = 3,
 		group = 7,
 		show_type = 1,
+		target_num = 16,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官脚印",
 		id = 76,
-		target_num = 16,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -1483,13 +1483,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[81] = {
 		target_type = 16,
 		name = "我在飞！",
-		stage = 1,
 		target_value1 = 2,
 		group = 8,
 		show_type = 1,
+		target_num = 3,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官漂浮物",
 		id = 81,
-		target_num = 3,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -1508,13 +1508,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[82] = {
 		target_type = 16,
 		name = "我在飞！",
-		stage = 2,
 		target_value1 = 2,
 		group = 8,
 		show_type = 1,
+		target_num = 4,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官漂浮物",
 		id = 82,
-		target_num = 4,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -1533,13 +1533,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[83] = {
 		target_type = 16,
 		name = "我在飞！",
-		stage = 3,
 		target_value1 = 2,
 		group = 8,
 		show_type = 1,
+		target_num = 6,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官漂浮物",
 		id = 83,
-		target_num = 6,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -1558,13 +1558,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[84] = {
 		target_type = 16,
 		name = "我在飞！",
-		stage = 4,
 		target_value1 = 2,
 		group = 8,
 		show_type = 1,
+		target_num = 8,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官漂浮物",
 		id = 84,
-		target_num = 8,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -1583,13 +1583,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[85] = {
 		target_type = 16,
 		name = "我在飞！",
-		stage = 5,
 		target_value1 = 2,
 		group = 8,
 		show_type = 1,
+		target_num = 10,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官漂浮物",
 		id = 85,
-		target_num = 10,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -1608,13 +1608,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[86] = {
 		target_type = 16,
 		name = "我在飞！",
-		stage = 6,
 		target_value1 = 2,
 		group = 8,
 		show_type = 1,
+		target_num = 16,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官漂浮物",
 		id = 86,
-		target_num = 16,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -1633,13 +1633,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[91] = {
 		target_type = 36,
 		name = "节奏大师",
-		stage = 1,
 		target_value1 = 0,
 		group = 9,
 		show_type = 1,
+		target_num = 10,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官互动动作",
 		id = 91,
-		target_num = 10,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -1658,13 +1658,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[92] = {
 		target_type = 36,
 		name = "节奏大师",
-		stage = 2,
 		target_value1 = 0,
 		group = 9,
 		show_type = 1,
+		target_num = 12,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官互动动作",
 		id = 92,
-		target_num = 12,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -1683,13 +1683,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[93] = {
 		target_type = 36,
 		name = "节奏大师",
-		stage = 3,
 		target_value1 = 0,
 		group = 9,
 		show_type = 1,
+		target_num = 15,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官互动动作",
 		id = 93,
-		target_num = 15,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -1708,13 +1708,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[94] = {
 		target_type = 36,
 		name = "节奏大师",
-		stage = 4,
 		target_value1 = 0,
 		group = 9,
 		show_type = 1,
+		target_num = 20,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官互动动作",
 		id = 94,
-		target_num = 20,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -1733,13 +1733,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[95] = {
 		target_type = 36,
 		name = "节奏大师",
-		stage = 5,
 		target_value1 = 0,
 		group = 9,
 		show_type = 1,
+		target_num = 25,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官互动动作",
 		id = 95,
-		target_num = 25,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -1758,13 +1758,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[96] = {
 		target_type = 36,
 		name = "节奏大师",
-		stage = 6,
 		target_value1 = 0,
 		group = 9,
 		show_type = 1,
+		target_num = 35,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种指挥官互动动作",
 		id = 96,
-		target_num = 35,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -1783,13 +1783,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1011] = {
 		target_type = 13,
 		name = "全勤奖章",
-		stage = 1,
 		target_value1 = 0,
 		group = 101,
 		show_type = 1,
+		target_num = 15,
 		desc = "累计登录岛屿开发区<color=#cd7900><b>$2</b></color>日",
 		id = 1011,
-		target_num = 15,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -1808,13 +1808,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1012] = {
 		target_type = 13,
 		name = "全勤奖章",
-		stage = 2,
 		target_value1 = 0,
 		group = 101,
 		show_type = 1,
+		target_num = 30,
 		desc = "累计登录岛屿开发区<color=#cd7900><b>$2</b></color>日",
 		id = 1012,
-		target_num = 30,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -1833,13 +1833,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1013] = {
 		target_type = 13,
 		name = "全勤奖章",
-		stage = 3,
 		target_value1 = 0,
 		group = 101,
 		show_type = 1,
+		target_num = 60,
 		desc = "累计登录岛屿开发区<color=#cd7900><b>$2</b></color>日",
 		id = 1013,
-		target_num = 60,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -1858,13 +1858,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1014] = {
 		target_type = 13,
 		name = "全勤奖章",
-		stage = 4,
 		target_value1 = 0,
 		group = 101,
 		show_type = 1,
+		target_num = 120,
 		desc = "累计登录岛屿开发区<color=#cd7900><b>$2</b></color>日",
 		id = 1014,
-		target_num = 120,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -1883,13 +1883,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1015] = {
 		target_type = 13,
 		name = "全勤奖章",
-		stage = 5,
 		target_value1 = 0,
 		group = 101,
 		show_type = 1,
+		target_num = 250,
 		desc = "累计登录岛屿开发区<color=#cd7900><b>$2</b></color>日",
 		id = 1015,
-		target_num = 250,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -1908,13 +1908,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1016] = {
 		target_type = 13,
 		name = "全勤奖章",
-		stage = 6,
 		target_value1 = 0,
 		group = 101,
 		show_type = 1,
+		target_num = 500,
 		desc = "累计登录岛屿开发区<color=#cd7900><b>$2</b></color>日",
 		id = 1016,
-		target_num = 500,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -1933,13 +1933,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1021] = {
 		target_type = 21,
 		name = "黄金矿工",
-		stage = 1,
 		target_value1 = 401,
 		group = 102,
 		show_type = 1,
+		target_num = 15,
 		desc = "累计在沉石矿山手动采矿<color=#cd7900><b>$2</b></color>次",
 		id = 1021,
-		target_num = 15,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -1958,13 +1958,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1022] = {
 		target_type = 21,
 		name = "黄金矿工",
-		stage = 2,
 		target_value1 = 401,
 		group = 102,
 		show_type = 1,
+		target_num = 50,
 		desc = "累计在沉石矿山手动采矿<color=#cd7900><b>$2</b></color>次",
 		id = 1022,
-		target_num = 50,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -1983,13 +1983,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1023] = {
 		target_type = 21,
 		name = "黄金矿工",
-		stage = 3,
 		target_value1 = 401,
 		group = 102,
 		show_type = 1,
+		target_num = 100,
 		desc = "累计在沉石矿山手动采矿<color=#cd7900><b>$2</b></color>次",
 		id = 1023,
-		target_num = 100,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -2008,13 +2008,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1024] = {
 		target_type = 21,
 		name = "黄金矿工",
-		stage = 4,
 		target_value1 = 401,
 		group = 102,
 		show_type = 1,
+		target_num = 250,
 		desc = "累计在沉石矿山手动采矿<color=#cd7900><b>$2</b></color>次",
 		id = 1024,
-		target_num = 250,
+		stage = 4,
 		award = {
 			{
 				41,
@@ -2033,13 +2033,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1025] = {
 		target_type = 21,
 		name = "黄金矿工",
-		stage = 5,
 		target_value1 = 401,
 		group = 102,
 		show_type = 1,
+		target_num = 400,
 		desc = "累计在沉石矿山手动采矿<color=#cd7900><b>$2</b></color>次",
 		id = 1025,
-		target_num = 400,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -2058,13 +2058,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1026] = {
 		target_type = 21,
 		name = "黄金矿工",
-		stage = 6,
 		target_value1 = 401,
 		group = 102,
 		show_type = 1,
+		target_num = 700,
 		desc = "累计在沉石矿山手动采矿<color=#cd7900><b>$2</b></color>次",
 		id = 1026,
-		target_num = 700,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -2083,13 +2083,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1031] = {
 		target_type = 21,
 		name = "伐伐伐伐伐木工",
-		stage = 1,
 		target_value1 = 402,
 		group = 103,
 		show_type = 1,
+		target_num = 15,
 		desc = "累计在翠土林场手动伐木<color=#cd7900><b>$2</b></color>次",
 		id = 1031,
-		target_num = 15,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -2108,13 +2108,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1032] = {
 		target_type = 21,
 		name = "伐伐伐伐伐木工",
-		stage = 2,
 		target_value1 = 402,
 		group = 103,
 		show_type = 1,
+		target_num = 50,
 		desc = "累计在翠土林场手动伐木<color=#cd7900><b>$2</b></color>次",
 		id = 1032,
-		target_num = 50,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -2133,13 +2133,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1033] = {
 		target_type = 21,
 		name = "伐伐伐伐伐木工",
-		stage = 3,
 		target_value1 = 402,
 		group = 103,
 		show_type = 1,
+		target_num = 100,
 		desc = "累计在翠土林场手动伐木<color=#cd7900><b>$2</b></color>次",
 		id = 1033,
-		target_num = 100,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -2158,13 +2158,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1034] = {
 		target_type = 21,
 		name = "伐伐伐伐伐木工",
-		stage = 4,
 		target_value1 = 402,
 		group = 103,
 		show_type = 1,
+		target_num = 250,
 		desc = "累计在翠土林场手动伐木<color=#cd7900><b>$2</b></color>次",
 		id = 1034,
-		target_num = 250,
+		stage = 4,
 		award = {
 			{
 				41,
@@ -2183,13 +2183,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1035] = {
 		target_type = 21,
 		name = "伐伐伐伐伐木工",
-		stage = 5,
 		target_value1 = 402,
 		group = 103,
 		show_type = 1,
+		target_num = 400,
 		desc = "累计在翠土林场手动伐木<color=#cd7900><b>$2</b></color>次",
 		id = 1035,
-		target_num = 400,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -2208,13 +2208,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1036] = {
 		target_type = 21,
 		name = "伐伐伐伐伐木工",
-		stage = 6,
 		target_value1 = 402,
 		group = 103,
 		show_type = 1,
+		target_num = 700,
 		desc = "累计在翠土林场手动伐木<color=#cd7900><b>$2</b></color>次",
 		id = 1036,
-		target_num = 700,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -2233,13 +2233,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1041] = {
 		target_type = 21,
 		name = "需要更多食物！",
-		stage = 1,
 		target_value1 = 101,
 		group = 104,
 		show_type = 1,
+		target_num = 15,
 		desc = "累计在晨露农场手动采集<color=#cd7900><b>$2</b></color>次",
 		id = 1041,
-		target_num = 15,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -2258,13 +2258,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1042] = {
 		target_type = 21,
 		name = "需要更多食物！",
-		stage = 2,
 		target_value1 = 101,
 		group = 104,
 		show_type = 1,
+		target_num = 50,
 		desc = "累计在晨露农场手动采集<color=#cd7900><b>$2</b></color>次",
 		id = 1042,
-		target_num = 50,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -2283,13 +2283,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1043] = {
 		target_type = 21,
 		name = "需要更多食物！",
-		stage = 3,
 		target_value1 = 101,
 		group = 104,
 		show_type = 1,
+		target_num = 100,
 		desc = "累计在晨露农场手动采集<color=#cd7900><b>$2</b></color>次",
 		id = 1043,
-		target_num = 100,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -2308,13 +2308,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1044] = {
 		target_type = 21,
 		name = "需要更多食物！",
-		stage = 4,
 		target_value1 = 101,
 		group = 104,
 		show_type = 1,
+		target_num = 250,
 		desc = "累计在晨露农场手动采集<color=#cd7900><b>$2</b></color>次",
 		id = 1044,
-		target_num = 250,
+		stage = 4,
 		award = {
 			{
 				41,
@@ -2333,13 +2333,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1045] = {
 		target_type = 21,
 		name = "需要更多食物！",
-		stage = 5,
 		target_value1 = 101,
 		group = 104,
 		show_type = 1,
+		target_num = 400,
 		desc = "累计在晨露农场手动采集<color=#cd7900><b>$2</b></color>次",
 		id = 1045,
-		target_num = 400,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -2358,13 +2358,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1046] = {
 		target_type = 21,
 		name = "需要更多食物！",
-		stage = 6,
 		target_value1 = 101,
 		group = 104,
 		show_type = 1,
+		target_num = 700,
 		desc = "累计在晨露农场手动采集<color=#cd7900><b>$2</b></color>次",
 		id = 1046,
-		target_num = 700,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -2383,13 +2383,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1051] = {
 		target_type = 21,
 		name = "水果圣杯",
-		stage = 1,
 		target_value1 = 501,
 		group = 105,
 		show_type = 1,
+		target_num = 15,
 		desc = "累计在坠香果园手动收获<color=#cd7900><b>$2</b></color>次",
 		id = 1051,
-		target_num = 15,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -2408,13 +2408,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1052] = {
 		target_type = 21,
 		name = "水果圣杯",
-		stage = 2,
 		target_value1 = 501,
 		group = 105,
 		show_type = 1,
+		target_num = 50,
 		desc = "累计在坠香果园手动收获<color=#cd7900><b>$2</b></color>次",
 		id = 1052,
-		target_num = 50,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -2433,13 +2433,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1053] = {
 		target_type = 21,
 		name = "水果圣杯",
-		stage = 3,
 		target_value1 = 501,
 		group = 105,
 		show_type = 1,
+		target_num = 100,
 		desc = "累计在坠香果园手动收获<color=#cd7900><b>$2</b></color>次",
 		id = 1053,
-		target_num = 100,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -2458,13 +2458,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1054] = {
 		target_type = 21,
 		name = "水果圣杯",
-		stage = 4,
 		target_value1 = 501,
 		group = 105,
 		show_type = 1,
+		target_num = 250,
 		desc = "累计在坠香果园手动收获<color=#cd7900><b>$2</b></color>次",
 		id = 1054,
-		target_num = 250,
+		stage = 4,
 		award = {
 			{
 				41,
@@ -2483,13 +2483,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1055] = {
 		target_type = 21,
 		name = "水果圣杯",
-		stage = 5,
 		target_value1 = 501,
 		group = 105,
 		show_type = 1,
+		target_num = 400,
 		desc = "累计在坠香果园手动收获<color=#cd7900><b>$2</b></color>次",
 		id = 1055,
-		target_num = 400,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -2508,13 +2508,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1056] = {
 		target_type = 21,
 		name = "水果圣杯",
-		stage = 6,
 		target_value1 = 501,
 		group = 105,
 		show_type = 1,
+		target_num = 700,
 		desc = "累计在坠香果园手动收获<color=#cd7900><b>$2</b></color>次",
 		id = 1056,
-		target_num = 700,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -2533,13 +2533,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1061] = {
 		target_type = 21,
 		name = "秘密花园",
-		stage = 1,
 		target_value1 = 502,
 		group = 106,
 		show_type = 1,
+		target_num = 15,
 		desc = "累计在青芽苗圃手动收获<color=#cd7900><b>$2</b></color>次",
 		id = 1061,
-		target_num = 15,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -2558,13 +2558,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1062] = {
 		target_type = 21,
 		name = "秘密花园",
-		stage = 2,
 		target_value1 = 502,
 		group = 106,
 		show_type = 1,
+		target_num = 50,
 		desc = "累计在青芽苗圃手动收获<color=#cd7900><b>$2</b></color>次",
 		id = 1062,
-		target_num = 50,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -2583,13 +2583,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1063] = {
 		target_type = 21,
 		name = "秘密花园",
-		stage = 3,
 		target_value1 = 502,
 		group = 106,
 		show_type = 1,
+		target_num = 100,
 		desc = "累计在青芽苗圃手动收获<color=#cd7900><b>$2</b></color>次",
 		id = 1063,
-		target_num = 100,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -2608,13 +2608,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1064] = {
 		target_type = 21,
 		name = "秘密花园",
-		stage = 4,
 		target_value1 = 502,
 		group = 106,
 		show_type = 1,
+		target_num = 250,
 		desc = "累计在青芽苗圃手动收获<color=#cd7900><b>$2</b></color>次",
 		id = 1064,
-		target_num = 250,
+		stage = 4,
 		award = {
 			{
 				41,
@@ -2633,13 +2633,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1065] = {
 		target_type = 21,
 		name = "秘密花园",
-		stage = 5,
 		target_value1 = 502,
 		group = 106,
 		show_type = 1,
+		target_num = 400,
 		desc = "累计在青芽苗圃手动收获<color=#cd7900><b>$2</b></color>次",
 		id = 1065,
-		target_num = 400,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -2658,13 +2658,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1066] = {
 		target_type = 21,
 		name = "秘密花园",
-		stage = 6,
 		target_value1 = 502,
 		group = 106,
 		show_type = 1,
+		target_num = 700,
 		desc = "累计在青芽苗圃手动收获<color=#cd7900><b>$2</b></color>次",
 		id = 1066,
-		target_num = 700,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -2683,13 +2683,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1071] = {
 		target_type = 24,
 		name = "打工生活",
-		stage = 1,
 		target_value1 = 0,
 		group = 107,
 		show_type = 1,
+		target_num = 75,
 		desc = "累计派遣角色<color=#cd7900><b>$2</b></color>次",
 		id = 1071,
-		target_num = 75,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -2708,13 +2708,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1072] = {
 		target_type = 24,
 		name = "打工生活",
-		stage = 2,
 		target_value1 = 0,
 		group = 107,
 		show_type = 1,
+		target_num = 150,
 		desc = "累计派遣角色<color=#cd7900><b>$2</b></color>次",
 		id = 1072,
-		target_num = 150,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -2733,13 +2733,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1073] = {
 		target_type = 24,
 		name = "打工生活",
-		stage = 3,
 		target_value1 = 0,
 		group = 107,
 		show_type = 1,
+		target_num = 300,
 		desc = "累计派遣角色<color=#cd7900><b>$2</b></color>次",
 		id = 1073,
-		target_num = 300,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -2758,13 +2758,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1074] = {
 		target_type = 24,
 		name = "打工生活",
-		stage = 4,
 		target_value1 = 0,
 		group = 107,
 		show_type = 1,
+		target_num = 600,
 		desc = "累计派遣角色<color=#cd7900><b>$2</b></color>次",
 		id = 1074,
-		target_num = 600,
+		stage = 4,
 		award = {
 			{
 				41,
@@ -2783,13 +2783,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1075] = {
 		target_type = 24,
 		name = "打工生活",
-		stage = 5,
 		target_value1 = 0,
 		group = 107,
 		show_type = 1,
+		target_num = 1000,
 		desc = "累计派遣角色<color=#cd7900><b>$2</b></color>次",
 		id = 1075,
-		target_num = 1000,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -2808,13 +2808,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1076] = {
 		target_type = 24,
 		name = "打工生活",
-		stage = 6,
 		target_value1 = 0,
 		group = 107,
 		show_type = 1,
+		target_num = 2000,
 		desc = "累计派遣角色<color=#cd7900><b>$2</b></color>次",
 		id = 1076,
-		target_num = 2000,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -2833,13 +2833,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1081] = {
 		target_type = 33,
 		name = "一起来集会吧！",
-		stage = 1,
 		target_value1 = 0,
 		group = 108,
 		show_type = 1,
+		target_num = 30,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种家具",
 		id = 1081,
-		target_num = 30,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -2858,13 +2858,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1082] = {
 		target_type = 33,
 		name = "一起来集会吧！",
-		stage = 2,
 		target_value1 = 0,
 		group = 108,
 		show_type = 1,
+		target_num = 40,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种家具",
 		id = 1082,
-		target_num = 40,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -2883,13 +2883,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1083] = {
 		target_type = 33,
 		name = "一起来集会吧！",
-		stage = 3,
 		target_value1 = 0,
 		group = 108,
 		show_type = 1,
+		target_num = 50,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种家具",
 		id = 1083,
-		target_num = 50,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -2908,13 +2908,13 @@ pg.base.island_achievement = {}
 	pg.base.island_achievement[1084] = {
 		target_type = 33,
 		name = "一起来集会吧！",
-		stage = 4,
 		target_value1 = 0,
 		group = 108,
 		show_type = 1,
+		target_num = 70,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种家具",
 		id = 1084,
-		target_num = 70,
+		stage = 4,
 		award = {
 			{
 				41,
@@ -2935,13 +2935,13 @@ end)()
 	pg.base.island_achievement[1085] = {
 		target_type = 33,
 		name = "一起来集会吧！",
-		stage = 5,
 		target_value1 = 0,
 		group = 108,
 		show_type = 1,
+		target_num = 90,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种家具",
 		id = 1085,
-		target_num = 90,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -2960,13 +2960,13 @@ end)()
 	pg.base.island_achievement[1086] = {
 		target_type = 33,
 		name = "一起来集会吧！",
-		stage = 6,
 		target_value1 = 0,
 		group = 108,
 		show_type = 1,
+		target_num = 200,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种家具",
 		id = 1086,
-		target_num = 200,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -2985,13 +2985,13 @@ end)()
 	pg.base.island_achievement[2011] = {
 		target_type = 4,
 		name = "逃不掉的繁忙",
-		stage = 1,
 		target_value1 = 1,
 		group = 201,
 		show_type = 1,
+		target_num = 75,
 		desc = "累计完成普通岛屿订单<color=#cd7900><b>$2</b></color>个",
 		id = 2011,
-		target_num = 75,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -3010,13 +3010,13 @@ end)()
 	pg.base.island_achievement[2012] = {
 		target_type = 4,
 		name = "逃不掉的繁忙",
-		stage = 2,
 		target_value1 = 1,
 		group = 201,
 		show_type = 1,
+		target_num = 150,
 		desc = "累计完成普通岛屿订单<color=#cd7900><b>$2</b></color>个",
 		id = 2012,
-		target_num = 150,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -3035,13 +3035,13 @@ end)()
 	pg.base.island_achievement[2013] = {
 		target_type = 4,
 		name = "逃不掉的繁忙",
-		stage = 3,
 		target_value1 = 1,
 		group = 201,
 		show_type = 1,
+		target_num = 300,
 		desc = "累计完成普通岛屿订单<color=#cd7900><b>$2</b></color>个",
 		id = 2013,
-		target_num = 300,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -3060,13 +3060,13 @@ end)()
 	pg.base.island_achievement[2014] = {
 		target_type = 4,
 		name = "逃不掉的繁忙",
-		stage = 4,
 		target_value1 = 1,
 		group = 201,
 		show_type = 1,
+		target_num = 600,
 		desc = "累计完成普通岛屿订单<color=#cd7900><b>$2</b></color>个",
 		id = 2014,
-		target_num = 600,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -3085,13 +3085,13 @@ end)()
 	pg.base.island_achievement[2015] = {
 		target_type = 4,
 		name = "逃不掉的繁忙",
-		stage = 5,
 		target_value1 = 1,
 		group = 201,
 		show_type = 1,
+		target_num = 1000,
 		desc = "累计完成普通岛屿订单<color=#cd7900><b>$2</b></color>个",
 		id = 2015,
-		target_num = 1000,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -3110,13 +3110,13 @@ end)()
 	pg.base.island_achievement[2016] = {
 		target_type = 4,
 		name = "逃不掉的繁忙",
-		stage = 6,
 		target_value1 = 1,
 		group = 201,
 		show_type = 1,
+		target_num = 2000,
 		desc = "累计完成普通岛屿订单<color=#cd7900><b>$2</b></color>个",
 		id = 2016,
-		target_num = 2000,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -3135,13 +3135,13 @@ end)()
 	pg.base.island_achievement[2021] = {
 		target_type = 4,
 		name = "货运好搭档",
-		stage = 1,
 		target_value1 = 3,
 		group = 202,
 		show_type = 1,
+		target_num = 10,
 		desc = "累计完成货运委托<color=#cd7900><b>$2</b></color>个",
 		id = 2021,
-		target_num = 10,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -3160,13 +3160,13 @@ end)()
 	pg.base.island_achievement[2022] = {
 		target_type = 4,
 		name = "货运好搭档",
-		stage = 2,
 		target_value1 = 3,
 		group = 202,
 		show_type = 1,
+		target_num = 50,
 		desc = "累计完成货运委托<color=#cd7900><b>$2</b></color>个",
 		id = 2022,
-		target_num = 50,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -3185,13 +3185,13 @@ end)()
 	pg.base.island_achievement[2023] = {
 		target_type = 4,
 		name = "货运好搭档",
-		stage = 3,
 		target_value1 = 3,
 		group = 202,
 		show_type = 1,
+		target_num = 180,
 		desc = "累计完成货运委托<color=#cd7900><b>$2</b></color>个",
 		id = 2023,
-		target_num = 180,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -3210,13 +3210,13 @@ end)()
 	pg.base.island_achievement[2024] = {
 		target_type = 4,
 		name = "货运好搭档",
-		stage = 4,
 		target_value1 = 3,
 		group = 202,
 		show_type = 1,
+		target_num = 350,
 		desc = "累计完成货运委托<color=#cd7900><b>$2</b></color>个",
 		id = 2024,
-		target_num = 350,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -3235,13 +3235,13 @@ end)()
 	pg.base.island_achievement[2025] = {
 		target_type = 4,
 		name = "货运好搭档",
-		stage = 5,
 		target_value1 = 3,
 		group = 202,
 		show_type = 1,
+		target_num = 750,
 		desc = "累计完成货运委托<color=#cd7900><b>$2</b></color>个",
 		id = 2025,
-		target_num = 750,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -3260,13 +3260,13 @@ end)()
 	pg.base.island_achievement[2026] = {
 		target_type = 4,
 		name = "货运好搭档",
-		stage = 6,
 		target_value1 = 3,
 		group = 202,
 		show_type = 1,
+		target_num = 1000,
 		desc = "累计完成货运委托<color=#cd7900><b>$2</b></color>个",
 		id = 2026,
-		target_num = 1000,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -3285,13 +3285,13 @@ end)()
 	pg.base.island_achievement[2031] = {
 		target_type = 17,
 		name = "换种形式陪你",
-		stage = 1,
 		target_value1 = 1,
 		group = 203,
 		show_type = 1,
+		target_num = 100000,
 		desc = "累计在商店花费<color=#cd7900><b>$2</b></color>开发资金",
 		id = 2031,
-		target_num = 100000,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -3310,13 +3310,13 @@ end)()
 	pg.base.island_achievement[2032] = {
 		target_type = 17,
 		name = "换种形式陪你",
-		stage = 2,
 		target_value1 = 1,
 		group = 203,
 		show_type = 1,
+		target_num = 500000,
 		desc = "累计在商店花费<color=#cd7900><b>$2</b></color>开发资金",
 		id = 2032,
-		target_num = 500000,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -3335,13 +3335,13 @@ end)()
 	pg.base.island_achievement[2033] = {
 		target_type = 17,
 		name = "换种形式陪你",
-		stage = 3,
 		target_value1 = 1,
 		group = 203,
 		show_type = 1,
+		target_num = 2500000,
 		desc = "累计在商店花费<color=#cd7900><b>$2</b></color>开发资金",
 		id = 2033,
-		target_num = 2500000,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -3360,13 +3360,13 @@ end)()
 	pg.base.island_achievement[2034] = {
 		target_type = 17,
 		name = "换种形式陪你",
-		stage = 4,
 		target_value1 = 1,
 		group = 203,
 		show_type = 1,
+		target_num = 5000000,
 		desc = "累计在商店花费<color=#cd7900><b>$2</b></color>开发资金",
 		id = 2034,
-		target_num = 5000000,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -3385,13 +3385,13 @@ end)()
 	pg.base.island_achievement[2035] = {
 		target_type = 17,
 		name = "换种形式陪你",
-		stage = 5,
 		target_value1 = 1,
 		group = 203,
 		show_type = 1,
+		target_num = 10000000,
 		desc = "累计在商店花费<color=#cd7900><b>$2</b></color>开发资金",
 		id = 2035,
-		target_num = 10000000,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -3410,13 +3410,13 @@ end)()
 	pg.base.island_achievement[2036] = {
 		target_type = 17,
 		name = "换种形式陪你",
-		stage = 6,
 		target_value1 = 1,
 		group = 203,
 		show_type = 1,
+		target_num = 25000000,
 		desc = "累计在商店花费<color=#cd7900><b>$2</b></color>开发资金",
 		id = 2036,
-		target_num = 25000000,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -3435,13 +3435,13 @@ end)()
 	pg.base.island_achievement[2041] = {
 		target_type = 31,
 		name = "人气店主",
-		stage = 1,
 		target_value1 = 0,
 		group = 204,
 		show_type = 1,
+		target_num = 100,
 		desc = "累计在岛屿开发区营业<color=#cd7900><b>$2</b></color>次",
 		id = 2041,
-		target_num = 100,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -3460,13 +3460,13 @@ end)()
 	pg.base.island_achievement[2042] = {
 		target_type = 31,
 		name = "人气店主",
-		stage = 2,
 		target_value1 = 0,
 		group = 204,
 		show_type = 1,
+		target_num = 200,
 		desc = "累计在岛屿开发区营业<color=#cd7900><b>$2</b></color>次",
 		id = 2042,
-		target_num = 200,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -3485,13 +3485,13 @@ end)()
 	pg.base.island_achievement[2043] = {
 		target_type = 31,
 		name = "人气店主",
-		stage = 3,
 		target_value1 = 0,
 		group = 204,
 		show_type = 1,
+		target_num = 400,
 		desc = "累计在岛屿开发区营业<color=#cd7900><b>$2</b></color>次",
 		id = 2043,
-		target_num = 400,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -3510,13 +3510,13 @@ end)()
 	pg.base.island_achievement[2044] = {
 		target_type = 31,
 		name = "人气店主",
-		stage = 4,
 		target_value1 = 0,
 		group = 204,
 		show_type = 1,
+		target_num = 720,
 		desc = "累计在岛屿开发区营业<color=#cd7900><b>$2</b></color>次",
 		id = 2044,
-		target_num = 720,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -3535,13 +3535,13 @@ end)()
 	pg.base.island_achievement[2045] = {
 		target_type = 31,
 		name = "人气店主",
-		stage = 5,
 		target_value1 = 0,
 		group = 204,
 		show_type = 1,
+		target_num = 1200,
 		desc = "累计在岛屿开发区营业<color=#cd7900><b>$2</b></color>次",
 		id = 2045,
-		target_num = 1200,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -3560,13 +3560,13 @@ end)()
 	pg.base.island_achievement[2046] = {
 		target_type = 31,
 		name = "人气店主",
-		stage = 6,
 		target_value1 = 0,
 		group = 204,
 		show_type = 1,
+		target_num = 2000,
 		desc = "累计在岛屿开发区营业<color=#cd7900><b>$2</b></color>次",
 		id = 2046,
-		target_num = 2000,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -3585,13 +3585,13 @@ end)()
 	pg.base.island_achievement[2051] = {
 		target_type = 38,
 		name = "星彩人生",
-		stage = 1,
 		target_value1 = 0,
 		group = 205,
 		show_type = 1,
+		target_num = 30,
 		desc = "进行抽取<color=#cd7900><b>$2</b></color>次岛屿星彩奖",
 		id = 2051,
-		target_num = 30,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -3610,13 +3610,13 @@ end)()
 	pg.base.island_achievement[2052] = {
 		target_type = 38,
 		name = "星彩人生",
-		stage = 2,
 		target_value1 = 0,
 		group = 205,
 		show_type = 1,
+		target_num = 80,
 		desc = "进行抽取<color=#cd7900><b>$2</b></color>次岛屿星彩奖",
 		id = 2052,
-		target_num = 80,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -3635,13 +3635,13 @@ end)()
 	pg.base.island_achievement[2053] = {
 		target_type = 38,
 		name = "星彩人生",
-		stage = 3,
 		target_value1 = 0,
 		group = 205,
 		show_type = 1,
+		target_num = 150,
 		desc = "进行抽取<color=#cd7900><b>$2</b></color>次岛屿星彩奖",
 		id = 2053,
-		target_num = 150,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -3660,13 +3660,13 @@ end)()
 	pg.base.island_achievement[2054] = {
 		target_type = 38,
 		name = "星彩人生",
-		stage = 4,
 		target_value1 = 0,
 		group = 205,
 		show_type = 1,
+		target_num = 300,
 		desc = "进行抽取<color=#cd7900><b>$2</b></color>次岛屿星彩奖",
 		id = 2054,
-		target_num = 300,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -3685,13 +3685,13 @@ end)()
 	pg.base.island_achievement[2055] = {
 		target_type = 38,
 		name = "星彩人生",
-		stage = 5,
 		target_value1 = 0,
 		group = 205,
 		show_type = 1,
+		target_num = 600,
 		desc = "进行抽取<color=#cd7900><b>$2</b></color>次岛屿星彩奖",
 		id = 2055,
-		target_num = 600,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -3710,13 +3710,13 @@ end)()
 	pg.base.island_achievement[2056] = {
 		target_type = 38,
 		name = "星彩人生",
-		stage = 6,
 		target_value1 = 0,
 		group = 205,
 		show_type = 1,
+		target_num = 900,
 		desc = "进行抽取<color=#cd7900><b>$2</b></color>次岛屿星彩奖",
 		id = 2056,
-		target_num = 900,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -3735,13 +3735,13 @@ end)()
 	pg.base.island_achievement[3011] = {
 		target_type = 5,
 		name = "开发区的生活",
-		stage = 1,
 		target_value1 = 50,
 		group = 301,
 		show_type = 1,
+		target_num = 1,
 		desc = "累计培养<color=#cd7900><b>$2</b></color>个50级角色",
 		id = 3011,
-		target_num = 1,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -3760,13 +3760,13 @@ end)()
 	pg.base.island_achievement[3012] = {
 		target_type = 5,
 		name = "开发区的生活",
-		stage = 2,
 		target_value1 = 50,
 		group = 301,
 		show_type = 1,
+		target_num = 3,
 		desc = "累计培养<color=#cd7900><b>$2</b></color>个50级角色",
 		id = 3012,
-		target_num = 3,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -3785,13 +3785,13 @@ end)()
 	pg.base.island_achievement[3013] = {
 		target_type = 5,
 		name = "开发区的生活",
-		stage = 3,
 		target_value1 = 50,
 		group = 301,
 		show_type = 1,
+		target_num = 5,
 		desc = "累计培养<color=#cd7900><b>$2</b></color>个50级角色",
 		id = 3013,
-		target_num = 5,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -3810,13 +3810,13 @@ end)()
 	pg.base.island_achievement[3014] = {
 		target_type = 5,
 		name = "开发区的生活",
-		stage = 4,
 		target_value1 = 50,
 		group = 301,
 		show_type = 1,
+		target_num = 7,
 		desc = "累计培养<color=#cd7900><b>$2</b></color>个50级角色",
 		id = 3014,
-		target_num = 7,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -3835,13 +3835,13 @@ end)()
 	pg.base.island_achievement[3015] = {
 		target_type = 5,
 		name = "开发区的生活",
-		stage = 5,
 		target_value1 = 50,
 		group = 301,
 		show_type = 1,
+		target_num = 10,
 		desc = "累计培养<color=#cd7900><b>$2</b></color>个50级角色",
 		id = 3015,
-		target_num = 10,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -3860,13 +3860,13 @@ end)()
 	pg.base.island_achievement[3016] = {
 		target_type = 5,
 		name = "开发区的生活",
-		stage = 6,
 		target_value1 = 50,
 		group = 301,
 		show_type = 1,
+		target_num = 15,
 		desc = "累计培养<color=#cd7900><b>$2</b></color>个50级角色",
 		id = 3016,
-		target_num = 15,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -3885,13 +3885,13 @@ end)()
 	pg.base.island_achievement[3021] = {
 		target_type = 6,
 		name = "生产力UP！",
-		stage = 1,
 		target_value1 = 10,
 		group = 302,
 		show_type = 1,
+		target_num = 1,
 		desc = "累计培养<color=#cd7900><b>$2</b></color>个10级技能角色",
 		id = 3021,
-		target_num = 1,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -3910,13 +3910,13 @@ end)()
 	pg.base.island_achievement[3022] = {
 		target_type = 6,
 		name = "生产力UP！",
-		stage = 2,
 		target_value1 = 10,
 		group = 302,
 		show_type = 1,
+		target_num = 2,
 		desc = "累计培养<color=#cd7900><b>$2</b></color>个10级技能角色",
 		id = 3022,
-		target_num = 2,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -3935,13 +3935,13 @@ end)()
 	pg.base.island_achievement[3023] = {
 		target_type = 6,
 		name = "生产力UP！",
-		stage = 3,
 		target_value1 = 10,
 		group = 302,
 		show_type = 1,
+		target_num = 4,
 		desc = "累计培养<color=#cd7900><b>$2</b></color>个10级技能角色",
 		id = 3023,
-		target_num = 4,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -3960,13 +3960,13 @@ end)()
 	pg.base.island_achievement[3024] = {
 		target_type = 6,
 		name = "生产力UP！",
-		stage = 4,
 		target_value1 = 10,
 		group = 302,
 		show_type = 1,
+		target_num = 6,
 		desc = "累计培养<color=#cd7900><b>$2</b></color>个10级技能角色",
 		id = 3024,
-		target_num = 6,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -3985,13 +3985,13 @@ end)()
 	pg.base.island_achievement[3025] = {
 		target_type = 6,
 		name = "生产力UP！",
-		stage = 5,
 		target_value1 = 10,
 		group = 302,
 		show_type = 1,
+		target_num = 8,
 		desc = "累计培养<color=#cd7900><b>$2</b></color>个10级技能角色",
 		id = 3025,
-		target_num = 8,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -4010,13 +4010,13 @@ end)()
 	pg.base.island_achievement[3026] = {
 		target_type = 6,
 		name = "生产力UP！",
-		stage = 6,
 		target_value1 = 10,
 		group = 302,
 		show_type = 1,
+		target_num = 10,
 		desc = "累计培养<color=#cd7900><b>$2</b></color>个10级技能角色",
 		id = 3026,
-		target_num = 10,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -4035,13 +4035,13 @@ end)()
 	pg.base.island_achievement[3031] = {
 		target_type = 32,
 		name = "心有灵犀",
-		stage = 1,
 		target_value1 = 0,
 		group = 303,
 		show_type = 1,
+		target_num = 10,
 		desc = "累计与角色互动<color=#cd7900><b>$2</b></color>天",
 		id = 3031,
-		target_num = 10,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -4060,13 +4060,13 @@ end)()
 	pg.base.island_achievement[3032] = {
 		target_type = 32,
 		name = "心有灵犀",
-		stage = 2,
 		target_value1 = 0,
 		group = 303,
 		show_type = 1,
+		target_num = 20,
 		desc = "累计与角色互动<color=#cd7900><b>$2</b></color>天",
 		id = 3032,
-		target_num = 20,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -4085,13 +4085,13 @@ end)()
 	pg.base.island_achievement[3033] = {
 		target_type = 32,
 		name = "心有灵犀",
-		stage = 3,
 		target_value1 = 0,
 		group = 303,
 		show_type = 1,
+		target_num = 50,
 		desc = "累计与角色互动<color=#cd7900><b>$2</b></color>天",
 		id = 3033,
-		target_num = 50,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -4110,13 +4110,13 @@ end)()
 	pg.base.island_achievement[3034] = {
 		target_type = 32,
 		name = "心有灵犀",
-		stage = 4,
 		target_value1 = 0,
 		group = 303,
 		show_type = 1,
+		target_num = 100,
 		desc = "累计与角色互动<color=#cd7900><b>$2</b></color>天",
 		id = 3034,
-		target_num = 100,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -4135,13 +4135,13 @@ end)()
 	pg.base.island_achievement[3035] = {
 		target_type = 32,
 		name = "心有灵犀",
-		stage = 5,
 		target_value1 = 0,
 		group = 303,
 		show_type = 1,
+		target_num = 150,
 		desc = "累计与角色互动<color=#cd7900><b>$2</b></color>天",
 		id = 3035,
-		target_num = 150,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -4160,13 +4160,13 @@ end)()
 	pg.base.island_achievement[3036] = {
 		target_type = 32,
 		name = "心有灵犀",
-		stage = 6,
 		target_value1 = 0,
 		group = 303,
 		show_type = 1,
+		target_num = 300,
 		desc = "累计与角色互动<color=#cd7900><b>$2</b></color>天",
 		id = 3036,
-		target_num = 300,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -4185,13 +4185,13 @@ end)()
 	pg.base.island_achievement[3041] = {
 		target_type = 23,
 		name = "最好的朋友",
-		stage = 1,
 		target_value1 = 0,
 		group = 304,
 		show_type = 1,
+		target_num = 10,
 		desc = "累计给角色赠送<color=#cd7900><b>$2</b></color>次礼物",
 		id = 3041,
-		target_num = 10,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -4210,13 +4210,13 @@ end)()
 	pg.base.island_achievement[3042] = {
 		target_type = 23,
 		name = "最好的朋友",
-		stage = 2,
 		target_value1 = 0,
 		group = 304,
 		show_type = 1,
+		target_num = 20,
 		desc = "累计给角色赠送<color=#cd7900><b>$2</b></color>次礼物",
 		id = 3042,
-		target_num = 20,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -4235,13 +4235,13 @@ end)()
 	pg.base.island_achievement[3043] = {
 		target_type = 23,
 		name = "最好的朋友",
-		stage = 3,
 		target_value1 = 0,
 		group = 304,
 		show_type = 1,
+		target_num = 30,
 		desc = "累计给角色赠送<color=#cd7900><b>$2</b></color>次礼物",
 		id = 3043,
-		target_num = 30,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -4260,13 +4260,13 @@ end)()
 	pg.base.island_achievement[3044] = {
 		target_type = 23,
 		name = "最好的朋友",
-		stage = 4,
 		target_value1 = 0,
 		group = 304,
 		show_type = 1,
+		target_num = 40,
 		desc = "累计给角色赠送<color=#cd7900><b>$2</b></color>次礼物",
 		id = 3044,
-		target_num = 40,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -4285,13 +4285,13 @@ end)()
 	pg.base.island_achievement[3045] = {
 		target_type = 23,
 		name = "最好的朋友",
-		stage = 5,
 		target_value1 = 0,
 		group = 304,
 		show_type = 1,
+		target_num = 50,
 		desc = "累计给角色赠送<color=#cd7900><b>$2</b></color>次礼物",
 		id = 3045,
-		target_num = 50,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -4310,13 +4310,13 @@ end)()
 	pg.base.island_achievement[3046] = {
 		target_type = 23,
 		name = "最好的朋友",
-		stage = 6,
 		target_value1 = 0,
 		group = 304,
 		show_type = 1,
+		target_num = 60,
 		desc = "累计给角色赠送<color=#cd7900><b>$2</b></color>次礼物",
 		id = 3046,
-		target_num = 60,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -4335,13 +4335,13 @@ end)()
 	pg.base.island_achievement[3051] = {
 		target_type = 14,
 		name = "时尚顾问",
-		stage = 1,
 		target_value1 = 0,
 		group = 305,
 		show_type = 1,
+		target_num = 1,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>件角色服装",
 		id = 3051,
-		target_num = 1,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -4360,13 +4360,13 @@ end)()
 	pg.base.island_achievement[3052] = {
 		target_type = 14,
 		name = "时尚顾问",
-		stage = 2,
 		target_value1 = 0,
 		group = 305,
 		show_type = 1,
+		target_num = 3,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>件角色服装",
 		id = 3052,
-		target_num = 3,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -4385,13 +4385,13 @@ end)()
 	pg.base.island_achievement[3053] = {
 		target_type = 14,
 		name = "时尚顾问",
-		stage = 3,
 		target_value1 = 0,
 		group = 305,
 		show_type = 1,
+		target_num = 5,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>件角色服装",
 		id = 3053,
-		target_num = 5,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -4410,13 +4410,13 @@ end)()
 	pg.base.island_achievement[3054] = {
 		target_type = 14,
 		name = "时尚顾问",
-		stage = 4,
 		target_value1 = 0,
 		group = 305,
 		show_type = 1,
+		target_num = 10,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>件角色服装",
 		id = 3054,
-		target_num = 10,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -4435,13 +4435,13 @@ end)()
 	pg.base.island_achievement[3055] = {
 		target_type = 14,
 		name = "时尚顾问",
-		stage = 5,
 		target_value1 = 0,
 		group = 305,
 		show_type = 1,
+		target_num = 15,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>件角色服装",
 		id = 3055,
-		target_num = 15,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -4460,13 +4460,13 @@ end)()
 	pg.base.island_achievement[3056] = {
 		target_type = 14,
 		name = "时尚顾问",
-		stage = 6,
 		target_value1 = 0,
 		group = 305,
 		show_type = 1,
+		target_num = 25,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>件角色服装",
 		id = 3056,
-		target_num = 25,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -4485,13 +4485,13 @@ end)()
 	pg.base.island_achievement[3061] = {
 		target_type = 15,
 		name = "我的翅膀",
-		stage = 1,
 		target_value1 = 1,
 		group = 306,
 		show_type = 1,
+		target_num = 1,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种角色背饰",
 		id = 3061,
-		target_num = 1,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -4510,13 +4510,13 @@ end)()
 	pg.base.island_achievement[3062] = {
 		target_type = 15,
 		name = "我的翅膀",
-		stage = 2,
 		target_value1 = 1,
 		group = 306,
 		show_type = 1,
+		target_num = 2,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种角色背饰",
 		id = 3062,
-		target_num = 2,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -4535,13 +4535,13 @@ end)()
 	pg.base.island_achievement[3063] = {
 		target_type = 15,
 		name = "我的翅膀",
-		stage = 3,
 		target_value1 = 1,
 		group = 306,
 		show_type = 1,
+		target_num = 4,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种角色背饰",
 		id = 3063,
-		target_num = 4,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -4560,13 +4560,13 @@ end)()
 	pg.base.island_achievement[3064] = {
 		target_type = 15,
 		name = "我的翅膀",
-		stage = 4,
 		target_value1 = 1,
 		group = 306,
 		show_type = 1,
+		target_num = 8,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种角色背饰",
 		id = 3064,
-		target_num = 8,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -4585,13 +4585,13 @@ end)()
 	pg.base.island_achievement[3065] = {
 		target_type = 15,
 		name = "我的翅膀",
-		stage = 5,
 		target_value1 = 1,
 		group = 306,
 		show_type = 1,
+		target_num = 10,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种角色背饰",
 		id = 3065,
-		target_num = 10,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -4610,13 +4610,13 @@ end)()
 	pg.base.island_achievement[3066] = {
 		target_type = 15,
 		name = "我的翅膀",
-		stage = 6,
 		target_value1 = 1,
 		group = 306,
 		show_type = 1,
+		target_num = 15,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种角色背饰",
 		id = 3066,
-		target_num = 15,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -4635,13 +4635,13 @@ end)()
 	pg.base.island_achievement[3071] = {
 		target_type = 15,
 		name = "漂浮美学",
-		stage = 1,
 		target_value1 = 2,
 		group = 307,
 		show_type = 1,
+		target_num = 1,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种角色漂浮物",
 		id = 3071,
-		target_num = 1,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -4660,13 +4660,13 @@ end)()
 	pg.base.island_achievement[3072] = {
 		target_type = 15,
 		name = "漂浮美学",
-		stage = 2,
 		target_value1 = 2,
 		group = 307,
 		show_type = 1,
+		target_num = 2,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种角色漂浮物",
 		id = 3072,
-		target_num = 2,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -4685,13 +4685,13 @@ end)()
 	pg.base.island_achievement[3073] = {
 		target_type = 15,
 		name = "漂浮美学",
-		stage = 3,
 		target_value1 = 2,
 		group = 307,
 		show_type = 1,
+		target_num = 4,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种角色漂浮物",
 		id = 3073,
-		target_num = 4,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -4710,13 +4710,13 @@ end)()
 	pg.base.island_achievement[3074] = {
 		target_type = 15,
 		name = "漂浮美学",
-		stage = 4,
 		target_value1 = 2,
 		group = 307,
 		show_type = 1,
+		target_num = 8,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种角色漂浮物",
 		id = 3074,
-		target_num = 8,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -4735,13 +4735,13 @@ end)()
 	pg.base.island_achievement[3075] = {
 		target_type = 15,
 		name = "漂浮美学",
-		stage = 5,
 		target_value1 = 2,
 		group = 307,
 		show_type = 1,
+		target_num = 10,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种角色漂浮物",
 		id = 3075,
-		target_num = 10,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -4760,13 +4760,13 @@ end)()
 	pg.base.island_achievement[3076] = {
 		target_type = 15,
 		name = "漂浮美学",
-		stage = 6,
 		target_value1 = 2,
 		group = 307,
 		show_type = 1,
+		target_num = 15,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种角色漂浮物",
 		id = 3076,
-		target_num = 15,
+		stage = 6,
 		award = {
 			{
 				1,
@@ -4785,13 +4785,13 @@ end)()
 	pg.base.island_achievement[3081] = {
 		target_type = 15,
 		name = "一步一个脚印",
-		stage = 1,
 		target_value1 = 3,
 		group = 308,
 		show_type = 1,
+		target_num = 1,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种角色脚印",
 		id = 3081,
-		target_num = 1,
+		stage = 1,
 		award = {
 			{
 				45,
@@ -4810,13 +4810,13 @@ end)()
 	pg.base.island_achievement[3082] = {
 		target_type = 15,
 		name = "一步一个脚印",
-		stage = 2,
 		target_value1 = 3,
 		group = 308,
 		show_type = 1,
+		target_num = 2,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种角色脚印",
 		id = 3082,
-		target_num = 2,
+		stage = 2,
 		award = {
 			{
 				41,
@@ -4835,13 +4835,13 @@ end)()
 	pg.base.island_achievement[3083] = {
 		target_type = 15,
 		name = "一步一个脚印",
-		stage = 3,
 		target_value1 = 3,
 		group = 308,
 		show_type = 1,
+		target_num = 4,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种角色脚印",
 		id = 3083,
-		target_num = 4,
+		stage = 3,
 		award = {
 			{
 				41,
@@ -4860,13 +4860,13 @@ end)()
 	pg.base.island_achievement[3084] = {
 		target_type = 15,
 		name = "一步一个脚印",
-		stage = 4,
 		target_value1 = 3,
 		group = 308,
 		show_type = 1,
+		target_num = 8,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种角色脚印",
 		id = 3084,
-		target_num = 8,
+		stage = 4,
 		award = {
 			{
 				1,
@@ -4885,13 +4885,13 @@ end)()
 	pg.base.island_achievement[3085] = {
 		target_type = 15,
 		name = "一步一个脚印",
-		stage = 5,
 		target_value1 = 3,
 		group = 308,
 		show_type = 1,
+		target_num = 10,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种角色脚印",
 		id = 3085,
-		target_num = 10,
+		stage = 5,
 		award = {
 			{
 				41,
@@ -4910,13 +4910,13 @@ end)()
 	pg.base.island_achievement[3086] = {
 		target_type = 15,
 		name = "一步一个脚印",
-		stage = 6,
 		target_value1 = 3,
 		group = 308,
 		show_type = 1,
+		target_num = 15,
 		desc = "累计收集<color=#cd7900><b>$2</b></color>种角色脚印",
 		id = 3086,
-		target_num = 15,
+		stage = 6,
 		award = {
 			{
 				1,

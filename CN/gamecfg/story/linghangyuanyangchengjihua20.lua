@@ -5,28 +5,28 @@ return {
 	id = "LINGHANGYUANYANGCHENGJIHUA20",
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_704",
+			bgm = "qe-ova-10",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "和TB一起来到了游乐园。",
-			bgm = "qe-ova-10",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -34,8 +34,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			say = "不过……看起来兴致高涨的人只有我，TB并没有什么情绪上的变化。",
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			say = "现在的TB……怎么说呢。",
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			say = "好像和曾经的领航员小姐越来越像了。",
@@ -67,11 +67,11 @@ return {
 			}
 		},
 		{
-			tbActor = true,
+			voice = "event:/educate/tb/educate-tb-32-talking1",
 			side = 2,
 			bgName = "star_level_bg_704",
 			dir = 1,
-			voice = "event:/educate/tb/educate-tb-32-talking1",
+			tbActor = true,
 			actor = 1200,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -101,9 +101,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_704",
-			tbActor = true,
-			dir = 1,
 			voice = "event:/educate/tb/educate-tb-32-answer5",
+			dir = 1,
+			tbActor = true,
 			actor = 1200,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -133,9 +133,9 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_704",
-			tbActor = true,
-			dir = 1,
 			voice = "event:/educate/tb/educate-tb-32-sad1",
+			dir = 1,
+			tbActor = true,
 			actor = 1200,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -165,9 +165,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_704",
-			tbActor = true,
-			dir = 1,
 			voice = "event:/educate/tb/educate-tb-32-doubt2",
+			dir = 1,
+			tbActor = true,
 			actor = 1200,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -182,8 +182,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			say = "人气比较高的项目她好像都不太喜欢啊……",
@@ -193,8 +193,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			say = "还有什么比较合适的游乐项目吗——",
@@ -230,10 +230,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_704",
-			tbActor = true,
+			voice = "event:/educate/tb/educate-tb-32-shock1",
 			dir = 1,
 			optionFlag = 1,
-			voice = "event:/educate/tb/educate-tb-32-shock1",
+			tbActor = true,
 			actor = 1200,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -248,8 +248,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -273,8 +273,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -297,8 +297,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			say = "和TB来到了旋转木马的入口。",
@@ -332,8 +332,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			say = "看着明显为青少年设计的小巧木马，我无奈地笑了。",
@@ -358,9 +358,9 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_704",
-			tbActor = true,
-			dir = 1,
 			voice = "event:/educate/tb/educate-tb-32-sad1",
+			dir = 1,
+			tbActor = true,
 			actor = 1200,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -375,11 +375,11 @@ return {
 			}
 		},
 		{
-			tbActor = true,
+			voice = "event:/educate/tb/educate-tb-32-answer3",
 			side = 2,
 			bgName = "star_level_bg_704",
 			dir = 1,
-			voice = "event:/educate/tb/educate-tb-32-answer3",
+			tbActor = true,
 			actor = 1200,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -394,8 +394,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			say = "还是没什么情绪的口吻，但我听出了一丝不容拒绝的味道。",
@@ -417,8 +417,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg14",
 			hidePaintObj = true,
 			say = "旋转木马缓缓启动，我抓准时机，坐上了TB旁边的木马。",
@@ -427,17 +427,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -457,14 +457,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "嗯？",
 			voice = "event:/educate/tb/educate-tb-story-32-1",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "嗯？",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -475,8 +475,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg14",
 			hidePaintObj = true,
 			say = "拍下了TB乘坐旋转木马的模样。",
@@ -486,14 +486,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "要拍照，可以提前说。",
 			voice = "event:/educate/tb/educate-tb-story-32-2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "要拍照，可以提前说。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -504,14 +504,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "不过……算了，没什么。",
 			voice = "event:/educate/tb/educate-tb-story-32-3",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "不过……算了，没什么。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -522,14 +522,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "这样也很好。",
 			voice = "event:/educate/tb/educate-tb-story-32-4",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "这样也很好。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -552,8 +552,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg14",
 			hidePaintObj = true,
 			say = "之后的TB没有再说什么，只是让我陪着她又坐了几次旋转木马。",
@@ -563,8 +563,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg14",
 			hidePaintObj = true,
 			say = "就这样和TB度过了一段难忘的时光。",

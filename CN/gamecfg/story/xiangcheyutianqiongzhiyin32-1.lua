@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "theme-starbeast",
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "轰————！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "theme-starbeast",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			say = "水银般的海面上，怪异的巨兽正在肆虐着。",
@@ -83,10 +83,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			dir = 1,
 			actorName = "大黄蜂·META",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "企业姐、约克城姐，这个怪异的敌人……也是拟态兽么？",
 			typewriter = {
 				speed = 0.05,
@@ -97,10 +97,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			dir = 1,
 			actorName = "约克城·META",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "未成形的VI级……或许是VII级。",
 			typewriter = {
 				speed = 0.05,
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "企业·META",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "大黄蜂·META",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			dir = 1,
@@ -136,10 +136,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			dir = 1,
 			actorName = "大黄蜂·META",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "我从没想过……真的会有和你们并肩战斗的一天……",
 			typewriter = {
 				speed = 0.05,
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "大黄蜂·META",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			dir = 1,
@@ -163,10 +163,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			dir = 1,
 			actorName = "大黄蜂·META",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "我会全力以赴的！",
 			typewriter = {
 				speed = 0.05,
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "企业·META",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -191,8 +191,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "企业·META",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "企业·META",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -218,10 +218,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			dir = 1,
 			actorName = "约克城·META",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "今天的环境下，我维持自身存在的证明条件极其稳固。",
 			typewriter = {
 				speed = 0.05,
@@ -232,10 +232,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			dir = 1,
 			actorName = "约克城·META",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "你们都在努力，我又怎么能独善其身呢。",
 			typewriter = {
 				speed = 0.05,
@@ -246,10 +246,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			dir = 1,
 			actorName = "约克城·META",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "放心吧，不全力以赴就没问题。",
 			typewriter = {
 				speed = 0.05,
@@ -260,10 +260,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#C3ABFF",
 			dir = 1,
 			actorName = "约克城·META",
-			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "倒是你才要克制一点……别把空间的稳定性打坏了，干扰沐恩的支援工作。",
 			typewriter = {
 				speed = 0.05,
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "企业·META",
+			side = 2,
 			bgName = "bg_tianqiong_cg8",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -286,10 +286,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_cg8",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			dir = 1,
 			actorName = "大黄蜂·META",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……啊？？？",
 			typewriter = {
 				speed = 0.05,

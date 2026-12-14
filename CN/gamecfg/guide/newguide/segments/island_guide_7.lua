@@ -10,15 +10,15 @@ return {
 			style = {
 				text = "点击打开等待交付的岛屿订单",
 				mode = 2,
-				dir = -1,
 				char = 1,
 				posY = -300,
+				dir = -1,
 				posX = 300,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandOrderUI(Clone)/map/orderTpl(Clone)",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandOrderUI(Clone)/map/orderTpl(Clone)"
 					}
 				}
 			}
@@ -32,20 +32,20 @@ return {
 			style = {
 				text = "交付订单所需资材后，就能获得下方的订单奖励",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = -220,
+				dir = 1,
 				posX = 110,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandOrderDescUI(Clone)/info/subtitle_item",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandOrderDescUI(Clone)/info/subtitle_item"
 					},
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandOrderDescUI(Clone)/info/subtitle_reward",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandOrderDescUI(Clone)/info/subtitle_reward"
 					}
 				}
 			}
@@ -59,15 +59,15 @@ return {
 			style = {
 				text = "如果觉得订单交付困难，可以点击驳回按钮，重新接取新订单。",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = -330,
+				dir = 1,
 				posX = 110,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandOrderDescUI(Clone)/info/btns",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandOrderDescUI(Clone)/info/btns"
 					}
 				}
 			}
@@ -81,21 +81,21 @@ return {
 			style = {
 				text = "点击按钮交付订单",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = -290,
+				dir = 1,
 				posX = 500,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandOrderDescUI(Clone)/info/btns/submit",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandOrderDescUI(Clone)/info/btns/submit"
 					}
 				}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandOrderDescUI(Clone)/info/btns/submit",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/UIIsland/layer1/page/IslandOrderDescUI(Clone)/info/btns/submit"
 			}
 		},
 		{
@@ -120,15 +120,15 @@ return {
 			style = {
 				text = "点击关闭订单",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = -365,
+				dir = 1,
 				posX = -350,
 				uiset = {}
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIOverlay/IslandAwardDisplayConatiner(Clone)",
 				pathIndex = -1,
+				path = "OverlayCamera/Overlay/UIOverlay/IslandAwardDisplayConatiner(Clone)",
 				fingerPos = {
 					posY = -360,
 					posX = 100
@@ -144,15 +144,15 @@ return {
 			style = {
 				text = "点击关闭岛屿订单界面",
 				mode = 2,
-				dir = -1,
 				char = 1,
 				posY = 0,
+				dir = -1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandOrderUI(Clone)/adapt/top/back",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandOrderUI(Clone)/adapt/top/back"
 			}
 		},
 		{
@@ -177,9 +177,9 @@ return {
 			style = {
 				text = "当前资材不足，无法交付订单",
 				mode = 2,
-				dir = -1,
 				char = 1,
 				posY = -300,
+				dir = -1,
 				posX = 300,
 				uiset = {}
 			}
@@ -193,15 +193,15 @@ return {
 			style = {
 				text = "点击关闭岛屿订单界面，前往栖风原野采集资材再来吧",
 				mode = 2,
-				dir = -1,
 				char = 1,
 				posY = 0,
+				dir = -1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandOrderUI(Clone)/adapt/top/back",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandOrderUI(Clone)/adapt/top/back"
 			}
 		}
 	}

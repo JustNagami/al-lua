@@ -16,9 +16,9 @@ pg.base.npc_squad_template = {}
 
 ;(function()
 	pg.base.npc_squad_template[1] = {
+		type = 2,
 		id = 1,
 		task_id = 10048,
-		type = 2,
 		vanguard_list = {
 			{
 				900020,
@@ -28,9 +28,9 @@ pg.base.npc_squad_template = {}
 		main_list = {}
 	}
 	pg.base.npc_squad_template[2] = {
+		type = 2,
 		id = 2,
 		task_id = 10049,
-		type = 2,
 		vanguard_list = {
 			{
 				900020,
@@ -40,9 +40,9 @@ pg.base.npc_squad_template = {}
 		main_list = {}
 	}
 	pg.base.npc_squad_template[3] = {
+		type = 2,
 		id = 3,
 		task_id = 10050,
-		type = 2,
 		vanguard_list = {
 			{
 				900020,
@@ -52,9 +52,9 @@ pg.base.npc_squad_template = {}
 		main_list = {}
 	}
 	pg.base.npc_squad_template[4] = {
+		type = 1,
 		id = 4,
 		task_id = 0,
-		type = 1,
 		vanguard_list = {
 			{
 				900185,
@@ -73,9 +73,9 @@ pg.base.npc_squad_template = {}
 		}
 	}
 	pg.base.npc_squad_template[5] = {
+		type = 1,
 		id = 5,
 		task_id = 0,
-		type = 1,
 		vanguard_list = {
 			{
 				900185,
@@ -94,9 +94,9 @@ pg.base.npc_squad_template = {}
 		}
 	}
 	pg.base.npc_squad_template[6] = {
+		type = 1,
 		id = 6,
 		task_id = 0,
-		type = 1,
 		vanguard_list = {
 			{
 				900186,
@@ -119,9 +119,9 @@ pg.base.npc_squad_template = {}
 		}
 	}
 	pg.base.npc_squad_template[7] = {
+		type = 1,
 		id = 7,
 		task_id = 0,
-		type = 1,
 		vanguard_list = {
 			{
 				900185,

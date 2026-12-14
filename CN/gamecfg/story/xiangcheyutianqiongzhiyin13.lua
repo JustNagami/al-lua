@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			bgm = "main-arbitrationsystem-theme",
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -107,19 +107,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_tianqiong_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "「帷幕」之外，仲裁机关系统正在进行着最后的准备。",
+			bgName = "bg_tianqiong_3",
 			bgm = "story-antix-past",
+			say = "「帷幕」之外，仲裁机关系统正在进行着最后的准备。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -429,10 +429,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我建议立刻终止越界实验。",
 			typewriter = {
 				speed = 0.05,
@@ -453,15 +453,15 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
-			rectAlpha = 0,
 			blackBg = true,
 			bgm = "theme-helena",
+			mode = 1,
+			asideType = 4,
+			rectAlpha = 0,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -481,18 +481,18 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_tianqiong_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_tianqiong_3",
 			say = "一束海蓝色的光插入了乱作一团的仲裁机关系统中。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -516,10 +516,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "鉴于I、III、VI、VII、VIII、IX、XIV、XVII、XVIII号机体试图对理事会委员进行攻击行为。",
 			typewriter = {
 				speed = 0.05,
@@ -530,10 +530,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "根据N99994号紧急处理协议，以上机体的权限将被暂停。",
 			typewriter = {
 				speed = 0.05,
@@ -544,10 +544,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "现在调用备份数据构建I、III、VI、VII、VIII、IX、XIV、XVII、XVIII号临时机体，同步接管权限。",
 			typewriter = {
 				speed = 0.05,
@@ -555,12 +555,12 @@ return {
 			}
 		},
 		{
-			actor = 900191,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900191,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……等等！",
 			typewriter = {
 				speed = 0.05,
@@ -573,8 +573,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_3",
 			hidePaintObj = true,
 			say = "洪流席卷而过，将整个世界都染成了海蓝色。",
@@ -584,12 +584,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -615,11 +615,11 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0

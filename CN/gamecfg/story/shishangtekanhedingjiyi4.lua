@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "SHISHANGTEKANHEDINGJIYI4",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "SHISHANGTEKANHEDINGJIYI4",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"港区时尚特刊：合订集[1]\n\n<size=45>花绽之乐章</size>",
@@ -17,23 +17,23 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_172",
 			hidePaintObj = true,
-			say = "还未靠近，阵阵略显生涩的乐声便传入耳中，还杂着些许叹息。",
 			bgm = "newyear2",
+			say = "还未靠近，阵阵略显生涩的乐声便传入耳中，还杂着些许叹息。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 319013,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			live2d = "main1",
 			say = "果然还是不太行呢……唉。",
@@ -47,11 +47,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "咦，指挥官？您怎么走到这里来了。",
@@ -65,11 +65,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			live2d = "expedition",
 			say = "听到了音乐声……？",
@@ -83,11 +83,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "啊哈哈……真是抱歉，让您听到我不熟练的弹奏了……",
@@ -101,11 +101,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			live2d = "main2",
 			say = "可是真的好奇怪……",
@@ -119,11 +119,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "明明按照学到的弹法弹奏了，为什么还是会跑调呢……",
@@ -137,11 +137,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			withoutActorName = true,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "看向坐在不远处的{namecode:188}，然后看向其怀中的琴。",
@@ -151,11 +151,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			withoutActorName = true,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "思考着二者之与彼此的定位，并审视着二者之间的实际关系。",
@@ -183,14 +183,14 @@ return {
 			}
 		},
 		{
-			live2d = "expedition",
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_172",
 			dir = 1,
 			optionFlag = 1,
 			actor = 319013,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "expedition",
 			say = "您愿意帮我寻找问题么？！太好了~",
 			painting = {
 				alpha = 0.3,
@@ -202,14 +202,14 @@ return {
 			}
 		},
 		{
-			live2d = true,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_172",
 			dir = 1,
 			optionFlag = 1,
 			actor = 319013,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "请稍等片刻哦！",
 			painting = {
 				alpha = 0.3,
@@ -221,14 +221,14 @@ return {
 			}
 		},
 		{
-			hidePaintObj = true,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_172",
 			withoutActorName = true,
 			optionFlag = 1,
 			actor = 319013,
 			nameColor = "#A9F548FF",
-			live2d = true,
+			hidePaintObj = true,
 			say = "{namecode:188}摆正了姿势，左手按弦，右手执拨，奏响了第一个音符。",
 			typewriter = {
 				speed = 0.05,
@@ -236,14 +236,14 @@ return {
 			}
 		},
 		{
-			hidePaintObj = true,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_172",
 			withoutActorName = true,
 			optionFlag = 1,
 			actor = 319013,
 			nameColor = "#A9F548FF",
-			live2d = true,
+			hidePaintObj = true,
 			say = "直至一曲奏毕——",
 			typewriter = {
 				speed = 0.05,
@@ -251,11 +251,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
-			side = 2,
-			bgName = "star_level_bg_172",
 			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_172",
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			live2d = "touch",
 			say = "诶嘿嘿，有指挥官看着，感觉比以前要好了一些，",
@@ -268,17 +268,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -286,11 +286,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "但又觉得好像没什么变化…到底是哪里的音偏了呢……？",
@@ -304,11 +304,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "指挥官，您有看到问题出在哪儿么？",
@@ -334,11 +334,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			live2d = "headtouch",
 			say = "呜，果然是我的演奏技巧有所欠缺么……",
@@ -364,11 +364,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "在……在！",
@@ -394,11 +394,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			live2d = "main2",
 			say = "远一些……吗？我试试看！",
@@ -412,11 +412,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "欸……///",
@@ -430,11 +430,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "……虽然不明白原理，但曲调真的变了！",
@@ -448,11 +448,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			live2d = "touch",
 			say = "不愧是指挥官呢！",
@@ -466,11 +466,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			live2d = "main1",
 			say = "可是维持这样的动作演奏……稍微有些困难。",
@@ -484,11 +484,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "还有没有什么别的方法……",
@@ -514,11 +514,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			withoutActorName = true,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "再次看向坐在不远处的{namecode:188}，然后看向其身前的琴。",
@@ -528,11 +528,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			live2d = true,
 			withoutActorName = true,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "再次思考着二者之与彼此的定位，并审视着二者之间的实际关系。",
@@ -554,11 +554,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			live2d = "main1",
 			say = "欸、指、指挥官！",
@@ -572,11 +572,11 @@ return {
 			}
 		},
 		{
-			actor = 319013,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_172",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 319013,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "指挥官——————",

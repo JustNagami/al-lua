@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "？？？·？？？",
@@ -21,28 +21,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "无垠的纯白中，我与雕像静静地对视着。",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "雕像依然无声，不过给人的印象，似乎比之前更生动了一些。",
@@ -87,27 +87,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_589",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_589",
 			say = "而后，纯白色的世界在顷刻间破碎了——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -115,28 +115,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_shenguang_cg_11",
+			bgm = "story-theme-sardinia",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "与此同时的撒丁尼亚联盟，则是另一番热闹的景象。",
-			bgm = "story-theme-sardinia",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -144,9 +144,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_11",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_11",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
 			actor = 605080,
@@ -180,9 +180,9 @@ return {
 			bgName = "bg_shenguang_cg_11",
 			hidePainting = true,
 			dir = 1,
-			actorName = "马可波罗&拉斐尔",
-			actor = 699010,
 			nameColor = "#A9F548FF",
+			actor = 699010,
+			actorName = "马可波罗&拉斐尔",
 			hidePaintObj = true,
 			say = "胜利啦——！",
 			typewriter = {
@@ -193,8 +193,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 605080,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 0,
 						y = 0
@@ -203,27 +203,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_underheaven_0",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_underheaven_0",
 			say = "审判机「战车」的残骸前，众人正在欢庆。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -231,11 +231,11 @@ return {
 			}
 		},
 		{
-			actor = 608020,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
+			actor = 608020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "已确定目标被彻底摧毁，我们的作战成功了！",
@@ -245,11 +245,11 @@ return {
 			}
 		},
 		{
-			actor = 608030,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 608030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没想到最主要阻碍就在护盾上，里面却这么不经打……",
@@ -259,11 +259,11 @@ return {
 			}
 		},
 		{
-			actor = 608030,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 608030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呼呼呼，真是外强中干啊。",
@@ -286,11 +286,11 @@ return {
 			}
 		},
 		{
-			actor = 601080,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 601080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "简直像做梦一样……我们真的胜利了？",
@@ -313,11 +313,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "两西西里王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "樊笼已被打破……我们终于成功了。",
@@ -327,11 +327,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "两西西里王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "从今往后，我们终于能够自由地驰骋在这片碧海蓝天之下了……",
@@ -341,11 +341,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "两西西里王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "就是不知马可波罗阁下打算如何处理这片……陆上神国？",
@@ -370,11 +370,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "至于大战之后的各项事宜……等庆功宴后我们细细协商吧。",
@@ -399,11 +399,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "说到庆功宴——",
@@ -419,10 +419,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			say = "马可波罗突然停顿了一下，在眼眸中飘过一丝恍然后，她的嘴角露出了笑容。",
 			effects = {
 				{
@@ -450,11 +450,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不好意思，计划有变。",
@@ -549,11 +549,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……虽然听上去是这样，看上去也是这样，但实际不是这样的！",
@@ -578,11 +578,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "自然不是！还记得本圣座在刚来的时候和你说的么，我非属于此世之人。",
@@ -607,11 +607,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "原来当时不是某种隐喻啊……？",
@@ -636,11 +636,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "好了，别露出这种表情，本圣座又不是一去不返了。",
@@ -710,11 +710,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不好意思，本圣座的行事风格一向如此~！",
@@ -739,11 +739,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "两西西里王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "放心吧，马可波罗阁下，我们会和撒丁教国一同重整撒丁尼亚联盟的秩序。",
@@ -783,11 +783,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_underheaven_0",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那么……时间也差不多了。",
@@ -797,8 +797,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
 			say = "马可波罗有些不舍的目光从每一张面孔上依次划过。",
@@ -823,27 +823,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_shenguang_6",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_shenguang_6",
 			say = "而后，马可波罗圣座闭上双眼，静静躺在了水面上。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -851,8 +851,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_6",
 			hidePaintObj = true,
 			say = "逐渐消散的辉光照耀着她的面庞，她的面容平静，就像陷入了一个心满意足的梦。",
@@ -862,8 +862,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_6",
 			hidePaintObj = true,
 			say = "马可波罗静静地注视着在众人环顾下沉睡的马可波罗圣座。",
@@ -873,8 +873,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_6",
 			hidePaintObj = true,
 			say = "而后会心一笑，转身离去了。",
@@ -884,8 +884,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_6",
 			hidePaintObj = true,
 			say = "马可波罗离开了撒丁尼亚联盟，但撒丁尼亚联盟的马可波罗圣座永存——",
@@ -895,23 +895,23 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "story-theme-sardinia",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "WORLD503B",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "WORLD503B",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "（敲门声）",
 			side = 2,
 			bgName = "bg_port_chuanwu1",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "blueocean-image",
+			say = "（敲门声）",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -64,9 +64,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
+			dir = 1,
 			say = "茶会……在前哨站里么？",
 			typewriter = {
 				speed = 0.05,
@@ -110,9 +110,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
+			dir = 1,
 			say = "没问题，就让我们在茶会上再会吧。",
 			typewriter = {
 				speed = 0.05,
@@ -140,14 +140,14 @@ return {
 			}
 		},
 		{
-			say = "前哨站·皇家宴会厅",
 			side = 2,
 			bgName = "star_level_bg_115",
 			dir = 1,
 			bgm = "theme-partydress",
+			say = "前哨站·皇家宴会厅",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -207,8 +207,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_115",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "哼，真不知道那个皇家女王还利用职务之便偷偷往前线塞了多少与战斗无关的物资~",
 			typewriter = {
@@ -256,8 +256,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_115",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "咕………………！",
 			typewriter = {
@@ -270,8 +270,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -315,8 +315,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_115",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "说的也是，只要能提振士气，不管是茶会还是宴会都好啦……",
 			typewriter = {
@@ -361,9 +361,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
+			dir = 1,
 			say = "非常感谢。",
 			typewriter = {
 				speed = 0.05,
@@ -378,8 +378,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_115",
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#a9f548",
 			say = "真是美味……企业你也尝尝吧！放松一些，皇家现烤的点心十分松软可口哦！",
 			typewriter = {
@@ -424,13 +424,13 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
 			bgName = "star_level_bg_115",
+			side = 2,
+			dir = 1,
 			say = "超乎想象规格的皇家茶会正在热烈进行中————",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -455,9 +455,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
+			dir = 1,
 			say = "真没想到萨拉托加和孟菲斯居然也来了，之前长岛说的调动命令就是这个么？",
 			typewriter = {
 				speed = 0.05,
@@ -472,8 +472,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_115",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "嗯~没错。这项调动也涉及到之后总攻相关的部署呢。",
 			typewriter = {
@@ -486,9 +486,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
+			dir = 1,
 			say = "具体的安排是……？带领舰队返回白鹰前哨站后再发动攻击么？",
 			typewriter = {
 				speed = 0.05,
@@ -503,8 +503,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_115",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "指挥官太热衷于工作了！本来想着茶会结束之后再跟你说的……",
 			typewriter = {
@@ -549,9 +549,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
+			dir = 1,
 			say = "原来如此……这样安排的话倒是省去了来回调动的时间。皇家这边没问题么？",
 			typewriter = {
 				speed = 0.05,
@@ -627,9 +627,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
+			dir = 1,
 			say = "那份唐突提案的背后绝对有你一份功劳吧……",
 			typewriter = {
 				speed = 0.05,
@@ -660,8 +660,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_115",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "接下来就按照之前说好的方案行动。这里由我们负责，女王陛下就安心返回宫殿吧~",
 			typewriter = {
@@ -690,11 +690,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "star_level_bg_115",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 102160,
+			nameColor = "#a9f548",
 			say = "哎……？女王陛下打算亲自进入核心区么！",
 			typewriter = {
 				speed = 0.05,
@@ -706,8 +706,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -751,8 +751,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_115",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "……这点小事交给你的女仆队不就行了么？",
 			typewriter = {
@@ -768,8 +768,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_115",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "现在正是关键的时刻，我们已经不起更多的波折了。前线的事就交给我们，女王陛下还是尽快返回后方坐镇吧！",
 			typewriter = {
@@ -817,8 +817,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_115",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "王者的有余呢————（盯）",
 			typewriter = {
@@ -831,11 +831,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_115",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 205010,
+			nameColor = "#a9f548",
 			say = "萨、萨拉托加！与其用这种空洞的眼神注视着本王，不如先去自己看看镜子如何啊？！",
 			typewriter = {
 				speed = 0.05,
@@ -847,8 +847,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -889,9 +889,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
+			dir = 1,
 			say = "皇家茶会，就这样在热烈友好的氛围中继续进行了下去————",
 			typewriter = {
 				speed = 0.05,
@@ -903,13 +903,13 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
 			bgName = "star_level_bg_115",
+			side = 2,
+			dir = 1,
 			say = "茶（宴）会结束后，在返回休息室的路上再次碰到了谢菲尔德。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -950,9 +950,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
+			dir = 1,
 			say = "刚刚在茶会上完全没有注意到，没想到谢菲尔德也来了。",
 			typewriter = {
 				speed = 0.05,
@@ -1012,9 +1012,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
+			dir = 1,
 			say = "……………………",
 			typewriter = {
 				speed = 0.05,
@@ -1042,12 +1042,12 @@ return {
 			}
 		},
 		{
-			actor = 202080,
 			side = 2,
 			bgName = "star_level_bg_115",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 202080,
+			nameColor = "#a9f548",
 			say = "我就不多占用指挥官大人的时间了，希望您度过了一个美好的夜晚。",
 			typewriter = {
 				speed = 0.05,

@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "BULIZHISHI1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "BULIZHISHI1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"布里之誓\n\n<size=45>一 布里三结义？</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "某日，在结束了一天的辛勤工作后，布里们进入了甜甜的梦境…….",
 			side = 2,
 			bgName = "bg_story_school",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-2",
+			say = "某日，在结束了一天的辛勤工作后，布里们进入了甜甜的梦境…….",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -50,16 +50,16 @@ return {
 			}
 		},
 		{
-			actor = 502010,
-			side = 2,
 			bgName = "bg_story_school",
-			nameColor = "#a9f548",
+			side = 2,
 			dir = 1,
-			say = "古话说，时势造英雄。现在这个世道正是英雄们前去建功立业之时呢。",
 			bgm = "level02",
+			actor = 502010,
+			nameColor = "#a9f548",
+			say = "古话说，时势造英雄。现在这个世道正是英雄们前去建功立业之时呢。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -103,8 +103,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_school",
-			actor = 100020,
 			dir = 1,
+			actor = 100020,
 			nameColor = "#a9f548",
 			say = "为什么在这里唉声叹气burin？是有什么不开心的事情吗burin？",
 			typewriter = {
@@ -133,11 +133,11 @@ return {
 			}
 		},
 		{
-			actor = 100000,
 			side = 2,
 			bgName = "bg_story_school",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 100000,
+			nameColor = "#a9f548",
 			say = "哇！居、居然是科技箱T5buli！",
 			typewriter = {
 				speed = 0.05,
@@ -149,8 +149,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -178,8 +178,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_school",
-			actor = 100020,
 			dir = 1,
+			actor = 100020,
 			nameColor = "#a9f548",
 			say = "喂，那是我的东西burin！",
 			typewriter = {
@@ -192,8 +192,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -221,8 +221,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_school",
-			actor = 100020,
 			dir = 1,
+			actor = 100020,
 			nameColor = "#a9f548",
 			say = "废话少说，吃我一锤burin——",
 			typewriter = {
@@ -267,10 +267,10 @@ return {
 			}
 		},
 		{
-			hideOther = true,
 			nameColor = "#a9f548",
-			bgName = "bg_story_school",
 			side = 0,
+			bgName = "bg_story_school",
+			hideOther = true,
 			dir = 1,
 			actor = 100000,
 			actorName = "泛用型布里&特装型布里MKIII ",
@@ -293,8 +293,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -319,11 +319,11 @@ return {
 			}
 		},
 		{
-			actor = 100000,
 			side = 2,
 			bgName = "bg_story_school",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 100000,
+			nameColor = "#a9f548",
 			say = "说的是欸buli！既然这样，我愿意和姐姐患难相随，生死与共buli！",
 			typewriter = {
 				speed = 0.05,
@@ -335,8 +335,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -361,9 +361,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "三只布里来到桃树下，举起手中的武器向天发誓道：",
 			typewriter = {
 				speed = 0.05,
@@ -375,10 +375,10 @@ return {
 			}
 		},
 		{
-			actor = 100000,
 			nameColor = "#a9f548",
-			bgName = "bg_story_school",
 			side = 0,
+			bgName = "bg_story_school",
+			actor = 100000,
 			dir = 1,
 			hideOther = true,
 			actorName = "布里三姐妹",

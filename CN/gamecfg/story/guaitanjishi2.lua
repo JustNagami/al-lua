@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -20,21 +20,21 @@ return {
 		{
 			portrait = 202371,
 			side = 2,
-			bgName = "star_level_bg_308",
 			factiontag = "院长",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			bgm = "story-hospital-light",
+			bgName = "star_level_bg_308",
 			actorName = "华丽",
+			bgm = "story-hospital-light",
+			nameColor = "#A9F548FF",
 			say = "我去办理入院手续，你要好好看住指挥官哦，普利茅斯护士长。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -42,25 +42,25 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_308",
-			live2d = "home",
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "华丽的脚步声逐渐远去，房间里只剩下我和普利茅斯。",
 			hideRecordIco = true,
+			actor = 299052,
+			nameColor = "#A9F548FF",
+			live2d = "home",
+			say = "华丽的脚步声逐渐远去，房间里只剩下我和普利茅斯。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "护士长",
 			dir = 1,
+			actor = 299052,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "那就由普利茅斯来陪着您吧，指挥官大人~",
@@ -73,10 +73,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_308",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "（必须趁现在想办法脱身……等华丽回来，就更没机会了。）",
 			typewriter = {
@@ -85,14 +85,14 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_308",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "束带牢牢固定着四肢，我只能勉强转动脖颈，观察病房内的布置，试图寻找任何能利用的东西。",
 			hideRecordIco = true,
+			actor = 299052,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "束带牢牢固定着四肢，我只能勉强转动脖颈，观察病房内的布置，试图寻找任何能利用的东西。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -118,10 +118,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_308",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "……我只是有点口渴，能给我水么？",
 			typewriter = {
@@ -239,10 +239,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_308",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "唔……咳、咳咳……",
 			typewriter = {
@@ -345,10 +345,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_308",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "应急处理是指？",
 			typewriter = {
@@ -417,11 +417,11 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "护士长",
 			dir = 1,
+			actor = 299052,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "指挥官大人，还有哪里不舒服吗？",
@@ -450,10 +450,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_308",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "其实是这些束带的问题……被绑着实在是很难受。",
 			typewriter = {
@@ -481,10 +481,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_308",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "那就拜托你帮我松开一些？",
 			typewriter = {
@@ -508,14 +508,14 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_308",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "比我预想的展开更好，普利茅斯几乎没有犹豫，便俯身替我解开了全身的束缚。",
 			hideRecordIco = true,
+			actor = 299052,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "比我预想的展开更好，普利茅斯几乎没有犹豫，便俯身替我解开了全身的束缚。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -525,10 +525,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_308",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "感觉好多了。谢谢你，普利茅斯。",
 			typewriter = {
@@ -556,10 +556,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_308",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 299052,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "既然这样，那我们就一起行动吧。",
 			typewriter = {

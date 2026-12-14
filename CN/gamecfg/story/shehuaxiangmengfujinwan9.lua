@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"奢华！享梦！浮金湾！\n\n<size=45>碧波绮尾</size>",
@@ -20,9 +20,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_173",
-			hideRecordIco = true,
 			withoutActorName = true,
 			bgm = "story-richang-softlight",
+			hideRecordIco = true,
 			actor = 307152,
 			nameColor = "#A9F548FF",
 			live2d = "home",
@@ -32,9 +32,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -285,10 +285,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_173",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 307152,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "这鱼尾做得很精细……就像真的一样。",
 			typewriter = {

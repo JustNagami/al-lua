@@ -4,18 +4,18 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			bgm = "battle-boss-ucnf",
 			bgName = "star_level_bg_596",
 			say = "在通过审视发现「帷幕」的存在后，痊愈不久伊丽莎白·META没有选择对其强行洞察。",
-			bgm = "battle-boss-ucnf",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "她不动声色的退出了审视状态，而后邀请大黄蜂·META一行人前往训练场，打算从战术层面提要一些众人的作战能力。",
 			typewriter = {
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "就在这时，第7舰队的随舰AI战争协议-玉轮发来了一条出击命令。",
 			typewriter = {
@@ -50,10 +50,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900475,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "各舰注意，我刚刚收到了前线发来的预警报告。",
 			typewriter = {
 				speed = 0.05,
@@ -64,10 +64,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900475,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "阿拉斯加司令部辖区内出现噩兆天象，同时其区域内还存在有成因不明的局部时空异常现象。",
 			typewriter = {
 				speed = 0.05,
@@ -78,10 +78,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900475,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "理事会第7特遣舰队作为驻防舰队，我们应当立刻前去瓦解噩耗天象防止局势升级，并且调查异常时空现象的形成原因。",
 			typewriter = {
 				speed = 0.05,

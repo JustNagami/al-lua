@@ -1,12 +1,12 @@
 return {
-	id = "WTask000C",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "WTask000C",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "港口海域中的海洋垃圾清理完毕，任务完成！",
 			typewriter = {
 				speed = 0.05,

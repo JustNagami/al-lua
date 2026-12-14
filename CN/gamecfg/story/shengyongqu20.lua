@@ -1,19 +1,19 @@
 return {
-	id = "SHENGYONGQU20",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "SHENGYONGQU20",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 1,
 			side = 2,
 			actor = 901030,
-			nameColor = "#ff5c5c",
 			dir = 1,
 			blackBg = true,
-			say = "哎？！！阿尔及利亚…这个新计划太奇怪啦。对面人那么多，靠我一个肯定打不赢啦。",
 			bgm = "bgm-cccp2",
+			nameColor = "#ff5c5c",
+			say = "哎？！！阿尔及利亚…这个新计划太奇怪啦。对面人那么多，靠我一个肯定打不赢啦。",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -39,8 +39,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 1,
 					dur = 0.15,
 					x = 0,
@@ -67,10 +67,10 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 901030,
-			nameColor = "#ff5c5c",
 			dir = 1,
 			blackBg = true,
+			actor = 901030,
+			nameColor = "#ff5c5c",
 			say = "但就算这样……就靠我一个人也没法击退她们那么多人哎。",
 			typewriter = {
 				speed = 0.05,
@@ -84,10 +84,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 903020,
-			nameColor = "#ff5c5c",
 			dir = 1,
 			blackBg = true,
+			actor = 903020,
+			nameColor = "#ff5c5c",
 			say = "不需要真的击退她们。你紧盯着她们的反潜设备进行攻击，破坏完成之后立刻撤退就好。",
 			typewriter = {
 				speed = 0.05,
@@ -101,10 +101,10 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 901030,
-			nameColor = "#ff5c5c",
 			dir = 1,
 			blackBg = true,
+			actor = 901030,
+			nameColor = "#ff5c5c",
 			say = "反潜设备？可是我们没有潜艇部署在这里啊…",
 			typewriter = {
 				speed = 0.05,
@@ -148,11 +148,11 @@ return {
 			}
 		},
 		{
-			soundeffect = "event:/battle/boom2",
-			side = 2,
-			say = "轰------！",
-			dir = 1,
 			bgm = "level-french2",
+			side = 2,
+			dir = 1,
+			soundeffect = "event:/battle/boom2",
+			say = "轰------！",
 			effects = {
 				{
 					active = false,
@@ -208,9 +208,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			actor = 901030,
 			nameColor = "#ff5c5c",
-			dir = 1,
 			say = "虽然是这么说的…可是现在和说好的不一样啊，阿尔及利亚！她们开始瞄准我的火力系统打了！",
 			typewriter = {
 				speed = 0.05,
@@ -222,8 +222,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -235,8 +235,8 @@ return {
 			actor = 901030,
 			side = 2,
 			expression = 5,
-			nameColor = "#ff5c5c",
 			dir = 1,
+			nameColor = "#ff5c5c",
 			say = "是因为我集中攻击皇家的命运女神而认真起来了么…",
 			typewriter = {
 				speed = 0.05,
@@ -248,14 +248,14 @@ return {
 			}
 		},
 		{
-			actor = 901030,
 			side = 2,
-			nameColor = "#ff5c5c",
 			dir = 1,
+			actor = 901030,
+			nameColor = "#ff5c5c",
 			say = "唔唔…总之任务姑且完成，继续打下去就真的不妙了。好，准备撤退咯~！",
 			flashout = {
-				black = true,
 				dur = 0.25,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -282,13 +282,13 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			actor = 801040,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "这次见识到真正魔法的威力了吧，沃克兰！",
 			flashout = {
-				black = true,
 				dur = 0.25,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -316,8 +316,8 @@ return {
 			actor = 901030,
 			side = 2,
 			expression = 3,
-			nameColor = "#ff5c5c",
 			dir = -1,
+			nameColor = "#ff5c5c",
 			say = "倔强，上次的事是我不对，我已经诚心诚意反省了，别打啦！",
 			typewriter = {
 				speed = 0.05,
@@ -332,8 +332,8 @@ return {
 			actor = 801040,
 			side = 2,
 			expression = 4,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "哎？！这次是真心反省了么？",
 			typewriter = {
 				speed = 0.05,
@@ -348,8 +348,8 @@ return {
 			actor = 901030,
 			side = 2,
 			expression = 9,
-			nameColor = "#ff5c5c",
 			dir = -1,
+			nameColor = "#ff5c5c",
 			say = "真心反省，真心反省啦。作为赔礼，请你吃我珍藏的布丁可以么！",
 			typewriter = {
 				speed = 0.05,
@@ -364,8 +364,8 @@ return {
 			actor = 801040,
 			side = 2,
 			expression = 10,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "唔………听起来还不错-----哎？！",
 			typewriter = {
 				speed = 0.05,
@@ -380,8 +380,8 @@ return {
 			actor = 802020,
 			side = 2,
 			expression = 1,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "维希舰队开始拉出大量烟幕，看来是要撤退了……",
 			typewriter = {
 				speed = 0.05,
@@ -395,9 +395,9 @@ return {
 		{
 			expression = 8,
 			side = 2,
+			dir = -1,
 			actor = 901030,
 			nameColor = "#ff5c5c",
-			dir = -1,
 			say = "呼呼呼~布丁的事你先记好，以后有机会再请你咯！拜拜~~！",
 			typewriter = {
 				speed = 0.05,
@@ -409,8 +409,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.7,
 					dur = 0.5,
 					x = -2500
@@ -421,8 +421,8 @@ return {
 			actor = 801040,
 			side = 2,
 			expression = 2,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "等、等等？！别跑啊！",
 			typewriter = {
 				speed = 0.05,
@@ -437,8 +437,8 @@ return {
 			actor = 802020,
 			side = 2,
 			expression = 2,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "算了，黎塞留说过驱散维希舰队的骚扰即可，不要深入追击，让她撤吧。",
 			typewriter = {
 				speed = 0.05,
@@ -453,8 +453,8 @@ return {
 			actor = 801030,
 			side = 2,
 			expression = 8,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "结果沃克兰到底是来干嘛的啦…特意来试探我们的火力么？",
 			typewriter = {
 				speed = 0.05,
@@ -469,8 +469,8 @@ return {
 			actor = 802020,
 			side = 2,
 			expression = 2,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "也许吧。不过黎塞留她们还在稳步推进，这次进攻对我们的计划没有任何影响-----",
 			typewriter = {
 				speed = 0.05,
@@ -497,8 +497,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -510,8 +510,8 @@ return {
 			actor = 801030,
 			side = 2,
 			expression = 8,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "怎么了，命运女神，伤到什么严重的地方了么？！",
 			typewriter = {
 				speed = 0.05,
@@ -541,8 +541,8 @@ return {
 			actor = 801040,
 			side = 2,
 			expression = 4,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "嗯？怎么了，命运女神。怎么突然说这个？",
 			typewriter = {
 				speed = 0.05,
@@ -629,8 +629,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = -30,
+					type = "shake",
 					delay = 0.5,
 					dur = 0.15,
 					x = 0,
@@ -642,8 +642,8 @@ return {
 			actor = 802020,
 			side = 2,
 			expression = 2,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "………………",
 			typewriter = {
 				speed = 0.05,
@@ -658,8 +658,8 @@ return {
 			actor = 802020,
 			side = 2,
 			expression = 1,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "抬起头来，命运女神，你不需要为此道歉。所谓的命运是变化无常的…也许这就是我们的命运吧。",
 			typewriter = {
 				speed = 0.05,
@@ -689,8 +689,8 @@ return {
 			actor = 802020,
 			side = 2,
 			expression = 1,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "敦刻尔克她们做出了自己的选择，并为之奋战至最后一刻。我们也作出了我们的选择，并也将为之奋战至最后一刻。",
 			typewriter = {
 				speed = 0.05,
@@ -720,8 +720,8 @@ return {
 			actor = 802020,
 			side = 2,
 			expression = 1,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "为此我们才成立了自由鸢尾，为此我们才选择与依然心存光正义的盟友们站在一起。",
 			typewriter = {
 				speed = 0.05,
@@ -763,8 +763,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0.5,
 					dur = 0.15,
 					x = 0,
@@ -776,8 +776,8 @@ return {
 			actor = 802020,
 			side = 2,
 			expression = 1,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "那就好~好啦，现在维希舰队撤退，我们也该回去找黎塞留她们了。大家调整队形，准备出发。",
 			typewriter = {
 				speed = 0.05,

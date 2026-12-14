@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				number = 0.9,
-				restoreRatio = 2000
+				restoreRatio = 2000,
+				number = 0.9
 			}
 		},
 		{
@@ -39,8 +39,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.9,
-					restoreRatio = 2000
+					restoreRatio = 2000,
+					number = 0.9
 				}
 			},
 			{
@@ -65,8 +65,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.896,
-					restoreRatio = 2330
+					restoreRatio = 2330,
+					number = 0.896
 				}
 			},
 			{
@@ -91,8 +91,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.892,
-					restoreRatio = 2660
+					restoreRatio = 2660,
+					number = 0.892
 				}
 			},
 			{
@@ -117,8 +117,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.885,
-					restoreRatio = 2990
+					restoreRatio = 2990,
+					number = 0.885
 				}
 			},
 			{
@@ -143,8 +143,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.881,
-					restoreRatio = 3320
+					restoreRatio = 3320,
+					number = 0.881
 				}
 			},
 			{
@@ -169,8 +169,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.877,
-					restoreRatio = 3650
+					restoreRatio = 3650,
+					number = 0.877
 				}
 			},
 			{
@@ -195,8 +195,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.87,
-					restoreRatio = 3980
+					restoreRatio = 3980,
+					number = 0.87
 				}
 			},
 			{
@@ -221,8 +221,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.864,
-					restoreRatio = 4310
+					restoreRatio = 4310,
+					number = 0.864
 				}
 			},
 			{
@@ -247,8 +247,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.858,
-					restoreRatio = 4640
+					restoreRatio = 4640,
+					number = 0.858
 				}
 			},
 			{
@@ -273,8 +273,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.85,
-					restoreRatio = 5000
+					restoreRatio = 5000,
+					number = 0.85
 				}
 			},
 			{
@@ -290,9 +290,9 @@ return {
 			}
 		}
 	},
-	time = 10,
 	name = "",
 	init_effect = "jinengchufablue",
+	time = 10,
 	picture = "",
 	desc = "承受先锋伤害",
 	stack = 1,

@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDDAILYTASK1",
 	mode = 10,
+	id = "ISLANDDAILYTASK1",
 	map = {
 		{
 			100700,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			say = "多谢指挥官了……",
 			animation = "nod",
 			characterId = 100700,
 			subName = "林场管理员",
-			say = "多谢指挥官了……",
 			face2Face = {
 				{
 					0,
@@ -35,18 +35,18 @@ return {
 			}
 		},
 		{
+			say = "之后我会认真管理好这片林场的~",
 			subName = "林场管理员",
 			characterId = 100700,
-			say = "之后我会认真管理好这片林场的~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "这样大家就不会为木材发愁了。",
 			subName = "林场管理员",
 			characterId = 100700,
-			say = "这样大家就不会为木材发愁了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

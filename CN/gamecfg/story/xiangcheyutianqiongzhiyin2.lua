@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "theme-starsea-core",
 			sequence = {
@@ -22,8 +22,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -31,18 +31,18 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_503",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_503",
 			say = "一进入连接通道，提前得到联络的萨拉托加和孟菲斯等人立刻迎了上来。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "既然她们都有记得「美好世界」的存在，那么——",
@@ -96,10 +96,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "以此为基础，我们终于有了一份理论上可行的，能够让姐姐使用……或许能够以此唤醒姐姐的列克星敦级II型舰装技术。",
 			typewriter = {
 				speed = 0.05,
@@ -149,10 +149,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "总而言之，所有资料都已经转给你了，权限上的调整我也可以直接处理——如果你想亲自接手这件事的话。",
 			typewriter = {
 				speed = 0.05,
@@ -228,10 +228,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……你想直接用到姐姐身上么？",
 			typewriter = {
 				speed = 0.05,
@@ -268,10 +268,10 @@ return {
 			portrait = 102160,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
+			actorName = "孟菲斯",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "孟菲斯",
+			hidePaintObj = true,
 			say = "指挥官，这边走——",
 			typewriter = {
 				speed = 0.05,
@@ -279,28 +279,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tianqiong_cg0",
+			bgm = "story-memory-grief",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "星海基地-医疗湾-「海豚座」-U1M区",
-			bgm = "story-memory-grief",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -308,8 +308,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg0",
 			hidePaintObj = true,
 			say = "进入列克星敦的特护病房后，立刻感受到了一股扑面而来的冰冷。",
@@ -319,8 +319,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg0",
 			hidePaintObj = true,
 			say = "睡美人的医疗舱矗立在房间中心。",
@@ -330,8 +330,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg0",
 			hidePaintObj = true,
 			say = "无数冰冷的机器各司其职，维持着医疗舱的运作。",
@@ -341,8 +341,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg0",
 			hidePaintObj = true,
 			say = "而房间中的冰冷环境，又维持着这些机器的运作。",
@@ -352,8 +352,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg0",
 			hidePaintObj = true,
 			say = "一切都与记忆中相同，又与回忆中截然不同。",
@@ -363,20 +363,20 @@ return {
 			}
 		},
 		{
-			actor = 107020,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……我回来了，{playername}……我的指挥官",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -393,17 +393,17 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_tianqiong_cg0",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					1,
 					0
@@ -417,8 +417,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg0",
 			hidePaintObj = true,
 			say = "我摇了摇头，努力驱散了自「美好世界」中溢出的回忆。",
@@ -457,10 +457,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tianqiong_cg0",
-			portrait = 9705040,
-			dir = 1,
-			nameColor = "#FFC960",
 			actorName = "伊丽莎白女王·META",
+			dir = 1,
+			portrait = 9705040,
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（本王已经就位了，放心测试吧）",
 			typewriter = {
@@ -485,10 +485,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tianqiong_cg0",
-			portrait = 9705040,
-			dir = 1,
-			nameColor = "#FFC960",
 			actorName = "伊丽莎白女王·META",
+			dir = 1,
+			portrait = 9705040,
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（放心吧）",
 			typewriter = {
@@ -526,10 +526,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tianqiong_cg0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指令已确认。",
 			typewriter = {
 				speed = 0.05,
@@ -540,10 +540,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tianqiong_cg0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "提问：指挥官，你要参与接下来的II型舰装数据覆写试验吗？",
 			typewriter = {
 				speed = 0.05,
@@ -564,28 +564,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_starsea_core_1",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "星海基地-「银河之心」-X区",
-			bgm = "battle-eagleunion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -593,8 +593,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "TB作为星海主机，对于这里的各项调度确实得心应手。",
@@ -604,8 +604,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "当我抵达银河之心时，测试所需准备均已全部完成了。",
@@ -618,10 +618,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_starsea_core_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "正在启动银河之心，倒计时：3——",
 			typewriter = {
 				speed = 0.05,
@@ -629,8 +629,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "此刻，医疗舱调整了角度斜放在我的面前，我俯视着睡美人的面容。",
@@ -643,10 +643,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_starsea_core_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "2——",
 			typewriter = {
 				speed = 0.05,
@@ -693,28 +693,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_starsea_core_4",
+			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一瞬间的光芒闪过后，世界突然寂静无声。",
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -763,28 +763,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_starsea_core_4",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "砰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -831,8 +831,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_4",
 			hidePaintObj = true,
 			say = "空间陡然扭曲，领航员-TB失真的声音彻底消失了，医疗舱上的异常读数也开始飙升。",
@@ -842,8 +842,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_4",
 			hidePaintObj = true,
 			say = "不知为何，我的心中关于托瓦提到的“下一集”正在开始的预感愈发明显。",
@@ -855,12 +855,12 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "bg_starsea_core_4",
-			soundeffect = "event:/battle/boom2",
 			dir = 1,
+			bgName = "bg_starsea_core_4",
 			bgm = "theme-shallowoftheworld",
 			actor = 9705040,
 			nameColor = "#FFC960",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "稳住，本王来了。",
 			typewriter = {
@@ -868,17 +868,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -925,8 +925,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_4",
 			hidePaintObj = true,
 			say = "伴随着又一阵剧烈的扭曲，伊丽莎白的身影出现在空间中。",
@@ -939,10 +939,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_starsea_core_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "有趣……这里不是银河之心，你们已经被转移了。",
 			typewriter = {
 				speed = 0.05,
@@ -953,10 +953,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_starsea_core_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "空间扭曲是穿越奇异点产生的压力……别担心，你负责医疗舱那边。本王来稳住通道。",
 			typewriter = {
 				speed = 0.05,
@@ -977,8 +977,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_4",
 			hidePaintObj = true,
 			say = "我有些茫然的将目光放回到医疗舱上，医疗舱中的目光也正茫然地看着我。",
@@ -1001,28 +1001,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_starsea_core_4",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "砰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1155,8 +1155,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1185,28 +1185,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_starsea_core_4",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "砰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1253,8 +1253,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_4",
 			hidePaintObj = true,
 			say = "我手忙脚乱地应付着一道又一道安全验证，无数光点也随着空间扭曲凭空出现，而后聚集在医疗舱周围。",
@@ -1264,8 +1264,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_4",
 			hidePaintObj = true,
 			say = "终于，医疗舱开启了，光芒也在这一瞬间达到了极致。",
@@ -1275,8 +1275,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			hidePaintObj = true,
 			say = "光芒形成了一个茧。",
@@ -1285,8 +1285,8 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -1294,8 +1294,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			hidePaintObj = true,
 			say = "裹住了医疗舱，裹住了星海核心，也裹住了整个世界。",
@@ -1311,8 +1311,8 @@ return {
 			asideType = 4,
 			spacing = 30,
 			flashin = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					1,
 					0

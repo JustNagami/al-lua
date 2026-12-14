@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024鲁梅活动 剧情战 玩家即死处理",
 	time = 5,
+	name = "2024鲁梅活动 剧情战 玩家即死处理",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

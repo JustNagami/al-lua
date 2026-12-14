@@ -90,9 +90,9 @@ function var_0_4.generateBuff(arg_5_0, arg_5_1, arg_5_2, arg_5_3)
 		},
 		name = "代码生成buff",
 		init_effect = "jinengchufablue",
-		stack = 1,
 		picture = "",
-		last_effect = "",
-		desc = "代码生成buff-指定属性减伤"
+		desc = "代码生成buff-指定属性减伤",
+		stack = 1,
+		last_effect = ""
 	}
 end

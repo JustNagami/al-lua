@@ -14,8 +14,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "airPower",
-				number = 150
+				number = 150,
+				attr = "airPower"
 			}
 		},
 		{
@@ -26,8 +26,8 @@ return {
 			},
 			arg_list = {
 				quota = 3,
-				target = "TargetSelf",
-				skill_id = 16792
+				skill_id = 16792,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -40,8 +40,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 150
+					number = 150,
+					attr = "airPower"
 				}
 			},
 			{
@@ -52,35 +52,8 @@ return {
 				},
 				arg_list = {
 					quota = 3,
-					target = "TargetSelf",
-					skill_id = 16792
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onStack"
-				},
-				arg_list = {
-					attr = "airPower",
-					number = 180
-				}
-			},
-			{
-				type = "BattleBuffCastSkill",
-				trigger = {
-					"onAttach",
-					"onStack"
-				},
-				arg_list = {
-					quota = 3,
-					target = "TargetSelf",
-					skill_id = 16792
+					skill_id = 16792,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -94,8 +67,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 210
+					number = 180,
+					attr = "airPower"
 				}
 			},
 			{
@@ -106,8 +79,8 @@ return {
 				},
 				arg_list = {
 					quota = 3,
-					target = "TargetSelf",
-					skill_id = 16792
+					skill_id = 16792,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -121,8 +94,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 250
+					number = 210,
+					attr = "airPower"
 				}
 			},
 			{
@@ -133,8 +106,8 @@ return {
 				},
 				arg_list = {
 					quota = 3,
-					target = "TargetSelf",
-					skill_id = 16792
+					skill_id = 16792,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -148,8 +121,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 280
+					number = 250,
+					attr = "airPower"
 				}
 			},
 			{
@@ -160,8 +133,8 @@ return {
 				},
 				arg_list = {
 					quota = 3,
-					target = "TargetSelf",
-					skill_id = 16792
+					skill_id = 16792,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -175,8 +148,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 310
+					number = 280,
+					attr = "airPower"
 				}
 			},
 			{
@@ -187,8 +160,8 @@ return {
 				},
 				arg_list = {
 					quota = 3,
-					target = "TargetSelf",
-					skill_id = 16792
+					skill_id = 16792,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -202,8 +175,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 350
+					number = 310,
+					attr = "airPower"
 				}
 			},
 			{
@@ -214,8 +187,8 @@ return {
 				},
 				arg_list = {
 					quota = 3,
-					target = "TargetSelf",
-					skill_id = 16792
+					skill_id = 16792,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -229,8 +202,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 390
+					number = 350,
+					attr = "airPower"
 				}
 			},
 			{
@@ -241,8 +214,8 @@ return {
 				},
 				arg_list = {
 					quota = 3,
-					target = "TargetSelf",
-					skill_id = 16792
+					skill_id = 16792,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -256,8 +229,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 430
+					number = 390,
+					attr = "airPower"
 				}
 			},
 			{
@@ -268,8 +241,8 @@ return {
 				},
 				arg_list = {
 					quota = 3,
-					target = "TargetSelf",
-					skill_id = 16792
+					skill_id = 16792,
+					target = "TargetSelf"
 				}
 			}
 		}
@@ -283,8 +256,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 500
+					number = 430,
+					attr = "airPower"
 				}
 			},
 			{
@@ -295,20 +268,47 @@ return {
 				},
 				arg_list = {
 					quota = 3,
-					target = "TargetSelf",
-					skill_id = 16792
+					skill_id = 16792,
+					target = "TargetSelf"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onStack"
+				},
+				arg_list = {
+					number = 500,
+					attr = "airPower"
+				}
+			},
+			{
+				type = "BattleBuffCastSkill",
+				trigger = {
+					"onAttach",
+					"onStack"
+				},
+				arg_list = {
+					quota = 3,
+					skill_id = 16792,
+					target = "TargetSelf"
+				}
+			}
+		}
+	},
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 16793,
+	time = 0,
 	picture = "",
 	desc = "提高航空属性",
 	stack = 3,
-	id = 16793,
+	color = "red",
 	icon = 16790,
 	last_effect = ""
 }

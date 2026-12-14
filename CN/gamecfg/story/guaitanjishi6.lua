@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_584",
+			bgm = "theme-hospitalnight-mystic",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "好不容易摆脱了{namecode:420:U-110}的袭击后，我游回了岸边。",
-			bgm = "theme-hospitalnight-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_153",
 			hidePaintObj = true,
 			say = "正当我沿着河岸四处搜寻时，被树丛掩护下一处格格不入的景象吸引了注意——",
@@ -79,17 +79,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_153",
 			hidePaintObj = true,
 			say = "在成片的树木与山石之间，竟突兀地嵌着一段混凝土隧道。",
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_153",
 			hidePaintObj = true,
 			say = "隧道尽头是一扇厚重的金属门，此刻，那扇门正敞开了一道可供人通过的缝隙。",
@@ -158,9 +158,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_543",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "穿过金属门后，我来到了一条狭长的走廊。",
 			typewriter = {
@@ -168,17 +168,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -190,8 +190,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			hidePaintObj = true,
 			say = "走廊两侧堆满了杂物，废弃的布景板、缠成一团的电线，还有几台不知用途的设备。",
@@ -214,8 +214,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			hidePaintObj = true,
 			say = "带着疑问，我一边寻找同伴的踪迹，一边继续向通道深处走去。",
@@ -225,8 +225,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			hidePaintObj = true,
 			say = "没过多久，一扇半掩着的门出现在了走廊尽头——",
@@ -239,26 +239,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "普利茅斯——圣塔菲——{namecode:496:Z11}——！你们在么？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -270,8 +270,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "呼喊声在偌大的房间里回荡着，却没有得到任何回应。",
@@ -281,8 +281,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "房间中摆满了大大小小的监视屏幕，在这里可以随时监视山庄里的各个地点。",
@@ -318,8 +318,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "四处打量时，视线落在了桌上。",
@@ -355,8 +355,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "随着房门重新关上，监控室内恢复了寂静。",
@@ -371,9 +371,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "场务组长",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			bgm = "story-richang-13",
 			actorName = "{namecode:498:Z13}",
+			bgm = "story-richang-13",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
@@ -387,8 +387,8 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "场务",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "格里芬",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官怎么跑到后台来了……？！",
 			typewriter = {
@@ -402,8 +402,8 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "场务组长",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "{namecode:498:Z13}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我怎么知道！这里明明已经够隐蔽了啊！正常来说不可能被发现才对……",
 			typewriter = {
@@ -417,8 +417,8 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "场务",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "抚顺",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我、我们先出去吧……这里面，实在太挤了……",
 			typewriter = {
@@ -427,23 +427,23 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
-			say = "“轰”的一声巨响，房间角落的储物柜柜门应声弹开，挤成一团的几人从里面狼狈地滚了出来。",
 			soundeffect = "event:/ui/baozha1",
+			say = "“轰”的一声巨响，房间角落的储物柜柜门应声弹开，挤成一团的几人从里面狼狈地滚了出来。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 501090,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "场务",
 			dir = 1,
+			actor = 501090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "咳、咳……！总之，先想办法避免指挥官走得更深吧！",
@@ -485,11 +485,11 @@ return {
 		{
 			portrait = 201151,
 			side = 2,
-			bgName = "star_level_bg_136",
 			factiontag = "护士",
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_136",
 			actorName = "格里芬",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "先套上……胳膊伸出来……扣上扣子……",
 			typewriter = {
@@ -497,17 +497,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -524,8 +524,8 @@ return {
 			bgName = "star_level_bg_136",
 			factiontag = "护士",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "格里芬",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "很好，截至目前都很顺利！得再快一点……呜哇？！",
 			typewriter = {
@@ -539,8 +539,8 @@ return {
 			bgName = "star_level_bg_136",
 			factiontag = "护士",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "格里芬",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "扣子都崩掉了？！还有上衣下摆也——",
 			typewriter = {
@@ -549,8 +549,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
 			say = "沿着走廊继续前进后，我看到了一间挂着“员工专用”门牌的房间，少女的声音从里面传来。",
@@ -565,8 +565,8 @@ return {
 			bgName = "star_level_bg_136",
 			factiontag = "护士",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "格里芬",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "{namecode:498:Z13}——这不是我的尺码啊——",
 			typewriter = {
@@ -580,8 +580,8 @@ return {
 			bgName = "star_level_bg_136",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "我推门进去，果然看到了手忙脚乱的格里芬。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -612,12 +612,12 @@ return {
 			}
 		},
 		{
-			actor = 201151,
 			side = 2,
 			bgName = "star_level_bg_136",
 			factiontag = "护士",
 			dir = 1,
 			optionFlag = 1,
+			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "指挥官好贴心……不、不对，不行！别走！！",
 			typewriter = {
@@ -626,12 +626,12 @@ return {
 			}
 		},
 		{
-			actor = 201151,
 			side = 2,
 			bgName = "star_level_bg_136",
 			factiontag = "护士",
 			dir = 1,
 			optionFlag = 2,
+			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "需要帮助？呃……啊！没、没错哦！",
 			typewriter = {
@@ -671,11 +671,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_136",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……当然可以。",
 			typewriter = {
 				speed = 0.05,
@@ -688,8 +688,8 @@ return {
 			bgName = "star_level_bg_136",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "格里芬见状便安心地背过身，让我帮她整理腰身附近有些起皱的白色丝袜。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -700,10 +700,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "不过，这身装扮……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -715,8 +715,8 @@ return {
 			bgName = "star_level_bg_136",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "我顺势靠近，通过整理丝袜的动作，达成了限制对方行为的目的。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -727,10 +727,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "你是和华丽一伙的护士？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -756,8 +756,8 @@ return {
 			bgName = "star_level_bg_136",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "格里芬愣了一下，在察觉到我这番行动的意图后，她瞬间涨红了脸猛地摇头否认。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -781,10 +781,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "真的不是么？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -794,11 +794,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_136",
-			actor = 201151,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "指尖在软软的肚肉上弹出一节音符， 少女紧张的喘息也再难抑制。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -836,11 +836,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_136",
-			actor = 201151,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201151,
 			nameColor = "#A9F548FF",
 			say = "虽然还有些刻意，但看她慌张的样子，似乎并没有敌意，于是我稍稍放松了钳制。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -858,17 +858,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -876,14 +876,14 @@ return {
 			}
 		},
 		{
-			actor = 201151,
 			side = 2,
 			bgName = "star_level_bg_136",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "一边说着，我一边随手从旁边的衣架上拿起了几件明显可疑的服装。",
 			hideRecordIco = true,
+			actor = 201151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "一边说着，我一边随手从旁边的衣架上拿起了几件明显可疑的服装。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -946,14 +946,14 @@ return {
 			}
 		},
 		{
-			actor = 201151,
 			side = 2,
 			bgName = "star_level_bg_136",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "正当我还想继续询问时，一双手从身后抓住了我——几乎是一瞬间，攻守易势。",
 			hideRecordIco = true,
+			actor = 201151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "正当我还想继续询问时，一双手从身后抓住了我——几乎是一瞬间，攻守易势。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

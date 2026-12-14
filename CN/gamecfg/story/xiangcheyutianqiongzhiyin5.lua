@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_port_ny_future",
+			bgm = "story-dailyfuture-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在强压下心中的疑问后，我与列克星敦乘坐轨道车抵达了城市的中心商业区。",
-			bgm = "story-dailyfuture-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,8 +22,8 @@ return {
 				3
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -31,8 +31,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			hidePaintObj = true,
 			say = "一路之上所见的景色令我震惊。",
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			hidePaintObj = true,
 			say = "记录也好、模拟也罢，我从未见过NY港如此繁华的一面。",
@@ -53,8 +53,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			hidePaintObj = true,
 			say = "而且，一直到我们抵达目的地下车，海伦娜的剧本（如果存在这样一个剧本的话）都没有出现下一步。",
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			hidePaintObj = true,
 			say = "没有突如其来的电话，没有偶遇的熟人，除了列克星敦同样困惑地跟在我身边之外，一切都是如此波澜不惊。",
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			hidePaintObj = true,
 			say = "我们就如同雨滴入海一般，悄然融入了这座繁忙的大都市中。",
@@ -86,27 +86,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_port_ny_future",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_port_ny_future",
 			say = "在商业街上闲逛了一段时间后——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -117,10 +117,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，今天的头版头条有些奇怪哦……你看。",
 			typewriter = {
 				speed = 0.05,
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			hidePaintObj = true,
 			say = "不知何时从街边店铺买了一个平板显示设备的列克星敦打开了其中的新闻板块。",
@@ -191,27 +191,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_134",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_134",
 			say = "一瞬间，我抓住了思绪的海洋中游过的细小鳞光。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -219,13 +219,13 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			bgm = "theme-aostelab",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -270,17 +270,17 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……我想起来了，那是一次关于世界大战的集体梦境？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -304,10 +304,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错！你开始恢复记忆了么！",
 			typewriter = {
 				speed = 0.05,
@@ -331,10 +331,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "太好了，真是太好了……",
 			typewriter = {
 				speed = 0.05,
@@ -342,8 +342,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			hidePaintObj = true,
 			say = "列克星敦露出了发自真心的笑容，不过随即变得严肃起来。",
@@ -356,10 +356,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这样的话……指挥官，我们所处的现状可能比我们之前以为的还要诡异哦。",
 			typewriter = {
 				speed = 0.05,
@@ -396,10 +396,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如果「理查德事件」尚未发生，又怎么会有第二次萨默斯对峙……怎么会有第一次大晕厥的记录呢？",
 			typewriter = {
 				speed = 0.05,
@@ -423,10 +423,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "联合理事会是为了统合全人类的资源对抗X，而建立的跨阵营组织……怎么会在现在出现呢？",
 			typewriter = {
 				speed = 0.05,
@@ -463,10 +463,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错~不愧是我的指挥官。",
 			typewriter = {
 				speed = 0.05,
@@ -503,10 +503,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "有的，稍等哦……",
 			typewriter = {
 				speed = 0.05,
@@ -514,13 +514,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_port_ny_future",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "嘟——",
 			soundeffect = "event:/ui/didi",
+			say = "嘟——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -530,10 +530,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咦……？是空号……",
 			typewriter = {
 				speed = 0.05,
@@ -544,10 +544,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "糟糕……难道他们现在用的是和以前不一样的号码？",
 			typewriter = {
 				speed = 0.05,
@@ -589,10 +589,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘿嘿~我猜你就会这么说。",
 			typewriter = {
 				speed = 0.05,
@@ -603,10 +603,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "——事已至此，先吃饭吧。",
 			typewriter = {
 				speed = 0.05,
@@ -614,8 +614,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			hidePaintObj = true,
 			say = "列克星敦突然昂首挺胸，右手前揽，摆出了一副老成的样子。",
@@ -654,10 +654,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么——我们吃饭的店选在哪里呢？",
 			typewriter = {
 				speed = 0.05,
@@ -678,14 +678,14 @@ return {
 			}
 		},
 		{
-			actor = 107020,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "听萨拉说，最近中心区入驻了一家东煌风餐厅哦。",
 			bgm = "story-date-light",
+			actor = 107020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "听萨拉说，最近中心区入驻了一家东煌风餐厅哦。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -697,17 +697,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -731,10 +731,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "明天下了课之后，我们去试试怎么样~？",
 			typewriter = {
 				speed = 0.05,
@@ -742,9 +742,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_134",
+			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我又一次抓住了那片细小的鳞光。",
 			typewriter = {
@@ -752,17 +752,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -778,11 +778,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_port_NY_future",
-			portrait = "zhihuiguan",
-			actorName = "{playername}&列克星敦II",
-			actor = 107160,
 			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
+			bgName = "bg_port_NY_future",
+			actor = 107160,
+			actorName = "{playername}&列克星敦II",
 			hidePaintObj = true,
 			say = "要不然去云厢三味？\n云厢三味怎么样~！",
 			typewriter = {
@@ -790,17 +790,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -811,10 +811,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_port_NY_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼呼~英雄所见略同呢~",
 			typewriter = {
 				speed = 0.05,
@@ -825,10 +825,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_NY_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那我先打个电话预订一下，然后我们就——出发~",
 			typewriter = {
 				speed = 0.05,

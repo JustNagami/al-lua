@@ -9,10 +9,10 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillHeal",
-			casterAniEffect = "",
-			target_choise = "TargetHelpLeastHPRatio",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillHeal",
+			target_choise = "TargetHelpLeastHPRatio",
 			arg_list = {
 				maxHPRatio = 0.035
 			}
@@ -21,10 +21,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetHelpLeastHPRatio",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetHelpLeastHPRatio",
 				arg_list = {
 					maxHPRatio = 0.035
 				}
@@ -34,10 +34,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetHelpLeastHPRatio",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetHelpLeastHPRatio",
 				arg_list = {
 					maxHPRatio = 0.04
 				}
@@ -47,10 +47,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetHelpLeastHPRatio",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetHelpLeastHPRatio",
 				arg_list = {
 					maxHPRatio = 0.045
 				}
@@ -60,10 +60,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetHelpLeastHPRatio",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetHelpLeastHPRatio",
 				arg_list = {
 					maxHPRatio = 0.05
 				}
@@ -73,10 +73,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetHelpLeastHPRatio",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetHelpLeastHPRatio",
 				arg_list = {
 					maxHPRatio = 0.055
 				}
@@ -86,10 +86,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetHelpLeastHPRatio",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetHelpLeastHPRatio",
 				arg_list = {
 					maxHPRatio = 0.06
 				}
@@ -99,10 +99,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetHelpLeastHPRatio",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetHelpLeastHPRatio",
 				arg_list = {
 					maxHPRatio = 0.065
 				}
@@ -112,10 +112,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetHelpLeastHPRatio",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetHelpLeastHPRatio",
 				arg_list = {
 					maxHPRatio = 0.07
 				}
@@ -125,10 +125,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetHelpLeastHPRatio",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetHelpLeastHPRatio",
 				arg_list = {
 					maxHPRatio = 0.075
 				}
@@ -138,10 +138,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillHeal",
-				casterAniEffect = "",
-				target_choise = "TargetHelpLeastHPRatio",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillHeal",
+				target_choise = "TargetHelpLeastHPRatio",
 				arg_list = {
 					maxHPRatio = 0.08
 				}
@@ -151,8 +151,8 @@ return {
 	uiEffect = "",
 	name = "",
 	cd = 0,
-	castCV = "skill",
-	id = 190120,
 	picture = "0",
-	desc = ""
+	desc = "",
+	id = 190120,
+	castCV = "skill"
 }

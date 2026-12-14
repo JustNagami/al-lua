@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DTOUCH1804",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DTOUCH1804",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 20220,
-			say = "只要是您喜欢的，天狼星都可以……///",
 			voice = "event:/dorm/Tianlangxing_dorm3d_tone1/drom3d_sirus_ik_gift2_tone6",
+			actorName = 20220,
+			nameColor = "#FFFFFF",
+			say = "只要是您喜欢的，天狼星都可以……///",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

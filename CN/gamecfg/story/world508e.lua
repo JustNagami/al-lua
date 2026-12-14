@@ -1,18 +1,18 @@
 return {
-	id = "WORLD508E",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD508E",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
+			bgm = "battle-ashes-theme",
 			actor = 107090,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "余烬的火力还……真是夸张…………我们全员加起来的航空火力都无法跟余烬的{namecode:94}相提并论……",
-			bgm = "battle-ashes-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -26,8 +26,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			say = "不过我们和余烬方舟的火力差不多哦！",
 			typewriter = {
 				speed = 0.05,
@@ -57,8 +57,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			say = "嘿嘿，作战收获情报加一条~",
 			typewriter = {
 				speed = 0.05,
@@ -73,8 +73,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107090,
 			dir = 1,
+			actor = 107090,
 			say = "就是这条情报在这种场合下真不知道应该算好消息还是坏消息……",
 			typewriter = {
 				speed = 0.05,
@@ -101,14 +101,14 @@ return {
 			}
 		},
 		{
-			actor = 900287,
 			side = 2,
-			nameColor = "#ff5c5c",
 			dir = 1,
+			actor = 900287,
+			nameColor = "#ff5c5c",
 			say = "此处实验舰队呈现出高于预测值的战斗力，十分有趣的现象。",
 			flashout = {
-				black = true,
 				dur = 0.25,
+				black = true,
 				alpha = {
 					0,
 					1

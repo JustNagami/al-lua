@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-antix-past",
 			side = 2,
 			bgName = "star_level_bg_538",
+			soundeffect = "event:/battle/boom2",
+			bgm = "story-antix-past",
 			nameColor = "#A9F548FF",
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "战斗从黄昏打至深夜，又从深夜打至黎明。",
 			typewriter = {
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "在这期间，各战区尽一切可能消耗着天外之兽群的力量，活动空间也在被一步步压缩着。",
 			typewriter = {
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "好消息是，经过一夜的战斗，几乎全部的敌人都将蔷薇塔作为了进攻目标，满月之蕾周边的尸体已经不再增加了。",
 			typewriter = {
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "坏消息是，位于蔷薇塔周边战区内的天外之兽尸体越积越多，拟态物随时可能出现。",
 			typewriter = {
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "如今，天将破晓。狮与伊丽莎白·META都已经退回了第一战区内构建新的方向，构建者也将大部分精力转移了过去。",
 			typewriter = {
@@ -126,8 +126,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "我与D小姐也计划跟随构建者的机体一同返回了。",
 			typewriter = {
@@ -139,8 +139,8 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_538",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#A9F548FF",
 			say = "哇啊啊啊啊啊——助手助手助手！",
 			typewriter = {
@@ -149,8 +149,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -197,27 +197,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
-			say = "透过指挥中枢的大屏幕，我看到了拟态物从尸骸之中诞生的瞬间。",
 			bgm = "theme-objectx-spread",
+			say = "透过指挥中枢的大屏幕，我看到了拟态物从尸骸之中诞生的瞬间。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -236,8 +236,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3.7,
 					name = "unknownV_siren_hangmu",
+					time = 3.7,
 					spine = {
 						action = "move",
 						scale = 1
@@ -254,8 +254,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "unknownV_siren_boss01",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -272,8 +272,8 @@ return {
 					}
 				},
 				{
-					time = 3.5,
 					name = "unknownV_siren_qingxun",
+					time = 3.5,
 					spine = {
 						action = "move",
 						scale = 1
@@ -290,8 +290,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_siren_zhanlie",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -321,8 +321,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3.7,
 					name = "unknownV_siren_hangmu",
+					time = 3.7,
 					spine = {
 						action = "move",
 						scale = 1
@@ -339,8 +339,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "unknownV_siren_boss01",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -357,8 +357,8 @@ return {
 					}
 				},
 				{
-					time = 3.5,
 					name = "unknownV_siren_qingxun",
+					time = 3.5,
 					spine = {
 						action = "move",
 						scale = 1
@@ -375,8 +375,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_siren_zhanlie",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -406,8 +406,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3.7,
 					name = "unknownV_siren_hangmu",
+					time = 3.7,
 					spine = {
 						action = "move",
 						scale = 1
@@ -424,8 +424,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "unknownV_siren_boss01",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -442,8 +442,8 @@ return {
 					}
 				},
 				{
-					time = 3.5,
 					name = "unknownV_siren_qingxun",
+					time = 3.5,
 					spine = {
 						action = "move",
 						scale = 1
@@ -460,8 +460,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_siren_zhanlie",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -491,17 +491,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -559,8 +559,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "好巧不巧，这批拟态物最先出现在了距离构建者指挥中枢较近的位置上。",
 			typewriter = {

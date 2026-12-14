@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025列克星敦II活动 剧情战6 我方回血",
 	init_effect = "",
+	name = "2025列克星敦II活动 剧情战6 我方回血",
+	time = 0,
 	stack = 1,
 	id = 201682,
 	picture = "",
@@ -13,9 +13,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 201682,
 				time = 1,
-				target = "TargetSelf",
-				skill_id = 201682
+				target = "TargetSelf"
 			}
 		},
 		{

@@ -10,15 +10,15 @@ return {
 				},
 				fingerPos = {
 					posY = -90,
-					posX = -90,
-					rotateY = 180
+					rotateY = 180,
+					posX = -90
 				}
 			},
 			style = {
 				text = "点击奖励按钮可以选择已通过的关卡哟~",
 				mode = 1,
-				posY = 230,
 				dir = 1,
+				posY = 230,
 				posX = 540
 			}
 		}

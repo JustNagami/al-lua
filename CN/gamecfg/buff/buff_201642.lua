@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025信标BOSS 约克城meta 周期性降低防空与机动",
 	init_effect = "",
+	name = "2025信标BOSS 约克城meta 周期性降低防空与机动",
+	time = 0,
 	stack = 1,
 	id = 201642,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201643,
-				target = "TargetSelf",
-				time = 5
+				time = 5,
+				target = "TargetSelf"
 			}
 		}
 	}

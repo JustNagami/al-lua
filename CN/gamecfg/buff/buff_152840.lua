@@ -16,10 +16,10 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				minWeaponNumber = 1,
-				target = "TargetSelf",
 				skill_id = 152842,
+				minWeaponNumber = 1,
 				check_weapon = true,
+				target = "TargetSelf",
 				label = {
 					"IJN"
 				}
@@ -31,11 +31,11 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
+				skill_id = 152842,
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				nationality = 3,
 				exceptCaster = true,
-				skill_id = 152842,
+				target = "TargetSelf",
 				check_target = {
 					"TargetAllHelp",
 					"TargetNationality"
@@ -56,12 +56,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 152840,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152840,
+	color = "yellow",
 	icon = 152840,
 	last_effect = ""
 }

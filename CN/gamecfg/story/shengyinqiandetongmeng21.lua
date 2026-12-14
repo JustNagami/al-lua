@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-theme-sardinia",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,19 +32,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_305",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_305",
 			say = "本日是平凡无奇的一天，昨日的太阳照常落下，今朝的太阳照常升起。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "本日又是充满希望的一天，因为——",
@@ -63,11 +63,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "撒丁尼亚联盟",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "手头的教堂天顶壁画，终于完工了——！",
@@ -164,11 +164,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "撒丁尼亚联盟",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那叫“路灯”~！这场景可是圣座冕下在梦里亲自展现给我的哦！",
@@ -205,8 +205,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "拉斐尔和卡尔杜齐一边闲聊着，一边向着教堂外走去。",
@@ -216,8 +216,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "逐渐地，她们听到了愈发浓烈的惊呼声。",
@@ -227,11 +227,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "撒丁尼亚联盟",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……街道上出现骚动了？还是来什么马戏团了？",
@@ -270,27 +270,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_shenguang_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_shenguang_2",
 			say = "拉斐尔和卡尔杜齐登上了大教堂最高的塔楼。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -298,8 +298,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_2",
 			hidePaintObj = true,
 			say = "太阳依然高高挂在空中，但是一片浓厚的黑暗也在空中蔓延开来。",
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_2",
 			hidePaintObj = true,
 			say = "光明与黑暗，彼此泾渭分明，就像在以整个天空作画。",
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_2",
 			hidePaintObj = true,
 			say = "光与暗的分界线上，漂浮着巨大的王座。",
@@ -331,8 +331,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_2",
 			hidePaintObj = true,
 			say = "王座上的身影难以辨认，但是其声音却极其洪亮，在整个撒丁尼亚联盟的上空回荡着。",
@@ -342,8 +342,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_underheaven_cg3",
 			mode = 1,
+			bgName = "bg_underheaven_cg3",
 			sequence = {
 				{
 					"",
@@ -351,17 +351,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -369,8 +369,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "马可波罗",
+			side = 2,
 			bgName = "bg_underheaven_cg3",
 			factiontag = "「圣座」",
 			dir = 1,
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "马可波罗",
+			side = 2,
 			bgName = "bg_underheaven_cg3",
 			factiontag = "「圣座」",
 			dir = 1,
@@ -397,13 +397,13 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "马可波罗",
 			side = 2,
 			bgName = "bg_underheaven_cg3",
 			factiontag = "「圣座」",
 			dir = 1,
 			fontsize = 60,
-			actorName = "马可波罗",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你们的圣座——回来了！",
 			typewriter = {

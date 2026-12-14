@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "FUSANG4",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "FUSANG4",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"在樱花纷飞的那天之后\n\n<size=45>四  约定</size>",
@@ -17,17 +17,17 @@ return {
 			}
 		},
 		{
-			actor = 305010,
-			side = 2,
 			bgName = "bg_main_day",
-			nameColor = "#a9f548",
+			side = 2,
 			dir = 1,
 			bgmDelay = 2,
-			say = "「现在正带着殿下去空地」……殿下，这样发就好了吗？",
 			bgm = "story-1",
+			actor = 305010,
+			nameColor = "#a9f548",
+			say = "「现在正带着殿下去空地」……殿下，这样发就好了吗？",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_main_day",
 			dir = 1,
 			say = "在去空地的路上教了她如何发电子邮件。现在的{namecode:78}似乎已经能写出一封正常的邮件了。",
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_main_day",
 			dir = 1,
 			say = "{namecode:78}突然停住脚步，抬头望向了远方。",
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_main_day",
 			dir = 1,
 			say = "顺着{namecode:78}的视线看去——映入眼帘的是神社后山盛放的樱花。",
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_main_day",
 			dir = 1,
 			say = "边走边聊，不知不觉抵达了目的地。闲置的空地就在神社入口处鸟居的旁边。",
@@ -192,11 +192,11 @@ return {
 			}
 		},
 		{
-			actor = 305010,
 			side = 2,
 			bgName = "bg_main_day",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 305010,
+			nameColor = "#a9f548",
 			say = "怎么样？建补给仓库的话，这么一大片的土地应该没问题吧？",
 			typewriter = {
 				speed = 0.05,
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_main_day",
 			dir = 1,
 			say = "突如其来的约会邀请令人有些措手不及……一边感受着心脏的狂跳，一边缓缓点了点头。",
@@ -300,8 +300,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_main_day",
-			actor = 306070,
 			dir = 1,
+			actor = 306070,
 			nameColor = "#a9f548",
 			say = "——是指挥官吗？{namecode:78}也在啊。",
 			typewriter = {
@@ -333,8 +333,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_main_day",
-			actor = 306070,
 			dir = 1,
+			actor = 306070,
 			nameColor = "#a9f548",
 			say = "没错！倒是你们在这片荒凉的空地上做什么……？",
 			typewriter = {
@@ -347,8 +347,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#a9f548",
 			side = 2,
+			nameColor = "#a9f548",
 			bgName = "bg_main_day",
 			dir = 1,
 			say = "——哔哔哔♪",
@@ -367,11 +367,11 @@ return {
 			}
 		},
 		{
-			actor = 305010,
 			side = 2,
 			bgName = "bg_main_day",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 305010,
+			nameColor = "#a9f548",
 			say = "呀！",
 			typewriter = {
 				speed = 0.05,
@@ -383,8 +383,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -393,8 +393,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_main_day",
 			dir = 1,
 			say = "大概是被突然响起的提示音吓了一跳，{namecode:78}突然紧紧的抱了过来……！",
@@ -443,8 +443,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_main_day",
-			actor = 306070,
 			dir = 1,
+			actor = 306070,
 			nameColor = "#a9f548",
 			say = "{namecode:78}、{namecode:78}……差不多该放开指挥官了……",
 			typewriter = {
@@ -473,8 +473,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_main_day",
 			dir = 1,
 			say = "{namecode:78}迅速挪开了紧贴着的身体。不知道是不是错觉，她的耳朵似乎有些红。",
@@ -504,8 +504,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_main_day",
 			dir = 1,
 			say = "说完，{namecode:78}便和{namecode:179}一起穿过鸟居离开了。",
@@ -519,8 +519,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_main_day",
 			dir = 1,
 			blackBg = true,

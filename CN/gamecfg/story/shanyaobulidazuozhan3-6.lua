@@ -4,14 +4,14 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -31,13 +31,13 @@ return {
 			}
 		},
 		{
-			actorName = "恐怖大魔王？",
+			nameColor = "#FF9B93",
 			side = 2,
-			bgName = "star_level_bg_596",
 			factiontag = "demon★king",
+			bgName = "star_level_bg_596",
 			bgm = "theme-vanguard",
 			actor = 900233,
-			nameColor = "#FF9B93",
+			actorName = "恐怖大魔王？",
 			hidePaintObj = true,
 			say = "桀桀桀，到此为止了！",
 			typewriter = {
@@ -45,9 +45,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -55,11 +55,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这句词已经听过两遍了……",
@@ -73,9 +73,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "demon★king",
-			actorName = "恐怖大魔王？",
-			actor = 900233,
 			nameColor = "#FF9B93",
+			actor = 900233,
+			actorName = "恐怖大魔王？",
 			hidePaintObj = true,
 			say = "咳……这个万能魔方，可是强者的象征啊！",
 			typewriter = {
@@ -88,9 +88,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "demon★king",
-			actorName = "恐怖大魔王？",
-			actor = 900233,
 			nameColor = "#FF9B93",
+			actor = 900233,
+			actorName = "恐怖大魔王？",
 			hidePaintObj = true,
 			say = "和我这个恐怖大魔王最般配了！所以这个万能魔方我非拿不可！",
 			typewriter = {
@@ -104,11 +104,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "休想！你这个邪恶的大魔王，我们今天就要粉碎你的阴谋！",
@@ -118,11 +118,11 @@ return {
 			}
 		},
 		{
-			actor = 100002,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "magic★buli",
 			dir = 1,
+			actor = 100002,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "为了爱与和平与友谊与正义与胜利，代表buli消灭你——！",
@@ -141,9 +141,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "demon★king",
-			actorName = "恐怖大魔王？",
-			actor = 900233,
 			nameColor = "#FF9B93",
+			actor = 900233,
+			actorName = "恐怖大魔王？",
 			hidePaintObj = true,
 			say = "哼！所谓胜兵必骄，骄兵必败！",
 			typewriter = {
@@ -152,11 +152,11 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "demon★king",
-			side = 2,
+			actor = 900233,
 			actorName = "恐怖大魔王？",
 			hidePaintObj = true,
 			say = "你们已经连赢了两场，接下来的胜负还不好说呢！",
@@ -170,9 +170,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "demon★king",
-			actorName = "恐怖大魔王？",
-			actor = 900233,
 			nameColor = "#FF9B93",
+			actor = 900233,
+			actorName = "恐怖大魔王？",
 			hidePaintObj = true,
 			say = "吃我一招——！",
 			typewriter = {

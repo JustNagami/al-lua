@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"{namecode:66}的修行\n\n<size=45>五　预料外的协作</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
-			say = "周日，如约来到了{namecode:66:高雄}的宿舍。",
 			bgm = "story-richang-5",
+			say = "周日，如约来到了{namecode:66:高雄}的宿舍。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "一推开门，就感受到了扑面而来的香气。",
@@ -40,10 +40,10 @@ return {
 			portrait = 303110,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
+			actorName = "{namecode:66}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:66}",
+			hidePaintObj = true,
 			say = "指挥官，您来了？请先随便坐吧。",
 			typewriter = {
 				speed = 0.05,
@@ -60,10 +60,10 @@ return {
 			portrait = 303110,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
+			actorName = "{namecode:66}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:66}",
+			hidePaintObj = true,
 			say = "没错，我感觉对于平衡与和谐之美又有了些新的体悟。",
 			typewriter = {
 				speed = 0.05,
@@ -73,28 +73,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_109",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，请用茶。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -105,10 +105,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不得不说，这次选择的修行内容真是对我帮助良多。",
 			typewriter = {
 				speed = 0.05,
@@ -119,10 +119,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "从食材的挑选到配料的准备，再到菜谱的研究……烹饪这项技艺确实是十分深奥呢。",
 			typewriter = {
 				speed = 0.05,
@@ -181,10 +181,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咳、咳咳……",
 			typewriter = {
 				speed = 0.05,
@@ -208,10 +208,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "比如，盐与糖是一对性质完全相反的调味料。",
 			typewriter = {
 				speed = 0.05,
@@ -235,10 +235,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而在做甜品的时候加入适量的盐，也会让甜品更加甜美。",
 			typewriter = {
 				speed = 0.05,
@@ -249,10 +249,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "在这其中，不就蕴含着关于和谐与平衡的道理么？",
 			typewriter = {
 				speed = 0.05,
@@ -263,10 +263,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "就像武道一样，挥砍与格挡，进攻与防御。一招一式，一呼一吸——",
 			typewriter = {
 				speed = 0.05,
@@ -274,8 +274,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "不知为何，话题从烹饪回到了{namecode:66:高雄}最擅长的武道环节。",
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "在烟雾缭绕中，{namecode:66:高雄}的种种体悟似乎额外多了一份禅意。",
@@ -321,10 +321,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊……糟、糟糕！",
 			typewriter = {
 				speed = 0.05,
@@ -335,10 +335,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官在此稍等，我这就去抢救一下！",
 			typewriter = {
 				speed = 0.05,
@@ -358,28 +358,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_606",
+			bgm = "story-richang-9",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一段时间后——",
-			bgm = "story-richang-9",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -403,10 +403,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "真是大失败……",
 			typewriter = {
 				speed = 0.05,
@@ -429,10 +429,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如此做法，对于我这个段位的人来说，果然还是太难了么……",
 			typewriter = {
 				speed = 0.05,
@@ -455,8 +455,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "陷入窘境的少女好像小声说了些什么。",
@@ -469,10 +469,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "非常抱歉，本日的修行是因为我没能正视自己的水平，过于好高骛远而导致的失败……",
 			typewriter = {
 				speed = 0.05,
@@ -549,10 +549,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当然不能如此！",
 			typewriter = {
 				speed = 0.05,
@@ -576,10 +576,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "多谢指挥官，我们一同并肩战斗吧！",
 			typewriter = {
 				speed = 0.05,

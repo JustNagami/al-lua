@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_133",
-			say = "夏日的炎热下午，蝉鸣声中，饥肠辘辘的我正在等待外卖送达。",
 			bgm = "story-villaisland-night",
+			say = "夏日的炎热下午，蝉鸣声中，饥肠辘辘的我正在等待外卖送达。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_133",
 			say = "叮铃铃铃~一连串急促的门铃声打破了宁静。",
 			typewriter = {
@@ -45,14 +45,14 @@ return {
 			}
 		},
 		{
-			actor = 201391,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201391,
 			nameColor = "#A9F548FF",
 			say = "别墅的可视对讲机接通后，我看见了一个熟悉的身影。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -92,10 +92,10 @@ return {
 			bgName = "star_level_bg_133",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "就连警备队队长，也需要兼职外送么？重建工作真是辛苦……",
 			typewriter = {
 				speed = 0.05,
@@ -162,10 +162,10 @@ return {
 			bgName = "star_level_bg_133",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "这披萨才刚出炉啊。辛苦你顶着大太阳骑车来拯救我的午饭。",
 			typewriter = {
 				speed = 0.05,
@@ -191,10 +191,10 @@ return {
 			bgName = "star_level_bg_133",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "持续进行高强度运动的时候，还是要注意适时休息啊。",
 			typewriter = {
 				speed = 0.05,
@@ -287,10 +287,10 @@ return {
 			bgName = "star_level_bg_133",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "不然先进房间休息一会吧？",
 			typewriter = {
 				speed = 0.05,
@@ -329,10 +329,10 @@ return {
 			bgName = "star_level_bg_133",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "体力恢复之后再出发，效率说不定会更高。",
 			typewriter = {
 				speed = 0.05,
@@ -345,10 +345,10 @@ return {
 			bgName = "star_level_bg_133",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "而且，这么大一份披萨，我也想找个人一起分享。",
 			typewriter = {
 				speed = 0.05,
@@ -356,14 +356,14 @@ return {
 			}
 		},
 		{
-			actor = 201391,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201391,
 			nameColor = "#A9F548FF",
 			say = "勇气听到我的话，眼睛瞬间亮了起来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -411,14 +411,14 @@ return {
 			}
 		},
 		{
-			actor = 201391,
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201391,
 			nameColor = "#A9F548FF",
 			say = "勇气满足地享用着美味，全然不顾自己的防晒外套已经被汗浸透，完全贴在了肌肤上。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -429,10 +429,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "先擦擦身上的汗，换件外套吧，这样吹空调可是会着凉的。",
 			typewriter = {
 				speed = 0.05,
@@ -510,10 +510,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_133",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201391,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "唔，好吃……我要再来一块。",
 			typewriter = {
 				speed = 0.05,

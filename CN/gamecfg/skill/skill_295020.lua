@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "EX部分小怪初始位置随机3",
 	cd = 0,
-	painting = 0,
-	id = 295020,
 	picture = "0",
 	aniEffect = "",
 	desc = "",
+	painting = 0,
+	id = 295020,
 	effect_list = {
 		{
 			type = "BattleSkillTeleport",

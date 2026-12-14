@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-75,
 				20,
@@ -70,9 +70,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16800002,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -85,9 +85,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16800003,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								-5,
 								0,
@@ -100,9 +100,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16800002,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -127,10 +127,10 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16800003,
-							reinforceDelay = 6,
-							deadFX = "bomb_unknownV",
 							sickness = 0.1,
 							delay = 0,
+							deadFX = "bomb_unknownV",
+							reinforceDelay = 6,
 							corrdinate = {
 								0,
 								0,
@@ -143,10 +143,10 @@ return {
 						},
 						{
 							monsterTemplateID = 16800003,
-							reinforceDelay = 6,
-							deadFX = "bomb_unknownV",
 							sickness = 0.1,
 							delay = 0,
+							deadFX = "bomb_unknownV",
+							reinforceDelay = 6,
 							corrdinate = {
 								0,
 								0,
@@ -161,9 +161,9 @@ return {
 					reinforcement = {
 						{
 							monsterTemplateID = 16800002,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								-5,
 								0,
@@ -176,9 +176,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16800001,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								-10,
 								0,
@@ -191,9 +191,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16800001,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								-10,
 								0,
@@ -206,9 +206,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16800002,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								-5,
 								0,
@@ -256,9 +256,9 @@ return {
 									switchParam = 1.5
 								},
 								{
-									index = 1,
 									switchType = 1,
 									switchTo = 2,
+									index = 1,
 									switchParam = 10,
 									addWeapon = {
 										3340001,
@@ -266,9 +266,9 @@ return {
 									}
 								},
 								{
-									index = 2,
 									switchParam = 7,
 									switchTo = 3,
+									index = 2,
 									switchType = 1,
 									addWeapon = {
 										3340003
@@ -276,9 +276,9 @@ return {
 									removeWeapon = {}
 								},
 								{
-									index = 3,
 									switchParam = 5,
 									switchTo = 4,
+									index = 3,
 									switchType = 1,
 									addWeapon = {
 										3340004
@@ -290,9 +290,9 @@ return {
 									}
 								},
 								{
-									index = 4,
 									switchParam = 11,
 									switchTo = 5,
+									index = 4,
 									switchType = 1,
 									addWeapon = {
 										3340005,
@@ -303,9 +303,9 @@ return {
 									}
 								},
 								{
-									index = 5,
 									switchType = 1,
 									switchTo = 1,
+									index = 5,
 									switchParam = 2.5,
 									removeWeapon = {
 										3340005,

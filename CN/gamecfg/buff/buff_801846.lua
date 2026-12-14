@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 8,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "敌方效果-航速下降+机动下降",
 	stack = 1,
@@ -27,8 +27,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = -300
+				number = -300,
+				attr = "dodgeRate"
 			}
 		}
 	}

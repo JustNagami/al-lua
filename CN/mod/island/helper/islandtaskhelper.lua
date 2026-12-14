@@ -119,8 +119,8 @@ function var_0_0.UpdateClientTaskProgress(arg_29_0, arg_29_1)
 
 	for iter_29_0, iter_29_1 in ipairs(var_29_0) do
 		pg.m02:sendNotification(GAME.ISLAND_UPDATE_TASK, {
-			taskId = 0,
 			progress = 1,
+			taskId = 0,
 			targetId = iter_29_1
 		})
 	end

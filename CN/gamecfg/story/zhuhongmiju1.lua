@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"朱红迷局\n\n<size=45>纪念日</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_endingsong_3",
 			hidePaintObj = true,
-			say = "皇家斯卡帕湾，尖锐的警报声在空中回荡着。",
 			bgm = "airraidalarm",
+			say = "皇家斯卡帕湾，尖锐的警报声在空中回荡着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_endingsong_3",
 			hidePaintObj = true,
 			say = "然而，警报声下的人群没有选择逃离，而是纷纷驻足——有些还摘下了帽子。",
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_endingsong_3",
 			hidePaintObj = true,
 			say = "此时此刻，只为纪念。",
@@ -51,27 +51,27 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_endingsong_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 900262,
-			say = "感谢诸位致以的思念与敬意。",
 			bgm = "theme-camelot-up",
+			actor = 900262,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "感谢诸位致以的思念与敬意。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -168,8 +168,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_endingsong_3",
 			hidePaintObj = true,
 			say = "演讲台上，激昂地演讲持续着——",
@@ -179,22 +179,22 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -216,20 +216,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
-			say = "作为整个斯卡帕湾旅游区最大最豪华的酒店，每年仪式后的宴会都会安排在此地举行。",
 			bgm = "theme-partydress",
+			say = "作为整个斯卡帕湾旅游区最大最豪华的酒店，每年仪式后的宴会都会安排在此地举行。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			say = "据说，这座酒店所坐落的位置，就是当年在战争结束后，三国将士召开庆功宴的地方。",
@@ -255,10 +255,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我要先大吃一顿，补充一下今天的消耗，然后再美美睡上一觉~",
 			typewriter = {
 				speed = 0.05,
@@ -269,10 +269,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，{namecode:461:吕佐夫}小姐还是和以前一样可爱呢。",
 			typewriter = {
 				speed = 0.05,
@@ -283,10 +283,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "多谢夸奖~",
 			typewriter = {
 				speed = 0.05,
@@ -322,10 +322,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，阁下客气了。每年能有一次这样从沉闷的事务中脱身远游的机会，自然是不辛苦的。",
 			typewriter = {
 				speed = 0.05,
@@ -359,13 +359,13 @@ return {
 			}
 		},
 		{
-			actor = 304050,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "{namecode:161}&{namecode:461}",
 			side = 0,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 304050,
+			actorName = "{namecode:161}&{namecode:461}",
+			hidePaintObj = true,
 			say = "敬老朋友们——\n敬老朋友们。",
 			typewriter = {
 				speed = 0.05,
@@ -375,8 +375,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 404040,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -414,10 +414,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "重樱自然也是。来~我也敬大家一杯吧，敬友谊长存。",
 			typewriter = {
 				speed = 0.05,
@@ -425,14 +425,14 @@ return {
 			}
 		},
 		{
-			actor = 404040,
 			side = 1,
 			bgName = "star_level_bg_600",
 			nameColor = "#A9F548FF",
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 404040,
 			actorName = "厌战&乔治五世&{namecode:461}",
 			say = "敬友谊长存！\n敬友谊长存——\n友谊长存~！",
-			hidePaintEquip = true,
 			actorPosition = {
 				x = 200,
 				y = 0
@@ -465,22 +465,22 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -498,13 +498,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_camelot_1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "嘟——嘟——",
 			bgm = "theme-camelot",
+			say = "嘟——嘟——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -514,10 +514,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不行……还是无法和外界取得任何联络。",
 			typewriter = {
 				speed = 0.05,
@@ -528,10 +528,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "前卫，你那边情况如何？",
 			typewriter = {
 				speed = 0.05,
@@ -583,10 +583,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "话虽如此，但只是原地等待是否有些消极……而且我有点在意无法定位出口目标的事。",
 			typewriter = {
 				speed = 0.05,
@@ -597,10 +597,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "阿瓦隆之门内一直一切正常，也就是说……变故发生在外部。",
 			typewriter = {
 				speed = 0.05,
@@ -611,10 +611,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "或许现在外部的情况和我们一样，也无法开启进入阿瓦隆之门的通道了。",
 			typewriter = {
 				speed = 0.05,
@@ -651,10 +651,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "我倒也不能确信……毕竟这里不是我修的。",
 			typewriter = {
 				speed = 0.05,
@@ -706,10 +706,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701050,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "完全、联系不上！应该是女王之光号又追到什么信号不好的地方去了吧……倒也不是没发生过这种事。",
 			typewriter = {
 				speed = 0.05,
@@ -733,10 +733,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "我倒是有个想法。",
 			typewriter = {
 				speed = 0.05,
@@ -747,10 +747,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "既然是实验场β的外部出现了问题，那我们开着卡美洛之庭去更远的地方观察一下实验场β，或许就能发现问题所在了。",
 			typewriter = {
 				speed = 0.05,
@@ -789,10 +789,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那倒也……是。",
 			typewriter = {
 				speed = 0.05,
@@ -803,10 +803,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701050,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "欸呀~这种时候，肯定会有什么预案能用上吧，你仔细想想嘛。",
 			typewriter = {
 				speed = 0.05,
@@ -832,10 +832,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701050,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "那不就得了~现在就是紧急情况呀！",
 			typewriter = {
 				speed = 0.05,
@@ -843,8 +843,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -871,10 +871,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那你们给我一个坐标，我立刻启动卡美洛之庭。",
 			typewriter = {
 				speed = 0.05,
@@ -885,10 +885,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701050,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "欸……",
 			typewriter = {
 				speed = 0.05,
@@ -899,10 +899,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "唔……",
 			typewriter = {
 				speed = 0.05,
@@ -913,10 +913,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "呃……",
 			typewriter = {
 				speed = 0.05,
@@ -955,10 +955,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701050,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "人家才刚来不久，每天都待在玫瑰区里改建防御设施，不知道怎么弄哦~",
 			typewriter = {
 				speed = 0.05,
@@ -969,10 +969,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701050,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "声望和反击小姐呢？算时间的话，她们才是待得最久的吧？",
 			typewriter = {
 				speed = 0.05,
@@ -983,10 +983,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900327,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "时间长倒是长……不过你看看我和姐姐，你觉得我们会弄么？",
 			typewriter = {
 				speed = 0.05,
@@ -1068,10 +1068,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "况且陛下自从那次之后，就已经把机器里预设的所有坐标都删除了。",
 			typewriter = {
 				speed = 0.05,
@@ -1082,10 +1082,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "看来只能使用最终手段了。我们用暴力手段破开阿瓦隆之门的外壁——",
 			typewriter = {
 				speed = 0.05,
@@ -1096,8 +1096,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_camelot_1",
-			paintingNoise = true,
 			dir = 1,
+			paintingNoise = true,
 			actor = 205130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -1108,8 +1108,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1127,10 +1127,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "那我也没主意了。",
 			typewriter = {
 				speed = 0.05,
@@ -1147,10 +1147,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701050,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "看来乖乖等在这里才是上策呢~说不定一会我们跟陛下的联络恢复了，或者外面有救援抵达了，危机自然就解除了。",
 			typewriter = {
 				speed = 0.05,
@@ -1161,10 +1161,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_camelot_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "看来也只能如此了……那大家回归各自的岗位，继续处理手头的工作吧。",
 			typewriter = {
 				speed = 0.05,

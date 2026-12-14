@@ -1,21 +1,21 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "HONGCAIDEZHONGMUQU1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "HONGCAIDEZHONGMUQU1",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "北方联合控制区·指挥舰内",
 			side = 2,
 			bgName = "bg_endingsong_1",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "theme-highseasfleet",
+			say = "北方联合控制区·指挥舰内",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -40,9 +40,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_1",
+			dir = 1,
 			say = "从「星海」之中归来已经过数日……可在短短数小时内经历的震撼却没有丝毫减少。",
 			typewriter = {
 				speed = 0.05,
@@ -54,9 +54,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_1",
+			dir = 1,
 			say = "作为秘密计划来说，这样的规模也太夸张了些……",
 			typewriter = {
 				speed = 0.05,
@@ -68,9 +68,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_1",
+			dir = 1,
 			say = "据说是一项战争开始之前就定下的计划，居然能隐瞒的如此完美……",
 			typewriter = {
 				speed = 0.05,
@@ -82,9 +82,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_1",
+			dir = 1,
 			say = "不光是我，碧蓝航线指挥部、NY司令部、甚至议会之中有多少人知道都是未知数。",
 			typewriter = {
 				speed = 0.05,
@@ -96,9 +96,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_1",
+			dir = 1,
 			say = "在这些知情人中，没有被其表象迷惑，真正了解到其深层内容的又有多少……",
 			typewriter = {
 				speed = 0.05,
@@ -110,9 +110,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_1",
+			dir = 1,
 			say = "在如此秘密的地方做着如此秘密的事，甚至用一串秘密来掩盖更大的秘密。",
 			typewriter = {
 				speed = 0.05,
@@ -124,9 +124,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_1",
+			dir = 1,
 			say = "……这样一来，余烬{namecode:94}的怀疑也算是揭开了一层。",
 			typewriter = {
 				speed = 0.05,
@@ -138,9 +138,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_1",
+			dir = 1,
 			say = "现在推出的诸多具有跳跃性的研究产物其实都是服务于星海计划整体的一部分。",
 			typewriter = {
 				speed = 0.05,
@@ -152,9 +152,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_1",
+			dir = 1,
 			say = "塞壬确实不会提供它们不想让我们进行逆向解析的东西。",
 			typewriter = {
 				speed = 0.05,
@@ -166,9 +166,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_1",
+			dir = 1,
 			say = "直接对塞壬的工程进行研究也过于危险，甚至很容易变为针对塞壬的依赖。",
 			typewriter = {
 				speed = 0.05,
@@ -180,9 +180,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_1",
+			dir = 1,
 			say = "但是如果反过来呢……",
 			typewriter = {
 				speed = 0.05,
@@ -194,9 +194,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_1",
+			dir = 1,
 			say = "这确实是一条不违背碧蓝航线理念基础的全新的道路。既没有陷入铁血重樱所选的路线，和北方联合也有所不同……",
 			typewriter = {
 				speed = 0.05,
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_1",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -224,9 +224,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_1",
+			dir = 1,
 			say = "啊…………",
 			typewriter = {
 				speed = 0.05,
@@ -248,12 +248,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_1",
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 1,
+			nameColor = "#a9f548",
 			say = "哦？那么就请指挥官谈一谈对于现状的看法吧？",
 			typewriter = {
 				speed = 0.05,
@@ -280,8 +280,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_1",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -296,8 +296,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "埃尔德里奇",
+			side = 2,
 			bgName = "bg_endingsong_1",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -312,8 +312,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "埃尔德里奇",
+			side = 2,
 			bgName = "bg_endingsong_1",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -328,9 +328,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_2",
+			dir = 1,
 			say = "还是算了，在工作中睡觉可不是值得鼓励的行为……",
 			typewriter = {
 				speed = 0.05,
@@ -342,9 +342,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_2",
+			dir = 1,
 			say = "麻烦把刚才的内容再重复一遍吧，佐治亚。",
 			typewriter = {
 				speed = 0.05,
@@ -356,8 +356,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -372,8 +372,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -388,9 +388,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_2",
+			dir = 1,
 			say = "佐治亚用手指着展示在墙上的时局图开始了说明。",
 			typewriter = {
 				speed = 0.05,
@@ -402,9 +402,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_2",
+			dir = 1,
 			say = "只是与走神之前相比，时局图似乎已经更新了数个版本……",
 			typewriter = {
 				speed = 0.05,
@@ -416,8 +416,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -432,8 +432,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -448,8 +448,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -464,8 +464,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -480,9 +480,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_2",
+			dir = 1,
 			say = "北方联合抽调的舰队比预想中的规模要大……极地的防御不要紧么？",
 			typewriter = {
 				speed = 0.05,
@@ -494,11 +494,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "根据她们所说，只要这里的战斗能够速战速决，就不要紧。",
 			typewriter = {
 				speed = 0.05,
@@ -536,12 +536,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 1,
+			nameColor = "#a9f548",
 			say = "根据事先约定，皇家舰队主力代替前来支援作战的{namecode:199}舰队担任了NA海域的清理和防卫工作。",
 			typewriter = {
 				speed = 0.05,
@@ -553,12 +553,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 1,
+			nameColor = "#a9f548",
 			say = "目前没有收到更新的情报，应该可以认定为一切顺利。",
 			typewriter = {
 				speed = 0.05,
@@ -570,12 +570,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 1,
+			nameColor = "#a9f548",
 			say = "不过在本次行动中我们应该不会获得来自皇家的支援了。",
 			typewriter = {
 				speed = 0.05,
@@ -587,12 +587,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 2,
+			nameColor = "#a9f548",
 			say = "根据情报，重樱远征舰队目前依然停泊在达喀尔港内，没有调动迹象。",
 			typewriter = {
 				speed = 0.05,
@@ -604,12 +604,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 2,
+			nameColor = "#a9f548",
 			say = "不过考虑到{namecode:91}的一贯行动规律，其带领舰队参与本次战役的可能性依然无法排除。",
 			typewriter = {
 				speed = 0.05,
@@ -621,12 +621,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 3,
+			nameColor = "#a9f548",
 			say = "根据情报，自由鸢尾舰队主力依然在阿非利加周边执行任务，其余分队正在陆间海中与皇家一同行动。",
 			typewriter = {
 				speed = 0.05,
@@ -638,12 +638,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 3,
+			nameColor = "#a9f548",
 			say = "虽然很遗憾，不过正如黎塞留所说，自由鸢尾没有空余力量加入本次作战行动。",
 			typewriter = {
 				speed = 0.05,
@@ -655,12 +655,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 4,
+			nameColor = "#a9f548",
 			say = "针对维希教廷旗舰{namecode:523}的情报依然稀少，关于她的状态、她所处的位置，我们均一无所知。",
 			typewriter = {
 				speed = 0.05,
@@ -672,12 +672,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 4,
+			nameColor = "#a9f548",
 			say = "不过根据已有情报，维希教廷的舰队主力长期集结于土伦港内自守，目前没有外出行动迹象。",
 			typewriter = {
 				speed = 0.05,
@@ -689,12 +689,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 4,
+			nameColor = "#a9f548",
 			say = "况且在自由鸢尾和皇家陆间海舰队的联合封锁下，我们应该不用担心维希教廷舰队的参战问题。",
 			typewriter = {
 				speed = 0.05,
@@ -706,12 +706,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 5,
+			nameColor = "#a9f548",
 			say = "根据情报，撒丁帝国舰队均分散停留在各大港口中。",
 			typewriter = {
 				speed = 0.05,
@@ -723,12 +723,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 5,
+			nameColor = "#a9f548",
 			say = "在罗马遇袭之后，撒丁帝国就一直在采取这样的严密防守措施。",
 			typewriter = {
 				speed = 0.05,
@@ -740,12 +740,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 5,
+			nameColor = "#a9f548",
 			say = "况且在自由鸢尾和皇家陆间海舰队的封锁下，我们应该不用担心撒丁帝国舰队的参战问题。",
 			typewriter = {
 				speed = 0.05,
@@ -757,12 +757,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 6,
+			nameColor = "#a9f548",
 			say = "嗯……？东煌…………？",
 			typewriter = {
 				speed = 0.05,
@@ -774,12 +774,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 6,
+			nameColor = "#a9f548",
 			say = "指挥官，东煌在NA周边没有部署任何舰队，因此也不会加入本次作战行动。",
 			typewriter = {
 				speed = 0.05,
@@ -791,8 +791,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -807,8 +807,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -823,8 +823,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -839,8 +839,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -855,9 +855,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_2",
+			dir = 1,
 			say = "嗯，铁血的障眼法不可能一直生效的。",
 			typewriter = {
 				speed = 0.05,
@@ -869,8 +869,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -885,9 +885,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_2",
+			dir = 1,
 			say = "嗯。佐治亚，第一次参加实战的感觉如何？",
 			typewriter = {
 				speed = 0.05,
@@ -899,8 +899,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -915,8 +915,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -931,9 +931,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_2",
+			dir = 1,
 			say = "你对现在形势怎么看？",
 			typewriter = {
 				speed = 0.05,
@@ -945,8 +945,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -961,8 +961,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -977,8 +977,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -993,9 +993,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_2",
+			dir = 1,
 			say = "没错。轻敌是大忌，按照计划稳步前进吧。",
 			typewriter = {
 				speed = 0.05,
@@ -1007,9 +1007,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_2",
+			dir = 1,
 			say = "放心，接下来会有发挥你作战实力的机会的。",
 			typewriter = {
 				speed = 0.05,
@@ -1021,9 +1021,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_2",
+			dir = 1,
 			say = "还有——————",
 			typewriter = {
 				speed = 0.05,
@@ -1035,8 +1035,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -1051,9 +1051,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_2",
+			dir = 1,
 			say = "去拿垫子的埃尔德里奇怎么还没回来？",
 			typewriter = {
 				speed = 0.05,
@@ -1065,8 +1065,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "佐治亚",
+			side = 2,
 			bgName = "bg_endingsong_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -1081,13 +1081,13 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
 			bgName = "bg_story_task",
+			side = 2,
+			dir = 1,
 			say = "经过一番努力寻找，终于在舱门外不远处找到了睡在地板上的埃尔德里奇。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -1176,9 +1176,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "看着舒服熟睡的埃尔德里奇，不知为何困意也涌了上来。",
 			typewriter = {
 				speed = 0.05,
@@ -1190,9 +1190,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "那就恭敬不如从命，小睡片刻好了……",
 			typewriter = {
 				speed = 0.05,
@@ -1204,11 +1204,11 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -1267,12 +1267,12 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

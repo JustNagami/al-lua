@@ -6,12 +6,12 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_600",
-			NextIcon = 1,
 			dir = 1,
+			bgName = "star_level_bg_600",
+			nameColor = "#A9F548FF",
 			bgm = "story-richang-sooth",
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "横幅写好了吗~我要把它挂起来了哦？",
 			typewriter = {
@@ -19,9 +19,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -33,13 +33,13 @@ return {
 			}
 		},
 		{
-			actor = 201361,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 201361,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "等一下，马上就好了啦！",
 			typewriter = {
 				speed = 0.05,
@@ -47,13 +47,13 @@ return {
 			}
 		},
 		{
-			actor = 201361,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 201361,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "玛丽亚欢送会暨毕业舞会……",
 			typewriter = {
 				speed = 0.05,
@@ -64,10 +64,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 201361,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "“暨”……应该是这样写的吧……？",
 			typewriter = {
@@ -76,13 +76,13 @@ return {
 			}
 		},
 		{
-			actor = 702130,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 702130,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "英雄同学，你该不会告诉我，你连这个字都不会写吧？",
 			typewriter = {
 				speed = 0.05,
@@ -90,13 +90,13 @@ return {
 			}
 		},
 		{
-			actor = 702130,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 702130,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "我没记错的话，你下周就要参加毕业考试了。",
 			typewriter = {
 				speed = 0.05,
@@ -107,10 +107,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 201361,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "反正考试又不考语文，考的是魔法啦~",
 			typewriter = {
@@ -119,13 +119,13 @@ return {
 			}
 		},
 		{
-			actor = 705110,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 705110,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "说起考试，我还从来没参加过呢……真想和你们一起参加……",
 			typewriter = {
 				speed = 0.05,
@@ -136,10 +136,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "锡诺普教了我好多魔法理论相关的知识，可惜没机会展示我的学习成果了……",
 			typewriter = {
@@ -148,13 +148,13 @@ return {
 			}
 		},
 		{
-			actor = 705100,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 705100,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "考试什么的，还是不用参加比较幸福哦……嘻嘻，我倒是很喜欢这种被捶打的感觉呢~",
 			typewriter = {
 				speed = 0.05,
@@ -162,13 +162,13 @@ return {
 			}
 		},
 		{
-			actor = 705110,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 705110,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "不知不觉，访学已经快结束了，我也该离开了……时间过得真快呢。",
 			typewriter = {
 				speed = 0.05,
@@ -179,10 +179,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "虽然这段时间发生了很多事情，但是，和大家的相处让我很开心……",
 			typewriter = {
@@ -194,10 +194,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "别伤心，玛丽亚同学。",
 			typewriter = {
@@ -209,10 +209,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "只要你在这里学习过一天，你就永远是我重要的学生。",
 			typewriter = {
@@ -221,13 +221,13 @@ return {
 			}
 		},
 		{
-			actor = 705110,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 705110,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "嗯。",
 			typewriter = {
 				speed = 0.05,
@@ -238,10 +238,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "不管过去多少年，你们，都会是我最珍贵的朋友。",
 			typewriter = {
@@ -253,10 +253,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "……",
 			typewriter = {
@@ -268,10 +268,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "舞会的音响设备都调试好了。",
 			typewriter = {
 				speed = 0.05,
@@ -282,10 +282,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "这样，准备工作就基本结束了。",
 			typewriter = {
@@ -297,10 +297,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好。那我就先走——",
 			typewriter = {
 				speed = 0.05,
@@ -308,13 +308,13 @@ return {
 			}
 		},
 		{
-			actor = 702130,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 702130,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "等一下。",
 			typewriter = {
 				speed = 0.05,
@@ -324,8 +324,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 705110,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 0,
 						y = 0
@@ -337,10 +337,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "转校生同学，你该不会忘了吧？",
 			typewriter = {
@@ -352,10 +352,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "还有一件很重要的事情没有决定。",
 			typewriter = {
@@ -367,10 +367,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "说起舞会，确实不能忘了那件事呢……",
 			typewriter = {
@@ -382,10 +382,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "没错。所以，你打算……",
 			typewriter = {
@@ -394,13 +394,13 @@ return {
 			}
 		},
 		{
-			actor = 702130,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_600",
+			dir = 1,
+			actor = 702130,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "选谁作为舞伴呀？",
 			typewriter = {
 				speed = 0.05,
@@ -410,8 +410,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 705110,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 0,
 						y = 0
@@ -420,8 +420,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -432,8 +432,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -447,10 +447,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "……距离舞会开始还有些时间呢，现在就决定舞伴，会不会有些太早了~",
 			typewriter = {
@@ -462,10 +462,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "充分考虑之后再决定也不迟吧~",
 			typewriter = {
@@ -477,10 +477,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "也是呢……",
 			typewriter = {
@@ -492,10 +492,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 702130,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "舞伴这种事情，的确不能随随便便就做决定。",
 			typewriter = {
@@ -507,10 +507,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "转校生同学，我期待你的答案哦。",
 			typewriter = {
@@ -519,8 +519,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -534,10 +534,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "谢谢你锡诺普，救了我一命。",
 			typewriter = {
 				speed = 0.05,
@@ -548,10 +548,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_600",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705100,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "……没什么~",
 			typewriter = {
@@ -560,8 +560,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -572,8 +572,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -584,8 +584,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -596,13 +596,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			important = true,
 			sayColor = "#ff5c5c",
 			NextIcon = 1,
+			important = true,
+			hidePaintObj = true,
 			say = "提示：本次选择，将影响游戏的最终结局。",
 			typewriter = {
 				speed = 0.05,
@@ -613,27 +613,27 @@ return {
 					flag = 1,
 					content = "莫洛托夫",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 1,
 						flagValue = 1,
-						flagIndex = 1
+						flagID = 1
 					}
 				},
 				{
 					flag = 2,
 					content = "玛丽亚皇后",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 1,
 						flagValue = 2,
-						flagIndex = 1
+						flagID = 1
 					}
 				},
 				{
 					flag = 3,
 					content = "锡诺普",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 1,
 						flagValue = 3,
-						flagIndex = 1
+						flagID = 1
 					}
 				}
 			},
@@ -644,9 +644,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_600",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_600",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -662,15 +662,15 @@ return {
 			}
 		},
 		{
-			jumpto = "ZHENLIXUEYUANDEZHUANXIAOSHENG8-1",
 			side = 2,
-			optionFlag = 1,
-			dir = 1,
+			jumpto = "ZHENLIXUEYUANDEZHUANXIAOSHENG8-1",
 			blackBg = true,
+			dir = 1,
+			optionFlag = 1,
 			say = "莫洛托夫",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -682,15 +682,15 @@ return {
 			}
 		},
 		{
-			jumpto = "ZHENLIXUEYUANDEZHUANXIAOSHENG8-2",
 			side = 2,
-			optionFlag = 2,
-			dir = 1,
+			jumpto = "ZHENLIXUEYUANDEZHUANXIAOSHENG8-2",
 			blackBg = true,
+			dir = 1,
+			optionFlag = 2,
 			say = "玛丽亚皇后",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -702,15 +702,15 @@ return {
 			}
 		},
 		{
-			jumpto = "ZHENLIXUEYUANDEZHUANXIAOSHENG8-3",
 			side = 2,
-			optionFlag = 3,
-			dir = 1,
+			jumpto = "ZHENLIXUEYUANDEZHUANXIAOSHENG8-3",
 			blackBg = true,
+			dir = 1,
+			optionFlag = 3,
 			say = "锡诺普",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1

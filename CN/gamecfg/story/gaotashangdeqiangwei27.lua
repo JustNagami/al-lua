@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "theme-glorious-meta",
 			sequence = {
@@ -27,28 +27,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_115",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "拟态物的战斗力确实远非天外之兽可比。",
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "仅过了不到三个小时，第一战区防线已经多点失守。随后，光荣·META选择撤离所有的外围阵地，集中力量。",
@@ -117,8 +117,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "至此，除了能够自由行动的女王之光号列车，以及不时从奇怪位置召集出塞壬量产型舰队的构建者之外，蔷薇塔屏障成为了最后的防线。",
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "激烈的战斗正围在蔷薇塔的保护屏障外展开，就连在塔内都能听到接连不断的爆炸声。",
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "就在这样的时刻，我被伊丽莎白单独叫到了蔷薇塔内的某处房间中。",
@@ -150,29 +150,29 @@ return {
 			}
 		},
 		{
-			actor = 205010,
-			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，局势不容乐观。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -700,27 +700,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_115",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_115",
 			say = "伊丽莎白离开后不久，我果然遇到了风风火火找来的狮。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -744,10 +744,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哎呀，{playername}阁下，终于找到你了！",
 			typewriter = {
 				speed = 0.05,
@@ -758,10 +758,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你说，都打了这么久了，仲裁机关会不会不来了啊？",
 			typewriter = {
 				speed = 0.05,
@@ -785,10 +785,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一天前你也是这么说的！都连续战斗快两天了，我这边差不多要到极限了。",
 			typewriter = {
 				speed = 0.05,
@@ -825,10 +825,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "话虽如此，也得能活着回去传授经验才行啊。要是我们都死在这里了，谁来把这一路之上宝贵的收获带回去呢？",
 			typewriter = {
 				speed = 0.05,
@@ -852,10 +852,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "况且我还有许多未竟的事业，实在是不能继续留在这里，拿自己和同伴的生命做无意义的冒险了！",
 			typewriter = {
 				speed = 0.05,
@@ -866,9 +866,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（…………）",
 			typewriter = {
 				speed = 0.05,
@@ -928,10 +928,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "喔——再坚持六个小时么。",
 			typewriter = {
 				speed = 0.05,
@@ -955,26 +955,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

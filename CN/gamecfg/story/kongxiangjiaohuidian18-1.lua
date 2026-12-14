@@ -1,17 +1,17 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "KONGXIANGJIAOHUIDIAN18-1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "KONGXIANGJIAOHUIDIAN18-1",
 	scripts = {
 		{
-			stopbgm = true,
 			nameColor = "#A9F548FF",
-			side = 2,
-			bgm = "theme-thehermitIX",
-			bgmDelay = 2,
+			stopbgm = true,
 			say = "？？？·米德加尔特之塔-周边海域",
+			side = 2,
+			bgmDelay = 2,
+			bgm = "theme-thehermitIX",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -30,8 +30,8 @@ return {
 			expression = 1,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 405050,
 			dir = 1,
+			actor = 405050,
 			say = "抱歉我来晚了，战况如何？",
 			painting = {
 				alpha = 0.3,
@@ -61,8 +61,8 @@ return {
 			expression = 3,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 405030,
 			dir = 1,
+			actor = 405030,
 			say = "作战表现来看，这个赫米忒也许只是量产机。",
 			painting = {
 				alpha = 0.3,
@@ -77,8 +77,8 @@ return {
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 405030,
 			dir = 1,
+			actor = 405030,
 			say = "其显现出了多项棋子的特征，战斗力也没有很夸张。",
 			painting = {
 				alpha = 0.3,
@@ -93,8 +93,8 @@ return {
 			expression = 1,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 405030,
 			dir = 1,
+			actor = 405030,
 			say = "——至少让我们撑到你调查结束了。",
 			painting = {
 				alpha = 0.3,
@@ -109,8 +109,8 @@ return {
 			expression = 3,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 405030,
 			dir = 1,
+			actor = 405030,
 			say = "但是，我们的首要目标是安全返回，也许应该想办法脱离战斗。",
 			painting = {
 				alpha = 0.3,
@@ -125,8 +125,8 @@ return {
 			expression = 3,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 405050,
 			dir = 1,
+			actor = 405050,
 			say = "这一点恐怕做不到。来的时候我观察过了，米德加尔特之塔的控制面板已经被锁死了。",
 			painting = {
 				alpha = 0.3,
@@ -191,8 +191,8 @@ return {
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 405050,
 			dir = 1,
+			actor = 405050,
 			say = "{namecode:91}也……？不，现在不是在意这个的时候。",
 			painting = {
 				alpha = 0.3,
@@ -222,8 +222,8 @@ return {
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 405050,
 			dir = 1,
+			actor = 405050,
 			say = "全员准备接敌——",
 			painting = {
 				alpha = 0.3,

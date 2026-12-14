@@ -1,22 +1,22 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "MIWUZHIXIA3",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "MIWUZHIXIA3",
 	fadein = 1.5,
 	scripts = {
 		{
-			bgm = "story-6",
 			side = 2,
 			bgName = "bg_battle_night",
-			dir = 1,
 			say = "要塞东侧外海？·海雾中",
+			dir = 1,
+			bgm = "story-6",
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_01",
-					center = true
+					active = true
 				}
 			},
 			typewriter = {
@@ -29,11 +29,11 @@ return {
 			}
 		},
 		{
-			soundeffect = "event:/battle/dididi",
+			say = "嘀--嘀--嘀-----",
 			side = 2,
 			bgName = "bg_battle_night",
 			dir = 1,
-			say = "嘀--嘀--嘀-----",
+			soundeffect = "event:/battle/dididi",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -47,8 +47,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_battle_night",
-			actor = 102050,
 			dir = 1,
+			actor = 102050,
 			nameColor = "#a9f548",
 			say = "……？！！",
 			typewriter = {
@@ -61,8 +61,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -74,8 +74,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_battle_night",
-			actor = 102050,
 			dir = 1,
+			actor = 102050,
 			nameColor = "#a9f548",
 			say = "大家稍等！刚刚…雷达上出现了一个信号反馈…",
 			typewriter = {
@@ -91,8 +91,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_battle_night",
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#a9f548",
 			say = "哎？！我们的雷达不是在这片海雾中不起效么？",
 			typewriter = {
@@ -105,11 +105,11 @@ return {
 			}
 		},
 		{
-			soundeffect = "event:/battle/dididi",
+			say = "嘀--嘀--嘀-----",
 			side = 2,
 			bgName = "bg_battle_night",
 			dir = 1,
-			say = "嘀--嘀--嘀-----",
+			soundeffect = "event:/battle/dididi",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -123,8 +123,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_battle_night",
-			actor = 103160,
 			dir = 1,
+			actor = 103160,
 			nameColor = "#a9f548",
 			say = "嗯，我也看到了。刚刚一瞬间，雷达上确实出现了一个小点！",
 			typewriter = {
@@ -137,8 +137,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -150,8 +150,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_battle_night",
-			actor = 102050,
 			dir = 1,
+			actor = 102050,
 			nameColor = "#a9f548",
 			say = "而且识别信号显示为…友军…是被海雾卷进去的运输舰么？",
 			typewriter = {
@@ -199,8 +199,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_battle_night",
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#a9f548",
 			say = "看来这个“我方信号”是诱饵的可能性很高呢",
 			typewriter = {
@@ -232,8 +232,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_battle_night",
-			actor = 103160,
 			dir = 1,
+			actor = 103160,
 			nameColor = "#a9f548",
 			say = "OK~我们去看看吧！",
 			typewriter = {
@@ -249,8 +249,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_battle_night",
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#a9f548",
 			say = "没错，这时候应该无视它继续前………哈啊？！！",
 			dialogShake = {
@@ -268,8 +268,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -329,8 +329,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_battle_night",
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#a9f548",
 			say = "唔…如果我们被困在这里，要塞的防御力量就会出现缺口，塞壬的进攻计划就更容易实现了？",
 			typewriter = {
@@ -362,8 +362,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_battle_night",
-			actor = 102050,
 			dir = 1,
+			actor = 102050,
 			nameColor = "#a9f548",
 			say = "你觉得塞壬还有其他打算…？",
 			typewriter = {
@@ -395,8 +395,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_battle_night",
-			actor = 103160,
 			dir = 1,
+			actor = 103160,
 			nameColor = "#a9f548",
 			say = "所以不如这次由我们来假装中计，反过来挖出塞壬的真正阴谋吧！",
 			typewriter = {
@@ -412,8 +412,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_battle_night",
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#a9f548",
 			say = "我还是觉得风险太高了些，这种时候首先应该全身而退准备要塞防御战最为稳妥…！",
 			typewriter = {
@@ -445,8 +445,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_battle_night",
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#a9f548",
 			say = "………那就不能见死不救了呢",
 			typewriter = {
@@ -462,8 +462,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_battle_night",
-			actor = 102050,
 			dir = 1,
+			actor = 102050,
 			nameColor = "#a9f548",
 			say = "如果等待我们的是塞壬舰队怎么办？",
 			typewriter = {
@@ -495,9 +495,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_battle_night",
-			actor = 103160,
 			dir = 1,
 			blackBg = true,
+			actor = 103160,
 			nameColor = "#a9f548",
 			say = "就让它们见识一下正义的力量吧！",
 			typewriter = {

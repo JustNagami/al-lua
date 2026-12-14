@@ -2,12 +2,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 106392,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 106392,
+	color = "blue",
 	icon = 106390,
 	last_effect = "",
 	effect_list = {
@@ -27,9 +27,9 @@ return {
 				"onHPRatioUpdate"
 			},
 			arg_list = {
+				target = "TargetSelf",
 				maxTargetNumber = 0,
 				hpUpperBound = 0.2,
-				target = "TargetSelf",
 				skill_id = 106392,
 				check_target = {
 					"TargetAllHelp",

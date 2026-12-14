@@ -1,12 +1,12 @@
 return {
-	id = "W611001",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W611001",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "已经击破所有塞壬据点，可以从塞壬特殊通行装置或者海域边缘离开，离开后将无法再次返回本处海域。",
 			painting = {
 				alpha = 0.3,

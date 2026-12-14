@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DTOUCH1607",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DTOUCH1607",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 20220,
-			say = "{dorm3d}想让天狼星提供怎样的侍奉呢？",
 			voice = "event:/dorm/Tianlangxing_dorm3d_tone/touch22",
+			actorName = 20220,
+			nameColor = "#FFFFFF",
+			say = "{dorm3d}想让天狼星提供怎样的侍奉呢？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

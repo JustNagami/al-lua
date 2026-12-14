@@ -6,11 +6,11 @@ return {
 				"onBulletHitBefore"
 			},
 			arg_list = {
-				skill_id = 152610,
+				target = "TargetSelf",
 				initialCD = true,
 				time = 12,
 				rant = 1500,
-				target = "TargetSelf"
+				skill_id = 152610
 			}
 		},
 		{
@@ -46,12 +46,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 152610,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152610,
+	color = "blue",
 	icon = 152610,
 	last_effect = ""
 }

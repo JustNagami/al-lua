@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_320",
+			bgm = "story-amahara-stage2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我跟随{namecode:303:伊404}在亭台与楼阁中穿行。",
-			bgm = "story-amahara-stage2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,17 +22,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "期间，海伦娜前往了另一处宴会厅，我则一个人来到了这栋建筑物最顶层的阁楼中。",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "室内无声，但是隔着窗户纸，隐约可以看到几个朦胧的身影。",
@@ -68,27 +68,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_amahara_cg1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_amahara_cg1",
 			say = "不大的木质阁楼中，摆放着一张深色餐桌。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "精致的餐盘中盛放着引人食欲的冷盘。",
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "窗外阳光晴好，云海翻涌。",
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "清风拂过樱花枝，卷起些许飘散的花瓣。",
@@ -129,8 +129,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "而后清风吹过阁楼，窗外的樱花与室内的插花遥相呼应，仿佛在小阁楼中也卷起了一阵樱色的花海。",
@@ -140,8 +140,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "就在这样的花海中，我看到了四位端庄而坐的少女。",
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "其中两位我早已相识。",
@@ -162,8 +162,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "多年前曾有过一面之缘，而后在「奈落」事件与「消散星空」事件期间都活跃在幕后的重樱大贤者——{namecode:294:云仙}。",
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "这位我不久前才得悉其姓名的故人正端坐在对面，对我微微颔首。",
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "还有我的老对手，与我从PH港一直打到了奇异点奈落外，而后化敌为友并肩作战，并相约来日同游的重樱过去的操盘手——{namecode:91:赤城}。",
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "如今卸去了一切职务在天岩户思过的她，令人意料之外又在情理之中地出现在了宴会中。",
@@ -206,8 +206,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "在听到推门声后，她的耳朵微微动了动，虽然没有转过身来相迎，却在瞬间散发出让我尽快在她身边落座的强硬气场。",
@@ -217,8 +217,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "除此之外，还有一位露出优雅笑容的黑衣少女与一位漏出好奇目光的白衣少女。",
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "不知道她们是谁呢……",
@@ -239,29 +239,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:294:云仙}",
-			bgName = "bg_amahara_cg1",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			bgName = "bg_amahara_cg1",
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "时隔多年，没想到我们会在此情此景下重逢。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -269,12 +269,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:294:云仙}",
+			side = 2,
 			bgName = "bg_amahara_cg1",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{playername}，好久不见。",
 			typewriter = {
 				speed = 0.05,
@@ -288,8 +288,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:294:云仙}",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -301,8 +301,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:294:云仙}",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -314,8 +314,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:294:云仙}",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:294:云仙}",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -379,8 +379,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:294:云仙}",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -392,8 +392,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:91:赤城}",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -405,8 +405,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:294:云仙}",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -418,8 +418,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:294:云仙}",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -431,8 +431,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:305:浅间}",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -444,8 +444,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "黑衣少女优雅地颔了颔首。",
@@ -455,8 +455,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:302:白凤}",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -468,8 +468,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "白衣少女也自报了家门。",
@@ -479,8 +479,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			say = "不过她的眼神一直暗戳戳地在我、{namecode:294:云仙}与{namecode:91:赤城}之间划过，不知道脑子里在想些什么。",
@@ -490,8 +490,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:294:云仙}",
+			side = 2,
 			bgName = "bg_amahara_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -503,28 +503,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_320",
+			bgm = "story-amahara-stage3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "随着宴会开始进行，我愈发感受到了天岩户之中的神奇。",
-			bgm = "story-amahara-stage3",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -532,8 +532,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "比如察觉不到演奏者，但萦绕在耳边的悠扬乐音。",
@@ -543,8 +543,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "比如在不知不觉间出现的美食，消失的空盘，还有永远也倒不空的酒壶。",
@@ -554,8 +554,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "一切，宛如一场美梦。",
@@ -565,27 +565,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_320",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_320",
 			say = "席间——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -596,10 +596,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_320",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{playername}阁下，你本次应{namecode:83:大和}大人的邀请而来，本应是{namecode:84:武藏}与{namecode:182:信浓}为你设宴。",
 			typewriter = {
 				speed = 0.05,
@@ -610,10 +610,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_320",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只是如今她们均忙于仪式无暇分身，便由我来代劳了。",
 			typewriter = {
 				speed = 0.05,
@@ -637,10 +637,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_320",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，确实有关。",
 			typewriter = {
 				speed = 0.05,
@@ -755,10 +755,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_320",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "此处似梦，而非梦。",
 			typewriter = {
 				speed = 0.05,
@@ -795,10 +795,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_320",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不错，所谓天岩户，不过是{namecode:83:大和}大人所打造的另一重大门罢了。",
 			typewriter = {
 				speed = 0.05,
@@ -835,10 +835,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_320",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "天域天原是{namecode:83:大和}大人多年来的心血之物，她希望你参与这一轮的空间拓展，深入体验她多年来所做之事。",
 			typewriter = {
 				speed = 0.05,
@@ -874,11 +874,11 @@ return {
 		{
 			actor = 900520,
 			side = 2,
+			blackBg = true,
+			bgm = "story-darkplan",
 			nameColor = "#FEF15E",
 			hidePaintObj = true,
 			say = "你是被天原吸引过来的么？",
-			blackBg = true,
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -890,17 +890,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -946,11 +946,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_320",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_320",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……阁下，你还好么？",
 			typewriter = {
 				speed = 0.05,
@@ -963,17 +963,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -994,28 +994,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_320",
+			side = 2,
+			bgm = "story-amahara-stage3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我摇了摇头，驱散了那股没由来的寒意。",
-			bgm = "story-amahara-stage3",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1023,8 +1023,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "而后，我又与{namecode:294:云仙}聊了许多事，关于这些年的重樱，关于她的故事。",
@@ -1034,8 +1034,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "席间，我发现{namecode:91:赤城}与{namecode:294:云仙}之间虽然言语间彬彬有礼，但总是散发着一股若有若无的寒气。",
@@ -1045,8 +1045,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "{namecode:302:白凤}和{namecode:305:浅间}则很少插入话题，只是在观察，或者说挠有兴致地观察着。",
@@ -1056,8 +1056,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "不过，每当我想问{namecode:91:赤城}些什么，她总是用气场向我表示无声的拒绝，似乎在暗示我现在不是合适的时间。",
@@ -1067,8 +1067,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "终于，宴会到了散场之时。",
@@ -1078,8 +1078,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
 			hidePaintObj = true,
 			say = "我与海伦娜汇合，而后一同与{namecode:294:云仙}等人踏上云朵，向着天岩户的边缘飞去。",

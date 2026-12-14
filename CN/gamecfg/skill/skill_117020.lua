@@ -11,19 +11,19 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillSonar",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillSonar",
+				target_choise = "TargetSelf",
 				arg_list = {
 					duration = 5
 				}
 			},
 			{
-				type = "BattleSkillAddBuff",
-				casterAniEffect = "",
-				target_choise = "TargetAllHarm",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillAddBuff",
+				target_choise = "TargetAllHarm",
 				arg_list = {
 					buff_id = 117022
 				}
@@ -33,19 +33,19 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillSonar",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillSonar",
+				target_choise = "TargetSelf",
 				arg_list = {
 					duration = 5
 				}
 			},
 			{
-				type = "BattleSkillAddBuff",
-				casterAniEffect = "",
-				target_choise = "TargetAllHarm",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillAddBuff",
+				target_choise = "TargetAllHarm",
 				arg_list = {
 					buff_id = 117022
 				}
@@ -55,19 +55,19 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillSonar",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillSonar",
+				target_choise = "TargetSelf",
 				arg_list = {
 					duration = 5
 				}
 			},
 			{
-				type = "BattleSkillAddBuff",
-				casterAniEffect = "",
-				target_choise = "TargetAllHarm",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillAddBuff",
+				target_choise = "TargetAllHarm",
 				arg_list = {
 					buff_id = 117022
 				}
@@ -77,19 +77,19 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillSonar",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillSonar",
+				target_choise = "TargetSelf",
 				arg_list = {
 					duration = 5
 				}
 			},
 			{
-				type = "BattleSkillAddBuff",
-				casterAniEffect = "",
-				target_choise = "TargetAllHarm",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillAddBuff",
+				target_choise = "TargetAllHarm",
 				arg_list = {
 					buff_id = 117022
 				}
@@ -99,19 +99,19 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillSonar",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillSonar",
+				target_choise = "TargetSelf",
 				arg_list = {
 					duration = 5
 				}
 			},
 			{
-				type = "BattleSkillAddBuff",
-				casterAniEffect = "",
-				target_choise = "TargetAllHarm",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillAddBuff",
+				target_choise = "TargetAllHarm",
 				arg_list = {
 					buff_id = 117022
 				}
@@ -121,19 +121,19 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillSonar",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillSonar",
+				target_choise = "TargetSelf",
 				arg_list = {
 					duration = 5
 				}
 			},
 			{
-				type = "BattleSkillAddBuff",
-				casterAniEffect = "",
-				target_choise = "TargetAllHarm",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillAddBuff",
+				target_choise = "TargetAllHarm",
 				arg_list = {
 					buff_id = 117022
 				}
@@ -143,19 +143,19 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillSonar",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillSonar",
+				target_choise = "TargetSelf",
 				arg_list = {
 					duration = 5
 				}
 			},
 			{
-				type = "BattleSkillAddBuff",
-				casterAniEffect = "",
-				target_choise = "TargetAllHarm",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillAddBuff",
+				target_choise = "TargetAllHarm",
 				arg_list = {
 					buff_id = 117022
 				}
@@ -165,19 +165,19 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillSonar",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillSonar",
+				target_choise = "TargetSelf",
 				arg_list = {
 					duration = 5
 				}
 			},
 			{
-				type = "BattleSkillAddBuff",
-				casterAniEffect = "",
-				target_choise = "TargetAllHarm",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillAddBuff",
+				target_choise = "TargetAllHarm",
 				arg_list = {
 					buff_id = 117022
 				}
@@ -187,19 +187,19 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillSonar",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillSonar",
+				target_choise = "TargetSelf",
 				arg_list = {
 					duration = 5
 				}
 			},
 			{
-				type = "BattleSkillAddBuff",
-				casterAniEffect = "",
-				target_choise = "TargetAllHarm",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillAddBuff",
+				target_choise = "TargetAllHarm",
 				arg_list = {
 					buff_id = 117022
 				}
@@ -209,19 +209,19 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillSonar",
-				casterAniEffect = "",
-				target_choise = "TargetSelf",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillSonar",
+				target_choise = "TargetSelf",
 				arg_list = {
 					duration = 5
 				}
 			},
 			{
-				type = "BattleSkillAddBuff",
-				casterAniEffect = "",
-				target_choise = "TargetAllHarm",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillAddBuff",
+				target_choise = "TargetAllHarm",
 				arg_list = {
 					buff_id = 117022
 				}
@@ -231,9 +231,9 @@ return {
 	uiEffect = "",
 	name = "",
 	cd = 0,
+	picture = "0",
+	desc = "",
 	painting = 1,
 	id = 117020,
-	picture = "0",
-	castCV = "skill",
-	desc = ""
+	castCV = "skill"
 }

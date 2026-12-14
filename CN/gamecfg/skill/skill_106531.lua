@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "",
 	cd = 0,
+	picture = "0",
+	desc = "【金黄色的维纳斯饮料】：自身命中、装填属性提高",
 	painting = 0,
 	id = 106531,
-	picture = "0",
 	castCV = "",
-	desc = "【金黄色的维纳斯饮料】：自身命中、装填属性提高",
 	aniEffect = {
 		effect = "jineng",
 		offset = {
@@ -17,9 +17,9 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillAddBuff",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillAddBuff",
 			target_choise = {
 				"TargetSelf"
 			},

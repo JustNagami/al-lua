@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO14009",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO14009",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 49905,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_aegir_hello9/drom3d_aegir_hello9",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "你的头发全都翘起来了，怎么能睡成这幅样子？过来，我帮你梳顺些。",
-			voice = "event:/dorm/drom3d_aegir_hello9/drom3d_aegir_hello9",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

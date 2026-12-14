@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_wuaihuilang_2",
+			nameColor = "#A9F548FF",
+			soundeffect = "event:/battle/boom2",
 			bgm = "story-fogsea-light",
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -78,11 +78,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_2",
 			factiontag = "女神教会",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "呵——深海遗响，也不过如此么。",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_2",
 			say = "冈依沙瓦号一马当先带领着舰队，以不可阻挡的势头向观星台推进着。",
 			typewriter = {
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_2",
 			say = "两条领主级的长蛇海怪被其一轮齐射蒸发，沿途一层层空间伪装与其中的伏兵也没能拖慢她的航速分毫。",
 			typewriter = {
@@ -112,8 +112,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_3",
 			say = "轰————！",
 			typewriter = {
@@ -121,17 +121,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_3",
 			say = "终于，在第三层空间伪装也如镜面般破碎后，观星台的全貌亦出现在海域中。",
 			typewriter = {
@@ -149,11 +149,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_3",
 			factiontag = "女神教会",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "繁星城邦设置在雾海尽头的观星台，终于找到你了。",
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_3",
 			say = "面对彻彻底底的败局，长蛇号没有一丝犹豫地潜入水下，用力撞开了封锁海沟的光幕，旋即消失在漆黑的海渊中。",
 			typewriter = {
@@ -297,11 +297,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_3",
 			factiontag = "女神教会",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "没错，观星台与星空倒转事件才是正题。",
@@ -311,11 +311,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_3",
 			factiontag = "女神教会",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "繁星城邦驻守观星台的人到现在也没出来……希望我们没有来得太迟。",
@@ -325,11 +325,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_3",
 			factiontag = "女神教会",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "走吧，我们上岛。",

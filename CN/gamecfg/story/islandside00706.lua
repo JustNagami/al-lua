@@ -1,13 +1,13 @@
 return {
-	id = "ISLANDSIDE00706",
 	mode = 10,
+	id = "ISLANDSIDE00706",
 	cam_dir = 1,
 	map = {},
 	scripts = {
 		{
+			say = "现在岛上的蜂巢都没了……",
 			animation = "talk",
 			characterId = 0,
-			say = "现在岛上的蜂巢都没了……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

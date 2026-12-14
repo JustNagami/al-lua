@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_589",
+			bgm = "theme-akagi-meta",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "三色蝴蝶构成的空间中，我见到了早已等候在此的人。",
-			bgm = "theme-akagi-meta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,13 +36,13 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_589",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "孟菲斯&{namecode:91:赤城}",
 			side = 0,
+			bgName = "star_level_bg_589",
+			dir = 1,
+			actor = 102160,
+			actorName = "孟菲斯&{namecode:91:赤城}",
+			hidePaintObj = true,
 			say = "指挥官！\n{playername}阁下！",
 			typewriter = {
 				speed = 0.05,
@@ -52,8 +52,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 307010,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1185,
 						y = 0
@@ -62,13 +62,13 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_589",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "孟菲斯&{namecode:91:赤城}",
 			side = 0,
+			bgName = "star_level_bg_589",
+			dir = 1,
+			actor = 102160,
+			actorName = "孟菲斯&{namecode:91:赤城}",
+			hidePaintObj = true,
 			say = "哼。\n呵。",
 			typewriter = {
 				speed = 0.05,
@@ -78,8 +78,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 307010,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1185,
 						y = 0
@@ -116,11 +116,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "追踪指针",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……嗯，事情这么快就办完了？",
@@ -210,11 +210,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "引导标记",
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官，你怎么突然呆住了，还有什么事要办么？",
@@ -265,11 +265,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "追踪指针",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……走吧。",
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			bgm = "story-mirrorheart-mystic",
@@ -308,8 +308,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{

@@ -1,27 +1,27 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "JUFENGYUQINGCHUNZHIQUAN22",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "JUFENGYUQINGCHUNZHIQUAN22",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			stopbgm = true,
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "“青春之泉”海域·中央——",
 			bgm = "battle-boss-4",
+			say = "“青春之泉”海域·中央——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_4",
 			hidePaintObj = true,
 			say = "等从眩晕中恢复过来时，“伟大的皇家财富”号已经停在了平静的水面上。",
@@ -31,8 +31,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_4",
 			hidePaintObj = true,
 			say = "一位不速之客，也趁此机会登上了船只。",
@@ -48,11 +48,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "呵呵，在这片海域，风暴可是最高级的问候。",
@@ -62,11 +62,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "命运指引我在错误的时机苏醒，我相信这是让我好去做正确的事。",
@@ -76,11 +76,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "看到此情此景，我更加确信这一点了！",
@@ -90,11 +90,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "想不到“苍狼团”的旗号与无聊的传说，竟能吸引你这样的人出现！",
@@ -104,11 +104,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "这正是命运给我的指示！哈哈哈哈！！",
@@ -130,11 +130,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "嗬嗬嗬嗬……正是！",
@@ -144,11 +144,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "好奇心旺盛的冒险者可真是好用呢！",
@@ -158,11 +158,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "如果不是这些人拼命收集过去的一切，我恐怕还不知道命运赋予我如此重任。",
@@ -172,11 +172,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "而你，正是伟大计划最后的一块拼图——！",
@@ -186,11 +186,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "虽然不知道为什么，但有了你，我就能聆听到命运给予的智慧了！",
@@ -200,11 +200,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "现在，我就是这个世界的造物主，这个世界的神明！",
@@ -256,11 +256,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "靠你那小小的舰队？",
@@ -270,11 +270,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "你的同伴可改变不了这一切。",
@@ -284,8 +284,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_4",
 			hidePaintObj = true,
 			say = "提斯塔启动了身边的投影设备。",
@@ -314,12 +314,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "——轰！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -365,8 +365,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_4",
 			hidePaintObj = true,
 			say = "一同被卷过来的玛丽·西莱斯特正在奋力朝着这边前进。",
@@ -400,11 +400,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "玛丽·西莱斯特曾经的确是个麻烦。",
@@ -414,11 +414,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "不过，现在她已经不再是威胁了。",
@@ -428,11 +428,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "多么耀眼的挣扎。",
@@ -442,11 +442,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "可惜没有意义，等到伟大的计划完成，一切都是没有意义的。",
@@ -456,11 +456,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "好好听着吧，战争机器重新开动的声音。",
@@ -470,11 +470,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "我会让计划回归正轨！",
@@ -484,11 +484,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "……你笑什么？",
@@ -510,11 +510,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "……没有意义的嘲讽。你很快就笑不出来了，“指挥官”。",
@@ -530,11 +530,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "……你到底想说什么？",
@@ -544,8 +544,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "自动报警系统",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -556,11 +556,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "湖中倒影",
-			side = 2,
+			actor = 900011,
 			actorName = "提斯塔",
 			hidePaintObj = true,
 			say = "什——",

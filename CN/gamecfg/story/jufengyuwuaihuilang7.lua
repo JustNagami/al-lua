@@ -8,8 +8,8 @@ return {
 			asideType = 3,
 			bgm = "story-fogsea-light",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -29,9 +29,9 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_525",
 			factiontag = "繁星城邦",
 			dir = 1,
+			bgName = "star_level_bg_525",
 			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -41,9 +41,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -96,11 +96,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "只要点亮星轨航标，观星台的位置就将显现在星空之下！",
@@ -155,11 +155,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "噢……嗯……加油哦！",
@@ -189,28 +189,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "theme-fogsea",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "跟随塞利米耶号以十二节的速度在雾霭中的某个方向行驶了十二分钟后，一处小岛突兀地出现了。",
-			bgm = "theme-fogsea",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -225,10 +225,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘻——正如我在占卜中所看到的图景，星轨航标如约出现在了我们面前！",
 			typewriter = {
 				speed = 0.05,
@@ -249,8 +249,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "塞利米耶号脸上的笑容在看清了眼前的景象后，突然僵住了。",
@@ -260,8 +260,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "小岛之上，依稀可见一座半沉在海中的古老建筑轮廓。",
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "建筑已然高度损毁，四周布满裂痕与碎片……",
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "就像是曾被某种巨物强行破开，又连着整个小岛拖拽了两百海里，最后在海水里泡了二十年一般。",
@@ -311,10 +311,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……我们吗？",
 			typewriter = {
 				speed = 0.05,
@@ -340,10 +340,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……至少我位置没算错嘛~诶嘿！",
 			typewriter = {
 				speed = 0.05,
@@ -351,11 +351,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "走吧…………指挥官，这里派不上用场了。",
@@ -393,11 +393,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "当然啦！每一处航标都有所属的观星台进行管理，巡查员每周都要巡查一遍呢！",

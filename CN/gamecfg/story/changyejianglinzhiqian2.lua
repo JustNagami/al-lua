@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "CHANGYEJIANGLINZHIQIAN2",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "CHANGYEJIANGLINZHIQIAN2",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			hidePaintObj = true,
 			blackBg = true,
 			say = "列车规律的颠簸让{namecode:529:苏维埃同盟}有些困倦。",
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			hidePaintObj = true,
 			blackBg = true,
 			say = "不知不觉中，{namecode:529:苏维埃同盟}的意识远去了。",
@@ -57,30 +57,30 @@ return {
 			}
 		},
 		{
-			side = 2,
 			stopbgm = true,
+			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			bgmDelay = 1,
-			say = "黑色的太阳，正静静燃烧着。",
 			bgm = "theme-vichy-church",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "黑色的太阳，正静静燃烧着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -88,9 +88,9 @@ return {
 			},
 			effects = {
 				{
-					active = true,
+					interlayer = 1001,
 					name = "yuanzhou_juqing01",
-					interlayer = 1001
+					active = true
 				}
 			}
 		},
@@ -98,10 +98,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900218,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我记得……我正在列车上看文件。",
 			painting = {
 				alpha = 0.3,
@@ -116,10 +116,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900218,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "因为有些疲倦，所以眯了一会。",
 			painting = {
 				alpha = 0.3,
@@ -131,12 +131,12 @@ return {
 			}
 		},
 		{
-			actor = 900218,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900218,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这么说来……这是梦？",
 			painting = {
 				alpha = 0.3,
@@ -148,8 +148,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_5",
 			hidePaintObj = true,
 			say = "无人回应{namecode:529:苏维埃同盟}的自言自语，只有黑色的太阳在无声地燃烧着。",
@@ -162,10 +162,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900218,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……燃烧得很剧烈，但没有感受到丝毫炎热。",
 			painting = {
 				alpha = 0.3,
@@ -177,12 +177,12 @@ return {
 			}
 		},
 		{
-			actor = 900218,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900218,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "反而让人觉得有些冰冷……",
 			painting = {
 				alpha = 0.3,
@@ -197,10 +197,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900218,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这幅景象究竟是……",
 			painting = {
 				alpha = 0.3,
@@ -212,13 +212,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorShadow = true,
+			side = 2,
 			bgName = "bg_firedust_5",
-			actorName = "█ █ █ █ █",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			actor = 900220,
-			nameColor = "#BDBDBD",
+			actorName = "█ █ █ █ █",
 			hidePaintObj = true,
 			say = "▇▆▅■▎▃▌█▆▎▇█▎■▄▆▋▂▁▅▎▌█▊▇▊▇",
 			painting = {
@@ -234,10 +234,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900218,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "罗西亚同志……？",
 			painting = {
 				alpha = 0.3,
@@ -249,13 +249,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorShadow = true,
+			side = 2,
 			bgName = "bg_firedust_5",
-			actorName = "█ █ █ █ █",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			actor = 900220,
-			nameColor = "#BDBDBD",
+			actorName = "█ █ █ █ █",
 			hidePaintObj = true,
 			say = "▅▁▂▋▄▊■▆▎▅▁▂▋▄▊■▆▎▇▆▅■",
 			painting = {
@@ -268,12 +268,12 @@ return {
 			}
 		},
 		{
-			actor = 900218,
 			side = 2,
 			bgName = "bg_firedust_5",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900218,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "抱歉，我听不清你说的话，请再说一遍。",
 			painting = {
 				alpha = 0.3,
@@ -285,13 +285,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorShadow = true,
+			side = 2,
 			bgName = "bg_firedust_5",
-			actorName = "█ █ █ █ █",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			actor = 900220,
-			nameColor = "#BDBDBD",
+			actorName = "█ █ █ █ █",
 			hidePaintObj = true,
 			say = "……………………",
 			painting = {
@@ -304,14 +304,14 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
+			soundeffect = "event:/ui/liecheshache",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
+			stopbgm = true,
 			bgm = "battle-deepecho",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "吱——————",
-			soundeffect = "event:/ui/liecheshache",
 			effects = {
 				{
 					active = false,
@@ -330,8 +330,8 @@ return {
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -339,8 +339,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "在列车的减速声中，{namecode:529:苏维埃同盟}睁开了双眼。",
@@ -350,12 +350,12 @@ return {
 			}
 		},
 		{
-			actor = 900218,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900218,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "燃烧的黑日，与言语不清的罗西亚，真是奇怪的梦……",
 			painting = {
 				alpha = 0.3,
@@ -370,10 +370,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900218,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "难道是因为日有所思，所以“夜”有所梦么……",
 			painting = {
 				alpha = 0.3,
@@ -388,10 +388,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900218,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唉，还是专心处理掉眼前的事，早日结束早日返回吧。",
 			painting = {
 				alpha = 0.3,
@@ -403,8 +403,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "{namecode:529:苏维埃同盟}整理起手边的文件，进行下车前的准备。",
@@ -414,8 +414,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "此刻，极地风暴行动正在有序进行。",
@@ -425,8 +425,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "原本{namecode:529:苏维埃同盟}也应该坐镇中枢指挥。",
@@ -436,8 +436,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "不过，因为收到了秘密合作方克莱蒙梭想要尽快获取计划舰「香槟」的联络。",
@@ -447,8 +447,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "而黑海造船厂的技术部门给出的反馈则是——「香槟」计划遇到了一些状况，进度有延后风险。",
@@ -458,8 +458,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "所以{namecode:529:苏维埃同盟}不得不离开指挥中心，来到黑海造船厂来处理一下这边的问题。",
@@ -469,12 +469,12 @@ return {
 			}
 		},
 		{
-			actor = 900218,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900218,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "每一艘计划舰都是独一无二的，可不是什么轻松就能量产的奇迹……",
 			painting = {
 				alpha = 0.3,
@@ -486,8 +486,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列车广播系统",
+			side = 2,
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -498,8 +498,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列车广播系统",
+			side = 2,
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -513,10 +513,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900218,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "算了……车到山前必有路，走一步看一步吧。",
 			painting = {
 				alpha = 0.3,

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_181",
+			bgm = "story-fantasyland-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "从休息区离开后，发现其他人正朝着某个方向匆匆赶去。",
-			bgm = "story-fantasyland-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "跟着{namecode:79:山城}来到了花车巡游的始发区域后，顺利找到了一个不错的位置。",
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "远处传来欢快的音乐声，花车队伍缓缓驶来。",
@@ -106,12 +106,12 @@ return {
 			}
 		},
 		{
-			actor = 118021,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 118021,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊哈~是指挥官！",
 			typewriter = {
 				speed = 0.05,
@@ -119,8 +119,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -129,8 +129,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "关岛带领的偶像团队站在第一辆花车上，热情地挥手。",
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "少女抬手将鬓发别在耳后，露出因害羞而发红的耳廓。",
@@ -204,10 +204,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205012,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼哼，本该由本王来率领这第一辆花车才合适。",
 			typewriter = {
 				speed = 0.05,
@@ -218,10 +218,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205012,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但是关岛筹备此事的热情确实让本王佩服……",
 			typewriter = {
 				speed = 0.05,
@@ -232,10 +232,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205012,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "仆从就一路跟着本王的花车走到这游行的终点吧！",
 			typewriter = {
 				speed = 0.05,
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "正当想要回应时，一阵低沉的咆哮引起了我的注意。",
@@ -272,8 +272,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "缓缓驶来的第二辆花车上，{namecode:450:布吕歇尔}正挂在恶龙造型的装置上。",
@@ -286,10 +286,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403022,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呀、呀吼~指挥官~",
 			typewriter = {
 				speed = 0.05,
@@ -350,8 +350,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -360,8 +360,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -400,13 +400,13 @@ return {
 			}
 		},
 		{
-			actor = 403022,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 403022,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊哈哈☆剩下的话指挥官不用说我也知道啦……呜……",
 			typewriter = {
 				speed = 0.05,
@@ -417,10 +417,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403022,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "对啦，指挥官要不要来摸摸看？保证它不咬人哦。",
 			typewriter = {
 				speed = 0.05,
@@ -428,8 +428,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "{namecode:450:布吕歇尔}话音刚落，紧接着便有另一道嗓音响起。",
@@ -455,10 +455,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵，凡人，在我的身下匍匐吧，从今以后臣服于我！",
 			typewriter = {
 				speed = 0.05,
@@ -466,8 +466,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -476,8 +476,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "德文郡此刻正是一身魔王的装扮，在花车上冷冷地俯视着我。",
@@ -490,10 +490,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咕奴奴奴……为什么只有我是这幅打扮啦！",
 			typewriter = {
 				speed = 0.05,
@@ -501,8 +501,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -514,10 +514,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且再怎么看我都不应该在这一辆花车上嘛！衣服都不是这个系列的啦！",
 			typewriter = {
 				speed = 0.05,
@@ -525,8 +525,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "花车在水星纪念不满的抱怨声中继续向前行驶。",
@@ -546,8 +546,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "而我则放缓了脚步，跟随着花车巡游的队伍一路前进。",
@@ -557,8 +557,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "除了最开始关岛等人在的第一辆花车，以及德文郡等人所在的第二辆以外——",
@@ -594,8 +594,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "牛仔主题的花车缓缓向前，之后又是恶魔主题与童话主题等等的花车纷至沓来。",
@@ -605,8 +605,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "一辆又一辆，就在我以为看完了全部的花车后，一辆巨大的空花车缓缓驶至了我身旁。",
@@ -616,8 +616,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "车身上装饰着绚丽的各色花朵和彩带，宛如一座移动的花园。",
@@ -640,12 +640,12 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这可是{namecode:161:天城}小姐吩咐的、只对指挥官开放的至尊VVVVIP服务喵~！",
 			typewriter = {
 				speed = 0.05,
@@ -689,8 +689,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "不等我回答，绿色的猫咪已经跳下花车，急不可耐地把我推了上去。",
@@ -713,8 +713,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "很快，其他花车上的人员就纷纷跳到了这辆原本空空荡荡的大花车上。",
@@ -736,12 +736,12 @@ return {
 			}
 		},
 		{
-			actor = 118021,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 118021,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸嘿嘿~这点问题难不倒美少女艺人关岛的啦。偶像团队，出击~♪",
 			typewriter = {
 				speed = 0.05,
@@ -754,12 +754,12 @@ return {
 			}
 		},
 		{
-			actor = 205012,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 205012,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼，机会难得，就允许你和本王共舞了！",
 			typewriter = {
 				speed = 0.05,
@@ -810,8 +810,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "随着花车的继续行进，越来越多的人跳上了这辆特别的花车。",
@@ -863,10 +863,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "对了指挥官，今天的花车巡游给了我一些启发呢。",
 			typewriter = {
 				speed = 0.05,
@@ -887,8 +887,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "欢快的音乐响彻云霄，而这辆特别的花车上亦是笑语不断。",

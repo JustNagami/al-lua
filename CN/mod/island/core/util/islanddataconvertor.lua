@@ -569,8 +569,8 @@ function var_0_0.TakePhotoData2IslandUnit(arg_30_0)
 	}
 
 	return (IslandUnitVO.New({
-		index = 0,
 		behaviourTree = "",
+		index = 0,
 		genType = 1,
 		id = var_30_0.id,
 		modelId = var_30_0.unitId,
@@ -607,8 +607,8 @@ function var_0_0.IslandCheaterTavernPlayerDataToUnit(arg_31_0)
 	}
 
 	return (IslandUnitVO.New({
-		index = 0,
 		behaviourTree = "",
+		index = 0,
 		genType = 1,
 		id = var_31_3.id,
 		modelId = var_31_3.unitId,

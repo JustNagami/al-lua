@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -20,27 +20,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
-			say = "在第二信号点，梦梦、西连寺春菜以及天狼星、黛朵、斯库拉等人组成的搜索队，也遭遇了敌人的袭击。",
 			bgm = "story-richang-refreshing",
+			say = "在第二信号点，梦梦、西连寺春菜以及天狼星、黛朵、斯库拉等人组成的搜索队，也遭遇了敌人的袭击。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "梦梦望着远处海面上的敌人，皱起眉头。",
 			typewriter = {
@@ -185,8 +185,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "梦梦操纵着舰装，谨慎地朝着敌人方向前进。",
 			typewriter = {
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "正如梦梦所预料的那样，敌人在短暂的交火之后便逐渐后退。",
 			typewriter = {
@@ -205,8 +205,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "且战且退的敌人始终与梦梦等人保持着距离，似乎是在有意地将她们引诱到某个地方。",
 			typewriter = {
@@ -241,8 +241,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "第二搜索队紧追着敌人不放，但无论怎么努力，敌人始终能保持距离。",
 			typewriter = {
@@ -353,8 +353,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#A9F548FF",
 			say = "………………",
@@ -390,8 +390,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#A9F548FF",
 			say = "………………",

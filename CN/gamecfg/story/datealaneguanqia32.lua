@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
-			say = "终于，无尽的绞肉战迎来了尾声。",
 			bgm = "dal-az-story-up",
+			say = "终于，无尽的绞肉战迎来了尾声。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			say = "在损失了几乎全部舰队后，维序者·埃尔的巨大投影终于化为了实体。",
 			typewriter = {
@@ -127,11 +127,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			actor = 11500010,
 			dir = 1,
+			fontsize = 60,
+			actor = 11500010,
 			nameColor = "#A9F548FF",
 			say = "——鏖杀公！！",
-			fontsize = 60,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -144,8 +144,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -156,9 +156,9 @@ return {
 		{
 			expression = 10,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_595",
 			actor = 11500050,
-			dir = 1,
 			nameColor = "#A9F548FF",
 			say = "这样就就结束了呢。",
 			typewriter = {
@@ -166,17 +166,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -216,8 +216,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			say = "在精灵们与港区舰队的全力攻击下，那道巨大的身影缓缓消散在了空气中。",
 			typewriter = {
@@ -225,17 +225,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -313,28 +313,28 @@ return {
 			}
 		},
 		{
-			actor = 900531,
 			side = 2,
 			bgName = "star_level_bg_589",
+			bgm = "battle-dos-onstage",
+			actor = 900531,
 			nameColor = "#FF9B93",
 			say = "不，这次真的结束了哦。",
-			bgm = "battle-dos-onstage",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -433,27 +433,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
-			say = "随着时空异常现象的消失，碧海与蓝天之景正在缓缓浮现。",
 			bgm = "dal-az-theme",
+			say = "随着时空异常现象的消失，碧海与蓝天之景正在缓缓浮现。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -461,8 +461,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "在确定了虚像塔重新回归平静后，我再次提高了监控等级，而后分批撤离了参战舰队。",
 			typewriter = {
@@ -471,8 +471,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "精灵们也乘坐「佛拉克西纳斯AL」前往了港区做客，等待{namecode:98:明石}解决送众人回家的问题。",
 			typewriter = {
@@ -481,8 +481,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "虽然在最后发生了一个小插曲，不过与高阶塞壬之间的战斗向来如此。",
 			typewriter = {
@@ -491,8 +491,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "如果她要卷土重来，那再击败她一次就好。",
 			typewriter = {
@@ -501,8 +501,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "至少本次战役——至此圆满成功。",
 			typewriter = {
@@ -511,21 +511,21 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 1,
+			mode = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

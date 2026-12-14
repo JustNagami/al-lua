@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"独占时光\n\n<size=45>六 夜幕相送</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_main_night",
+			bgm = "story-richang-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "港区·滨海大道",
-			bgm = "story-richang-11",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			say = "在动物园玩了个尽兴后，我和恰巴耶夫踏着夜色来到了滨海大道。",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			say = "海风带着些许湿润的凉意，恰巴耶夫的步伐不紧不慢，仿佛在刻意拖延着时间。",
@@ -81,10 +81,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哦？指挥官不喜欢吗？",
 			typewriter = {
 				speed = 0.05,
@@ -108,10 +108,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "毕竟你平时总是被公文包围，今天难得能出来约会，可是千载难逢的机会。",
 			typewriter = {
 				speed = 0.05,
@@ -135,10 +135,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "难道不是吗？指挥官，你知道你刚刚皱眉的表情看起来像什么吗？",
 			typewriter = {
 				speed = 0.05,
@@ -149,10 +149,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "像是又在盘算着回去要处理哪些工作——我可不允许！",
 			typewriter = {
 				speed = 0.05,
@@ -176,10 +176,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "看吧，这就是问题所在。你已经被那些公文驯化了，指挥官。",
 			typewriter = {
 				speed = 0.05,
@@ -190,10 +190,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以，我才要亲自护送你回去，确保你不会被公文偷偷抢走。",
 			typewriter = {
 				speed = 0.05,
@@ -230,10 +230,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "还是说，你怕我送到指挥室，会发生什么……“意外”？",
 			typewriter = {
 				speed = 0.05,
@@ -257,10 +257,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哦？可指挥官今天可是亲口说过，要亲自搜身呢……",
 			typewriter = {
 				speed = 0.05,
@@ -271,10 +271,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不会这么轻易就放过我了吧？",
 			typewriter = {
 				speed = 0.05,
@@ -298,10 +298,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官的承诺，我怎么可能不在意~",
 			typewriter = {
 				speed = 0.05,
@@ -312,10 +312,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好啦，我送你回去，顺便给你一个……履行承诺的机会。",
 			typewriter = {
 				speed = 0.05,
@@ -323,8 +323,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			say = "她说得理直气壮，我无奈地摇摇头，没再反驳，继续向指挥室走去。",
@@ -337,10 +337,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哎呀，指挥官反应这么快，让人不禁怀疑……你是不是，其实还挺期待的？",
 			typewriter = {
 				speed = 0.05,
@@ -364,10 +364,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可是指挥官的表情……怎么看都不像是不情愿的样子哦？",
 			typewriter = {
 				speed = 0.05,
@@ -401,8 +401,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			say = "她的语调轻快，步伐悠闲，偶尔偏头看我，像是在欣赏着什么风景。",
@@ -441,10 +441,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那我算不算成功了一半？",
 			typewriter = {
 				speed = 0.05,
@@ -468,10 +468,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "让指挥官习惯把更多的时间，分给我一点。",
 			typewriter = {
 				speed = 0.05,
@@ -492,10 +492,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "习惯这东西……是会让人失去戒心的。",
 			typewriter = {
 				speed = 0.05,
@@ -521,10 +521,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你今天比平时更直白……",
 			typewriter = {
 				speed = 0.05,
@@ -547,27 +547,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_main_night",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_main_night",
 			say = "港区·指挥室",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -601,8 +601,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			say = "站在指挥室门前，恰巴耶夫停下脚步，目光在门把手上停留片刻，随后缓缓移向我。",
@@ -628,10 +628,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你不会忘了，我还给你准备了一份“礼物”吧~",
 			typewriter = {
 				speed = 0.05,

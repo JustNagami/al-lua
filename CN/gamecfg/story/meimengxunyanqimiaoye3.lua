@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,19 +18,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_665",
-			say = "刚走进惊奇屋，一股热浪便扑面而来。",
 			bgm = "story-magicalnight-pv",
+			say = "刚走进惊奇屋，一股热浪便扑面而来。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -41,11 +41,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "几个烧得火红的巨大铁圈就位于帐篷的中央，将周围的空气烤得微微扭曲。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -55,11 +55,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "而站在铁圈旁边的少女——",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -84,8 +84,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "她一个纵身，整个人轻盈地穿过燃烧的铁圈，在空中翻转两周后稳稳落地。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -108,11 +108,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "她转过头看向了正站在门口的我——像是早就知道我会出现一般。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -137,8 +137,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "她兴高采烈地跑过来，一把拉住我的手。她的掌心还带着表演后的微汗。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -162,10 +162,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "普通上班族",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 801061,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "确实非常精彩……你也是这个马戏团的成员吗？",
 			typewriter = {
 				speed = 0.05,
@@ -190,11 +190,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "她指向帐篷另一边——几只猫头鹰正整齐地站在架子上，圆溜溜的眼睛齐刷刷地望向这边",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -204,11 +204,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "大概是注意到了我的目光，它们整齐划一地朝我歪了歪脑袋，像是在行某种欢迎礼。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -247,8 +247,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "在她的口哨声中，猫头鹰们开始表演：转圈、翻跟头、排成队形飞翔……最后齐齐落在我的面前，歪头看着我。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -259,10 +259,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "普通上班族",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 801061,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "为你们的配合献上掌声。",
 			typewriter = {
 				speed = 0.05,
@@ -301,11 +301,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "她说着，身子不自觉朝我这边靠了靠，仰起脸望着我，眼睛亮晶晶的。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -329,11 +329,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "还没等她把话说完，她的肚子便突然发出了响亮的咕噜声。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -343,11 +343,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "她连忙捂住肚子，脸上浮现出既尴尬又委屈的笑容，脸颊微微泛红。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -371,11 +371,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "就在这时，她的目光忽然锁定在我垂下的手部——",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -385,11 +385,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "我循着看去，却发现手中不知何时出现了一袋温热的便当。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -400,11 +400,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "普通上班族",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 801061,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……难道我也无师自通地学会了变魔术……？",
 			typewriter = {
 				speed = 0.05,
@@ -415,11 +415,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "还没等我反应过来是什么情况，无惧已经开心地凑了过来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -444,8 +444,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "她伸手取过便当袋时，发梢轻轻扫过我的手臂，带着火焰熏染过的温暖气息。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -457,8 +457,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "不等我说什么，她已经轻车熟路地打开便当盒，眼睛也随之瞬间亮了起来。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -496,10 +496,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "普通上班族",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 801061,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……记得？我们以前见过吗？",
 			typewriter = {
 				speed = 0.05,
@@ -525,8 +525,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "她一边含糊不清地回答，一边大快朵颐。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -536,11 +536,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "便当盒很快见了底。她心满意足地拍拍肚子，微笑着看向我。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -565,11 +565,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "普通上班族",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 801061,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "不客气。不过，你说我们见过——是在哪里？",
 			typewriter = {
 				speed = 0.05,
@@ -594,11 +594,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "她站起身来到我面前后，忽然伸手戳了戳我的脸。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -676,11 +676,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 801061,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			say = "她调皮地眨了眨眼，顺势轻轻拍了拍我的肩膀。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -732,8 +732,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "她的声音轻快而温暖，仿佛在说一件再自然不过的事情，却在我心中撩起一道说不清道不明的涟漪。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

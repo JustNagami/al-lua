@@ -1,7 +1,7 @@
 return {
-	time = 10,
-	name = "2026二点五次元联动 剧情战 柴郡登场技能",
 	init_effect = "",
+	name = "2026二点五次元联动 剧情战 柴郡登场技能",
+	time = 10,
 	stack = 1,
 	id = 201954,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 2,
+				target = "TargetSelf",
 				skill_id = 201954
 			}
 		}

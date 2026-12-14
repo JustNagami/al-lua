@@ -80,9 +80,9 @@ function var_0_13.Add(arg_9_0, arg_9_1, arg_9_2)
 
 	if arg_9_0.lock then
 		local var_9_0 = {
-			_prev = 0,
 			_next = 0,
 			removed = true,
+			_prev = 0,
 			value = arg_9_1
 		}
 
@@ -120,9 +120,9 @@ function var_0_13.CreateListener(arg_13_0, arg_13_1, arg_13_2)
 	end
 
 	return {
-		_prev = 0,
 		_next = 0,
 		removed = true,
+		_prev = 0,
 		value = arg_13_1
 	}
 end

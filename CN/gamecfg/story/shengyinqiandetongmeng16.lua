@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "theme-marcopolo",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,19 +32,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_534",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_534",
 			say = "在海洛芬特的协助下，圣座召唤仪式顺利结束。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_534",
 			hidePaintObj = true,
 			say = "马可波罗以某种以我无法理解的原理凭空出现在了阿维尼翁的大教堂中——就像实验场θ时的情况一样。",
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_534",
 			hidePaintObj = true,
 			say = "她本是满脸得意，而后在意识到自己身处阿维尼翁而不是罗马后露出了极其微妙的表情。",
@@ -100,27 +100,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_534",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_534",
 			say = "观察到仪式结束后，{namecode:553:科隆·META}立刻进入了大教堂，并且希望马可波罗随其返回勃兰登堡准备加冕仪式。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_534",
 			hidePaintObj = true,
 			say = "不过——",
@@ -154,8 +154,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_534",
 			hidePaintObj = true,
 			say = "随即，马可波罗挥了挥手，整座教堂设施就服从得从地下升起了一处宝物台。",
@@ -165,11 +165,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「圣座」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "圣印盟书的原件……幸亏你们从罗马城抢救回来了。",
@@ -194,11 +194,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "圣印盟书的话，在勃兰登堡也有……",
@@ -208,11 +208,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「圣座」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你那个是抄本，本圣座要找的是原件。",
@@ -252,11 +252,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "……花纹？",
@@ -296,11 +296,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「圣座」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "所谓原件的价值，就在于此啊~",
@@ -343,10 +343,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_534",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哦？连我都成用来凑数的了么？",
 			typewriter = {
 				speed = 0.05,
@@ -357,10 +357,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_534",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这还是我近些年来被人评价最低的一次呢~",
 			typewriter = {
 				speed = 0.05,
@@ -368,11 +368,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「圣座」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不然呢……我需要执行仪式的助手，你很会么？",
@@ -385,10 +385,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_534",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呃……我认为{namecode:401:Z2}可以认真用心去学的~",
 			typewriter = {
 				speed = 0.05,
@@ -409,11 +409,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "……您还要准备仪式？请问是什么仪式？",
@@ -513,11 +513,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「圣座」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "对吧？本圣座知道你很急，但是先别急~",
@@ -540,11 +540,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "没错，但是这个认证是十分苛刻的……",
@@ -580,11 +580,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "{namecode:440:腓特烈大帝}……圣印盟书的名录里并没有记载以此为名的舰船。",
@@ -650,11 +650,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "作为皇帝，{namecode:440:腓特烈大帝}的名号我没听过……具体是{namecode:441:腓特烈}一世、二世、还是三世？",
@@ -680,10 +680,10 @@ return {
 			portrait = 403030,
 			side = 2,
 			bgName = "star_level_bg_534",
-			hidePaintObj = true,
+			actorName = "{namecode:427:欧根亲王}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:427:欧根亲王}",
+			hidePaintObj = true,
 			say = "……嗯？",
 			typewriter = {
 				speed = 0.05,
@@ -696,8 +696,8 @@ return {
 			bgName = "star_level_bg_534",
 			factiontag = "「圣座」",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "马可波罗",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "噗……",
 			typewriter = {
@@ -721,11 +721,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "不过，皇帝召唤仪式盟书中并没有记载……",
@@ -776,11 +776,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「圣座」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "就{namecode:441:腓特烈}吧，挺好的！召唤仪式包在我身上了！",
@@ -818,11 +818,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「圣座」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哼哼~我刚刚调查圣印盟书的秘文部分时，找到了和皇帝召唤仪式类似的仪式。",
@@ -860,11 +860,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「圣座」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没、没错哦！",
@@ -915,11 +915,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "倒确实是……",
@@ -942,11 +942,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「圣座」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没事没事~到时候你就懂了。",
@@ -956,11 +956,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「圣座」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你叫我来打工出力，不就是看上了我的专业知识是嘛，相信我的判断！",
@@ -1000,11 +1000,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「圣座」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "——死循环了对吧？",
@@ -1042,11 +1042,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「圣座」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "实验场ES-131618，撒丁尼亚联盟所在的实验场，那里的亚平宁半岛完好无损，而半岛外的区域有所缺失——",
@@ -1087,9 +1087,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_534",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你想把两个实验场连接起来？！",
 			typewriter = {
 				speed = 0.05,
@@ -1145,11 +1145,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「圣座」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哼哼哼~圣印盟书中就是这么记录的哦~",
@@ -1159,11 +1159,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「圣座」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "现在不是面对黑境的对抗力量不够强么？",
@@ -1229,9 +1229,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_534",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -1336,11 +1336,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_534",
 			factiontag = "「圣座」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "放心，我有绝对把握。",

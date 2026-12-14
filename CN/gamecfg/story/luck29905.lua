@@ -1,15 +1,15 @@
 return {
-	id = "LUCK29905",
 	mode = 2,
-	fadein = 1.5,
 	once = true,
+	id = "LUCK29905",
+	fadein = 1.5,
 	scripts = {
 		{
 			expression = 1,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 299050,
 			dir = 1,
+			actor = 299050,
 			say = "指挥官大人，普利茅斯变得更强了，一切如您所愿。",
 			painting = {
 				alpha = 0.3,
@@ -39,8 +39,8 @@ return {
 			expression = 1,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 299050,
 			dir = 1,
+			actor = 299050,
 			say = "不需要主炮么？那么，还有什么是我能做的？普利茅斯会尽一切努力取悦您。",
 			painting = {
 				alpha = 0.3,
@@ -55,8 +55,8 @@ return {
 			expression = 8,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 299050,
 			dir = 1,
+			actor = 299050,
 			say = "请高兴起来，指挥官大人。",
 			painting = {
 				alpha = 0.3,

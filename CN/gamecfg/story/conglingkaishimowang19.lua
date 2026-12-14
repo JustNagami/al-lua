@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_156",
-			say = "根据文件中记载的术式，我们轻松破解了“永夜之暗”，进入了东方据点。",
 			bgm = "story-oldcastle-carnival",
+			say = "根据文件中记载的术式，我们轻松破解了“永夜之暗”，进入了东方据点。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_156",
 			say = "驻守在这里的吸血鬼似乎根本没有想到据点的防御术式会被破解，没能做出实质性抵抗就被我们轻松解决了。",
 			typewriter = {
@@ -84,11 +84,11 @@ return {
 			}
 		},
 		{
-			actor = 408024,
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "吸血鬼门卫",
 			dir = 1,
+			actor = 408024,
 			nameColor = "#FF9B93",
 			say = "……这样啊。",
 			painting = {
@@ -119,11 +119,11 @@ return {
 			}
 		},
 		{
-			actor = 408024,
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "吸血鬼门卫",
 			dir = 1,
+			actor = 408024,
 			nameColor = "#FF9B93",
 			say = "……已经过去这么多年了么。",
 			painting = {
@@ -208,11 +208,11 @@ return {
 			}
 		},
 		{
-			actor = 408024,
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "吸血鬼门卫",
 			dir = 1,
+			actor = 408024,
 			nameColor = "#FF9B93",
 			say = "先去西方据点吧。",
 			painting = {
@@ -297,11 +297,11 @@ return {
 			}
 		},
 		{
-			actor = 408024,
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "吸血鬼门卫",
 			dir = 1,
+			actor = 408024,
 			nameColor = "#FF9B93",
 			say = "主动为她献上美味甜品的话……说不定能引起她的好奇心主动见你们。",
 			painting = {

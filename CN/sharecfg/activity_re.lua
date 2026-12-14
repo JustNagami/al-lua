@@ -18,25 +18,25 @@ pg.base.activity_re = {}
 
 ;(function()
 	pg.base.activity_re[1] = {
-		is_special = 1,
 		name = "",
+		is_special = 1,
 		limit_item_id = "",
-		act_time = "",
-		id = 1,
 		banner = "",
 		link_button_text = "",
+		act_time = "",
+		id = 1,
 		link_button_pic = "",
 		act_id = {
 			1000000
 		}
 	}
 	pg.base.activity_re[2] = {
-		is_special = 0,
 		name = "铁翼擎风",
-		link_button_text = "text_event_core",
-		link_button_pic = "event_re2",
-		id = 2,
+		is_special = 0,
 		banner = "1",
+		link_button_text = "text_event_core",
+		id = 2,
+		link_button_pic = "event_re2",
 		act_id = {
 			1000003,
 			1000001,
@@ -147,12 +147,12 @@ pg.base.activity_re = {}
 		}
 	}
 	pg.base.activity_re[3] = {
-		is_special = 0,
 		name = "唤醒苍红之炎",
-		link_button_text = "text_event_core",
-		link_button_pic = "event_re3",
-		id = 3,
+		is_special = 0,
 		banner = "2",
+		link_button_text = "text_event_core",
+		id = 3,
+		link_button_pic = "event_re3",
 		act_id = {
 			1000023,
 			1000021,
@@ -269,12 +269,12 @@ pg.base.activity_re = {}
 		}
 	}
 	pg.base.activity_re[4] = {
-		is_special = 0,
 		name = "星光下的余晖",
-		link_button_text = "text_event_core",
-		link_button_pic = "event_re4",
-		id = 4,
+		is_special = 0,
 		banner = "3",
+		link_button_text = "text_event_core",
+		id = 4,
+		link_button_pic = "event_re4",
 		act_id = {
 			1000043,
 			1000041,
@@ -420,12 +420,12 @@ pg.base.activity_re = {}
 		}
 	}
 	pg.base.activity_re[5] = {
-		is_special = 0,
 		name = "樊笼内的神光",
-		link_button_text = "text_event_core",
-		link_button_pic = "event_re5",
-		id = 5,
+		is_special = 0,
 		banner = "4",
+		link_button_text = "text_event_core",
+		id = 5,
+		link_button_pic = "event_re5",
 		act_id = {
 			1000063,
 			1000061,
@@ -547,12 +547,12 @@ pg.base.activity_re = {}
 		}
 	}
 	pg.base.activity_re[6] = {
-		is_special = 0,
 		name = "高塔上的蔷薇",
-		link_button_text = "text_event_core",
-		link_button_pic = "event_re6",
-		id = 6,
+		is_special = 0,
 		banner = "5",
+		link_button_text = "text_event_core",
+		id = 6,
+		link_button_pic = "event_re6",
 		act_id = {
 			1000083,
 			1000081,
@@ -699,12 +699,12 @@ pg.base.activity_re = {}
 		}
 	}
 	pg.base.activity_re[7] = {
-		is_special = 0,
 		name = "奇渊下的秘密",
-		link_button_text = "text_event_re7",
-		link_button_pic = "event_re7",
-		id = 7,
+		is_special = 0,
 		banner = "6",
+		link_button_text = "text_event_re7",
+		id = 7,
+		link_button_pic = "event_re7",
 		act_id = {
 			1000103,
 			1000101,
@@ -813,12 +813,12 @@ pg.base.activity_re = {}
 		}
 	}
 	pg.base.activity_re[8] = {
-		is_special = 0,
 		name = "起舞于天原之上",
-		link_button_text = "text_event_re8",
-		link_button_pic = "event_re8",
-		id = 8,
+		is_special = 0,
 		banner = "7",
+		link_button_text = "text_event_re8",
+		id = 8,
+		link_button_pic = "event_re8",
 		act_id = {
 			1000123,
 			1000121,
@@ -964,12 +964,12 @@ pg.base.activity_re = {}
 		}
 	}
 	pg.base.activity_re[9] = {
-		is_special = 0,
 		name = "响彻于天穹之音",
-		link_button_text = "text_event_re9",
-		link_button_pic = "event_re9",
-		id = 9,
+		is_special = 0,
 		banner = "8",
+		link_button_text = "text_event_re9",
+		id = 9,
+		link_button_pic = "event_re9",
 		act_id = {
 			1000141,
 			1000142,

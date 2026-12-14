@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "PANGPEI1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "PANGPEI1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"全都交给我就好了！\n\n<size=45>一　可以完全托付的秘书舰</size>",
@@ -17,12 +17,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
-			say = "当清晨的第一缕阳光照进指挥室时，大门处传来了咚咚的敲门声。",
 			bgm = "story-1",
+			say = "当清晨的第一缕阳光照进指挥室时，大门处传来了咚咚的敲门声。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -32,10 +32,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "伟大的庞培抵达指挥室，将于今天起担任秘书舰一职！",
 			painting = {
 				alpha = 0.3,
@@ -47,8 +47,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -72,10 +72,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，今天的工作是什么呢，全都交给我就好了。",
 			painting = {
 				alpha = 0.3,
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -123,9 +123,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_story_task_2",
 			dir = 1,
 			optionFlag = 1,
+			bgName = "bg_story_task_2",
 			actor = 601070,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -139,17 +139,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -157,8 +157,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -167,8 +167,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -243,13 +243,13 @@ return {
 			}
 		},
 		{
-			actor = 601070,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 601070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……",
 			painting = {
 				alpha = 0.3,
@@ -280,8 +280,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -341,13 +341,13 @@ return {
 			}
 		},
 		{
-			actor = 601070,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 601070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "话是这么说啦……但是，可是……",
 			painting = {
 				alpha = 0.3,
@@ -442,8 +442,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -484,13 +484,13 @@ return {
 			}
 		},
 		{
-			actor = 601070,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 601070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（小声）不过，还是和指挥官一起工作最好啊……",
 			painting = {
 				alpha = 0.3,
@@ -579,13 +579,13 @@ return {
 			}
 		},
 		{
-			actor = 601070,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 601070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指，指挥官这么说只会给我徒增压力……真是的！",
 			painting = {
 				alpha = 0.3,
@@ -629,8 +629,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -639,8 +639,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "窗帘被风拂动，指挥室的大门在二人身后轻轻合上。",
@@ -650,8 +650,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "走廊里传出说话声，那两个声音渐行渐远，直到完全消失不见。",

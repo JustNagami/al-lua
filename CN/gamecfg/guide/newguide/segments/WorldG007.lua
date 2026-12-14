@@ -7,8 +7,8 @@ return {
 				"EnterPort"
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/top/adapt/right_stage/btn_list/dock/port_button",
 				pathIndex = -1,
+				path = "OverlayCamera/Overlay/UIMain/top/adapt/right_stage/btn_list/dock/port_button",
 				triggerType = {
 					1
 				},
@@ -37,9 +37,9 @@ return {
 			style = {
 				text = "点击行动可以查看在港口中发布的任务列表。随着作战进度推进，港口中发布的任务类型和数量都会有所增加。",
 				mode = 2,
-				posY = 191.87,
-				char = "1",
 				dir = 1,
+				char = "1",
+				posY = 191.87,
 				posX = 9.1
 			},
 			showSign = {
@@ -62,9 +62,9 @@ return {
 			style = {
 				text = "补给商店中会出售各类作战补给物资。售卖物品会随着时间周期性刷新。",
 				mode = 2,
-				posY = 191.87,
-				char = "1",
 				dir = 1,
+				char = "1",
+				posY = 191.87,
 				posX = 9.1
 			},
 			showSign = {
@@ -87,9 +87,9 @@ return {
 			style = {
 				text = "船坞中可以对停泊舰船进行修理、更换舰队等操作。",
 				mode = 2,
-				posY = 191.87,
-				char = "1",
 				dir = 1,
+				char = "1",
+				posY = 191.87,
 				posX = 9.1
 			},
 			showSign = {

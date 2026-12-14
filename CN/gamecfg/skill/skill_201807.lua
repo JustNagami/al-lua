@@ -1,8 +1,8 @@
 return {
-	id = 201807,
-	name = "2026尼尔联动 2B近身斩击大招",
 	cd = 0,
+	name = "2026尼尔联动 2B近身斩击大招",
 	painting = 0,
+	id = 201807,
 	effect_list = {
 		{
 			type = "BattleSkillPlayFX",
@@ -11,8 +11,8 @@ return {
 				delay = 0.3,
 				effect = "shanshuo",
 				casterRelativeCorrdinate = {
-					hrz = 0,
-					vrt = 0
+					vrt = 0,
+					hrz = 0
 				}
 			}
 		},
@@ -23,8 +23,8 @@ return {
 				delay = 3.8,
 				effect = "shanshuo",
 				casterRelativeCorrdinate = {
-					hrz = 0,
-					vrt = 0
+					vrt = 0,
+					hrz = 0
 				}
 			}
 		},

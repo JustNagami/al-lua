@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 3,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 151191,
 	picture = "",
 	desc = "撞残跑路，撞死回血",
 	stack = 1,
-	id = 151191,
+	color = "red",
 	icon = 151190,
 	last_effect = "",
 	effect_list = {
@@ -16,9 +16,9 @@ return {
 				"onTakeDamage"
 			},
 			arg_list = {
-				maxHPRatio = 0.08,
+				countType = 151190,
 				countTarget = 0,
-				countType = 151190
+				maxHPRatio = 0.08
 			}
 		},
 		{
@@ -27,8 +27,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 151191,
+				target = "TargetSelf",
 				countType = 151190
 			}
 		},
@@ -39,8 +39,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				killer = "self",
+				target = "TargetSelf",
 				skill_id = 151192
 			}
 		},
@@ -51,8 +51,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 151193
+				skill_id = 151193,
+				target = "TargetSelf"
 			}
 		},
 		{

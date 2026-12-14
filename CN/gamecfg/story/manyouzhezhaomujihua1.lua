@@ -7,22 +7,22 @@ return {
 	},
 	scripts = {
 		{
-			actor = 312010,
-			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "指挥官指挥官~在忙吗喵？不对，忙不忙都先放一放喵！",
 			bgm = "story-richang-1",
+			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "指挥官指挥官~在忙吗喵？不对，忙不忙都先放一放喵！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -33,10 +33,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "快来看看{namecode:98:明石}最新的杰作喵！",
 			typewriter = {
 				speed = 0.05,
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "午后，我刚批阅完一份文件，{namecode:98:明石}就抱着一台奇怪的设备走了进来。",
@@ -73,10 +73,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这次就算了，我还有工作要忙。",
 			typewriter = {
 				speed = 0.05,
@@ -102,10 +102,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这次你又拿来了什么东西……？",
 			typewriter = {
 				speed = 0.05,
@@ -142,10 +142,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不只是游戏喵！我帮你把身份设置成了荆棘市反情报小队最高指挥官了喵~",
 			typewriter = {
 				speed = 0.05,
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "怀着一些好奇，我接过了那台有些奇怪的设备，试着按下了开关。",
@@ -193,10 +193,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么……Link Start喵~",
 			typewriter = {
 				speed = 0.05,
@@ -204,8 +204,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "意识突然下沉的瞬间，斑斓的数字洪流席卷而过——",
@@ -219,8 +219,8 @@ return {
 			asideType = 1,
 			bgm = "story-wanderingcity-future",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_manyouzhe_cg1",
 			mode = 1,
+			bgName = "bg_manyouzhe_cg1",
 			sequence = {
 				{
 					"",
@@ -263,8 +263,8 @@ return {
 				}
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -272,8 +272,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			say = "黑幕褪去，感官被瞬间填满，再度睁眼，我已站在一座摩天大楼的天台上。",
@@ -283,8 +283,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:209:云龙}",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -296,8 +296,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:209:云龙}",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			say = "熟悉的声音从身侧传来，带着水波般的清润。",
@@ -333,8 +333,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:209:云龙}",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -346,12 +346,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:209:云龙}",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "需要你毕恭毕敬称呼“姐姐大人”的可靠前辈哦~",
 			typewriter = {
 				speed = 0.05,
@@ -369,8 +369,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:209:云龙}",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -382,9 +382,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_manyouzhe_cg1",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_manyouzhe_cg1",
 			spacing = 30,
 			soundeffect = "event:/ui/didi",
 			rectMargin = {
@@ -413,8 +413,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			say = "半透明的任务界面在视野角落展开，标记、蓝图、路径一应俱全。",
@@ -424,8 +424,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:209:云龙}",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -450,8 +450,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:209:云龙}",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -463,8 +463,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:209:云龙}",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -489,8 +489,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:209:云龙}",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -502,8 +502,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			say = "{namecode:209:云龙}转过身，正面朝向楼外的霓虹深渊，宽大的外衣下，她的肌肤逐渐被水流笼罩。",
@@ -513,8 +513,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:209:云龙}",
+			side = 2,
 			bgName = "bg_manyouzhe_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -526,8 +526,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

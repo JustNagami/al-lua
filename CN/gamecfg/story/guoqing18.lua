@@ -27,12 +27,12 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 1,
-			actorName = "{namecode:91}",
-			nameColor = "#ff0000",
-			dir = -1,
 			say = "如你所见，这里是神明赐予我们的“圣域”，在这里，我们可以获得无尽的力量",
+			actorName = "{namecode:91}",
+			dir = -1,
+			actor = 307010,
+			nameColor = "#ff0000",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -51,11 +51,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 1,
 			actorName = "{namecode:91}",
-			nameColor = "#ff0000",
 			dir = -1,
+			actor = 307010,
+			nameColor = "#ff0000",
 			say = "只要继续献上更多优质的灵魂...“那位大人”就......",
 			shake = {
 				speed = 1,
@@ -109,11 +109,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 1,
 			actorName = "{namecode:91}",
-			nameColor = "#ff0000",
 			dir = -1,
+			actor = 307010,
+			nameColor = "#ff0000",
 			say = "闭嘴！！！不许在我面前提到那个家伙！！",
 			shake = {
 				speed = 1,
@@ -148,11 +148,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 1,
 			actorName = "{namecode:91}",
-			nameColor = "#ff0000",
 			dir = -1,
+			actor = 307010,
+			nameColor = "#ff0000",
 			say = "你们总是把那个家伙幽灵、幽灵的挂在嘴边！！我，怎么可能会被那种家伙给……啊啊啊啊啊！",
 			shake = {
 				speed = 1,

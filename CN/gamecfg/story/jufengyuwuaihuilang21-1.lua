@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_589",
+			nameColor = "#A9F548FF",
+			soundeffect = "event:/battle/boom2",
 			bgm = "theme-amahara-core",
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "星空与大海颠倒的世界中，蓝发的星间引航人正与“影子”战斗着。",
 			typewriter = {
@@ -78,10 +78,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "星空回响",
-			paintingNoise = true,
-			actorName = "水星号？",
-			actor = 9600170,
 			nameColor = "#FF9B93",
+			paintingNoise = true,
+			actor = 9600170,
+			actorName = "水星号？",
 			say = "应当凝视星空……潜入倒影……探求被深藏的秘密。",
 			typewriter = {
 				speed = 0.05,
@@ -117,11 +117,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
-			say = "轰————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -171,10 +171,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "星空回响",
-			paintingNoise = true,
-			actorName = "水星号？",
-			actor = 9600170,
 			nameColor = "#FF9B93",
+			paintingNoise = true,
+			actor = 9600170,
+			actorName = "水星号？",
 			say = "往昔的秘密终将浮现，星空的帷幕终将破碎。",
 			typewriter = {
 				speed = 0.05,
@@ -186,10 +186,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "星空回响",
-			paintingNoise = true,
-			actorName = "水星号？",
-			actor = 9600170,
 			nameColor = "#FF9B93",
+			paintingNoise = true,
+			actor = 9600170,
+			actorName = "水星号？",
 			say = "大势如此，我不过是顺应潮流。",
 			typewriter = {
 				speed = 0.05,
@@ -201,10 +201,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "星空回响",
-			paintingNoise = true,
-			actorName = "水星号？",
-			actor = 9600170,
 			nameColor = "#FF9B93",
+			paintingNoise = true,
+			actor = 9600170,
+			actorName = "水星号？",
 			say = "如果逆潮不可阻挡，为什么不做第一个调转船头的人呢？",
 			typewriter = {
 				speed = 0.05,
@@ -230,10 +230,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "星空回响",
-			paintingNoise = true,
-			actorName = "水星号？",
-			actor = 9600170,
 			nameColor = "#FF9B93",
+			paintingNoise = true,
+			actor = 9600170,
+			actorName = "水星号？",
 			say = "你的长蛇伙伴说什么，你就信什么？",
 			typewriter = {
 				speed = 0.05,
@@ -245,10 +245,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "星空回响",
-			paintingNoise = true,
-			actorName = "水星号？",
-			actor = 9600170,
 			nameColor = "#FF9B93",
+			paintingNoise = true,
+			actor = 9600170,
+			actorName = "水星号？",
 			say = "她来自海渊之下，她自是知晓秘密……她不过是不想让别人知道罢了。",
 			typewriter = {
 				speed = 0.05,
@@ -256,8 +256,8 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_589",
 			mode = 1,
+			bgName = "star_level_bg_589",
 			sequence = {
 				{
 					"",
@@ -266,8 +266,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "fengfan_haigu_boss03",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -286,9 +286,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
+			side = 2,
 			shakeTime = 2,
 			say = "吼—————！！！",
 			typewriter = {
@@ -303,8 +303,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "fengfan_haigu_boss03",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -347,10 +347,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "星空回响",
-			paintingNoise = true,
-			actorName = "水星号？",
-			actor = 9600170,
 			nameColor = "#FF9B93",
+			paintingNoise = true,
+			actor = 9600170,
+			actorName = "水星号？",
 			say = "你看，她又来了！",
 			typewriter = {
 				speed = 0.05,
@@ -362,10 +362,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "星空回响",
-			paintingNoise = true,
-			actorName = "水星号？",
-			actor = 9600170,
 			nameColor = "#FF9B93",
+			paintingNoise = true,
+			actor = 9600170,
+			actorName = "水星号？",
 			say = "我就是你，你就是我……我们一起抓住她，撬开她心中的秘密！",
 			typewriter = {
 				speed = 0.05,
@@ -405,10 +405,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_589",
 			factiontag = "星空回响",
-			paintingNoise = true,
-			actorName = "水星号？",
-			actor = 9600170,
 			nameColor = "#FF9B93",
+			paintingNoise = true,
+			actor = 9600170,
+			actorName = "水星号？",
 			say = "是吗？那我……为什么还没消失呢？",
 			typewriter = {
 				speed = 0.05,

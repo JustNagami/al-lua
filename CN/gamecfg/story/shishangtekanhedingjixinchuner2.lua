@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"港区时尚特刊：新春合集[2]\n\n<size=45>慵懒的春光</size>",
@@ -17,27 +17,27 @@ return {
 			portrait = 206062,
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			actorName = "？？？",
 			blackBg = true,
-			say = "指挥官，醒了吗？",
 			bgm = "story-china",
+			actorName = "？？？",
+			hidePaintObj = true,
+			say = "指挥官，醒了吗？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -56,28 +56,28 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
+			side = 2,
+			actor = 0,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这里是……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -85,11 +85,11 @@ return {
 			}
 		},
 		{
-			actor = 206062,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 206062,
 			nameColor = "#A9F548FF",
 			live2d = "main1",
 			say = "终于醒了呢。",
@@ -103,11 +103,11 @@ return {
 			}
 		},
 		{
-			actor = 206062,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 206062,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "看来今天的指挥官是想成为饿肚子的鸟儿？",
@@ -133,11 +133,11 @@ return {
 			}
 		},
 		{
-			actor = 206062,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 206062,
 			nameColor = "#A9F548FF",
 			live2d = "main3",
 			say = "指挥官忘了吗？",
@@ -151,11 +151,11 @@ return {
 			}
 		},
 		{
-			actor = 206062,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 206062,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "早上，你来给我送新年礼物——",
@@ -169,11 +169,11 @@ return {
 			}
 		},
 		{
-			actor = 206062,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 206062,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "就是我身上的这件。",
@@ -187,11 +187,11 @@ return {
 			}
 		},
 		{
-			actor = 206062,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 206062,
 			nameColor = "#A9F548FF",
 			live2d = "expedition",
 			say = "结果等我换好了衣服回来，就看到一只偷懒的鸟儿在我床上打盹。",
@@ -217,8 +217,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_175",
 			hidePaintObj = true,
 			say = "混沌的大脑渐渐清晰了起来，好像……是有这么一回事。",
@@ -238,11 +238,11 @@ return {
 			}
 		},
 		{
-			actor = 206062,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 206062,
 			nameColor = "#A9F548FF",
 			live2d = "mission_complete",
 			say = "道歉的话就不必了。",
@@ -256,11 +256,11 @@ return {
 			}
 		},
 		{
-			actor = 206062,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 206062,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "在美好的日子里偷一下懒也没什么问题。",
@@ -274,8 +274,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_175",
 			hidePaintObj = true,
 			say = "似乎也有些道理，不过……",
@@ -297,11 +297,11 @@ return {
 			}
 		},
 		{
-			actor = 206062,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 206062,
 			nameColor = "#A9F548FF",
 			live2d = "main2",
 			say = "我？",
@@ -315,11 +315,11 @@ return {
 			}
 		},
 		{
-			actor = 206062,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 206062,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "自然是在扮演在打盹的虫子。",
@@ -345,11 +345,11 @@ return {
 			}
 		},
 		{
-			actor = 206062,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 206062,
 			nameColor = "#A9F548FF",
 			live2d = "headtouch",
 			say = "是啊——如果指挥官不介意的话，我打算继续打盹了。",
@@ -363,11 +363,11 @@ return {
 			}
 		},
 		{
-			actor = 206062,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 206062,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "至于你之前说的新年拜访什么的……之后再说吧。",
@@ -381,11 +381,11 @@ return {
 			}
 		},
 		{
-			actor = 206062,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 206062,
 			nameColor = "#A9F548FF",
 			live2d = "main2",
 			say = "早起的意义……就是为了让回笼觉睡得更香甜……zZZZ",
@@ -399,11 +399,11 @@ return {
 			}
 		},
 		{
-			actor = 206062,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_175",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 206062,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "早起的虫儿被鸟吃……早起的鸟儿被虫吃……zZZZ",
@@ -441,8 +441,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_175",
 			hidePaintObj = true,
 			say = "或许是因为房间里昏暗的光线，又或许仅仅是被少女均匀的呼吸声所感染。",
@@ -464,8 +464,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_175",
 			hidePaintObj = true,
 			say = "睡意渐渐袭来——",
@@ -477,11 +477,11 @@ return {
 		{
 			portrait = 206062,
 			side = 2,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			nameColor = "#A9F548FF",
 			actorName = "英仙座",
+			hidePaintObj = true,
 			say = "呼呼呼……",
 			painting = {
 				alpha = 0.3,
@@ -492,17 +492,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -513,10 +513,10 @@ return {
 			portrait = 206062,
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
 			actorName = "英仙座",
+			hidePaintObj = true,
 			say = "现在，早起的虫子和鸟儿，都被早起的被窝恶魔吞噬掉了……",
 			painting = {
 				alpha = 0.3,
@@ -531,10 +531,10 @@ return {
 			portrait = 206062,
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
 			actorName = "英仙座",
+			hidePaintObj = true,
 			say = "好好休息吧，我最喜欢的指挥官……",
 			painting = {
 				alpha = 0.3,

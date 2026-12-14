@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -22,19 +22,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_italyv2_5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "月末，帕克菲克洋中的战事如预期般结束，我也如计划般前往了撒丁帝国。",
+			bgName = "bg_italyv2_5",
 			bgm = "story-italy",
+			say = "月末，帕克菲克洋中的战事如预期般结束，我也如计划般前往了撒丁帝国。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_italyv2_5",
 			hidePaintObj = true,
 			say = "在经过了一系列礼仪性活动，终于到了召开军事会议，让事情步入正轨时……",
@@ -53,8 +53,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_italyv2_5",
 			hidePaintObj = true,
 			say = "我震惊地发现，撒丁帝国舰队居然尚未开始集结！",
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_italyv2_5",
 			hidePaintObj = true,
 			say = "就算在来之前有着充分的预期，见到实际情况后也难免心下一惊。",
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_italyv2_5",
 			hidePaintObj = true,
 			say = "出于无奈，我只能耐下心来多停留几日，欣赏一下帝国首都的美丽风光……",
@@ -86,12 +86,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_323",
+			bgm = "story-theme-sardinia",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "本日，我与孟菲斯和海伦娜一同来到了久负盛名的罗马城教堂博物院。",
-			bgm = "story-theme-sardinia",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -101,17 +101,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -119,8 +119,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "此处确实名不虚传，琳琅满目的艺术品令人目不暇接。",
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "海伦娜对动物厅中的各类动物雕塑产生了浓厚兴趣。",
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "孟菲斯则对着艺术长廊上的壁画比画着什么。",
@@ -220,10 +220,10 @@ return {
 			portrait = 605020,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
+			actorName = "利托里奥",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "利托里奥",
+			hidePaintObj = true,
 			say = "哟~指挥官，在博物院中浏览得还满意么？",
 			typewriter = {
 				speed = 0.05,
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "正在回忆中沉思之际，远处传来了一声爽朗的问候。",
@@ -271,10 +271,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我刚收到消息，各舰队已经集结完毕，舰队旗舰也均已抵达罗马城，我们很快就可以召开军事会议了。",
 			typewriter = {
 				speed = 0.05,
@@ -311,10 +311,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "本日的教堂博物院既然已经闭馆了，不妨干脆沉浸式地欣赏一日嘛~",
 			typewriter = {
 				speed = 0.05,
@@ -351,10 +351,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "日后只要指挥官想再来看，随时打个招呼就好。",
 			typewriter = {
 				speed = 0.05,
@@ -378,10 +378,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这次我们有着充足的时间，而帝国境内有名的风景名胜可是数不胜数的~",
 			typewriter = {
 				speed = 0.05,
@@ -431,10 +431,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "自然是没问题的~孟菲斯小姐，我看你刚才一直流连于艺术长廊的壁画之间。",
 			typewriter = {
 				speed = 0.05,
@@ -458,10 +458,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_323",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不光是佛罗伦萨和热那亚，你看这里，这座有着水城之名的威尼斯城我也很推荐去看一看哦~",
 			typewriter = {
 				speed = 0.05,
@@ -469,8 +469,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "当话题转到了度假上时，孟菲斯和利托里奥之间一下子就有了无数共同话题。",
@@ -480,8 +480,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "从这几日收集到的情报来看，陆间海中的塞壬军事实力与此前推测的一样，在各大洋战区中最为弱小。",
@@ -491,8 +491,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "而清理行动则由皇家、鸢尾、铁血、撒丁帝国四家共同负责。",
@@ -502,8 +502,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_323",
 			hidePaintObj = true,
 			say = "其中铁血舰队和鸢尾舰队还分别由{namecode:435:俾斯麦}和黎塞留亲自带领。",

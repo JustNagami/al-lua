@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -19,28 +19,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
+			bgm = "story-egypt-mystic",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "尼罗河三角洲，一片繁荣、富饶又祥和的土地。",
-			bgm = "story-egypt-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "在这片土地之上，新都开罗与旧都孟菲斯遥相呼应，如同王冠之上两颗风格迥异的明珠。",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "与新都的全面现代化不同，旧都孟菲斯各处都凸显着这片古老土地浓厚的文明底蕴。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "譬如此刻，一艘仿佛跨越了千年历史的巨型桨帆船静静停留在河道上。",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "它的舰艏高悬金色有翼狮的雕塑，彰显着其所有者的身份。",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利奥佩特拉",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利奥佩特拉",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "旧都宫殿的露台上，尼罗河总督正在女仆与宠物的陪伴下，眺望着她的领土。",
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利奥佩特拉",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利奥佩特拉",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -163,8 +163,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利奥佩特拉",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -175,8 +175,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -204,8 +204,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利奥佩特拉",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -221,8 +221,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "显然，女仆专注于应对总督提出的问题，而忘了之前倒茶的手在倾斜后再也没有抬起来。",
@@ -232,8 +232,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "一番鸡飞狗跳后，女仆总算是勉强清理干净了茶水、破碎的盘子与染脏的地毯。",
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "趴在地上的宠物狮只是抬头瞥了一眼，就选择了继续假寐。显然，对此已是习以为常。",
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -278,8 +278,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利奥佩特拉",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -302,8 +302,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利奥佩特拉",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -314,8 +314,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -326,8 +326,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利奥佩特拉",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -338,8 +338,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -350,8 +350,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -362,8 +362,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -374,8 +374,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -386,8 +386,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利奥佩特拉",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -410,8 +410,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "一瞬间，刚刚冒失的女仆仿佛换了一个人。",
@@ -421,8 +421,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			say = "不过很快，她又变成了那个貌似高冷的单线程女仆，因为她这次忘记了她正在给自己倒茶。",
@@ -432,8 +432,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利奥佩特拉",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -449,8 +449,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -461,8 +461,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利奥佩特拉",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -473,8 +473,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -497,8 +497,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利奥佩特拉",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -509,8 +509,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利奥佩特拉",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -521,8 +521,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利奥佩特拉",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -533,8 +533,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -545,8 +545,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -557,8 +557,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利奥佩特拉",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -569,8 +569,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利奥佩特拉",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -581,8 +581,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利奥佩特拉",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -593,8 +593,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利奥佩特拉",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -605,8 +605,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利奥佩特拉",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -617,8 +617,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -629,8 +629,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -641,8 +641,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -653,8 +653,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -665,22 +665,22 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			bgm = "theme-lion",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -726,8 +726,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

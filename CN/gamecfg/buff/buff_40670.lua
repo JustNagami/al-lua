@@ -1,7 +1,7 @@
 return {
-	init_effect = "jinengchufared",
-	name = "指挥喵天赋",
 	time = 0,
+	name = "指挥喵天赋",
+	init_effect = "jinengchufared",
 	picture = "",
 	desc = "战列战巡风帆V受到伤害降低1.5%",
 	stack = 1,

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"投资，然后失败吧！\n\n<size=45>一 忧患意识</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_515",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "图书馆",
+			bgName = "star_level_bg_515",
 			bgm = "story-richang-1",
+			say = "图书馆",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			say = "午后的图书馆安静得能听见尘埃落地的声音。",
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			say = "我正想放下手头厚重的规划书歇口气，却在书架旁，瞥见了一个意料之外的身影。",
@@ -60,10 +60,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……",
 			typewriter = {
 				speed = 0.05,
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			say = "定安正对着一本厚重的书册愁眉不展，手边还摞着半人高的书。",
@@ -111,10 +111,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指、指挥官？！您怎么会在这里？",
 			typewriter = {
 				speed = 0.05,
@@ -138,9 +138,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你呢？这副如临大敌的样子……",
 			typewriter = {
 				speed = 0.05,
@@ -161,10 +161,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是遇到商业对手了？",
 			typewriter = {
 				speed = 0.05,
@@ -190,10 +190,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是有什么心事，还是……单纯累着了？",
 			typewriter = {
 				speed = 0.05,
@@ -201,13 +201,13 @@ return {
 			}
 		},
 		{
-			actor = 519010,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 519010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不是累了……是我自己的一些烦恼。",
 			typewriter = {
 				speed = 0.05,
@@ -218,10 +218,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "虽然由自己来说可能会有些自大，但是……",
 			typewriter = {
 				speed = 0.05,
@@ -232,10 +232,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "您知道的，我在经贸与投资领域一直比较顺利……但正是这样，才更让人担心。",
 			typewriter = {
 				speed = 0.05,
@@ -259,10 +259,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，常言道——生于忧患，死于安乐。",
 			typewriter = {
 				speed = 0.05,
@@ -273,10 +273,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我一直在不会亏钱的安全感中，这本身可能就是最大的风险。",
 			typewriter = {
 				speed = 0.05,
@@ -300,10 +300,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错！对现在的我而言，了解失败或许比学习如何成功更重要。",
 			typewriter = {
 				speed = 0.05,
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			say = "她的指尖划过书页上的案例图表，神情专注。",
@@ -351,10 +351,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这就叫 “创新者的窘境” 。有时候，过去的成功，反而会成为拥抱未来的最大枷锁。",
 			typewriter = {
 				speed = 0.05,
@@ -378,10 +378,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，类似的案例书上还有很多。可是……指挥官，我看了越多，越觉得不对劲。",
 			typewriter = {
 				speed = 0.05,
@@ -392,10 +392,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "无论是商业巨头，还是科技新星，感觉都只是在看别人的事故报告。",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "比如……实地去看看那些正在挣扎或刚刚失败的生意？可是贸然去打听，好像又不太礼貌……",
 			typewriter = {
 				speed = 0.05,
@@ -459,10 +459,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸，和指挥官一起？真的可以吗？会不会耽误您的正事？",
 			typewriter = {
 				speed = 0.05,
@@ -499,10 +499,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 519010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵~指挥官这么说……那明天的调研我可要好好准备了。",
 			typewriter = {
 				speed = 0.05,

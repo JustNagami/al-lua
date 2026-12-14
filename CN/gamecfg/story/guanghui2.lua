@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "GUANGHUI2",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "GUANGHUI2",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"淑女的小小提案\n\n<size=45>二 烦恼的谈心</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "工作结束，正准备离开办公室时，发现光辉在门口等着。",
 			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
+			say = "工作结束，正准备离开办公室时，发现光辉在门口等着。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -98,9 +98,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "机会难得，在答应之余，顺便问了下有什么可以帮忙的。",
 			typewriter = {
 				speed = 0.05,
@@ -128,9 +128,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "向光辉表示没关系，并且很快决定和光辉一起筹备茶会需要的东西。",
 			typewriter = {
 				speed = 0.05,
@@ -142,13 +142,13 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
 			bgName = "bg_main_day",
+			side = 2,
+			dir = 1,
 			say = "总之先把白色桌子和几把椅子搬了过来。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -173,9 +173,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "准备工作比想象中的还要累，两人坐在搬来的椅子上稍作休息。",
 			typewriter = {
 				speed = 0.05,
@@ -203,9 +203,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "光辉似乎陷入了某种沉思。",
 			typewriter = {
 				speed = 0.05,
@@ -233,11 +233,11 @@ return {
 			}
 		},
 		{
-			actor = 207030,
 			side = 2,
 			bgName = "bg_main_day",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 207030,
+			nameColor = "#a9f548",
 			say = "不过当时正好在忙，就没有及时回复，现在有点烦恼该如何是好…",
 			typewriter = {
 				speed = 0.05,
@@ -289,9 +289,9 @@ return {
 		{
 			actor = 207050,
 			side = 2,
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			nameColor = "#a9f548",
 			say = "很高兴你邀请我。不过那一天我要欣赏摇……音乐——",
 			effects = {
 				{
@@ -309,11 +309,11 @@ return {
 			}
 		},
 		{
-			actor = 207030,
 			side = 2,
 			bgName = "bg_main_day",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 207030,
+			nameColor = "#a9f548",
 			say = "——如此这般地被她推辞了呢……",
 			effects = {
 				{
@@ -347,9 +347,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "趁着休息的时候，帮着光辉一起想想如何回复利托里奥，跟说动可畏好了…",
 			typewriter = {
 				speed = 0.05,
@@ -393,9 +393,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "光辉拉着椅子，很自然地靠了过来， 彼此的手臂似乎紧紧地贴在一起，令人不禁砰然心动。",
 			typewriter = {
 				speed = 0.05,

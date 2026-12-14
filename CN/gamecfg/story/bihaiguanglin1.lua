@@ -1,22 +1,22 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "BIHAIGUANGLIN1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "BIHAIGUANGLIN1",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "达喀尔港·重樱休息区",
 			side = 2,
 			bgName = "bg_port_dakaer",
-			hidePaintObj = true,
 			dir = 1,
 			bgmDelay = 1,
 			bgm = "theme-IJNdailymeeting",
+			hidePaintObj = true,
+			say = "达喀尔港·重樱休息区",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -76,8 +76,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#a9f548",
 			say = "说什么作为天宇启户祭之行的回礼…呵呵呵。",
 			typewriter = {
@@ -93,8 +93,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#a9f548",
 			say = "礼尚往来倒是没什么问题，我对铁血的实用化浮岛基地也很有兴趣。",
 			typewriter = {
@@ -110,8 +110,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#a9f548",
 			say = "问题在于现在这个时间点实在有些不巧。",
 			typewriter = {
@@ -159,8 +159,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#a9f548",
 			say = "算啦算啦~没能率先进入核心区虽然有些可惜，不过也只是本次远征的一个小小挫折而已。",
 			typewriter = {
@@ -173,8 +173,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -218,8 +218,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#a9f548",
 			say = "拒绝盟友的盛情邀约也太有失礼数了，自然是同意下来比较好~",
 			typewriter = {
@@ -251,8 +251,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#a9f548",
 			say = "这次只能换人了吧~反正只是单纯的礼节性回访而已。",
 			typewriter = {
@@ -316,8 +316,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#a9f548",
 			say = "合适是合适，就是合适的过头了些……这种小事还不值得劳烦{namecode:83}亲自出马。",
 			typewriter = {
@@ -349,8 +349,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#a9f548",
 			say = "这次远征的诸多琐事都是{namecode:84}在后方负责的，将她调离岗位会影响到我们的后续行动。",
 			typewriter = {
@@ -363,11 +363,11 @@ return {
 			}
 		},
 		{
-			actor = 305020,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 305020,
+			nameColor = "#a9f548",
 			say = "我、我有个建议！让{namecode:82}大前辈去怎么样？！",
 			typewriter = {
 				speed = 0.05,
@@ -379,8 +379,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -392,8 +392,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#a9f548",
 			say = "……你这句话真的过脑子了么，把大前辈搅进来要做什么？！",
 			typewriter = {
@@ -409,8 +409,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#a9f548",
 			say = "现在她身处闲职应对起来都这么麻烦，要是给到正式职位的话……",
 			typewriter = {
@@ -442,8 +442,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#a9f548",
 			say = "{namecode:74}也不行！你这不只是给新生重樱联合换个人而已么……",
 			typewriter = {
@@ -456,11 +456,11 @@ return {
 			}
 		},
 		{
-			actor = 305020,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 305020,
+			nameColor = "#a9f548",
 			say = "哎？！你是怎么知道我要推荐{namecode:74}大人的？！",
 			typewriter = {
 				speed = 0.05,
@@ -472,8 +472,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -485,8 +485,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#a9f548",
 			say = "你还是暂时不要发言了比较好……",
 			typewriter = {
@@ -534,8 +534,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#a9f548",
 			say = "{namecode:182}啊……她现在确实在本岛休息，职务上也很清闲，而且……嗯，就让{namecode:182}去吧~",
 			typewriter = {
@@ -567,8 +567,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#a9f548",
 			say = "至于我们……呵呵~差不多也该开始下一步行动了。",
 			typewriter = {
@@ -581,8 +581,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			sequence = {
 				{
 					"<size=51>「在山的那边，海的那边，有一座龙宫城」</size>",
@@ -607,8 +607,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			sequence = {
 				{
 					"<size=51>「……」</size>",
@@ -637,12 +637,12 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

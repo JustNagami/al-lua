@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_186",
+			bgm = "story-richang-5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "今天的赛程已经基本结束，只剩下最后的颁奖仪式了。",
-			bgm = "story-richang-5",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "从维修站离开后，就被{namecode:473}迎风招展的旗帜吸引了目光。",
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "有着明媚笑容的少女轻轻拍了拍身边的空位，示意我再靠近一些。",
@@ -130,10 +130,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 408093,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那还用说？因为你是我的指挥官嘛。",
 			typewriter = {
 				speed = 0.05,
@@ -144,10 +144,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 408093,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那也没办法~输了的话我就帮你加油打气，然后拭目以待你的下一次胜利咯。",
 			typewriter = {
 				speed = 0.05,
@@ -192,8 +192,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -202,8 +202,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "太阳肆意散发着恐怖的热量，暴露在阳光下的燥热令人感到坐立不安。",
@@ -213,8 +213,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "热辣的阳光，甚至让空气在视线中都变得扭曲。",
@@ -273,8 +273,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "脸上传来了柔软的触感，还有轻柔的吐息。",
@@ -284,8 +284,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "手持旗帜的胜利女神在我的面颊上落下轻飘飘的吻。",
@@ -295,8 +295,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "少女不自觉地转过了脑袋，因为羞涩，脸上扬起一片红霞。",
@@ -309,9 +309,9 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 408093,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咳……别这样看着我，这是给指挥官的奖励！",
 			typewriter = {
 				speed = 0.05,
@@ -319,8 +319,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

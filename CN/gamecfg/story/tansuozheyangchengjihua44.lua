@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
-			say = "长久以来回荡在艾普洛心中的旋律，终于被她的双手具象化。",
 			bgm = "qe-ova-3",
+			say = "长久以来回荡在艾普洛心中的旋律，终于被她的双手具象化。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
 			say = "她选择成为钢琴演奏家，与世界分享她的心之声。",
@@ -30,8 +30,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg13",
 			mode = 1,
+			bgName = "bg_project_explorer_cg13",
 			sequence = {
 				{
 					"",
@@ -39,17 +39,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg13",
 			hidePaintObj = true,
 			say = "……如同初阳刺破云层，最后一个音符落下的瞬间，我才如梦初醒。",
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg13",
 			hidePaintObj = true,
 			say = "我为完成演奏的艾普洛用力地鼓起掌来。",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg13",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg13",
 			hidePaintObj = true,
 			say = "她的耳尖渐渐泛红。",
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg13",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg13",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg13",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg13",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg13",
 			hidePaintObj = true,
 			say = "她笑了起来，眼睛弯成温柔的月牙。随后，熟悉的音乐再次随着琴键的跳跃，流淌而出……",

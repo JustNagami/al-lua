@@ -8,28 +8,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room2",
+			bgm = "qe-ova-3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "大扫除时，从房间的角落翻出了一个尘封的盒子。",
-			bgm = "qe-ova-3",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,14 +37,14 @@ return {
 			}
 		},
 		{
-			actor = 2101,
 			nameColor = "#A9F548FF",
-			bgName = "bg_project_oceana_room2",
-			hidePaintObj = true,
-			actorName = "娜比娅",
 			side = 2,
-			say = "咦……这是之前{tb}送给我的那个遥控汽车玩具。",
+			bgName = "bg_project_oceana_room2",
 			tbActor = true,
+			actor = 2101,
+			actorName = "娜比娅",
+			hidePaintObj = true,
+			say = "咦……这是之前{tb}送给我的那个遥控汽车玩具。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -67,10 +67,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_project_oceana_room2",
-			actorName = "娜比娅",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2101,
-			nameColor = "#A9F548FF",
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "唔，{tb}送给我的礼物……直接丢掉也太可惜了呢。",
 			typewriter = {
@@ -82,10 +82,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_project_oceana_room2",
-			actorName = "娜比娅",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2101,
-			nameColor = "#A9F548FF",
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "我想试试能不能修好它，可以么？正好学校里最近有教。",
 			typewriter = {
@@ -110,10 +110,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_project_oceana_room2",
-			actorName = "娜比娅",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2101,
-			nameColor = "#A9F548FF",
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "老师说可以通过这种方式培养思维和动手解决问题的能力。",
 			typewriter = {
@@ -125,10 +125,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room2",
-			actorName = "娜比娅",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2101,
-			nameColor = "#A9F548FF",
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "说不定以后还可以做出厉害的发明哦~",
 			typewriter = {
@@ -153,10 +153,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_project_oceana_room2",
-			actorName = "娜比娅",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2101,
-			nameColor = "#A9F548FF",
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "反正家里也有工具间，让我试试嘛。",
 			typewriter = {
@@ -178,41 +178,41 @@ return {
 			}
 		},
 		{
-			actor = 2101,
 			nameColor = "#A9F548FF",
-			bgName = "bg_project_oceana_room2",
-			hidePaintObj = true,
-			actorName = "娜比娅",
 			side = 2,
-			say = "嗯！那就拜托{tb}啦。",
+			bgName = "bg_project_oceana_room2",
 			tbActor = true,
+			actor = 2101,
+			actorName = "娜比娅",
+			hidePaintObj = true,
+			say = "嗯！那就拜托{tb}啦。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_oceana_cg11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_oceana_cg11",
 			say = "片刻后，当我端着零食和饮料回来时，娜比娅已经换上了一身行头。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg11",
 			hidePaintObj = true,
 			say = "她穿着一身工装，戴着护目镜，正认真地站在工作台前。",
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg11",
 			hidePaintObj = true,
 			say = "可能是刚刚一直在专注地摆弄着零件，她的脸颊上不知何时蹭上了几道机油印记。",
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "娜比娅",
+			side = 2,
 			bgName = "bg_project_oceana_cg11",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "娜比娅",
+			side = 2,
 			bgName = "bg_project_oceana_cg11",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "娜比娅",
+			side = 2,
 			bgName = "bg_project_oceana_cg11",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -304,27 +304,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_oceana_room2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_oceana_room2",
 			say = "将饮料和零食放下后，我在一旁陪着娜比娅进行修理工作。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -332,8 +332,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room2",
 			hidePaintObj = true,
 			say = "最终在娜比娅的努力下，玩具被修好了。",
@@ -343,8 +343,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room2",
 			hidePaintObj = true,
 			say = "在我将它仔细擦拭干净后，娜比娅郑重地把它放进了自己的珍藏箱中。",

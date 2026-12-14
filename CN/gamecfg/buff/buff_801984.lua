@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				quota = 1,
 				skill_id = 801983,
+				quota = 1,
 				target = "TargetSelf",
 				check_target = {
 					"TargetAllHarm",
@@ -30,14 +30,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 1,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 801984,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801984,
+	color = "red",
 	icon = 801980,
 	last_effect = ""
 }

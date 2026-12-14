@@ -1,22 +1,22 @@
 return {
-	id = "WEICENGHUNHE25",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WEICENGHUNHE25",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 108040,
 			side = 2,
-			nameColor = "#a9f548",
-			say = "对了，大家听我说！刚刚我在来的路上，在水下看到这次塞壬的总指挥了！",
 			dir = 1,
 			bgm = "hunhe-battle",
+			nameColor = "#a9f548",
+			say = "对了，大家听我说！刚刚我在来的路上，在水下看到这次塞壬的总指挥了！",
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_01",
-					center = true
+					active = true
 				}
 			},
 			typewriter = {
@@ -32,8 +32,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 108040,
 			dir = 1,
+			actor = 108040,
 			say = "是一艘好大好大好大的……唔…潜艇？！",
 			typewriter = {
 				speed = 0.05,
@@ -63,8 +63,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 108040,
 			dir = 1,
+			actor = 108040,
 			say = "等我回过神来看清楚周围，就看到落水的无畏了。",
 			typewriter = {
 				speed = 0.05,
@@ -109,8 +109,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			say = "盯……",
 			typewriter = {
 				speed = 0.05,
@@ -124,9 +124,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 108040,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "哎哎哎？！为什么都看着我呀！",
 			typewriter = {
 				speed = 0.05,
@@ -138,8 +138,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					x = 0,
@@ -151,8 +151,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 106550,
 			dir = 1,
+			actor = 106550,
 			say = "这么看来，突然袭来的巨浪很有可能是塞壬指挥舰在受到威胁时的紧急防卫手段。",
 			typewriter = {
 				speed = 0.05,
@@ -167,8 +167,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 101440,
 			dir = 1,
+			actor = 101440,
 			say = "也就是说我们把它逼到绝境了？",
 			typewriter = {
 				speed = 0.05,
@@ -198,8 +198,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 103240,
 			dir = 1,
+			actor = 103240,
 			say = "刚才开始周围都出现的都是没见过的新型塞壬，不论如何，我们都应该距离敌人的指挥舰越来越近了。",
 			typewriter = {
 				speed = 0.05,
@@ -214,8 +214,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			say = "多亏蓝鳃鱼的情报，我们对于敌人的偷袭企图可以有所防备了~",
 			typewriter = {
 				speed = 0.05,
@@ -230,8 +230,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			say = "大家组成反潜队形吧，重点注意来自水下的攻击！",
 			typewriter = {
 				speed = 0.05,
@@ -258,8 +258,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = -2500,
+					type = "move",
 					delay = 1,
 					dur = 1,
 					x = 0

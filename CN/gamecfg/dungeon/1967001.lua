@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 300,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-80,
 				20,
@@ -172,8 +172,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16778006,
-							delay = 0.1,
 							sickness = 0.1,
+							delay = 0.1,
 							corrdinate = {
 								-10,
 								0,
@@ -215,11 +215,11 @@ return {
 	fleet_prefab = {
 		vanguard_unitList = {
 			{
-				tmpID = 11400021,
 				configId = 11400021,
+				level = 120,
 				skinId = 11400020,
 				id = 1,
-				level = 120,
+				tmpID = 11400021,
 				equipment = {
 					11273,
 					15253,
@@ -227,15 +227,15 @@ return {
 				},
 				properties = {
 					cannon = 400,
-					air = 0,
-					antiaircraft = 200,
+					reload = 300,
+					luck = 99,
 					torpedo = 400,
 					durability = 10000,
-					reload = 300,
-					armor = 0,
+					air = 0,
 					dodge = 30,
+					antiaircraft = 200,
 					speed = 30,
-					luck = 99,
+					armor = 0,
 					hit = 150
 				},
 				skills = {

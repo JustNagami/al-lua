@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
-			say = "酷爱拍照的艾普洛，在毕业后如愿成为了一名新闻记者。",
 			bgm = "qe-ova-13",
+			say = "酷爱拍照的艾普洛，在毕业后如愿成为了一名新闻记者。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
 			say = "她入职后的第一项任务，就是来采访我。",
@@ -30,8 +30,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg18",
 			mode = 1,
+			bgName = "bg_project_explorer_cg18",
 			sequence = {
 				{
 					"",
@@ -39,17 +39,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg18",
 			hidePaintObj = true,
 			say = "身着一身利落制服的艾普洛，此时正在我面前，手捧相机，认真调试着镜头与光线。",
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg18",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg18",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg18",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg18",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg18",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg18",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -140,8 +140,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg18",
 			hidePaintObj = true,
 			say = "咔嚓——",
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg18",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -163,8 +163,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg18",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

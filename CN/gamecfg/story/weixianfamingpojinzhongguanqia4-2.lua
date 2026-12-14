@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-richang-refreshing",
 			side = 2,
 			bgName = "bg_tolove_1",
+			soundeffect = "event:/battle/boom2",
+			bgm = "story-richang-refreshing",
 			nameColor = "#A9F548FF",
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "随着最后一击命中，巨大的敌人缓缓沉入海中。",
 			typewriter = {
@@ -85,8 +85,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_tolove_1",
-			actor = 11100020,
 			dir = 1,
+			actor = 11100020,
 			nameColor = "#A9F548FF",
 			say = "好耶~！成功了！",
 			typewriter = {
@@ -95,8 +95,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -117,8 +117,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "然而，还没等众人松一口气，异变突生——",
 			typewriter = {
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "敌人的残骸散发着不祥的红色光芒，周围的海水也开始剧烈翻滚。",
 			typewriter = {
@@ -140,8 +140,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_tolove_1",
-			actor = 11100040,
 			dir = 1,
+			actor = 11100040,
 			nameColor = "#A9F548FF",
 			say = "……！危险！大家后退！",
 			typewriter = {
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "超级游戏制作机",
+			side = 2,
 			bgName = "bg_tolove_1",
 			nameColor = "#A9F548FF",
 			say = "警告！舰装能源不足！",
@@ -166,8 +166,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "超级游戏制作机",
+			side = 2,
 			bgName = "bg_tolove_1",
 			nameColor = "#A9F548FF",
 			say = "警告！探测到敌人出现高能反应！",
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "超级游戏制作机",
+			side = 2,
 			bgName = "bg_tolove_1",
 			nameColor = "#A9F548FF",
 			say = "建议：立刻远离该区域！",
@@ -200,8 +200,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "众人努力操作着变得笨重的舰装，试图躲开爆炸。",
 			typewriter = {
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "然而，为时已晚——",
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "爆炸的火光涌起，就在同一瞬间，一个声音从远处传来。",
@@ -257,8 +257,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "一股更强大的力量在空中定向爆开，将来袭的冲击与火焰瞬间泯灭。",
@@ -268,8 +268,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "火光与烟尘散去，菈菈终于看清了声音的主人。",
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "同样装备着舰装的少女们，正快速接近着。",
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "刚刚说话的，正是为首的娇小金发少女。",

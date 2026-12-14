@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "2024阿尔萨斯活动SP 连续召唤浮游炮发射激光",
 	cd = 0,
-	painting = 0,
-	id = 200937,
 	picture = "0",
 	aniEffect = "",
 	desc = "",
+	painting = 0,
+	id = 200937,
 	effect_list = {
 		{
 			target_choise = "TargetNil",
@@ -26,25 +26,25 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 0.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 0.5,
 							setAI = 20006
 						},
 						{
-							index = 1,
 							switchType = 1,
 							switchTo = 2,
+							index = 1,
 							switchParam = 2.5,
 							addWeapon = {
 								3154009
 							}
 						},
 						{
-							index = 2,
-							switchParam = 300,
 							switchTo = 1,
+							switchParam = 300,
+							index = 2,
 							switchType = 1,
 							addBuff = {
 								8001,

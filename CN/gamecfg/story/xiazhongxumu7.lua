@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,9 +15,9 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "theme-richard",
 			sequence = {
 				{
@@ -31,19 +31,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_deepecho_9",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_deepecho_9",
 			say = "构建之庭的研究室内，随着“母带数据盘”被再一次激发，约克城再次被卷入某片混沌的空间中。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -54,10 +54,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_deepecho_9",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "第一次冲击的现场……",
 			typewriter = {
 				speed = 0.05,
@@ -68,10 +68,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_deepecho_9",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "这次放弃周旋，一上来就步入正题了么，理查德？",
 			typewriter = {
 				speed = 0.05,
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "仿佛理查德之物",
+			side = 2,
 			bgName = "bg_deepecho_9",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "仿佛理查德之物",
+			side = 2,
 			bgName = "bg_deepecho_9",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -108,10 +108,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_deepecho_9",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "……只是潜意识的碎片幻化之物，就有如此高的智能和危险性。",
 			typewriter = {
 				speed = 0.05,
@@ -122,10 +122,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_deepecho_9",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "别装了，其他人可能会被你骗到，我不会的。",
 			typewriter = {
 				speed = 0.05,
@@ -188,10 +188,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_deepecho_9",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "我发现了，但是我不会放弃。",
 			typewriter = {
 				speed = 0.05,
@@ -202,10 +202,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_deepecho_9",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "你可是指挥官好不容易找回的突破口，我必须把你的秘密全部挖出来。",
 			typewriter = {
 				speed = 0.05,
@@ -216,10 +216,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900479,
 			actorName = "仿佛理查德之物",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "那就祝你好运咯，约克城~",
 			typewriter = {
 				speed = 0.05,
@@ -243,10 +243,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "有些埋藏在魔方网络深处的秘密，其他人不知道，你不可能不知道吧，理查德。",
 			typewriter = {
 				speed = 0.05,
@@ -270,10 +270,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "——「聚合」",
 			typewriter = {
 				speed = 0.05,
@@ -284,10 +284,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actor = 9707080,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "——「升变」",
 			typewriter = {
 				speed = 0.05,
@@ -304,8 +304,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_322",
-			paintingNoise = true,
 			dir = 1,
+			paintingNoise = true,
 			bgm = "beverly_short_inst",
 			actor = 107100,
 			nameColor = "#A9F548FF",
@@ -349,12 +349,12 @@ return {
 			}
 		},
 		{
-			actor = 9707080,
 			side = 2,
 			bgName = "bg_deepecho_9",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9707080,
 			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "呵呵，终于着急了？",
 			typewriter = {
 				speed = 0.05,
@@ -371,10 +371,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_deepecho_9",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "我在这里拖住它，剩下的就交给你了。",
 			typewriter = {
 				speed = 0.05,
@@ -400,10 +400,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_deepecho_9",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "不用担心，我撑得住。",
 			typewriter = {
 				speed = 0.05,
@@ -414,10 +414,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_deepecho_9",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……明白。",
 			typewriter = {
 				speed = 0.05,
@@ -425,28 +425,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_593",
+			bgm = "story-worldα-brokenlight",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "由一个小点延展开来的无序乱流中，白色的天使依靠花海勉强稳定了下来。",
-			bgm = "story-worldα-brokenlight",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -486,9 +486,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_538",
 			paintingNoise = true,
-			dir = 1,
 			actor = 107100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -498,17 +498,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -579,8 +579,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			paintingNoise = true,
 			dir = 1,
+			paintingNoise = true,
 			actor = 107100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -597,30 +597,30 @@ return {
 			}
 		},
 		{
-			actor = 9707080,
-			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#C3ABFF",
-			say = "欢迎回来，我的“代行者”。",
 			bgm = "theme-starsea-core",
+			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
+			say = "欢迎回来，我的“代行者”。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -678,10 +678,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "满月之蕾曾指向的实验场中，与指挥官有交集的……除去实验场β外还有三个。",
 			typewriter = {
 				speed = 0.05,
@@ -692,10 +692,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "其中两个如今都在我们的支援体系内，只有铁血抵抗军所在的实验场坐标尚不明确。",
 			typewriter = {
 				speed = 0.05,
@@ -716,8 +716,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "研究室的窗外，不知在何时变成了机舱中的画面。",
@@ -730,10 +730,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "这些情报，等指挥官醒来之后我就发过去……我们一起查。",
 			typewriter = {
 				speed = 0.05,
@@ -744,10 +744,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……",
 			typewriter = {
 				speed = 0.05,
@@ -758,10 +758,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "放心，有了数据盘，我们就可以针对理查德的行动提早部署。",
 			typewriter = {
 				speed = 0.05,
@@ -772,10 +772,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9707080,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "一定，不会有问题的。",
 			typewriter = {
 				speed = 0.05,
@@ -783,24 +783,24 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			mode = 1,
 			spacing = 30,
 			bgName = "star_level_bg_593",
-			asideType = 4,
 			bgm = "story-whiterichard-chasing",
+			actor = 900322,
+			mode = 1,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -877,14 +877,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

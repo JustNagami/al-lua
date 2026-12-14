@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
-			say = "工作已经告一段落了，到海边稍微休息一会吧。",
 			bgm = "story-villaisland-night",
+			say = "工作已经告一段落了，到海边稍微休息一会吧。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			say = "更衣室似乎没人，正好趁此机会换上泳装。",
 			typewriter = {
@@ -45,28 +45,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
 			blackBg = true,
+			nameColor = "#A9F548FF",
 			say = "猜猜我是谁？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "在略显俏皮的话语声中，一股独特的香气也随之沁入我的内心。",
 			typewriter = {
@@ -94,10 +94,10 @@ return {
 			}
 		},
 		{
-			actor = 202361,
+			spine = true,
 			side = 2,
 			bgName = "bg_story_task",
-			spine = true,
+			actor = 202361,
 			nameColor = "#A9F548FF",
 			say = "哼哼~我就知道指挥官大人能猜中呢！",
 			typewriter = {
@@ -105,17 +105,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -123,28 +123,28 @@ return {
 			}
 		},
 		{
-			actor = 202361,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202361,
 			nameColor = "#A9F548FF",
 			say = "黑暗褪去时，特立尼达那轻挠着我脖颈的幽香发丝也与之一同离开了。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 202361,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202361,
 			nameColor = "#A9F548FF",
 			say = "当我下意识追寻着那馥郁的芬芳转过身，才发现她已经躲入更衣室并拉上了门帘。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -281,10 +281,10 @@ return {
 			bgName = "bg_story_task",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202361,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "嗯，这套泳装确实非常适合你。",
 			typewriter = {
 				speed = 0.05,
@@ -336,10 +336,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202361,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "其实只是因为你后面的墙上有面镜子。",
 			typewriter = {
 				speed = 0.05,
@@ -364,8 +364,8 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			actor = 202361,
 			optionFlag = 1,
+			actor = 202361,
 			nameColor = "#A9F548FF",
 			say = "不过我没想到……指挥官原来也是位隐藏的猎人呢。",
 			typewriter = {
@@ -380,10 +380,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202361,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "想知道原因么？你只要回头看看就知道了。",
 			typewriter = {
 				speed = 0.05,
@@ -408,8 +408,8 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			actor = 202361,
 			optionFlag = 2,
+			actor = 202361,
 			nameColor = "#A9F548FF",
 			say = "明明一开始就注意到了却没有提醒我……指挥官大人还真是坏心眼呢~",
 			typewriter = {
@@ -449,10 +449,10 @@ return {
 			bgName = "bg_story_task",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202361,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "补偿？……什么补偿呢？",
 			typewriter = {
 				speed = 0.05,

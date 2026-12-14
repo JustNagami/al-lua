@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_163",
+			bgm = "theme-tempest-up",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "从自由群岛返回别墅后，飓风船团正在紧锣密鼓地进行着搬家工作。",
-			bgm = "theme-tempest-up",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,11 +33,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "飓风岛……",
@@ -47,11 +47,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嘿嘿……飓风船团自己的岛屿……飓风岛！",
@@ -91,11 +91,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "有了一整座岛屿，我们岂不是想修什么就修什么了……",
@@ -180,8 +180,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_163",
 			hidePaintObj = true,
 			say = "或是欣喜，或是忧虑，所有人都沉浸在对于未来的畅想中。",
@@ -191,8 +191,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_163",
 			hidePaintObj = true,
 			say = "就在这时，伴随着一阵敲门声，海豚号带来了一条来自远方的新传闻。",
@@ -277,11 +277,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "可是复仇女王船团不是已经控制岛上的防御设施了吗？",
@@ -291,11 +291,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "城邦联盟就算有心……它们的舰队难道不怕遗迹大炮吗？",

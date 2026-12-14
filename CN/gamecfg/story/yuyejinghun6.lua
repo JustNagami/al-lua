@@ -1,20 +1,20 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN6",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN6",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_156",
 			bgm = "theme-highseasfleet-reborn",
 			actor = 9600010,
-			nameColor = "#A9F548FF",
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "调查员？您身体不舒服吗？我带您去接待室休息吧？",
 			typewriter = {
@@ -22,17 +22,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -115,13 +115,13 @@ return {
 			}
 		},
 		{
-			actorName = "古堡女仆长",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
 			optionFlag = 2,
 			actor = 9600010,
-			nameColor = "#A9F548FF",
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "好的，那我就先不打扰您工作了。一会请您自行移步到会客厅，管家会在那里与您商谈后续事宜。",
 			typewriter = {
@@ -134,10 +134,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 9600010,
-			nameColor = "#A9F548FF",
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "不过，正如我刚才所说。城堡内的通道有些复杂，还请您不要乱走，小心迷路。",
 			typewriter = {
@@ -150,9 +150,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
 			actorName = "一本正经的后辈KP",
+			optionFlag = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "女仆长没有再多说什么，很干脆地离开了，似乎并不想在这个房间内过多停留。",
 			typewriter = {
@@ -174,27 +174,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_156",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_156",
 			say = "一段时间后——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -226,11 +226,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			side = 2,
+			actor = 9600010,
 			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "嗯？调查员？您怎么会在这里？",
@@ -258,9 +258,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "是迷路了吗？需要我带您去接待室吗？",
 			typewriter = {
@@ -307,11 +307,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			side = 2,
+			actor = 9600010,
 			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "当然~请随我来。",
@@ -323,11 +323,11 @@ return {
 		{
 			portrait = 107090,
 			side = 2,
+			actorName = "一本正经的后辈KP",
 			bgName = "star_level_bg_115",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
 			bgm = "qe-ova-15",
-			actorName = "一本正经的后辈KP",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "于是，你在女仆长的的带领下穿过了通往宾客接待室的大门，来到了一个装饰华丽的房间。",
 			typewriter = {
@@ -335,17 +335,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -381,9 +381,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "看来您在来之前，没有对您的雇主做过详细的调查呢。",
 			typewriter = {
@@ -392,11 +392,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "可爱迷人的反派角色",
-			side = 2,
+			actor = 9600010,
 			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "如果我家主人只是一位普通的慈善家，自然承担不起这座古堡的运作。",
@@ -410,9 +410,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "当然，也就付不起您高昂的调查费用，毕竟您可是业内鼎鼎有名的一流调查员呢。",
 			typewriter = {
@@ -451,9 +451,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "如今，因为城堡里频发的失踪案，其他仆人都已经辞职离开了。",
 			typewriter = {
@@ -466,9 +466,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "剩下的佣人只有管家、我与厨师长。希望您真的能查出真相，而不是像之前的那些骗子一……咳……",
 			typewriter = {
@@ -491,11 +491,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "可爱迷人的反派角色",
-			side = 2,
+			actor = 9600010,
 			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "……管家手头的工作还未结束，稍后会来见您，请您先在这里休息一下。",
@@ -509,9 +509,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "我先告退了。",
 			typewriter = {
@@ -804,11 +804,11 @@ return {
 		{
 			portrait = 107090,
 			side = 2,
+			actorName = "一本正经的后辈KP",
 			bgName = "star_level_bg_156",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
 			bgm = "theme-highseasfleet-reborn",
-			actorName = "一本正经的后辈KP",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "正当你沉浸于这些只言片语的信息时，突然间，有一种极为强烈的不安感从你的心底往上翻涌。",
 			typewriter = {
@@ -816,17 +816,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -876,8 +876,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			blackBg = true,
 			effects = {
 				{

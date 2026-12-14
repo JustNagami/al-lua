@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10101",
 	mode = 9,
+	id = "ISLANDTALK10101",
 	map = {
 		{
 			101100,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			subName = "果园管理员",
 			animation = "hi",
 			characterId = 101100,
 			say = "嘻嘻，欢迎来到果园，想问什么？露西听着呢~",
-			subName = "果园管理员",
 			face2Face = {
 				{
 					0,

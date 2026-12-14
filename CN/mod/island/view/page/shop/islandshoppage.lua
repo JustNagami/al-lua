@@ -624,9 +624,9 @@ function var_0_0.SetCloseAndRefresh(arg_46_0, arg_46_1)
 				end
 
 				pg.MsgboxMgr.GetInstance():ShowMsgBox({
-					noText = "text_cancel",
-					hideNo = false,
 					yesText = "text_confirm",
+					hideNo = false,
+					noText = "text_cancel",
 					content = i18n("refresh_shopStreet_question", i18n("word_" .. id2res(var_46_4[2]) .. "_icon"), var_48_2, var_48_0),
 					onYes = function()
 						arg_46_0:emit(IslandMediator.REFRESH_SHOP_BY_PLAYER, arg_46_0.showingShop.id, var_46_4)

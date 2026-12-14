@@ -1,15 +1,15 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DINGXIANGZHEDIE1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DINGXIANGZHEDIE1",
 	scripts = {
 		{
-			stopbgm = true,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_1104",
+			stopbgm = true,
 			side = 2,
+			bgName = "star_level_bg_1104",
 			say = "周围的喧嚣声逐渐清晰。",
 			flashin = {
 				delay = 1,
@@ -26,8 +26,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "我睁开双眼——",
 			typewriter = {
@@ -36,28 +36,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_port_ny_future",
-			say = "高楼林立，车水马龙。",
+			side = 2,
 			bgmDelay = 2,
 			bgm = "theme-dailyfuture",
+			nameColor = "#A9F548FF",
+			say = "高楼林立，车水马龙。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -65,8 +65,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "此刻的我，似乎正身处某座大都市之中。",
 			typewriter = {
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "但模糊的记忆却给了我另一个答案。",
 			typewriter = {
@@ -85,8 +85,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "…………",
 			typewriter = {
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "就在刚刚，由于星海出现了紧急事态，我应该正在与海伦娜一同撤离的路上。",
 			typewriter = {
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "然后……怎么会突然出现在这里？",
 			typewriter = {
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "海伦娜……现在自然是不在身边了。",
 			typewriter = {
@@ -125,8 +125,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "………………不行，完全回想不出来究竟是如何来到这里的。",
 			typewriter = {
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "就像一场梦境的开端，或者记忆中突然缺失了一块一样。",
 			typewriter = {
@@ -145,8 +145,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "放眼望去，脑海中的回忆和眼前的街景重叠组合，使得面前的一切显得既熟悉又陌生。",
 			typewriter = {
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "沿着充满既视感的街道眺望，目光所及之处却尽是些叫不上名字的高楼大厦。",
 			typewriter = {
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "闪烁的全息屏与无数灯光将整座城市都装点成了繁华的圣诞树，即便是在白天依然令人炫目。",
 			typewriter = {
@@ -175,8 +175,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "这是一座如同科幻小说中的繁华都市，如同一个梦境，或一个逼真的幻想。",
 			typewriter = {
@@ -185,8 +185,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "但视野中的一切又那么井然有序地运作着，在这样不真实的氛围中构建出强烈的真实感。",
 			typewriter = {
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "以至于让一个词在我的脑海中呼之欲出————「前往未来」",
 			typewriter = {
@@ -205,8 +205,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "……不过这大概是不可能的吧。",
 			typewriter = {
@@ -215,8 +215,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "如果只是一定程度上的逼真场景构建，依靠星海的现有设备也能完成。",
 			typewriter = {
@@ -225,8 +225,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "那么，眼前的这一切会和星海在紧急疏散前发现的异常情况有关么？",
 			typewriter = {
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "……以目前掌握到的情报来说，还无法做出准确的判断啊。",
 			typewriter = {
@@ -245,12 +245,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器？",
+			side = 2,
 			bgName = "bg_port_ny_future",
 			nameColor = "#A9F548FF",
-			say = "——叮咚。——叮咚。",
 			soundeffect = "event:/ui/bell",
+			say = "——叮咚。——叮咚。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -262,8 +262,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "伴随着振动，口袋里面传来了响铃的声音。",
 			typewriter = {
@@ -272,8 +272,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "将手伸进口袋，摸到了一个精致的“小盒子”。",
 			typewriter = {
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "这个是……便携式通讯器？",
 			typewriter = {
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "究竟是什么时候到我口袋里的…………",
 			typewriter = {
@@ -302,8 +302,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "倒不如说……这身衣服，又是什么时候换上的？",
 			typewriter = {
@@ -312,8 +312,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "看上去并不像军装，而是……研究员？",
 			typewriter = {
@@ -322,12 +322,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器？",
+			side = 2,
 			bgName = "bg_port_ny_future",
 			nameColor = "#A9F548FF",
-			say = "——叮咚。——叮咚。",
 			soundeffect = "event:/ui/bell",
+			say = "——叮咚。——叮咚。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -339,8 +339,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "小盒子的振动和声响丝毫没有停止的意思，看来还是接通一下比较好。",
 			typewriter = {
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			optionFlag = 1,
 			say = "“通讯器”轻微地振动了一下。",
@@ -370,8 +370,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			optionFlag = 2,
 			say = "……不对，按照常识来说，这个应该是拒绝的意思吧。",
@@ -381,8 +381,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			optionFlag = 2,
 			say = "滑动绿色的按钮，“通讯器”轻微地振动了一下。",
@@ -452,10 +452,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "原本博士是打算接您一起前往大学的。",
 			painting = {
 				alpha = 0.3,
@@ -489,10 +489,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以时间变得紧迫了起来，她只好先去大学那边准备报告会了。",
 			painting = {
 				alpha = 0.3,
@@ -542,8 +542,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "通讯器中的声音停止了，屏幕也暗了下去。",
 			typewriter = {
@@ -552,8 +552,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "虽然款式与认知中的通讯器有着不小差距，不过不管怎么说，这个通讯器简洁又易操作的设计真是帮了大忙。",
 			typewriter = {
@@ -562,8 +562,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "不过……孟菲斯用到的称呼是“老师”么。",
 			typewriter = {
@@ -572,8 +572,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "没想到除了安克雷奇之外，居然孟菲斯也开始用这个称呼了。",
 			typewriter = {
@@ -582,8 +582,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "还有安洁博士、大学、报告会……说实话我对于刚才孟菲斯所说的话完全不理解。",
 			typewriter = {
@@ -592,8 +592,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "各种谜团和疑问堆在一起，以至于一下子不知道该从哪个问题开始思考。",
 			typewriter = {
@@ -602,8 +602,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "不过……既然孟菲斯提到一会北安普敦会来，那这些问题就先放到之后。",
 			typewriter = {
@@ -612,8 +612,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "趁着现在的空档，再多收集一下关于这座城市的情报好了。",
 			typewriter = {
@@ -622,8 +622,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "稍微往前走了一段距离，再次打量起四周。这一次，视野中出现了更多熟悉的地标建筑。",
 			typewriter = {
@@ -631,17 +631,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -649,8 +649,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "现在基本上可以确定，这里应该还是NY都市。",
 			typewriter = {
@@ -659,8 +659,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "先前没能认出来的原因，大概是因为这些为数不多的熟面孔已经被形式各异的全息巨幕打扮的“面目全非”了。",
 			typewriter = {
@@ -669,8 +669,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "以现在的处境来看，可能真的要认真思考一下时空旅行的可能性了……",
 			typewriter = {
@@ -679,8 +679,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "就这样，我一边思考一边踱步，全然没有注意到一辆轿车正在朝我的方向驶来。",
 			typewriter = {
@@ -689,8 +689,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "直到听到了身后传来车门打开的声音————",
 			typewriter = {
@@ -699,12 +699,12 @@ return {
 			}
 		},
 		{
-			actor = 103260,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103260,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没想到老师正好在停车场的旁边踱步，看来我们还真是很合拍呢。",
 			painting = {
 				alpha = 0.3,
@@ -719,10 +719,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "久等了么？",
 			painting = {
 				alpha = 0.3,
@@ -734,8 +734,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "嗯……虽然服饰风格已经和周围的具有科技感的都市融为了一体，不过下车的人确实是北安普敦。",
 			typewriter = {
@@ -744,8 +744,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "就是没想到，居然连北安普敦用的也是老师的称呼……",
 			typewriter = {
@@ -757,10 +757,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯？老师你有什么不舒服么？",
 			painting = {
 				alpha = 0.3,
@@ -772,8 +772,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "也许是看我没有任何回应，北安普敦有些担心的快步走了过来。",
 			typewriter = {
@@ -782,8 +782,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "……现状还不明朗，这里还是先不要引起过多关注，顺其自然看看吧。",
 			typewriter = {
@@ -801,10 +801,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊哈哈……说的也是，坐车过来确实需要花很久。",
 			painting = {
 				alpha = 0.3,
@@ -819,10 +819,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过还是要再辛苦老师一下，我们还得开车去大学跟博士会合呢。",
 			painting = {
 				alpha = 0.3,
@@ -834,8 +834,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "安洁……博士，现在在大学么？",
 			typewriter = {
@@ -847,10 +847,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错。老师应该都听孟菲斯说了吧，博士因为飞机到得太晚了所以只好先去报告会了。",
 			painting = {
 				alpha = 0.3,
@@ -865,10 +865,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过等咱们到了之后，她那边应该也差不多该忙完了。",
 			painting = {
 				alpha = 0.3,
@@ -880,8 +880,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "……既然如此，就让我们出发吧。",
 			typewriter = {
@@ -890,12 +890,12 @@ return {
 			}
 		},
 		{
-			actor = 103260,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103260,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好的，老师请上车，我们这就出发~",
 			painting = {
 				alpha = 0.3,
@@ -907,8 +907,8 @@ return {
 			}
 		},
 		{
-			bgm = "theme-starsea-core",
 			mode = 1,
+			bgm = "theme-starsea-core",
 			sequence = {
 				{
 					"「我是舰长，现在向舰上的所有人发表讲话。」",
@@ -957,12 +957,12 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

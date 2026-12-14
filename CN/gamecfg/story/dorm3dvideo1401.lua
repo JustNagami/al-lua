@@ -1,13 +1,13 @@
 return {
-	id = "DORM3DVIDEO1401",
 	mode = 2,
 	shipGroup = 49905,
+	id = "DORM3DVIDEO1401",
 	label = "dorm3d_VIDEO_CHAT_LABEL",
 	scripts = {
 		{
-			say = "……嗯？你总算接电话了。",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone1/dorm3d_aegir_telephone1",
+			wait = 1,
+			say = "……嗯？你总算接电话了。",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -38,9 +38,9 @@ return {
 			}
 		},
 		{
-			say = "等你的这段时间，我连天上的星星都数了个遍呢。",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone2/dorm3d_aegir_telephone2",
+			wait = 1,
+			say = "等你的这段时间，我连天上的星星都数了个遍呢。",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -71,9 +71,9 @@ return {
 			}
 		},
 		{
-			say = "甚至还考虑了一下，要不要过去找你，然后把你绑回来——",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone3/dorm3d_aegir_telephone3",
+			wait = 1,
+			say = "甚至还考虑了一下，要不要过去找你，然后把你绑回来——",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -104,9 +104,9 @@ return {
 			}
 		},
 		{
-			say = "不过想了想……还是算了。",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone4/dorm3d_aegir_telephone4",
+			wait = 1,
+			say = "不过想了想……还是算了。",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -137,9 +137,9 @@ return {
 			}
 		},
 		{
-			say = "难得给你打个电话……你就没有什么想对我说的吗？",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone5/dorm3d_aegir_telephone5",
+			wait = 1,
+			say = "难得给你打个电话……你就没有什么想对我说的吗？",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -170,9 +170,9 @@ return {
 			}
 		},
 		{
-			say = "所、所以说，你是打算盯着我看到什么时候？",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone6/dorm3d_aegir_telephone6",
+			wait = 1,
+			say = "所、所以说，你是打算盯着我看到什么时候？",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -203,9 +203,9 @@ return {
 			}
 		},
 		{
-			say = "真是的……总觉得烦躁了起来……",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone7/dorm3d_aegir_telephone7",
+			wait = 1,
+			say = "真是的……总觉得烦躁了起来……",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -236,14 +236,14 @@ return {
 			}
 		},
 		{
-			say = "……你也不许动。对，就保持这个角度。",
+			voice = "event:/dorm/dorm3d_aegir_telephone8/dorm3d_aegir_telephone8",
 			wait = 1,
-			voice = "event:/dorm/dorm3d_aegir_telephone8/dorm3d_aegir_telephone8"
+			say = "……你也不许动。对，就保持这个角度。"
 		},
 		{
-			say = "单方面被你盯着，总觉得有点不爽。",
-			wait = 2,
 			voice = "event:/dorm/dorm3d_aegir_telephone9/dorm3d_aegir_telephone9",
+			wait = 2,
+			say = "单方面被你盯着，总觉得有点不爽。",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -274,9 +274,9 @@ return {
 			}
 		},
 		{
-			say = "既然如此，我也要这样紧紧盯着你……",
-			wait = 2,
 			voice = "event:/dorm/dorm3d_aegir_telephone10/dorm3d_aegir_telephone10",
+			wait = 2,
+			say = "既然如此，我也要这样紧紧盯着你……",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -307,19 +307,19 @@ return {
 			}
 		},
 		{
-			say = "……啊真是的！为什么你能这样……眼神一点也不闪躲……！",
+			voice = "event:/dorm/dorm3d_aegir_telephone11/dorm3d_aegir_telephone11",
 			wait = 1,
-			voice = "event:/dorm/dorm3d_aegir_telephone11/dorm3d_aegir_telephone11"
+			say = "……啊真是的！为什么你能这样……眼神一点也不闪躲……！"
 		},
 		{
-			say = "哼……既然你这么想看，那就让你看个够好了。",
+			voice = "event:/dorm/dorm3d_aegir_telephone12/dorm3d_aegir_telephone12",
 			wait = 1,
-			voice = "event:/dorm/dorm3d_aegir_telephone12/dorm3d_aegir_telephone12"
+			say = "哼……既然你这么想看，那就让你看个够好了。"
 		},
 		{
-			say = "……喂，这种时候不该说点什么吗？",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone13/dorm3d_aegir_telephone13",
+			wait = 1,
+			say = "……喂，这种时候不该说点什么吗？",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -350,9 +350,9 @@ return {
 			}
 		},
 		{
-			say = "……明明是我主动提的建议，最后心跳加速的怎么也是我啊。",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone14/dorm3d_aegir_telephone14",
+			wait = 1,
+			say = "……明明是我主动提的建议，最后心跳加速的怎么也是我啊。",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -383,9 +383,9 @@ return {
 			}
 		},
 		{
-			say = "啧……总觉得好像莫名其妙就输给你了。",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone15/dorm3d_aegir_telephone15",
+			wait = 1,
+			say = "啧……总觉得好像莫名其妙就输给你了。",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -416,14 +416,14 @@ return {
 			}
 		},
 		{
-			say = "再来一次，别动，让我看着你……",
+			voice = "event:/dorm/dorm3d_aegir_telephone16/dorm3d_aegir_telephone16",
 			wait = 1,
-			voice = "event:/dorm/dorm3d_aegir_telephone16/dorm3d_aegir_telephone16"
+			say = "再来一次，别动，让我看着你……"
 		},
 		{
-			say = "嗯，比刚刚稍微习惯一点了……",
-			wait = 1,
 			voice = "event:/dorm/dorm3d_aegir_telephone17/dorm3d_aegir_telephone17",
+			wait = 1,
+			say = "嗯，比刚刚稍微习惯一点了……",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -454,9 +454,9 @@ return {
 			}
 		},
 		{
-			say = "说起来……现在的你，看着有些疲倦呢。",
-			wait = 2,
 			voice = "event:/dorm/dorm3d_aegir_telephone18/dorm3d_aegir_telephone18",
+			wait = 2,
+			say = "说起来……现在的你，看着有些疲倦呢。",
 			options = {
 				{
 					content = "最近的工作稍微有点多。",
@@ -493,9 +493,9 @@ return {
 			}
 		},
 		{
-			say = "最近？感觉每天都是这样吧，真可怜呢。",
-			wait = 0.5,
 			voice = "event:/dorm/dorm3d_aegir_telephone19/dorm3d_aegir_telephone19",
+			wait = 0.5,
+			say = "最近？感觉每天都是这样吧，真可怜呢。",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -526,9 +526,9 @@ return {
 			}
 		},
 		{
-			say = "既然如此，就让我为你做点能消除疲劳的事情吧？",
-			wait = 0.5,
 			voice = "event:/dorm/dorm3d_aegir_telephone20/dorm3d_aegir_telephone20",
+			wait = 0.5,
+			say = "既然如此，就让我为你做点能消除疲劳的事情吧？",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -559,9 +559,9 @@ return {
 			}
 		},
 		{
-			say = "……别笑了！我只是觉得刚才那种心跳加速的感觉，还蛮有趣的。",
-			wait = 0.5,
 			voice = "event:/dorm/dorm3d_aegir_telephone21/dorm3d_aegir_telephone21",
+			wait = 0.5,
+			say = "……别笑了！我只是觉得刚才那种心跳加速的感觉，还蛮有趣的。",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -592,9 +592,9 @@ return {
 			}
 		},
 		{
-			say = "不过，这种事可不是像这样聊天就能办到的哦？",
-			wait = 0.5,
 			voice = "event:/dorm/dorm3d_aegir_telephone22/dorm3d_aegir_telephone22",
+			wait = 0.5,
+			say = "不过，这种事可不是像这样聊天就能办到的哦？",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -625,9 +625,9 @@ return {
 			}
 		},
 		{
-			say = "……所以你明白了吗？",
-			wait = 0.5,
 			voice = "event:/dorm/dorm3d_aegir_telephone23/dorm3d_aegir_telephone23",
+			wait = 0.5,
+			say = "……所以你明白了吗？",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {
@@ -658,9 +658,9 @@ return {
 			}
 		},
 		{
-			say = "我等你。",
-			wait = 0.5,
 			voice = "event:/dorm/dorm3d_aegir_telephone24/dorm3d_aegir_telephone24",
+			wait = 0.5,
+			say = "我等你。",
 			dispatcher = {
 				name = STORY_EVENT.TEST,
 				data = {

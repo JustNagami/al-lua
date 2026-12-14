@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "airPower",
-				number = 800
+				number = 800,
+				attr = "airPower"
 			}
 		},
 		{
@@ -23,8 +23,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "cri",
-				number = 0.01
+				number = 0.01,
+				attr = "cri"
 			}
 		},
 		{
@@ -33,8 +33,8 @@ return {
 				"onAircraftCreate"
 			},
 			arg_list = {
-				attr = "cri",
-				number = 0.01
+				number = 0.01,
+				attr = "cri"
 			}
 		}
 	},
@@ -46,8 +46,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 800
+					number = 800,
+					attr = "airPower"
 				}
 			},
 			{
@@ -56,8 +56,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.01
+					number = 0.01,
+					attr = "cri"
 				}
 			},
 			{
@@ -66,42 +66,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.01
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "airPower",
-					number = 920
-				}
-			},
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate"
-				},
-				arg_list = {
-					attr = "cri",
-					number = 0.02
-				}
-			},
-			{
-				type = "BattleBuffAddAircraftAttr",
-				trigger = {
-					"onAircraftCreate"
-				},
-				arg_list = {
-					attr = "cri",
-					number = 0.02
+					number = 0.01,
+					attr = "cri"
 				}
 			}
 		}
@@ -114,8 +80,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1040
+					number = 920,
+					attr = "airPower"
 				}
 			},
 			{
@@ -124,8 +90,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.03
+					number = 0.02,
+					attr = "cri"
 				}
 			},
 			{
@@ -134,8 +100,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.03
+					number = 0.02,
+					attr = "cri"
 				}
 			}
 		}
@@ -148,8 +114,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1200
+					number = 1040,
+					attr = "airPower"
 				}
 			},
 			{
@@ -158,8 +124,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.04
+					number = 0.03,
+					attr = "cri"
 				}
 			},
 			{
@@ -168,8 +134,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.04
+					number = 0.03,
+					attr = "cri"
 				}
 			}
 		}
@@ -182,8 +148,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1320
+					number = 1200,
+					attr = "airPower"
 				}
 			},
 			{
@@ -192,8 +158,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.05
+					number = 0.04,
+					attr = "cri"
 				}
 			},
 			{
@@ -202,8 +168,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.05
+					number = 0.04,
+					attr = "cri"
 				}
 			}
 		}
@@ -216,8 +182,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1440
+					number = 1320,
+					attr = "airPower"
 				}
 			},
 			{
@@ -226,8 +192,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.06
+					number = 0.05,
+					attr = "cri"
 				}
 			},
 			{
@@ -236,8 +202,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.06
+					number = 0.05,
+					attr = "cri"
 				}
 			}
 		}
@@ -250,8 +216,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1600
+					number = 1440,
+					attr = "airPower"
 				}
 			},
 			{
@@ -260,8 +226,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.07
+					number = 0.06,
+					attr = "cri"
 				}
 			},
 			{
@@ -270,8 +236,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.07
+					number = 0.06,
+					attr = "cri"
 				}
 			}
 		}
@@ -284,8 +250,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1720
+					number = 1600,
+					attr = "airPower"
 				}
 			},
 			{
@@ -294,8 +260,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.08
+					number = 0.07,
+					attr = "cri"
 				}
 			},
 			{
@@ -304,8 +270,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.08
+					number = 0.07,
+					attr = "cri"
 				}
 			}
 		}
@@ -318,8 +284,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 1840
+					number = 1720,
+					attr = "airPower"
 				}
 			},
 			{
@@ -328,8 +294,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.09
+					number = 0.08,
+					attr = "cri"
 				}
 			},
 			{
@@ -338,8 +304,8 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.09
+					number = 0.08,
+					attr = "cri"
 				}
 			}
 		}
@@ -352,8 +318,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 2000
+					number = 1840,
+					attr = "airPower"
 				}
 			},
 			{
@@ -362,8 +328,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.1
+					number = 0.09,
+					attr = "cri"
 				}
 			},
 			{
@@ -372,15 +338,49 @@ return {
 					"onAircraftCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.1
+					number = 0.09,
+					attr = "cri"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 2000,
+					attr = "airPower"
+				}
+			},
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate"
+				},
+				arg_list = {
+					number = 0.1,
+					attr = "cri"
+				}
+			},
+			{
+				type = "BattleBuffAddAircraftAttr",
+				trigger = {
+					"onAircraftCreate"
+				},
+				arg_list = {
+					number = 0.1,
+					attr = "cri"
+				}
+			}
+		}
+	},
 	name = "五航战",
 	init_effect = "jinengchufared",
+	time = 0,
 	picture = "",
 	desc = "航空属性上升",
 	stack = 1,

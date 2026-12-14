@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "SHISHANGTEKANBINFENYE2",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "SHISHANGTEKANBINFENYE2",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"港区时尚特刊：炫彩缤纷夜\n\n<size=45>睡意满满忙碌DAY</size>",
@@ -17,20 +17,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
 			hidePaintObj = true,
-			say = "不远处，一位穿着侍者制服的娇小少女正端着托盘穿梭在店里。",
 			bgm = "bar-soft",
+			say = "不远处，一位穿着侍者制服的娇小少女正端着托盘穿梭在店里。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
 			hidePaintObj = true,
 			say = "不过，她一直睡眼惺忪地打着哈欠，令人不禁有些担心托盘中饮料的安危……",
@@ -40,14 +40,14 @@ return {
 			}
 		},
 		{
-			actorName = "拉菲",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = "main1",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 101511,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			actorName = "拉菲",
+			live2d = "main1",
 			say = "欢迎光临……指挥官，随便坐……只要是空位都可以的。大概……",
 			painting = {
 				alpha = 0.3,
@@ -59,14 +59,14 @@ return {
 			}
 		},
 		{
-			actorName = "拉菲",
-			side = 2,
-			bgName = "star_level_bg_145",
-			live2d = true,
-			dir = 1,
-			actor = 101511,
 			nameColor = "#A9F548FF",
+			side = 2,
+			dir = 1,
 			hidePaintObj = true,
+			bgName = "star_level_bg_145",
+			actor = 101511,
+			actorName = "拉菲",
+			live2d = true,
 			say = "指挥官今天……是特意来捧场的吗？",
 			painting = {
 				alpha = 0.3,
@@ -77,17 +77,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -107,14 +107,14 @@ return {
 			}
 		},
 		{
-			actorName = "拉菲",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = "touch",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 101511,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			actorName = "拉菲",
+			live2d = "touch",
 			say = "唔……拉菲……是答应了来帮忙……哈啊——好困……",
 			painting = {
 				alpha = 0.3,
@@ -126,14 +126,14 @@ return {
 			}
 		},
 		{
-			actorName = "拉菲",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 101511,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			actorName = "拉菲",
+			live2d = true,
 			say = "不过……指挥官放心……只是把托盘从吧台运到桌子上就行了。",
 			painting = {
 				alpha = 0.3,
@@ -145,14 +145,14 @@ return {
 			}
 		},
 		{
-			actorName = "拉菲",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 101511,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			actorName = "拉菲",
+			live2d = true,
 			say = "拉菲……没问题的……嗯，大概。",
 			painting = {
 				alpha = 0.3,
@@ -164,14 +164,14 @@ return {
 			}
 		},
 		{
-			actorName = "拉菲",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 101511,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			actorName = "拉菲",
+			live2d = true,
 			say = "对了……指挥官，要点餐么？",
 			painting = {
 				alpha = 0.3,
@@ -183,14 +183,14 @@ return {
 			}
 		},
 		{
-			actorName = "拉菲",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = "main3",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 101511,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			actorName = "拉菲",
+			live2d = "main3",
 			say = "……这是今天的菜单……有什么需要……都可以和拉菲说……",
 			painting = {
 				alpha = 0.3,
@@ -202,14 +202,14 @@ return {
 			}
 		},
 		{
-			actorName = "拉菲",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 101511,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			actorName = "拉菲",
+			live2d = true,
 			say = "……推荐的饮品？拉菲的话……推荐……可乐！",
 			painting = {
 				alpha = 0.3,
@@ -221,14 +221,14 @@ return {
 			}
 		},
 		{
-			actorName = "拉菲",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 101511,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			actorName = "拉菲",
+			live2d = true,
 			say = "冰爽的口感，还有……碳酸气泡爆炸的感觉……",
 			painting = {
 				alpha = 0.3,
@@ -240,14 +240,14 @@ return {
 			}
 		},
 		{
-			actorName = "拉菲",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 101511,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			actorName = "拉菲",
+			live2d = true,
 			say = "指挥官一定会喜欢的……",
 			painting = {
 				alpha = 0.3,
@@ -283,14 +283,14 @@ return {
 			}
 		},
 		{
-			actorName = "拉菲",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = "main2",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 101511,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			actorName = "拉菲",
+			live2d = "main2",
 			say = "指挥官……不喜欢可乐吗？",
 			painting = {
 				alpha = 0.3,
@@ -314,14 +314,14 @@ return {
 			}
 		},
 		{
-			actorName = "拉菲",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = "main3",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 101511,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			actorName = "拉菲",
+			live2d = "main3",
 			say = "（——盯）",
 			painting = {
 				alpha = 0.3,
@@ -343,14 +343,14 @@ return {
 			}
 		},
 		{
-			actorName = "拉菲",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = "mission_complete",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 101511,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			actorName = "拉菲",
+			live2d = "mission_complete",
 			say = "一杯可乐……请指挥官稍等一下，马上就来。",
 			painting = {
 				alpha = 0.3,
@@ -362,14 +362,14 @@ return {
 			}
 		},
 		{
-			actorName = "拉菲",
-			side = 2,
-			bgName = "star_level_bg_145",
-			live2d = true,
-			dir = 1,
-			actor = 101511,
 			nameColor = "#A9F548FF",
+			side = 2,
+			dir = 1,
 			hidePaintObj = true,
+			bgName = "star_level_bg_145",
+			actor = 101511,
+			actorName = "拉菲",
+			live2d = true,
 			say = "指挥官，久等了……你的可乐。",
 			painting = {
 				alpha = 0.3,
@@ -380,17 +380,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -398,11 +398,11 @@ return {
 			}
 		},
 		{
-			actor = 101511,
+			live2d = "main1",
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = "main1",
 			withoutActorName = true,
+			actor = 101511,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "少女将可乐放在了桌上，然后直接在身旁坐下。",
@@ -412,14 +412,14 @@ return {
 			}
 		},
 		{
-			actorName = "拉菲",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 101511,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			actorName = "拉菲",
+			live2d = true,
 			say = "对了，可乐……指挥官，尝尝？",
 			painting = {
 				alpha = 0.3,
@@ -431,11 +431,11 @@ return {
 			}
 		},
 		{
-			actor = 101511,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = true,
 			withoutActorName = true,
+			actor = 101511,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "冰凉的液体划过口腔，碳酸气泡在口中破裂炸开……嗯，就是普通的加冰可乐呢。",
@@ -457,8 +457,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
 			hidePaintObj = true,
 			say = "手臂上，突然感受到一阵重量。",
@@ -468,14 +468,14 @@ return {
 			}
 		},
 		{
-			actorName = "拉菲",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = "touch",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 101511,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			actorName = "拉菲",
+			live2d = "touch",
 			say = "呼——呼——",
 			painting = {
 				alpha = 0.3,
@@ -487,11 +487,11 @@ return {
 			}
 		},
 		{
-			actor = 101511,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = true,
 			withoutActorName = true,
+			actor = 101511,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "少女浅浅的呼吸拂过我的手臂，她闭着眼睛，如同小白兔一样进入了梦乡。",
@@ -501,11 +501,11 @@ return {
 			}
 		},
 		{
-			actor = 101511,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_145",
-			live2d = true,
 			withoutActorName = true,
+			actor = 101511,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "看来，手中的这杯可乐得多喝一段时间才行了——",

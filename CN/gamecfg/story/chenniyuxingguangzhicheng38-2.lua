@@ -4,18 +4,18 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
-			say = "在决定好抓住时机消灭理查德白的作战方针后，各舰按照自己熟悉的方式从各个方向发起了进攻。",
 			bgm = "theme-commander-ally",
+			say = "在决定好抓住时机消灭理查德白的作战方针后，各舰按照自己熟悉的方式从各个方向发起了进攻。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,11 +23,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
-			say = "轰————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -99,8 +99,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "恶念残影构成的军势一如既往不堪一击。",
 			typewriter = {
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "只能控制这种程度的敌人也更加印证了理查德此刻的虚弱。",
 			typewriter = {
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "没有。从开战至今，理查德虽然一味被动挨打，但是她连衣角和发型都没乱。",
 			typewriter = {
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "她只是笑盈盈地看着纷飞的战火，然后在静静等待着什么。",
 			typewriter = {
@@ -317,30 +317,30 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			side = 2,
 			bgName = "bg_xingguangcheng_2",
-			nameColor = "#BDBDBD",
+			side = 2,
 			dir = 1,
-			say = "嘻嘻嘻嘻嘻嘻嘻嘻——",
 			actorScale = 0.4,
 			bgm = "theme-richard",
+			actor = 900322,
+			nameColor = "#BDBDBD",
+			say = "嘻嘻嘻嘻嘻嘻嘻嘻——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -354,8 +354,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					number = 3
@@ -371,8 +371,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0.4,
 					dur = 0.1,
 					number = 3
@@ -388,8 +388,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0.8,
 					dur = 0.1,
 					number = 3
@@ -421,8 +421,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "半空中的法阵陡然破碎，坠落随之而来。",
 			typewriter = {
@@ -434,8 +434,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xingguangcheng_2",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#A9F548FF",
 			say = "唔啊啊‌Σ(っ°Д°;) っ‌！",
 			typewriter = {
@@ -449,8 +449,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -459,14 +459,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

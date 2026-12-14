@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-80,
 				20,
@@ -102,8 +102,8 @@ return {
 					spawn = {
 						{
 							deadFX = "youeryuan_bomb",
-							reinforceDelay = 6,
 							monsterTemplateID = 16844103,
+							reinforceDelay = 6,
 							delay = 0,
 							corrdinate = {
 								-5,
@@ -181,8 +181,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16844301,
-							sicknesss = 0.5,
 							delay = 0.1,
+							sicknesss = 0.5,
 							corrdinate = {
 								-10,
 								0,
@@ -201,19 +201,19 @@ return {
 									switchParam = 0.5
 								},
 								{
-									switchType = 1,
+									switchParam = 8,
 									switchTo = 2,
 									index = 1,
-									switchParam = 8,
+									switchType = 1,
 									setAI = 70252,
 									addWeapon = {
 										3384001
 									}
 								},
 								{
-									index = 2,
 									switchParam = 7,
 									switchTo = 3,
+									index = 2,
 									switchType = 1,
 									addWeapon = {
 										3384002,
@@ -224,10 +224,10 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 1,
 									switchTo = 4,
 									index = 3,
-									switchParam = 1,
+									switchType = 1,
 									setAI = 75016,
 									removeWeapon = {
 										3384002,
@@ -235,9 +235,9 @@ return {
 									}
 								},
 								{
-									index = 4,
 									switchType = 1,
 									switchTo = 5,
+									index = 4,
 									switchParam = 4,
 									addWeapon = {
 										3384004,
@@ -245,18 +245,18 @@ return {
 									}
 								},
 								{
-									index = 5,
 									switchType = 1,
 									switchTo = 6,
+									index = 5,
 									switchParam = 14,
 									addWeapon = {
 										3384006
 									}
 								},
 								{
-									index = 6,
 									switchType = 1,
 									switchTo = 1,
+									index = 6,
 									switchParam = 2,
 									removeWeapon = {
 										3384004,

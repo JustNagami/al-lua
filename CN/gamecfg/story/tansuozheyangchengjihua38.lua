@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
-			say = "毕业后，艾普洛选择用花朵编织温暖的日常。",
 			bgm = "qe-ova-13",
+			say = "毕业后，艾普洛选择用花朵编织温暖的日常。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg16",
 			mode = 1,
+			bgName = "bg_project_explorer_cg16",
 			sequence = {
 				{
 					"",
@@ -28,17 +28,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg16",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg16",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg16",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg16",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg16",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -145,8 +145,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg16",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -157,8 +157,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg16",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

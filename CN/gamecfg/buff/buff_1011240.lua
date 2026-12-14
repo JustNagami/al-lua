@@ -26,8 +26,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 1011242
+				skill_id = 1011242,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -41,14 +41,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "祥瑞御免",
 	time = 0,
-	color = "blue",
+	name = "祥瑞御免",
+	init_effect = "",
+	id = 1011240,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1011240,
+	color = "blue",
 	icon = 11240,
 	last_effect = ""
 }

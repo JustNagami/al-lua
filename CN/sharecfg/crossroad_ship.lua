@@ -16,62 +16,62 @@ pg.base.crossroad_ship = {}
 ;(function()
 	pg.base.crossroad_ship[101] = {
 		speed = 60,
-		move_type = 2,
+		weight = 10,
 		length = 5,
 		type = 1,
 		id = 101,
+		move_type = 2,
 		width = 100,
-		weight = 10,
 		resource = "daqinghuayu_tpl"
 	}
 	pg.base.crossroad_ship[102] = {
 		speed = 60,
-		move_type = 2,
+		weight = 10,
 		length = 5,
 		type = 2,
 		id = 102,
+		move_type = 2,
 		width = 100,
-		weight = 10,
 		resource = "xinzexi_tpl"
 	}
 	pg.base.crossroad_ship[103] = {
 		speed = 60,
-		move_type = 1,
+		weight = 10,
 		length = 5,
 		type = 0,
 		id = 103,
+		move_type = 1,
 		width = 100,
-		weight = 10,
 		resource = "zibao_tpl"
 	}
 	pg.base.crossroad_ship[104] = {
 		speed = 60,
-		move_type = 1,
+		weight = 10,
 		length = 5,
 		type = 0,
 		id = 104,
+		move_type = 1,
 		width = 100,
-		weight = 10,
 		resource = "jinbi_tpl"
 	}
 	pg.base.crossroad_ship[105] = {
 		speed = 60,
-		move_type = 1,
+		weight = 10,
 		length = 5,
 		type = 0,
 		id = 105,
+		move_type = 1,
 		width = 100,
-		weight = 10,
 		resource = "yulei_tpl"
 	}
 	pg.base.crossroad_ship[106] = {
 		speed = 60,
-		move_type = 1,
+		weight = 10,
 		length = 5,
 		type = 0,
 		id = 106,
+		move_type = 1,
 		width = 100,
-		weight = 10,
 		resource = "weixiu_tpl"
 	}
 end)()

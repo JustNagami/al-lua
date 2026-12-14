@@ -47,8 +47,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 1011154,
-				time = 20,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				time = 20
 			}
 		}
 	},
@@ -65,12 +65,12 @@ return {
 	desc_get = "",
 	name = "巴伦支海的逆袭+",
 	init_effect = "",
+	id = 1011150,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1011150,
+	color = "red",
 	icon = 11150,
 	last_effect = ""
 }

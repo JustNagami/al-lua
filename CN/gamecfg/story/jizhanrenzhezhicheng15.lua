@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
-			say = "武器库修复完毕后，出于预防敌袭的目的，在重点区域布置了多处陷阱。",
 			bgm = "sk-az-pv2",
+			say = "武器库修复完毕后，出于预防敌袭的目的，在重点区域布置了多处陷阱。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			say = "为防误触，我也在陷阱布置妥当之后，第一时间赶去确认了它们的位置。",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			say = "就在我准备离开前，某个房间内突然传来绳索疾速抽动的“嗖嗖”声，以及一声活力满满的惊呼——",
 			typewriter = {
@@ -57,25 +57,25 @@ return {
 		{
 			actor = 317021,
 			side = 2,
-			bgName = "star_level_bg_517",
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_517",
 			say = "好心人！喂——说你呢，好心人！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -99,8 +99,8 @@ return {
 			bgName = "star_level_bg_517",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "屋内，被绳索陷阱所捕获的少女忍者，如同人形钟摆般左右摆动着。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -135,8 +135,8 @@ return {
 			bgName = "star_level_bg_517",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "即便被紧紧倒吊着，少女仍然活力四射。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -285,10 +285,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_517",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 317021,
 			nameColor = "#A9F548FF",
 			say = "你也是“忍者五人众”之一？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -322,11 +322,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_517",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 317021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "接受你的投降之前，先说说你之前说的“搞点大事”是指什么？",
 			typewriter = {
 				speed = 0.05,
@@ -371,11 +371,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_517",
-			actor = 317021,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 317021,
 			nameColor = "#A9F548FF",
 			say = "少女忍者露出狡黠的笑容，在空中以另一种轻柔的节奏摆动起来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

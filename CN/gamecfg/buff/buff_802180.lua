@@ -81,14 +81,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 802180,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 802180,
+	color = "yellow",
 	icon = 802180,
 	last_effect = ""
 }

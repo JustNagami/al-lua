@@ -6,11 +6,11 @@ return {
 				"onAttach"
 			},
 			arg_list = {
+				skill_id = 13491,
 				maxWeaponNumber = 1,
-				target = "TargetSelf",
 				minWeaponNumber = 1,
 				check_weapon = true,
-				skill_id = 13491,
+				target = "TargetSelf",
 				label = {
 					"TP",
 					"DUO"
@@ -23,11 +23,11 @@ return {
 				"onAttach"
 			},
 			arg_list = {
+				skill_id = 13492,
 				maxWeaponNumber = 1,
-				target = "TargetSelf",
 				minWeaponNumber = 1,
 				check_weapon = true,
-				skill_id = 13492,
+				target = "TargetSelf",
 				label = {
 					"TP",
 					"TRI"
@@ -40,11 +40,11 @@ return {
 				"onAttach"
 			},
 			arg_list = {
+				skill_id = 13493,
 				maxWeaponNumber = 1,
-				target = "TargetSelf",
 				minWeaponNumber = 1,
 				check_weapon = true,
-				skill_id = 13493,
+				target = "TargetSelf",
 				label = {
 					"TP",
 					"QUAD"
@@ -57,11 +57,11 @@ return {
 				"onAttach"
 			},
 			arg_list = {
+				skill_id = 13494,
 				maxWeaponNumber = 1,
-				target = "TargetSelf",
 				minWeaponNumber = 1,
 				check_weapon = true,
-				skill_id = 13494,
+				target = "TargetSelf",
 				label = {
 					"TP",
 					"QUINT"
@@ -74,11 +74,11 @@ return {
 				"onAttach"
 			},
 			arg_list = {
+				skill_id = 13494,
 				maxWeaponNumber = 1,
-				target = "TargetSelf",
 				minWeaponNumber = 1,
 				check_weapon = true,
-				skill_id = 13494,
+				target = "TargetSelf",
 				label = {
 					"TP",
 					"TRI-DUO"
@@ -99,12 +99,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 13492,
 	time = 10,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 13492,
+	color = "red",
 	icon = 13490,
 	last_effect = ""
 }

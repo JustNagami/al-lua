@@ -47,11 +47,11 @@ pg.base.island_wild_gather = {}
 
 ;(function()
 	pg.base.island_wild_gather[1] = {
-		time_taked = 3,
 		name = "蜂巢",
-		ability_id = 0,
-		type = 1,
 		refresh = 1,
+		type = 1,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 0,
 		id = 1,
 		icon = "IslandProps/item_2606",
@@ -68,11 +68,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[2] = {
-		time_taked = 3,
 		name = "蜂巢",
-		ability_id = 0,
-		type = 1,
 		refresh = 1,
+		type = 1,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 0,
 		id = 2,
 		icon = "IslandProps/item_2606",
@@ -88,11 +88,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[3] = {
-		time_taked = 3,
 		name = "蜂巢",
-		ability_id = 0,
-		type = 1,
 		refresh = 1,
+		type = 1,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 0,
 		id = 3,
 		icon = "IslandProps/item_2606",
@@ -109,11 +109,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[4] = {
-		time_taked = 3,
 		name = "蜂蜜桶",
-		ability_id = 32003,
-		type = 1,
 		refresh = 1,
+		type = 1,
+		time_taked = 3,
+		ability_id = 32003,
 		activity_id = 0,
 		id = 4,
 		icon = "IslandProps/item_2606",
@@ -128,11 +128,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[5] = {
-		time_taked = 3,
 		name = "蜂巢",
-		ability_id = 32001,
-		type = 1,
 		refresh = 1,
+		type = 1,
+		time_taked = 3,
+		ability_id = 32001,
 		activity_id = 0,
 		id = 5,
 		icon = "IslandProps/item_2606",
@@ -147,11 +147,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[6] = {
-		time_taked = 3,
 		name = "蜂巢",
-		ability_id = 32002,
-		type = 1,
 		refresh = 1,
+		type = 1,
+		time_taked = 3,
+		ability_id = 32002,
 		activity_id = 0,
 		id = 6,
 		icon = "IslandProps/item_2606",
@@ -166,11 +166,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1001] = {
-		time_taked = 3,
 		name = "秋菊花丛",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990024,
 		id = 1001,
 		icon = "IslandProps/item_4001",
@@ -185,11 +185,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1002] = {
-		time_taked = 3,
 		name = "秋菊花丛",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990024,
 		id = 1002,
 		icon = "IslandProps/item_4001",
@@ -204,11 +204,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1003] = {
-		time_taked = 3,
 		name = "芦苇丛",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990024,
 		id = 1003,
 		icon = "IslandProps/item_4002",
@@ -223,11 +223,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1004] = {
-		time_taked = 3,
 		name = "芦苇丛",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990024,
 		id = 1004,
 		icon = "IslandProps/item_4002",
@@ -242,11 +242,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1005] = {
-		time_taked = 3,
 		name = "花生",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990024,
 		id = 1005,
 		icon = "IslandProps/item_4003",
@@ -261,11 +261,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1006] = {
-		time_taked = 3,
 		name = "花生",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990024,
 		id = 1006,
 		icon = "IslandProps/item_4003",
@@ -280,11 +280,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1007] = {
-		time_taked = 3,
 		name = "松茸丛",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990024,
 		id = 1007,
 		icon = "IslandProps/item_4004",
@@ -299,11 +299,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1008] = {
-		time_taked = 3,
 		name = "松茸丛",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990024,
 		id = 1008,
 		icon = "IslandProps/item_4004",
@@ -318,11 +318,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1009] = {
-		time_taked = 3,
 		name = "春笋",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990007,
 		id = 1009,
 		icon = "IslandProps/item_4015",
@@ -337,11 +337,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1010] = {
-		time_taked = 3,
 		name = "春笋",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990007,
 		id = 1010,
 		icon = "IslandProps/item_4015",
@@ -356,11 +356,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1011] = {
-		time_taked = 3,
 		name = "荠菜",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990007,
 		id = 1011,
 		icon = "IslandProps/item_4016",
@@ -375,11 +375,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1012] = {
-		time_taked = 3,
 		name = "荠菜",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990007,
 		id = 1012,
 		icon = "IslandProps/item_4016",
@@ -394,11 +394,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1013] = {
-		time_taked = 3,
 		name = "迎春花",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990007,
 		id = 1013,
 		icon = "IslandProps/item_4017",
@@ -413,11 +413,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1014] = {
-		time_taked = 3,
 		name = "迎春花",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990007,
 		id = 1014,
 		icon = "IslandProps/item_4017",
@@ -432,11 +432,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1015] = {
-		time_taked = 3,
 		name = "风信子",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990007,
 		id = 1015,
 		icon = "IslandProps/item_4018",
@@ -451,11 +451,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1016] = {
-		time_taked = 3,
 		name = "风信子",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990007,
 		id = 1016,
 		icon = "IslandProps/item_4018",
@@ -470,11 +470,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1017] = {
-		time_taked = 3,
 		name = "茉莉花",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990018,
 		id = 1017,
 		icon = "IslandProps/item_4029",
@@ -489,11 +489,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1018] = {
-		time_taked = 3,
 		name = "茉莉花",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990018,
 		id = 1018,
 		icon = "IslandProps/item_4029",
@@ -508,11 +508,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1019] = {
-		time_taked = 3,
 		name = "向日葵",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990018,
 		id = 1019,
 		icon = "IslandProps/item_4030",
@@ -527,11 +527,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1020] = {
-		time_taked = 3,
 		name = "向日葵",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990018,
 		id = 1020,
 		icon = "IslandProps/item_4030",
@@ -546,11 +546,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1021] = {
-		time_taked = 3,
 		name = "西瓜",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990018,
 		id = 1021,
 		icon = "IslandProps/item_4031",
@@ -565,11 +565,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1022] = {
-		time_taked = 3,
 		name = "西瓜",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990018,
 		id = 1022,
 		icon = "IslandProps/item_4031",
@@ -584,11 +584,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1023] = {
-		time_taked = 3,
 		name = "红米苋",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990018,
 		id = 1023,
 		icon = "IslandProps/item_4032",
@@ -603,11 +603,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1024] = {
-		time_taked = 3,
 		name = "红米苋",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990018,
 		id = 1024,
 		icon = "IslandProps/item_4032",
@@ -622,11 +622,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1025] = {
-		time_taked = 3,
 		name = "梅花",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990029,
 		id = 1025,
 		icon = "IslandProps/item_4043",
@@ -641,11 +641,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1026] = {
-		time_taked = 3,
 		name = "梅花",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990029,
 		id = 1026,
 		icon = "IslandProps/item_4043",
@@ -660,11 +660,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1027] = {
-		time_taked = 3,
 		name = "水仙花",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990029,
 		id = 1027,
 		icon = "IslandProps/item_4044",
@@ -679,11 +679,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1028] = {
-		time_taked = 3,
 		name = "水仙花",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990029,
 		id = 1028,
 		icon = "IslandProps/item_4044",
@@ -698,11 +698,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1029] = {
-		time_taked = 3,
 		name = "冬菇",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990029,
 		id = 1029,
 		icon = "IslandProps/item_4045",
@@ -717,11 +717,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1030] = {
-		time_taked = 3,
 		name = "冬菇",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990029,
 		id = 1030,
 		icon = "IslandProps/item_4045",
@@ -736,11 +736,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1031] = {
-		time_taked = 3,
 		name = "马蹄",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990029,
 		id = 1031,
 		icon = "IslandProps/item_4046",
@@ -755,11 +755,11 @@ pg.base.island_wild_gather = {}
 		}
 	}
 	pg.base.island_wild_gather[1032] = {
-		time_taked = 3,
 		name = "马蹄",
-		ability_id = 0,
-		type = 2,
 		refresh = 1,
+		type = 2,
+		time_taked = 3,
+		ability_id = 0,
 		activity_id = 990029,
 		id = 1032,
 		icon = "IslandProps/item_4046",

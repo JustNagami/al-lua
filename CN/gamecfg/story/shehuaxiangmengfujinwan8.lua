@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"奢华！享梦！浮金湾！\n\n<size=45>赤红之月的幻想</size>",
@@ -17,22 +17,22 @@ return {
 			}
 		},
 		{
-			actor = 405071,
-			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = "login",
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "这个情景，就是为你量身定制的美梦……",
 			bgm = "story-ghostnight-fascinsting",
+			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = "login",
+			say = "这个情景，就是为你量身定制的美梦……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -53,28 +53,28 @@ return {
 			}
 		},
 		{
-			actor = 405071,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "受{namecode:557:葛兹·冯·伯利欣根}邀请，我前往体验她说的体感VR。",
 			hideRecordIco = true,
+			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "受{namecode:557:葛兹·冯·伯利欣根}邀请，我前往体验她说的体感VR。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 405071,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "再睁开眼，我已站在摩天大楼高层的玻璃幕墙前。",
 			hideRecordIco = true,
+			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "再睁开眼，我已站在摩天大楼高层的玻璃幕墙前。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -114,10 +114,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_146",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 405071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "你似乎也乐在其中？",
 			typewriter = {
@@ -139,28 +139,28 @@ return {
 			}
 		},
 		{
-			actor = 405071,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "她轻笑着，尾巴竟像穿过水面般，毫无阻碍地穿透了玻璃，灵活地探了进来。",
 			hideRecordIco = true,
+			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "她轻笑着，尾巴竟像穿过水面般，毫无阻碍地穿透了玻璃，灵活地探了进来。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 405071,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "那尾巴先是在我的面前划过，又在胸口处画了几个圆圈，最后卷上了我的手腕。",
 			hideRecordIco = true,
+			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "那尾巴先是在我的面前划过，又在胸口处画了几个圆圈，最后卷上了我的手腕。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -170,10 +170,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "您看，界限已经开始模糊了……",
 			typewriter = {
 				speed = 0.05,
@@ -184,10 +184,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "阁下不妨来验证试试？",
 			typewriter = {
 				speed = 0.05,
@@ -228,10 +228,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "您碰到我了呢~",
 			typewriter = {
 				speed = 0.05,
@@ -272,10 +272,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "这层玻璃真是又恼人，又美妙……",
 			typewriter = {
 				speed = 0.05,
@@ -286,10 +286,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "它让我能如此放肆地看您，又让我……无法真正品尝您。",
 			typewriter = {
 				speed = 0.05,
@@ -345,10 +345,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_146",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 405071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "你无法打破它么？",
 			typewriter = {
@@ -383,14 +383,14 @@ return {
 			}
 		},
 		{
-			actor = 405071,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "仿佛回应她的话语，那层阻隔，也在我们紧贴的身体之间变得越来越薄。",
 			hideRecordIco = true,
+			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "仿佛回应她的话语，那层阻隔，也在我们紧贴的身体之间变得越来越薄。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -415,10 +415,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "抓到您了~",
 			typewriter = {
 				speed = 0.05,
@@ -459,10 +459,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "亲爱的阁下~♪",
 			typewriter = {
 				speed = 0.05,
@@ -473,10 +473,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "想好要怎么款待我了吗？",
 			typewriter = {
 				speed = 0.05,
@@ -532,10 +532,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "对，就这样……",
 			typewriter = {
 				speed = 0.05,
@@ -546,10 +546,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = "main1",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = "main1",
 			say = "请您缓解我的饥渴……♪",
 			typewriter = {
 				speed = 0.05,
@@ -590,10 +590,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405071,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "直到我满足为止，都不可以结束哦~♡",
 			typewriter = {
 				speed = 0.05,

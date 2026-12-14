@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "海渊下的力量",
 	time = 0,
-	color = "yellow",
+	name = "海渊下的力量",
+	init_effect = "",
+	id = 61170,
 	picture = "",
 	desc = "战斗中，自身对轻型护甲敌人造成的伤害减少5%，对中型护甲敌人造成的伤害提升12%",
 	stack = 1,
-	id = 61170,
+	color = "yellow",
 	icon = 61170,
 	last_effect = "",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageToArmorRateEnhance_1",
-				number = -0.05
+				number = -0.05,
+				attr = "damageToArmorRateEnhance_1"
 			}
 		},
 		{
@@ -28,8 +28,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageToArmorRateEnhance_2",
-				number = 0.12
+				number = 0.12,
+				attr = "damageToArmorRateEnhance_2"
 			}
 		}
 	}

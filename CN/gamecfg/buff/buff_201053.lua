@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "黑长门 樱花结界小 月亏效果",
 	time = 15,
+	name = "黑长门 樱花结界小 月亏效果",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

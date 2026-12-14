@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_596",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "在立志得到世间的一切美味甜品的「No.5 Iron★Claw」失败后，想用AI掌控世界的「No.6 The★Contingency」出现了。",
+			bgName = "star_level_bg_596",
 			bgm = "theme-vanguard",
+			say = "在立志得到世间的一切美味甜品的「No.5 Iron★Claw」失败后，想用AI掌控世界的「No.6 The★Contingency」出现了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -25,11 +25,11 @@ return {
 			}
 		},
 		{
-			actor = 900480,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "the★contingency",
 			dir = 1,
+			actor = 900480,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "到此为止了。",
@@ -39,11 +39,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你们怎么连说的词都一样啊……",
@@ -113,11 +113,11 @@ return {
 			}
 		},
 		{
-			actor = 900480,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "the★contingency",
 			dir = 1,
+			actor = 900480,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "我真正想要的……",
@@ -127,11 +127,11 @@ return {
 			}
 		},
 		{
-			actor = 100020,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "super★burin",
 			dir = 1,
+			actor = 100020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "好机会burin！趁她分神，大家一起攻击burin！",

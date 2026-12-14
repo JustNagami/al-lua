@@ -6,8 +6,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "bg_yumia_2",
 			dir = 1,
+			bgName = "bg_yumia_2",
 			bgm = "yumia-az-story",
 			actor = 900518,
 			nameColor = "#A9F548FF",
@@ -18,17 +18,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,10 +39,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yumia_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900519,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……草原被腐蚀的原因……就是因为这条河流。",
 			typewriter = {
 				speed = 0.05,
@@ -53,10 +53,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yumia_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "让我来看看河里的情况……",
 			typewriter = {
 				speed = 0.05,
@@ -67,10 +67,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_yumia_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你打算在这里钓鱼……？",
 			typewriter = {
 				speed = 0.05,
@@ -107,10 +107,10 @@ return {
 			portrait = 11300010,
 			side = 2,
 			bgName = "bg_yumia_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "优米雅·利斯菲尔德",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "有了——",
 			typewriter = {
 				speed = 0.05,
@@ -125,17 +125,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -146,10 +146,10 @@ return {
 			portrait = 11300010,
 			side = 2,
 			bgName = "bg_yumia_2",
-			hidePaintObj = true,
+			actorName = "优米雅·利斯菲尔德",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "优米雅·利斯菲尔德",
+			hidePaintObj = true,
 			say = "这是……毒气球？果然具有毒属性呢。",
 			typewriter = {
 				speed = 0.05,
@@ -168,10 +168,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_yumia_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "才几秒钟鱼就轻松上钩了……",
 			typewriter = {
 				speed = 0.05,
@@ -182,10 +182,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yumia_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "寰昌要是知道了该羡慕死了吧……",
 			typewriter = {
 				speed = 0.05,
@@ -209,10 +209,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yumia_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这怎么看都不能吃吧！",
 			typewriter = {
 				speed = 0.05,
@@ -223,10 +223,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yumia_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900516,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……虽然不是食物，不过还是可以用来做调合素材哦。",
 			typewriter = {
 				speed = 0.05,

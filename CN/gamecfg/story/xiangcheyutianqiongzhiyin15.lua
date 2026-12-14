@@ -7,16 +7,16 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
 			spacing = 30,
-			asideType = 4,
-			rectAlpha = 0,
 			blackBg = true,
 			bgm = "story-date-light",
+			mode = 1,
+			asideType = 4,
+			rectAlpha = 0,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -36,9 +36,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_logo_oxs",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_logo_oxs",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -74,12 +74,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tianqiong_4",
+			bgm = "story-weimu-link",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "昨天傍晚时分，理事会委员柯蕾抵达了安克雷奇。",
-			bgm = "story-weimu-link",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -89,8 +89,8 @@ return {
 				3
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "我对于这位在回忆中有过数面之缘的故人充满了好奇，所以打算约她出来谈一谈。",
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "有些意外的是，原本我以为她会选择在高新产业区碰面，她却选择了自然保护区中的冰川徒步游览线——",
@@ -120,30 +120,30 @@ return {
 			}
 		},
 		{
-			actor = 900408,
-			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "好久不见，{playername}。",
 			bgm = "story-dailyfuture-upspeed",
+			actor = 900408,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "好久不见，{playername}。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -167,10 +167,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900408,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "现在感觉怎么样，有去护理中心看过么？",
 			typewriter = {
 				speed = 0.05,
@@ -178,8 +178,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "昨天的预先联络中，我没有隐瞒失去记忆的事。",
@@ -189,8 +189,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "在这些理事会委员，我的昔日友人面前，想要隐瞒这件事大概是徒劳无益的。",
@@ -226,8 +226,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "并非谎言，也非开诚布公，只是选择性交代部分事实罢了。",
@@ -237,8 +237,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "一直以来，这都是避免引起各类复杂时空问题的最优选择。",
@@ -251,10 +251,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900408,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唉，谁说不是呢……我这几天也是脑子里乱乱的。",
 			typewriter = {
 				speed = 0.05,
@@ -265,10 +265,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900408,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "手头的项目都做不下去了……",
 			typewriter = {
 				speed = 0.05,
@@ -279,10 +279,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900408,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "还好，所有人的情况都一样，我干脆让所有团队去休带薪假了。",
 			typewriter = {
 				speed = 0.05,
@@ -306,10 +306,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900408,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好啦，孟菲斯那几个小丫头听到你要来已经兴奋了一路了。",
 			typewriter = {
 				speed = 0.05,
@@ -320,10 +320,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900408,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你看她们在旁边跃跃欲试的，我就不打扰你们重聚了。",
 			typewriter = {
 				speed = 0.05,
@@ -343,8 +343,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "正如柯蕾所说，和她一同前来的还有孟菲斯·META和女灶神·META。",
@@ -354,8 +354,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "这是我在海伦娜离开后第一次见到她们。",
@@ -365,8 +365,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "如果这真的是“她们”的话……",
@@ -378,8 +378,8 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_580",
 			dir = 1,
+			bgName = "star_level_bg_580",
 			bgm = "theme-weimu",
 			actor = 900390,
 			nameColor = "#FFC960",
@@ -390,17 +390,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -411,10 +411,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900390,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "没想到你来得比我们还早一天呢~",
 			typewriter = {
 				speed = 0.05,
@@ -464,10 +464,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9712010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……嗯，在来之前我们就讨论过了，我们都觉得那些是梦，现在这里才是现实。",
 			typewriter = {
 				speed = 0.05,
@@ -478,10 +478,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9712010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "你看，这个世界如此美丽……这才是我们应得的世界，所有人应得的世界。",
 			typewriter = {
 				speed = 0.05,
@@ -492,10 +492,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900390,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "不用担心，这个世界是完整的，所有人也是真实存在于这里的。",
 			typewriter = {
 				speed = 0.05,
@@ -571,10 +571,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900390,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "嗯~我们一起走吧~！",
 			typewriter = {
 				speed = 0.05,
@@ -585,10 +585,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900390,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "还有列克星敦女士，很高兴能看到你回来~",
 			typewriter = {
 				speed = 0.05,
@@ -599,10 +599,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900390,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "让我们一同享受这完美未来吧~",
 			typewriter = {
 				speed = 0.05,

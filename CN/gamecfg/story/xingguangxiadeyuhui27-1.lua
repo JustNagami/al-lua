@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yuhui_3",
+			bgm = "battle-ironblood-defence",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "此时此刻，外部的镜面海域正在缓缓发生变化。",
-			bgm = "battle-ironblood-defence",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_3",
 			hidePaintObj = true,
 			say = "原本不可见的边界正变得愈发凝实，空间都似乎随之隐隐扭曲着。",
@@ -50,10 +50,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没想到镜面海域还隐藏着这种功能……这就是天外来客所带来的奇迹么。",
 			typewriter = {
 				speed = 0.05,
@@ -64,10 +64,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "截至目前，各处战斗出奇的顺利。",
 			typewriter = {
 				speed = 0.05,
@@ -78,10 +78,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官连哪里会出现敌人增员，数量有多少都预测到了……",
 			typewriter = {
 				speed = 0.05,
@@ -92,10 +92,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我都不知道该说是料事如神，还是令人毛骨悚然了！",
 			typewriter = {
 				speed = 0.05,
@@ -106,10 +106,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……幸好{playername}阁下是我们这边的人。",
 			typewriter = {
 				speed = 0.05,
@@ -120,10 +120,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_yuhui_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "形势变化和指挥官预测的一模一样……那时不是说接下来……",
 			typewriter = {
 				speed = 0.05,
@@ -144,27 +144,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_yuhui_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_yuhui_3",
 			say = "战斗进展的十分顺利，代表敌人的光点成片消失着，胜利几乎唾手可得了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_3",
 			hidePaintObj = true,
 			say = "而变故，却在这一刻悄然降临。",
@@ -183,28 +183,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yuhui_cg_3",
+			bgm = "theme-starbeast",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "天空中，一颗不起眼的星星散发出万丈光芒，如同一团白色光球快速扩展着，转瞬间覆盖了一半天空。",
-			bgm = "theme-starbeast",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -212,8 +212,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_3",
 			hidePaintObj = true,
 			say = "光芒之中隐约可见许多蓝色光点，如同星光般闪烁着。",
@@ -268,8 +268,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_3",
 			hidePaintObj = true,
 			say = "随后而来的是一阵又一阵奇异的响声，如同能够引起天地万物的共振一般。",
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_3",
 			hidePaintObj = true,
 			say = "不过这股力量，被米德加尔特之壁牢牢阻挡在外，只在屏障上掀起了些许{namecode:9:涟}漪。",
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_3",
 			hidePaintObj = true,
 			say = "无数根触手如同缝合线，连接着天空与大海，试图将二者间的距离一寸寸拉近。",
@@ -301,8 +301,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_3",
 			hidePaintObj = true,
 			say = "然而永恒之星向高空射出密集的弹幕，残破的触手碎片如同冰雹般崩落。",
@@ -328,10 +328,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_yuhui_cg_3",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 0,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "{namecode:426:希佩尔}，你准备好了么？",
 			typewriter = {
 				speed = 0.05,
@@ -342,10 +342,10 @@ return {
 			portrait = 9703050,
 			side = 2,
 			bgName = "bg_yuhui_cg_3",
-			hidePaintObj = true,
+			hidePainting = true,
 			actor = 9703050,
 			nameColor = "#FFC960",
-			hidePainting = true,
+			hidePaintObj = true,
 			say = "我等这一刻已经很久了，交给我吧。",
 			typewriter = {
 				speed = 0.05,
@@ -356,10 +356,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_yuhui_cg_3",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 0,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "全员注意，斩首行动开始。",
 			typewriter = {
 				speed = 0.05,
@@ -367,12 +367,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_yuhui_cg_3",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

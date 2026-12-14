@@ -1,7 +1,7 @@
 return {
 	{
-		type = 13,
+		params = 2,
 		name = "set",
-		params = 2
+		type = 13
 	}
 }

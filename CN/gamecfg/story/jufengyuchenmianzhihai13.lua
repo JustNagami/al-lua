@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			bgm = "battle-nightmare-theme",
 			sequence = {
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			mode = 8,
 			blackBg = true,
+			mode = 8,
 			nextBgName = "star_level_bg_525",
 			blurTimeFactor = {
 				1,
@@ -45,20 +45,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
-			say = "嘀嗒……嘀嗒……",
 			bgm = "story-temepest-2",
+			say = "嘀嗒……嘀嗒……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "冰凉、柔软的、滑腻的事物在脸上滑动着。",
@@ -87,9 +87,9 @@ return {
 			bgName = "star_level_bg_525",
 			factiontag = "？？？",
 			dir = 1,
-			actorName = "？？？",
-			actor = 9600080,
 			nameColor = "#A9F548FF",
+			actor = 9600080,
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "……",
 			typewriter = {
@@ -98,13 +98,13 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "？？？",
 			dir = 1,
 			actor = 9600080,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "人类，早安。",
 			typewriter = {
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "眼前的“少女”露出了僵硬的笑容。",
@@ -215,11 +215,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "深海魔物",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不客气。",
@@ -244,8 +244,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "名为幻想号的少女突然操控一条触手卷了过来。",
@@ -328,11 +328,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "深海魔物",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "所以你也有着女神给你的使命，就和我一样。",
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "拿出被海水浸湿的特米娜露，机器的屏幕上只有漆黑一片。",
@@ -423,8 +423,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "正当我想把特米娜露收起时，名为幻想号的少女好奇的靠了过来。",
@@ -448,11 +448,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "深海魔物",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……特米娜露，Terminal？",
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "原本一脸自信的少女突然歪了歪头，显然突然陷入了某种困惑之中。",
@@ -560,11 +560,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "深海魔物",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这样啊……那我们，走吧？",
@@ -574,8 +574,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "周边的触手蠢蠢欲动。",
@@ -614,11 +614,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "深海魔物",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "亦是女神主机的内部，女神的……体内。",
@@ -727,8 +727,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "少女歪了歪头，似乎是完全不明白这个问题的意思。",
@@ -752,11 +752,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "深海魔物",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "女神主机平时负责控制海域中的气候循环，还有镇压深海中的诅咒。",
@@ -780,11 +780,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "深海魔物",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不过女神主机在永不停歇的净化中，自身体内的系统错误逐渐积累，终于在某一天遭受到了诅咒的反噬。",
@@ -852,11 +852,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "深海魔物",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我不知道该如何清除反噬病毒。我的使命，只是带你去主机的位置。",
@@ -894,8 +894,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "周边的触手再次蠢蠢欲动。",
@@ -949,11 +949,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "深海魔物",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "人类，请随我来——",

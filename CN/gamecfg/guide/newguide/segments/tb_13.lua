@@ -7,14 +7,14 @@ return {
 			style = {
 				text = "解锁了新的地点，一起去看看吧",
 				mode = 2,
-				posY = -406.14,
-				char = 1,
 				dir = 1,
+				char = 1,
+				posY = -406.14,
 				posX = 223.4
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/blur_panel/bottom/right/EducateBottomPanel(Clone)/content/btns/map",
 				pathIndex = -1,
+				path = "OverlayCamera/Overlay/UIMain/blur_panel/bottom/right/EducateBottomPanel(Clone)/content/btns/map",
 				fingerPos = {
 					posY = 61.34,
 					posX = -90.1
@@ -26,14 +26,14 @@ return {
 			style = {
 				text = "请先前往度假庄园",
 				mode = 2,
-				posY = -290.9,
-				char = 1,
 				dir = 1,
+				char = 1,
+				posY = -290.9,
 				posX = -82.76
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/EducateMapUI(Clone)/map/content/120",
 				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/EducateMapUI(Clone)/map/content/120",
 				fingerPos = {
 					posY = -15.38,
 					posX = 71.24
@@ -45,15 +45,15 @@ return {
 			style = {
 				text = "就在度假庄园随便逛逛吧",
 				mode = 2,
-				posY = -150.4,
-				char = 1,
 				dir = 1,
+				char = 1,
+				posY = -150.4,
 				posX = 546.5
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/EducateSiteDetailUI(Clone)/adapt/window/options/content/3",
+				pathIndex = -1,
 				eventPath = "/OverlayCamera/Overlay/UIMain/EducateSiteDetailUI(Clone)/adapt/window/options/content/3",
-				pathIndex = -1
+				path = "OverlayCamera/Overlay/UIMain/EducateSiteDetailUI(Clone)/adapt/window/options/content/3"
 			}
 		}
 	}

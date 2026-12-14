@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025约战联动 飞船组件升级 白鹰LV2",
 	init_effect = "",
+	name = "2025约战联动 飞船组件升级 白鹰LV2",
+	time = 0,
 	stack = 1,
 	id = 201584,
 	picture = "",
@@ -13,9 +13,9 @@ return {
 				"onHPRatioUpdate"
 			},
 			arg_list = {
-				maxHPRatio = 0.3,
+				countType = 201561,
 				countTarget = 1,
-				countType = 201561
+				maxHPRatio = 0.3
 			}
 		},
 		{
@@ -25,8 +25,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 201564,
+				target = "TargetSelf",
 				countType = 201561
 			}
 		},

@@ -1,17 +1,17 @@
 return {
-	id = "YONGYEHUANGUANG35",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "YONGYEHUANGUANG35",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 900219,
 			nameColor = "#ff5c5c",
 			side = 2,
-			bgm = "xinnong-2",
 			dir = 1,
 			say = "哈哈哈哈，刚才的嚣张势头哪里去了？怎么现在就只有乱跑的份啊！",
+			bgm = "xinnong-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,8 +22,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "清除者的光束在海面上肆无忌惮的扫射着，英勇和豪则一面与之周旋，一面等待着必杀的时机。",
 			typewriter = {
 				speed = 0.05,
@@ -53,8 +53,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205090,
 			dir = 1,
+			actor = 205090,
 			say = "原来如此，在主武器开火的短时间内没办法移动。胜机就在这里了…英勇，你觉得呢？",
 			typewriter = {
 				speed = 0.05,
@@ -81,14 +81,14 @@ return {
 			}
 		},
 		{
-			actor = 900219,
 			side = 2,
-			nameColor = "#ff5c5c",
 			dir = 1,
+			actor = 900219,
+			nameColor = "#ff5c5c",
 			say = "哦？居然大剌剌地靠过来了…看来在认清楚实力差距以后，终于放弃无谓的挣扎了啊。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -116,8 +116,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205100,
 			dir = 1,
+			actor = 205100,
 			say = "......我承认，之前确实小看你了。就算看上去再不靠谱，到底是塞壬的高级型号…",
 			typewriter = {
 				speed = 0.05,
@@ -144,8 +144,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -171,9 +171,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 205100,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "哼…太天真了！",
 			typewriter = {
 				speed = 0.05,
@@ -185,8 +185,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.8,
 					dur = 0.5,
 					x = -2500
@@ -194,8 +194,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "清除者瞄准停留在不远处的英勇启动了主炮，可是光束却在命中前的千钧一发之际被勉强躲开了。",
 			typewriter = {
 				speed = 0.05,
@@ -252,8 +252,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.5,
 					dur = 0.5,
 					x = 2500
@@ -263,8 +263,8 @@ return {
 		{
 			actor = 900219,
 			nameColor = "#ff5c5c",
-			side = 2,
 			dir = 1,
+			side = 2,
 			say = "…糟了！",
 			dialogShake = {
 				speed = 0.09,
@@ -281,9 +281,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_hms_6",
+			dir = 1,
 			say = "由于清除者将全部注意力都放在了面前的英勇身上，当发现从侧面高速袭来的豪时已经太迟了。",
 			typewriter = {
 				speed = 0.05,
@@ -295,8 +295,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "清除者",
+			side = 1,
 			bgName = "bg_hms_6",
 			nameColor = "#ff5c5c",
 			dir = 1,
@@ -311,8 +311,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "英勇",
+			side = 2,
 			bgName = "bg_hms_6",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -327,9 +327,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_hms_6",
+			dir = 1,
 			say = "清除者试图通过强行终止主炮的发射程序来进行紧急规避，但是在那之前豪的剑已经深深刺入了清除者的舰装内。",
 			typewriter = {
 				speed = 0.05,
@@ -341,8 +341,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "豪",
+			side = 2,
 			bgName = "bg_hms_6",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -357,11 +357,11 @@ return {
 			}
 		},
 		{
-			side = 1,
 			nameColor = "#ff5c5c",
+			side = 1,
 			bgName = "bg_hms_6",
-			actorName = "清除者",
 			dir = 1,
+			actorName = "清除者",
 			say = "…可恶！啊啊啊啊啊！！！I'll be bac...k......",
 			dialogShake = {
 				speed = 0.09,
@@ -378,10 +378,10 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
-			say = "舰装的破损引起了尚且停留在发射系统中的能量泄露。在一连串小爆炸之后，一声巨大的爆炸响彻海面，硝烟过后清除者已经从海面上完全消失了.",
+			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			say = "舰装的破损引起了尚且停留在发射系统中的能量泄露。在一连串小爆炸之后，一声巨大的爆炸响彻海面，硝烟过后清除者已经从海面上完全消失了.",
 			effects = {
 				{
 					active = true,
@@ -438,8 +438,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205090,
 			dir = 1,
+			actor = 205090,
 			say = "咳、咳咳...这威力真够夸张的......果然这种战术还是不能轻易使用啊…英勇？",
 			typewriter = {
 				speed = 0.05,
@@ -454,8 +454,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205100,
 			dir = 1,
+			actor = 205100,
 			say = "又报废了一座主炮而已，我没事。反正回去之后肯定要大修了，怎么修不一样是修。",
 			typewriter = {
 				speed = 0.05,
@@ -470,8 +470,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 201330,
 			dir = 1,
+			actor = 201330,
 			say = "豪…视界内和雷达上都找不到清除者的踪影了！",
 			typewriter = {
 				speed = 0.05,
@@ -485,9 +485,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			actor = 205090,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "好，剩下的残敌就交给我们，你好好休息吧，英勇。",
 			effects = {
 				{

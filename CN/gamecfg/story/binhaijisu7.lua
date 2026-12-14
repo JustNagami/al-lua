@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_186",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "维修区外，赛道广播与引擎轰鸣彼此交叠，原本就躁动不安的空气，在这一刻被彻底点燃。",
+			bgName = "star_level_bg_186",
 			bgm = "story-cardrive-stand",
+			say = "维修区外，赛道广播与引擎轰鸣彼此交叠，原本就躁动不安的空气，在这一刻被彻底点燃。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "落日大道两侧的看台上传来一阵接一阵的欢呼，灯光、旗帜与镜头一同转向赛道。",
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "而我们，也终于来到了这场较量真正开始的时刻。",
@@ -90,10 +90,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是沉稳老练的企业选手？",
 			typewriter = {
 				speed = 0.05,
@@ -104,10 +104,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是敏捷强势的{namecode:96:瑞鹤}选手？",
 			typewriter = {
 				speed = 0.05,
@@ -131,10 +131,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 118021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "来吧，在比赛开始前，把最热烈的欢呼声送给所有车手！",
 			typewriter = {
 				speed = 0.05,
@@ -142,8 +142,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "赛道上方，五盏绿灯依次点亮，所有的赛车同时启动发车。",
@@ -171,10 +171,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 0,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "听得很清楚。",
 			typewriter = {
 				speed = 0.05,
@@ -185,10 +185,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900554,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "赛车监测数据传输正常。",
 			typewriter = {
 				speed = 0.05,
@@ -199,10 +199,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107097,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，你是第一次参赛，先别急着做成绩，按计划完成暖胎，把车和赛道都熟悉一遍。",
 			typewriter = {
 				speed = 0.05,
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "我轻轻压下油门，让赛车以接近极限、却还留有余地的姿态掠过一个又一个弯角。",
@@ -234,8 +234,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "方向盘的回馈、轮胎的咬地感、悬架在路肩上的弹跳——这些天在这里跑下的每一圈，此刻都在脑海中迅速重叠。",
@@ -258,8 +258,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "柯莱特的声线也难得带上些起伏，让我本能地提高了注意力。",
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "原本气象台给出的结论，是半小时后云层才会完全压过来，出现明显的侧风。",
@@ -293,8 +293,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "城市赛道的风会在高楼间形成复杂的乱流，带来很大的变数。",
@@ -307,10 +307,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107097,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，注意赛道的气流变化。",
 			typewriter = {
 				speed = 0.05,
@@ -331,8 +331,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "随着排位赛时间的推进，赛道上所有人的速度都在不断提高。",
@@ -342,8 +342,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "油量依旧在可控范围内，轮胎也还没到最佳窗口，但气象的变化让局势迅速紧张起来。",
@@ -356,10 +356,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107066,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "要提前释放圈数了。",
 			typewriter = {
 				speed = 0.05,
@@ -370,10 +370,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307062,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "再等下去，风只会越来越大。",
 			typewriter = {
 				speed = 0.05,
@@ -381,29 +381,29 @@ return {
 			}
 		},
 		{
-			actor = 900555,
-			side = 2,
 			bgName = "star_level_bg_326",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900555,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哇哦——圈速榜正在疯狂刷新！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -427,10 +427,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_326",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而我们的指挥官，也还在不断逼近前列！",
 			typewriter = {
 				speed = 0.05,
@@ -441,10 +441,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_326",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今天的排位赛，比想象中还要激烈！",
 			typewriter = {
 				speed = 0.05,

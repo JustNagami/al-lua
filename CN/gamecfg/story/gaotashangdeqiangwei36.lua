@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -15,29 +15,29 @@ return {
 			}
 		},
 		{
-			actor = 900490,
-			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "如何，看得还算满意么？",
+			side = 2,
 			bgm = "theme-themagiciani",
+			actor = 900490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "如何，看得还算满意么？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -74,10 +74,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "百分制能给个八十二，还不错？",
 			typewriter = {
 				speed = 0.05,
@@ -114,10 +114,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没兴趣。仲裁机关的实验和我有什么关系？",
 			typewriter = {
 				speed = 0.05,
@@ -128,10 +128,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "更何况是「越界实验」。",
 			typewriter = {
 				speed = 0.05,
@@ -142,10 +142,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你知道我对于「越界实验」的态度。",
 			typewriter = {
 				speed = 0.05,
@@ -169,10 +169,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "她说传承了就传承了？",
 			typewriter = {
 				speed = 0.05,
@@ -183,10 +183,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "为什么「塔」里没有记录呢？",
 			typewriter = {
 				speed = 0.05,
@@ -236,10 +236,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等等……气氛不太对，讲话都别扭。",
 			typewriter = {
 				speed = 0.05,
@@ -249,8 +249,8 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_port_chongdong",
 			dir = 1,
+			bgName = "bg_port_chongdong",
 			bgm = "theme-thetowerxvi",
 			actor = 900356,
 			nameColor = "#A9F548FF",
@@ -261,17 +261,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -308,10 +308,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我会给你留一处空间放“特别教室”的，保证不会受到除了我之外任何人的监控哦~",
 			typewriter = {
 				speed = 0.05,
@@ -335,10 +335,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "又不是我用的，谁用的你去找谁嘛~",
 			typewriter = {
 				speed = 0.05,
@@ -374,10 +374,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那可不行，龙猫可比你的维修费可爱多了。",
 			typewriter = {
 				speed = 0.05,
@@ -414,10 +414,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我信了。",
 			typewriter = {
 				speed = 0.05,
@@ -441,10 +441,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们在等着看好戏这方面很一致啊？",
 			typewriter = {
 				speed = 0.05,
@@ -480,10 +480,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怎么宅家？如何养宠物？追什么剧？",
 			typewriter = {
 				speed = 0.05,
@@ -507,10 +507,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "切——还是那么没意思，不经逗。",
 			typewriter = {
 				speed = 0.05,
@@ -527,10 +527,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我说不参与实验，又没说不去看戏，笨。",
 			typewriter = {
 				speed = 0.05,
@@ -541,10 +541,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不但要去看那边的戏，还要看这边的！",
 			typewriter = {
 				speed = 0.05,
@@ -555,10 +555,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "有只小灰鸟偷偷飞进来了，但是谁都没发现呢——",
 			typewriter = {
 				speed = 0.05,
@@ -569,10 +569,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵~那我就谁也不告诉~",
 			typewriter = {
 				speed = 0.05,
@@ -583,10 +583,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900356,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等着看好戏咯~",
 			typewriter = {
 				speed = 0.05,

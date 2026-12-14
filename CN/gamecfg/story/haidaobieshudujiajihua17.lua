@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_527",
+			bgm = "story-villaisland-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在海滩区看到了搭建好的露天舞台。",
-			bgm = "story-villaisland-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -75,10 +75,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499022,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "虽然只有两组孩子报名，但她们的排练状态都很不错哦。",
 			typewriter = {
 				speed = 0.05,
@@ -89,10 +89,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499022,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且，这个音乐会没那么正式，有兴趣的人都可以上来展示才能。",
 			typewriter = {
 				speed = 0.05,
@@ -103,10 +103,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499022,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，你想去看看那些排练中的孩子吗，还是……想为我们献上你的乐曲？",
 			typewriter = {
 				speed = 0.05,
@@ -130,26 +130,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（一边是布伦努斯和U101组成的古典乐团，一边是可畏、{namecode:426:希佩尔}、马里兰和柴郡构成的现代乐团啊……）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -186,10 +186,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官~呵呵~竟然都找到这里来了，{namecode:97:大凤}真是高兴呢~",
 			typewriter = {
 				speed = 0.05,
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "还没来得及关上门，{namecode:97:大凤}就一把拽住了门把手。",
@@ -247,8 +247,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "{namecode:97:大凤}手抚琵琶，琴弦颤动，音色清越悠扬，时而和煦，时而激荡。曲子并不长，恍然间却似乎陪她走过千秋。",
@@ -274,10 +274,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这段是为您而作的曲子，每时每刻都在{namecode:97:大凤}心中奏响呢~",
 			typewriter = {
 				speed = 0.05,
@@ -285,27 +285,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_527",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_527",
 			say = "在{namecode:97:大凤}的房间里放松地小憩了一会儿，很快就到了音乐会开幕的时间。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -316,10 +316,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499022,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，你来得正好，音乐会刚刚开始，给你留了前排的位置哦。",
 			typewriter = {
 				speed = 0.05,
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "依言坐下后，小提琴与长号的合奏也拉开序幕。",
@@ -338,8 +338,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "布伦努斯的琴弦震颤，清冷如孤悬之月；{namecode:418:U-101}的长号则辽阔如夜海，托起了粼粼月光。",
@@ -349,8 +349,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "乐声漫过每一寸时空，无人惊扰这段流淌的时光。",
@@ -389,10 +389,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，指挥官不用回答哦，答案已经在{namecode:97:大凤}心里了~",
 			typewriter = {
 				speed = 0.05,
@@ -400,8 +400,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "随后上场的，是以四人乐队形式出战的柴郡四人。",
@@ -411,8 +411,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "柴郡的歌声如丝绸般细腻而温柔，可畏的指尖在琴键上舞蹈，{namecode:426:希佩尔}的身体随节拍摇摆，马里兰的鼓点稳健有力。",
@@ -422,8 +422,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "整个乐队浑然一体，出色地完成了演奏。",
@@ -436,10 +436,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼……怎么样，指挥官，我们的演奏毫无疑问是第一吧！",
 			typewriter = {
 				speed = 0.05,
@@ -450,10 +450,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408061,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "谁说的！现在论第一也太早了！我们的评价也很高的！",
 			typewriter = {
 				speed = 0.05,
@@ -464,10 +464,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307072,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大家都尽力了呢~但是很可惜，优胜者已经确定了哦！",
 			typewriter = {
 				speed = 0.05,
@@ -504,10 +504,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408061,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "竟……竟然，已经被人抢占先机了吗！",
 			typewriter = {
 				speed = 0.05,
@@ -518,10 +518,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "想让我们认输……做梦！柴郡，启动备用方案！再不拼尽全力就彻底没机会了！",
 			typewriter = {
 				speed = 0.05,
@@ -532,10 +532,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299032,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……我知道了！大家！请把你们的人生都交给指挥官吧！",
 			typewriter = {
 				speed = 0.05,
@@ -585,10 +585,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299032,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，看好哦~！这就是，我们的……变——身——！",
 			typewriter = {
 				speed = 0.05,
@@ -596,8 +596,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "四人干净利落地将外衣脱掉一扔，露出里面的泳装，而顶灯也适时地落在她们身上。",
@@ -620,8 +620,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "音乐响起，{namecode:426:希佩尔}的吉他音色突变，原本活泼的旋律转为更具力量的失真音效，马里兰的鼓点跟着起来狂暴，鼓槌如暴雨落下。",
@@ -631,8 +631,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "柴郡的歌声也变得奔放张扬，可畏的手指更是直接在琴键上翻飞，四人的演奏完美融合在背景的合成器电音中。",
@@ -658,10 +658,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900510,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘿，那边玩交响乐的——来和我们一起合奏吧！",
 			typewriter = {
 				speed = 0.05,
@@ -672,10 +672,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408061,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "摇滚和交响乐的大合奏吗？！",
 			typewriter = {
 				speed = 0.05,
@@ -686,10 +686,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408061,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "虽然不知道效果怎样，但这个想法真的很摇滚！",
 			typewriter = {
 				speed = 0.05,
@@ -700,10 +700,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_527",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 803020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "琴弦在震颤……是世界告诉我，应去加入这个试炼。",
 			typewriter = {
 				speed = 0.05,
@@ -711,27 +711,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_527",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_527",
 			say = "胜负已经不重要了，在柴郡等人的带动下，即兴演出彻底向着奔放的方向发展了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -739,8 +739,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_527",
 			hidePaintObj = true,
 			say = "——就让电音风暴席卷整个海滩，让每一粒沙都为之战栗吧！",

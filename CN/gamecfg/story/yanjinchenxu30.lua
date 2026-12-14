@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YANJINCHENXU30",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YANJINCHENXU30",
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#ffa500",
+			side = 2,
 			bgName = "bg_burningsea_1",
-			stopbgm = true,
-			say = "？？？·？？？",
 			bgmDelay = 1,
 			bgm = "battle-whaling-normal",
+			stopbgm = true,
+			say = "？？？·？？？",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -28,11 +28,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#ffa500",
 			side = 2,
+			nameColor = "#ffa500",
 			bgName = "bg_burningsea_1",
-			say = "轰——————————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰——————————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -80,9 +80,9 @@ return {
 		{
 			actor = 9702030,
 			side = 2,
-			bgName = "bg_burningsea_1",
 			nameColor = "#ffa500",
 			dir = 1,
+			bgName = "bg_burningsea_1",
 			say = "我来帮忙了，情况如何？",
 			painting = {
 				alpha = 0.3,
@@ -97,8 +97,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			actor = 9701010,
 			dir = 1,
+			actor = 9701010,
 			nameColor = "#ffa500",
 			say = "迟了一步，只剩下些杂鱼，让“鲸鱼”跑了。",
 			painting = {
@@ -114,8 +114,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			actor = 9702030,
 			dir = 1,
+			actor = 9702030,
 			nameColor = "#ffa500",
 			say = "可惜。有其他收获么？",
 			painting = {
@@ -131,8 +131,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			actor = 9701010,
 			dir = 1,
+			actor = 9701010,
 			nameColor = "#ffa500",
 			say = "给，这是回收到的情报残留，你看看吧。",
 			painting = {
@@ -148,8 +148,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			actor = 9702030,
 			dir = 1,
+			actor = 9702030,
 			nameColor = "#ffa500",
 			say = "…………果然，“鲸鱼”看似随机的“游动”是存在某种目的性的。",
 			painting = {
@@ -165,8 +165,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			actor = 9701010,
 			dir = 1,
+			actor = 9701010,
 			nameColor = "#ffa500",
 			say = "所以我真是完全不明白它们在搞些什么……审判者计划变成这样子还能进行下去么？",
 			painting = {
@@ -181,9 +181,9 @@ return {
 		{
 			actor = 9701010,
 			side = 2,
-			bgName = "bg_burningsea_1",
 			nameColor = "#ffa500",
 			dir = 1,
+			bgName = "bg_burningsea_1",
 			say = "还是说……这也是审判者计划的一环？",
 			painting = {
 				alpha = 0.3,
@@ -198,8 +198,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			actor = 9702030,
 			dir = 1,
+			actor = 9702030,
 			nameColor = "#ffa500",
 			say = "为什么要问我？",
 			painting = {
@@ -215,8 +215,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			actor = 9701010,
 			dir = 1,
+			actor = 9701010,
 			nameColor = "#ffa500",
 			say = "因为，你有一个漂亮的履历。",
 			painting = {
@@ -232,8 +232,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			actor = 9702030,
 			dir = 1,
+			actor = 9702030,
 			nameColor = "#ffa500",
 			say = "附近还有一个履历比我更漂亮的人呢，你要实在好奇的话去问问「D小姐」如何？",
 			painting = {
@@ -249,8 +249,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			actor = 9701010,
 			dir = 1,
+			actor = 9701010,
 			nameColor = "#ffa500",
 			say = "我自然问过……可是它说除非先抓住“鲸鱼”，否则什么都不会告诉我。",
 			painting = {
@@ -265,9 +265,9 @@ return {
 		{
 			actor = 9702030,
 			side = 2,
-			bgName = "bg_burningsea_1",
 			nameColor = "#ffa500",
 			dir = 1,
+			bgName = "bg_burningsea_1",
 			say = "那就继续去抓“鲸鱼”。",
 			painting = {
 				alpha = 0.3,
@@ -282,8 +282,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			actor = 9701010,
 			dir = 1,
+			actor = 9701010,
 			nameColor = "#ffa500",
 			say = "我知道了……",
 			painting = {
@@ -299,8 +299,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			actor = 9702030,
 			dir = 1,
+			actor = 9702030,
 			nameColor = "#ffa500",
 			say = "不过不是现在，陛下叫我们回去了。",
 			painting = {
@@ -313,13 +313,13 @@ return {
 			}
 		},
 		{
-			bgName = "bg_burningsea_1",
-			mode = 1,
 			spacing = 30,
-			stopbgm = true,
-			asideType = 4,
+			mode = 1,
+			bgName = "bg_burningsea_1",
 			bgmDelay = 0.5,
 			bgm = "theme-shallowoftheworld",
+			stopbgm = true,
+			asideType = 4,
 			rectOffset = {
 				100,
 				100,
@@ -380,11 +380,11 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

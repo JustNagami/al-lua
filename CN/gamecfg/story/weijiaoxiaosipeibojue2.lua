@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_unnamearea_1",
-			say = "几日后——————",
 			bgm = "login-2022401us",
+			say = "几日后——————",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -18,8 +18,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_unnamearea_1",
-			actor = 107990,
 			dir = 1,
+			actor = 107990,
 			nameColor = "#A9F548FF",
 			say = "海伦娜，我带领白鹰的支援抵达了哦。",
 			painting = {
@@ -35,8 +35,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_unnamearea_1",
-			actor = 203100,
 			dir = 1,
+			actor = 203100,
 			nameColor = "#A9F548FF",
 			say = "快看快看，皇家的支援也抵达了哟————",
 			painting = {
@@ -52,8 +52,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_unnamearea_1",
-			actor = 204040,
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			say = "您好，海伦娜小姐，我带来了皇家的支援与陛下的问候。",
 			painting = {
@@ -69,8 +69,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_unnamearea_1",
-			actor = 207090,
 			dir = 1,
+			actor = 207090,
 			nameColor = "#A9F548FF",
 			say = "为了爱与和平，我们一定要尽快平息此次甜品危机才行！",
 			painting = {
@@ -85,9 +85,9 @@ return {
 		{
 			actor = 307090,
 			side = 2,
-			bgName = "bg_unnamearea_1",
 			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "bg_unnamearea_1",
 			say = "重樱舰队也来了哦，真没想到会发生这种事。",
 			painting = {
 				alpha = 0.3,
@@ -102,8 +102,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_unnamearea_1",
-			actor = 304060,
 			dir = 1,
+			actor = 304060,
 			nameColor = "#A9F548FF",
 			say = "甜品供应减少，连宴会都要开不起来了……",
 			painting = {
@@ -119,8 +119,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_unnamearea_1",
-			actor = 304070,
 			dir = 1,
+			actor = 304070,
 			nameColor = "#A9F548FF",
 			say = "好吃的团子也没有了……必须要尽快，阻止事态的恶化！",
 			painting = {
@@ -206,8 +206,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_unnamearea_1",
-			actor = 102190,
 			dir = 1,
+			actor = 102190,
 			nameColor = "#A9F548FF",
 			say = "不愧是萨拉托加，真是很有意义的情报……",
 			painting = {
@@ -223,8 +223,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_unnamearea_1",
-			actor = 102190,
 			dir = 1,
+			actor = 102190,
 			nameColor = "#A9F548FF",
 			say = "袭击团伙里还有其他人，不过另一个人究竟是……",
 			painting = {
@@ -255,8 +255,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -286,8 +286,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_unnamearea_1",
-			actor = 102200,
 			dir = 1,
+			actor = 102200,
 			nameColor = "#A9F548FF",
 			say = "这次一定要抓到幕后黑手！",
 			painting = {

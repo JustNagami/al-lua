@@ -1,12 +1,12 @@
 return {
-	id = "WTask350C",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "WTask350C",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "歼灭了海域中的塞壬精英舰队，任务完成！",
 			typewriter = {
 				speed = 0.05,

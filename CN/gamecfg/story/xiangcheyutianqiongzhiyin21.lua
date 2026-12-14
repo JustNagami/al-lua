@@ -7,14 +7,14 @@ return {
 	},
 	scripts = {
 		{
-			actor = 900332,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "啊~助手，就等你来了。",
 			bgm = "theme-weimu",
+			actor = 900332,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "啊~助手，就等你来了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -24,8 +24,8 @@ return {
 				3
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "进门后还没来得及说任何话，我就被安洁安排了一项工作。",
@@ -122,28 +122,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_cccpv2_7",
+			bgm = "theme-uc",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "随着安洁按下了一个神秘按钮，温馨的别墅转瞬间变为了庄重的会场。",
-			bgm = "theme-uc",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -190,8 +190,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			dir = 1,
@@ -202,8 +202,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "有些是近几日见过的，有些是初次见面，还有一些则只是一团模糊的黑影，这应该就是安洁说的纯语音接入的。",
@@ -291,8 +291,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "这场突如其来的会议简洁又高效，一下子就进入了表决阶段。",
@@ -302,29 +302,29 @@ return {
 			}
 		},
 		{
-			actor = 900332,
-			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "议题一：明天的理事会观测行动是否如常进行？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -332,13 +332,13 @@ return {
 			}
 		},
 		{
-			bgName = "bg_cccpv2_7",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_cccpv2_7",
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -370,20 +370,20 @@ return {
 			}
 		},
 		{
-			actor = 900332,
-			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "22票赞成，0票反对，0票弃权。议题一全票通过。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -391,8 +391,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "明天是海伦娜专门设置的重要时间点，不管是为了什么计划，我都希望它顺利执行。",
@@ -415,13 +415,13 @@ return {
 			}
 		},
 		{
-			bgName = "bg_cccpv2_7",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_cccpv2_7",
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -453,20 +453,20 @@ return {
 			}
 		},
 		{
-			actor = 900332,
-			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "15票赞成，1票反对，6票弃权。议题二过半数通过。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -474,8 +474,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "在这个问题上，奥斯塔、柯蕾、尤托比亚、天原凉子、李华、小斯蒂芬、路德维希等人投了赞成票。",
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "索菲亚投了反对票。",
@@ -496,8 +496,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "安洁和玛利亚亲王等人投了弃权票，我也投了弃权票。",
@@ -533,13 +533,13 @@ return {
 			}
 		},
 		{
-			bgName = "bg_cccpv2_7",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_cccpv2_7",
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -571,20 +571,20 @@ return {
 			}
 		},
 		{
-			actor = 900332,
-			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "11票赞成，4票反对，7票弃权。赞成票大于反对票但均未过半数，议题陷入僵局。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -618,13 +618,13 @@ return {
 			}
 		},
 		{
-			actor = 900284,
 			nameColor = "#A9F548FF",
-			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "观察者-零",
 			side = 2,
+			bgName = "bg_cccpv2_7",
+			dir = 1,
+			actor = 900284,
+			actorName = "观察者-零",
+			hidePaintObj = true,
 			say = "安蒂克丝系统接受命令。",
 			typewriter = {
 				speed = 0.05,
@@ -671,13 +671,13 @@ return {
 			}
 		},
 		{
-			actor = 900284,
 			nameColor = "#A9F548FF",
-			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "观察者-零",
 			side = 2,
+			bgName = "bg_cccpv2_7",
+			dir = 1,
+			actor = 900284,
+			actorName = "观察者-零",
+			hidePaintObj = true,
 			say = "尊敬的主席，尊敬的委员们，安蒂克丝系统已经得出了结论。",
 			typewriter = {
 				speed = 0.05,
@@ -698,13 +698,13 @@ return {
 			}
 		},
 		{
-			actor = 900284,
 			nameColor = "#A9F548FF",
-			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "观察者-零",
 			side = 2,
+			bgName = "bg_cccpv2_7",
+			dir = 1,
+			actor = 900284,
+			actorName = "观察者-零",
+			hidePaintObj = true,
 			say = "针对本日的议题三：我们应当支持{playername}即将进行的行动么？",
 			typewriter = {
 				speed = 0.05,
@@ -712,13 +712,13 @@ return {
 			}
 		},
 		{
-			actor = 900284,
 			nameColor = "#A9F548FF",
-			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "观察者-零",
 			side = 2,
+			bgName = "bg_cccpv2_7",
+			dir = 1,
+			actor = 900284,
+			actorName = "观察者-零",
+			hidePaintObj = true,
 			say = "安蒂克丝系统的结论是：赞成。",
 			typewriter = {
 				speed = 0.05,
@@ -778,8 +778,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "如此重大的问题，就这样在极短时间内结束了表决。",
@@ -789,8 +789,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "没有寒暄，没有感慨，没有补充性发言，没有总结性致辞。",
@@ -800,8 +800,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "纵使这可能是最后一次会议，纵使这可能决定了世界的命运……",
@@ -811,8 +811,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "实话说，我还有些恍惚和不适应，但会场中的身影和光团已经在陆续消失了。",
@@ -822,30 +822,30 @@ return {
 			}
 		},
 		{
-			actor = 900333,
-			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "啊——等一等等一等~",
 			bgm = "story-dailyfuture-soft",
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "啊——等一等等一等~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -871,8 +871,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "一阵熟悉的呼喊声将我拉回了现实，也为肃穆的会场中带来了一丝温度。",
@@ -882,8 +882,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			say = "奥斯塔带着两个模糊的光团和一位优雅的女士走了过来，索菲亚和安洁也跟了过来。",
@@ -1126,28 +1126,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_570",
+			bgm = "theme-weimu",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "小小的插曲结束后，会场空间彻底消失了，我回到了安洁的别墅。",
-			bgm = "theme-weimu",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1155,8 +1155,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "在离开前的最后那一刻，我似乎听到身旁的索菲亚小声说了一句什么。",
@@ -1168,28 +1168,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
 			actor = 900407,
 			actorName = "索菲亚",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "诸位……我一定会回来的。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1200,10 +1200,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900407,
 			actorName = "索菲亚",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等我。",
 			typewriter = {
 				speed = 0.05,

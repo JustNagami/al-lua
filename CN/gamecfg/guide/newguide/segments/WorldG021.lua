@@ -24,9 +24,9 @@ return {
 			style = {
 				text = "点击一片地图外区域，可以进入作战总览界面。",
 				mode = 2,
-				posY = -160,
-				char = "1",
 				dir = -1,
+				char = "1",
+				posY = -160,
 				posX = 450
 			},
 			showSign = {
@@ -67,9 +67,9 @@ return {
 			style = {
 				text = "在作战总览中，点击地图内亮起的海域。",
 				mode = 2,
-				posY = -300,
-				char = "1",
 				dir = -1,
+				char = "1",
+				posY = -300,
 				posX = 200
 			},
 			showSign = {
@@ -113,9 +113,9 @@ return {
 			style = {
 				text = "点击进入海域，即可完成区域移动。红色光柱为主线任务海域，不断压制普通海域，向着主线任务进发吧！",
 				mode = 2,
-				posY = 0,
-				char = "1",
 				dir = -1,
+				char = "1",
+				posY = 0,
 				posX = 300
 			}
 		},
@@ -124,9 +124,9 @@ return {
 			style = {
 				text = "请点击此处返回作战海域中。",
 				mode = 2,
-				posY = 245.23,
-				char = "1",
 				dir = -1,
+				char = "1",
+				posY = 245.23,
 				posX = -552.4
 			},
 			ui = {
@@ -135,11 +135,11 @@ return {
 					1
 				},
 				fingerPos = {
-					posX = -76.32,
+					rotateY = 0,
 					posY = 0,
 					rotateX = 0,
 					rotateZ = 238.9,
-					rotateY = 0
+					posX = -76.32
 				}
 			}
 		},

@@ -1,18 +1,18 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK1104",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK1104",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			actorName = 10517,
 			nameColor = "#FFFFFF",
+			actorName = 10517,
 			say = "哇哦~是我最喜欢的气泡水果糖！",
 			typewriter = {
 				speed = 0.05,
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			actorName = 10517,
 			nameColor = "#FFFFFF",
+			actorName = 10517,
 			say = "Honey特意挑选的吗？包装得很漂亮嘛！谢啦~！",
 			typewriter = {
 				speed = 0.05,

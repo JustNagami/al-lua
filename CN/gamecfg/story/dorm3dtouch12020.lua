@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DTOUCH12020",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DTOUCH12020",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 30707,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_Taiho_ik_furniture2_tone4/drom3d_Taiho_ik_furniture2_tone4",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "{dorm3d}的手指……{namecode:97}会好好感受的……",
-			voice = "event:/dorm/drom3d_Taiho_ik_furniture2_tone4/drom3d_Taiho_ik_furniture2_tone4",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

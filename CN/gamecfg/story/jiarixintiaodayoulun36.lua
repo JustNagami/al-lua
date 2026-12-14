@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_516",
+			bgm = "story-niceship-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "路过居住船舱的时候，发现有一间舱室的门大开着。",
-			bgm = "story-niceship-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_516",
 			hidePaintObj = true,
 			say = "一道粉色的身影正倒在走廊之中。",
@@ -59,10 +59,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_516",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101177,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Zzz……指挥官怎么会在拉菲的梦里……",
 			painting = {
 				alpha = 0.3,
@@ -89,10 +89,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_516",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101177,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "房间……哦……拉菲想起来了……指挥官，跟拉菲进来……",
 			painting = {
 				alpha = 0.3,
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_516",
 			hidePaintObj = true,
 			say = "拉菲从地上起来，抓住我的手腕就往房间里走。",
@@ -118,26 +118,26 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 9600051,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官？哦……原来拉菲消失了那么久，是去找你一起来参加睡衣派对啊……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -145,12 +145,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
+			recallOption = true,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
-			recallOption = true,
+			actor = 0,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……",
 			typewriter = {
 				speed = 0.05,
@@ -207,10 +207,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 9600051,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "又没有规定起床了就不能继续睡……对吧，恶毒？",
 			typewriter = {
 				speed = 0.05,
@@ -256,13 +256,13 @@ return {
 			}
 		},
 		{
-			actor = 101310,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 3,
+			actor = 101310,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔，应该问……为什么白天不能开睡衣派对才对吧？",
 			painting = {
 				alpha = 0.3,
@@ -274,8 +274,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_room",
 			hidePaintObj = true,
 			say = "看着这些参与睡衣派对的人选，忽然意识到自己才是那个“作息不对劲”的。",
@@ -300,10 +300,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101177,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "拉菲原本想拜托{namecode:182:信浓}小姐，靠{namecode:182:信浓}小姐的力量让大家一起做个美梦的……",
 			painting = {
 				alpha = 0.3,
@@ -318,10 +318,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900443,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哈啊……结果我们都睡太多了，导致根本睡不着……",
 			painting = {
 				alpha = 0.3,
@@ -333,12 +333,12 @@ return {
 			}
 		},
 		{
-			actor = 101310,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101310,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼……所以我向大家提了“干脆进行枕头大战吧”的建议。",
 			painting = {
 				alpha = 0.3,
@@ -363,12 +363,12 @@ return {
 			}
 		},
 		{
-			actor = 900443,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900443,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过{namecode:182:信浓}倒是一直在犹豫要不要参加就是了。",
 			painting = {
 				alpha = 0.3,
@@ -395,10 +395,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "妾身……妾身不是不喜。只是以妾身的体型而言，与大家进行枕头大战多少有些……",
 			painting = {
 				alpha = 0.3,
@@ -437,10 +437,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那……妾身就恭敬不如从命了。",
 			painting = {
 				alpha = 0.3,
@@ -452,27 +452,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_room",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_room",
 			say = "虽说是枕头大战……但其实刚开始进行没多久，拉菲就抱着枕头躺下了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -483,10 +483,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101177,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "拉菲累了……想睡觉……",
 			painting = {
 				alpha = 0.3,
@@ -501,10 +501,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900443,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我也是……不过机会难得，就让指挥官给我们讲睡前故事，怎么样？",
 			painting = {
 				alpha = 0.3,
@@ -528,12 +528,12 @@ return {
 			}
 		},
 		{
-			actor = 101310,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101310,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔，讲一些指挥官拿手的就好了。",
 			painting = {
 				alpha = 0.3,
@@ -570,8 +570,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_room",
 			hidePaintObj = true,
 			say = "扭头看去，少女不知何时已经重回梦境之中，而她蓬松而柔软的尾巴舒展开来，将我包围。",
@@ -584,10 +584,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_room",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……Zzz……",
 			painting = {
 				alpha = 0.3,
@@ -599,27 +599,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_room",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_room",
 			say = "讲完一个普通的童话故事后，拉菲、恶毒、尼古拉斯和维达已经全都睡着了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -627,8 +627,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_room",
 			hidePaintObj = true,
 			say = "小心翼翼地离开{namecode:182:信浓}尾巴的“束缚”后，轻手轻脚地为她们盖好了被子。",
@@ -638,8 +638,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_room",
 			hidePaintObj = true,
 			say = "拉上房间内的遮光窗帘，确认不会打扰她们睡觉后，离开了居住船舱。",

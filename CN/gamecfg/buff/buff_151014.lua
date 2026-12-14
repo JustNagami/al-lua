@@ -53,12 +53,12 @@ return {
 	desc_get = "在队伍中(存活)时降低轻母、航母受到的伤害5.0%(满级15.0%)，同技能效果不叠加",
 	name = "空母护航",
 	init_effect = "",
+	id = 151014,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "在队伍中(存活)时降低轻母、航母受到的伤害$1，同技能效果不叠加",
 	stack = 1,
-	id = 151014,
+	color = "blue",
 	icon = 151010,
 	last_effect = ""
 }

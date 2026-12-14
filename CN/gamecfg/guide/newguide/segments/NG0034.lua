@@ -19,8 +19,8 @@ return {
 			style = {
 				text = "此外，解锁了控制中心功能",
 				mode = 1,
-				posY = -214.2,
 				dir = 1,
+				posY = -214.2,
 				posX = 477.25
 			}
 		},
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			alpha = 0,
 			waitScene = "AtelierBuffLayer",
+			alpha = 0,
 			code = {
 				1
 			},
@@ -60,8 +60,8 @@ return {
 			style = {
 				text = "现在试试将核心放入圆形控制盘中，点击选中左侧圆盘",
 				mode = 1,
-				posY = 0,
 				dir = 1,
+				posY = 0,
 				posX = -370.59
 			}
 		},
@@ -83,8 +83,8 @@ return {
 			style = {
 				text = "将拥有的核心放入控制盘中",
 				mode = 1,
-				posY = 0,
 				dir = 1,
+				posY = 0,
 				posX = 0
 			}
 		},
@@ -96,12 +96,12 @@ return {
 			style = {
 				text = "生效的效果加成将显示在此处",
 				mode = 1,
-				posY = 372.9,
 				dir = 1,
+				posY = 372.9,
 				posX = -182.6,
 				ui = {
-					path = "OverlayCamera/Overlay/UIMain/AtelierBuffUI(Clone)/Effects/ScrollView",
-					lineMode = true
+					lineMode = true,
+					path = "OverlayCamera/Overlay/UIMain/AtelierBuffUI(Clone)/Effects/ScrollView"
 				}
 			}
 		},
@@ -113,12 +113,12 @@ return {
 			style = {
 				text = "核心可通过炼金工坊的对应配方获取",
 				mode = 1,
-				posY = 0,
 				dir = 1,
+				posY = 0,
 				posX = 461.5,
 				ui = {
-					path = "OverlayCamera/Overlay/UIMain/AtelierBuffUI(Clone)/Items/List/1",
-					lineMode = true
+					lineMode = true,
+					path = "OverlayCamera/Overlay/UIMain/AtelierBuffUI(Clone)/Items/List/1"
 				}
 			}
 		}

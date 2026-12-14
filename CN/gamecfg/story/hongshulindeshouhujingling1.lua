@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_105",
-			say = "沿海公路上，天朗气清，车上播放着轻快的音乐。",
 			bgm = "story-richang-light",
+			say = "沿海公路上，天朗气清，车上播放着轻快的音乐。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_105",
 			say = "我和埃佛森相约去拍摄她一直关注的红树林，丰富她的生态观察日志。",
 			typewriter = {
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_105",
 			say = "埃佛森难得放下了手中的书，饶有兴趣地眺望远方。",
 			typewriter = {
@@ -88,9 +88,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_105",
-			hideOther = true,
 			dir = 1,
+			hideOther = true,
+			bgName = "star_level_bg_105",
 			actor = 1101012,
 			nameColor = "#A9F548FF",
 			say = "呼……好清新的空气，身体都轻松了不少。",
@@ -99,17 +99,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -148,8 +148,8 @@ return {
 			bgName = "star_level_bg_105",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "我端起相机，做好了随时记录的准备。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -186,10 +186,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_105",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 1101012,
 			nameColor = "#A9F548FF",
 			say = "虽然是“红树植物”，但看起来也还是普通的绿色？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -226,10 +226,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_105",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 1101012,
 			nameColor = "#A9F548FF",
 			say = "原来这才是叫红树林的原因。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -252,40 +252,40 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_105",
-			actor = 1101012,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101012,
 			nameColor = "#A9F548FF",
 			say = "调好相机参数，我跟着埃佛森指出的要点一一拍摄。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 1101012,
-			side = 2,
 			bgName = "star_level_bg_105",
-			nameColor = "#A9F548FF",
+			side = 2,
 			withoutActorName = true,
-			say = "在她的指引下，我拍下了许多生态记录照片。",
 			hideRecordIco = true,
+			actor = 1101012,
+			nameColor = "#A9F548FF",
+			say = "在她的指引下，我拍下了许多生态记录照片。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -323,8 +323,8 @@ return {
 			bgName = "star_level_bg_105",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "埃佛森轻轻拉住我的衣袖，示意我停下脚步。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -335,10 +335,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_105",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 1101012,
 			nameColor = "#A9F548FF",
 			say = "在哪里……？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -350,8 +350,8 @@ return {
 			bgName = "star_level_bg_105",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "我顺着埃佛森指的方向低头看去，一只红色的小螃蟹似乎察觉到动静，正慌慌张张地想要逃走。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -363,8 +363,8 @@ return {
 			bgName = "star_level_bg_105",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "它长得颇为有趣，一边钳子几乎大到和身体相当，另一边却小得不可思议。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -376,8 +376,8 @@ return {
 			bgName = "star_level_bg_105",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "我抓住它晕头转向的机会，给它来了张特写，看起来滑稽又可爱。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -414,8 +414,8 @@ return {
 			bgName = "star_level_bg_105",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "小螃蟹憨态可掬，我伸出手去想逗弄它一下。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -452,8 +452,8 @@ return {
 			bgName = "star_level_bg_105",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "话刚说完，小螃蟹终于找到一个泥巴洞口，哧溜钻进去不肯再露头。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -514,11 +514,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_105",
-			actor = 1101012,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101012,
 			nameColor = "#A9F548FF",
 			say = "见我将相机对准了她，埃佛森稍有些疑惑地歪头。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -528,9 +528,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_105",
-			hideRecordIco = true,
 			withoutActorName = true,
 			soundeffect = "event:/ui/kuaimen",
+			hideRecordIco = true,
 			actor = 1101012,
 			nameColor = "#A9F548FF",
 			say = "快门声响起，相机将这一瞬间定格下来。",
@@ -562,11 +562,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_105",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 1101012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "嗯，因为这个角度的构图太好，不自觉地就按下快门了。",
 			typewriter = {
 				speed = 0.05,
@@ -577,11 +577,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_105",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 1101012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "埃佛森现在的样子，就像是这片红树林的守护精灵……很漂亮。",
 			typewriter = {
 				speed = 0.05,
@@ -593,10 +593,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_105",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 1101012,
 			nameColor = "#A9F548FF",
 			say = "感觉要是没抓住这个画面，就太可惜了。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -619,10 +619,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_105",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 1101012,
 			nameColor = "#A9F548FF",
 			say = "当然。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -634,8 +634,8 @@ return {
 			bgName = "star_level_bg_105",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "她接过相机，认真地看着我拍摄的关于她的画面。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024威奇塔meta 卫星激光",
 	time = 6,
+	name = "2024威奇塔meta 卫星激光",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

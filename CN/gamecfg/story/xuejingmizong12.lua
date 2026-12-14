@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_115",
+			bgm = "theme-merkuriameta",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "电梯缓缓减速，稳稳停在了预期的楼层处。",
-			bgm = "theme-merkuriameta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "但这并不表示抵达了目的地——只是下一个重复“循环”的开始。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "这些区域之间的差别，也仅有油漆涂在墙壁上的数字编号了。",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "不过，刻板印象之所以是刻板印象，正是因为它会被意料之外的事实所打破。",
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "——这一次，似乎与之前有些不同。",
@@ -77,12 +77,12 @@ return {
 			}
 		},
 		{
-			actor = 701110,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 701110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哇……这个区域居然贴上了金闪闪的墙纸欸！",
 			painting = {
 				alpha = 0.3,
@@ -94,8 +94,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -107,10 +107,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "还有地毯、吊灯和看上去就很贵的家具……",
 			painting = {
 				alpha = 0.3,
@@ -122,12 +122,12 @@ return {
 			}
 		},
 		{
-			actor = 705080,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:530:同盟}同志，这里的家具和挂画看上去都很有价值。",
 			painting = {
 				alpha = 0.3,
@@ -142,10 +142,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们是来到了地堡的艺术品保护区么？",
 			painting = {
 				alpha = 0.3,
@@ -157,12 +157,12 @@ return {
 			}
 		},
 		{
-			actor = 705020,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……作为末日地堡，在设计中确实有用来存放珍贵艺术品的区域。",
 			painting = {
 				alpha = 0.3,
@@ -177,10 +177,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过……并不在这里，更不会展示。",
 			painting = {
 				alpha = 0.3,
@@ -195,10 +195,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "况且地堡根本没被启用，实际上也没有任何艺术品被转移至此……才对。",
 			painting = {
 				alpha = 0.3,
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "长长的通道向前延伸着。两侧挂满了各式画作，让这里看起来更像是个辉煌的画廊。",
@@ -224,10 +224,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这些画被设置在了我们的必经之路上呢。",
 			painting = {
 				alpha = 0.3,
@@ -242,10 +242,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "来都来了，要不要顺便欣赏一下~？",
 			painting = {
 				alpha = 0.3,
@@ -260,10 +260,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "也好，反正也绕不过去。",
 			painting = {
 				alpha = 0.3,
@@ -278,10 +278,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我对艺术品也算有些了解。比如右手边那个柜子就是真品，大概是罗曼诺夫王朝中后期的。",
 			painting = {
 				alpha = 0.3,
@@ -296,10 +296,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但是那些画，虽然看上去一样价值连城，但是我却一幅都不认识。",
 			painting = {
 				alpha = 0.3,
@@ -311,12 +311,12 @@ return {
 			}
 		},
 		{
-			actor = 705020,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "它们之中或许隐藏着“设置者”的某些意图。",
 			painting = {
 				alpha = 0.3,
@@ -328,12 +328,12 @@ return {
 			}
 		},
 		{
-			actor = 705020,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "有了这些意图……或许我就能刻画出不速之客的性格画像。",
 			painting = {
 				alpha = 0.3,
@@ -348,10 +348,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们去看看吧。",
 			painting = {
 				alpha = 0.3,
@@ -363,27 +363,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_115",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_115",
 			say = "一行人进入了画廊之中。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -391,8 +391,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			recallOption = true,
@@ -421,8 +421,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -434,8 +434,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -466,13 +466,13 @@ return {
 			}
 		},
 		{
-			actor = 705020,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 705020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "看上去像是描绘罗西亚帝国时期的作品……",
 			painting = {
 				alpha = 0.3,
@@ -503,8 +503,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -516,8 +516,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -548,8 +548,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -615,8 +615,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -628,8 +628,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -660,8 +660,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -673,8 +673,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -724,27 +724,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_115",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_115",
 			say = "众人前进，来到画廊的下一个分区。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -752,8 +752,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			recallOption = true,
@@ -782,8 +782,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -795,8 +795,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -827,13 +827,13 @@ return {
 			}
 		},
 		{
-			actor = 705080,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 705080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是啊……不过近两年随着海运的打通与战况的好转。",
 			painting = {
 				alpha = 0.3,
@@ -864,8 +864,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -877,8 +877,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -947,8 +947,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -960,8 +960,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1011,8 +1011,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1024,8 +1024,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1094,27 +1094,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_115",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_115",
 			say = "众人继续前进，来到画廊的下一个分区。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1122,8 +1122,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			recallOption = true,
@@ -1152,8 +1152,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1165,8 +1165,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1178,8 +1178,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1191,8 +1191,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1204,8 +1204,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1217,8 +1217,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1230,8 +1230,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1243,8 +1243,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1256,8 +1256,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1269,8 +1269,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1282,8 +1282,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1295,8 +1295,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1308,8 +1308,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艺术品介绍",
+			side = 2,
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -1323,11 +1323,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_115",
 			actor = 705080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这一组作品描绘的都是理想中的景象……到算是名副其实的乌托邦呢。",
 			painting = {
 				alpha = 0.3,
@@ -1338,17 +1338,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1359,10 +1359,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "感觉有点像我们为之奋斗的目标呢。",
 			painting = {
 				alpha = 0.3,
@@ -1377,10 +1377,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呃……但是里面有和塞壬和谐相处的桥段啊，这个不算在我们的目标之内吧。",
 			painting = {
 				alpha = 0.3,
@@ -1395,10 +1395,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一路看下来，{namecode:530:同盟}同志你怎么看？",
 			painting = {
 				alpha = 0.3,
@@ -1410,12 +1410,12 @@ return {
 			}
 		},
 		{
-			actor = 705020,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……可以看出作者都很有想法，绘画品质也都足以称得上艺术品，包括那几张涂鸦画。",
 			painting = {
 				alpha = 0.3,
@@ -1430,10 +1430,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这些作品传达的内容有些值得警示，有些则是异想天开。",
 			painting = {
 				alpha = 0.3,
@@ -1445,12 +1445,12 @@ return {
 			}
 		},
 		{
-			actor = 705020,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过艺术创作应该是自由的，我也不想评判得过于严苛就是了。",
 			painting = {
 				alpha = 0.3,
@@ -1465,10 +1465,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "除此之外呢……？",
 			painting = {
 				alpha = 0.3,
@@ -1483,10 +1483,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "除此之外……？",
 			painting = {
 				alpha = 0.3,
@@ -1498,12 +1498,12 @@ return {
 			}
 		},
 		{
-			actor = 705020,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "噢……因此关于设置者的意图，我暂时还没有头绪。",
 			painting = {
 				alpha = 0.3,
@@ -1518,10 +1518,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "或许这些疑惑要等我们调查了数据中心之后才能理清楚了。",
 			painting = {
 				alpha = 0.3,
@@ -1533,12 +1533,12 @@ return {
 			}
 		},
 		{
-			actor = 705020,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们继续前进吧。",
 			painting = {
 				alpha = 0.3,
@@ -1553,10 +1553,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……等——",
 			painting = {
 				alpha = 0.3,
@@ -1571,10 +1571,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸~好！继续出发咯~",
 			painting = {
 				alpha = 0.3,

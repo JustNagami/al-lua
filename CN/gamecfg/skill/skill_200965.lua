@@ -2,17 +2,17 @@ return {
 	uiEffect = "",
 	name = "2024幼儿园活动 剧情战召唤潜艇",
 	cd = 0,
-	painting = 0,
-	id = 200965,
 	picture = "0",
 	aniEffect = "",
 	desc = "",
+	painting = 0,
+	id = 200965,
 	effect_list = {
 		{
-			type = "BattleSkillSummon",
-			casterAniEffect = "",
-			target_choise = "TargetNil",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillSummon",
+			target_choise = "TargetNil",
 			arg_list = {
 				delay = 0,
 				spawnData = {
@@ -25,10 +25,10 @@ return {
 					},
 					phase = {
 						{
-							switchType = 1,
+							switchParam = 30,
 							switchTo = 1,
 							index = 0,
-							switchParam = 30,
+							switchType = 1,
 							setAI = 70263,
 							addWeapon = {
 								45453,
@@ -36,11 +36,11 @@ return {
 							}
 						},
 						{
-							switchParam = -120,
+							switchType = 4,
 							dive = "STATE_RETREAT",
 							switchTo = 2,
 							index = 1,
-							switchType = 4
+							switchParam = -120
 						},
 						{
 							index = 2,

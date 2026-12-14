@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "POXIAOBINGHUA8",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "POXIAOBINGHUA8",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			actorName = "苏维埃贝拉罗斯",
+			side = 2,
 			bgName = "bg_cccpv2_1",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "哈哈哈，就算在枪林弹雨中也能保持沉着镇定的指挥官同志，也在看到这个之后也吓了一跳吧！",
 			bgm = "bgm-cccp",
+			nameColor = "#a9f548",
+			say = "哈哈哈，就算在枪林弹雨中也能保持沉着镇定的指挥官同志，也在看到这个之后也吓了一跳吧！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -24,9 +24,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_cccpv2_1",
+			dir = 1,
 			say = "确实……在意料之外的地方出现了意料之外的存在……",
 			typewriter = {
 				speed = 0.05,
@@ -38,9 +38,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_cccpv2_1",
+			dir = 1,
 			say = "伴随着滚滚轰鸣，一艘巨大的……舰艇？穿破厚重的冰层出现在原本空无一物的视野中。",
 			typewriter = {
 				speed = 0.05,
@@ -52,9 +52,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_cccpv2_1",
+			dir = 1,
 			say = "机器的轰鸣声、冰层的碎裂声、海浪的激荡声、各种声音相互交杂，伴随着剧烈的震动，给人一种正与某种巨兽对视的错觉。",
 			typewriter = {
 				speed = 0.05,
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "苏维埃贝拉罗斯",
+			side = 2,
 			bgName = "bg_cccpv2_1",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "苏维埃贝拉罗斯",
+			side = 2,
 			bgName = "bg_cccpv2_1",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -98,9 +98,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_cccpv2_1",
+			dir = 1,
 			say = "破冰潜航舰……指挥部和其他阵营的编制中都没有见过类似的舰艇存在。",
 			typewriter = {
 				speed = 0.05,
@@ -112,8 +112,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "苏维埃贝拉罗斯",
+			side = 2,
 			bgName = "bg_cccpv2_1",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "苏维埃贝拉罗斯",
+			side = 2,
 			bgName = "bg_cccpv2_1",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -144,8 +144,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "苏维埃贝拉罗斯",
+			side = 2,
 			bgName = "bg_cccpv2_1",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -160,8 +160,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "苏维埃贝拉罗斯",
+			side = 2,
 			bgName = "bg_cccpv2_1",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "苏维埃贝拉罗斯",
+			side = 2,
 			bgName = "bg_cccpv2_1",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -192,9 +192,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_cccpv2_1",
+			dir = 1,
 			say = "拥有潜对潜能力的巨大水下战斗平台……在刚才的战斗中也在它水下消灭了徘徊的塞壬潜艇群么？",
 			typewriter = {
 				speed = 0.05,
@@ -206,8 +206,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "苏维埃贝拉罗斯",
+			side = 2,
 			bgName = "bg_cccpv2_1",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -222,9 +222,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_cccpv2_1",
+			dir = 1,
 			say = "需要用到潜航舰就意味着……难道我们要去的“密室”是某处位于水下的设施？",
 			typewriter = {
 				speed = 0.05,
@@ -236,8 +236,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "塔林",
+			side = 2,
 			bgName = "bg_cccpv2_1",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -252,12 +252,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "苏维埃贝拉罗斯",
+			side = 2,
 			bgName = "bg_cccpv2_1",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			nameColor = "#a9f548",
 			say = "走吧，指挥官同志。前往“密室”的旅途，从现在开始才算真正开始呢~",
 			typewriter = {
 				speed = 0.05,

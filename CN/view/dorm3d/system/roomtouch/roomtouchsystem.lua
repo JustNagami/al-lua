@@ -19,9 +19,9 @@ var_0_0.SET_TOUCH_EXIT_CALL = "RoomTouchSystem.SET_TOUCH_EXIT_CALL"
 var_0_0.TRIGGER_CLICK = var_0_1.TRIGGER_CLICK
 var_0_0.TRIGGER_LONG_PRESS = var_0_1.TRIGGER_LONG_PRESS
 var_0_0.MODE_STATE = {
-	IDLE = "idle",
-	ENTERING = "entering",
 	EXITING = "exiting",
+	ENTERING = "entering",
+	IDLE = "idle",
 	ACTIVE = "active"
 }
 

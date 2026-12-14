@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN15",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN15",
 	fadein = 1.5,
 	scripts = {
 		{
 			portrait = 107090,
 			side = 2,
+			actorName = "一本正经的后辈kp",
 			bgName = "star_level_bg_600",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
 			bgm = "qe-ova-15",
-			actorName = "一本正经的后辈kp",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在说话的间隙，你总觉得有一道强烈的视线打在你的身上。",
 			typewriter = {
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -55,9 +55,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "来一顿饕餮盛宴吧",
-			actorName = "古堡厨师长",
-			actor = 9600061,
 			nameColor = "#A9F548FF",
+			actor = 9600061,
+			actorName = "古堡厨师长",
 			hidePaintObj = true,
 			say = "啊、啊，不、不是的、我、我只是觉得……调查员您和大小姐的婚约者……过去的摩根阁下一样。",
 			typewriter = {
@@ -70,9 +70,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "来一顿饕餮盛宴吧",
-			actorName = "古堡厨师长",
-			actor = 9600061,
 			nameColor = "#A9F548FF",
+			actor = 9600061,
+			actorName = "古堡厨师长",
 			hidePaintObj = true,
 			say = "……都那么好看（小声）。",
 			typewriter = {
@@ -122,10 +122,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "来一顿饕餮盛宴吧",
-			actorName = "古堡厨师长",
+			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 9600061,
-			nameColor = "#A9F548FF",
+			actorName = "古堡厨师长",
 			hidePaintObj = true,
 			say = "啊、那、那是……",
 			typewriter = {
@@ -138,9 +138,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "本正经的后辈KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "厨师小姐对于你的提问陷入了慌乱，这个人名似乎是一种禁忌般的存在，让她有点不知所措……",
 			typewriter = {
@@ -153,10 +153,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "来一顿饕餮盛宴吧",
-			actorName = "古堡厨师长",
+			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 9600061,
-			nameColor = "#A9F548FF",
+			actorName = "古堡厨师长",
 			hidePaintObj = true,
 			say = "我、嗯、那个，我不能随意妄论主人家的事情。",
 			typewriter = {
@@ -169,10 +169,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "来一顿饕餮盛宴吧",
-			actorName = "古堡厨师长",
+			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 9600061,
-			nameColor = "#A9F548FF",
+			actorName = "古堡厨师长",
 			hidePaintObj = true,
 			say = "是我失言了，我先不打扰您工作了，等您结束后我再来收拾餐厅。",
 			typewriter = {
@@ -224,9 +224,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
 			actorName = "文学少女KP",
+			optionFlag = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（d100=99）……噗，惨无人道的大失败。",
 			typewriter = {
@@ -239,9 +239,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
 			actorName = "文学少女KP",
+			optionFlag = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "等等，稍等一下我想想……噗哈哈……",
 			typewriter = {
@@ -254,9 +254,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
 			actorName = "文学少女KP",
+			optionFlag = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "经过我，不对，经过你的仔细思考，突然间，你想到了一句来自东煌的古话“大道至简”。",
 			typewriter = {
@@ -269,9 +269,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
 			actorName = "文学少女KP",
+			optionFlag = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "因此你决定放弃一切拐弯抹角，用最直接的话语来打动面前的美丽女士。",
 			typewriter = {
@@ -284,9 +284,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
 			actorName = "文学少女KP",
+			optionFlag = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "——“我要宴会厅的钥匙，给我。”",
 			typewriter = {
@@ -299,9 +299,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
 			actorName = "文学少女KP",
+			optionFlag = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "说完这句话后，你满意地点了点头，然后伸出了手。",
 			typewriter = {
@@ -314,10 +314,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "来一顿饕餮盛宴吧",
-			actorName = "古堡厨师长",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 9600061,
-			nameColor = "#A9F548FF",
+			actorName = "古堡厨师长",
 			hidePaintObj = true,
 			say = "……？抱歉，没有管家大人的允许，我不能把钥匙给你。",
 			typewriter = {
@@ -330,10 +330,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "来一顿饕餮盛宴吧",
-			actorName = "古堡厨师长",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 9600061,
-			nameColor = "#A9F548FF",
+			actorName = "古堡厨师长",
 			hidePaintObj = true,
 			say = "嗯、那个，我先不打扰您工作了，等您结束后我再来收拾餐厅。",
 			typewriter = {
@@ -346,9 +346,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
 			actorName = "文学少女KP",
+			optionFlag = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "很遗憾，你没有等到想要的回应，你的手中空空如也，美丽的小姐也离开了。",
 			typewriter = {
@@ -372,9 +372,9 @@ return {
 		{
 			portrait = 107090,
 			side = 2,
+			actorName = "一本正经的后辈KP",
 			bgName = "star_level_bg_600",
 			factiontag = "真相只有一个",
-			actorName = "一本正经的后辈KP",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "厨师长慌慌张张地推着手推车离开了餐厅。",
@@ -383,17 +383,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -491,8 +491,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			hidePaintObj = true,
 			say = "咔哒——",
@@ -516,8 +516,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			blackBg = true,
 			effects = {
 				{

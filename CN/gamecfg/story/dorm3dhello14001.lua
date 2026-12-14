@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO14001",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO14001",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 49905,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_aegir_hello1/drom3d_aegir_hello1",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "哦？今天还算准时嘛。该不会是为了见我，特地提前结束工作了吧？",
-			voice = "event:/dorm/drom3d_aegir_hello1/drom3d_aegir_hello1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

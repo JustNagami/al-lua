@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -20,22 +20,22 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			bgName = "star_level_bg_138",
 			spine = true,
-			hideRecordIco = true,
-			nameColor = "#A9F548FF",
-			bgm = "theme-hospitalnight-mystic",
-			actor = 202371,
 			actorName = "{playername}",
+			bgName = "star_level_bg_138",
+			bgm = "theme-hospitalnight-mystic",
+			hideRecordIco = true,
+			actor = 202371,
+			nameColor = "#A9F548FF",
 			say = "陌生的天花板……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,40 +47,40 @@ return {
 			}
 		},
 		{
-			actor = 202371,
 			side = 2,
 			bgName = "star_level_bg_138",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202371,
 			nameColor = "#A9F548FF",
 			say = "意识恢复时，头顶的无影灯正发出冰冷的白光。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 202371,
 			side = 2,
 			bgName = "star_level_bg_138",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202371,
 			nameColor = "#A9F548FF",
 			say = "我试图活动身子，却发现自己被柔软的皮质束带固定在了治疗椅上。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 202371,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_138",
-			spine = true,
-			dir = 1,
 			factiontag = "院长",
+			dir = 1,
+			actor = 202371,
 			nameColor = "#A9F548FF",
 			say = "嗯哼~终于醒了呢，我的“实验体先生”~",
 			typewriter = {
@@ -139,10 +139,10 @@ return {
 			bgName = "star_level_bg_138",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202371,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……检查完牙齿之后，就要直接动手术么？",
 			typewriter = {
 				speed = 0.05,
@@ -300,12 +300,12 @@ return {
 			}
 		},
 		{
-			actor = 202371,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_138",
-			spine = true,
-			dir = 1,
 			factiontag = "院长",
+			dir = 1,
+			actor = 202371,
 			nameColor = "#A9F548FF",
 			say = "这里……袖口也卷边了呢。",
 			typewriter = {
@@ -314,28 +314,28 @@ return {
 			}
 		},
 		{
-			actor = 202371,
 			side = 2,
 			bgName = "star_level_bg_138",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202371,
 			nameColor = "#A9F548FF",
 			say = "这次她没有隔着衣袖，而是直接将手指探入袖口，用她微凉而细腻的指腹贴上我的手腕内侧。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 202371,
 			side = 2,
 			bgName = "star_level_bg_138",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202371,
 			nameColor = "#A9F548FF",
 			say = "然后缓慢地将袖口翻折整齐，每翻一层，指甲就轻轻刮过我的皮肤，带起细小的战栗。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

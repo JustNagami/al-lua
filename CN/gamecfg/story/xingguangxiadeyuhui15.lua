@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_147",
+			bgm = "theme-themagiciani",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "光芒消散后，映入眼帘的是一间明亮的教室。",
-			bgm = "theme-themagiciani",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "用力压下与死亡擦肩而过的心悸后，我用目光四处寻找起来。",
@@ -60,8 +60,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "果然，紫发女士正站在讲台上，露出了饶有兴趣的目光。",
@@ -74,10 +74,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如何，这场探索还算愉快么？",
 			typewriter = {
 				speed = 0.05,
@@ -140,10 +140,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你知道我不会告诉你的。",
 			typewriter = {
 				speed = 0.05,
@@ -164,8 +164,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "面对如此态度的M女士，我也只能遗憾地叹了口气。",
@@ -175,8 +175,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "就在此时，我注意到了那位坐在课桌旁的白衣少女。",
@@ -199,8 +199,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "坐在课桌旁的白衣少女发起了提问。",
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "她的存在如此自然，仿佛自始至终一直坐在那里一样。",
@@ -247,8 +247,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "白衣少女露出了一丝微不可察的笑容。",
@@ -287,10 +287,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你知道我的回答。",
 			typewriter = {
 				speed = 0.05,
@@ -353,10 +353,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "作为一种可能性自然发展下去，或者消散于虚无？",
 			typewriter = {
 				speed = 0.05,
@@ -393,10 +393,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "因为你已经做出了选择，对于你来说，做出选择之后的部分才是真实的。",
 			typewriter = {
 				speed = 0.05,
@@ -407,10 +407,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "至于其他的分支，不过是可能性而已。",
 			typewriter = {
 				speed = 0.05,
@@ -434,10 +434,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "对于身处确定之中的你来说，又有什么区别呢？",
 			typewriter = {
 				speed = 0.05,
@@ -474,10 +474,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "其他人，比如？",
 			typewriter = {
 				speed = 0.05,
@@ -501,10 +501,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那些人本身就是可能性的一部分，没有讨论意义。",
 			typewriter = {
 				speed = 0.05,
@@ -541,10 +541,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我在看的只有你。你在何处，我便看向何处。",
 			typewriter = {
 				speed = 0.05,
@@ -568,10 +568,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那我便看回去就是了。",
 			typewriter = {
 				speed = 0.05,
@@ -595,10 +595,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "因为可能性对于确定就是没有意义的。",
 			typewriter = {
 				speed = 0.05,
@@ -684,8 +684,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "紫发女士抿了抿嘴角，不置可否。",
@@ -776,10 +776,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -790,10 +790,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不完全。",
 			typewriter = {
 				speed = 0.05,
@@ -856,10 +856,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只要你得到了思考的环境，你就能逐步有所发现——不是么？",
 			typewriter = {
 				speed = 0.05,
@@ -870,10 +870,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900465,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，探讨时间该结束了，接下来是选择的时间。",
 			typewriter = {
 				speed = 0.05,
@@ -897,9 +897,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……",
 			typewriter = {
 				speed = 0.05,

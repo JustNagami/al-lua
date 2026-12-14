@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				rant = 7000,
-				target = "TargetSelf",
-				skill_id = 801760
+				skill_id = 801760,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -25,12 +25,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 801762,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801762,
+	color = "red",
 	icon = 801760,
 	last_effect = ""
 }

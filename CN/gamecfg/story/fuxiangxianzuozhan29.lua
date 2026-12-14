@@ -1,20 +1,20 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "FUXIANGXIANZUOZHAN29",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "FUXIANGXIANZUOZHAN29",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "尽管黑白色的身影借助夜色的掩护一面灵巧的闪避着炮火，一面持续发动着轰击。",
+			bgm = "battle-seiren-theme",
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
 			dir = 1,
-			bgm = "battle-seiren-theme",
+			say = "尽管黑白色的身影借助夜色的掩护一面灵巧的闪避着炮火，一面持续发动着轰击。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -30,9 +30,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
+			dir = 1,
 			say = "尽管水面与空气都在激烈的震荡，蓝色的巨大屏障却依然纹丝不动的矗立在海面上。",
 			typewriter = {
 				speed = 0.05,
@@ -47,11 +47,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 403090,
 			dir = 1,
+			soundeffect = "event:/battle/boom2",
+			actor = 403090,
 			nameColor = "#a9f548",
 			say = "这——也——太——硬——了——吧————！！！！",
-			soundeffect = "event:/battle/boom2",
 			flashN = {
 				color = {
 					1,
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:453}",
+			side = 2,
 			bgName = "bg_fuxiangxian_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -131,9 +131,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_fuxiangxian_5",
+			dir = 1,
 			say = "突然水面之下出现了数十根机械链臂从四面八方向{namecode:453}缠绕而来。",
 			typewriter = {
 				speed = 0.05,
@@ -145,9 +145,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_fuxiangxian_5",
+			dir = 1,
 			say = "不过总算在千钧一发之际被勉强躲开了……",
 			typewriter = {
 				speed = 0.05,
@@ -181,8 +181,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "构建者",
+			side = 1,
 			bgName = "bg_fuxiangxian_5",
 			nameColor = "#ff5c5c",
 			dir = 1,
@@ -197,13 +197,13 @@ return {
 			}
 		},
 		{
-			actorName = "{namecode:453}",
 			side = 2,
 			bgName = "bg_fuxiangxian_5",
-			nameColor = "#a9f548",
+			actorName = "{namecode:453}",
 			dir = 1,
-			say = "喂，还是想逃跑么！都说了不可能了，啊啊啊！这些东西好碍事！",
 			soundeffect = "event:/battle/boom2",
+			nameColor = "#a9f548",
+			say = "喂，还是想逃跑么！都说了不可能了，啊啊啊！这些东西好碍事！",
 			flashN = {
 				color = {
 					1,
@@ -254,8 +254,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 407030,
 			dir = 1,
+			actor = 407030,
 			nameColor = "#a9f548",
 			say = "{namecode:454}，立刻进行回避。",
 			typewriter = {
@@ -271,8 +271,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 406010,
 			dir = 1,
+			actor = 406010,
 			nameColor = "#a9f548",
 			say = "这些东西的清理交给我们，让塞壬感受一下铁血航空舰队的威力！",
 			typewriter = {
@@ -288,8 +288,8 @@ return {
 			paintingNoise = false,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 403090,
 			dir = 1,
+			actor = 403090,
 			nameColor = "#a9f548",
 			say = "那就拜托你们了~！",
 			typewriter = {
@@ -302,11 +302,11 @@ return {
 			}
 		},
 		{
-			say = "轰————————！",
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
 			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			say = "轰————————！",
 			flashN = {
 				color = {
 					1,
@@ -357,8 +357,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 900230,
 			dir = 1,
+			actor = 900230,
 			nameColor = "#ff5c5c",
 			say = "………………………………",
 			typewriter = {
@@ -389,8 +389,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -399,11 +399,11 @@ return {
 			}
 		},
 		{
-			say = "轰————————！",
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
 			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			say = "轰————————！",
 			flashN = {
 				color = {
 					1,
@@ -499,11 +499,11 @@ return {
 			}
 		},
 		{
-			actor = 601020,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 601020,
+			nameColor = "#a9f548",
 			say = "没想到这次出行居然会遇到这么刺激的事……就算是巨兽狩猎在下也会竭尽全力的！",
 			typewriter = {
 				speed = 0.05,
@@ -515,8 +515,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -528,8 +528,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 401280,
 			dir = 1,
+			actor = 401280,
 			nameColor = "#a9f548",
 			say = "还有我哦，{namecode:454}，我们都来支援你了！",
 			typewriter = {
@@ -542,8 +542,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -552,12 +552,12 @@ return {
 			}
 		},
 		{
-			actor = 403090,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 403090,
+			nameColor = "#a9f548",
 			say = "大家来的正好，四面进攻饱和打击，它的护盾快撑不住了！",
 			typewriter = {
 				speed = 0.05,

@@ -8,13 +8,13 @@ return {
 	},
 	scripts = {
 		{
-			tbActor = true,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_tb_room2",
-			actorName = "领航员-TB",
 			bgm = "story-richang-flexible",
+			tbActor = true,
 			actor = 1007,
-			nameColor = "#A9F548FF",
+			actorName = "领航员-TB",
 			hidePaintObj = true,
 			say = "（盯——）",
 			typewriter = {
@@ -22,17 +22,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -55,10 +55,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "bg_project_tb_room2",
-			actorName = "领航员-TB",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 1007,
-			nameColor = "#A9F548FF",
+			actorName = "领航员-TB",
 			hidePaintObj = true,
 			say = "不是……今天有新变化，{tb}，你看……",
 			typewriter = {
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_room2",
 			hidePaintObj = true,
 			say = "仔细绕着TB看了一圈，也没有发现外表上和之前有任何区别。",
@@ -105,10 +105,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_tb_room2",
-			actorName = "领航员-TB",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 1007,
-			nameColor = "#A9F548FF",
+			actorName = "领航员-TB",
 			hidePaintObj = true,
 			say = "……头发比之前短了五毫米。",
 			typewriter = {
@@ -117,8 +117,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_room2",
 			hidePaintObj = true,
 			say = "在那之后，TB就有些闷闷不乐。",

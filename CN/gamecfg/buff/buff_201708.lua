@@ -1,10 +1,10 @@
 return {
-	time = 27,
 	name = "2026莫斯科活动 发光的料理",
 	init_effect = "",
+	time = 27,
+	picture = "",
 	stack = 1,
 	id = 201708,
-	picture = "",
 	last_effect = "",
 	blink = {
 		1,
@@ -32,8 +32,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.03
+				number = 0.03,
+				attr = "damageRatioBullet"
 			}
 		}
 	}

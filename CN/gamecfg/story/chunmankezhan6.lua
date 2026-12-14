@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_128",
-			say = "夜深了，莫斯科的房间还亮着灯。",
 			bgm = "story-china",
+			say = "夜深了，莫斯科的房间还亮着灯。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,14 +27,14 @@ return {
 			}
 		},
 		{
-			actor = 703031,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 703031,
 			nameColor = "#A9F548FF",
 			say = "我推门进去，熟悉的木质棋盘前，她正撑着侧脸，指尖夹着一枚棋子，悬在半空。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -75,10 +75,10 @@ return {
 			bgName = "star_level_bg_128",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 703031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "这么晚还在研究棋局？",
 			typewriter = {
 				speed = 0.05,
@@ -176,10 +176,10 @@ return {
 			bgName = "star_level_bg_128",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 703031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "看来测试很顺利。",
 			typewriter = {
 				speed = 0.05,
@@ -249,10 +249,10 @@ return {
 			bgName = "star_level_bg_128",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 703031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "惊喜吗……我倒是看到了你在棋局里，特意为我设下的陷阱。",
 			typewriter = {
 				speed = 0.05,
@@ -286,42 +286,42 @@ return {
 			}
 		},
 		{
-			actor = 703031,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 703031,
 			nameColor = "#A9F548FF",
 			say = "我们继续落子，棋局悄然蔓延，无形的压力在格线间弥漫。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 703031,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 703031,
 			nameColor = "#A9F548FF",
 			say = "我拈起一枚黑子，在一处能巩固优势、却会令她中腹陷入苦战的位置，有了片刻迟疑。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 703031,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 703031,
 			nameColor = "#A9F548FF",
 			say = "这时，她的手忽然覆上我执子的手。那双手谈不上温暖，却如同拂面而来的微凉春风。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -427,14 +427,14 @@ return {
 			}
 		},
 		{
-			actor = 703031,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 703031,
 			nameColor = "#A9F548FF",
 			say = "她手指微微收拢，掌心的温度与我悄然交融。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

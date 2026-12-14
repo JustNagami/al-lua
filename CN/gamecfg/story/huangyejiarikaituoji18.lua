@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "奔跑在狭窄潮湿的隧道之中，后方是穷追不舍的、来自{namecode:98:明石}的追兵。",
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -41,9 +41,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "呼…呼……！也就是说……",
 			typewriter = {
@@ -57,9 +57,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "沙尘暴也好、诅咒也好、还是我们会忘记这些事情也好，全都是算计好的？！",
 			typewriter = {
@@ -88,9 +88,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "这样一来没有钱又离不开的话，就只能留在这个小镇上生活了……",
 			typewriter = {
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "在临近出口时，终于顺利甩开了{namecode:98:明石}的追兵。",
@@ -166,28 +166,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_160",
+			bgm = "story-richang-westdaily",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "将在矿洞中的所见所闻向匹兹堡等人和盘托出。",
-			bgm = "story-richang-westdaily",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "绿色猫咪不知何时出现在了酒馆之中，身旁全都是她在矿洞工坊中派出来追击我们的“追兵”。",
@@ -309,12 +309,12 @@ return {
 			}
 		},
 		{
-			mode = 1,
-			stopbgm = true,
 			bgName = "bg_westdaily_cg3",
+			stopbgm = true,
+			mode = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "印第安纳话音刚落，枪声便在酒馆内炸响。",
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "匹兹堡和印第安纳两人的动作快如闪电，同时拔出了各自的左轮手枪。",
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "匹兹堡&印第安纳",
+			side = 1,
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -385,8 +385,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "砰！砰！",
@@ -396,8 +396,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "两声枪响几乎同时响起，{namecode:98:明石}派出的两个“追兵”应声倒地。",
@@ -407,8 +407,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "连带着酒馆中的桌椅也倒做一团。",
@@ -418,8 +418,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "贝尔",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "酒馆女招待",
 			dir = 1,
@@ -432,8 +432,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "法戈",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "友好的牧场主",
 			dir = 1,
@@ -446,8 +446,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "大黄蜂",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
@@ -460,8 +460,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "鲱鱼",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "边境快枪手",
 			dir = 1,
@@ -474,8 +474,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "大黄蜂",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
@@ -488,8 +488,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "利托里奥",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "为正统披萨而战的食客A",
 			dir = 1,
@@ -502,8 +502,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "维托里奥·维内托",
+			side = 2,
 			bgName = "bg_westdaily_cg3",
 			factiontag = "为正统披萨而战的食客B",
 			hidePaintObj = true,
@@ -515,8 +515,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "枪战点燃了矛盾的引线，酒馆中其他人也开始了混战。",
@@ -526,8 +526,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "子弹在空中划出一道道的轨迹，酒瓶碎裂声、桌椅倒塌声不绝于耳。",
@@ -537,8 +537,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_westdaily_cg3",
 			hidePaintObj = true,
 			say = "当最后一声枪响落下，黎明已至，酒馆中也重归平静。",
@@ -550,9 +550,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_178",
 			factiontag = "野心勃勃的商人",
 			dir = 1,
+			bgName = "star_level_bg_178",
 			bgm = "story-richang-5",
 			actor = 312010,
 			nameColor = "#FF9B93",
@@ -563,17 +563,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -671,11 +671,11 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "star_level_bg_178",
 			factiontag = "野心勃勃的商人",
 			dir = 1,
+			actor = 312010,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "还有许多商机等待着{namecode:98:明石}去发掘喵……！",
@@ -700,8 +700,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "匹兹堡一边说着，一边系紧了{namecode:98:明石}手腕上的绳子。",
@@ -716,9 +716,9 @@ return {
 			bgName = "star_level_bg_178",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "指挥官呢，接下来有什么打算？",
 			typewriter = {
@@ -747,9 +747,9 @@ return {
 			bgName = "star_level_bg_178",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "说的也是哦！如果是指挥官当镇长的话，这里一定会成为传奇小镇吧~",
 			typewriter = {
@@ -776,9 +776,9 @@ return {
 			bgName = "star_level_bg_178",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "欸？",
 			typewriter = {
@@ -800,8 +800,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "将目光投向远方。阳光之下，小镇中曾经破败的房屋似乎焕发出了新的生机。",
@@ -869,8 +869,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "从印第安纳手中接过缰绳，熟练地翻身上马。",
@@ -880,8 +880,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "轻轻一踢马腹后，它便向前小跑起来。",
@@ -891,8 +891,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "小镇的轮廓渐渐消失在身后，而前方的道路依旧漫长而未知。",
@@ -902,8 +902,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "但是，那又有什么关系呢？",
@@ -922,9 +922,9 @@ return {
 			}
 		},
 		{
-			spacing = 35,
 			mode = 6,
 			time = 15,
+			spacing = 35,
 			bgName = "star_level_bg_178",
 			layout = {
 				{
@@ -1155,17 +1155,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

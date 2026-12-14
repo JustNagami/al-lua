@@ -1,31 +1,31 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUZHEDETIANPING6",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUZHEDETIANPING6",
 	fadein = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
+			say = "博览会主会场·大剧场附近",
 			stopbgm = true,
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgm = "story-clemenceau-judgement",
-			say = "博览会主会场·大剧场附近",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_underheaven_0",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "砰————————！",
-			soundeffect = "event:/battle/boom2",
 			flashN = {
 				color = {
 					1,
@@ -74,10 +74,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301290,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔啊啊啊啊！好、好险……{namecode:175}阁下，你还好么！",
 			painting = {
 				alpha = 0.3,
@@ -92,10 +92,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……总算在千钧一发之际躲开了。",
 			painting = {
 				alpha = 0.3,
@@ -110,10 +110,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这是什么东西……从哪里杀出来的？",
 			painting = {
 				alpha = 0.3,
@@ -138,12 +138,12 @@ return {
 			}
 		},
 		{
-			actor = 301290,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301290,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "请冷静一下，阿尔弗雷多阁下！",
 			painting = {
 				alpha = 0.3,
@@ -167,12 +167,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
-			soundeffect = "event:/ui/kuaimen",
 			say = "咔嚓————（拍照声）",
+			soundeffect = "event:/ui/kuaimen",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -205,12 +205,12 @@ return {
 			}
 		},
 		{
-			actor = 301290,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301290,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不，我也要留下！两个人比一个人胜算大！",
 			painting = {
 				alpha = 0.3,
@@ -225,10 +225,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301290,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:175}阁下快回去保护{namecode:182}大人！这里就由我们来处理！",
 			painting = {
 				alpha = 0.3,
@@ -243,10 +243,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………处理个鬼啊，你们两个笨蛋小笼包！",
 			painting = {
 				alpha = 0.3,
@@ -258,8 +258,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
 			hidePaintObj = true,
 			say = "不知道是气是笑的{namecode:175}将{namecode:18}与阿尔弗雷多横抄起来，一边夹住一个，猛地朝远方跑去。",
@@ -312,17 +312,17 @@ return {
 				number = 2
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -336,8 +336,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_cg2",
 			hidePaintObj = true,
 			say = "下一瞬间，巨大的机械腿从空中落下，掀起了漫天烟幕。",
@@ -347,8 +347,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_cg2",
 			hidePaintObj = true,
 			say = "与此同时————",
@@ -361,10 +361,10 @@ return {
 			expression = 2,
 			side = 1,
 			bgName = "bg_underheaven_cg2",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "孟菲斯",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，您怎么停下来了？",
 			painting = {
 				alpha = 0.3,
@@ -376,8 +376,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_cg2",
 			hidePaintObj = true,
 			say = "指向一旁正在撤退的阿尔弗雷多等人——",
@@ -393,12 +393,12 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "孟菲斯",
+			side = 1,
 			bgName = "bg_underheaven_cg2",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……如果是您的决定的话，我明白了。",
 			painting = {
 				alpha = 0.3,
@@ -413,10 +413,10 @@ return {
 			expression = 2,
 			side = 1,
 			bgName = "bg_underheaven_cg2",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "孟菲斯",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "海伦娜，向埃塞克斯提供轰炸坐标。",
 			painting = {
 				alpha = 0.3,
@@ -428,12 +428,12 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "孟菲斯",
+			side = 1,
 			bgName = "bg_underheaven_cg2",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "然后……",
 			painting = {
 				alpha = 0.3,
@@ -448,10 +448,10 @@ return {
 			expression = 2,
 			side = 1,
 			bgName = "bg_underheaven_cg2",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "孟菲斯",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那边正在跑路的三个人！快到这边来，我们掩护你！",
 			painting = {
 				alpha = 0.3,
@@ -463,12 +463,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_underheaven_cg2",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————————！",
-			soundeffect = "event:/battle/boom2",
 			flashN = {
 				color = {
 					1,
@@ -514,12 +514,12 @@ return {
 			}
 		},
 		{
-			side = 0,
 			actorName = "{namecode:18}",
+			side = 0,
 			bgName = "bg_underheaven_cg2",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "噢噢！万分感谢！",
 			painting = {
 				alpha = 0.3,
@@ -534,10 +534,10 @@ return {
 			expression = 1,
 			side = 0,
 			bgName = "bg_underheaven_cg2",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "{namecode:18}",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:175}阁下、阿尔弗雷多阁下，我们有支援了！",
 			painting = {
 				alpha = 0.3,
@@ -552,10 +552,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_underheaven_cg2",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "{namecode:175}",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你是……白鹰的孟菲斯？",
 			painting = {
 				alpha = 0.3,
@@ -567,8 +567,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "阿尔弗雷多",
+			side = 2,
 			bgName = "bg_underheaven_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -582,10 +582,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_underheaven_cg2",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "{namecode:175}",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……嗯，顾不了那么多了，先脱离眼前的困境再说。",
 			painting = {
 				alpha = 0.3,

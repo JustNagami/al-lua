@@ -28,14 +28,14 @@ return {
 	{},
 	{},
 	{},
-	time = 10,
 	name = "",
 	init_effect = "",
-	color = "red",
+	id = 150795,
+	time = 10,
 	picture = "",
 	desc = "航速降低",
 	stack = 1,
-	id = 150795,
+	color = "red",
 	icon = 150790,
 	last_effect = ""
 }

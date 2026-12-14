@@ -188,8 +188,8 @@ function var_0_0.Register(arg_6_0)
 			arg_15_0()
 		else
 			pg.MsgboxMgr.GetInstance():ShowMsgBox({
-				zIndex = -100,
 				hideNo = false,
+				zIndex = -100,
 				content = i18n("battle_preCombatLayer_quest_leaveFleet", arg_15_2:getConfigTable().name),
 				onYes = arg_15_1,
 				onNo = arg_15_0

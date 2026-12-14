@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_148",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "时间一天天过去，更好的时机并没有出现。",
+			bgName = "star_level_bg_148",
 			bgm = "story-wanderingcity-future",
+			say = "时间一天天过去，更好的时机并没有出现。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "反而几天前还空荡荡的战术面板上，如今密密麻麻地布满了代表追踪过来的玩家信号。",
@@ -42,10 +42,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302281,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "游戏里怎么突然出现了这么多的玩家？",
 			typewriter = {
 				speed = 0.05,
@@ -56,10 +56,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官……东部、西部街区出现大规模玩家集群移动，北侧高速公路也被封锁了。",
 			typewriter = {
 				speed = 0.05,
@@ -70,10 +70,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "她们不像是在搜索，而是准备……收网了。",
 			typewriter = {
 				speed = 0.05,
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "仿佛是为了印证她的话，安全屋外响起了密集的脚步声，紧接着门被打开了一条缝隙，光——照了进来。",
@@ -105,14 +105,14 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_148",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_148",
 			spacing = 30,
 			soundeffect = "event:/ui/didi",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -152,8 +152,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "伴随系统广播，窗外隐约传来更加喧闹的声浪。",
@@ -215,11 +215,11 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -253,20 +253,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "意识回归现实，耳边传来的不是系统的余韵，而是清脆悦耳的“叮咚”声。",
+			bgName = "bg_story_task_2",
 			bgm = "story-richang-1",
+			say = "意识回归现实，耳边传来的不是系统的余韵，而是清脆悦耳的“叮咚”声。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -290,10 +290,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "看到了~新上架的游戏数字藏品，三秒钟就售罄了~",
 			typewriter = {
 				speed = 0.05,
@@ -317,10 +317,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呀？！指、指挥官你怎么醒？不对，测试辛苦了喵！",
 			typewriter = {
 				speed = 0.05,
@@ -344,10 +344,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "也、也不是一开始就是喵——",
 			typewriter = {
 				speed = 0.05,
@@ -371,10 +371,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没问题喵！指挥官大人，请相信{namecode:98:明石}的商业信誉喵！",
 			typewriter = {
 				speed = 0.05,
@@ -382,11 +382,11 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

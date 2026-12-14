@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = -500
+				number = -500,
+				attr = "loadSpeed"
 			}
 		},
 		{
@@ -18,8 +18,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = -500
+				number = -500,
+				attr = "attackRating"
 			}
 		}
 	},
@@ -32,8 +32,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = -500
+					number = -500,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -43,34 +43,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -500
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "loadSpeed",
-					number = -550
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "attackRating",
-					number = -550
+					number = -500,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -84,8 +58,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = -600
+					number = -550,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -95,8 +69,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -600
+					number = -550,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -110,8 +84,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = -650
+					number = -600,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -121,8 +95,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -650
+					number = -600,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -136,8 +110,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = -700
+					number = -650,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -147,8 +121,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -700
+					number = -650,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -162,8 +136,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = -750
+					number = -700,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -173,8 +147,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -750
+					number = -700,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -188,8 +162,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = -800
+					number = -750,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -199,8 +173,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -800
+					number = -750,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -214,8 +188,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = -850
+					number = -800,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -225,8 +199,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -850
+					number = -800,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -240,8 +214,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = -900
+					number = -850,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -251,8 +225,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -900
+					number = -850,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -266,8 +240,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = -1000
+					number = -900,
+					attr = "loadSpeed"
 				}
 			},
 			{
@@ -277,15 +251,41 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = -1000
+					number = -900,
+					attr = "attackRating"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "上浮后炮击命中效果",
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = -1000,
+					attr = "loadSpeed"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = -1000,
+					attr = "attackRating"
+				}
+			}
+		}
+	},
 	time = 15,
+	name = "上浮后炮击命中效果",
+	init_effect = "",
 	picture = "",
 	desc = "敌方属性下降",
 	stack = 1,

@@ -4,10 +4,10 @@ return {
 	map = {},
 	scripts = {
 		{
+			say = "我从随身小包里拿出一小把羊爱吃的饲料，慢慢靠近了咩咩羊。",
+			withoutIcon = true,
 			withoutName = true,
 			camera = "StoryCameraSideTask1",
-			withoutIcon = true,
-			say = "我从随身小包里拿出一小把羊爱吃的饲料，慢慢靠近了咩咩羊。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -27,17 +27,17 @@ return {
 			}
 		},
 		{
+			say = "好了，听话……没事了，我们回家。",
 			animation = "nod",
 			characterId = 0,
-			say = "好了，听话……没事了，我们回家。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "回去找梅莉吧。",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

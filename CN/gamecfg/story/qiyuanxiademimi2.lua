@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_502",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "光芒消散后，我出现在了厚重的大门前。",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "大门属于一座宏伟的礼堂，礼堂之后，则矗立着一座刺破云雾的洁白尖塔。",
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "翻开随我一同而来的攻略书，在最初的几页基本情报介绍之后，原本空白的纸张中居然出现了一行行全新的文字。",
@@ -87,11 +87,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
-			actorName = "魔法圣典",
 			nameColor = "#A9F548FF",
-			say = "【地点】乌洛波洛斯魔法学院，一座培养了无数优秀魔法师，在魔法界享有盛誉的顶级学院。",
 			hideRecordIco = true,
+			actorName = "魔法圣典",
+			hidePaintObj = true,
+			say = "【地点】乌洛波洛斯魔法学院，一座培养了无数优秀魔法师，在魔法界享有盛誉的顶级学院。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -124,10 +124,10 @@ return {
 			}
 		},
 		{
-			say = "【当前任务】进入礼堂，参加乌洛波洛斯魔法学院第91届毕业生的毕业典礼。",
 			side = 2,
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
+			say = "【当前任务】进入礼堂，参加乌洛波洛斯魔法学院第91届毕业生的毕业典礼。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -147,27 +147,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_507",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_507",
 			say = "推开厚重的木门，座无虚席的礼堂中，周围的欢呼声此起彼伏。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -242,11 +242,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			actorName = "魔法圣典",
 			nameColor = "#A9F548FF",
-			say = "【人物】迪凯纳：你的同学，乌洛波洛斯魔法学院第91届优秀毕业生之一。",
 			hideRecordIco = true,
+			actorName = "魔法圣典",
+			hidePaintObj = true,
+			say = "【人物】迪凯纳：你的同学，乌洛波洛斯魔法学院第91届优秀毕业生之一。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -266,10 +266,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "早上好？",
 			typewriter = {
 				speed = 0.05,
@@ -280,10 +280,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 803030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "现在早就已经过了悠闲打招呼的时间了。",
 			typewriter = {
 				speed = 0.05,
@@ -294,10 +294,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "【人物】迪凯纳：你的同学，乌洛波洛斯魔法学院第91届优秀毕业生之一。",
 			typewriter = {
 				speed = 0.05,
@@ -308,10 +308,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 803030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咳、你这是睡过头了么，突然在说什么呢？",
 			typewriter = {
 				speed = 0.05,
@@ -322,10 +322,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 803030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "快跟我来，毕业典礼要开始了。",
 			typewriter = {
 				speed = 0.05,
@@ -333,8 +333,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "迪凯纳拉着我穿过人群，来到了专属第91届毕业生的座位。",
@@ -347,10 +347,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官！这里这里！人家专门为你留了个好位置哦！",
 			typewriter = {
 				speed = 0.05,
@@ -361,11 +361,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			actorName = "魔法圣典",
 			nameColor = "#A9F548FF",
-			say = "【人物】大胆，你的同学，乌洛波洛斯魔法学院第91届优秀毕业生之一。",
 			hideRecordIco = true,
+			actorName = "魔法圣典",
+			hidePaintObj = true,
+			say = "【人物】大胆，你的同学，乌洛波洛斯魔法学院第91届优秀毕业生之一。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -387,11 +387,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			actorName = "魔法圣典",
 			nameColor = "#A9F548FF",
-			say = "【人物】迪盖·特鲁因，你的同学，乌洛波洛斯魔法学院第91届优秀毕业生之一。",
 			hideRecordIco = true,
+			actorName = "魔法圣典",
+			hidePaintObj = true,
+			say = "【人物】迪盖·特鲁因，你的同学，乌洛波洛斯魔法学院第91届优秀毕业生之一。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -411,10 +411,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今天来的人都是毕业生么？",
 			typewriter = {
 				speed = 0.05,
@@ -422,13 +422,13 @@ return {
 			}
 		},
 		{
-			actor = 801050,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 801050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不全是哦！低年级的学生代表也会在观众席那边观礼的——",
 			typewriter = {
 				speed = 0.05,
@@ -439,10 +439,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "【人物】大胆，你的同学，乌洛波洛斯魔法学院……",
 			typewriter = {
 				speed = 0.05,
@@ -465,12 +465,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
-			say = "——砰！",
 			soundeffect = "event:/battle/firework",
+			side = 2,
+			say = "——砰！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -483,8 +483,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
 			say = "一串烟花在礼堂上空绚烂绽放。",
@@ -494,10 +494,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_507",
 			hidePaintObj = true,
+			side = 2,
 			say = "漫步登上演讲台的黑色身影，用这个简单的魔法瞬间集中了礼堂中所有人的注意力。",
 			typewriter = {
 				speed = 0.05,
@@ -514,11 +514,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			actorName = "魔法圣典",
 			nameColor = "#A9F548FF",
-			say = "【人物】克莱蒙梭，乌洛波洛斯魔法学院历代最年轻的校长，同时也是魔法界最年轻的大魔法师。",
 			hideRecordIco = true,
+			actorName = "魔法圣典",
+			hidePaintObj = true,
+			say = "【人物】克莱蒙梭，乌洛波洛斯魔法学院历代最年轻的校长，同时也是魔法界最年轻的大魔法师。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -528,11 +528,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
-			actorName = "魔法圣典",
 			nameColor = "#A9F548FF",
-			say = "【特别备注】请不要让她得知本圣典的存在。",
 			hideRecordIco = true,
+			actorName = "魔法圣典",
+			hidePaintObj = true,
+			say = "【特别备注】请不要让她得知本圣典的存在。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -565,29 +565,29 @@ return {
 			}
 		},
 		{
-			actor = 905020,
-			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 905020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "魔法学院的第91届优秀毕业生们，野心勃勃想要干出一番大事业的无名之辈们——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -626,10 +626,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你可以加入皇家魔法部，成为一位优秀的公务员，福利包括终身编制和议会认证头衔。",
 			typewriter = {
 				speed = 0.05,
@@ -640,10 +640,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当然，还有那间充作交通工具，祖传且漏雨的红色电话亭。",
 			typewriter = {
 				speed = 0.05,
@@ -667,10 +667,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "凭借你这几年在学院里学到的专业知识，在奇渊物资交易界大展拳脚。",
 			typewriter = {
 				speed = 0.05,
@@ -694,10 +694,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "经过五年严格的修习，你将能娴熟救治那些从奇渊深层负伤归来的同伴。",
 			typewriter = {
 				speed = 0.05,
@@ -721,10 +721,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以，最引人瞩目、最诱人，同时也最能获得成功的职业方向，便是探索奇渊。",
 			typewriter = {
 				speed = 0.05,
@@ -735,10 +735,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但请记住——",
 			typewriter = {
 				speed = 0.05,
@@ -759,27 +759,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_507",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_507",
 			say = "毕业典礼在热烈的掌声中落下了帷幕。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -814,10 +814,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这一刻终于还是来了……",
 			typewriter = {
 				speed = 0.05,
@@ -828,10 +828,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我已经迫不及待了，不知道今年会被分到什么任务呢~！",
 			typewriter = {
 				speed = 0.05,
@@ -852,28 +852,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_501",
+			bgm = "theme-clemenceau",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "乌洛波洛斯魔法学院·校长办公室",
-			bgm = "theme-clemenceau",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -897,10 +897,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我想你们应该已经猜到被我召集的原因了？",
 			typewriter = {
 				speed = 0.05,
@@ -911,11 +911,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
-			actorName = "魔法圣典",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "魔法圣典",
+			hidePaintObj = true,
 			say = "【人物补充】克莱蒙梭，除了是乌洛波洛斯魔法学院校长之外，还是恩泽城议会主席团成员与古精灵王国历史研究专家。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -925,11 +925,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
-			actorName = "魔法圣典",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "魔法圣典",
+			hidePaintObj = true,
 			say = "也是唯一一位全面探索奇渊第三平台后，成功返回的大魔法师。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -939,11 +939,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
-			actorName = "魔法圣典",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "魔法圣典",
+			hidePaintObj = true,
 			say = "【地点】恩泽城：被奇渊环绕的魔法之城，百年前在古王国首都的废墟上重建复兴，后续为探索奇渊培养了不少优秀探索队。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -953,11 +953,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
-			actorName = "魔法圣典",
 			nameColor = "#A9F548FF",
-			say = "【地点】奇渊：两百年前的因不明天灾而形成的三层深渊，危险魔物与丰厚资源并存之地。",
 			hideRecordIco = true,
+			actorName = "魔法圣典",
+			hidePaintObj = true,
+			say = "【地点】奇渊：两百年前的因不明天灾而形成的三层深渊，危险魔物与丰厚资源并存之地。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -980,10 +980,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "每一届毕业生中，都会有一支被冠以年级之名的特殊奇渊探索队。",
 			typewriter = {
 				speed = 0.05,
@@ -1020,10 +1020,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "小队指挥官由{playername}担任，副指挥官由迪凯纳担任。",
 			typewriter = {
 				speed = 0.05,
@@ -1047,10 +1047,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你们在奇渊第二平台中调查的时间应当不短于60天，但是也不可以超过90天。",
 			typewriter = {
 				speed = 0.05,
@@ -1087,10 +1087,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_501",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一同加油吧~！",
 			typewriter = {
 				speed = 0.05,

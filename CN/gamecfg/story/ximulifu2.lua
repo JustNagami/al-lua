@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "XIMULIFU2",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "XIMULIFU2",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"祈愿与祝福之宴\n\n<size=45>二　重逢的举杯</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "港区·宴会场地",
 			side = 2,
 			bgName = "star_level_bg_115",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "bsm-5",
+			say = "港区·宴会场地",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -85,8 +85,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_115",
-			actor = 405011,
 			dir = 1,
+			actor = 405011,
 			nameColor = "#a9f548",
 			say = "前面就说过了吧，不用这么拘谨，叫我{namecode:435}就好，{namecode:408}",
 			typewriter = {
@@ -102,8 +102,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
-			actor = 401234,
 			dir = 1,
+			actor = 401234,
 			nameColor = "#a9f548",
 			say = "是、是！{namecode:435}…小姐！",
 			typewriter = {
@@ -116,8 +116,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 15,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -142,11 +142,11 @@ return {
 			}
 		},
 		{
-			actor = 405011,
+			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
 			withoutActorName = true,
-			dir = 1,
+			actor = 405011,
 			nameColor = "#a9f548",
 			say = "在铁血舰队的簇拥之下，身着礼服的{namecode:435}向这边走来",
 			typewriter = {
@@ -162,8 +162,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_115",
-			actor = 405011,
 			dir = 1,
+			actor = 405011,
 			nameColor = "#a9f548",
 			say = "指挥官今天能来参加我们铁血主办的宴会，不胜感谢",
 			typewriter = {
@@ -176,9 +176,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
+			dir = 1,
 			say = "与平时不同，今天的{namecode:435}声音中透露着一股威严",
 			typewriter = {
 				speed = 0.05,
@@ -257,8 +257,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_115",
-			actor = 107071,
 			dir = 1,
+			actor = 107071,
 			nameColor = "#a9f548",
 			say = "哎呀，难得的放松机会嘛，那么拘谨岂不是太无趣了～你说是吧，指挥官～",
 			typewriter = {
@@ -274,8 +274,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_115",
-			actor = 107071,
 			dir = 1,
+			actor = 107071,
 			nameColor = "#a9f548",
 			say = "实际上我还特意准备了这个呢！嘿嘿，庆祝用的香槟酒～",
 			typewriter = {
@@ -307,8 +307,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_115",
-			actor = 107051,
 			dir = 1,
+			actor = 107051,
 			nameColor = "#a9f548",
 			say = "那么就…为了这美好的重逢与邂逅，干杯吧！",
 			typewriter = {
@@ -321,12 +321,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "众人",
+			side = 2,
 			bgName = "star_level_bg_115",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			nameColor = "#a9f548",
 			say = "干杯～",
 			typewriter = {
 				speed = 0.05,

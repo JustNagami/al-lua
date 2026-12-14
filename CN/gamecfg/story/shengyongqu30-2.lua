@@ -1,18 +1,18 @@
 return {
-	id = "SHENGYONGQU30-2",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "SHENGYONGQU30-2",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
+			soundeffect = "event:/battle/boom2",
 			actor = 999010,
 			nameColor = "#ff5c5c",
-			dir = 1,
 			say = "…………",
-			soundeffect = "event:/battle/boom2",
 			flashN = {
 				color = {
 					1,
@@ -63,8 +63,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 807010,
 			dir = 1,
+			actor = 807010,
 			say = "一个人跟我们对抗了那么久，居然毫发无损…？！",
 			typewriter = {
 				speed = 0.05,
@@ -79,8 +79,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "至少要拖住她，直到游击舰队将阿尔及利亚她们拦截到安全的地方去！",
 			typewriter = {
 				speed = 0.05,
@@ -95,8 +95,8 @@ return {
 			expression = 3,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actor = 999010,
 			dir = 1,
+			actor = 999010,
 			say = "时间到了。",
 			typewriter = {
 				speed = 0.05,
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			nameColor = "#a9f548",
 			dir = 1,
 			say = "滋---滋-----",
@@ -126,8 +126,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 801040,
 			dir = 1,
+			actor = 801040,
 			say = "黎塞留，能听到么！我们在追击的时候突然遇到了重樱潜艇拦截。",
 			typewriter = {
 				speed = 0.05,
@@ -142,8 +142,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 801040,
 			dir = 1,
+			actor = 801040,
 			say = "因为反潜设备都在刚才的战斗中被打坏了，我们很难在应付鱼雷的同时继续进行追击了！",
 			typewriter = {
 				speed = 0.05,
@@ -158,8 +158,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 802020,
 			dir = 1,
+			actor = 802020,
 			say = "反潜设备…啊！我的反潜设备也在之前的战斗里受伤了！原来这才是沃克兰那次突袭的目标么！",
 			typewriter = {
 				speed = 0.05,
@@ -189,8 +189,8 @@ return {
 			expression = 8,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 807010,
 			dir = 1,
+			actor = 807010,
 			say = "…看来现在不需要拖延时间了。",
 			typewriter = {
 				speed = 0.05,
@@ -205,8 +205,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "游击舰队，立即返航。不要继续追击了…………",
 			typewriter = {
 				speed = 0.05,
@@ -221,8 +221,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 801040,
 			dir = 1,
+			actor = 801040,
 			say = "是……",
 			typewriter = {
 				speed = 0.05,
@@ -237,8 +237,8 @@ return {
 			expression = 3,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actor = 999010,
 			dir = 1,
+			actor = 999010,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -253,8 +253,8 @@ return {
 			expression = 5,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actor = 999010,
 			dir = 1,
+			actor = 999010,
 			say = "黎塞留，原鸢尾教国的枢机主教，维希教廷的叛教者。",
 			typewriter = {
 				speed = 0.05,
@@ -284,8 +284,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "维希教廷司令部给我的电文……？",
 			typewriter = {
 				speed = 0.05,
@@ -300,8 +300,8 @@ return {
 			expression = 5,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actor = 999010,
 			dir = 1,
+			actor = 999010,
 			say = "“姐姐，我们究竟是制造死亡的兵器，还是守护国土的英雄呢”",
 			typewriter = {
 				speed = 0.05,
@@ -330,9 +330,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			actor = 805010,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "…………？！！！",
 			dialogShake = {
 				speed = 0.09,
@@ -351,9 +351,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			actor = 805010,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "你是从哪儿知道这句话的？！这封电文是司令部的哪个人发的！",
 			typewriter = {
 				speed = 0.05,
@@ -365,8 +365,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -378,8 +378,8 @@ return {
 			expression = 3,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actor = 999010,
 			dir = 1,
+			actor = 999010,
 			say = "电文来自，维希教廷舰队总旗舰，{namecode:523}。",
 			typewriter = {
 				speed = 0.05,
@@ -393,9 +393,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			actor = 805010,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "………………………………………！",
 			dialogShake = {
 				speed = 0.09,
@@ -460,8 +460,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "…只是拖走{namecode:523}的残骸还不够…铁血…她们究竟对{namecode:523}做了什么！",
 			typewriter = {
 				speed = 0.05,
@@ -476,8 +476,8 @@ return {
 			expression = 3,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actor = 999010,
 			dir = 1,
+			actor = 999010,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -506,9 +506,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 805010,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "等、等等！别走，告诉我{namecode:523}究竟发生什么事了！",
 			typewriter = {
 				speed = 0.05,
@@ -520,8 +520,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -530,8 +530,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "加斯科涅无视了黎塞留的阻拦，在炮火与子弹的间隙中灵活地游走着，渐渐向远方驶去。",
 			typewriter = {
 				speed = 0.05,
@@ -561,8 +561,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "……全体注意，停止追击吧。",
 			typewriter = {
 				speed = 0.05,
@@ -622,8 +622,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "……大概这只是一场实验。",
 			typewriter = {
 				speed = 0.05,
@@ -653,8 +653,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "至于加斯科涅…恐怕她的真正任务是负责记录实验结果，运送特殊的心智魔方，以及在后方督战吧…",
 			typewriter = {
 				speed = 0.05,
@@ -669,8 +669,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "我们的整个行动，从计划之初到实际执行，每一个环节都被对方算计了。",
 			typewriter = {
 				speed = 0.05,
@@ -685,8 +685,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 807010,
 			dir = 1,
+			actor = 807010,
 			say = "除了你之外，我可不记的教廷里还有这么厉害的人物存在啊…",
 			typewriter = {
 				speed = 0.05,
@@ -716,8 +716,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 802020,
 			dir = 1,
+			actor = 802020,
 			say = "与铁血一起用自己的同胞做实验…没想到教廷的高层已经堕落到了这种地步。",
 			typewriter = {
 				speed = 0.05,
@@ -729,8 +729,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "黎塞留",
+			side = 2,
 			bgName = "bg_qiongding_7",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -745,8 +745,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "黎塞留",
+			side = 2,
 			bgName = "bg_qiongding_7",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -761,8 +761,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "黎塞留",
+			side = 2,
 			bgName = "bg_qiongding_7",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -777,8 +777,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "黎塞留",
+			side = 2,
 			bgName = "bg_qiongding_7",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -793,9 +793,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_qiongding_7",
+			dir = 1,
 			say = "昔日光辉雄伟的圣堂，如今在一片火海中燃烧着。",
 			typewriter = {
 				speed = 0.05,
@@ -807,9 +807,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_qiongding_7",
+			dir = 1,
 			say = "海面上燃烧着的机油和残骸，如同金属构成的荆棘一般环绕在圣堂四周。",
 			typewriter = {
 				speed = 0.05,
@@ -821,9 +821,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_qiongding_7",
+			dir = 1,
 			say = "在自由鸢尾的前方，今后还将充满着更多烈焰与荆棘吧。",
 			typewriter = {
 				speed = 0.05,
@@ -835,8 +835,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "黎塞留",
+			side = 2,
 			bgName = "bg_qiongding_7",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -851,17 +851,17 @@ return {
 			}
 		},
 		{
-			actor = 900239,
 			actorName = "？？？",
-			stopbgm = true,
 			side = 2,
 			dir = 1,
 			blackBg = true,
+			stopbgm = true,
+			actor = 900239,
 			nameColor = "#ffff4d",
 			say = "……哼，没想到…没想到还能有再次见到你的机会啊，我的姐姐。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

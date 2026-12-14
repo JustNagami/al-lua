@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_701",
+			bgm = "story-villaisland-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "别墅·露天烧烤区",
-			bgm = "story-villaisland-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			hidePaintObj = true,
 			say = "标枪架起便携小锅，专注地搅动着小锅里咕嘟冒泡的食物。阿蒂利奥则捧着碗坐在一旁，满脸期待。",
@@ -112,10 +112,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "有指挥官在，森林里的坏蛋都要害怕我们了哦！",
 			typewriter = {
 				speed = 0.05,
@@ -191,10 +191,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "阿蒂利奥没有带香料哦！",
 			typewriter = {
 				speed = 0.05,
@@ -218,10 +218,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸欸！兔子公爵……怎么变成两个了？还有黑兔子和白兔子也……",
 			typewriter = {
 				speed = 0.05,
@@ -245,10 +245,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "喂！你们在煮什么呐？！",
 			typewriter = {
 				speed = 0.05,
@@ -256,8 +256,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			hidePaintObj = true,
 			say = "富兰克林的一声大喝，瞬间让阿蒂利奥和标枪摆脱了晕乎乎的状态。",
@@ -283,10 +283,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "兔子公爵……变回一个了。",
 			typewriter = {
 				speed = 0.05,
@@ -297,10 +297,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这个蘑菇……虽然特征不太明显，但确实是……“吃了之后就会看到跳舞小人”菇！",
 			typewriter = {
 				speed = 0.05,
@@ -308,8 +308,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			hidePaintObj = true,
 			say = "富兰克林将标枪碗里的蘑菇汤倒回锅里，整个端走倒了个干净才回来。",
@@ -322,10 +322,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怎、怎么会……阿蒂利奥采到了坏蘑菇吗……",
 			typewriter = {
 				speed = 0.05,
@@ -349,10 +349,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "阿蒂利奥想学如何辨认好蘑菇吗？想的话，就和我一起重新出发吧~",
 			typewriter = {
 				speed = 0.05,
@@ -363,10 +363,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "想！阿蒂利奥要给指挥官做最美味的蘑菇汤！",
 			typewriter = {
 				speed = 0.05,
@@ -387,27 +387,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_701",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_701",
 			say = "富兰克林、阿蒂利奥和标枪去寻找食材，我则留在露营区搭帐篷。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -415,8 +415,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			hidePaintObj = true,
 			say = "搭完发现露营区旁{namecode:98:明石}在卖烧烤用具，都是价格虚高的套装，{namecode:98:明石}却说一定能卖出去……那副笃定的模样让人感觉有些不妙。",
@@ -426,8 +426,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			hidePaintObj = true,
 			say = "回到帐篷时，富兰克林三人也都回来了。",
@@ -466,10 +466,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我在出发前也把烧烤工具、调料和食材都准备好了，随时都可以开始烧烤呢~！",
 			typewriter = {
 				speed = 0.05,
@@ -490,8 +490,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			hidePaintObj = true,
 			say = "在富兰克林的主导下，美味的烧烤和香喷喷的蘑菇汤很快就端到了我的面前。",
@@ -530,10 +530,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘿嘿，阿蒂利奥很厉害吧~当然啦，兔兔们也有功劳哦！",
 			typewriter = {
 				speed = 0.05,
@@ -596,10 +596,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 104010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "本来在营地旁边架好了望远镜准备观星的……可从这边飘来的香味实在太诱人了，我的腿就不听使唤地自己走过来了……",
 			typewriter = {
 				speed = 0.05,
@@ -636,10 +636,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 104010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但大家说吃起来的味道，似乎没有闻到的香……",
 			typewriter = {
 				speed = 0.05,
@@ -660,27 +660,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_598",
 			say = "之后大家把准备的食材吃的一干二净，满足地跟着星座到了她的观测地，找了一个小坡躺在草坪上望着星空。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -688,8 +688,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "星座在一旁介绍着一颗又一颗星星，大家也兴致勃勃地数着，直到把星星都认了个遍才肯回去。",

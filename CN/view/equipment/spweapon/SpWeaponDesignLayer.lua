@@ -151,16 +151,16 @@ function var_0_0.didEnter(arg_14_0)
 			groupList = {
 				{
 					dropdown = false,
-					titleTxt = "indexsort_type",
 					titleENTxt = "indexsort_typeeng",
+					titleTxt = "indexsort_type",
 					tags = {
 						"typeIndex"
 					}
 				},
 				{
 					dropdown = false,
-					titleTxt = "indexsort_rarity",
 					titleENTxt = "indexsort_rarityeng",
+					titleTxt = "indexsort_rarity",
 					tags = {
 						"rarityIndex"
 					}

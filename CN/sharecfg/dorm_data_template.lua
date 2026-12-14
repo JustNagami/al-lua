@@ -13,8 +13,8 @@ pg.base.dorm_data_template = {}
 
 ;(function()
 	pg.base.dorm_data_template[1] = {
-		name = "一级房间",
 		training_ship_number = 6,
+		name = "一级房间",
 		time = 15,
 		exp = 1,
 		capacity = 40000,
@@ -62,8 +62,8 @@ pg.base.dorm_data_template = {}
 		}
 	}
 	pg.base.dorm_data_template[2] = {
-		name = "二级房间",
 		training_ship_number = 6,
+		name = "二级房间",
 		time = 15,
 		exp = 1,
 		capacity = 40000,
@@ -111,8 +111,8 @@ pg.base.dorm_data_template = {}
 		}
 	}
 	pg.base.dorm_data_template[3] = {
-		name = "三级房间",
 		training_ship_number = 6,
+		name = "三级房间",
 		time = 15,
 		exp = 1,
 		capacity = 40000,
@@ -160,8 +160,8 @@ pg.base.dorm_data_template = {}
 		}
 	}
 	pg.base.dorm_data_template[4] = {
-		name = "四级房间",
 		training_ship_number = 6,
+		name = "四级房间",
 		time = 15,
 		exp = 1,
 		capacity = 40000,

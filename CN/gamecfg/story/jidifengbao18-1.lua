@@ -1,13 +1,13 @@
 return {
-	id = "JIDIFENGBAO18-1",
+	fadeType = 2,
 	mode = 2,
 	once = true,
-	fadeType = 2,
+	id = "JIDIFENGBAO18-1",
 	fadein = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			typewriterTime = 0.05,
+			mode = 1,
 			asideType = 3,
 			sequence = {
 				{
@@ -27,14 +27,14 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 703020,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 703020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "停。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -58,10 +58,10 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 703020,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 703020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "感受到了么，周围有危险的气息。",
 			painting = {
 				alpha = 0.3,
@@ -75,10 +75,10 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 705070,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "诶……我们没有你那么好的直觉啦——",
 			painting = {
 				alpha = 0.3,
@@ -92,10 +92,10 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 703020,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 703020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "注意头顶。",
 			painting = {
 				alpha = 0.3,
@@ -107,10 +107,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "轰————————！",
+			nameColor = "#A9F548FF",
 			soundeffect = "event:/battle/boom2",
+			say = "轰————————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -158,10 +158,10 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 705070,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呜啊！吓了我一大跳，哪里来的攻击？！",
 			painting = {
 				alpha = 0.3,
@@ -175,10 +175,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 703020,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 703020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "空中。",
 			painting = {
 				alpha = 0.3,
@@ -192,10 +192,10 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 703020,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 703020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……我们已经被包围了。",
 			painting = {
 				alpha = 0.3,
@@ -209,10 +209,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 702070,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "什么……敌人在哪里，有多少？",
 			painting = {
 				alpha = 0.3,
@@ -226,10 +226,10 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 703020,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 703020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一前一后，两个。",
 			painting = {
 				alpha = 0.3,
@@ -243,10 +243,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 703020,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 703020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一个是……重樱的{namecode:94}，像是棋子。",
 			painting = {
 				alpha = 0.3,
@@ -260,10 +260,10 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 703020,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 703020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "另一个有些奇怪……应该是META。",
 			painting = {
 				alpha = 0.3,
@@ -277,10 +277,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 703020,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 703020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "都没有进入我们的可视范围，不过Flea发现了。",
 			painting = {
 				alpha = 0.3,
@@ -294,10 +294,10 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 705070,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Flea……？",
 			painting = {
 				alpha = 0.3,
@@ -311,10 +311,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 703020,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 703020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我的侦察潜艇。",
 			painting = {
 				alpha = 0.3,
@@ -328,10 +328,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 705070,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你除了雪鸮、侦察机之外……居然还有侦察潜艇？！",
 			painting = {
 				alpha = 0.3,
@@ -343,8 +343,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -355,10 +355,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 705070,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可是一路上我都没见过啊！",
 			painting = {
 				alpha = 0.3,
@@ -377,10 +377,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 703020,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 703020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "因为我一直没让它们浮上来过。",
 			painting = {
 				alpha = 0.3,
@@ -394,10 +394,10 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 702070,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等等……带着棋子的META？",
 			painting = {
 				alpha = 0.3,
@@ -411,10 +411,10 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 702070,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……为什么棋子能够逃过我们雷达的捕捉？",
 			painting = {
 				alpha = 0.3,
@@ -428,10 +428,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 703020,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 703020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不知道。",
 			painting = {
 				alpha = 0.3,
@@ -445,10 +445,10 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 703020,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 703020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "小心……第二轮攻击要来了。准备战斗！",
 			painting = {
 				alpha = 0.3,

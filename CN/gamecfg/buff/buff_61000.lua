@@ -207,14 +207,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "VBF94",
 	time = 0,
-	color = "yellow",
+	name = "VBF94",
+	init_effect = "",
+	id = 61000,
 	picture = "",
 	desc = "替换有技能的舰载机",
 	stack = 1,
-	id = 61000,
+	color = "yellow",
 	icon = 61000,
 	last_effect = ""
 }

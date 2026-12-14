@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 3,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,12 +27,12 @@ return {
 			}
 		},
 		{
-			soundeffect = "event:/ui/knockdoor1",
-			side = 2,
 			bgName = "bg_guild_red_n",
+			side = 2,
+			bgm = "story-richang-lightsweet",
 			dir = 1,
 			actor_rotation = 350,
-			bgm = "story-richang-lightsweet",
+			soundeffect = "event:/ui/knockdoor1",
 			actor = 11800021,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -42,9 +42,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -55,10 +55,10 @@ return {
 			portrait = 403030,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "{namecode:427:欧根亲王}",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是美花莉吧？请进。",
 			typewriter = {
 				speed = 0.05,
@@ -68,8 +68,8 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_guild_red_n",
 			dir = 1,
+			bgName = "bg_guild_red_n",
 			actor_rotation = 350,
 			actor = 11800021,
 			nameColor = "#A9F548FF",
@@ -80,17 +80,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -163,13 +163,13 @@ return {
 			}
 		},
 		{
-			actor = 11800021,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 360,
+			actor = 11800021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "“抵达了现场”？难道说这个“办法”……是我？",
 			typewriter = {
 				speed = 0.05,
@@ -216,13 +216,13 @@ return {
 			}
 		},
 		{
-			actor = 11800021,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 350,
+			actor = 11800021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好的，我会努力的，但这些文件……我真的能处理得来吗？",
 			typewriter = {
 				speed = 0.05,
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_red_n",
 			hidePaintObj = true,
 			say = "在{namecode:401:Z2}的指导下，美花莉开始尝试处理文件，很快就得心应手起来。",
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_red_n",
 			hidePaintObj = true,
 			say = "“{namecode:427:欧根亲王}”在认真工作的奇妙景象，将不少铁血伙伴的目光吸引了过来。",
@@ -358,8 +358,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_red_n",
 			hidePaintObj = true,
 			say = "待处理的文件在美花莉和{namecode:401:Z2}的努力下飞快减少，很快，就整整齐齐地达到了可以交付的状态。",
@@ -399,8 +399,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_red_n",
 			hidePaintObj = true,
 			say = "围观的铁血伙伴们点点头，却又很快摇摇头。",
@@ -410,13 +410,13 @@ return {
 			}
 		},
 		{
-			actor = 11800021,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 350,
+			actor = 11800021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是有哪里没做好吗……文件处理得有问题？",
 			typewriter = {
 				speed = 0.05,
@@ -440,10 +440,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:428:欧根}那家伙平时处理文件都是一副吊儿郎当的样子。",
 			typewriter = {
 				speed = 0.05,
@@ -454,10 +454,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一只手慢吞吞写字，另一只手……托腮，或者干脆含嘴里？",
 			typewriter = {
 				speed = 0.05,
@@ -465,13 +465,13 @@ return {
 			}
 		},
 		{
-			actor = 11800021,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 350,
+			actor = 11800021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……欸？居然是这样……",
 			typewriter = {
 				speed = 0.05,
@@ -561,13 +561,13 @@ return {
 			}
 		},
 		{
-			actor = 11800021,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor_rotation = 350,
+			actor = 11800021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:427:欧根亲王}小姐……是这样“使唤”{namecode:401:Z2}吗？",
 			typewriter = {
 				speed = 0.05,
@@ -668,8 +668,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_red_n",
 			hidePaintObj = true,
 			say = "以美花莉为中心，众人渐渐谈笑着围了上来。",
@@ -679,8 +679,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_red_n",
 			hidePaintObj = true,
 			say = "不知为何，美花莉忽然开始感受到了一种……让人喘不过气的压力。",
@@ -721,10 +721,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……虽然美花莉没说出来，但我懂她的感受。",
 			typewriter = {
 				speed = 0.05,
@@ -748,12 +748,12 @@ return {
 			expression = 8,
 			side = 0,
 			bgName = "bg_guild_red_n",
-			actor = 11800021,
-			dir = 1,
-			actorName = "美莉艾拉 天使空降队/美花莉&希佩尔海军上将",
-			actor_rotation = 350,
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			actor_rotation = 350,
+			actor = 11800021,
+			actorName = "美莉艾拉 天使空降队/美花莉&希佩尔海军上将",
 			hidePaintObj = true,
 			say = "……你不会理解的！",
 			typewriter = {
@@ -764,8 +764,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 403010,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0

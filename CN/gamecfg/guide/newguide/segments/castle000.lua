@@ -6,8 +6,8 @@ return {
 			style = {
 				text = "点击房间上的提示标记进行探索！",
 				mode = 1,
-				posY = -80,
 				dir = -1,
+				posY = -80,
 				posX = -561.6
 			},
 			ui = {

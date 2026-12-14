@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -29,16 +29,16 @@ return {
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			side = 2,
-			say = "……嗯…………已经这个时间了么。",
 			bgm = "story-richang-light",
+			say = "……嗯…………已经这个时间了么。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "从洒入房间的阳光强度推断，时间已接近正午。",
@@ -51,10 +51,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错哦，已经快到午饭的时间了。",
 			typewriter = {
 				speed = 0.05,
@@ -65,10 +65,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，你难得睡到这么晚呢~看来这趟出差真是出对了。",
 			typewriter = {
 				speed = 0.05,
@@ -103,10 +103,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯？斯特拉斯堡小姐么？没有哦。",
 			typewriter = {
 				speed = 0.05,
@@ -129,10 +129,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，午餐已经安排好了。",
 			typewriter = {
 				speed = 0.05,
@@ -143,10 +143,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "回程的火车因为定在下午，如果你餐后想去圣堂中参观一下，时间上也是完全充裕的哦。",
 			typewriter = {
 				speed = 0.05,
@@ -166,27 +166,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_shengmixieer_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_shengmixieer_1",
 			say = "午餐后，在前去找{namecode:182:信浓}的路上偶遇了黑发的演奏者。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -197,10 +197,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，贵安。",
 			typewriter = {
 				speed = 0.05,
@@ -260,10 +260,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯？指挥官难道是睡糊涂了么，昨日的演奏很早就结束了，",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "之后，我们一起共舞了许久哦？",
 			typewriter = {
 				speed = 0.05,
@@ -297,8 +297,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_shengmixieer_1",
 			hidePaintObj = true,
 			say = "脑海中，昨日与斯特拉斯堡共舞的景象历历在目。",
@@ -348,10 +348,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸，指挥官您指的是什么事？克莱蒙梭大人今日并未联系过我……",
 			typewriter = {
 				speed = 0.05,
@@ -362,10 +362,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且“存放碎片”的地方是指……？",
 			typewriter = {
 				speed = 0.05,
@@ -373,8 +373,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_shengmixieer_1",
 			hidePaintObj = true,
 			say = "违和感，强烈的违和感。",
@@ -384,8 +384,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_shengmixieer_1",
 			hidePaintObj = true,
 			say = "此种感觉，就如同当日身处博览会闭幕式现场之时。",
@@ -395,8 +395,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_shengmixieer_1",
 			hidePaintObj = true,
 			say = "匆匆告别斯特拉斯堡后，我急忙前往了{namecode:182:信浓}的住所。",
@@ -406,8 +406,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -431,8 +431,8 @@ return {
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			side = 2,
-			say = "——{namecode:182:信浓}！",
 			bgm = "story-richang-light",
+			say = "——{namecode:182:信浓}！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -442,10 +442,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官阁下？如此匆忙所为何事？",
 			typewriter = {
 				speed = 0.05,
@@ -493,10 +493,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "此处为鸢尾圣堂……为何会有神石碎片的存在？",
 			typewriter = {
 				speed = 0.05,
@@ -507,10 +507,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且汝说昨夜……据妾身所知，昨夜宴会之后，汝就直接返回休息之处了，并未来过妾身这里。",
 			typewriter = {
 				speed = 0.05,
@@ -571,10 +571,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "汝的所言所行甚是奇怪。难道是昨夜做了一个逼真的梦，醒来之后混淆梦境与现实了么？",
 			typewriter = {
 				speed = 0.05,
@@ -606,27 +606,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "将疑问发送给克莱蒙梭后，很快收到了她的回复。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -634,8 +634,8 @@ return {
 			}
 		},
 		{
-			actorName = "通讯终端",
 			nameColor = "#A9F548FF",
+			actorName = "通讯终端",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			side = 2,
@@ -646,8 +646,8 @@ return {
 			}
 		},
 		{
-			actorName = "通讯终端",
 			nameColor = "#A9F548FF",
+			actorName = "通讯终端",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			side = 2,
@@ -694,27 +694,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_shengmixieer_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_shengmixieer_1",
 			say = "一段时间后，圣米歇尔山车站——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -722,8 +722,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_shengmixieer_1",
 			hidePaintObj = true,
 			say = "心中的疑惑依然没能得到解答，但出发时间就要到了。",
@@ -733,8 +733,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_shengmixieer_1",
 			hidePaintObj = true,
 			say = "在即将登车之时，遇到了东煌的镇海小姐。",
@@ -746,8 +746,8 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_story_shengmixieer_1",
 			dir = 1,
+			bgName = "bg_story_shengmixieer_1",
 			bgm = "china-party",
 			actor = 506010,
 			nameColor = "#A9F548FF",
@@ -758,17 +758,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -791,10 +791,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "算是吧~而且不光是我，恐怕诸位接下来的日程也要做些调整了。",
 			typewriter = {
 				speed = 0.05,
@@ -818,10 +818,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "东煌在此向诸位发出正式邀请，邀请指挥官与其随行人员于今日前往BP司令部，协助东煌日后将要进行的作战行动。",
 			typewriter = {
 				speed = 0.05,
@@ -832,10 +832,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不知诸位意下如何？",
 			typewriter = {
 				speed = 0.05,
@@ -949,10 +949,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，关于这次调动，指挥部已经通过了东煌的申请哦，命令或许正在草拟中尚未发出吧~",
 			typewriter = {
 				speed = 0.05,
@@ -1001,10 +1001,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不信的话，诸位尽可以向指挥部核实一下哦~",
 			typewriter = {
 				speed = 0.05,
@@ -1012,27 +1012,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_shengmixieer_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_shengmixieer_1",
 			say = "指挥部的回复很快传来了，一同而来的还有一份正式前往BP司令部的调动命令。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1043,10 +1043,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这样手续上就没问题了呢~",
 			typewriter = {
 				speed = 0.05,
@@ -1093,10 +1093,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，或许是因为“好运”吧。",
 			typewriter = {
 				speed = 0.05,
@@ -1107,10 +1107,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官难道没察觉到么，这种从今天起就萦绕在身边的氛围？",
 			typewriter = {
 				speed = 0.05,
@@ -1195,10 +1195,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "算是回归本职工作才对~！",
 			typewriter = {
 				speed = 0.05,
@@ -1209,10 +1209,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你也听到镇海小姐说的了——“协助作战行动”。",
 			typewriter = {
 				speed = 0.05,
@@ -1223,10 +1223,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这才对嘛~作为舰船，老在后方耗着可是会生锈的！",
 			typewriter = {
 				speed = 0.05,
@@ -1237,10 +1237,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵~各位请随我来，我们坐车去机场——",
 			typewriter = {
 				speed = 0.05,
@@ -1289,10 +1289,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "出发不着急的。指挥官，先去办您的事吧。",
 			typewriter = {
 				speed = 0.05,
@@ -1300,28 +1300,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
+			bgm = "battle-xinnong-image",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "跟随{namecode:50:能代}来到了一个四下无人之处。",
-			bgm = "battle-xinnong-image",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1329,8 +1329,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_shengmixieer_1",
 			hidePaintObj = true,
 			say = "{namecode:182:信浓}坐在不远处的长椅上，手中紧握着一个翠绿色的护符。",
@@ -1343,10 +1343,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，自从汝提到护符后，妾身就一直心神不宁。",
 			typewriter = {
 				speed = 0.05,
@@ -1357,10 +1357,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "随后……妾身经过翻找，居然真的找到了那枚记忆中“早已遗失”的护符。",
 			typewriter = {
 				speed = 0.05,
@@ -1384,10 +1384,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "随后……妾身便想起来了——昨夜，汝确实来找过妾身。",
 			typewriter = {
 				speed = 0.05,
@@ -1398,10 +1398,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "说来也奇怪。就如同这护符一般，当妾身明确意识到这一点之后，昨晚的记忆也就顺势浮现而出了。",
 			typewriter = {
 				speed = 0.05,
@@ -1425,10 +1425,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可与此同时……昨夜，汝从未来过妾身住处，妾身与重樱诸位同伴一同举办赏月会的记忆依然鲜明。",
 			typewriter = {
 				speed = 0.05,
@@ -1452,10 +1452,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "起初她也如妾身一般，描绘着昨夜愉快的赏月会。",
 			typewriter = {
 				speed = 0.05,
@@ -1466,10 +1466,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可是在妾身的提醒下，便也想起了昨夜之事的另一个版本，",
 			typewriter = {
 				speed = 0.05,
@@ -1480,10 +1480,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "秉实而言，同一时间、两种记忆，委实难辨。",
 			typewriter = {
 				speed = 0.05,
@@ -1519,10 +1519,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "然也。毫无疑问，会场之中正在发生某种难以察觉又扰人心神的异变，连妾身都没能幸免。",
 			typewriter = {
 				speed = 0.05,
@@ -1558,10 +1558,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不错，而且花纹亦是妾身从梦境之中见过的样式。",
 			typewriter = {
 				speed = 0.05,
@@ -1657,10 +1657,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "妾身明白。那接下来，如何做？",
 			typewriter = {
 				speed = 0.05,
@@ -1695,10 +1695,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "既是如此……拿上妾身的护符吧，这个护符，似乎拥有能够让人清醒的力量。",
 			typewriter = {
 				speed = 0.05,
@@ -1789,10 +1789,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "妾身明白了。",
 			typewriter = {
 				speed = 0.05,
@@ -1815,10 +1815,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一切小心。",
 			typewriter = {
 				speed = 0.05,
@@ -1826,23 +1826,23 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "story-darkplan",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1872,12 +1872,12 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
-			bgm = "story-darkplan",
-			blackBg = true,
 			soundeffect = "event:/ui/fengling",
+			blackBg = true,
+			bgm = "story-darkplan",
 			sequence = {
 				{
 					"——未完待续",

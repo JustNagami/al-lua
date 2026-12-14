@@ -4,25 +4,25 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "battle-thechariotvii",
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "轰——————！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "battle-thechariotvii",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "轰——————！",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -89,8 +89,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "浓厚的雾气中，一台巨大的机械正在全方位无死角地倾泻着炮火。",
@@ -130,30 +130,30 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_595",
+			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "红黑色的浓雾变得愈发厚重，一道道血红色的光，如同血液一般穿梭着。",
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = true
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "整个永夜领域仿佛正在凝聚成某个实体，如同一头即将苏醒的巨兽。",
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "而在雾气中游弋的安德烈亚一行人，动作则愈发协同，仿佛逐渐成为了巨兽的一部分。",
@@ -187,12 +187,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_595",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -250,8 +250,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "炮弹缠绕着浓雾，在审判机坚不可摧的护盾上留下了无数明亮的光斑。",
@@ -261,11 +261,11 @@ return {
 			}
 		},
 		{
-			actor = 9703010,
 			side = 2,
 			bgName = "star_level_bg_595",
 			factiontag = "威尼斯共和国",
 			dir = 1,
+			actor = 9703010,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "安德烈亚，目标的反击速度正在减慢，护盾整体亮度也有所下降。",
@@ -307,33 +307,33 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "star_level_bg_598",
-			factiontag = "撒丁教国",
 			dir = 1,
-			bgm = "battle-shenguang-holy",
+			factiontag = "撒丁教国",
 			actor = 699010,
+			bgm = "battle-shenguang-holy",
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "本圣座知道了，现在开始进行极性急转作战。",
 			effects = {
 				{
-					active = false,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = false
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -545,11 +545,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你们的安全呢？",
@@ -590,28 +590,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "与此同时，无垠的纯白之中，借助雕像的眼睛，我同步观察着战局的变化。",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -645,8 +645,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "脑海中不禁浮现出了黑色风暴席卷之下，那宛如末日般的景象。",
@@ -669,27 +669,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "不远处，一扇门出现了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -723,8 +723,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "伸手触碰门扉之后，眼前的世界随即改变——",
@@ -734,27 +734,27 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
-			side = 2,
 			bgName = "bg_aostelab_2",
+			side = 2,
 			dir = 1,
+			oldPhoto = true,
 			bgm = "story-dailyfuture-upspeed",
 			actor = 900408,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "奥斯塔，我的实验成功了。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -766,13 +766,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……你最终还是找到了将能源魔方变成炸弹引爆的办法啊。",
 			typewriter = {
 				speed = 0.05,
@@ -780,8 +780,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aostelab_2",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -807,13 +807,13 @@ return {
 			}
 		},
 		{
-			actor = 900408,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900408,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不管业内的偏见有多重，我都认为引爆式推进引擎是一个前景远大的项目。",
 			typewriter = {
 				speed = 0.05,
@@ -881,13 +881,13 @@ return {
 			}
 		},
 		{
-			actor = 900408,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900408,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "因此，尝试制作META化的能源魔方是一个很自然的方向吧。",
 			typewriter = {
 				speed = 0.05,
@@ -895,13 +895,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "想到思路是一方面，能做成功是另一方面……能源魔方的性质比心智魔方稳定得多，你是怎么使其META化的？",
 			typewriter = {
 				speed = 0.05,
@@ -924,13 +924,13 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我更在意安全性上的问题。",
 			typewriter = {
 				speed = 0.05,
@@ -938,13 +938,13 @@ return {
 			}
 		},
 		{
-			actor = 900408,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900408,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这方面不用担心，还记得你以前拿出来的心智魔方输出功率监视器与限制器么？",
 			typewriter = {
 				speed = 0.05,
@@ -982,13 +982,13 @@ return {
 			}
 		},
 		{
-			actor = 900408,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900408,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当要求输出的功率低于起爆值的时候，由于M型限制器的存在，其将不会对外输出任何能源，也不会展现出任何META化特性，就像一块石头一样。",
 			typewriter = {
 				speed = 0.05,
@@ -1026,13 +1026,13 @@ return {
 			}
 		},
 		{
-			actor = 900408,
 			oldPhoto = true,
-			bgName = "bg_aostelab_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_aostelab_2",
+			dir = 1,
+			actor = 900408,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而在冲击发生的同时，能源魔方本身的外壳材料会因为无法承受冲击而自行解体，从而杜绝了次生危害的产生。",
 			typewriter = {
 				speed = 0.05,
@@ -1070,28 +1070,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "无垠的纯白之中，雕像眼神清澈地与我四目相对着。",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1115,9 +1115,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……能被引爆的能源魔方？",
 			typewriter = {
 				speed = 0.05,
@@ -1133,9 +1133,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……啊？！",
 			typewriter = {
 				speed = 0.05,

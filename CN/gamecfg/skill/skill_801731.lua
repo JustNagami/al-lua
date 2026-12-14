@@ -1,14 +1,14 @@
 return {
-	id = 801731,
 	name = "",
 	cd = 0,
+	id = 801731,
 	desc = "",
 	effect_list = {
 		{
-			type = "BattleSkillFire",
-			casterAniEffect = "",
-			target_choise = "TargetHarmRandom",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillFire",
+			target_choise = "TargetHarmRandom",
 			arg_list = {
 				weapon_id = 167791,
 				delay = 0.8

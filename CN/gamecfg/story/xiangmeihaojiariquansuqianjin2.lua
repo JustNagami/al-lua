@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "清晨。处理完晨间例行报告后，我想起了昨天提议设立的“浮金湾畅想征集箱”。",
+			bgName = "bg_story_task_2",
 			bgm = "story-richang-3",
+			say = "清晨。处理完晨间例行报告后，我想起了昨天提议设立的“浮金湾畅想征集箱”。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "为了防止大家跑题，我特意追加了一条规则：严禁提交任何涉及我的私人愿望。",
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "点开邮箱，第一封未读邮件来自{namecode:199:新泽西}。",
@@ -87,18 +87,18 @@ return {
 			portrait = 105170,
 			side = 2,
 			actorName = "{namecode:199:新泽西}",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "给Honey~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -109,10 +109,10 @@ return {
 			portrait = 105170,
 			side = 2,
 			actorName = "{namecode:199:新泽西}",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "既然是度假，冰淇淋肯定必不可少呀~除此之外，能买到漂亮衣服就更好啦♪",
 			typewriter = {
 				speed = 0.05,
@@ -123,10 +123,10 @@ return {
 			portrait = 105170,
 			side = 2,
 			actorName = "{namecode:199:新泽西}",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "PS：真的不能写想和指挥官一起做的事吗？好严格>_<",
 			typewriter = {
 				speed = 0.05,
@@ -137,18 +137,18 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "果然很符合她的风格。先把甜点和购物这两项记下来……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -184,9 +184,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			bgName = "bg_story_task_2",
 			paintingNoise = true,
-			dir = 1,
 			actor = 601090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -196,17 +196,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -287,8 +287,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "砰——！",
@@ -298,8 +298,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "指挥室的门被骤然撞开，一道湿漉漉的身影裹挟着海风与水汽，如炮弹般射了进来。",
@@ -325,8 +325,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "我尚未反应过来，{namecode:540:Z52}便纵身一跃，给了我一个带着海水咸味的热情拥抱。",
@@ -339,10 +339,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我回来啦！",
 			typewriter = {
 				speed = 0.05,
@@ -366,10 +366,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯嗯！被你发现了！我走出去之后不久就迷路了，然后才想起来——",
 			typewriter = {
 				speed = 0.05,
@@ -377,8 +377,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "她转身冲到文件柜旁，从后面拽出一个防水背包，得意地晃了晃。",
@@ -391,10 +391,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "——才想起来忘了带航海图和导航设备！",
 			typewriter = {
 				speed = 0.05,

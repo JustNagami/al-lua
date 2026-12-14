@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "鸢尾首都的白鹰大使馆中，刚刚摆脱幻境的白鹰众人正在进行着忙碌的工作。",
-			bgm = "battle-eagleunion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,10 +49,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（不行不行、埃塞克斯！幻境是敌人的招数，现在得赶紧把事情调查清楚才行！）",
 			typewriter = {
 				speed = 0.05,
@@ -76,10 +76,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107380,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没有。根据鸢尾提供的情报，欧罗巴多处都受到了幻境的影响。",
 			typewriter = {
 				speed = 0.05,
@@ -103,10 +103,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所有人都被摆了一道啊……",
 			typewriter = {
 				speed = 0.05,
@@ -130,10 +130,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……嗯？",
 			typewriter = {
 				speed = 0.05,
@@ -157,10 +157,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107380,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……读数确实正在以异常的速度增长中。",
 			typewriter = {
 				speed = 0.05,
@@ -181,13 +181,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "滴——滴——滴——",
 			soundeffect = "event:/ui/didi",
+			say = "滴——滴——滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -249,10 +249,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我……我直接派侦察机编队去看看！",
 			typewriter = {
 				speed = 0.05,

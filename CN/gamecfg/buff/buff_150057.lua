@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "友方大胆级护甲判别",
 	time = 14,
+	name = "友方大胆级护甲判别",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 2,
@@ -36,8 +36,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 12,
+				target = "TargetSelf",
 				skill_id = 150057,
 				check_target = {
 					"TargetSelf",

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -25,13 +25,13 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			bgName = "star_level_bg_496",
 			factiontag = "前台",
 			dir = 1,
-			NextIcon = 1,
+			bgName = "star_level_bg_496",
+			nameColor = "#A9F548FF",
 			bgm = "story-richang-4",
 			actor = 900558,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Bonjour~欢迎参加异常事件调查中心的新人培训会。",
 			typewriter = {
@@ -39,9 +39,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -52,11 +52,11 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_496",
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 802014,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "屏幕亮起，身着礼服的少女正笑吟吟地站在画面正中。",
 			typewriter = {
@@ -76,10 +76,10 @@ return {
 			bgName = "star_level_bg_496",
 			factiontag = "前台",
 			dir = 1,
-			paintingNoise = true,
-			NextIcon = 1,
-			actor = 802014,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			actor = 802014,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "在正式开始之前，请先确认您的手机已调至静音。 ",
 			typewriter = {
@@ -93,10 +93,10 @@ return {
 			bgName = "star_level_bg_496",
 			factiontag = "前台",
 			dir = 1,
-			paintingNoise = true,
-			NextIcon = 1,
-			actor = 802014,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			actor = 802014,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "如果在此期间听见铃声、敲门声，或者有人在您耳边小声叫您的名字…… ",
 			typewriter = {
@@ -110,10 +110,10 @@ return {
 			bgName = "star_level_bg_496",
 			factiontag = "前台",
 			dir = 1,
-			paintingNoise = true,
-			NextIcon = 1,
-			actor = 802014,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			actor = 802014,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "请不要理会。我们会在培训结束后统一处理。 ",
 			typewriter = {
@@ -127,10 +127,10 @@ return {
 			bgName = "star_level_bg_496",
 			factiontag = "前台",
 			dir = 1,
-			paintingNoise = true,
-			NextIcon = 1,
-			actor = 802014,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			actor = 802014,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "那么，就让我们轻松愉快地进入正题吧~",
 			typewriter = {
@@ -141,12 +141,12 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			bgName = "star_level_bg_496",
 			factiontag = "前台",
 			dir = 1,
-			NextIcon = 1,
-			actor = 802012,
+			bgName = "star_level_bg_496",
 			nameColor = "#A9F548FF",
+			actor = 802012,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "首先是公司介绍——",
 			typewriter = {
@@ -154,17 +154,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.1,
 				dur = 0.1,
 				black = false,
+				delay = 0.1,
 				alpha = {
 					1,
 					0
@@ -183,9 +183,9 @@ return {
 			bgName = "star_level_bg_496",
 			factiontag = "前台",
 			dir = 1,
-			NextIcon = 1,
-			actor = 802012,
 			nameColor = "#A9F548FF",
+			actor = 802012,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "我们异常事件调查中心，主要负责处理新纪元都市NO.7中一切“不太适合交给普通部门”的幽影事件。",
 			typewriter = {
@@ -199,10 +199,10 @@ return {
 			bgName = "star_level_bg_496",
 			factiontag = "前台",
 			dir = 1,
-			paintingNoise = true,
-			NextIcon = 1,
-			actor = 802012,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			actor = 802012,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "我们的工作目标很简单——解决危机，收容异常，让这座城市重新恢复日常秩序。",
 			typewriter = {
@@ -213,12 +213,12 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			bgName = "star_level_bg_496",
 			factiontag = "前台",
 			dir = 1,
-			NextIcon = 1,
-			actor = 802013,
+			bgName = "star_level_bg_496",
 			nameColor = "#A9F548FF",
+			actor = 802013,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "然后是主营业务。",
 			typewriter = {
@@ -226,17 +226,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.1,
 				dur = 0.1,
 				black = false,
+				delay = 0.1,
 				alpha = {
 					1,
 					0
@@ -255,9 +255,9 @@ return {
 			bgName = "star_level_bg_496",
 			factiontag = "前台",
 			dir = 1,
-			NextIcon = 1,
-			actor = 802013,
 			nameColor = "#A9F548FF",
+			actor = 802013,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "必要的时候，我们的指挥官会派遣已经建立稳定联系的幽影伙伴，去寻找、劝导并带回那些正在外面惹麻烦的幽影。",
 			typewriter = {
@@ -271,10 +271,10 @@ return {
 			bgName = "star_level_bg_496",
 			factiontag = "前台",
 			dir = 1,
-			paintingNoise = true,
-			NextIcon = 1,
-			actor = 802013,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			actor = 802013,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "如果对方不愿意配合……那就交给更擅长“说服”她的同类吧~",
 			typewriter = {
@@ -285,12 +285,12 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			bgName = "star_level_bg_496",
 			factiontag = "前台",
 			dir = 1,
-			NextIcon = 1,
-			actor = 802011,
+			bgName = "star_level_bg_496",
 			nameColor = "#A9F548FF",
+			actor = 802011,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "最后，是执行任务时的安全须知。",
 			typewriter = {
@@ -298,17 +298,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.1,
 				dur = 0.1,
 				black = false,
+				delay = 0.1,
 				alpha = {
 					1,
 					0
@@ -321,9 +321,9 @@ return {
 			bgName = "star_level_bg_496",
 			factiontag = "前台",
 			dir = 1,
-			NextIcon = 1,
-			actor = 802011,
 			nameColor = "#A9F548FF",
+			actor = 802011,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "如果在任务途中，发现同行人数比出发时多了一位……",
 			typewriter = {
@@ -337,9 +337,9 @@ return {
 			bgName = "star_level_bg_496",
 			factiontag = "前台",
 			dir = 1,
-			NextIcon = 1,
-			actor = 802011,
 			nameColor = "#A9F548FF",
+			actor = 802011,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "请立刻向指挥官求助，并无条件相信指挥官，服从其一切安排。 ",
 			typewriter = {
@@ -350,13 +350,13 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "star_level_bg_496",
 			factiontag = "前台",
 			dir = 1,
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_496",
+			actor = 802014,
 			NextIcon = 1,
 			paintingNoise = true,
-			actor = 802014,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "以上，就是异常事件调查中心新人培训会的全部内容。",
 			typewriter = {
@@ -364,17 +364,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.1,
 				dur = 0.1,
 				black = false,
+				delay = 0.1,
 				alpha = {
 					1,
 					0
@@ -387,10 +387,10 @@ return {
 			bgName = "star_level_bg_496",
 			factiontag = "前台",
 			dir = 1,
-			paintingNoise = true,
-			NextIcon = 1,
-			actor = 802014,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			actor = 802014,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "祝各位工作顺利，精神稳定，平安下班~Merci~",
 			typewriter = {
@@ -399,28 +399,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_yichangderichangjinxingzhong_1",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "录像播放结束，屏幕缓缓暗了下去。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -431,10 +431,10 @@ return {
 			portrait = 802014,
 			side = 2,
 			bgName = "bg_yichangderichangjinxingzhong_1",
-			hidePaintObj = true,
+			actorName = "埃米尔·贝尔汀的声音",
 			nameColor = "#A9F548FF",
 			NextIcon = 1,
-			actorName = "埃米尔·贝尔汀的声音",
+			hidePaintObj = true,
 			say = "指挥官？放映结束了哦。请离开放映室吧~",
 			typewriter = {
 				speed = 0.05,
@@ -442,8 +442,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_yichangderichangjinxingzhong_1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -454,8 +454,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_yichangderichangjinxingzhong_1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -466,8 +466,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_yichangderichangjinxingzhong_1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -478,13 +478,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yichangderichangjinxingzhong_1",
 			factiontag = "幽影前台",
 			dir = 1,
 			actor = 802014,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "指挥官，我特地准备的新员工培训视频还可以吧？",
 			typewriter = {
@@ -496,10 +496,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_yichangderichangjinxingzhong_1",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不错。简洁易懂，也足够让人印象深刻。",
 			typewriter = {
 				speed = 0.05,
@@ -507,13 +507,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yichangderichangjinxingzhong_1",
 			factiontag = "幽影前台",
 			dir = 1,
 			actor = 802014,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "那就好~下次有新同事来的话，就请交给我吧~",
 			typewriter = {
@@ -522,13 +522,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yichangderichangjinxingzhong_1",
 			factiontag = "幽影前台",
 			dir = 1,
 			actor = 802014,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "不管是人类行动员，还是那些还不太习惯从墙里、镜子里或者天花板走出来的新伙伴——",
 			typewriter = {
@@ -537,13 +537,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yichangderichangjinxingzhong_1",
 			factiontag = "幽影前台",
 			dir = 1,
 			actor = 802014,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "我都会努力让她们感到宾至如归♪",
 			typewriter = {
@@ -552,8 +552,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			effects = {
 				{
 					active = true,
@@ -567,8 +567,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

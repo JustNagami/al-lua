@@ -1,15 +1,15 @@
 return {
-	id = "JIARIHANGXIAN4",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "JIARIHANGXIAN4",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
-			side = 2,
-			bgm = "doa_daozhong",
 			say = "数日后，度假之岛近海。",
+			side = 2,
+			dir = 1,
+			bgm = "doa_daozhong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -37,9 +37,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			actor = 10600010,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "哇~玛莉真的在海上漂着啊~真好玩~",
 			typewriter = {
 				speed = 0.05,
@@ -51,8 +51,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -64,8 +64,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 10600020,
 			dir = 1,
+			actor = 10600020,
 			say = "哇哇~玛莉小心~要是不小心摔到海里就不妙了…",
 			typewriter = {
 				speed = 0.05,
@@ -95,8 +95,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 10600040,
 			dir = 1,
+			actor = 10600040,
 			say = "嗯~能像这样自由驰骋在海面之上，感觉还是挺让人兴奋的呢！",
 			typewriter = {
 				speed = 0.05,
@@ -141,8 +141,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 312010,
 			dir = 1,
+			actor = 312010,
 			say = "咳咳，谢谢夸奖喵。不过你们的舰装，可是{namecode:98}呕心沥血才研发出来的成果，可不是什么“玩具”喵！",
 			typewriter = {
 				speed = 0.05,
@@ -157,8 +157,8 @@ return {
 			expression = 2,
 			side = 2,
 			paintingNoise = false,
-			actor = 10600060,
 			dir = 1,
+			actor = 10600060,
 			nameColor = "#a9f548",
 			say = "呵呵，那还真是失礼了~",
 			typewriter = {
@@ -174,8 +174,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 312010,
 			dir = 1,
+			actor = 312010,
 			say = "总之，这边还要为“维纳斯挑战赛”做一些准备喵，你们就趁这段时间熟悉下各自的舰装喵！",
 			typewriter = {
 				speed = 0.05,
@@ -190,8 +190,8 @@ return {
 			expression = 2,
 			side = 2,
 			paintingNoise = false,
-			actor = 10600030,
 			dir = 1,
+			actor = 10600030,
 			nameColor = "#a9f548",
 			say = "没想到真的会变成这种形式的“维纳斯挑战赛”呢……",
 			typewriter = {
@@ -206,13 +206,13 @@ return {
 		{
 			actor = 201210,
 			side = 2,
+			dir = 1,
 			bgName = "bg_main_day",
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "我们回来啦，指挥官！还带来了几位“客人”哦！这几位客人还有事要找你哦，{namecode:98}！",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -263,8 +263,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_main_day",
-			actor = 10600030,
 			dir = 1,
+			actor = 10600030,
 			nameColor = "#a9f548",
 			say = "你好，指挥官？以及绿色猫…咳咳，{namecode:98}小姐。我是霞，这几位是和我一起的同伴，我们原本是在维纳斯群岛……",
 			typewriter = {
@@ -277,13 +277,13 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
 			bgName = "bg_main_day",
+			side = 2,
+			dir = 1,
 			say = "……",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -341,9 +341,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "{namecode:98}和舰装的事姑且不说，终端上其他的文字也同样让人在意……",
 			typewriter = {
 				speed = 0.05,
@@ -380,8 +380,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_main_day",
-			actor = 10600040,
 			dir = 1,
+			actor = 10600040,
 			nameColor = "#a9f548",
 			say = "那是让参赛的女孩子——“维纳斯”们尽情绽放光彩，然后赢得巨额财富，把维纳斯群岛建造成一大度假胜地的超大型挑战赛哦！比拼谁更强大、更美丽的祭典，正是“维纳斯挑战赛”！",
 			typewriter = {
@@ -394,9 +394,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "听起来…似乎还挺有意思的？",
 			typewriter = {
 				speed = 0.05,
@@ -424,10 +424,10 @@ return {
 			}
 		},
 		{
-			actor = 101170,
 			nameColor = "#a9f548",
-			bgName = "bg_main_day",
 			side = 2,
+			bgName = "bg_main_day",
+			actor = 101170,
 			dir = 1,
 			hideOther = true,
 			actorName = "标枪一行",
@@ -462,9 +462,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "果然还是得说回正事才行…",
 			typewriter = {
 				speed = 0.05,
@@ -562,8 +562,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "终端",
+			side = 2,
 			bgName = "bg_main_day",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -578,9 +578,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "演习…吗，确实，即便没有这批“客人”，最近也有进行海上演习的计划……",
 			typewriter = {
 				speed = 0.05,
@@ -630,11 +630,11 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "bg_main_day",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 312010,
+			nameColor = "#a9f548",
 			say = "你们也要来帮忙喵！要忙起来了喵！",
 			typewriter = {
 				speed = 0.05,
@@ -646,8 +646,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -659,8 +659,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_main_day",
-			actor = 10600040,
 			dir = 1,
+			actor = 10600040,
 			nameColor = "#a9f548",
 			say = "啊哈哈…虽然一下子还没搞清楚全部的状况，也请让我们帮忙吧！",
 			typewriter = {
@@ -675,12 +675,12 @@ return {
 		{
 			actor = 312010,
 			side = 2,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "{namecode:98}已经在附近海域投放了特殊的“靶舰”喵！你们就先以这些“靶舰”为对手熟悉一下各自的舰装喵！",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -712,10 +712,10 @@ return {
 			}
 		},
 		{
-			actorName = "维纳斯众人",
 			nameColor = "#a9f548",
-			side = 2,
+			actorName = "维纳斯众人",
 			dir = 1,
+			side = 2,
 			say = "哦~！",
 			dialogShake = {
 				speed = 0.09,

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"港区时尚特刊：新春合集[1]\n\n<size=45>月下翩迁</size>",
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_152",
 			hidePaintObj = true,
 			say = "本来只是想在新年聚会前随意逛逛，结果却看到了这样的景象。",
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_152",
 			hidePaintObj = true,
 			say = "这种时候就应该……",
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_152",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_152",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_152",
 			hidePaintObj = true,
 			say = "“啪”的一声，被踩断的树枝发出了它此生最响亮的绝唱。",
@@ -270,11 +270,11 @@ return {
 			}
 		},
 		{
-			actor = 504011,
 			side = 2,
 			bgName = "star_level_bg_152",
 			spine = true,
 			dir = 1,
+			actor = 504011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "——！！！",
@@ -288,8 +288,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_152",
 			hidePaintObj = true,
 			say = "少女的脸瞬间红成了一片，就像是装饰在街道上的红灯笼。",
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_152",
 			hidePaintObj = true,
 			say = "在保证了不会给任何人透露今天发生的事情之后，寰昌总算是放下心来。",
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_152",
 			hidePaintObj = true,
 			say = "脸色也恢复了正常。不过……似乎还有什么烦恼没有解决的样子。",
@@ -468,9 +468,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_152",
 			spine = true,
-			dir = 1,
 			actor = 504011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -484,17 +484,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -578,9 +578,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_152",
 			spine = true,
-			dir = 1,
 			actor = 504011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -594,17 +594,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -681,27 +681,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_152",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_152",
 			say = "最后，在经过了长时间的反复纠结，寰昌终于在满地的面具中挑选出了最适合她的几个。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -709,8 +709,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_152",
 			hidePaintObj = true,
 			say = "而新的外交辞令似乎也让寰昌更具有威严性了。",

@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_501",
+			bgm = "story-ironblood-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "宴会前夕，本应空无一人的城堡书房中此刻正进行着一场热烈的讨论。",
-			bgm = "story-ironblood-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -60,11 +60,11 @@ return {
 			}
 		},
 		{
-			actor = 403170,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 403170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嘻嘻嘻……什么行动不行动的，你的方案还是太保守了。",
@@ -89,11 +89,11 @@ return {
 			}
 		},
 		{
-			actor = 403170,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 403170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "帝国已经病入膏肓了！治疗沉疾就要用猛药！",
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			actor = 403170,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 403170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "据我所知，雷根斯堡大教堂里藏了至少一张，纽伦堡市的宝物库里更是有整整七张以上！",
@@ -175,11 +175,11 @@ return {
 			}
 		},
 		{
-			actor = 403170,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 403170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "与其让这些东西放在搜藏柜里吃灰，明显给我们拿去用更有意义吧！",
@@ -247,11 +247,11 @@ return {
 			}
 		},
 		{
-			actor = 401140,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 401140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "或许……我们可以一路偷过去……？",
@@ -289,20 +289,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
-			say = "咚咚咚——（敲门声）",
 			soundeffect = "event:/ui/knockdoor1",
+			say = "咚咚咚——（敲门声）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "就在这场讨论取得了决定性的成果后，门外突然传来了敲门声。",
@@ -312,8 +312,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "而后，是钥匙插入锁孔转动的声音，紧闭的书房大门就这样打开了。",
@@ -410,11 +410,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "我知道，我知道你们坚持要进行深潜的价值，分析黑境的弱点，预测黑境的进攻方向……",
@@ -424,11 +424,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "所以我之前才默许了你们使用{namecode:559:莫里茨亲王}买到的那张不是么？",
@@ -498,11 +498,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "帝国护壁的强度或许很快就将不再是个问题……你们大显身手的时刻就要来了。",
@@ -512,12 +512,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -539,19 +539,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_115",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_115",
 			say = "此刻，我正身处这场在雷根斯堡举行的战前晚宴中。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -611,8 +611,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "相比之下，{namecode:427:欧根亲王}和克莱蒙梭则各自带人融入了这场宴会。",
@@ -622,8 +622,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "她们在各种话题中收集着这个世界的情报，留给我的倒也只剩下享受美食的工作了。",
@@ -663,11 +663,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "不说这些了，介绍一下，自由骑士{namecode:557:葛兹·冯·伯利欣根}、{namecode:559:莫里茨亲王}，以及{namecode:560:Z14}。",
@@ -677,8 +677,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "{namecode:516:雷根斯堡}说着，分别指了指三位随她一同而来的少女。",
@@ -715,28 +715,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_hrr_1",
+			bgm = "battle-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在接下来的宴会时光中，{namecode:564:伯利欣根}向我解释了她的黑境调查计划。",
-			bgm = "battle-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -744,8 +744,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			hidePaintObj = true,
 			say = "就像经过保护的人可以在黑境水面上行动一样，黑境的下方也并非生命的禁区。",
@@ -755,8 +755,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			hidePaintObj = true,
 			say = "只要持有深潜祝福卷——伴随着黑境一同出现在各大教堂中的神秘圣物，就可以安全的潜入其中。",
@@ -766,8 +766,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			hidePaintObj = true,
 			say = "她们想要尽可能利用这些圣物组建黑境调查团，以此深入地理解和预测敌人。",
@@ -777,8 +777,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			hidePaintObj = true,
 			say = "但使用这些圣物会削弱整个帝国护壁的保护强度。",
@@ -788,8 +788,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_1",
 			hidePaintObj = true,
 			say = "因此她们必须等到帝国护壁稳定后，也就是我解决了加冕仪式的问题后才能铺开这个计划。",
@@ -799,11 +799,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "bg_hrr_1",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "在你前往勃兰登堡的途中，让她们与你同行如何？",
@@ -813,11 +813,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "bg_hrr_1",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "我相信你接下来要面对的，肯定不是在教堂内宣读某份古老文件那么简单。",

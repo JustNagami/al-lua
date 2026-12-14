@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "theme-commander-ally",
+			soundeffect = "event:/ui/dalei",
 			side = 2,
 			bgName = "bg_xingguangcheng_3",
+			bgm = "theme-commander-ally",
 			nameColor = "#A9F548FF",
 			shakeTime = 2,
 			say = "轰隆隆隆————",
-			soundeffect = "event:/ui/dalei",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -25,8 +25,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "超乎常理的战斗仍在空间中的每一个角落继续着。",
 			typewriter = {
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "雷电化为花朵，黑雾变为巨人，物质被凭空创造，又被凭空抹除。物理定律在此处仿佛拥有了自己的想法。",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "但是，黑雾始终占据着大约一半的空间，海洛芬特出现时如此，伊丽莎白和约克城加入后亦如此。",
 			typewriter = {
@@ -252,8 +252,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "巨大的鲸鱼蓄势待发。",
 			typewriter = {
@@ -262,8 +262,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "三人没有再说什么，纯白、巨人与雷霆再次与黑雾扭打在一起。",
 			typewriter = {
@@ -304,8 +304,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_xingguangcheng_3",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#A9F548FF",
 			say = "夺回来(╯°□°)╯！",
 			typewriter = {
@@ -314,8 +314,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

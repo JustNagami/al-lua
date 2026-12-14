@@ -16,18 +16,18 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				target = "TargetSelf",
 				time = 20,
-				skill_id = 200983,
-				target = "TargetSelf"
+				skill_id = 200983
 			}
 		}
 	},
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "2024匹兹堡活动 苍红之息",
 	time = 0,
+	name = "2024匹兹堡活动 苍红之息",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

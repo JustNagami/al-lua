@@ -27,11 +27,11 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 0,
-			actorName = "{namecode:96}",
-			nameColor = "#a9f548",
 			say = "{namecode:95}姐！！！你平安无事真是太好…",
+			actorName = "{namecode:96}",
+			actor = 307060,
+			nameColor = "#a9f548",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -107,11 +107,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 1,
 			actorName = "{namecode:91}",
-			nameColor = "#ff0000",
 			dir = -1,
+			actor = 307010,
+			nameColor = "#ff0000",
 			say = "如果想要神明赐予更多恩惠，献上优质的祭品是理所应当的吧~",
 			shake = {
 				speed = 1,
@@ -241,11 +241,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 1,
 			actorName = "{namecode:91}",
-			nameColor = "#ff0000",
 			dir = -1,
+			actor = 307010,
+			nameColor = "#ff0000",
 			say = "呵呵呵，在此之前，不如好好想想怎么对付你眼前的这个对手吧～",
 			shake = {
 				speed = 1,
@@ -261,11 +261,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 1,
 			actorName = "{namecode:91}",
-			nameColor = "#ff0000",
 			dir = -1,
+			actor = 307010,
+			nameColor = "#ff0000",
 			say = "就算是没有灵魂的躯壳，也将会成为你旅途的终点",
 			shake = {
 				speed = 1,

@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUANWEIFANGXINMIMANSHI8",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUANWEIFANGXINMIMANSHI8",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"鸢尾芳馨弥漫时\n\n<size=45>平凡的女王</size>",
@@ -17,16 +17,16 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
-			stopbgm = true,
-			say = "宴会还未正式开始，稍微留意下会场内外吧。",
 			bgm = "story-musicanniversary-gorgeous",
+			stopbgm = true,
+			hidePaintObj = true,
+			say = "宴会还未正式开始，稍微留意下会场内外吧。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -49,11 +49,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_502",
 			actor = 202201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "陛下，请小心。",
 			painting = {
 				alpha = 0.3,
@@ -64,17 +64,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "不远处的天狼星突然将伊丽莎白护在怀里，警惕了起来。",
@@ -101,10 +101,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202123,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不必紧张，天狼星，会场里很安全。",
 			painting = {
 				alpha = 0.3,
@@ -119,10 +119,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯——嗯!",
 			painting = {
 				alpha = 0.3,
@@ -134,16 +134,16 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
 					number = 2
 				},
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -155,10 +155,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊，我的女王陛下！",
 			painting = {
 				alpha = 0.3,
@@ -178,10 +178,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咳——咳！天狼星，你差点闷死本王，你这对碍事的——（盯）",
 			painting = {
 				alpha = 0.3,
@@ -193,16 +193,16 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
 					number = 2
 				},
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -214,10 +214,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼——",
 			painting = {
 				alpha = 0.3,
@@ -232,10 +232,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "抱歉，陛下，请原谅我的僭越。",
 			painting = {
 				alpha = 0.3,
@@ -247,8 +247,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "……这是在做什么？",
@@ -261,10 +261,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是指挥官啊。",
 			painting = {
 				alpha = 0.3,
@@ -279,10 +279,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没什么，就是天狼星有点担心过度而已。",
 			painting = {
 				alpha = 0.3,
@@ -297,10 +297,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "正好，既然在这里遇上了，就陪本王走走吧。",
 			painting = {
 				alpha = 0.3,
@@ -360,8 +360,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -375,10 +375,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202123,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "陛下，可以允许我去为二位准备饮品么？",
 			painting = {
 				alpha = 0.3,
@@ -393,10 +393,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，麻烦了，贝法。",
 			painting = {
 				alpha = 0.3,
@@ -411,10 +411,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "还有天狼星，你也跟贝法一起去吧",
 			painting = {
 				alpha = 0.3,
@@ -429,10 +429,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可是，陛下……",
 			painting = {
 				alpha = 0.3,
@@ -447,10 +447,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不用担心，会场很安全，况且谢菲也在暗处看呢。",
 			painting = {
 				alpha = 0.3,
@@ -465,10 +465,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "遵命，我明白了！",
 			painting = {
 				alpha = 0.3,
@@ -488,10 +488,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么陛下，可否允许我去准备一些茶点来。",
 			painting = {
 				alpha = 0.3,
@@ -506,10 +506,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "距离晚餐时间还有一段时间，我担心……",
 			painting = {
 				alpha = 0.3,
@@ -524,10 +524,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊，这个就不必了。会场有冷盘，今天难得看看鸢尾的手艺，女仆队就不用麻烦了。",
 			painting = {
 				alpha = 0.3,
@@ -539,27 +539,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_502",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_502",
 			say = "女仆队走后，与伊丽莎白一同在城堡中闲逛着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -570,10 +570,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔嗯……这鸢尾主办的庆典，看上去也像那么回事。",
 			painting = {
 				alpha = 0.3,
@@ -588,10 +588,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "差不多已经能有皇家八成的水准了！",
 			painting = {
 				alpha = 0.3,
@@ -603,8 +603,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "看来今天也是伊丽莎白嘴上不饶人的一天。",
@@ -617,10 +617,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "本王已经很客气了。",
 			painting = {
 				alpha = 0.3,
@@ -635,10 +635,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你看到那边的挂画了么，如果是本王，肯定在这里放上——",
 			painting = {
 				alpha = 0.3,
@@ -650,8 +650,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "闲逛之中，伊丽莎白时而手舞足蹈，时而指指点点，感觉比平时还要活跃。",
@@ -661,8 +661,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "不过在难得停下来之后，却会露出若有所思的表情。",
@@ -678,8 +678,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -728,8 +728,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -892,8 +892,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -1009,16 +1009,16 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
 					number = 2
 				},
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1108,8 +1108,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -1120,8 +1120,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			optionFlag = 2,

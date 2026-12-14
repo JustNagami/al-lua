@@ -4,23 +4,23 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
-			bgmDelay = 2,
 			blackBg = true,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -42,12 +42,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_camelot_15",
 			hidePaintObj = true,
-			say = "此刻，三节车厢正静静地停在庭院翠绿的草坪上。",
 			bgm = "theme-camelot",
+			say = "此刻，三节车厢正静静地停在庭院翠绿的草坪上。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -57,10 +57,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "辉光之城回收完毕，战斗痕迹和信息残留也全部消除。",
 			painting = {
 				alpha = 0.3,
@@ -72,12 +72,12 @@ return {
 			}
 		},
 		{
-			actor = 900315,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "嗯——终于可以带你回家了。",
 			painting = {
 				alpha = 0.3,
@@ -92,10 +92,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "不过看你的表情，似乎还有话要说？",
 			painting = {
 				alpha = 0.3,
@@ -122,10 +122,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "她现在的情况很不稳定，我必须要将她带回治疗。",
 			painting = {
 				alpha = 0.3,
@@ -140,10 +140,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "不过很快你就能再次见到她了，我保证。",
 			painting = {
 				alpha = 0.3,
@@ -170,10 +170,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "你还有问题？",
 			painting = {
 				alpha = 0.3,
@@ -195,13 +195,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "嗯————",
 			painting = {
 				alpha = 0.3,
@@ -283,13 +283,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 900315,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "只是刚才……如果不让「罗德尼」进入重塑状态的话，就救不下来她了。",
 			painting = {
 				alpha = 0.3,
@@ -365,12 +365,12 @@ return {
 			}
 		},
 		{
-			actor = 900315,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "接下来换我提问了，我也有问题要问你。",
 			painting = {
 				alpha = 0.3,
@@ -411,12 +411,12 @@ return {
 			}
 		},
 		{
-			actor = 900315,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "此次行动中跟随卡美洛之庭而来的META，除了伊丽莎白女王之外，还有其他人么？",
 			painting = {
 				alpha = 0.3,
@@ -443,10 +443,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "“只有她一个人”啊……",
 			painting = {
 				alpha = 0.3,
@@ -473,10 +473,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_15",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "没什么~我们回去吧——",
 			painting = {
 				alpha = 0.3,

@@ -1,12 +1,12 @@
 return {
-	id = "W1134",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W1134",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "漂浮物，上面好像记录着一些信息……在海域的西部……",
 			typewriter = {
 				speed = 0.05,

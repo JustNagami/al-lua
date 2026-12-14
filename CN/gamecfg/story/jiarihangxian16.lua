@@ -1,22 +1,22 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "JIARIHANGXIAN16",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "JIARIHANGXIAN16",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 900232,
 			stopbgm = true,
 			side = 2,
-			nameColor = "#ff5c5c",
 			dir = 1,
 			blackBg = true,
+			actor = 900232,
+			nameColor = "#ff5c5c",
 			say = "哼哼，姑且算是记录到了不太一样的数据吧。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -41,12 +41,12 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actorName = "测试者",
 			dir = 1,
 			blackBg = true,
+			actor = 900011,
+			actorName = "测试者",
 			say = "不过…通过像这样“游戏”一般的战斗，真的能得到什么有意义的数据吗？",
 			typewriter = {
 				speed = 0.05,
@@ -76,10 +76,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 900233,
-			nameColor = "#ff5c5c",
 			dir = 1,
 			blackBg = true,
+			actor = 900233,
+			nameColor = "#ff5c5c",
 			say = "啊啊~没劲，没有出击的机会，只能默默等待数据的感觉真是太没劲了~",
 			typewriter = {
 				speed = 0.05,
@@ -91,12 +91,12 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actorName = "测试者",
 			dir = 1,
 			blackBg = true,
+			actor = 900011,
+			actorName = "测试者",
 			say = "……",
 			typewriter = {
 				speed = 0.05,
@@ -142,10 +142,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 900233,
-			nameColor = "#ff5c5c",
 			dir = 1,
 			blackBg = true,
+			actor = 900233,
+			nameColor = "#ff5c5c",
 			say = "……还是算了吧。",
 			typewriter = {
 				speed = 0.05,

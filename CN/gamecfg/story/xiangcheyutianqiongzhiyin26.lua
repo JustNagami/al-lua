@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 3,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,19 +27,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
-			say = "伴随着一阵自域外而来巨大冲击，一支舰队出现在伊丽莎白·META的面前。",
 			bgm = "battle-boss-ucnf",
+			say = "伴随着一阵自域外而来巨大冲击，一支舰队出现在伊丽莎白·META的面前。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "——伊丽莎白·META的脑中冒出了这样一个想法。",
 			typewriter = {
@@ -99,8 +99,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 101100,
 			dir = 1,
+			actor = 101100,
 			nameColor = "#A9F548FF",
 			say = "咦？！！！有、有一支我们的舰队冒出来了？！",
 			typewriter = {
@@ -109,8 +109,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -184,8 +184,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "你知道了些什么……不对！",
 			typewriter = {
@@ -240,8 +240,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "你说什么……？！",
 			typewriter = {
@@ -280,11 +280,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
-			say = "一阵蓝色的洪流消散后，天空的一角出现了一个小巧的庭院。",
 			bgm = "beverly_short_inst",
+			side = 2,
+			say = "一阵蓝色的洪流消散后，天空的一角出现了一个小巧的庭院。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -398,8 +398,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "埃塞克斯真的昏过去了？！她上一秒还好好的啊……",
 			typewriter = {
@@ -441,8 +441,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "还有？！",
 			typewriter = {
@@ -469,11 +469,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
-			say = "一阵耀眼的光芒褪去，这一次，天空中出现了三道圆环包裹中的城堡庭院。",
 			bgm = "theme-camelot-up",
+			side = 2,
+			say = "一阵耀眼的光芒褪去，这一次，天空中出现了三道圆环包裹中的城堡庭院。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -515,8 +515,8 @@ return {
 			expression = 12,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 101100,
 			dir = 1,
+			actor = 101100,
 			nameColor = "#A9F548FF",
 			say = "呜啊……我的脑子已经完全乱掉了！",
 			typewriter = {
@@ -525,8 +525,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -535,27 +535,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_15",
-			say = "卡美洛之庭·中庭",
 			bgm = "theme-camelot",
+			say = "卡美洛之庭·中庭",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -563,8 +563,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_15",
 			say = "不久前，在我从星海抵达阿瓦隆之门时，伊丽莎白已经整装待发了。",
 			typewriter = {
@@ -573,8 +573,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_15",
 			say = "声望·META、反击·META、光荣·META，谢菲尔德·META一行人。",
 			typewriter = {
@@ -583,8 +583,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_15",
 			say = "还有从北方联合赶来的基洛夫·META和从铁血赶来的{namecode:477:格奈森瑙·META}。",
 			typewriter = {
@@ -593,8 +593,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_15",
 			say = "出乎意料的是，{namecode:435:俾斯麦}也来了。",
 			typewriter = {
@@ -603,8 +603,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_15",
 			say = "对此{namecode:435:俾斯麦}表示，她的革律翁也算是META，自然要来支援——她只是跟着革律翁一起来的。",
 			typewriter = {
@@ -613,8 +613,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_15",
 			say = "面对这个漏洞，我竟无话可说。",
 			typewriter = {
@@ -623,8 +623,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_15",
 			say = "总而言之，在点齐人马后，伊丽莎白立刻启动了卡美洛之庭，将我们带到了伊丽莎白·META所在的，疑似实验场θ的区域。",
 			typewriter = {
@@ -633,8 +633,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_15",
 			say = "在出发之前，我们姑且做了几个应对不同情况的预案。",
 			typewriter = {
@@ -643,8 +643,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_15",
 			say = "不过眼前情况的复杂程度还是彻底超出了我的想象……",
 			typewriter = {
@@ -656,26 +656,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_596",
+			bgm = "story-commander-up",
 			actor = 0,
 			nameColor = "#A9F548FF",
 			say = "伊丽莎白·META、企业·META……孟菲斯一行人，还有……两支理事会舰队？",
-			bgm = "story-commander-up",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

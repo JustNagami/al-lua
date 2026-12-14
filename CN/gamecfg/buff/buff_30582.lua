@@ -6,9 +6,9 @@ return {
 				"onFire"
 			},
 			arg_list = {
-				countType = 30580,
-				countTarget = 10,
 				gunnerBonus = true,
+				countTarget = 10,
+				countType = 30580,
 				index = {
 					1
 				}
@@ -20,8 +20,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 30582,
+				target = "TargetSelf",
 				countType = 30580
 			}
 		},
@@ -32,8 +32,8 @@ return {
 			},
 			arg_list = {
 				rant = 5000,
-				target = "TargetSelf",
 				skill_id = 30583,
+				target = "TargetSelf",
 				countType = 30580
 			}
 		}
@@ -44,12 +44,12 @@ return {
 	desc_get = "主炮每进行10次攻击，触发专属弹幕-顽皮II",
 	name = "专属弹幕-顽皮II",
 	init_effect = "",
+	id = 30582,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "主炮每进行10次攻击，触发专属弹幕-顽皮II",
 	stack = 1,
-	id = 30582,
+	color = "red",
 	icon = 30580,
 	last_effect = ""
 }

@@ -1,17 +1,17 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DORM3D_GUIDEAVG01",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DORM3D_GUIDEAVG01",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
-			bgm = "story-richang-1",
-			dir = 1,
+			side = 2,
 			say = "一大早，我就被明石约到指挥室来，说是有要事相商。",
+			dir = 1,
+			bgm = "story-richang-1",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -40,8 +40,8 @@ return {
 			expression = 3,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 312010,
 			dir = 1,
+			actor = 312010,
 			say = "这是明石准备的新提案——「宿舍焕新计划」喵~",
 			painting = {
 				alpha = 0.3,
@@ -53,8 +53,8 @@ return {
 			}
 		},
 		{
-			say = "「宿舍焕新计划」？这就是你要和我商量的要事么……",
 			nameColor = "#A9F548FF",
+			say = "「宿舍焕新计划」？这就是你要和我商量的要事么……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -108,8 +108,8 @@ return {
 			expression = 4,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 312010,
 			dir = 1,
+			actor = 312010,
 			say = "那当然是因为建全新的明石才有的赚喵！",
 			painting = {
 				alpha = 0.3,
@@ -528,9 +528,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			nameColor = "#A9F548FF",
 			side = 2,
+			dir = 1,
 			say = "短暂思考了片刻，还是决定在文件上签下了名字。",
 			painting = {
 				alpha = 0.3,
@@ -557,8 +557,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"",
@@ -567,9 +567,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			nameColor = "#A9F548FF",
 			side = 0,
+			dir = 1,
 			say = "一个月后，港区·指挥室内——",
 			painting = {
 				alpha = 0.3,

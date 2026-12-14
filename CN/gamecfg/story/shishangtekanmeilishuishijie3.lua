@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_181",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "story-richang-5",
+			hideRecordIco = true,
 			actor = 202352,
 			nameColor = "#A9F548FF",
 			say = "热闹的水上乐园，正在举办一场水上闯关赛。",
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -31,14 +31,14 @@ return {
 			}
 		},
 		{
-			actor = 202352,
 			side = 2,
 			bgName = "star_level_bg_181",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202352,
 			nameColor = "#A9F548FF",
 			say = "眼下，我与克利奥佩特拉已经来到了最后一关——节奏喷泉。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -92,10 +92,10 @@ return {
 			bgName = "star_level_bg_181",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202352,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "只是水上乐园项目吧？",
 			typewriter = {
 				speed = 0.05,
@@ -193,10 +193,10 @@ return {
 			bgName = "star_level_bg_181",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202352,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "我该怎么做？",
 			typewriter = {
 				speed = 0.05,
@@ -276,14 +276,14 @@ return {
 			}
 		},
 		{
-			actor = 202352,
 			side = 2,
 			bgName = "star_level_bg_181",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202352,
 			nameColor = "#A9F548FF",
 			say = "在我们交流时，脚下的浮板也在随着水流缓缓前进着。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

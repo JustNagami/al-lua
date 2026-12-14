@@ -6,9 +6,9 @@ return {
 				"onBeforeFatalDamage"
 			},
 			arg_list = {
+				target = "TargetSelf",
 				minTargetNumber = 1,
 				skill_id = 152151,
-				target = "TargetSelf",
 				check_target = {
 					"TargetAllHelp",
 					"TargetShipTag"
@@ -38,14 +38,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "致命伤害监听",
 	time = 0,
-	color = "blue",
+	name = "致命伤害监听",
+	init_effect = "",
+	id = 152151,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152151,
+	color = "blue",
 	icon = 152151,
 	last_effect = ""
 }

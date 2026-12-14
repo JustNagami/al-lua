@@ -1,12 +1,12 @@
 local var_0_0 = class("IslandTechnology", import("model.vo.BaseVO"))
 
 var_0_0.STATUS = {
+	STUDYING = "studying",
 	NORMAL = "normal",
+	RECEIVE = "receive",
 	FINISHED = "finished",
 	LOCK = "lock",
-	UNLOCK = "unlock",
-	STUDYING = "studying",
-	RECEIVE = "receive"
+	UNLOCK = "unlock"
 }
 var_0_0.UNLOCK_TYPE = {
 	FINISH_TASK = 1,

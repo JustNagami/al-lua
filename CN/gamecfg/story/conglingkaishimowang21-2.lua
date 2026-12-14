@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
+			soundeffect = "event:/battle/boom2",
 			bgm = "login-2022401us",
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -71,11 +71,11 @@ return {
 			}
 		},
 		{
-			actor = 201233,
 			side = 2,
-			nameColor = "#FF9B93",
 			factiontag = "完美究极吸血鬼",
 			dir = 1,
+			actor = 201233,
+			nameColor = "#FF9B93",
 			live2d = "main1",
 			say = "呵，就凭汝等这点三脚猫的功夫还想困住身为完美究极吸血鬼的吾？",
 			painting = {
@@ -90,9 +90,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 201233,
 			factiontag = "完美究极吸血鬼",
 			dir = 1,
+			actor = 201233,
 			nameColor = "#FF9B93",
 			live2d = true,
 			say = "降临吧，吾的使魔们，赐予这群不知天高地厚的凡人永恒的解脱吧——！",
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "有翼啾莱姆群",
+			side = 2,
 			nameColor = "#A9F548FF",
 			say = "翼啾——翼啾————！",
 			typewriter = {
@@ -116,8 +116,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1.7,
 					name = "props/story_youyishilaimu",
+					time = 1.7,
 					path = {
 						{
 							-1500,
@@ -219,9 +219,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 201233,
 			factiontag = "完美究极吸血鬼",
 			dir = 1,
+			actor = 201233,
 			nameColor = "#FF9B93",
 			live2d = true,
 			say = "呵，还真是密不透风啊。",
@@ -234,17 +234,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -252,11 +252,11 @@ return {
 			}
 		},
 		{
-			actor = 201233,
 			side = 2,
-			nameColor = "#FF9B93",
 			factiontag = "完美究极吸血鬼",
 			dir = 1,
+			actor = 201233,
+			nameColor = "#FF9B93",
 			live2d = true,
 			say = "小队指挥……看吾先解决了汝——！",
 			painting = {
@@ -269,8 +269,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 1.2,
 					dur = 0.5,
 					x = -2500
@@ -280,25 +280,25 @@ return {
 		{
 			actor = 0,
 			side = 2,
-			nameColor = "#A9F548FF",
 			factiontag = "指挥官",
+			nameColor = "#A9F548FF",
 			say = "——终于上钩了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -317,8 +317,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			say = "就在吸血鬼向我笔直冲来之际，她触碰到了吸血鬼女仆在消散前设置的陷阱。",
 			typewriter = {
 				speed = 0.05,
@@ -326,8 +326,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			say = "随即——时间停止了。",
 			typewriter = {
 				speed = 0.05,
@@ -361,11 +361,11 @@ return {
 			}
 		},
 		{
-			actor = 201233,
 			side = 2,
-			nameColor = "#FF9B93",
 			factiontag = "完美究极吸血鬼",
 			dir = 1,
+			actor = 201233,
+			nameColor = "#FF9B93",
 			live2d = true,
 			say = "可、可恶……身体动不了……",
 			painting = {
@@ -377,17 +377,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -395,11 +395,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
-			nameColor = "#A9F548FF",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这样就——结束了！",
 			painting = {
@@ -412,11 +412,11 @@ return {
 			}
 		},
 		{
-			actor = 201233,
 			side = 2,
-			nameColor = "#FF9B93",
 			factiontag = "完美究极吸血鬼",
 			dir = 1,
+			actor = 201233,
+			nameColor = "#FF9B93",
 			live2d = true,
 			say = "可恶啊————！",
 			painting = {
@@ -429,27 +429,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
-			say = "就这样，魔王军的全部三座据点都被摧毁了。",
 			bgm = "story-mmorpg",
+			say = "就这样，魔王军的全部三座据点都被摧毁了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -457,8 +457,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			say = "我依靠光明之加护的力量，净化了大地上的诅咒，让荒芜之地重新焕发了生机。",
 			typewriter = {
@@ -524,11 +524,11 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 404031,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "吸血鬼猎人将永远是诸位的盟友。",
@@ -561,11 +561,11 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 404031,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我们必须要暂时分别一段时间了。",
@@ -617,13 +617,13 @@ return {
 			}
 		},
 		{
-			hideOther = true,
 			actorName = "谢菲尔德&塞德利茨",
+			side = 0,
 			bgName = "star_level_bg_176",
-			hidePaintObj = true,
+			hideOther = true,
 			actor = 202084,
 			nameColor = "#A9F548FF",
-			side = 0,
+			hidePaintObj = true,
 			say = "吸血鬼猎人一定在场！",
 			subActors = {
 				{
@@ -640,8 +640,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

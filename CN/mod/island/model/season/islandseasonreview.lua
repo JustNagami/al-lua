@@ -1,10 +1,10 @@
 local var_0_0 = class("IslandSeasonReview", import("model.vo.BaseVO"))
 
 var_0_0.KEYS = {
-	PT = 4,
+	TECHNOLOGY = 3,
 	MINIGAME = 9,
 	FORMULA = 7,
-	TECHNOLOGY = 3,
+	PT = 4,
 	FISHING = 8,
 	ORDER = 6,
 	LEVEL = 1,

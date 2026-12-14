@@ -1,17 +1,17 @@
 return {
 	fadeOut = 0.5,
 	mode = 2,
-	id = "FAXI02",
-	once = true,
 	fadeType = 1,
+	once = true,
+	id = "FAXI02",
 	occlusion = 2,
 	scripts = {
 		{
 			actor = 207020,
 			side = 0,
-			bgm = "level03",
-			dir = 1,
 			say = "侦察机报告称，凯比尔港内共有4艘战列舰、1艘小型航母和6艘驱逐舰，均处于非战斗状态",
+			dir = 1,
+			bgm = "level03",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -38,8 +38,8 @@ return {
 		{
 			actor = 204030,
 			side = 1,
-			dir = 1,
 			say = "果然，曾经的海上骑士们如今也沦落到和塞壬为伍了吗？真是令人唏嘘呀…",
+			dir = 1,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0

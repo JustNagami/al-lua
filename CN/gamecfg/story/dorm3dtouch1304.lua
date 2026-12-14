@@ -1,18 +1,18 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DTOUCH1304",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DTOUCH1304",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			actorName = 20220,
 			nameColor = "#FFFFFF",
+			actorName = 20220,
 			say = "这、这样就可以了吗？{dorm3d}，您需要天狼星再换一种方式吗？~",
 			typewriter = {
 				speed = 0.05,

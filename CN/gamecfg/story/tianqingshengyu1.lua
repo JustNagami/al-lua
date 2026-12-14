@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_175",
-			say = "清晨，我从睡梦中醒来，身体仍残留着工作后的疲惫。",
 			bgm = "theme-yixian-soft-loop",
+			say = "清晨，我从睡梦中醒来，身体仍残留着工作后的疲惫。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_175",
 			say = "睁开眼的瞬间，却发现屋内已经被收拾得井井有条，昨夜随手放在床头的文件也被收拾归类。",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_175",
 			say = "完成这一伟大家务的少女，在冰箱的便签贴上留下了温柔的邀请。",
 			typewriter = {
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_175",
 			say = "“诚邀指挥官光临新茶室，与我一起赏器品茶，共度宁静时光~”",
 			typewriter = {
@@ -65,29 +65,29 @@ return {
 			}
 		},
 		{
-			actor = 501082,
-			side = 2,
 			bgName = "star_level_bg_175",
-			nameColor = "#A9F548FF",
+			side = 2,
 			withoutActorName = true,
-			say = "于是，我按照邀请者的提示，造访了这处陌生的茶室。",
 			hideRecordIco = true,
+			actor = 501082,
+			nameColor = "#A9F548FF",
+			say = "于是，我按照邀请者的提示，造访了这处陌生的茶室。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -100,8 +100,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "扑面而来的茶香让睡意一扫而空，正坐在茶案前浅酌新茶的长风展露了柔和的笑颜。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -176,8 +176,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "长风笑盈盈地拍了拍身旁的位置，我顺势坐下，一边欣赏着室内的布置。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -188,10 +188,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_175",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "衣服很好看，茶室的布置也格外雅致。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -202,10 +202,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_175",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "都是特地为今天准备的？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -241,11 +241,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "说话间，长风小心地捧起掌心的茶器，送到我的面前。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -292,8 +292,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			recallOption = true,
 			say = "指挥官，你觉得如何？",
@@ -316,9 +316,9 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 1,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "酒香不怕巷子深，好东西可是藏不住的哦~",
 			typewriter = {
@@ -330,9 +330,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 1,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "这孩子的美，和它背后的故事，我都很喜欢呢。",
 			typewriter = {
@@ -357,9 +357,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 1,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "古人形容它是“雨过天晴云破处，者般颜色做将来”……是不是很浪漫呢？",
 			typewriter = {
@@ -371,9 +371,9 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 2,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "似玉非玉而胜玉……都说君子如玉，这汝瓷也如君子般触手生温……",
 			typewriter = {
@@ -385,9 +385,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 2,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "哎呀，原来我是不小心握住指挥官的手啦？",
 			typewriter = {
@@ -399,9 +399,9 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 2,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "嘿嘿，总之呢，想获得这样的质地，调配、施釉、烧制……工艺相当讲究。",
 			typewriter = {
@@ -413,9 +413,9 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 2,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "看呢，它的釉面上还有细腻的开片纹路，每一道纹路都是自然形成的。",
 			typewriter = {
@@ -427,9 +427,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_175",
-			actor = 501082,
 			dir = 1,
 			optionFlag = 2,
+			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "鱼鳞纹、蟹爪纹、鱼子纹……说着说着，突然感觉有点饿了呢~",
 			typewriter = {
@@ -456,8 +456,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "长风娴熟地用汝瓷茶器冲泡茶水，动作轻柔专注。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -469,8 +469,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "等待的间隙，也让我有更多时间观赏近处以花束点缀的汝瓷花瓶。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -482,8 +482,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "恰在这时，暖阳入室，落在天青釉花瓶之上，点亮了朝霞般的光辉。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -545,10 +545,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_175",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "嗯……今天的茶，确实比以前更甘甜滑口了。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -611,8 +611,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "水流轻叩竹笕，发出清脆的“叮咚”声，也为茶室内带来了湿润而清新的空气。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -662,8 +662,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "掌中汝瓷手感温润，茶香袅袅，沁入心扉。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -675,8 +675,8 @@ return {
 			bgName = "star_level_bg_175",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "雅意悠然间，心中久积的疲惫仿佛也被驱散，只余一片宁静安然。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -687,10 +687,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_175",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 501082,
 			nameColor = "#A9F548FF",
 			say = "那就麻烦你了。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

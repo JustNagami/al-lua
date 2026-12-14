@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUZHEDETIANPING13",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUZHEDETIANPING13",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -31,18 +31,18 @@ return {
 			}
 		},
 		{
-			actor = 601050,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "不得了啦！天上下蘑菇孢子了！",
 			bgm = "story-clemenceau-judgement",
+			actor = 601050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "不得了啦！天上下蘑菇孢子了！",
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -59,12 +59,12 @@ return {
 			}
 		},
 		{
-			actor = 601040,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 601040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "才不是蘑菇孢子！不过是什么……我也不知道。",
 			painting = {
 				alpha = 0.3,
@@ -88,12 +88,12 @@ return {
 			}
 		},
 		{
-			actor = 607010,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 607010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "港口周边已经一团乱了，维内托大人和利托里奥大人也都联系不到。",
 			painting = {
 				alpha = 0.3,
@@ -108,10 +108,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "阿布鲁齐公爵，我们该怎么办，要紧急出击么？",
 			painting = {
 				alpha = 0.3,
@@ -148,12 +148,12 @@ return {
 			}
 		},
 		{
-			actor = 607010,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 607010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "说的也是……或许一会情况明晰之后，就会有命令下来了。",
 			painting = {
 				alpha = 0.3,
@@ -165,30 +165,30 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#ffff4d",
+			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
-			actorName = "通讯器",
 			stopbgm = true,
-			say = "滴————",
 			bgm = "theme-marcopolo",
+			actorName = "通讯器",
+			hidePaintObj = true,
+			say = "滴————",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -199,10 +199,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffff4d",
 			actor = 699010,
+			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "元老院呼叫塔兰托港，有人能收到么？",
 			painting = {
 				alpha = 0.3,
@@ -217,10 +217,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这个声音，是马可波罗阁下？",
 			painting = {
 				alpha = 0.3,
@@ -235,10 +235,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "太好了，这里是天鹰，马可波罗阁下，您现在是在会场对吧？",
 			painting = {
 				alpha = 0.3,
@@ -250,12 +250,12 @@ return {
 			}
 		},
 		{
-			actor = 607010,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 607010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "现在情况如何，发生什么事了？",
 			painting = {
 				alpha = 0.3,
@@ -270,10 +270,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffff4d",
 			actor = 699010,
+			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "你们应该已经见到异变的发生了。",
 			painting = {
 				alpha = 0.3,
@@ -288,10 +288,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffff4d",
 			actor = 699010,
+			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "正如你们所见，撒丁帝国全境目前都处于紧急情况之中。",
 			painting = {
 				alpha = 0.3,
@@ -306,10 +306,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffff4d",
 			actor = 699010,
+			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "鉴于目前之状况，元老院已经授予我处理眼下事态的全部权限。",
 			painting = {
 				alpha = 0.3,
@@ -324,10 +324,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffff4d",
 			actor = 699010,
+			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "从现在起，包括舰队指挥权在内，撒丁帝国的所有国防军事力量均受我统率，直至紧急状态解除。",
 			painting = {
 				alpha = 0.3,
@@ -342,10 +342,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffff4d",
 			actor = 699010,
+			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "因此，我要求塔兰托舰队服从命令，做好战斗准备，前往博览会会场。",
 			painting = {
 				alpha = 0.3,
@@ -360,10 +360,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是要救援会场么？当然没问题。",
 			painting = {
 				alpha = 0.3,
@@ -375,12 +375,12 @@ return {
 			}
 		},
 		{
-			actor = 607010,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 607010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过维内托大人呢？她不是和您一起在会场么？为什么元老院没有按照顺位授权给维内托大人？",
 			painting = {
 				alpha = 0.3,
@@ -395,10 +395,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如果可以，能叫维内托大人报个平安么？",
 			painting = {
 				alpha = 0.3,
@@ -413,10 +413,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffff4d",
 			actor = 699010,
+			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "维内托、维内托、维内托……怎么到处都一个样。",
 			painting = {
 				alpha = 0.3,
@@ -431,10 +431,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffff4d",
 			actor = 699010,
+			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "就是这样，我才非选这条路不可……",
 			painting = {
 				alpha = 0.3,
@@ -449,10 +449,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffff4d",
 			actor = 699010,
+			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "我对你们没兴趣了。再也不见。",
 			painting = {
 				alpha = 0.3,
@@ -464,8 +464,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_underheaven_1",
 			hidePaintObj = true,
 			nameColor = "#ffff4d",
@@ -479,10 +479,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸？挂、挂断了……",
 			painting = {
 				alpha = 0.3,
@@ -497,10 +497,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "到底是怎么回事她也不说清楚……",
 			painting = {
 				alpha = 0.3,
@@ -616,10 +616,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_underheaven_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "保护我们的海军基地，准备迎敌！",
 			painting = {
 				alpha = 0.3,

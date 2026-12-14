@@ -10,12 +10,12 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "bg_project_tb_room1",
-			tbActor = true,
-			actorName = "领航员-TB",
-			bgm = "qe-ova-10",
-			actor = 1001,
 			nameColor = "#A9F548FF",
+			bgName = "bg_project_tb_room1",
+			bgm = "qe-ova-10",
+			tbActor = true,
+			actor = 1001,
+			actorName = "领航员-TB",
 			hidePaintObj = true,
 			say = "……要睡觉……故事……",
 			typewriter = {
@@ -23,17 +23,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -56,10 +56,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_project_tb_room1",
-			actorName = "领航员-TB",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 1001,
-			nameColor = "#A9F548FF",
+			actorName = "领航员-TB",
 			hidePaintObj = true,
 			say = "……喜欢……是什么？",
 			typewriter = {
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_room1",
 			hidePaintObj = true,
 			say = "眼前幼小的孩童面无表情地看着我，随后说出了——",
@@ -127,22 +127,22 @@ return {
 			}
 		},
 		{
-			actor = 1001,
 			nameColor = "#A9F548FF",
-			bgName = "bg_project_tb_room1",
-			hidePaintObj = true,
-			actorName = "领航员-TB",
 			side = 2,
-			say = "……{tb}讲故事……喜欢……",
+			bgName = "bg_project_tb_room1",
 			tbActor = true,
+			actor = 1001,
+			actorName = "领航员-TB",
+			hidePaintObj = true,
+			say = "……{tb}讲故事……喜欢……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_room1",
 			hidePaintObj = true,
 			say = "嗯，今天一定要讲一个精彩绝伦的故事来回报这份喜欢了！",

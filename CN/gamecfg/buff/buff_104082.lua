@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = 2000
+				number = 2000,
+				attr = "attackRating"
 			}
 		}
 	},
@@ -28,8 +28,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 2000
+					number = 2000,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -43,8 +43,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 2220
+					number = 2220,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -58,8 +58,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 2440
+					number = 2440,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -73,8 +73,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 2660
+					number = 2660,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -88,8 +88,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 2880
+					number = 2880,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -103,8 +103,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 3100
+					number = 3100,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -118,8 +118,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 3320
+					number = 3320,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -133,8 +133,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 3540
+					number = 3540,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -148,8 +148,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 3760
+					number = 3760,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -163,15 +163,15 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 4000
+					number = 4000,
+					attr = "attackRating"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "智能寻路自身命中",
 	init_effect = "jinengchufablue",
+	time = 0,
 	picture = "",
 	desc = "自身命中上升",
 	stack = 1,

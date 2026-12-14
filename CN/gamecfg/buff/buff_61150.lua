@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "员工通行卡-检查装备人",
 	time = 0,
-	color = "blue",
+	name = "员工通行卡-检查装备人",
+	init_effect = "",
+	id = 61150,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 61150,
+	color = "blue",
 	icon = 61150,
 	last_effect = "",
 	effect_list = {
@@ -18,8 +18,8 @@ return {
 			arg_list = {
 				minTargetNumber = 1,
 				buff_id = 61151,
-				target = "TargetSelf",
 				nationality = 2,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetNationality"

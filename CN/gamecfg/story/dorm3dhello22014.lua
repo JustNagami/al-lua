@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO22014",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO22014",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 20707,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_implacable_hello14/drom3d_implacable_hello14",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "{dorm3d}，我会包容你的一切——无论是依赖，还是……更深处的索求。",
-			voice = "event:/dorm/drom3d_implacable_hello14/drom3d_implacable_hello14",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

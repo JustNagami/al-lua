@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_167",
-			say = "天守阁修复完成后，办公区域终于重新开放。",
 			bgm = "sk-az-pv2",
+			say = "天守阁修复完成后，办公区域终于重新开放。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,42 +35,42 @@ return {
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "就在我准备与堆积如山的书信血战到底之时，余光中瞥见了一抹黑色的身影。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "举目望去，她正站在天守阁的制高点位，银白的发丝和紧束的黑色劲装化作一道危险的剪影。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "月色的照耀下，她正在全神贯注地绘制着城池的地图。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -117,28 +117,28 @@ return {
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "她利落地将地图收入怀中，身姿轻盈地纵身跃入月中。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "下一秒，又带着冰冷的夜风欺身而至，冰蓝色的眼眸锐利如刀，审视着我。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -162,10 +162,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "毕竟加班这种事，不好连累其他人。",
 			typewriter = {
 				speed = 0.05,
@@ -232,10 +232,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "计划不错，但计划总是赶不上变化。",
 			typewriter = {
 				speed = 0.05,
@@ -257,42 +257,42 @@ return {
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "虽然语气还有些惊诧，但干练的忍者已经敏捷地再次腾空，浮游于星幕与银月之间。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "她的视线扫过我身后空无一人的侧缘，又投向下方寂静的庭院——",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "——最后回到我的脸上，似乎在评估这句话的真实性。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -326,42 +326,42 @@ return {
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "她的身影如轻燕般一瞬间跃过朱红的栏杆，朝着另一侧屋顶疾掠而去。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "而我则在假装追逐她的过程中调整着自己所处的位置。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "果然，这场追逐战持续的时间并不久，不过几个呼吸间，她便地刹住车，神情有了明显的变化。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -422,28 +422,28 @@ return {
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "她屈膝抬腿，指尖拂过绑在大腿上的苦无，语气难得带上了一丝玩味。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705023,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705023,
 			nameColor = "#A9F548FF",
 			say = "这一刻，她不再是谨慎的猎物，而是锁定目标的猎手。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -504,27 +504,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
-			say = "月光勾勒出她紧致的腰线，银白的长发飒爽飞扬。",
 			bgm = "sk-az-pv2",
+			say = "月光勾勒出她紧致的腰线，银白的长发飒爽飞扬。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -532,8 +532,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			say = "她追逐着我进入黑暗的房间，意在终结这场追逐战。",
 			typewriter = {
@@ -542,8 +542,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			say = "就在这千钧一发之际，我按下了墙壁上一处不起眼的凸起——",
 			typewriter = {
@@ -552,29 +552,29 @@ return {
 			}
 		},
 		{
-			actor = 705022,
-			side = 2,
 			bgName = "star_level_bg_517",
-			nameColor = "#A9F548FF",
+			side = 2,
 			withoutActorName = true,
-			say = "机括轻响，飞丝射出，瞬间织就了一张覆盖她身周的密网。",
 			hideRecordIco = true,
+			actor = 705022,
+			nameColor = "#A9F548FF",
+			say = "机括轻响，飞丝射出，瞬间织就了一张覆盖她身周的密网。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -587,8 +587,8 @@ return {
 			bgName = "star_level_bg_517",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "她眼中闪过一丝错愕，身体则自觉行动起来。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -600,8 +600,8 @@ return {
 			bgName = "star_level_bg_517",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "可是，为了躲避危险而做出的行动反而令她越陷越深。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -661,11 +661,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_517",
-			actor = 705022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705022,
 			nameColor = "#A9F548FF",
 			say = "她被迫双膝微曲半俯下身，贴身穿着的忍装已有多处破裂。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -675,11 +675,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_517",
-			actor = 705022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705022,
 			nameColor = "#A9F548FF",
 			say = "银发凌乱地贴在四上，伴随着细碎的喘息轻轻颤动。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -689,11 +689,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_517",
-			actor = 705022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705022,
 			nameColor = "#A9F548FF",
 			say = "但即使面对这样插翅难飞的窘境，她的神情也没有丝毫动摇。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

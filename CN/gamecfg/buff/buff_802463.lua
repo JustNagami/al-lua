@@ -7,8 +7,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = 120
+				number = 120,
+				attr = "dodgeRate"
 			}
 		},
 		{
@@ -18,8 +18,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "antiAirPower",
-				number = 120
+				number = 120,
+				attr = "antiAirPower"
 			}
 		}
 	},
@@ -32,8 +32,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 120
+					number = 120,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -43,34 +43,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 120
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onStack"
-				},
-				arg_list = {
-					attr = "dodgeRate",
-					number = 140
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onStack"
-				},
-				arg_list = {
-					attr = "antiAirPower",
-					number = 140
+					number = 120,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -84,8 +58,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 160
+					number = 140,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -95,8 +69,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 160
+					number = 140,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -110,8 +84,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 180
+					number = 160,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -121,8 +95,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 180
+					number = 160,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -136,8 +110,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 200
+					number = 180,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -147,8 +121,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 200
+					number = 180,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -162,8 +136,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 220
+					number = 200,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -173,8 +147,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 220
+					number = 200,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -188,8 +162,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 240
+					number = 220,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -199,8 +173,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 240
+					number = 220,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -214,8 +188,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 260
+					number = 240,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -225,8 +199,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 260
+					number = 240,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -240,8 +214,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 280
+					number = 260,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -251,8 +225,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 280
+					number = 260,
+					attr = "antiAirPower"
 				}
 			}
 		}
@@ -266,8 +240,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 300
+					number = 280,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -277,20 +251,46 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 300
+					number = 280,
+					attr = "antiAirPower"
 				}
 			}
 		}
 	},
-	init_effect = "jinengchufared",
-	name = "",
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onStack"
+				},
+				arg_list = {
+					number = 300,
+					attr = "dodgeRate"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onStack"
+				},
+				arg_list = {
+					number = 300,
+					attr = "antiAirPower"
+				}
+			}
+		}
+	},
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "jinengchufared",
+	id = 802463,
 	picture = "",
 	desc = "",
 	stack = 3,
-	id = 802463,
+	color = "red",
 	icon = 802460,
 	last_effect = ""
 }

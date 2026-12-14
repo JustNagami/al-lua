@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "NIZHUANCAIHONGZHITA12",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "NIZHUANCAIHONGZHITA12",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			bgName = "bg_midgard_3",
+			side = 2,
 			dir = 1,
 			bgmDelay = 1,
 			bgm = "battle-midgard-hunting",
@@ -35,8 +35,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -48,10 +48,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_midgard_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 406020,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "现在前方出现了一处正在战斗中的区域，而在区域的中心，你们猜我发现了什么~",
 			typewriter = {
 				speed = 0.05,
@@ -63,12 +63,12 @@ return {
 			}
 		},
 		{
-			actor = 408120,
 			side = 2,
 			bgName = "bg_midgard_3",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 408120,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "更多的残骸……？",
 			typewriter = {
 				speed = 0.05,
@@ -83,10 +83,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_midgard_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 406020,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "这个是当然的吧！",
 			typewriter = {
 				speed = 0.05,
@@ -98,12 +98,12 @@ return {
 			}
 		},
 		{
-			actor = 402060,
 			side = 2,
 			bgName = "bg_midgard_3",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 402060,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "怪兽……之类的？",
 			typewriter = {
 				speed = 0.05,
@@ -115,12 +115,12 @@ return {
 			}
 		},
 		{
-			actor = 406020,
 			side = 2,
 			bgName = "bg_midgard_3",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 406020,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "并没有看到类似的存在哦~",
 			typewriter = {
 				speed = 0.05,
@@ -135,10 +135,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_midgard_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 403100,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "那究竟是什么，别卖关子了，{namecode:468}。",
 			typewriter = {
 				speed = 0.05,
@@ -153,10 +153,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_midgard_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 406020,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "哼哼，是一个倾泻着大量火力却无法被雷达捕捉的目标哦！",
 			typewriter = {
 				speed = 0.05,
@@ -171,10 +171,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_midgard_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 403100,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "火力凶猛却无法被雷达捕捉……那岂不就是——",
 			typewriter = {
 				speed = 0.05,

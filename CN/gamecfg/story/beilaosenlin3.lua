@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_570",
+			side = 2,
+			bgm = "story-richang-quiet",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "根据昨晚定好的调理计划，今天早上七点，我准时来到贝劳森林的房间，叫她起床吃早餐。",
-			bgm = "story-richang-quiet",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -94,10 +94,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "仓库里的物资……确认……",
 			typewriter = {
 				speed = 0.05,
@@ -105,14 +105,14 @@ return {
 			}
 		},
 		{
-			actor = 806010,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "我将她手中的笔轻轻抽走。",
 			hideRecordIco = true,
+			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "我将她手中的笔轻轻抽走。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -135,10 +135,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……！",
 			typewriter = {
 				speed = 0.05,
@@ -161,10 +161,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……我没睡，只是早起确认工作内容的时候闭目思考了一会儿。",
 			typewriter = {
 				speed = 0.05,
@@ -188,10 +188,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等等，先让我把剩下的这些工作处理完……",
 			typewriter = {
 				speed = 0.05,
@@ -199,14 +199,14 @@ return {
 			}
 		},
 		{
-			actor = 806010,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "她说着，又想去拿桌上的文件，我及时伸手将文件扫到了一边。",
 			hideRecordIco = true,
+			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "她说着，又想去拿桌上的文件，我及时伸手将文件扫到了一边。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -216,10 +216,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官？",
 			typewriter = {
 				speed = 0.05,
@@ -256,10 +256,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "至少，让我确认一下有没有紧急事项吧？",
 			typewriter = {
 				speed = 0.05,
@@ -283,10 +283,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可是……",
 			typewriter = {
 				speed = 0.05,
@@ -338,10 +338,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不、不用这么麻烦的指挥官，我可以去食堂……",
 			typewriter = {
 				speed = 0.05,
@@ -380,10 +380,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……既然是指挥官特意准备的早餐，那我会认真吃完的。",
 			typewriter = {
 				speed = 0.05,

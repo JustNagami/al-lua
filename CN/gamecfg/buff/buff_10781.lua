@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRateExtra",
-				number = 0.3
+				number = 0.3,
+				attr = "dodgeRateExtra"
 			}
 		}
 	},
@@ -49,9 +49,9 @@ return {
 	{
 		time = 10
 	},
-	time = 5,
 	name = "幸运回避",
 	init_effect = "jinengchufablue",
+	time = 5,
 	picture = "",
 	desc = "回避率提升",
 	stack = 1,

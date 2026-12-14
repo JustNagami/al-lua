@@ -12,13 +12,13 @@ return {
 			target_choise = "TargetSelf",
 			type = "BattleSkillCLSArea",
 			arg_list = {
-				effect = "leiniya_hengsao",
 				life_time = 1,
 				move_type = 1,
-				range = 70,
+				effect = "leiniya_hengsao",
 				speed_x = 0,
-				damage_param_a = 600,
+				range = 70,
 				damage_param_b = 0,
+				damage_param_a = 600,
 				damage_tag_list = {
 					"Lenja"
 				},
@@ -32,13 +32,13 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "leiniya_hengsao",
 					life_time = 1,
 					move_type = 1,
-					range = 70,
+					effect = "leiniya_hengsao",
 					speed_x = 0,
+					range = 70,
+					damage_param_b = 0,
 					damage_param_a = 600,
-					damage_param_b = 0,
 					damage_tag_list = {
 						"Lenja"
 					},
@@ -53,13 +53,13 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "leiniya_hengsao",
 					life_time = 1,
 					move_type = 1,
-					range = 70,
+					effect = "leiniya_hengsao",
 					speed_x = 0,
+					range = 70,
+					damage_param_b = 0,
 					damage_param_a = 610,
-					damage_param_b = 0,
 					damage_tag_list = {
 						"Lenja"
 					},
@@ -74,13 +74,13 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "leiniya_hengsao",
 					life_time = 1,
 					move_type = 1,
-					range = 70,
+					effect = "leiniya_hengsao",
 					speed_x = 0,
+					range = 70,
+					damage_param_b = 0,
 					damage_param_a = 620,
-					damage_param_b = 0,
 					damage_tag_list = {
 						"Lenja"
 					},
@@ -95,13 +95,13 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "leiniya_hengsao",
 					life_time = 1,
 					move_type = 1,
-					range = 70,
+					effect = "leiniya_hengsao",
 					speed_x = 0,
+					range = 70,
+					damage_param_b = 0,
 					damage_param_a = 630,
-					damage_param_b = 0,
 					damage_tag_list = {
 						"Lenja"
 					},
@@ -116,13 +116,13 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "leiniya_hengsao",
 					life_time = 1,
 					move_type = 1,
-					range = 70,
+					effect = "leiniya_hengsao",
 					speed_x = 0,
+					range = 70,
+					damage_param_b = 0,
 					damage_param_a = 640,
-					damage_param_b = 0,
 					damage_tag_list = {
 						"Lenja"
 					},
@@ -137,13 +137,13 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "leiniya_hengsao",
 					life_time = 1,
 					move_type = 1,
-					range = 70,
+					effect = "leiniya_hengsao",
 					speed_x = 0,
+					range = 70,
+					damage_param_b = 0,
 					damage_param_a = 650,
-					damage_param_b = 0,
 					damage_tag_list = {
 						"Lenja"
 					},
@@ -158,13 +158,13 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "leiniya_hengsao",
 					life_time = 1,
 					move_type = 1,
-					range = 70,
+					effect = "leiniya_hengsao",
 					speed_x = 0,
+					range = 70,
+					damage_param_b = 0,
 					damage_param_a = 660,
-					damage_param_b = 0,
 					damage_tag_list = {
 						"Lenja"
 					},
@@ -179,13 +179,13 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "leiniya_hengsao",
 					life_time = 1,
 					move_type = 1,
-					range = 70,
+					effect = "leiniya_hengsao",
 					speed_x = 0,
+					range = 70,
+					damage_param_b = 0,
 					damage_param_a = 680,
-					damage_param_b = 0,
 					damage_tag_list = {
 						"Lenja"
 					},
@@ -200,13 +200,13 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "leiniya_hengsao",
 					life_time = 1,
 					move_type = 1,
-					range = 70,
+					effect = "leiniya_hengsao",
 					speed_x = 0,
+					range = 70,
+					damage_param_b = 0,
 					damage_param_a = 700,
-					damage_param_b = 0,
 					damage_tag_list = {
 						"Lenja"
 					},
@@ -221,13 +221,13 @@ return {
 				target_choise = "TargetSelf",
 				type = "BattleSkillCLSArea",
 				arg_list = {
-					effect = "leiniya_hengsao",
 					life_time = 1,
 					move_type = 1,
-					range = 70,
+					effect = "leiniya_hengsao",
 					speed_x = 0,
-					damage_param_a = 720,
+					range = 70,
 					damage_param_b = 0,
+					damage_param_a = 720,
 					damage_tag_list = {
 						"Lenja"
 					},
@@ -239,9 +239,9 @@ return {
 	uiEffect = "",
 	name = "",
 	cd = 0,
+	picture = "0",
+	desc = "",
 	painting = 1,
 	id = 112181,
-	picture = "0",
-	castCV = "skill_1",
-	desc = ""
+	castCV = "skill_1"
 }

@@ -1,20 +1,20 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "OUXIANGDASHIGUANQIA16",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "OUXIANGDASHIGUANQIA16",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
 			dir = 1,
+			stopbgm = true,
 			say = "据说能引出歌唱之力，思念之力的“μ兵装”",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -39,9 +39,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_1100",
+			dir = 1,
 			say = "以及使用“μ兵装”举办的港区第三届“现场演唱会”——",
 			typewriter = {
 				speed = 0.05,
@@ -53,9 +53,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_1100",
+			dir = 1,
 			say = "“765事务所”的偶像们与舰船们的联合演出，达到了前所未有的人气，俘获了无数粉丝的心。",
 			typewriter = {
 				speed = 0.05,
@@ -67,9 +67,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_1100",
+			dir = 1,
 			say = "在那之后——",
 			typewriter = {
 				speed = 0.05,
@@ -83,17 +83,17 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "bg_story_task",
-			bgm = "idom-Appeal",
 			dir = 1,
 			bgmDelay = 2,
 			hidePaintEquip = true,
+			bgm = "idom-Appeal",
 			actor = 10700050,
 			nameColor = "#a9f548",
+			bgName = "bg_story_task",
 			say = "这次真的没问题了吧？要是那样的事情再来一次，我的心脏可真的受不了……",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -121,11 +121,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 10700040,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10700040,
 			nameColor = "#a9f548",
 			say = "哎呀呀~，律子小姐真是爱担心～",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -136,13 +136,13 @@ return {
 			}
 		},
 		{
-			actor = 10700020,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "没想两边的能量对撞后竟然互相抵消了。",
 			hidePaintEquip = true,
+			actor = 10700020,
+			nameColor = "#a9f548",
+			say = "没想两边的能量对撞后竟然互相抵消了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -169,13 +169,13 @@ return {
 			}
 		},
 		{
-			actor = 10700060,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "还以为要变成“诶，什么？！没办法回去了ー！”这样的状况呢…",
 			hidePaintEquip = true,
+			actor = 10700060,
+			nameColor = "#a9f548",
+			say = "还以为要变成“诶，什么？！没办法回去了ー！”这样的状况呢…",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -189,11 +189,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 10700070,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10700070,
 			nameColor = "#a9f548",
 			say = "结果最后才发现通路并不在舞台那边，反而就在这个事务所里……",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -207,11 +207,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 10700030,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10700030,
 			nameColor = "#a9f548",
 			say = "这种惊吓对心脏太不好了啊，真是的。",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -238,11 +238,11 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 312010,
+			nameColor = "#a9f548",
 			say = "非常抱歉喵…都是{namecode:98}的错喵，请原谅喵＞＜",
 			typewriter = {
 				speed = 0.05,
@@ -254,8 +254,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -264,13 +264,13 @@ return {
 			}
 		},
 		{
-			actor = 10700040,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "没关系啦，多亏了大家才能顺利找到通路，结果是好的嘛。如果在找这个隧道的是我们，想想就不安呢~",
 			hidePaintEquip = true,
+			actor = 10700040,
+			nameColor = "#a9f548",
+			say = "没关系啦，多亏了大家才能顺利找到通路，结果是好的嘛。如果在找这个隧道的是我们，想想就不安呢~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -297,13 +297,13 @@ return {
 			}
 		},
 		{
-			actor = 10700010,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "（那场演唱会之后，舰船伙伴们所说的异常能量和“μ兵装”产生的能量一起消失了）",
 			hidePaintEquip = true,
+			actor = 10700010,
+			nameColor = "#a9f548",
+			say = "（那场演唱会之后，舰船伙伴们所说的异常能量和“μ兵装”产生的能量一起消失了）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -314,13 +314,13 @@ return {
 			}
 		},
 		{
-			actor = 10700010,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "（其中一部分的余波影响到了这个港区，好像使得我们来到这个世界时使用的通路又能用了…）",
 			hidePaintEquip = true,
+			actor = 10700010,
+			nameColor = "#a9f548",
+			say = "（其中一部分的余波影响到了这个港区，好像使得我们来到这个世界时使用的通路又能用了…）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -334,11 +334,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 10700010,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10700010,
 			nameColor = "#a9f548",
 			say = "（虽然到头来都不知道为什么突然来到了这个世界，不过能回去真是太好了……）",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -413,13 +413,13 @@ return {
 			}
 		},
 		{
-			actor = 10700060,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "下次绝对不会输的！对吧，真美？",
 			hidePaintEquip = true,
+			actor = 10700060,
+			nameColor = "#a9f548",
+			say = "下次绝对不会输的！对吧，真美？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -430,8 +430,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -443,11 +443,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 10700070,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10700070,
 			nameColor = "#a9f548",
 			say = "真是的，明明输的是亚美啦！",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -522,13 +522,13 @@ return {
 			}
 		},
 		{
+			side = 2,
+			bgName = "bg_story_task",
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700020,
-			side = 2,
-			bgName = "bg_story_task",
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "…………这一次多亏大家关照了。",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -539,13 +539,13 @@ return {
 			}
 		},
 		{
+			side = 2,
+			bgName = "bg_story_task",
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700040,
-			side = 2,
-			bgName = "bg_story_task",
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "承蒙关照。能跟大家一起度过这段时光真的很开心～呵呵",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -556,13 +556,13 @@ return {
 			}
 		},
 		{
+			side = 2,
+			bgName = "bg_story_task",
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700070,
-			side = 2,
-			bgName = "bg_story_task",
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "不止是演出，在这边经历的各种各样的事都很开心！",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -573,8 +573,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -583,13 +583,13 @@ return {
 			}
 		},
 		{
+			side = 2,
+			bgName = "bg_story_task",
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700060,
-			side = 2,
-			bgName = "bg_story_task",
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "亚美也超开心的♪",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -600,13 +600,13 @@ return {
 			}
 		},
 		{
+			side = 2,
+			bgName = "bg_story_task",
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700050,
-			side = 2,
-			bgName = "bg_story_task",
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "在这个世界度过的这段时间真的是一段很棒的体验。真的谢谢大家了！",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -617,13 +617,13 @@ return {
 			}
 		},
 		{
+			side = 2,
+			bgName = "bg_story_task",
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700030,
-			side = 2,
-			bgName = "bg_story_task",
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "伊织酱走了之后可别觉得太寂寞哦！",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -634,13 +634,13 @@ return {
 			}
 		},
 		{
-			actor = 10700010,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "总有一天，大家要再一起办演唱会哦！",
 			hidePaintEquip = true,
+			actor = 10700010,
+			nameColor = "#a9f548",
+			say = "总有一天，大家要再一起办演唱会哦！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -651,8 +651,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -661,13 +661,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "工作人员",
-			bgName = "star_level_bg_1100",
-			nameColor = "#a9f548",
+			side = 2,
 			dir = 1,
-			say = "好的，那么有请下一位！",
+			bgName = "star_level_bg_1100",
 			bgm = "idom-MainBGM",
+			nameColor = "#a9f548",
+			say = "好的，那么有请下一位！",
 			flashout = {
 				dur = 0.5,
 				alpha = {
@@ -704,9 +704,9 @@ return {
 			bgName = "star_level_bg_1100",
 			actor = 10700040,
 			dir = 1,
+			hidePaintEquip = true,
 			nameColor = "#a9f548",
 			say = "哎，我们这是，回来了吗……",
-			hidePaintEquip = true,
 			effects = {
 				{
 					active = false,
@@ -726,11 +726,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 10700030,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10700030,
 			nameColor = "#a9f548",
 			say = "累死了…",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -741,13 +741,13 @@ return {
 			}
 		},
 		{
-			actor = 10700060,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "休息休息~呼~",
 			hidePaintEquip = true,
+			actor = 10700060,
+			nameColor = "#a9f548",
+			say = "休息休息~呼~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -758,8 +758,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -768,13 +768,13 @@ return {
 			}
 		},
 		{
-			actor = 10700070,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "一眨眼就结束了吗？不过总觉得过了很长时间呢…",
 			hidePaintEquip = true,
+			actor = 10700070,
+			nameColor = "#a9f548",
+			say = "一眨眼就结束了吗？不过总觉得过了很长时间呢…",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -785,13 +785,13 @@ return {
 			}
 		},
 		{
-			actor = 10700050,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "好了，可没有休息的时间，继续摄影吧！下一个是春香吗？",
 			hidePaintEquip = true,
+			actor = 10700050,
+			nameColor = "#a9f548",
+			say = "好了，可没有休息的时间，继续摄影吧！下一个是春香吗？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -805,11 +805,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 10700020,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10700020,
 			nameColor = "#a9f548",
 			say = "对，应该是。",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -820,8 +820,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "工作人员",
+			side = 2,
 			bgName = "star_level_bg_1100",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -839,11 +839,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 10700010,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10700010,
 			nameColor = "#a9f548",
 			say = "好的—！拜托了！",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

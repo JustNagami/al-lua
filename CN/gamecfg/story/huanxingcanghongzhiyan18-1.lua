@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -24,12 +24,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_3",
 			hidePaintObj = true,
-			say = "与{namecode:161:天城}一行人赶到集合点时，{namecode:38:川内}等人也刚勉强摆脱敌人的追击而来。",
 			bgm = "theme-akagi-inside",
+			say = "与{namecode:161:天城}一行人赶到集合点时，{namecode:38:川内}等人也刚勉强摆脱敌人的追击而来。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -52,10 +52,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "此处海域，本就不应当有敌人出现才是。你们能平安回来就是最好的了。",
 			typewriter = {
 				speed = 0.05,
@@ -79,10 +79,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "客人——兼可靠的援军哦。",
 			typewriter = {
 				speed = 0.05,
@@ -106,10 +106,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不错，{namecode:96:瑞鹤}和{namecode:179:龙凤}，这两位可靠的后辈都是航空母舰。",
 			typewriter = {
 				speed = 0.05,
@@ -117,12 +117,12 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……真是可恶，不过是些孱弱的无形之息，竟然敢欺负到我们头上来！",
 			typewriter = {
 				speed = 0.05,
@@ -148,13 +148,13 @@ return {
 			}
 		},
 		{
-			actor = 307060,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "bg_canghongzhiyan_3",
-			actorName = "{namecode:96:瑞鹤}&{namecode:179:龙凤}",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 307060,
+			actorName = "{namecode:96:瑞鹤}&{namecode:179:龙凤}",
 			hidePaintObj = true,
 			say = "遵命。\n遵命！",
 			typewriter = {
@@ -165,8 +165,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 306070,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1185,
 						y = 0
@@ -222,10 +222,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "至于碧蓝航线的指挥官——既然你说要来帮忙，那也别闲着，和你的人一起来护航吧。",
 			typewriter = {
 				speed = 0.05,
@@ -297,10 +297,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼，正确的判断。",
 			typewriter = {
 				speed = 0.05,
@@ -308,29 +308,29 @@ return {
 			}
 		},
 		{
-			actor = 305070,
-			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "……啊？",
+			side = 2,
 			bgm = "theme-amagi-cv",
+			actor = 305070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "……啊？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -354,10 +354,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊………………",
 			typewriter = {
 				speed = 0.05,
@@ -381,10 +381,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，这不是很好的布置么？",
 			typewriter = {
 				speed = 0.05,
@@ -395,10 +395,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……姐姐？",
 			typewriter = {
 				speed = 0.05,
@@ -409,10 +409,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "诸位，这场战斗就交由{namecode:91:赤城}全权指挥。",
 			typewriter = {
 				speed = 0.05,
@@ -423,10 +423,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:91:赤城}，今天机会难得，也让我见识一下后世的航空战战法如何？",
 			typewriter = {
 				speed = 0.05,
@@ -437,10 +437,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……遵命，姐姐！",
 			typewriter = {
 				speed = 0.05,
@@ -456,10 +456,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "诸位，随我迎战！",
 			typewriter = {
 				speed = 0.05,

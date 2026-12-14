@@ -6,10 +6,10 @@ return {
 	desc = "",
 	effect_list = {
 		{
-			type = "BattleSkillAddBuff",
-			casterAniEffect = "",
-			target_choise = "TargetSelf",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillAddBuff",
+			target_choise = "TargetSelf",
 			arg_list = {
 				buff_id = 152925,
 				delay = 0.1
@@ -24,8 +24,8 @@ return {
 			arg_list = {
 				delay = 0.1,
 				targetRelativeCorrdinate = {
-					hrz = 8,
-					vrt = 0
+					vrt = 0,
+					hrz = 8
 				},
 				ship_tag_list = {
 					"JernbardenAim"
@@ -33,10 +33,10 @@ return {
 			}
 		},
 		{
-			type = "BattleSkillAddBuff",
-			casterAniEffect = "",
-			target_choise = "TargetSelf",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillAddBuff",
+			target_choise = "TargetSelf",
 			arg_list = {
 				buff_id = 152928,
 				delay = 0.1

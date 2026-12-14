@@ -6,16 +6,16 @@ return {
 		}
 	},
 	{
-		type = 11,
 		name = "set",
+		type = 11,
 		params = {
-			state = 400110,
-			hide_back = true
+			hide_back = true,
+			state = 400110
 		}
 	},
 	{
-		type = 11,
 		name = "back",
+		type = 11,
 		params = {
 			character_action = "Idle"
 		}

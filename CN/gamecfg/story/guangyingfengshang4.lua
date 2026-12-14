@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_319",
-			say = "来到为乌戈里诺准备的摄影棚，一个被布置得相当温馨的房间。",
 			bgm = "story-richang-sooth",
+			say = "来到为乌戈里诺准备的摄影棚，一个被布置得相当温馨的房间。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_319",
 			say = "场地中央放着几台醒目的娃娃机，里面摆放着各式各样的毛绒玩偶。",
 			typewriter = {
@@ -40,11 +40,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "乌戈里诺正站在抓娃娃机前，双手轻轻贴玻璃，专注地望着里面。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -54,11 +54,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_319",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 601121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "喜欢哪个？我帮你抓出来。",
 			typewriter = {
 				speed = 0.05,
@@ -93,11 +93,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "她嘴上这么说，视线却始终没有离开过里面一只粉色的兔兔玩偶。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -107,11 +107,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_319",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 601121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "没事，我也想试试能不能帮你抓到它。",
 			typewriter = {
 				speed = 0.05,
@@ -134,11 +134,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_319",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 601121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "是有故障的意思么……不过，安心，交给我。",
 			typewriter = {
 				speed = 0.05,
@@ -149,11 +149,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "投币，操纵摇杆，按下按钮。钩爪精准地落下，稳稳抓住兔子——却在升起时突然松脱。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -175,11 +175,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_319",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 601121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "没关系，我们再试一次。",
 			typewriter = {
 				speed = 0.05,
@@ -190,11 +190,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "第二次，第三次……第十次，每次都在最关键的时刻功亏一篑。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -204,11 +204,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "乌戈里诺的表情越来越认真，眉头也微微皱起。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -230,11 +230,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "乌戈里诺拿出听诊器，轻巧地打开未上锁的柜门，小心地爬进玩偶堆中。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -244,11 +244,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_319",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 601121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……原来……这样就可以么？",
 			typewriter = {
 				speed = 0.05,
@@ -309,8 +309,8 @@ return {
 			bgName = "star_level_bg_319",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "我再次按下按钮，钩爪缓缓落下——这次，它没有抓住玩偶，反而勾住了乌戈里诺的左手。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -332,11 +332,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "钩爪缓缓上升，连带着她的手腕也跟着抬起。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -346,11 +346,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "不过这一次，钩爪却没有中途松开。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -384,11 +384,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_319",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 601121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "嗯……看来，你确实把它治好了？",
 			typewriter = {
 				speed = 0.05,
@@ -399,11 +399,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "此刻的画面实在难得——少女的手腕被钩爪抓至半空，眼神懵懂，脸颊微红。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -413,11 +413,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_319",
-			actor = 601121,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "我举起相机，在她尚未回神之际按下快门。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -435,14 +435,14 @@ return {
 			}
 		},
 		{
-			actor = 601121,
+			soundeffect = "event:/ui/kuaimen",
 			side = 2,
 			bgName = "star_level_bg_319",
-			hideRecordIco = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 601121,
 			nameColor = "#A9F548FF",
 			say = "咔嚓！快门声刚过，钩爪便松开了她的手。",
-			soundeffect = "event:/ui/kuaimen",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -460,8 +460,8 @@ return {
 			bgName = "star_level_bg_319",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "来不及看照片，我连忙去看乌戈里诺的情况，她在我怀中好奇地看了看旁边摇晃的钩爪。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

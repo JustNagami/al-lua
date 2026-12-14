@@ -14,8 +14,8 @@ function var_0_0.GetLinkConfig(arg_2_0)
 	return {
 		param = "0",
 		name = "event_remaster_map",
-		type = 0,
 		text_pic = "text_event_map",
+		type = 0,
 		id = 1,
 		group_id = 1,
 		order = 1,

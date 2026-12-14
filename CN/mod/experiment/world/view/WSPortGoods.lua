@@ -1,13 +1,13 @@
 local var_0_0 = class("WSPortGoods", import("...BaseEntity"))
 
 var_0_0.Fields = {
-	transform = "userdata",
-	rtMask = "userdata",
-	goods = "table",
+	txCount = "userdata",
 	txName = "userdata",
+	goods = "table",
+	transform = "userdata",
 	rtResIcon = "userdata",
 	rtItem = "userdata",
-	txCount = "userdata",
+	rtMask = "userdata",
 	rtResCount = "userdata"
 }
 var_0_0.Listeners = {

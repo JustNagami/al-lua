@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			bgm = "login-20250401us",
@@ -45,27 +45,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_590",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_590",
 			say = "某时某地，布里战队的秘密基地中——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -73,12 +73,12 @@ return {
 			}
 		},
 		{
-			actor = 100010,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "妹妹们，我们不能放任邪恶的阿卡西公司继续不管了purin！",
 			typewriter = {
 				speed = 0.05,
@@ -86,8 +86,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -122,12 +122,12 @@ return {
 			}
 		},
 		{
-			actor = 100000,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100000,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但是她们都忘了我们布里三姐妹战队的存在了buli！",
 			typewriter = {
 				speed = 0.05,
@@ -135,8 +135,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -158,12 +158,12 @@ return {
 			}
 		},
 		{
-			actor = 100000,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100000,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "打倒阿卡西公司buli！",
 			typewriter = {
 				speed = 0.05,
@@ -171,8 +171,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -181,12 +181,12 @@ return {
 			}
 		},
 		{
-			actor = 100010,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "打倒阿卡西公司purin！",
 			typewriter = {
 				speed = 0.05,
@@ -194,8 +194,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -204,12 +204,12 @@ return {
 			}
 		},
 		{
-			actor = 100020,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "打倒{namecode:98:明石}总裁burin！",
 			typewriter = {
 				speed = 0.05,
@@ -217,8 +217,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -227,12 +227,12 @@ return {
 			}
 		},
 		{
-			actor = 100000,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100000,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "打倒{namecode:98:明石}总裁buli！",
 			typewriter = {
 				speed = 0.05,
@@ -240,8 +240,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -263,12 +263,12 @@ return {
 			}
 		},
 		{
-			actor = 100020,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "打倒超级AI-TCburin！",
 			typewriter = {
 				speed = 0.05,
@@ -276,8 +276,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -286,12 +286,12 @@ return {
 			}
 		},
 		{
-			actor = 100000,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100000,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "打倒超级AI-TCbuli！",
 			typewriter = {
 				speed = 0.05,
@@ -299,8 +299,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -478,12 +478,12 @@ return {
 			}
 		},
 		{
-			actor = 100010,
 			side = 2,
 			bgName = "star_level_bg_590",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "立刻出发吧purin！",
 			typewriter = {
 				speed = 0.05,
@@ -491,8 +491,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

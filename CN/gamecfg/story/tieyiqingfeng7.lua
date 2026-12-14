@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			bgm = "airraidalarm",
@@ -25,20 +25,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
-			say = "燃烧的海面上，一支临时拼凑的舰队缓缓行驶着。",
 			bgm = "story-6",
+			say = "燃烧的海面上，一支临时拼凑的舰队缓缓行驶着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "经历了激烈的战斗后，整片区域的防御力量已经遭到了毁灭性打击。",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "舰队虽然做了最大程度的努力挽救局势。但是，依然杯水车薪。",
@@ -62,10 +62,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……怎么会这样。",
 			typewriter = {
 				speed = 0.05,
@@ -89,10 +89,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "长岛防线……在我们手里沦陷了。",
 			typewriter = {
 				speed = 0.05,
@@ -103,10 +103,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如今的局面，不是你们的错。",
 			typewriter = {
 				speed = 0.05,
@@ -130,10 +130,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你们能活下来，还能击退敌人的第一轮进攻，已经很棒了。",
 			typewriter = {
 				speed = 0.05,
@@ -144,10 +144,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:161:天城}女士……感谢您的仗义相助。",
 			typewriter = {
 				speed = 0.05,
@@ -184,10 +184,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸……早就听闻NY司令部连月来持续不断的抽调，让长岛防线变得脆弱不堪。",
 			typewriter = {
 				speed = 0.05,
@@ -211,10 +211,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "塞壬的下一波攻击随时都会到来，此地不宜久留，你们还是跟随我一同撤向内陆吧。",
 			typewriter = {
 				speed = 0.05,
@@ -222,13 +222,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "滴——",
 			soundeffect = "event:/ui/didi",
+			say = "滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -253,10 +253,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "印第安纳……？你怎么会在这里？",
 			typewriter = {
 				speed = 0.05,
@@ -267,10 +267,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当然是专程来找你们的啦~不光是我，匹兹堡、法戈、鲱鱼还有贝尔都在。",
 			typewriter = {
 				speed = 0.05,
@@ -281,10 +281,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……你们是来支援我们的么。",
 			typewriter = {
 				speed = 0.05,
@@ -295,10 +295,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可是……已经晚了。我们虽然设法击退了塞壬的第一波进攻，但是长岛防线已经在此次进攻中彻底毁灭了……",
 			typewriter = {
 				speed = 0.05,
@@ -309,10 +309,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们也联系不到周边驻地……你们是今夜唯一前来支援的舰队……",
 			typewriter = {
 				speed = 0.05,
@@ -323,10 +323,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "塞壬的高阶指挥者尚未现身，它们随时都有可能卷土重来。",
 			typewriter = {
 				speed = 0.05,
@@ -337,10 +337,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们正在和来访的重樱使团一起向内陆撤退，你们要一起来么？",
 			typewriter = {
 				speed = 0.05,
@@ -351,10 +351,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们去后方重整防线。",
 			typewriter = {
 				speed = 0.05,
@@ -393,10 +393,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "敌人来势凶猛，除了长岛防线外，你们的周边军事驻地也遭到了打击。",
 			typewriter = {
 				speed = 0.05,
@@ -420,10 +420,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不要做无谓的逞强，及时撤离保存实力才是上策。",
 			typewriter = {
 				speed = 0.05,
@@ -477,10 +477,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "杜威，听我说，你在今夜所经历的一切，并不是现实，而是一场梦。",
 			typewriter = {
 				speed = 0.05,
@@ -491,10 +491,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一场利用你心中的裂隙而滋生的虚像幻境。",
 			typewriter = {
 				speed = 0.05,
@@ -505,10 +505,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当日发生在长岛防线上的战斗，我虽然没能亲历，但是也从亲历者那里听来了许多。",
 			typewriter = {
 				speed = 0.05,
@@ -519,10 +519,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那一日，塞壬的突袭如同今夜一般突然，你们同样被打了个措手不及。",
 			typewriter = {
 				speed = 0.05,
@@ -533,10 +533,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可是之后呢？",
 			typewriter = {
 				speed = 0.05,
@@ -560,10 +560,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "至于周围的战局如何，支援舰队如何……当日的你们，除了坚守岗位完成任务之外，可曾考虑过这些事？",
 			typewriter = {
 				speed = 0.05,
@@ -584,12 +584,12 @@ return {
 			}
 		},
 		{
-			actor = 101020,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "法拉格特级驱逐舰杜威，向指挥官报到。",
 			typewriter = {
 				speed = 0.05,
@@ -602,17 +602,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -623,10 +623,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101400,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "同样是法拉格特级驱逐舰，艾尔温，向指挥官报到。",
 			typewriter = {
 				speed = 0.05,
@@ -650,10 +650,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是的……胜利小姐。",
 			typewriter = {
 				speed = 0.05,
@@ -690,10 +690,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101400,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可是又能撤到哪里去呢，NY港已经被包围，海面上又都是塞壬舰队",
 			typewriter = {
 				speed = 0.05,
@@ -704,10 +704,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101400,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只靠我们实在是……",
 			typewriter = {
 				speed = 0.05,
@@ -718,10 +718,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不、不过，既然指挥官来了，就一定有办法……对吧！",
 			typewriter = {
 				speed = 0.05,
@@ -744,10 +744,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "放心，后面包在我们身上了！",
 			typewriter = {
 				speed = 0.05,
@@ -771,10 +771,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "对、对了！伯明翰和朱诺还在带领舰队拖延塞壬净化者的行动",
 			typewriter = {
 				speed = 0.05,
@@ -785,10 +785,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官快去救救她们吧！",
 			typewriter = {
 				speed = 0.05,
@@ -798,28 +798,28 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_xiangting_2",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官……没错，当日……是我们与指挥官一同战斗，最后取得了彻底的胜利的！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -836,10 +836,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当日……根本就没有重樱使团的到来。",
 			typewriter = {
 				speed = 0.05,
@@ -850,10 +850,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……你到底是谁？",
 			typewriter = {
 				speed = 0.05,
@@ -861,13 +861,13 @@ return {
 			}
 		},
 		{
-			nameColor = "#FF9B93",
+			actorName = "{namecode:161}",
 			side = 2,
-			bgName = "bg_xiangting_2",
 			dir = 1,
+			bgName = "bg_xiangting_2",
 			bgm = "theme-akagi-inside",
 			actor = 900445,
-			actorName = "{namecode:161}",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "——呵呵，清醒过来了啊。",
 			typewriter = {
@@ -875,17 +875,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -893,13 +893,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "{namecode:161}",
-			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_xiangting_2",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "虽说是受到了来自外部的干涉……不过能这么快清醒过来，主要依靠的还是回忆中的力量么……",
 			typewriter = {
 				speed = 0.05,
@@ -907,13 +907,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "{namecode:161}",
-			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_xiangting_2",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "有趣，实在有趣。",
 			typewriter = {
 				speed = 0.05,
@@ -921,13 +921,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "{namecode:161}",
-			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_xiangting_2",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "既然清醒过来了，那就永远留下吧~",
 			typewriter = {
 				speed = 0.05,
@@ -935,8 +935,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "眼见被识破，头戴面具的苍红色身影也干脆利落地放弃了伪装。",
@@ -946,8 +946,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "她的身上陡然喷涌出黑色的雾气，将周围的重樱量产型转换为了另一种更加危险的形态。",
@@ -960,10 +960,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "糟、糟糕了……",
 			typewriter = {
 				speed = 0.05,
@@ -971,8 +971,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "局势急转直下，不久前还承载着温暖与安心的舰队，转瞬间杀机四伏。",
@@ -982,8 +982,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "就在这危机时刻——一抹樱色闪过，一个刚毅的身影从半空中的鸟居中纵身跃下。",
@@ -993,8 +993,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			bgName = "bg_tieyiqingfeng_cg1",
+			mode = 1,
 			bgm = "battle-eagleunion",
 			sequence = {
 				{
@@ -1003,17 +1003,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1021,14 +1021,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "印第安纳",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "不要——！",
 			fontsize = 60,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "不要——！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1046,14 +1046,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "印第安纳",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg1",
-			hidePaintObj = true,
 			dir = 1,
+			fontsize = 60,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欺负——！",
-			fontsize = 60,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1065,14 +1065,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "印第安纳",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg1",
-			hidePaintObj = true,
 			dir = 1,
+			fontsize = 60,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们的——！",
-			fontsize = 60,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1084,14 +1084,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "印第安纳",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "驱逐舰——！",
 			fontsize = 60,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "驱逐舰——！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1103,9 +1103,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tieyiqingfeng_cg1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "猛烈的炮火，在转瞬间清理掉了包围而来的敌舰，头戴面具的苍红色身影也只能拉开距离躲闪。",
 			typewriter = {
@@ -1113,17 +1113,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1137,8 +1137,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "杜威",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -1150,8 +1150,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "哈尔西鲍威尔",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -1163,8 +1163,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "哈尔西鲍威尔",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -1176,8 +1176,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "印第安纳",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -1189,8 +1189,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "印第安纳",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg1",
 			hidePaintObj = true,
 			dir = 1,

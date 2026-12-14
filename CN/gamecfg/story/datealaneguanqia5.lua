@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 599010,
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "dal-az-battle",
+			actor = 599010,
 			nameColor = "#A9F548FF",
 			say = "诸位，本次行动我们具有兵力上的优势，我建议在维持正面压力的同时用多支舰队进行穿插。",
-			bgm = "dal-az-battle",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -19,17 +19,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

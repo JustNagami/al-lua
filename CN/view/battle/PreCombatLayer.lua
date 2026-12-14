@@ -24,8 +24,8 @@ end
 
 function var_0_0.ResUISettings(arg_2_0)
 	return {
-		order = 5,
 		anim = true,
+		order = 5,
 		showType = PlayerResUI.TYPE_ALL
 	}
 end
@@ -222,8 +222,8 @@ function var_0_0.Register(arg_5_0)
 			arg_14_0()
 		else
 			pg.MsgboxMgr.GetInstance():ShowMsgBox({
-				zIndex = -100,
 				hideNo = false,
+				zIndex = -100,
 				content = i18n("battle_preCombatLayer_quest_leaveFleet", arg_14_2:getConfigTable().name),
 				onYes = arg_14_1,
 				onNo = arg_14_0
@@ -483,8 +483,8 @@ function var_0_0.didEnter(arg_36_0)
 		if arg_36_0._currentForm == var_0_0.FORM_EDIT then
 			table.insert(var_37_0, function(arg_38_0)
 				pg.MsgboxMgr.GetInstance():ShowMsgBox({
-					zIndex = -100,
 					hideNo = false,
+					zIndex = -100,
 					content = i18n("battle_preCombatLayer_save_confirm"),
 					onYes = function()
 						arg_36_0:emit(PreCombatMediator.ON_COMMIT_EDIT, function()
@@ -515,8 +515,8 @@ function var_0_0.didEnter(arg_36_0)
 		if arg_36_0._currentForm == var_0_0.FORM_EDIT then
 			table.insert(var_44_0, function(arg_45_0)
 				pg.MsgboxMgr.GetInstance():ShowMsgBox({
-					zIndex = -100,
 					hideNo = false,
+					zIndex = -100,
 					content = i18n("battle_preCombatLayer_save_march"),
 					onYes = function()
 						arg_36_0:emit(PreCombatMediator.ON_COMMIT_EDIT, function()

@@ -1,7 +1,7 @@
 return {
-	time = 30,
-	name = "2025马塞纳活动 剧情战 舰炮齐射",
 	init_effect = "",
+	name = "2025马塞纳活动 剧情战 舰炮齐射",
+	time = 30,
 	stack = 1,
 	id = 201496,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 3,
+				target = "TargetSelf",
 				skill_id = 201496
 			}
 		}

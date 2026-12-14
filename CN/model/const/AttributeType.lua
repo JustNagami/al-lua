@@ -45,13 +45,13 @@ end
 
 var_0_0.eliteConditionTip = {
 	cannon = "elite_condition_cannon",
-	air = "elite_condition_air",
-	dodge = "elite_condition_dodge",
+	antiaircraft = "elite_condition_antiaircraft",
+	reload = "elite_condition_reload",
 	torpedo = "elite_condition_torpedo",
 	durability = "elite_condition_durability",
-	reload = "elite_condition_reload",
+	air = "elite_condition_air",
 	fleet_totle_level = "elite_condition_fleet_totle_level",
-	antiaircraft = "elite_condition_antiaircraft",
+	dodge = "elite_condition_dodge",
 	antisub = "elite_condition_antisub",
 	level = "elite_condition_level"
 }
@@ -118,7 +118,7 @@ function var_0_0.ConvertBattleAttrName(arg_5_0)
 end
 
 var_0_0.PrimalAttr = {
-	torpedoPower = true,
+	velocity = true,
 	loadSpeed = true,
 	antiSubPower = true,
 	antiAirPower = true,
@@ -126,7 +126,7 @@ var_0_0.PrimalAttr = {
 	airPower = true,
 	attackRating = true,
 	cannonPower = true,
-	velocity = true
+	torpedoPower = true
 }
 
 function var_0_0.IsPrimalBattleAttr(arg_6_0)

@@ -6,8 +6,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				type = 23,
-				number = -0.2
+				number = -0.2,
+				type = 23
 			}
 		}
 	},
@@ -21,14 +21,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 151614,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151614,
+	color = "red",
 	icon = 151610,
 	last_effect = ""
 }

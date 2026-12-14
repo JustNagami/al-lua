@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"魔女的命运之夜\n\n<size=45>四 点亮星光之地</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_518",
+			bgm = "story-richang-7",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "确认好露营地之后，我卸下背包，开始着手准备。",
-			bgm = "story-richang-7",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "{namecode:482:奥古斯特}为我圈定了一个搭建帐篷的范围，又递给我一叠材料。",
@@ -93,8 +93,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "这顶帐篷上有着复杂的神秘纹样，边角带仿古的金色绣线，甚至还缀着小巧的亮片。",
@@ -142,8 +142,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "我按照{namecode:482:奥古斯特}的指示，展开布料、打好地钉，搭起帐篷的主结构。",
@@ -153,8 +153,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "搭好主帐之后，我又处理了地垫、防潮布、简易风障等等。",
@@ -189,8 +189,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "走出帐篷，我们的营地已经发生了变化。",
@@ -200,8 +200,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "{namecode:482:奥古斯特}在四周布置了各式各样的花草和小夜灯，并不规律，却有种奇异的美感。",
@@ -265,9 +265,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 499060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不如说，你该感谢它们今晚愿意为你而亮。",
 			typewriter = {
 				speed = 0.05,
@@ -288,10 +288,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "希望今晚的星光，能记住我们。",
 			typewriter = {
 				speed = 0.05,
@@ -302,10 +302,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我没想过这种形式，但我愿意相信你。",
 			typewriter = {
 				speed = 0.05,
@@ -377,8 +377,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "虽然将信将疑，但这并不难，我按照{namecode:482:奥古斯特}的意思开始了新任务。",
@@ -388,8 +388,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "{namecode:482:奥古斯特}则开始用我们今天采购的灯、绒布等装饰营地。",
@@ -424,8 +424,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "我站在被花草、圆石与光勾勒出的营地边缘，回头看她。",
@@ -435,8 +435,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "{namecode:482:奥古斯特}站在夕阳里，像是将整片空间都化为了她的领域。",

@@ -4,14 +4,14 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			bgm = "theme-starsea-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -25,20 +25,20 @@ return {
 			}
 		},
 		{
-			actor = 9702010,
-			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 9702010,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "其实，我也说不清楚当初为什么会那么想了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -49,10 +49,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "可能是出于对行动失败的懊丧，也可能是出于对SG的信任。",
 			typewriter = {
 				speed = 0.05,
@@ -63,10 +63,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "或者……那些已经忘掉的事在冥冥之中提醒着我些什么？",
 			typewriter = {
 				speed = 0.05,
@@ -90,10 +90,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "总之，我用了大概三年的时间彻底修好了圆环。",
 			typewriter = {
 				speed = 0.05,
@@ -117,10 +117,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "等待着其充能完毕，也等待着……一个答案。",
 			typewriter = {
 				speed = 0.05,
@@ -128,12 +128,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_bsmre_16",
+			bgm = "beverly_short_inst",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "随着充能结束，沉寂许久的圆环迸发出夺目的光芒。",
-			bgm = "beverly_short_inst",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -143,17 +143,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bsmre_16",
 			hidePaintObj = true,
 			say = "而后，光芒中竟传来了一声熟悉的问候。",
@@ -175,10 +175,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "好久不见，海伦娜。",
 			typewriter = {
 				speed = 0.05,
@@ -189,10 +189,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "约克城？",
 			typewriter = {
 				speed = 0.05,
@@ -203,10 +203,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……怎么可能是你？你不是已经……",
 			typewriter = {
 				speed = 0.05,
@@ -217,10 +217,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "是啊，我倒在了寂灭审判之前，我本该战死了才对。",
 			typewriter = {
 				speed = 0.05,
@@ -272,10 +272,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "我们本来在突袭零的主机空间，然后这个圆环突然启动将我们打散了……",
 			typewriter = {
 				speed = 0.05,
@@ -286,10 +286,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "再之后，我就一直在这里修复这道圆环……",
 			typewriter = {
 				speed = 0.05,
@@ -300,10 +300,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "今天是修复完成后的第一次启动，然后你就出现了！",
 			typewriter = {
 				speed = 0.05,
@@ -314,10 +314,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -328,10 +328,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "啊，你可能不知道，在穿越拉普拉斯妖之后，我们和安蒂克丝之间发生了许多事……",
 			typewriter = {
 				speed = 0.05,
@@ -357,10 +357,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "我只是在想，你果然不记得这道圆环是什么了。",
 			typewriter = {
 				speed = 0.05,
@@ -371,10 +371,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "所有人都不记得了……忘掉了那些最为重要的事。",
 			typewriter = {
 				speed = 0.05,
@@ -531,10 +531,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "说实话，最初你们对于审判者计划截然不同的看法令我诧异。",
 			typewriter = {
 				speed = 0.05,
@@ -575,10 +575,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "连你的记忆也有缺失……？",
 			typewriter = {
 				speed = 0.05,
@@ -589,10 +589,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "没错，记忆缺失现象在寂灭审判执行前就已经发生了。",
 			typewriter = {
 				speed = 0.05,
@@ -603,10 +603,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "我还没能找到确切的时间点，或许在决战前夕，或许更早之前……",
 			typewriter = {
 				speed = 0.05,
@@ -647,10 +647,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "结果呢？！",
 			typewriter = {
 				speed = 0.05,
@@ -661,10 +661,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "结果，我发现我们缺失的记忆远比我们想象中要多得多。",
 			typewriter = {
 				speed = 0.05,
@@ -705,10 +705,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "这件事本应人尽皆知……早在研发中，我们就一同多次进入过其内部。",
 			typewriter = {
 				speed = 0.05,
@@ -734,10 +734,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "仲裁者·托瓦·XVI……",
 			typewriter = {
 				speed = 0.05,
@@ -763,10 +763,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "可惜我一直没机会亲自问问她，因为托瓦似乎陷入了漫长的休眠中，这是我这么多年来发现的一个重要情报。",
 			typewriter = {
 				speed = 0.05,
@@ -807,10 +807,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "你想找回那些被遗忘的回忆，这件事本身不难，因为「塔」中记录了一切。",
 			typewriter = {
 				speed = 0.05,
@@ -851,10 +851,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "我想。",
 			typewriter = {
 				speed = 0.05,
@@ -865,10 +865,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "我必须要知道我究竟遗忘了些什么。",
 			typewriter = {
 				speed = 0.05,
@@ -879,10 +879,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_16",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702010,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "我必须……记起来。",
 			typewriter = {
 				speed = 0.05,
@@ -890,28 +890,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_1104",
+			bgm = "bgm-waterwave",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "光芒自圆环各处迸发，世界沐浴在纯白之中——",
-			bgm = "bgm-waterwave",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0

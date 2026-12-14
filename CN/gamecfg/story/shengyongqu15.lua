@@ -1,17 +1,17 @@
 return {
-	id = "SHENGYONGQU15",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "SHENGYONGQU15",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "莫桑比克海峡·维希教廷控制区",
 			side = 2,
 			bgName = "bg_qiongding_1",
 			dir = 1,
 			bgmDelay = 0.5,
 			bgm = "level-french2",
+			say = "莫桑比克海峡·维希教廷控制区",
 			flashin = {
 				delay = 0.5,
 				dur = 0.5,
@@ -31,11 +31,11 @@ return {
 			}
 		},
 		{
-			say = "轰------！",
 			side = 2,
 			bgName = "bg_qiongding_1",
 			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			say = "轰------！",
 			flashN = {
 				color = {
 					1,
@@ -102,8 +102,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_1",
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#a9f548",
 			say = "很遗憾，阿尔及利亚…一旦舰队正面交锋，你的一切战术在绝对的火力面前都是不起效的。",
 			typewriter = {
@@ -119,8 +119,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_qiongding_1",
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#a9f548",
 			say = "光辉，按照之前说好的，希望你的剑鱼鱼雷机优先选择阿尔及利亚她们的动力系统进行攻击。贝亚恩，也拜托你了。",
 			typewriter = {
@@ -133,13 +133,13 @@ return {
 			}
 		},
 		{
-			actor = 207030,
 			side = 2,
 			bgName = "bg_qiongding_1",
-			nameColor = "#a9f548",
 			dir = 1,
+			soundeffect = "event:/battle/plane",
+			actor = 207030,
+			nameColor = "#a9f548",
 			say = "放心，我会如你所愿的~",
-			soundeffect = "event:/battle/plane",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -150,13 +150,13 @@ return {
 			}
 		},
 		{
+			side = 2,
+			bgName = "bg_qiongding_1",
+			dir = 1,
+			soundeffect = "event:/battle/plane",
 			actor = 807010,
-			side = 2,
-			bgName = "bg_qiongding_1",
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "明白，我来为光辉小姐的舰载机提供掩护。",
-			soundeffect = "event:/battle/plane",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -167,15 +167,15 @@ return {
 			}
 		},
 		{
-			actor = 207030,
 			side = 2,
 			bgName = "bg_qiongding_1",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 207030,
+			nameColor = "#a9f548",
 			say = "呼呼呼，只要就这样缠住…！从哪儿冒出来的防空火力！",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -203,11 +203,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_1",
-			actor = 807010,
 			dir = 1,
+			soundeffect = "event:/battle/boom2",
+			actor = 807010,
 			nameColor = "#a9f548",
 			say = "居然还有藏在岛礁上隐藏的火力点…原本以为是我们在诱导她前往雷击区。反过来被她诱导到预设阵地里了么。",
-			soundeffect = "event:/battle/boom2",
 			flashN = {
 				color = {
 					1,
@@ -274,8 +274,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_1",
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#a9f548",
 			say = "没关系，只要战斗能像这么打下去，胜利只是时间问题。我们会有足够的时间和她周旋的。",
 			typewriter = {
@@ -291,8 +291,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_qiongding_1",
-			actor = 802020,
 			dir = 1,
+			actor = 802020,
 			nameColor = "#a9f548",
 			say = "大家注意，维希舰队的阵型突然混乱了起来，疑似正在进行撤退准备。",
 			typewriter = {
@@ -326,8 +326,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_qiongding_1",
-			actor = 801040,
 			dir = 1,
+			actor = 801040,
 			nameColor = "#a9f548",
 			say = "真的哎，量产型舰队也分成好几个方向，开始掉头逃离战场了！",
 			typewriter = {
@@ -358,8 +358,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -371,8 +371,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_qiongding_1",
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#a9f548",
 			say = "不太对劲…阿尔及利亚作为指挥官，怎么可能放任舰队逃离战场。很有可能本身就是她的诱导作战…",
 			typewriter = {
@@ -406,8 +406,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_qiongding_1",
-			actor = 201120,
 			dir = 1,
+			actor = 201120,
 			nameColor = "#a9f548",
 			say = "光、光辉姐姐，怎么办？",
 			typewriter = {
@@ -471,8 +471,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_1",
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#a9f548",
 			say = "如果我们真的分散进行追击，兵力的优势将会受到削弱，很有可能因为不熟悉地形而被维希教廷依靠防御设施各个击破。",
 			typewriter = {
@@ -504,8 +504,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_qiongding_1",
-			actor = 802020,
 			dir = 1,
+			actor = 802020,
 			nameColor = "#a9f548",
 			say = "游击舰队等待你的命令，黎塞留。",
 			typewriter = {
@@ -521,8 +521,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_qiongding_1",
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#a9f548",
 			say = "不如这样，我们根本不进行追击怎么样？",
 			typewriter = {
@@ -554,8 +554,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_qiongding_1",
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#a9f548",
 			say = "游击舰队返立刻返回，无视维希舰队的撤退。我们的舰队不分散也不追击，调整航线维持阵型，继续圣堂的方向前进。",
 			typewriter = {
@@ -571,8 +571,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_qiongding_1",
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#a9f548",
 			say = "我们可以不管她们，但她们不能不管圣堂。只要夺取了圣堂，就将军了！",
 			typewriter = {
@@ -585,8 +585,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

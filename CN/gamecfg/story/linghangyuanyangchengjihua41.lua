@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "qe-ova-9",
+			actorName = "领航员-TB",
 			side = 2,
 			bgName = "bg_project_tb_cg34",
-			nameColor = "#A9F548FF",
-			dir = 1,
 			voice = "event:/educate/tb/educate-tb-story-33-34",
-			actorName = "领航员-TB",
+			dir = 1,
+			bgm = "qe-ova-9",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "锵锵——请看！我可是把农场打理得很不错哦！",
 			painting = {
@@ -23,14 +23,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg34",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "虽然每天都很累……但是这种充实感，还有快乐……是别的工作没办法带来的呢！",
 			voice = "event:/educate/tb/educate-tb-story-33-35",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "虽然每天都很累……但是这种充实感，还有快乐……是别的工作没办法带来的呢！",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -41,8 +41,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg34",
 			hidePaintObj = true,
 			say = "毕业之后，TB因为向往不一样的生活，于是接手了一家农场。",
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg34",
 			hidePaintObj = true,
 			say = "在她的努力下，原本式微的农场渐渐有了起色，现在甚至算得上是蒸蒸日上。",
@@ -63,14 +63,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg34",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "要不要留在农场帮忙呀？正好还能锻炼锻炼你的身体……",
 			voice = "event:/educate/tb/educate-tb-story-33-36",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "要不要留在农场帮忙呀？正好还能锻炼锻炼你的身体……",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -81,14 +81,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg34",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "啊！我会付你工资的。",
 			voice = "event:/educate/tb/educate-tb-story-33-37",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "啊！我会付你工资的。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -111,14 +111,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg34",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "嘿嘿，那奶牛们的饲料就拜托你啦——",
 			voice = "event:/educate/tb/educate-tb-story-33-38",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "嘿嘿，那奶牛们的饲料就拜托你啦——",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -129,8 +129,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg34",
 			hidePaintObj = true,
 			say = "微风吹过，将她发尾轻轻扬起。",
@@ -140,8 +140,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg34",
 			hidePaintObj = true,
 			say = "真是个好天气。",

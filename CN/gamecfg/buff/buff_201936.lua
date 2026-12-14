@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "2026风帆四期 EX困难 虚影状态",
 	init_effect = "",
+	name = "2026风帆四期 EX困难 虚影状态",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201936,
-	picture = "",
 	last_effect = "Bossbomb_red",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffCleanse",
@@ -70,9 +70,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				maxTargetNumber = 0,
-				time = 1,
 				skill_id = 201936,
+				time = 1,
+				maxTargetNumber = 0,
 				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",

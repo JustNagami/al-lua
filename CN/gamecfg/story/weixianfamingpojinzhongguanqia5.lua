@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tolove_1",
+			bgm = "story-richang-refreshing",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "未知海域·某处",
-			bgm = "story-richang-refreshing",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "海面之上，海风吹拂而过，像是要把刚刚战斗的痕迹都全部抹去。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "硝烟已然散去，蔚蓝的海面再次变得碧波动人。",
@@ -94,14 +94,14 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "bg_tolove_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "而且类似的事情已经发生过许多次了……",
 			fontsize = 24,
+			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "而且类似的事情已经发生过许多次了……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -443,8 +443,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "一时之间伊丽莎白女王和众人的表情变得严肃起来。",
@@ -544,8 +544,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

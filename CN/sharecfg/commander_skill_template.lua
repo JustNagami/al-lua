@@ -117,8 +117,8 @@ pg.base.commander_skill_template = {}
 
 ;(function()
 	pg.base.commander_skill_template[10011] = {
-		desc_world = "所在舰队中有三艘驱逐时，依据指挥喵战术属性，提高所在舰队中先锋舰队的雷击属性（效果中）",
 		name = "31节的正义",
+		desc_world = "所在舰队中有三艘驱逐时，依据指挥喵战术属性，提高所在舰队中先锋舰队的雷击属性（效果中）",
 		next_id = 10012,
 		exp = 1,
 		prev_id = 0,
@@ -134,8 +134,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[10012] = {
-		desc_world = "作为司令位指挥喵时，若先锋舰队中间位置为驱逐舰，进入战斗后发射一轮特殊弹幕I，每场战斗一次",
 		name = "31节的正义",
+		desc_world = "作为司令位指挥喵时，若先锋舰队中间位置为驱逐舰，进入战斗后发射一轮特殊弹幕I，每场战斗一次",
 		next_id = 10013,
 		exp = 3,
 		prev_id = 10011,
@@ -153,8 +153,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[10013] = {
-		desc_world = "特殊弹幕I 强化为 特殊弹幕II",
 		name = "31节的正义",
+		desc_world = "特殊弹幕I 强化为 特殊弹幕II",
 		next_id = 0,
 		exp = 0,
 		prev_id = 10012,
@@ -173,8 +173,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[10021] = {
-		desc_world = "与主力舰队或侦查舰队交战时，依据指挥喵战术属性，提高所在舰队中战列、战巡、航战的命中属性(效果大)",
 		name = "王牌射手",
+		desc_world = "与主力舰队或侦查舰队交战时，依据指挥喵战术属性，提高所在舰队中战列、战巡、航战的命中属性(效果大)",
 		next_id = 10022,
 		exp = 1,
 		prev_id = 0,
@@ -190,8 +190,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[10022] = {
-		desc_world = "若所在舰队旗舰为战列、战巡或航战，依据指挥喵指挥属性，提高旗舰造成的伤害",
 		name = "王牌射手",
+		desc_world = "若所在舰队旗舰为战列、战巡或航战，依据指挥喵指挥属性，提高旗舰造成的伤害",
 		next_id = 10023,
 		exp = 3,
 		prev_id = 10021,
@@ -209,8 +209,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[10023] = {
-		desc_world = "依据指挥喵指挥属性，提高所在舰队中战列、战巡、航战的机动、防空属性(效果中)",
 		name = "王牌射手",
+		desc_world = "依据指挥喵指挥属性，提高所在舰队中战列、战巡、航战的机动、防空属性(效果中)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 10022,
@@ -230,8 +230,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[11011] = {
-		desc_world = "当作为司令位指挥喵，依据指挥喵指挥属性，提高所在舰队中驱逐的雷击属性(效果小)",
 		name = "5英寸的勇气",
+		desc_world = "当作为司令位指挥喵，依据指挥喵指挥属性，提高所在舰队中驱逐的雷击属性(效果小)",
 		next_id = 11012,
 		exp = 1,
 		prev_id = 0,
@@ -247,8 +247,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[11012] = {
-		desc_world = "先锋领舰为驱逐时，战斗中靠近敌人时发射一轮特殊弹幕I，每场战斗一次",
 		name = "5英寸的勇气",
+		desc_world = "先锋领舰为驱逐时，战斗中靠近敌人时发射一轮特殊弹幕I，每场战斗一次",
 		next_id = 11013,
 		exp = 3,
 		prev_id = 11011,
@@ -266,8 +266,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[11013] = {
-		desc_world = "特殊弹幕I 强化为 特殊弹幕II",
 		name = "5英寸的勇气",
+		desc_world = "特殊弹幕I 强化为 特殊弹幕II",
 		next_id = 0,
 		exp = 0,
 		prev_id = 11012,
@@ -285,8 +285,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[11021] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中轻航、正航的装填属性(效果小)",
 		name = "幸运之翼",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中轻航、正航的装填属性(效果小)",
 		next_id = 11022,
 		exp = 1,
 		prev_id = 0,
@@ -302,8 +302,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[11022] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中轻航、正航的机动、防空属性(效果小)",
 		name = "幸运之翼",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中轻航、正航的机动、防空属性(效果小)",
 		next_id = 11023,
 		exp = 3,
 		prev_id = 11021,
@@ -321,8 +321,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[11023] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中轻航、正航的航空属性(效果中)",
 		name = "幸运之翼",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中轻航、正航的航空属性(效果中)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 11022,
@@ -342,8 +342,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[12011] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中轻航、正航的装填属性(效果小)",
 		name = "空母后勤",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中轻航、正航的装填属性(效果小)",
 		next_id = 12012,
 		exp = 1,
 		prev_id = 0,
@@ -359,8 +359,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[12012] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中轻航、正航的航空属性(效果小)",
 		name = "空母后勤",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中轻航、正航的航空属性(效果小)",
 		next_id = 12013,
 		exp = 3,
 		prev_id = 12011,
@@ -378,8 +378,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[12013] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中轻航、正航的命中属性(效果小)",
 		name = "空母后勤",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中轻航、正航的命中属性(效果小)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 12012,
@@ -399,8 +399,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[12021] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中轻巡、重巡、超巡的机动属性(效果小)",
 		name = "雷达侦察",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中轻巡、重巡、超巡的机动属性(效果小)",
 		next_id = 12022,
 		exp = 1,
 		prev_id = 0,
@@ -416,8 +416,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[12022] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中轻巡、重巡、超巡的命中属性(效果小)",
 		name = "雷达侦察",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中轻巡、重巡、超巡的命中属性(效果小)",
 		next_id = 12023,
 		exp = 3,
 		prev_id = 12021,
@@ -435,8 +435,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[12023] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中轻巡、重巡、超巡的炮击属性(效果小)",
 		name = "雷达侦察",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中轻巡、重巡、超巡的炮击属性(效果小)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 12022,
@@ -456,8 +456,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[20011] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中战列、战巡、航战的炮击、防空属性(效果中)",
 		name = "尽忠职守",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中战列、战巡、航战的炮击、防空属性(效果中)",
 		next_id = 20012,
 		exp = 1,
 		prev_id = 0,
@@ -473,8 +473,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[20012] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队全员的炮击属性(效果中)，持续30秒",
 		name = "尽忠职守",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队全员的炮击属性(效果中)，持续30秒",
 		next_id = 20013,
 		exp = 3,
 		prev_id = 20011,
@@ -492,8 +492,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[20013] = {
-		desc_world = "依据指挥喵战术属性，提高所在舰队成员对战列、战巡、航战造成的伤害",
 		name = "尽忠职守",
+		desc_world = "依据指挥喵战术属性，提高所在舰队成员对战列、战巡、航战造成的伤害",
 		next_id = 0,
 		exp = 0,
 		prev_id = 20012,
@@ -513,8 +513,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[20021] = {
-		desc_world = "作为司令位指挥喵时，依据指挥喵指挥属性，提高所在舰队中战列、战巡、航战的炮击、防空属性(效果中)",
 		name = "狡黠之獾",
+		desc_world = "作为司令位指挥喵时，依据指挥喵指挥属性，提高所在舰队中战列、战巡、航战的炮击、防空属性(效果中)",
 		next_id = 20022,
 		exp = 1,
 		prev_id = 0,
@@ -530,8 +530,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[20022] = {
-		desc_world = "作为司令位指挥喵时，若队伍中皇家阵营角色数量不少于4名，战斗开始后，依据后勤属性，降低队伍中先锋角色受到的伤害，持续30秒",
 		name = "狡黠之獾",
+		desc_world = "作为司令位指挥喵时，若队伍中皇家阵营角色数量不少于4名，战斗开始后，依据后勤属性，降低队伍中先锋角色受到的伤害，持续30秒",
 		next_id = 20023,
 		exp = 3,
 		prev_id = 20021,
@@ -549,8 +549,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[20023] = {
-		desc_world = "作为司令位指挥喵时，依据指挥喵后勤属性，提高所在舰队中皇家阵营角色的机动属性(效果大)",
 		name = "狡黠之獾",
+		desc_world = "作为司令位指挥喵时，依据指挥喵后勤属性，提高所在舰队中皇家阵营角色的机动属性(效果大)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 20022,
@@ -570,8 +570,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21011] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中轻巡、重巡、超巡的机动属性(效果小)",
 		name = "物资拦截者",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中轻巡、重巡、超巡的机动属性(效果小)",
 		next_id = 21012,
 		exp = 1,
 		prev_id = 0,
@@ -587,8 +587,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21012] = {
-		desc_world = "作为参谋位指挥喵，与运输舰队交战时，依据指挥喵战术属性，提高所在舰队中轻巡、重巡、超巡的炮击属性(效果大)",
 		name = "物资拦截者",
+		desc_world = "作为参谋位指挥喵，与运输舰队交战时，依据指挥喵战术属性，提高所在舰队中轻巡、重巡、超巡的炮击属性(效果大)",
 		next_id = 21013,
 		exp = 3,
 		prev_id = 21011,
@@ -606,8 +606,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21013] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中轻巡、重巡的雷击属性(效果中)",
 		name = "物资拦截者",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中轻巡、重巡的雷击属性(效果中)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 21012,
@@ -627,8 +627,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21021] = {
-		desc_world = "作为参谋位指挥喵，与侦查舰队交战时，依据指挥喵战术属性，提高所在舰队中驱逐的命中属性(效果中)",
 		name = "斥候猎手",
+		desc_world = "作为参谋位指挥喵，与侦查舰队交战时，依据指挥喵战术属性，提高所在舰队中驱逐的命中属性(效果中)",
 		next_id = 21022,
 		exp = 1,
 		prev_id = 0,
@@ -644,8 +644,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21022] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中驱逐的机动属性(效果小)",
 		name = "斥候猎手",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中驱逐的机动属性(效果小)",
 		next_id = 21023,
 		exp = 3,
 		prev_id = 21021,
@@ -663,8 +663,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21023] = {
-		desc_world = "距离自身3格范围内存在敌方侦察舰队时，依据指挥喵指挥属性，提高所在舰队中驱逐的机动属性(效果小)",
 		name = "斥候猎手",
+		desc_world = "距离自身3格范围内存在敌方侦察舰队时，依据指挥喵指挥属性，提高所在舰队中驱逐的机动属性(效果小)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 21022,
@@ -684,8 +684,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21031] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中轻航、正航的命中属性(效果小)",
 		name = "守望者",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中轻航、正航的命中属性(效果小)",
 		next_id = 21032,
 		exp = 1,
 		prev_id = 0,
@@ -701,8 +701,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21032] = {
-		desc_world = "距离自身2格范围内存在敌方侦察舰队时，依据指挥喵后勤属性，提高所在舰队中驱逐的机动属性(效果小)",
 		name = "守望者",
+		desc_world = "距离自身2格范围内存在敌方侦察舰队时，依据指挥喵后勤属性，提高所在舰队中驱逐的机动属性(效果小)",
 		next_id = 21033,
 		exp = 3,
 		prev_id = 21031,
@@ -720,8 +720,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21033] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中轻航、正航的航空属性(效果中)",
 		name = "守望者",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中轻航、正航的航空属性(效果中)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 21032,
@@ -741,8 +741,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21041] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中战列、战巡、航战的机动属性(效果小)",
 		name = "无畏的骑士",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中战列、战巡、航战的机动属性(效果小)",
 		next_id = 21042,
 		exp = 1,
 		prev_id = 0,
@@ -758,8 +758,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21042] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中战列、战巡、航战的装填属性(效果小)",
 		name = "无畏的骑士",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中战列、战巡、航战的装填属性(效果小)",
 		next_id = 21043,
 		exp = 3,
 		prev_id = 21041,
@@ -777,8 +777,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[21043] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中皇家阵营角色的炮击属性(效果小)",
 		name = "无畏的骑士",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中皇家阵营角色的炮击属性(效果小)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 21042,
@@ -798,8 +798,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[22011] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中战列、战巡、航战的装填属性(效果小)",
 		name = "战列后勤",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中战列、战巡、航战的装填属性(效果小)",
 		next_id = 22012,
 		exp = 1,
 		prev_id = 0,
@@ -815,8 +815,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[22012] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中战列、战巡、航战的命中属性(效果小)",
 		name = "战列后勤",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中战列、战巡、航战的命中属性(效果小)",
 		next_id = 22013,
 		exp = 3,
 		prev_id = 22011,
@@ -834,8 +834,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[22013] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中战列、战巡、航战的炮击属性(效果小)",
 		name = "战列后勤",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中战列、战巡、航战的炮击属性(效果小)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 22012,
@@ -855,8 +855,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[22021] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中轻巡、重巡、超巡的炮击属性(效果小)",
 		name = "巡洋战术",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中轻巡、重巡、超巡的炮击属性(效果小)",
 		next_id = 22022,
 		exp = 1,
 		prev_id = 0,
@@ -872,8 +872,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[22022] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中轻巡、重巡、超巡的命中属性(效果小)",
 		name = "巡洋战术",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中轻巡、重巡、超巡的命中属性(效果小)",
 		next_id = 22023,
 		exp = 3,
 		prev_id = 22021,
@@ -891,8 +891,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[22023] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中轻巡、重巡、超巡的机动属性(效果小)",
 		name = "巡洋战术",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中轻巡、重巡、超巡的机动属性(效果小)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 22022,
@@ -912,8 +912,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[30011] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中轻航、正航的航空、装填属性(效果小)",
 		name = "反击的一拳",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中轻航、正航的航空、装填属性(效果小)",
 		next_id = 30012,
 		exp = 1,
 		prev_id = 0,
@@ -929,8 +929,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[30012] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中轻航、正航的机动属性(效果小)",
 		name = "反击的一拳",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中轻航、正航的机动属性(效果小)",
 		next_id = 30013,
 		exp = 3,
 		prev_id = 30011,
@@ -948,8 +948,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[30013] = {
-		desc_world = "进入战斗时，若主力舰队仅剩下一艘轻航或正航，且无其他主力舰，则首轮空袭装填速度加快8%，同时首轮空袭时触发额外的鱼雷机编队攻击",
 		name = "反击的一拳",
+		desc_world = "进入战斗时，若主力舰队仅剩下一艘轻航或正航，且无其他主力舰，则首轮空袭装填速度加快8%，同时首轮空袭时触发额外的鱼雷机编队攻击",
 		next_id = 0,
 		exp = 0,
 		prev_id = 30012,
@@ -969,8 +969,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[30021] = {
-		desc_world = "作为司令位指挥喵时，依据指挥喵战术属性，提高所在舰队中轻巡、重巡、超巡的炮击、雷击属性(效果中)",
 		name = "敢勇当先",
+		desc_world = "作为司令位指挥喵时，依据指挥喵战术属性，提高所在舰队中轻巡、重巡、超巡的炮击、雷击属性(效果中)",
 		next_id = 30022,
 		exp = 1,
 		prev_id = 0,
@@ -986,8 +986,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[30022] = {
-		desc_world = "作为司令位指挥喵时，若距离自身2格范围内存在敌方主力舰队，依据指挥属性，降低队伍中旗舰受到的伤害(Lv2生效)",
 		name = "敢勇当先",
+		desc_world = "作为司令位指挥喵时，若距离自身2格范围内存在敌方主力舰队，依据指挥属性，降低队伍中旗舰受到的伤害(Lv2生效)",
 		next_id = 30023,
 		exp = 3,
 		prev_id = 30021,
@@ -1005,8 +1005,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[30023] = {
-		desc_world = "作为司令位指挥喵，与主力舰队交战时，战斗开始后，依据战术属性，提高所在舰队中轻巡、重巡、超巡的命中、机动属性(效果大)，持续30秒",
 		name = "敢勇当先",
+		desc_world = "作为司令位指挥喵，与主力舰队交战时，战斗开始后，依据战术属性，提高所在舰队中轻巡、重巡、超巡的命中、机动属性(效果大)，持续30秒",
 		next_id = 0,
 		exp = 0,
 		prev_id = 30022,
@@ -1026,8 +1026,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[31011] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中轻航、正航的命中属性(效果小)",
 		name = "必杀·三段击",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中轻航、正航的命中属性(效果小)",
 		next_id = 31012,
 		exp = 1,
 		prev_id = 0,
@@ -1043,8 +1043,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[31012] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中轻航、正航的航空属性(效果中)",
 		name = "必杀·三段击",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中轻航、正航的航空属性(效果中)",
 		next_id = 31013,
 		exp = 3,
 		prev_id = 31011,
@@ -1062,8 +1062,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[31013] = {
-		desc_world = "若所在舰队旗舰为轻航或正航，战斗开始后15秒触发额外的舰载机编队攻击",
 		name = "必杀·三段击",
+		desc_world = "若所在舰队旗舰为轻航或正航，战斗开始后15秒触发额外的舰载机编队攻击",
 		next_id = 0,
 		exp = 0,
 		prev_id = 31012,
@@ -1083,8 +1083,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[31021] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中驱逐的机动属性(效果小)",
 		name = "野性的直觉",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中驱逐的机动属性(效果小)",
 		next_id = 31022,
 		exp = 1,
 		prev_id = 0,
@@ -1100,8 +1100,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[31022] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中驱逐的雷击属性(效果中)",
 		name = "野性的直觉",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中驱逐的雷击属性(效果中)",
 		next_id = 31023,
 		exp = 3,
 		prev_id = 31021,
@@ -1119,8 +1119,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[31023] = {
-		desc_world = "作为参谋位指挥喵，先锋舰队只有一艘舰船且为驱逐时，依据指挥喵指挥属性，提高所在舰队中驱逐的雷击属性(效果大)",
 		name = "野性的直觉",
+		desc_world = "作为参谋位指挥喵，先锋舰队只有一艘舰船且为驱逐时，依据指挥喵指挥属性，提高所在舰队中驱逐的雷击属性(效果大)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 31022,
@@ -1140,8 +1140,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[32011] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中轻巡、重巡、超巡的炮击属性(效果小)",
 		name = "巡洋指挥",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中轻巡、重巡、超巡的炮击属性(效果小)",
 		next_id = 32012,
 		exp = 1,
 		prev_id = 0,
@@ -1157,8 +1157,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[32012] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中轻巡、重巡的雷击属性(效果小)",
 		name = "巡洋指挥",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中轻巡、重巡的雷击属性(效果小)",
 		next_id = 32013,
 		exp = 3,
 		prev_id = 32011,
@@ -1176,8 +1176,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[32013] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中轻巡、重巡的雷击属性(效果小)",
 		name = "巡洋指挥",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中轻巡、重巡的雷击属性(效果小)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 32012,
@@ -1197,8 +1197,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[32021] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中战列、战巡、航战的命中属性(效果小)",
 		name = "战列后勤",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中战列、战巡、航战的命中属性(效果小)",
 		next_id = 32022,
 		exp = 1,
 		prev_id = 0,
@@ -1214,8 +1214,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[32022] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中战列、战巡、航战的防空属性(效果小)",
 		name = "战列后勤",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中战列、战巡、航战的防空属性(效果小)",
 		next_id = 32023,
 		exp = 3,
 		prev_id = 32021,
@@ -1233,8 +1233,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[32023] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中战列、战巡、航战的炮击属性(效果小)",
 		name = "战列后勤",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中战列、战巡、航战的炮击属性(效果小)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 32022,
@@ -1254,8 +1254,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[40011] = {
-		desc_world = "依据指挥喵指挥、后勤属性，提高所在舰队中潜艇、潜母的雷击属性(效果小)",
 		name = "静寂的狩猎者",
+		desc_world = "依据指挥喵指挥、后勤属性，提高所在舰队中潜艇、潜母的雷击属性(效果小)",
 		next_id = 40012,
 		exp = 1,
 		prev_id = 0,
@@ -1271,8 +1271,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[40012] = {
-		desc_world = "作为司令位指挥喵时，提高所在舰队中潜艇15点氧气",
 		name = "静寂的狩猎者",
+		desc_world = "作为司令位指挥喵时，提高所在舰队中潜艇15点氧气",
 		next_id = 40013,
 		exp = 3,
 		prev_id = 40011,
@@ -1290,8 +1290,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[40013] = {
-		desc_world = "作为司令位指挥喵，潜艇舰队旗舰开始战斗时，触发额外的鱼雷攻击",
 		name = "静寂的狩猎者",
+		desc_world = "作为司令位指挥喵，潜艇舰队旗舰开始战斗时，触发额外的鱼雷攻击",
 		next_id = 0,
 		exp = 0,
 		prev_id = 40012,
@@ -1311,8 +1311,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[40021] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中战列、战巡、航战的炮击、命中属性(效果中)",
 		name = "不屈的意志",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中战列、战巡、航战的炮击、命中属性(效果中)",
 		next_id = 40022,
 		exp = 1,
 		prev_id = 0,
@@ -1328,8 +1328,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[40022] = {
-		desc_world = "作为参谋位指挥喵，若旗舰为战列、战巡、航战中的其中一种，开始战斗后20秒，有50%的概率发射一轮弹幕射击",
 		name = "不屈的意志",
+		desc_world = "作为参谋位指挥喵，若旗舰为战列、战巡、航战中的其中一种，开始战斗后20秒，有50%的概率发射一轮弹幕射击",
 		next_id = 40023,
 		exp = 3,
 		prev_id = 40021,
@@ -1347,8 +1347,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[40023] = {
-		desc_world = "作为参谋位指挥喵，与主力舰队交战时，依据指挥喵后勤属性，降低队伍中战列、战巡、航战受到的伤害，并提高装填(效果中)",
 		name = "不屈的意志",
+		desc_world = "作为参谋位指挥喵，与主力舰队交战时，依据指挥喵后勤属性，降低队伍中战列、战巡、航战受到的伤害，并提高装填(效果中)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 40022,
@@ -1368,8 +1368,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[41011] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中战列、战巡、航战的机动属性(效果小)",
 		name = "海之铁骑士",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中战列、战巡、航战的机动属性(效果小)",
 		next_id = 41012,
 		exp = 1,
 		prev_id = 0,
@@ -1385,8 +1385,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[41012] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中战列、战巡、航战的命中属性(效果中)",
 		name = "海之铁骑士",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中战列、战巡、航战的命中属性(效果中)",
 		next_id = 41013,
 		exp = 3,
 		prev_id = 41011,
@@ -1404,8 +1404,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[41013] = {
-		desc_world = "与主力舰队交战时，依据指挥喵战术属性，降低旗舰受到的伤害",
 		name = "海之铁骑士",
+		desc_world = "与主力舰队交战时，依据指挥喵战术属性，降低旗舰受到的伤害",
 		next_id = 0,
 		exp = 0,
 		prev_id = 41012,
@@ -1425,8 +1425,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[41021] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中潜艇、潜母的雷击属性(效果小)",
 		name = "海之勇者",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中潜艇、潜母的雷击属性(效果小)",
 		next_id = 41022,
 		exp = 1,
 		prev_id = 0,
@@ -1442,8 +1442,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[41022] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中潜艇、潜母的命中属性(效果中)",
 		name = "海之勇者",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中潜艇、潜母的命中属性(效果中)",
 		next_id = 41023,
 		exp = 3,
 		prev_id = 41021,
@@ -1461,8 +1461,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[41023] = {
-		desc_world = "作为参谋位指挥喵时，提高所在舰队中潜艇5点氧气",
 		name = "海之勇者",
+		desc_world = "作为参谋位指挥喵时，提高所在舰队中潜艇5点氧气",
 		next_id = 0,
 		exp = 0,
 		prev_id = 41022,
@@ -1482,8 +1482,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[41031] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中潜艇、潜母的雷击属性(效果小)",
 		name = "守护之心",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中潜艇、潜母的雷击属性(效果小)",
 		next_id = 41032,
 		exp = 1,
 		prev_id = 0,
@@ -1499,8 +1499,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[41032] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中潜艇、潜母的机动属性(效果中)",
 		name = "守护之心",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中潜艇、潜母的机动属性(效果中)",
 		next_id = 41033,
 		exp = 3,
 		prev_id = 41031,
@@ -1518,8 +1518,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[41033] = {
-		desc_world = "作为潜艇舰队参谋位指挥喵时，若战斗中舰队旗舰为战列、战巡或航战，依据指挥喵指挥属性，提高所在舰队中潜艇、潜母的命中属性(效果中)",
 		name = "守护之心",
+		desc_world = "作为潜艇舰队参谋位指挥喵时，若战斗中舰队旗舰为战列、战巡或航战，依据指挥喵指挥属性，提高所在舰队中潜艇、潜母的命中属性(效果中)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 41032,
@@ -1539,8 +1539,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[42011] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中轻巡、重巡、超巡的机动属性(效果小)",
 		name = "巡洋后勤",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中轻巡、重巡、超巡的机动属性(效果小)",
 		next_id = 42012,
 		exp = 1,
 		prev_id = 0,
@@ -1556,8 +1556,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[42012] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中轻巡、重巡、超巡的炮击属性(效果小)",
 		name = "巡洋后勤",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中轻巡、重巡、超巡的炮击属性(效果小)",
 		next_id = 42013,
 		exp = 3,
 		prev_id = 42011,
@@ -1575,8 +1575,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[42013] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中轻巡、重巡、超巡的炮击属性(效果小)",
 		name = "巡洋后勤",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中轻巡、重巡、超巡的炮击属性(效果小)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 42012,
@@ -1596,8 +1596,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[42021] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中驱逐的机动属性(效果小)",
 		name = "驱逐指挥",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵指挥属性，提高所在舰队中驱逐的机动属性(效果小)",
 		next_id = 42022,
 		exp = 1,
 		prev_id = 0,
@@ -1613,8 +1613,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[42022] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中驱逐的命中属性(效果小)",
 		name = "驱逐指挥",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵战术属性，提高所在舰队中驱逐的命中属性(效果小)",
 		next_id = 42023,
 		exp = 3,
 		prev_id = 42021,
@@ -1632,8 +1632,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[42023] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中驱逐的雷击属性(效果小)",
 		name = "驱逐指挥",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中驱逐的雷击属性(效果小)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 42022,
@@ -1653,8 +1653,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960011] = {
-		desc_world = "依据指挥喵指挥属性，提高所在舰队中战列、战巡、航战、风帆M的炮击属性(效果中)；",
 		name = "环球航行",
+		desc_world = "依据指挥喵指挥属性，提高所在舰队中战列、战巡、航战、风帆M的炮击属性(效果中)；",
 		next_id = 960012,
 		exp = 0,
 		prev_id = 0,
@@ -1676,8 +1676,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960012] = {
-		desc_world = "所在舰队中存在任意风帆舰时，依据指挥喵战术属性，降低旗舰受到的伤害",
 		name = "环球航行",
+		desc_world = "所在舰队中存在任意风帆舰时，依据指挥喵战术属性，降低旗舰受到的伤害",
 		next_id = 960013,
 		exp = 0,
 		prev_id = 960011,
@@ -1699,8 +1699,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960013] = {
-		desc_world = "依据指挥喵战术属性，提高队伍中风帆V、风帆M的机动属性(效果大)",
 		name = "环球航行",
+		desc_world = "依据指挥喵战术属性，提高队伍中风帆V、风帆M的机动属性(效果大)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 960012,
@@ -1722,8 +1722,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960021] = {
-		desc_world = "依据指挥喵指挥属性，提高所在舰队中轻巡、重巡、超巡、风帆V的命中属性(效果中)；",
 		name = "私掠者的是非",
+		desc_world = "依据指挥喵指挥属性，提高所在舰队中轻巡、重巡、超巡、风帆V的命中属性(效果中)；",
 		next_id = 960022,
 		exp = 0,
 		prev_id = 0,
@@ -1743,8 +1743,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960022] = {
-		desc_world = "距离自身3格范围内存在敌方侦察舰队时，依据指挥喵指挥属性，提高所在舰队中风帆V的机动属性(效果小)",
 		name = "私掠者的是非",
+		desc_world = "距离自身3格范围内存在敌方侦察舰队时，依据指挥喵指挥属性，提高所在舰队中风帆V的机动属性(效果小)",
 		next_id = 960023,
 		exp = 0,
 		prev_id = 960021,
@@ -1764,8 +1764,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960023] = {
-		desc_world = "所在舰队中存在任意风帆舰时，依据指挥喵战术属性，降低轻巡、重巡、风帆舰V受到的伤害",
 		name = "私掠者的是非",
+		desc_world = "所在舰队中存在任意风帆舰时，依据指挥喵战术属性，降低轻巡、重巡、风帆舰V受到的伤害",
 		next_id = 0,
 		exp = 0,
 		prev_id = 960022,
@@ -1785,8 +1785,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960031] = {
-		desc_world = "作为潜艇编队指挥喵时，提高所在舰队中潜艇5点氧气",
 		name = "“高速”的山姆",
+		desc_world = "作为潜艇编队指挥喵时，提高所在舰队中潜艇5点氧气",
 		next_id = 960032,
 		exp = 0,
 		prev_id = 0,
@@ -1806,8 +1806,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960032] = {
-		desc_world = "作为潜艇编队指挥喵时，进入战斗后恢复所有风帆舰2%耐久",
 		name = "“高速”的山姆",
+		desc_world = "作为潜艇编队指挥喵时，进入战斗后恢复所有风帆舰2%耐久",
 		next_id = 960033,
 		exp = 0,
 		prev_id = 960031,
@@ -1827,8 +1827,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960033] = {
-		desc_world = "作为潜艇编队指挥喵时，进入战斗后依据指挥喵战术属性，提高所在舰队中潜艇、潜母、风帆S的命中属性（效果中）",
 		name = "“高速”的山姆",
+		desc_world = "作为潜艇编队指挥喵时，进入战斗后依据指挥喵战术属性，提高所在舰队中潜艇、潜母、风帆S的命中属性（效果中）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 960032,
@@ -1848,8 +1848,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960041] = {
-		desc_world = "所在舰队中存在任意风帆舰时，依据指挥喵指挥属性，降低先锋舰队成员受到的伤害",
 		name = "攻夺与幻想",
+		desc_world = "所在舰队中存在任意风帆舰时，依据指挥喵指挥属性，降低先锋舰队成员受到的伤害",
 		next_id = 960042,
 		exp = 0,
 		prev_id = 0,
@@ -1871,8 +1871,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960042] = {
-		desc_world = "作为司令位指挥喵时，依据指挥喵战术属性，提高所在舰队全员的炮击属性(效果中)",
 		name = "攻夺与幻想",
+		desc_world = "作为司令位指挥喵时，依据指挥喵战术属性，提高所在舰队全员的炮击属性(效果中)",
 		next_id = 960043,
 		exp = 0,
 		prev_id = 960041,
@@ -1894,8 +1894,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960043] = {
-		desc_world = "舰队成员在战斗中受到伤害，导致耐久低于30%后，为其恢复5%耐久（每场战斗1次）",
 		name = "攻夺与幻想",
+		desc_world = "舰队成员在战斗中受到伤害，导致耐久低于30%后，为其恢复5%耐久（每场战斗1次）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 960042,
@@ -1917,8 +1917,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960051] = {
-		desc_world = "作为潜艇编队指挥喵时，提高所在舰队中潜艇5点氧气",
 		name = "戒律的订立者",
+		desc_world = "作为潜艇编队指挥喵时，提高所在舰队中潜艇5点氧气",
 		next_id = 960052,
 		exp = 0,
 		prev_id = 0,
@@ -1938,8 +1938,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960052] = {
-		desc_world = "作为潜艇编队指挥喵时，进入战斗后依据指挥喵指挥属性，提高所在舰队中风帆S的炮击属性，潜艇、潜母的雷击属性（效果中）",
 		name = "戒律的订立者",
+		desc_world = "作为潜艇编队指挥喵时，进入战斗后依据指挥喵指挥属性，提高所在舰队中风帆S的炮击属性，潜艇、潜母的雷击属性（效果中）",
 		next_id = 960053,
 		exp = 0,
 		prev_id = 960051,
@@ -1959,8 +1959,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960053] = {
-		desc_world = "所在舰队中包含皇家财富号时，进入战斗后发射一轮特殊弹幕，每场战斗一次",
 		name = "戒律的订立者",
+		desc_world = "所在舰队中包含皇家财富号时，进入战斗后发射一轮特殊弹幕，每场战斗一次",
 		next_id = 0,
 		exp = 0,
 		prev_id = 960052,
@@ -1980,8 +1980,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960061] = {
-		desc_world = "依据指挥喵战术属性，提高所在舰队中战列、战巡、航战、风帆M的炮击属性(效果中)",
 		name = "未了的传奇",
+		desc_world = "依据指挥喵战术属性，提高所在舰队中战列、战巡、航战、风帆M的炮击属性(效果中)",
 		next_id = 960062,
 		exp = 0,
 		prev_id = 0,
@@ -2001,8 +2001,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960062] = {
-		desc_world = "与主力舰队交战时，依据指挥喵战术属性，提高所在舰队中战列、正航、风帆M的命中属性(效果中)",
 		name = "未了的传奇",
+		desc_world = "与主力舰队交战时，依据指挥喵战术属性，提高所在舰队中战列、正航、风帆M的命中属性(效果中)",
 		next_id = 960063,
 		exp = 0,
 		prev_id = 960061,
@@ -2022,8 +2022,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960063] = {
-		desc_world = "所在舰队中包含安妮女王复仇号时，进入战斗后发射一轮特殊弹幕，每场战斗一次",
 		name = "未了的传奇",
+		desc_world = "所在舰队中包含安妮女王复仇号时，进入战斗后发射一轮特殊弹幕，每场战斗一次",
 		next_id = 0,
 		exp = 0,
 		prev_id = 960062,
@@ -2043,8 +2043,8 @@ pg.base.commander_skill_template = {}
 		}
 	}
 	pg.base.commander_skill_template[960071] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中轻巡、重巡、超巡、风帆V的机动属性(效果小)",
 		name = "绅士海盗的传说",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高所在舰队中轻巡、重巡、超巡、风帆V的机动属性(效果小)",
 		next_id = 960072,
 		exp = 0,
 		prev_id = 0,
@@ -2066,8 +2066,8 @@ pg.base.commander_skill_template = {}
 end)()
 ;(function()
 	pg.base.commander_skill_template[960072] = {
-		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高先锋舰队的炮击属性(效果小)",
 		name = "绅士海盗的传说",
+		desc_world = "作为参谋位指挥喵时，依据指挥喵后勤属性，提高先锋舰队的炮击属性(效果小)",
 		next_id = 960073,
 		exp = 0,
 		prev_id = 960071,
@@ -2087,8 +2087,8 @@ end)()
 		}
 	}
 	pg.base.commander_skill_template[960073] = {
-		desc_world = "舰队旗舰及先锋领舰在战斗中受到伤害，导致耐久低于50%后，为其恢复5%耐久（每场战斗1次）",
 		name = "绅士海盗的传说",
+		desc_world = "舰队旗舰及先锋领舰在战斗中受到伤害，导致耐久低于50%后，为其恢复5%耐久（每场战斗1次）",
 		next_id = 0,
 		exp = 0,
 		prev_id = 960072,
@@ -2108,8 +2108,8 @@ end)()
 		}
 	}
 	pg.base.commander_skill_template[960081] = {
-		desc_world = "依据指挥喵后勤属性，提高所在舰队中轻巡洋舰、驱逐舰、风帆V的机动属性(效果中)",
 		name = "迅捷与勇气",
+		desc_world = "依据指挥喵后勤属性，提高所在舰队中轻巡洋舰、驱逐舰、风帆V的机动属性(效果中)",
 		next_id = 960082,
 		exp = 0,
 		prev_id = 0,
@@ -2135,8 +2135,8 @@ end)()
 		}
 	}
 	pg.base.commander_skill_template[960082] = {
-		desc_world = "依据指挥喵指挥属性，提高队伍中轻巡洋舰、驱逐舰、风帆V命中属性(效果中)",
 		name = "迅捷与勇气",
+		desc_world = "依据指挥喵指挥属性，提高队伍中轻巡洋舰、驱逐舰、风帆V命中属性(效果中)",
 		next_id = 960083,
 		exp = 0,
 		prev_id = 960081,
@@ -2162,8 +2162,8 @@ end)()
 		}
 	}
 	pg.base.commander_skill_template[960083] = {
-		desc_world = "所在舰队中包含任意风帆舰，或先锋舰队仅由一艘舰船组成时，依据指挥喵后勤属性，降低先锋舰队成员受到的伤害",
 		name = "迅捷与勇气",
+		desc_world = "所在舰队中包含任意风帆舰，或先锋舰队仅由一艘舰船组成时，依据指挥喵后勤属性，降低先锋舰队成员受到的伤害",
 		next_id = 0,
 		exp = 0,
 		prev_id = 960082,
@@ -2189,8 +2189,8 @@ end)()
 		}
 	}
 	pg.base.commander_skill_template[960091] = {
-		desc_world = "所在舰队中包含任意风帆舰时，进入战斗后发射一轮特殊弹幕，每场战斗一次",
 		name = "聆听预言",
+		desc_world = "所在舰队中包含任意风帆舰时，进入战斗后发射一轮特殊弹幕，每场战斗一次",
 		next_id = 960092,
 		exp = 0,
 		prev_id = 0,
@@ -2210,8 +2210,8 @@ end)()
 		}
 	}
 	pg.base.commander_skill_template[960092] = {
-		desc_world = "作为司令位指挥喵时，依据指挥喵指挥属性，提高先锋舰队的炮击属性(效果小)",
 		name = "聆听预言",
+		desc_world = "作为司令位指挥喵时，依据指挥喵指挥属性，提高先锋舰队的炮击属性(效果小)",
 		next_id = 960093,
 		exp = 0,
 		prev_id = 960091,
@@ -2231,8 +2231,8 @@ end)()
 		}
 	}
 	pg.base.commander_skill_template[960093] = {
-		desc_world = "作为司令位指挥喵时，依据指挥喵指挥属性，提高所在舰队风帆舰的命中属性(效果小)",
 		name = "聆听预言",
+		desc_world = "作为司令位指挥喵时，依据指挥喵指挥属性，提高所在舰队风帆舰的命中属性(效果小)",
 		next_id = 0,
 		exp = 0,
 		prev_id = 960092,

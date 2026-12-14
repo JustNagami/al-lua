@@ -6,8 +6,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-70,
 				20,
@@ -63,9 +63,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16613011,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								-5,
 								0,
@@ -78,9 +78,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16613012,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -93,9 +93,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16613011,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								-5,
 								0,
@@ -112,8 +112,8 @@ return {
 							interval = 4,
 							onceNumber = 5,
 							formation = 10006,
-							delay = 0,
 							templateID = 1008068,
+							delay = 0,
 							totalNumber = 15,
 							weaponID = {
 								1008073
@@ -139,9 +139,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16613012,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -154,9 +154,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16613011,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								-5,
 								0,
@@ -169,9 +169,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16613012,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -197,9 +197,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16613011,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -212,9 +212,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16613013,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								-10,
 								0,
@@ -227,9 +227,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16613013,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								-10,
 								0,
@@ -242,9 +242,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16613011,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								0,
 								0,
@@ -269,9 +269,9 @@ return {
 					reinforcement = {
 						{
 							monsterTemplateID = 16613016,
+							sickness = 0.1,
 							delay = 8,
 							deadFX = "bomb_unknownV",
-							sickness = 0.1,
 							corrdinate = {
 								5,
 								0,

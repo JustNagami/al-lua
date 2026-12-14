@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -24,20 +24,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_2",
 			hidePaintObj = true,
-			say = "令人遗憾的是，即便依靠圣诞岛上的通讯设备，众人依然没能和{namecode:524:圣地亚哥}司令部取得联络。",
 			bgm = "battle-eagleunion",
+			say = "令人遗憾的是，即便依靠圣诞岛上的通讯设备，众人依然没能和{namecode:524:圣地亚哥}司令部取得联络。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_2",
 			hidePaintObj = true,
 			say = "不过——通讯却接通了一个意外的目标。",
@@ -65,10 +65,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "很高兴收到来自圣诞岛上的友方联络，我还以为岛屿已经被敌人彻底占领了。",
 			typewriter = {
 				speed = 0.05,
@@ -132,9 +132,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			bgName = "bg_tieyiqingfeng_2",
 			paintingNoise = true,
-			dir = 1,
 			actor = 107060,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -144,17 +144,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -180,10 +180,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我也是察觉到圣诞岛已经落入敌方手中，并且成为了敌方进一步进攻的跳板后，才带领舰队前来将此处夺回的。",
 			typewriter = {
 				speed = 0.05,
@@ -194,10 +194,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "现在到底是什么情况？是谁在进攻我们，{namecode:524:圣地亚哥}司令部的情况如何？",
 			typewriter = {
 				speed = 0.05,
@@ -238,10 +238,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且不光是{namecode:524:圣地亚哥}司令部，我也无法与NY司令部，甚至DC特区取得联络。",
 			typewriter = {
 				speed = 0.05,
@@ -267,10 +267,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103280,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……怎么会这样。",
 			typewriter = {
 				speed = 0.05,
@@ -281,10 +281,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103280,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "企业，你已经经历过幻境的影响了，对么？",
 			typewriter = {
 				speed = 0.05,
@@ -295,10 +295,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，不过——",
 			typewriter = {
 				speed = 0.05,
@@ -306,12 +306,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_zhuiluo_2",
+			bgm = "battle-ash-strong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "世界在燃烧。",
-			bgm = "battle-ash-strong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -323,17 +323,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -341,8 +341,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "迎面走来的，是那个令人熟悉又陌生的身影。",
@@ -368,10 +368,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……我还有事情要做，不能在这里浪费时间。",
 			typewriter = {
 				speed = 0.05,
@@ -405,8 +405,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "远方的身影轻轻挥手，掀起了重重烈焰。",
@@ -416,8 +416,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "不出片刻，幻境崩塌了——",
@@ -429,9 +429,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			bgName = "bg_tieyiqingfeng_2",
 			paintingNoise = true,
-			dir = 1,
 			bgm = "battle-eagleunion",
 			actor = 107060,
 			nameColor = "#A9F548FF",
@@ -442,17 +442,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -628,10 +628,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "与此同时，邦克山正在带领舰队抵御来自重樱马绍尔群岛基地方向来袭的大规模敌军。",
 			typewriter = {
 				speed = 0.05,
@@ -657,10 +657,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我已经将情报同步给了邦克山，并取消了她袭击重樱马绍尔群岛要塞的任务。",
 			typewriter = {
 				speed = 0.05,
@@ -701,10 +701,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这样，我们就拥有了唤醒各处失联基地防御舰队的时间和空间。",
 			typewriter = {
 				speed = 0.05,
@@ -715,10 +715,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等等，我们虽然可以凭借重樱提供的符咒唤醒被困于幻境中的守军。",
 			typewriter = {
 				speed = 0.05,
@@ -729,10 +729,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但是我们在帕克菲克洋中的基地众多，现在敌暗我明又通讯不畅，贸然分散舰队是十分危险的事。",
 			typewriter = {
 				speed = 0.05,
@@ -773,10 +773,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "用舰载机队前往各处据点空投符咒，是否有破除幻境的可能性？",
 			typewriter = {
 				speed = 0.05,
@@ -787,10 +787,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103280,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔……恐怕不行。根据我们一路上的经验来看，让符咒顺利发挥作用需要两个条件。",
 			typewriter = {
 				speed = 0.05,
@@ -844,10 +844,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "否则，我们将被敌人孤立在前线，本土的局势将会变得异常危险。",
 			typewriter = {
 				speed = 0.05,
@@ -858,10 +858,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不一定……非要由人驱动。",
 			typewriter = {
 				speed = 0.05,
@@ -885,10 +885,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "让无人机携带符咒，配合舰载机群前往各处据点执行破除任务就好了。",
 			typewriter = {
 				speed = 0.05,
@@ -899,10 +899,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "首先由无人机投掷护符开路，然后由舰载机群对幻境中的敌方目标进行直接打击，以物理瓦解幻境。",
 			typewriter = {
 				speed = 0.05,
@@ -941,10 +941,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么，其他目标就交由空中力量来处理。",
 			typewriter = {
 				speed = 0.05,
@@ -970,10 +970,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好，让我们一起大干一场吧~！",
 			typewriter = {
 				speed = 0.05,
@@ -986,9 +986,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tieyiqingfeng_cg2",
-			mode = 1,
 			hidePainting = true,
+			mode = 1,
+			bgName = "bg_tieyiqingfeng_cg2",
 			sequence = {
 				{
 					"",
@@ -996,17 +996,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1014,8 +1014,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePainting = true,
 			hidePaintObj = true,
 			bgName = "bg_tieyiqingfeng_cg2",
@@ -1026,13 +1026,13 @@ return {
 			}
 		},
 		{
-			actor = 102330,
-			side = 2,
 			bgName = "bg_tieyiqingfeng_cg2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			hidePainting = true,
+			dir = 1,
+			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "联络目标——{namecode:524:圣地亚哥}司令部，语音播放方案调整为NINJABELL。设定完毕，去吧。",
 			typewriter = {
 				speed = 0.05,
@@ -1040,8 +1040,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePainting = true,
 			hidePaintObj = true,
 			bgName = "bg_tieyiqingfeng_cg2",
@@ -1067,13 +1067,13 @@ return {
 			}
 		},
 		{
-			actor = 102330,
-			side = 2,
 			bgName = "bg_tieyiqingfeng_cg2",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			hidePainting = true,
+			dir = 1,
+			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "然后是……复活节岛基地——",
 			typewriter = {
 				speed = 0.05,
@@ -1081,8 +1081,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePainting = true,
 			hidePaintObj = true,
 			bgName = "bg_tieyiqingfeng_cg2",

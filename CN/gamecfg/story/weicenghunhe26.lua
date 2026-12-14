@@ -1,23 +1,23 @@
 return {
-	id = "WEICENGHUNHE26",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WEICENGHUNHE26",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 2,
 			side = 2,
 			actor = 102260,
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "历尽千难万险，分散在各处的英雄们重新联合起来吹响反攻的号角…",
 			bgm = "hunhe-battle",
+			nameColor = "#a9f548",
+			say = "历尽千难万险，分散在各处的英雄们重新联合起来吹响反攻的号角…",
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_01",
-					center = true
+					active = true
 				}
 			},
 			typewriter = {
@@ -78,8 +78,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102260,
 			dir = 1,
+			actor = 102260,
 			say = "超喜欢~！超级英雄拯救世界的英姿…守护同伴的身影…真是太帅了！",
 			typewriter = {
 				speed = 0.05,
@@ -124,8 +124,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 103240,
 			dir = 1,
+			actor = 103240,
 			say = "发、发出了强光？！",
 			typewriter = {
 				speed = 0.05,
@@ -140,8 +140,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102260,
 			dir = 1,
+			actor = 102260,
 			say = "不止如此哦，如果再摁下这个按钮的话---",
 			typewriter = {
 				speed = 0.05,
@@ -155,11 +155,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
+			soundeffect = "event:/battle/cannon-main-prepared",
 			actor = 101440,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "变形了？！太厉害了~！",
-			soundeffect = "event:/battle/cannon-main-prepared",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -188,8 +188,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 101440,
 			dir = 1,
+			actor = 101440,
 			say = "震惊！！里诺你真的很喜欢英雄呢！",
 			typewriter = {
 				speed = 0.05,
@@ -204,8 +204,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102260,
 			dir = 1,
+			actor = 102260,
 			say = "呼呼呼~虽然这次没有见到传说中的指挥官，有点遗憾。",
 			typewriter = {
 				speed = 0.05,
@@ -220,8 +220,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102260,
 			dir = 1,
+			actor = 102260,
 			say = "不过面对不利局面依然奋战在第一线的各位，对我来说已经就像英雄一样了哦。",
 			typewriter = {
 				speed = 0.05,
@@ -235,9 +235,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			actor = 102260,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "能这么近距离支援大家的战斗，我也感到十分开心！",
 			typewriter = {
 				speed = 0.05,
@@ -249,8 +249,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -262,8 +262,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 101440,
 			dir = 1,
+			actor = 101440,
 			say = "哎？里诺，你没有想过成为英雄的一员么？",
 			typewriter = {
 				speed = 0.05,
@@ -278,8 +278,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102260,
 			dir = 1,
+			actor = 102260,
 			say = "我不是能做英雄的类型啦。能作为英雄的粉丝在这么近距离的为英雄加油打气就已经很满足了~",
 			typewriter = {
 				speed = 0.05,
@@ -294,8 +294,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 101440,
 			dir = 1,
+			actor = 101440,
 			say = "唔…里诺一路上出色的护航，让我们的战斗压力少了很多！我觉得里诺已经是出色的英雄了哦！",
 			typewriter = {
 				speed = 0.05,
@@ -310,8 +310,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102260,
 			dir = 1,
+			actor = 102260,
 			say = "只是成为超级英雄团队里的一员，不代表能成为超级英雄，我是这么认为的…",
 			typewriter = {
 				speed = 0.05,
@@ -326,8 +326,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 103240,
 			dir = 1,
+			actor = 103240,
 			say = "有句话说得好，“他们成为英雄不是因为他们有特殊能力，而是因为他们选择用这些能力来做什么”",
 			typewriter = {
 				speed = 0.05,
@@ -341,9 +341,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			actor = 102260,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "…哎？！布莱默顿也听说过这句话么！",
 			typewriter = {
 				speed = 0.05,
@@ -355,8 +355,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -368,8 +368,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 103240,
 			dir = 1,
+			actor = 103240,
 			say = "我偶尔也会跟着巴尔的摩一起看看关于英雄的作品啦。",
 			typewriter = {
 				speed = 0.05,
@@ -384,8 +384,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 103240,
 			dir = 1,
+			actor = 103240,
 			say = "如果你一直紧随英雄的脚步，你终究会变为英雄的一份子，巴尔的摩是这么认为的。",
 			typewriter = {
 				speed = 0.05,
@@ -430,8 +430,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102260,
 			dir = 1,
+			actor = 102260,
 			say = "好像…确实是这样哎！",
 			typewriter = {
 				speed = 0.05,
@@ -446,8 +446,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 101440,
 			dir = 1,
+			actor = 101440,
 			say = "那接下来的战斗护航也都拜托你了哦，英雄里诺~",
 			typewriter = {
 				speed = 0.05,

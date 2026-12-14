@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_539",
+			bgm = "story-island-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "蓝天 、白云、碧海。位于帕克菲克洋中的白鹰萨摩亚群岛，风光终年如此，如同世外桃源一般。",
-			bgm = "story-island-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "此刻，一位操控舰载机的少女正站在如画的风景中。",
@@ -47,10 +47,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "测定结果显示，当前风速三级，微风。湿度83.00%，比昨日同期高出3个百分点。气温80°F，与昨日同期基本持平。",
 			typewriter = {
 				speed = 0.05,
@@ -74,10 +74,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "推测未来8小时内降雨概率小于1.00%，16小时内降雨概率小于15.00%，24小时内降雨概率小于23.00%。",
 			typewriter = {
 				speed = 0.05,
@@ -101,10 +101,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "看看，这就叫专业啊！虽然岛上没有设立天气预报站，不过我们有法戈~",
 			typewriter = {
 				speed = 0.05,
@@ -141,10 +141,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "开玩笑的。",
 			typewriter = {
 				speed = 0.05,
@@ -155,10 +155,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "从语气里完全听不出来啊！",
 			typewriter = {
 				speed = 0.05,
@@ -166,8 +166,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -179,10 +179,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……情绪表现还在练习中。那么，将“开心”的数值上调200.00%。",
 			typewriter = {
 				speed = 0.05,
@@ -193,10 +193,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸—人家开玩笑的啦，不要当真好不好嘛——",
 			typewriter = {
 				speed = 0.05,
@@ -207,11 +207,11 @@ return {
 			expression = 4,
 			side = 0,
 			bgName = "star_level_bg_539",
-			hideOther = true,
-			dir = 1,
-			actorName = "鲱鱼&贝尔",
 			actor = 108090,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			hideOther = true,
+			actorName = "鲱鱼&贝尔",
 			hidePaintObj = true,
 			say = "……\n……",
 			typewriter = {
@@ -262,10 +262,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咳……好啦好啦~既然确定是个好天气，那我们接下来的计划就能顺利进行了~",
 			typewriter = {
 				speed = 0.05,
@@ -276,10 +276,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大家准备好了吗！",
 			typewriter = {
 				speed = 0.05,
@@ -313,13 +313,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "滴——",
 			soundeffect = "event:/ui/didi",
+			say = "滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -372,10 +372,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103280,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你们的食材准备情况如何？",
 			typewriter = {
 				speed = 0.05,
@@ -386,10 +386,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "放心放心~种类齐全，备货充足~对了，印第安纳呢，怎么没见她？",
 			typewriter = {
 				speed = 0.05,
@@ -400,10 +400,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103280,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "印第安纳的话……跑去树林里捡树枝了哟。",
 			typewriter = {
 				speed = 0.05,
@@ -414,10 +414,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……捡树枝？",
 			typewriter = {
 				speed = 0.05,
@@ -456,10 +456,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "补给运输是我处理的，燃料的备货应该十分充足才是……",
 			typewriter = {
 				speed = 0.05,
@@ -567,10 +567,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怎么了？",
 			typewriter = {
 				speed = 0.05,
@@ -607,10 +607,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "算啦算啦~没关系！相信我！就算用普通的树枝烧烤，我也能把鲱鱼罐头做得十分美味哦~",
 			typewriter = {
 				speed = 0.05,
@@ -621,10 +621,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，我相信你。",
 			typewriter = {
 				speed = 0.05,
@@ -702,10 +702,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我宣布，为鲱鱼罐头正名的鲱鱼烹饪野餐会兼露营会，正式开始~！",
 			typewriter = {
 				speed = 0.05,
@@ -716,10 +716,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "让我们一同迎接，属于鲱鱼罐头的时代吧~！",
 			typewriter = {
 				speed = 0.05,
@@ -727,8 +727,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -737,8 +737,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			bgm = "story-island-soft",
@@ -766,9 +766,9 @@ return {
 			}
 		},
 		{
-			blackbg = true,
 			mode = 1,
 			stopbgm = true,
+			blackbg = true,
 			effects = {
 				{
 					active = true,

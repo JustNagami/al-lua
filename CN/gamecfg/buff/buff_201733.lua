@@ -1,10 +1,10 @@
 return {
-	init_effect = "",
-	name = "2026信标BOSS 雷根斯堡meta 印记施加给BOSS",
 	time = 0,
+	name = "2026信标BOSS 雷根斯堡meta 印记施加给BOSS",
+	init_effect = "",
+	picture = "",
 	stack = 99,
 	id = 201733,
-	picture = "",
 	last_effect = "leigensibao_alter_sign",
 	last_effect_stack_text = {
 		node = "scale/stack/text"
@@ -18,8 +18,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.2
+				number = -0.2,
+				attr = "injureRatio"
 			}
 		}
 	}

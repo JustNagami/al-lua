@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"外出！寻得珍宝吧！\n\n<size=45>一　出门什么的好麻烦哦！</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "story-richang-13",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "港区·指挥室外",
-			bgm = "story-richang-13",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "簌——簌簌——",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "走廊一侧传来了用吸管喝饮料的声音，循声走去，看见了瘫坐在地板上的维达。",
@@ -80,10 +80,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是指挥官啊……",
 			typewriter = {
 				speed = 0.05,
@@ -94,10 +94,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我的房间设置了定时清洁功能，现在正在打扫中……我只能先换个地方待着。",
 			typewriter = {
 				speed = 0.05,
@@ -108,10 +108,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "果然定时清洁这种功能也很麻烦……好想回去打游戏……",
 			typewriter = {
 				speed = 0.05,
@@ -134,10 +134,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "关闭功能也很麻烦啊……又要申请，还要设置……",
 			typewriter = {
 				speed = 0.05,
@@ -148,10 +148,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "先不说我了……指挥官是要去做什么？",
 			typewriter = {
 				speed = 0.05,
@@ -174,10 +174,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哈啊~那一路走好哦。",
 			typewriter = {
 				speed = 0.05,
@@ -188,10 +188,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哦……要不要带上薯片或者饮料？一边晒太阳一边吃零食也很舒服吧。",
 			typewriter = {
 				speed = 0.05,
@@ -251,10 +251,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸……也不是不行……不过出门什么的也太麻烦了吧……",
 			typewriter = {
 				speed = 0.05,
@@ -337,10 +337,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……唔……走！",
 			typewriter = {
 				speed = 0.05,

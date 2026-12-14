@@ -154,9 +154,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20220101] = {
 		ship_group = 20220,
 		name = "安心",
-		id = 20220101,
-		type = "1",
 		unlock_desc = "累计进入天狼星宿舍1天",
+		type = "1",
+		id = 20220101,
 		content = {
 			1,
 			2,
@@ -180,9 +180,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20220102] = {
 		ship_group = 20220,
 		name = "再次会错意 ",
-		id = 20220102,
-		type = "1",
 		unlock_desc = "在天狼星宿舍中收集20件物品",
+		type = "1",
+		id = 20220102,
 		content = {
 			18,
 			19,
@@ -204,9 +204,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20220103] = {
 		ship_group = 20220,
 		name = "恢复精神",
-		id = 20220103,
-		type = "1",
 		unlock_desc = "进入10次天狼星的触摸模式",
+		type = "1",
+		id = 20220103,
 		content = {
 			33,
 			34,
@@ -229,9 +229,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20220104] = {
 		ship_group = 20220,
 		name = "记录",
-		id = 20220104,
-		type = "1",
 		unlock_desc = "给天狼星拍2张照片",
+		type = "1",
+		id = 20220104,
 		content = {
 			49,
 			50,
@@ -251,9 +251,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20220105] = {
 		ship_group = 20220,
 		name = "实现愿望",
-		id = 20220105,
-		type = "1",
 		unlock_desc = "在夜晚触摸天狼星1次",
+		type = "1",
+		id = 20220105,
 		content = {
 			62,
 			63,
@@ -275,9 +275,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30221101] = {
 		ship_group = 30221,
 		name = "只要是您所希望的……",
-		id = 30221101,
-		type = "1",
 		unlock_desc = "累计进入{namecode:50}宿舍1天",
+		type = "1",
+		id = 30221101,
 		content = {
 			77,
 			78,
@@ -299,9 +299,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30221102] = {
 		ship_group = 30221,
 		name = "依赖",
-		id = 30221102,
-		type = "1",
 		unlock_desc = "在{namecode:50}宿舍中收集20件物品",
+		type = "1",
+		id = 30221102,
 		content = {
 			92,
 			93,
@@ -324,9 +324,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30221103] = {
 		ship_group = 30221,
 		name = "话题",
-		id = 30221103,
-		type = "1",
 		unlock_desc = "和{namecode:50}对话15次",
+		type = "1",
+		id = 30221103,
 		content = {
 			108,
 			109,
@@ -349,9 +349,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30221104] = {
 		ship_group = 30221,
 		name = "向着未来",
-		id = 30221104,
-		type = "1",
 		unlock_desc = "进入10次{namecode:50}的触摸模式",
+		type = "1",
+		id = 30221104,
 		content = {
 			124,
 			125,
@@ -373,9 +373,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30221105] = {
 		ship_group = 30221,
 		name = "今宵月色真美",
-		id = 30221105,
-		type = "1",
 		unlock_desc = "在夜晚给{namecode:50}拍照",
+		type = "1",
+		id = 30221105,
 		content = {
 			139,
 			140,
@@ -398,9 +398,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903101] = {
 		ship_group = 19903,
 		name = "睡前",
-		id = 19903101,
-		type = "1",
 		unlock_desc = "累计进入安克雷奇宿舍1天",
+		type = "1",
+		id = 19903101,
 		content = {
 			155,
 			156,
@@ -425,9 +425,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903102] = {
 		ship_group = 19903,
 		name = "最需要 ",
-		id = 19903102,
-		type = "1",
 		unlock_desc = "进入安克雷奇宿舍第2天解锁",
+		type = "1",
+		id = 19903102,
 		content = {
 			173,
 			174,
@@ -453,9 +453,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903103] = {
 		ship_group = 19903,
 		name = "特别的是…",
-		id = 19903103,
-		type = "1",
 		unlock_desc = "进入安克雷奇宿舍第4天解锁",
+		type = "1",
+		id = 19903103,
 		content = {
 			192,
 			193,
@@ -481,9 +481,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903104] = {
 		ship_group = 19903,
 		name = "丢失的秘密 ",
-		id = 19903104,
-		type = "1",
 		unlock_desc = "在安克雷奇宿舍中收集20件物品",
+		type = "1",
+		id = 19903104,
 		content = {
 			211,
 			212,
@@ -513,9 +513,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903105] = {
 		ship_group = 19903,
 		name = "需要更多…",
-		id = 19903105,
-		type = "1",
 		unlock_desc = "进入10次安克雷奇的触摸模式",
+		type = "1",
+		id = 19903105,
 		content = {
 			234,
 			235,
@@ -541,9 +541,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903106] = {
 		ship_group = 19903,
 		name = "谢谢的意义",
-		id = 19903106,
-		type = "1",
 		unlock_desc = "给安克雷奇赠送5次礼物",
+		type = "1",
+		id = 19903106,
 		content = {
 			253,
 			254,
@@ -569,9 +569,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903107] = {
 		ship_group = 19903,
 		name = "喜欢的理由…",
-		id = 19903107,
-		type = "1",
 		unlock_desc = "在安克雷奇小游戏中获得3分",
+		type = "1",
+		id = 19903107,
 		content = {
 			272,
 			273,
@@ -596,9 +596,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[19903108] = {
 		ship_group = 19903,
 		name = "回礼 ",
-		id = 19903108,
-		type = "1",
 		unlock_desc = "在夜晚给安克雷奇送礼",
+		type = "1",
+		id = 19903108,
 		content = {
 			290,
 			291,
@@ -624,9 +624,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[10517101] = {
 		ship_group = 10517,
 		name = "醒来之后，想看到你",
-		id = 10517101,
-		type = "1",
 		unlock_desc = "新泽西进入宿舍1天",
+		type = "1",
+		id = 10517101,
 		content = {
 			309,
 			310,
@@ -652,9 +652,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[10517102] = {
 		ship_group = 10517,
 		name = "关于行程安排",
-		id = 10517102,
-		type = "1",
 		unlock_desc = "新泽西解锁宿舍4天",
+		type = "1",
+		id = 10517102,
 		content = {
 			327,
 			328,
@@ -682,9 +682,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[10517103] = {
 		ship_group = 10517,
 		name = "动作电影",
-		id = 10517103,
-		type = "1",
 		unlock_desc = "新泽西解锁宿舍7天",
+		type = "1",
+		id = 10517103,
 		content = {
 			348,
 			349,
@@ -708,9 +708,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[10517104] = {
 		ship_group = 10517,
 		name = "少女的秘密？",
-		id = 10517104,
-		type = "1",
 		unlock_desc = "新泽西可收集物品达到20个",
+		type = "1",
+		id = 10517104,
 		content = {
 			365,
 			366,
@@ -738,9 +738,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707101] = {
 		ship_group = 30707,
 		name = "二人世界 ",
-		id = 30707101,
-		type = "1",
 		unlock_desc = "累计进入{namecode:97}宿舍1天",
+		type = "1",
+		id = 30707101,
 		content = {
 			386,
 			387,
@@ -758,9 +758,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707102] = {
 		ship_group = 30707,
 		name = "变慢的时间 ",
-		id = 30707102,
-		type = "1",
 		unlock_desc = "进入{namecode:97}宿舍第2天解锁",
+		type = "1",
+		id = 30707102,
 		content = {
 			397,
 			398,
@@ -780,9 +780,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707103] = {
 		ship_group = 30707,
 		name = "爱心便当 ",
-		id = 30707103,
-		type = "1",
 		unlock_desc = "进入{namecode:97}宿舍第4天解锁",
+		type = "1",
+		id = 30707103,
 		content = {
 			410,
 			411,
@@ -802,9 +802,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707104] = {
 		ship_group = 30707,
 		name = "杀虫规划图 ",
-		id = 30707104,
-		type = "1",
 		unlock_desc = "在{namecode:97}宿舍中收集20件物品",
+		type = "1",
+		id = 30707104,
 		content = {
 			423,
 			424,
@@ -822,9 +822,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707105] = {
 		ship_group = 30707,
 		name = "合照 ",
-		id = 30707105,
-		type = "1",
 		unlock_desc = "触摸{namecode:97}3次",
+		type = "1",
+		id = 30707105,
 		content = {
 			434,
 			435,
@@ -842,9 +842,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707106] = {
 		ship_group = 30707,
 		name = "被炉 ",
-		id = 30707106,
-		type = "1",
 		unlock_desc = "给{namecode:97}赠送5次礼物",
+		type = "1",
+		id = 30707106,
 		content = {
 			445,
 			446,
@@ -868,9 +868,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707107] = {
 		ship_group = 30707,
 		name = "正常清洗 ",
-		id = 30707107,
-		type = "1",
 		unlock_desc = "累计进入{namecode:97}宿舍7天",
+		type = "1",
+		id = 30707107,
 		content = {
 			462,
 			463,
@@ -890,9 +890,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707108] = {
 		ship_group = 30707,
 		name = "话题与茶 ",
-		id = 30707108,
-		type = "1",
 		unlock_desc = "和{namecode:97}对话15次",
+		type = "1",
+		id = 30707108,
 		content = {
 			475,
 			476,
@@ -915,9 +915,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707109] = {
 		ship_group = 30707,
 		name = "依赖与按摩 ",
-		id = 30707109,
-		type = "1",
 		unlock_desc = "触摸{namecode:97}5次",
+		type = "1",
+		id = 30707109,
 		content = {
 			491,
 			492,
@@ -939,9 +939,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[30707110] = {
 		ship_group = 30707,
 		name = "珍贵之物 ",
-		id = 30707110,
-		type = "1",
 		unlock_desc = "给{namecode:97}赠送10次礼物",
+		type = "1",
+		id = 30707110,
 		content = {
 			506,
 			507,
@@ -963,9 +963,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905101] = {
 		ship_group = 49905,
 		name = "睡前“问候” ",
-		id = 49905101,
-		type = "1",
 		unlock_desc = "累计进入{namecode:480}宿舍1天",
+		type = "1",
+		id = 49905101,
 		content = {
 			521,
 			522,
@@ -988,9 +988,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905102] = {
 		ship_group = 49905,
 		name = "水族箱？ ",
-		id = 49905102,
-		type = "1",
 		unlock_desc = "进入{namecode:480}宿舍第2天解锁",
+		type = "1",
+		id = 49905102,
 		content = {
 			537,
 			538,
@@ -1019,9 +1019,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905103] = {
 		ship_group = 49905,
 		name = "幸运物 ",
-		id = 49905103,
-		type = "1",
 		unlock_desc = "进入{namecode:480}宿舍第4天解锁",
+		type = "1",
+		id = 49905103,
 		content = {
 			559,
 			560,
@@ -1049,9 +1049,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905104] = {
 		ship_group = 49905,
 		name = "没被发现的东西 ",
-		id = 49905104,
-		type = "1",
 		unlock_desc = "在{namecode:480}宿舍中收集20件物品",
+		type = "1",
+		id = 49905104,
 		content = {
 			580,
 			581,
@@ -1078,9 +1078,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905105] = {
 		ship_group = 49905,
 		name = "依存症 ",
-		id = 49905105,
-		type = "1",
 		unlock_desc = "触摸{namecode:480}3次",
+		type = "1",
+		id = 49905105,
 		content = {
 			600,
 			601,
@@ -1106,9 +1106,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905106] = {
 		ship_group = 49905,
 		name = "被留下的，被带走的 ",
-		id = 49905106,
-		type = "1",
 		unlock_desc = "给{namecode:480}赠送5次礼物",
+		type = "1",
+		id = 49905106,
 		content = {
 			619,
 			620,
@@ -1128,9 +1128,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905107] = {
 		ship_group = 49905,
 		name = "好胜心 ",
-		id = 49905107,
-		type = "1",
 		unlock_desc = "累计进入{namecode:480}宿舍7天",
+		type = "1",
+		id = 49905107,
 		content = {
 			632,
 			633,
@@ -1155,9 +1155,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905108] = {
 		ship_group = 49905,
 		name = "星不落的夜晚 ",
-		id = 49905108,
-		type = "1",
 		unlock_desc = "和{namecode:480}对话15次",
+		type = "1",
+		id = 49905108,
 		content = {
 			650,
 			651,
@@ -1189,9 +1189,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905109] = {
 		ship_group = 49905,
 		name = "特别款待 ",
-		id = 49905109,
-		type = "1",
 		unlock_desc = "触摸{namecode:480}5次",
+		type = "1",
+		id = 49905109,
 		content = {
 			675,
 			676,
@@ -1216,9 +1216,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[49905110] = {
 		ship_group = 49905,
 		name = "焦点“误入”",
-		id = 49905110,
-		type = "1",
 		unlock_desc = "给{namecode:480}赠送10次礼物",
+		type = "1",
+		id = 49905110,
 		content = {
 			693,
 			694,
@@ -1244,9 +1244,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902101] = {
 		ship_group = 79902,
 		name = "汽车，出发",
-		id = 79902101,
-		type = "1",
 		unlock_desc = "累计进入纳希莫夫海军上将宿舍1天",
+		type = "1",
+		id = 79902101,
 		content = {
 			712,
 			713,
@@ -1270,9 +1270,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902102] = {
 		ship_group = 79902,
 		name = "我是线缆",
-		id = 79902102,
-		type = "1",
 		unlock_desc = "进入纳希莫夫海军上将宿舍第2天解锁",
+		type = "1",
+		id = 79902102,
 		content = {
 			729,
 			730,
@@ -1294,9 +1294,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902103] = {
 		ship_group = 79902,
 		name = "一起钓鱼吧",
-		id = 79902103,
-		type = "1",
 		unlock_desc = "进入纳希莫夫海军上将宿舍第4天解锁",
+		type = "1",
+		id = 79902103,
 		content = {
 			744,
 			745,
@@ -1319,9 +1319,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902104] = {
 		ship_group = 79902,
 		name = "房间里的变量",
-		id = 79902104,
-		type = "1",
 		unlock_desc = "在纳希莫夫海军上将宿舍中收集20件物品",
+		type = "1",
+		id = 79902104,
 		content = {
 			760,
 			761,
@@ -1341,9 +1341,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902105] = {
 		ship_group = 79902,
 		name = "如何科学地缠住指挥官",
-		id = 79902105,
-		type = "1",
 		unlock_desc = "触摸纳希莫夫海军上将3次",
+		type = "1",
+		id = 79902105,
 		content = {
 			773,
 			774,
@@ -1362,9 +1362,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902106] = {
 		ship_group = 79902,
 		name = "认真工作的魅力",
-		id = 79902106,
-		type = "1",
 		unlock_desc = "给纳希莫夫海军上将赠送5次礼物",
+		type = "1",
+		id = 79902106,
 		content = {
 			833,
 			834,
@@ -1382,9 +1382,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902107] = {
 		ship_group = 79902,
 		name = "突如其来的雨",
-		id = 79902107,
-		type = "1",
 		unlock_desc = "累计进入纳希莫夫海军上将宿舍7天",
+		type = "1",
+		id = 79902107,
 		content = {
 			799,
 			800,
@@ -1400,9 +1400,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902108] = {
 		ship_group = 79902,
 		name = "猫咪的习性",
-		id = 79902108,
-		type = "1",
 		unlock_desc = "和纳希莫夫海军上将对话15次",
+		type = "1",
+		id = 79902108,
 		content = {
 			808,
 			809,
@@ -1422,9 +1422,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902109] = {
 		ship_group = 79902,
 		name = "缓解疲劳",
-		id = 79902109,
-		type = "1",
 		unlock_desc = "触摸纳希莫夫海军上将5次",
+		type = "1",
+		id = 79902109,
 		content = {
 			821,
 			822,
@@ -1443,9 +1443,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[79902110] = {
 		ship_group = 79902,
 		name = "好感度系统",
-		id = 79902110,
-		type = "1",
 		unlock_desc = "给纳希莫夫海军上将赠送10次礼物",
+		type = "1",
+		id = 79902110,
 		content = {
 			785,
 			786,
@@ -1466,9 +1466,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707101] = {
 		ship_group = 20707,
 		name = "祈祷",
-		id = 20707101,
-		type = "1",
 		unlock_desc = "累计进入怨仇宿舍1天",
+		type = "1",
+		id = 20707101,
 		content = {
 			844,
 			845,
@@ -1489,9 +1489,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707102] = {
 		ship_group = 20707,
 		name = "助眠技巧",
-		id = 20707102,
-		type = "1",
 		unlock_desc = "进入怨仇宿舍第2天解锁",
+		type = "1",
+		id = 20707102,
 		content = {
 			858,
 			859,
@@ -1509,9 +1509,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707103] = {
 		ship_group = 20707,
 		name = "定制衣服",
-		id = 20707103,
-		type = "1",
 		unlock_desc = "进入怨仇宿舍第4天解锁",
+		type = "1",
+		id = 20707103,
 		content = {
 			869,
 			870,
@@ -1529,9 +1529,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707104] = {
 		ship_group = 20707,
 		name = "深入了解",
-		id = 20707104,
-		type = "1",
 		unlock_desc = "在怨仇宿舍中收集20件物品",
+		type = "1",
+		id = 20707104,
 		content = {
 			880,
 			881,
@@ -1555,9 +1555,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707105] = {
 		ship_group = 20707,
 		name = "假日理疗",
-		id = 20707105,
-		type = "1",
 		unlock_desc = "触摸怨仇3次",
+		type = "1",
+		id = 20707105,
 		content = {
 			897,
 			898,
@@ -1576,9 +1576,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707106] = {
 		ship_group = 20707,
 		name = "唯一的特别礼物",
-		id = 20707106,
-		type = "1",
 		unlock_desc = "给怨仇赠送5次礼物",
+		type = "1",
+		id = 20707106,
 		content = {
 			909,
 			910,
@@ -1598,9 +1598,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707107] = {
 		ship_group = 20707,
 		name = "漫长的祈福",
-		id = 20707107,
-		type = "1",
 		unlock_desc = "累计进入怨仇宿舍7天",
+		type = "1",
+		id = 20707107,
 		content = {
 			922,
 			923,
@@ -1616,9 +1616,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707108] = {
 		ship_group = 20707,
 		name = "不熬夜",
-		id = 20707108,
-		type = "1",
 		unlock_desc = "和怨仇对话15次",
+		type = "1",
+		id = 20707108,
 		content = {
 			931,
 			932,
@@ -1637,9 +1637,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707109] = {
 		ship_group = 20707,
 		name = "奶茶与改良茶",
-		id = 20707109,
-		type = "1",
 		unlock_desc = "触摸怨仇5次",
+		type = "1",
+		id = 20707109,
 		content = {
 			943,
 			944,
@@ -1658,9 +1658,9 @@ pg.base.dorm3d_ins_chat_group = {}
 	pg.base.dorm3d_ins_chat_group[20707110] = {
 		ship_group = 20707,
 		name = "发现美",
-		id = 20707110,
-		type = "1",
 		unlock_desc = "给怨仇赠送10次礼物",
+		type = "1",
+		id = 20707110,
 		content = {
 			955,
 			956,

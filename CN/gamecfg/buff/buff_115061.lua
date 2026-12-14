@@ -15,8 +15,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = 100
+					number = 100,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -25,8 +25,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteShorten",
-					number = 3
+					number = 3,
+					attr = "igniteShorten"
 				}
 			}
 		}
@@ -39,8 +39,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = 200
+					number = 200,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -49,8 +49,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteShorten",
-					number = 3
+					number = 3,
+					attr = "igniteShorten"
 				}
 			}
 		}
@@ -63,8 +63,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = 300
+					number = 300,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -73,8 +73,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteShorten",
-					number = 3
+					number = 3,
+					attr = "igniteShorten"
 				}
 			}
 		}
@@ -87,8 +87,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = 400
+					number = 400,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -97,8 +97,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteShorten",
-					number = 3
+					number = 3,
+					attr = "igniteShorten"
 				}
 			}
 		}
@@ -111,8 +111,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = 500
+					number = 500,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -121,8 +121,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteShorten",
-					number = 3
+					number = 3,
+					attr = "igniteShorten"
 				}
 			}
 		}
@@ -135,8 +135,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = 600
+					number = 600,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -145,8 +145,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteShorten",
-					number = 3
+					number = 3,
+					attr = "igniteShorten"
 				}
 			}
 		}
@@ -159,8 +159,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = 700
+					number = 700,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -169,8 +169,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteShorten",
-					number = 3
+					number = 3,
+					attr = "igniteShorten"
 				}
 			}
 		}
@@ -183,8 +183,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = 800
+					number = 800,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -193,8 +193,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteShorten",
-					number = 3
+					number = 3,
+					attr = "igniteShorten"
 				}
 			}
 		}
@@ -207,8 +207,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = 900
+					number = 900,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -217,8 +217,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteShorten",
-					number = 3
+					number = 3,
+					attr = "igniteShorten"
 				}
 			}
 		}
@@ -231,8 +231,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = 1000
+					number = 1000,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -241,20 +241,20 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteShorten",
-					number = 3
+					number = 3,
+					attr = "igniteShorten"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufablue",
-	color = "red",
+	id = 115061,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 115061,
+	color = "red",
 	icon = 115060,
 	last_effect = ""
 }

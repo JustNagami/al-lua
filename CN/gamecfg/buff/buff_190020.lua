@@ -42,14 +42,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "燃油烟雾-VC",
 	time = 0,
-	color = "blue",
+	name = "燃油烟雾-VC",
+	init_effect = "",
+	id = 190020,
 	picture = "",
 	desc = "提高闪避",
 	stack = 1,
-	id = 190020,
+	color = "blue",
 	icon = 190020,
 	last_effect = ""
 }

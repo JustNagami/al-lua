@@ -15,9 +15,9 @@ function var_0_0.execute(arg_1_0, arg_1_1)
 			end
 
 			return {
+				cmd = 1,
 				arg1 = 0,
 				arg2 = 0,
-				cmd = 1,
 				activity_id = var_1_0.activity_id,
 				arg_list = underscore.to_array(var_1_0.list)
 			}

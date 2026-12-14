@@ -1,12 +1,12 @@
 return {
-	id = "W866012",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W866012",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "实验场气候调节装置I周边浮冰完全恢复！控制塔可以再次使用了。",
 			typewriter = {
 				speed = 0.05,

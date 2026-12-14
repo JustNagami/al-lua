@@ -8,13 +8,13 @@ return {
 	},
 	scripts = {
 		{
-			tbActor = true,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_tb_room3",
-			actorName = "领航员-TB",
 			bgm = "qe-ova-12",
+			tbActor = true,
 			actor = 1101,
-			nameColor = "#A9F548FF",
+			actorName = "领航员-TB",
 			hidePaintObj = true,
 			say = "{tb}，接下来还有什么需要我做的事吗？比如帮您捏捏肩，或者……",
 			typewriter = {
@@ -22,17 +22,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,14 +52,14 @@ return {
 			}
 		},
 		{
-			actor = 1101,
 			nameColor = "#A9F548FF",
-			bgName = "bg_project_tb_room3",
-			hidePaintObj = true,
-			actorName = "领航员-TB",
 			side = 2,
-			say = "可是这些本来就应该由我来完成呀？如果不需要捏肩的话……我想想……",
+			bgName = "bg_project_tb_room3",
 			tbActor = true,
+			actor = 1101,
+			actorName = "领航员-TB",
+			hidePaintObj = true,
+			say = "可是这些本来就应该由我来完成呀？如果不需要捏肩的话……我想想……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -69,10 +69,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "bg_project_tb_room3",
-			actorName = "领航员-TB",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 1101,
-			nameColor = "#A9F548FF",
+			actorName = "领航员-TB",
 			hidePaintObj = true,
 			say = "对了，那晚饭就由我来做吧？不过家里的食材好像不多呢，营养就靠煎蛋来平衡一下吧～",
 			typewriter = {
@@ -96,10 +96,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_project_tb_room3",
-			actorName = "领航员-TB",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 1101,
-			nameColor = "#A9F548FF",
+			actorName = "领航员-TB",
 			hidePaintObj = true,
 			say = "欸？可是我……",
 			typewriter = {
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_room3",
 			hidePaintObj = true,
 			say = "不过其实拦着TB，是因为对她小时候做出来的“煎蛋”依旧印象深刻。",
@@ -134,10 +134,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_project_tb_room3",
-			actorName = "领航员-TB",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 1101,
-			nameColor = "#A9F548FF",
+			actorName = "领航员-TB",
 			hidePaintObj = true,
 			say = "哼……等晚饭结束后，到明天早上为止我都不会再理您了哦。",
 			typewriter = {
@@ -149,10 +149,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_project_tb_room3",
-			actorName = "领航员-TB",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 1101,
-			nameColor = "#A9F548FF",
+			actorName = "领航员-TB",
 			hidePaintObj = true,
 			say = "明明……我现在能做好的……（小声）",
 			typewriter = {
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_room3",
 			hidePaintObj = true,
 			say = "在晚饭后，TB果然不再理我。唉，少女的心事可真是难懂。",

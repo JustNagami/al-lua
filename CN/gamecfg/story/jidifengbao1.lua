@@ -1,23 +1,23 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "JIDIFENGBAO1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "JIDIFENGBAO1",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_story_jidifengbao_map",
-			hidePaintObj = true,
-			stopbgm = true,
 			bgmDelay = 2,
-			say = "落雪覆盖的冰面上，补给船队正沿着破冰船开辟出的航路如一条长龙向远方驶去。",
 			bgm = "bgm-cccp3",
+			stopbgm = true,
+			hidePaintObj = true,
+			say = "落雪覆盖的冰面上，补给船队正沿着破冰船开辟出的航路如一条长龙向远方驶去。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -38,8 +38,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_jidifengbao_map",
 			say = "极地之中的战事虽然从未停止，但像如今这般大规模的资源调用也实属罕见。",
 			typewriter = {
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_jidifengbao_map",
 			say = "通讯器滋滋响了几声，随后传出一个熟悉的声音。",
 			typewriter = {
@@ -262,8 +262,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_jidifengbao_map",
-			actor = 705050,
 			dir = 1,
+			actor = 705050,
 			nameColor = "#A9F548FF",
 			say = "「铁拳」分队必不辱使命！",
 			painting = {
@@ -386,8 +386,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_jidifengbao_map",
-			actor = 702040,
 			dir = 1,
+			actor = 702040,
 			nameColor = "#A9F548FF",
 			say = "「镰鼬」分队明白。",
 			painting = {
@@ -523,9 +523,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_jidifengbao_map",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 900218,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "请各作战分队提前就位，祝各位旗开得胜！",
 			typewriter = {
 				speed = 0.05,
@@ -541,10 +541,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_jidifengbao_map",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			blackBg = true,
 			actor = 900218,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "通报结束。",
 			typewriter = {
 				speed = 0.05,

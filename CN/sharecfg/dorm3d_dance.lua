@@ -14,11 +14,11 @@ pg.base.dorm3d_dance = {}
 ;(function()
 	pg.base.dorm3d_dance[10517] = {
 		default_camera = "dance_camera1",
+		song_name = "迷乱奇遇",
 		director_name = "[sequence]",
 		timeline_scene = "Dance_10517",
-		finish_anim = "weixiao",
 		id = 10517,
-		song_name = "迷乱奇遇",
+		finish_anim = "weixiao",
 		cucoloris_group = {
 			{
 				101,
@@ -49,11 +49,11 @@ pg.base.dorm3d_dance = {}
 	}
 	pg.base.dorm3d_dance[30707] = {
 		default_camera = "dance_camera1",
+		song_name = "今日之凤_shade",
 		director_name = "[sequence]",
 		timeline_scene = "Dance_30707",
-		finish_anim = "weixiao",
 		id = 30707,
-		song_name = "今日之凤_shade",
+		finish_anim = "weixiao",
 		cucoloris_group = {
 			{
 				201,
@@ -84,11 +84,11 @@ pg.base.dorm3d_dance = {}
 	}
 	pg.base.dorm3d_dance[49905] = {
 		default_camera = "dance_camera1",
+		song_name = "深渊的期待",
 		director_name = "[sequence]",
 		timeline_scene = "Dance_49905",
-		finish_anim = "weixiao",
 		id = 49905,
-		song_name = "深渊的期待",
+		finish_anim = "weixiao",
 		cucoloris_group = {
 			{
 				301,
@@ -119,11 +119,11 @@ pg.base.dorm3d_dance = {}
 	}
 	pg.base.dorm3d_dance[20220] = {
 		default_camera = "dance_camera1",
+		song_name = "舞池旋律3",
 		director_name = "[sequence]",
 		timeline_scene = "Dance_20220",
-		finish_anim = "weixiao",
 		id = 20220,
-		song_name = "舞池旋律3",
+		finish_anim = "weixiao",
 		cucoloris_group = {
 			{
 				401,

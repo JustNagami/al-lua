@@ -9,10 +9,10 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillFire",
-			casterAniEffect = "",
-			target_choise = "TargetNil",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillFire",
+			target_choise = "TargetNil",
 			arg_list = {
 				weapon_id = 170771,
 				emitter = "BattleBulletEmitter"
@@ -22,10 +22,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 170771,
 					emitter = "BattleBulletEmitter"
@@ -36,8 +36,8 @@ return {
 	uiEffect = "",
 	name = "专属弹幕-克利奥佩特拉",
 	cd = 0,
-	painting = 1,
-	id = 30461,
 	picture = "0",
-	desc = "专属弹幕-克利奥佩特拉"
+	desc = "专属弹幕-克利奥佩特拉",
+	painting = 1,
+	id = 30461
 }

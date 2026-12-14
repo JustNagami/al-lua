@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK2201",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK2201",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 20707,
-			say = "{dorm3d}越来越懂我了呢……这份心意，真令人感动~",
 			voice = "event:/dorm/drom3d_implacable_freegift_voice1/drom3d_implacable_freegift_voice1",
+			actorName = 20707,
+			nameColor = "#FFFFFF",
+			say = "{dorm3d}越来越懂我了呢……这份心意，真令人感动~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			soundeffect = "event:/battle/boom2",
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "轰————！",
 			bgm = "dal-az-battle",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "又一支塞壬舰队在轰炸机的尖啸中化为了燃烧的残骸。",
@@ -104,10 +104,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "战场的情况恐怕比此前的侦察还要糟糕。",
 			typewriter = {
 				speed = 0.05,
@@ -167,10 +167,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 107099,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "从图像上来看，似乎是一艘……飞船。",
 			typewriter = {
 				speed = 0.05,
@@ -264,9 +264,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_211",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "与此同时——",
 			typewriter = {
@@ -278,17 +278,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -296,12 +296,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_211",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -350,10 +350,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "？？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啧……这些怪物真是没完没了！",
 			typewriter = {
 				speed = 0.05,
@@ -364,10 +364,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "？？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这艘和佛拉克西纳斯长得一模一样的船，虽然是样子货，但是防护和动力系统居然还可以……",
 			typewriter = {
 				speed = 0.05,
@@ -378,10 +378,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "？？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且这身装备，火力真不错……",
 			typewriter = {
 				speed = 0.05,
@@ -392,10 +392,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "？？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但是……",
 			typewriter = {
 				speed = 0.05,
@@ -403,12 +403,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_211",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -457,10 +457,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "？？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "为什么还要用自己身上的火炮开火？",
 			typewriter = {
 				speed = 0.05,
@@ -471,10 +471,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "？？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唉……敌人的装备和AST那帮人很像，但似乎并不像是人类呢。硬要说的话更像是某种智能生命体……",
 			typewriter = {
 				speed = 0.05,
@@ -485,10 +485,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_211",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 11500030,
 			actorName = "？？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "希望其他人别遇到更大的麻烦……",
 			typewriter = {
 				speed = 0.05,
@@ -496,13 +496,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "舰载通信器",
+			side = 2,
 			bgName = "star_level_bg_211",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "滴——",
 			soundeffect = "event:/ui/didi",
+			say = "滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

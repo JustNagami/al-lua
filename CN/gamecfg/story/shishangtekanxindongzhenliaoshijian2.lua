@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_138",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "story-richang-relax",
+			hideRecordIco = true,
 			actor = 103122,
 			nameColor = "#A9F548FF",
 			say = "深夜的医疗室，我作为新奥尔良的临时助手，整理着最后一叠诊疗单。",
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -86,10 +86,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 103122,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你也辛苦了，新奥尔良。时候不早了，早点回去休息吧。",
 			typewriter = {
 				speed = 0.05,
@@ -116,10 +116,10 @@ return {
 			bgName = "star_level_bg_138",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 103122,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "医疗室这边，难道还有其他工作没有完成？",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			bgName = "star_level_bg_138",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 103122,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "健康状况？你哪里不舒服？",
 			typewriter = {
 				speed = 0.05,
@@ -205,10 +205,10 @@ return {
 			bgName = "star_level_bg_138",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 103122,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "那我去叫其他的医生——",
 			typewriter = {
 				speed = 0.05,
@@ -321,10 +321,10 @@ return {
 			bgName = "star_level_bg_138",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 103122,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "体温确实有些偏高，但还在正常范围内。",
 			typewriter = {
 				speed = 0.05,
@@ -359,14 +359,14 @@ return {
 			}
 		},
 		{
-			actor = 103122,
 			side = 2,
 			bgName = "star_level_bg_138",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 103122,
 			nameColor = "#A9F548FF",
 			say = "她稍稍卷起衣袖，将自己的手腕垂到我的面前。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -386,14 +386,14 @@ return {
 			}
 		},
 		{
-			actor = 103122,
 			side = 2,
 			bgName = "star_level_bg_138",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 103122,
 			nameColor = "#A9F548FF",
 			say = "我按照引导，将指尖搭在她的手腕内侧。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -420,10 +420,10 @@ return {
 			bgName = "star_level_bg_138",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 103122,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "脉搏……是有些快了。",
 			typewriter = {
 				speed = 0.05,

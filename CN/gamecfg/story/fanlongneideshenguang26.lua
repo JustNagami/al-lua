@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "？？？·？？？",
@@ -21,28 +21,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在马可波罗风风火火地前往撒丁岛时，我也从雕像的眼眸中同步了解到了一切。",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "雕像依然沉默无声，不过想必答案就是如此，不然马可波罗没有理由对于仲裁者·海洛芬特·V这一身份毫无反应。",
@@ -100,8 +100,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "脑海中突然想到了这样一种有趣的可能性。",
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "雕像依然沉默无声，但眼神似乎躲闪了一下。",
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "雕像依然沉默无声，但眼神似乎又躲闪了一下。",
@@ -250,27 +250,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "不远处，一扇门出现了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -278,8 +278,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "伸手触碰门扉之后，眼前的世界随即改变——",
@@ -289,27 +289,27 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
-			side = 2,
 			bgName = "bg_story_tower",
+			side = 2,
 			dir = 1,
+			oldPhoto = true,
 			bgm = "theme-thehierophantv",
 			actor = 900478,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "是。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -321,28 +321,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "而后，我回到了无垠的纯白之中——",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -364,8 +364,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "雕像依然无声，雕像沉默以对。",
@@ -505,28 +505,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_shenguang_4",
+			bgm = "battle-shenguang-freely",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "与此同时，已经转移至撒丁岛的撒丁尼亚联盟作战司令部中，安德烈亚也提出了同样的问题。",
-			bgm = "battle-shenguang-freely",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -534,11 +534,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_4",
 			factiontag = "两西西里王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "歼敌的这部分计划，似乎有些太粗糙了……",
@@ -563,11 +563,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_4",
 			factiontag = "两西西里王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "虽然我们对于敌人的情报确实知之甚少，但是我们还是需要在最坏情况发生时的预案。",
@@ -592,11 +592,11 @@ return {
 			}
 		},
 		{
-			actor = 9703010,
 			side = 2,
 			bgName = "bg_shenguang_4",
 			factiontag = "威尼斯共和国",
 			dir = 1,
+			actor = 9703010,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "说请示神谕、就……能请示到神谕？",
@@ -621,8 +621,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_4",
 			hidePaintObj = true,
 			say = "马可波罗没有理会众人疑惑的目光。她只是紧闭双眼，而在片刻后再次睁开。",
@@ -632,11 +632,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_shenguang_4",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "——本圣座知道了。",
@@ -676,11 +676,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_shenguang_4",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "要利用自适应型护盾的特性，在短时间内用两种性质截然相反的攻击体系交替打击，以便突破其转换极限。",

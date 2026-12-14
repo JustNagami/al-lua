@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -24,14 +24,14 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			side = 2,
 			bgName = "bg_story_tower",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "呼……好无聊啊——",
 			bgm = "story-6",
+			actor = 900233,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "呼……好无聊啊——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -103,12 +103,12 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			side = 2,
 			bgName = "bg_story_tower",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900233,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呃——啊啊啊啊——！",
 			typewriter = {
 				speed = 0.05,
@@ -116,8 +116,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			hidePaintObj = true,
 			say = "厚重的地毯在打滚中轻轻颤动。突然，净化者突然翻坐起来，仿佛打定了某个主意。",
@@ -215,8 +215,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			hidePaintObj = true,
 			say = "净化者打开数据库，发现自己的数据确实正在以一个极快的速度消失。",
@@ -252,8 +252,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			hidePaintObj = true,
 			say = "净化者立刻下达了一连串指令，可是没有起到任何效果。就算封闭了数据库，数据依然在快速消失着。",
@@ -263,8 +263,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			hidePaintObj = true,
 			say = "而后，在数据被彻底清空的那一刻，自毁命令被启动了。",
@@ -274,12 +274,12 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			side = 2,
 			bgName = "bg_story_tower",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900233,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哈啊……？！别、等、等等——！",
 			typewriter = {
 				speed = 0.05,
@@ -287,8 +287,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -297,29 +297,29 @@ return {
 			}
 		},
 		{
-			bgm = "battle-eagleunion",
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "巨大的爆炸中，仿佛坚不可摧的主机塔顷刻间分崩离析。",
 			soundeffect = "event:/battle/boom2",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "巨大的爆炸中，仿佛坚不可摧的主机塔顷刻间分崩离析。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -366,8 +366,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "曾经牢牢控制着银底洋的净化者主机塔，从这个世界上永远消失了——",

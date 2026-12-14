@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "JIARIHANGXIANRICHANG3",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "JIARIHANGXIANRICHANG3",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"假日航线-日常篇\n\n<size=45>三 魅惑的扑克练习</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "被莫妮卡以练习为由带到了休息室。",
 			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "doa_story1",
+			say = "被莫妮卡以练习为由带到了休息室。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -50,9 +50,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "这次也是扑克的对决吗？还是…",
 			typewriter = {
 				speed = 0.05,
@@ -83,8 +83,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 900306,
 			dir = 1,
+			actor = 900306,
 			nameColor = "#a9f548",
 			say = "接下来要进行的是一个小小的测试。不是正式的胜负，所以不用太认真~",
 			typewriter = {
@@ -97,11 +97,11 @@ return {
 			}
 		},
 		{
-			actor = 900306,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 900306,
+			nameColor = "#a9f548",
 			say = "我的手上有两张牌，分别是红心A和鬼牌。指挥官，能看清楚吧？",
 			typewriter = {
 				speed = 0.05,
@@ -122,8 +122,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 900306,
 			dir = 1,
+			actor = 900306,
 			nameColor = "#a9f548",
 			say = "规则很简单。指挥官只要抽到这两张牌中的红心A就算赢。相反，如果抽到鬼牌的话，就是我的胜利~",
 			typewriter = {
@@ -136,9 +136,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "两张牌在不做任何记号的前提下，抽到指定一张的概率为50%。是个比运气的游戏么。",
 			typewriter = {
 				speed = 0.05,
@@ -153,8 +153,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 900306,
 			dir = 1,
+			actor = 900306,
 			nameColor = "#a9f548",
 			say = "那么，由于指挥官已经看过这两张牌了。我现在要把它们打乱顺序，就麻烦指挥官先闭一下眼睛啦~",
 			typewriter = {
@@ -167,9 +167,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "照着莫妮卡说的闭上了眼睛。",
 			typewriter = {
 				speed = 0.05,
@@ -181,15 +181,15 @@ return {
 			}
 		},
 		{
-			actor = 900306,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 900306,
+			nameColor = "#a9f548",
 			say = "好了~指挥官，可以睁开眼睛了！",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -214,9 +214,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "睁开眼睛，只莫妮卡左手拿着一张背面朝着这边的扑克，看不出里面的花色。",
 			typewriter = {
 				speed = 0.05,
@@ -228,9 +228,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "原本的扑克应该有两张，那么剩下的一张应该在——",
 			typewriter = {
 				speed = 0.05,
@@ -245,8 +245,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 900306,
 			dir = 1,
+			actor = 900306,
 			nameColor = "#a9f548",
 			say = "在这里哦~",
 			typewriter = {
@@ -259,9 +259,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "？！",
 			typewriter = {
 				speed = 0.05,
@@ -273,9 +273,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "冷不防地，莫妮卡将胸口凑了过来。那张扑克正不偏不倚地埋没在山谷之中…",
 			typewriter = {
 				speed = 0.05,
@@ -290,8 +290,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 900306,
 			dir = 1,
+			actor = 900306,
 			nameColor = "#a9f548",
 			say = "那么，要选择哪边呢，指挥官大人~？",
 			typewriter = {
@@ -332,9 +332,9 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 900306,
 			dir = 1,
 			optionFlag = 1,
+			actor = 900306,
 			nameColor = "#a9f548",
 			say = "呼呼，指挥官，你输了哦~",
 			typewriter = {
@@ -350,9 +350,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 900306,
 			dir = 1,
 			optionFlag = 1,
+			actor = 900306,
 			nameColor = "#a9f548",
 			say = "还真是容易被别人牵着走啊~港区里可爱性感的女孩子有这么多，指挥官平时要怎么办才好呢~",
 			typewriter = {
@@ -380,12 +380,12 @@ return {
 			}
 		},
 		{
-			actor = 900306,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 2,
+			actor = 900306,
+			nameColor = "#a9f548",
 			say = "恭喜，这次是指挥官赢了~",
 			typewriter = {
 				speed = 0.05,
@@ -400,9 +400,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 900306,
 			dir = 1,
 			optionFlag = 2,
+			actor = 900306,
 			nameColor = "#a9f548",
 			say = "唔，我还以为一定会对指挥官有效的。果然是港区可爱性感的女孩子太多，指挥官已经处变不惊了吗~？",
 			typewriter = {
@@ -415,12 +415,12 @@ return {
 			}
 		},
 		{
-			actor = 900306,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 900306,
+			nameColor = "#a9f548",
 			say = "呵呵~期待和指挥官的下次对决哦~",
 			typewriter = {
 				speed = 0.05,

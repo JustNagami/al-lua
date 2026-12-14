@@ -7,30 +7,30 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = "通信器",
+			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			soundeffect = "event:/ui/didi",
-			say = "滴————",
 			bgm = "battle-tulipa",
+			soundeffect = "event:/ui/didi",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "滴————",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -41,10 +41,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官同志，北方联合舰队已完成歼敌任务。",
 			typewriter = {
 				speed = 0.05,
@@ -55,10 +55,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们正在包围镜面海域核心控制塔的西面与南面，行动一切顺利，我们将在一小时内到位。",
 			typewriter = {
 				speed = 0.05,
@@ -84,10 +84,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1102010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们很快就可以与北方联合舰队胜利会师，共同执行总攻任务了！",
 			typewriter = {
 				speed = 0.05,
@@ -108,13 +108,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通信器",
+			side = 2,
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
+			soundeffect = "event:/ui/didi",
 			nameColor = "#A9F548FF",
 			say = "滴————",
-			soundeffect = "event:/ui/didi",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -176,10 +176,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……？！可是、我们到目前为止都没见到过什么新型兵器啊？！",
 			typewriter = {
 				speed = 0.05,

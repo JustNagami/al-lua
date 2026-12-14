@@ -204,42 +204,42 @@ pg.base.activity_series_enemy_story = {}
 
 ;(function()
 	pg.base.activity_series_enemy_story[1] = {
-		story = "JIDIFENGBAO3",
+		trigger_type = " ",
 		name = "TS-1",
-		label_key = "",
+		story = "JIDIFENGBAO3",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
 		pos_x = "-0.392969",
-		trigger_type = " ",
-		en_name = "",
-		change_bgm = "",
 		pos_y = "-0.342708",
+		change_bgm = "",
 		params = "",
-		id = 1,
 		icon = "story_greenA",
-		pass_awards = 0,
+		label_key = "",
+		en_name = "",
+		change_background = "",
 		line = 2,
+		pass_awards = 0,
+		id = 1,
 		trigger_value = {
 			500
 		}
 	}
 	pg.base.activity_series_enemy_story[2] = {
-		pos_x = "-0.153906",
 		name = "TS-2",
-		label_key = "",
+		story = "JIDIFENGBAO4",
 		type = 3,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "JIDIFENGBAO4",
+		pos_x = "-0.153906",
 		pos_y = "-0.152083",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 2,
 		icon = "level2",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 2,
 		trigger_type = {
 			3
 		},
@@ -248,21 +248,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[3] = {
-		pos_x = "0.005469",
 		name = "TS-3",
-		label_key = "",
+		story = "JIDIFENGBAO5",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "JIDIFENGBAO5",
+		pos_x = "0.005469",
 		pos_y = "-0.419792",
 		change_bgm = "",
-		line = 4,
 		params = "",
-		id = 3,
 		icon = "story_greenB",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 4,
 		pass_awards = 0,
+		id = 3,
 		trigger_type = {
 			1,
 			3
@@ -273,21 +273,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[4] = {
-		pos_x = "0.105469",
 		name = "TS-4",
-		label_key = "",
+		story = "1719601",
 		type = 3,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "1719601",
+		pos_x = "0.105469",
 		pos_y = "-0.053125",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 4,
 		icon = "level1",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 4,
 		trigger_type = {
 			3
 		},
@@ -296,21 +296,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[5] = {
-		pos_x = "0.126563",
 		name = "TS-5",
-		label_key = "",
+		story = "JIDIFENGBAO7",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "JIDIFENGBAO7",
+		pos_x = "0.126563",
 		pos_y = "-0.34375",
 		change_bgm = "",
-		line = 6,
 		params = "",
-		id = 5,
 		icon = "story_greenC",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 6,
 		pass_awards = 0,
+		id = 5,
 		trigger_type = {
 			1,
 			3
@@ -321,21 +321,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[6] = {
-		pos_x = "0.607031",
 		name = "TS-6",
-		label_key = "",
+		story = "JIDIFENGBAO8",
 		type = 3,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "JIDIFENGBAO8",
+		pos_x = "0.607031",
 		pos_y = "0.657292",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 6,
 		icon = "level3",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 6,
 		trigger_type = {
 			3
 		},
@@ -344,21 +344,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[7] = {
-		pos_x = "0.846094",
 		name = "TS-7",
-		label_key = "",
+		story = "JIDIFENGBAO9",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "JIDIFENGBAO9",
+		pos_x = "0.846094",
 		pos_y = "0.847917",
 		change_bgm = "",
-		line = 8,
 		params = "",
-		id = 7,
 		icon = "story_greenD",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 8,
 		pass_awards = 0,
+		id = 7,
 		trigger_type = {
 			1,
 			3
@@ -369,21 +369,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[8] = {
-		pos_x = "1.005469",
 		name = "TS-8",
-		label_key = "",
+		story = "JIDIFENGBAO10",
 		type = 3,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "JIDIFENGBAO10",
+		pos_x = "1.005469",
 		pos_y = "0.580208",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 8,
 		icon = "level4",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 8,
 		trigger_type = {
 			3
 		},
@@ -392,21 +392,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[9] = {
-		pos_x = "1.105469",
 		name = "TS-9",
-		label_key = "",
+		story = "JIDIFENGBAO11",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "JIDIFENGBAO11",
+		pos_x = "1.105469",
 		pos_y = "0.946875",
 		change_bgm = "",
-		line = 10,
 		params = "",
-		id = 9,
 		icon = "story_greenE",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 10,
 		pass_awards = 0,
+		id = 9,
 		trigger_type = {
 			1,
 			3
@@ -417,21 +417,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[10] = {
-		pos_x = "1.126562",
 		name = "TS-10",
-		label_key = "",
+		story = "JIDIFENGBAO12",
 		type = 3,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "JIDIFENGBAO12",
+		pos_x = "1.126562",
 		pos_y = "0.65625",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 10,
 		icon = "level5",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 10,
 		trigger_type = {
 			3
 		},
@@ -440,21 +440,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[11] = {
-		pos_x = "1.607031",
 		name = "TSH-1",
-		label_key = "",
+		story = "JIDIFENGBAO13",
 		type = 2,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "JIDIFENGBAO13",
+		pos_x = "1.607031",
 		pos_y = "1.657292",
 		change_bgm = "",
-		line = 12,
 		params = "",
-		id = 11,
 		icon = "story_yellowF",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 12,
 		pass_awards = 0,
+		id = 11,
 		trigger_type = {
 			3
 		},
@@ -463,21 +463,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[12] = {
-		pos_x = "1.846094",
 		name = "TSH-2",
-		label_key = "",
+		story = "JIDIFENGBAO14",
 		type = 2,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "JIDIFENGBAO14",
+		pos_x = "1.846094",
 		pos_y = "1.847917",
 		change_bgm = "",
-		line = 13,
 		params = "",
-		id = 12,
 		icon = "story_yellowG",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 13,
 		pass_awards = 0,
+		id = 12,
 		trigger_type = {
 			3,
 			3
@@ -488,21 +488,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[13] = {
-		pos_x = "2.005469",
 		name = "TSH-3",
-		label_key = "",
+		story = "JIDIFENGBAO15",
 		type = 2,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "JIDIFENGBAO15",
+		pos_x = "2.005469",
 		pos_y = "1.580208",
 		change_bgm = "",
-		line = 14,
 		params = "",
-		id = 13,
 		icon = "story_yellowH",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 14,
 		pass_awards = 0,
+		id = 13,
 		trigger_type = {
 			3,
 			3
@@ -513,21 +513,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[14] = {
-		pos_x = "-0.392969",
 		name = "TSH-4",
-		label_key = "",
+		story = "JIDIFENGBAO16",
 		type = 2,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "JIDIFENGBAO16",
+		pos_x = "-0.392969",
 		pos_y = "-0.342708",
 		change_bgm = "",
-		line = 15,
 		params = "",
-		id = 14,
 		icon = "story_yellowI",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 15,
 		pass_awards = 0,
+		id = 14,
 		trigger_type = {
 			3,
 			3
@@ -538,21 +538,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[15] = {
-		pos_x = "-0.153906",
 		name = "TSH-5",
-		label_key = "",
+		story = "JIDIFENGBAO17",
 		type = 2,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "JIDIFENGBAO17",
+		pos_x = "-0.153906",
 		pos_y = "-0.152083",
 		change_bgm = "",
-		line = 16,
 		params = "",
-		id = 15,
 		icon = "story_yellowJ",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 16,
 		pass_awards = 0,
+		id = 15,
 		trigger_type = {
 			3,
 			3
@@ -563,21 +563,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[16] = {
-		pos_x = "-0.153906",
 		name = "TSH-6",
-		label_key = "",
+		story = "1719602",
 		type = 2,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "1719602",
+		pos_x = "-0.153906",
 		pos_y = "-0.152083",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 16,
 		icon = "story_yellowK",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 16,
 		trigger_type = {
 			3
 		},
@@ -586,13 +586,13 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[17] = {
-		story = "",
+		trigger_type = "",
 		name = "基地1",
-		pos_x = "-0.153906",
+		story = "",
 		type = 4,
 		change_prefab = "",
+		pos_x = "-0.153906",
 		pos_y = "-0.152083",
-		trigger_type = "",
 		change_bgm = "",
 		params = "",
 		icon = "base1",
@@ -605,13 +605,13 @@ pg.base.activity_series_enemy_story = {}
 		id = 17
 	}
 	pg.base.activity_series_enemy_story[18] = {
-		story = "",
+		trigger_type = "",
 		name = "基地2",
-		pos_x = "-0.153906",
+		story = "",
 		type = 4,
 		change_prefab = "",
+		pos_x = "-0.153906",
 		pos_y = "-0.152083",
-		trigger_type = "",
 		change_bgm = "",
 		params = "",
 		icon = "base2",
@@ -624,13 +624,13 @@ pg.base.activity_series_enemy_story = {}
 		id = 18
 	}
 	pg.base.activity_series_enemy_story[19] = {
-		story = "",
+		trigger_type = "",
 		name = "基地3",
-		pos_x = "-0.153906",
+		story = "",
 		type = 4,
 		change_prefab = "",
+		pos_x = "-0.153906",
 		pos_y = "-0.152083",
-		trigger_type = "",
 		change_bgm = "",
 		params = "",
 		icon = "base3",
@@ -643,13 +643,13 @@ pg.base.activity_series_enemy_story = {}
 		id = 19
 	}
 	pg.base.activity_series_enemy_story[20] = {
-		story = "",
+		trigger_type = "",
 		name = "基地4",
-		pos_x = "-0.153906",
+		story = "",
 		type = 4,
 		change_prefab = "",
+		pos_x = "-0.153906",
 		pos_y = "-0.152083",
-		trigger_type = "",
 		change_bgm = "",
 		params = "",
 		icon = "base4",
@@ -662,13 +662,13 @@ pg.base.activity_series_enemy_story = {}
 		id = 20
 	}
 	pg.base.activity_series_enemy_story[21] = {
-		story = "",
+		trigger_type = "",
 		name = "基地5",
-		pos_x = "-0.153906",
+		story = "",
 		type = 4,
 		change_prefab = "",
+		pos_x = "-0.153906",
 		pos_y = "-0.152083",
-		trigger_type = "",
 		change_bgm = "",
 		params = "",
 		icon = "base5",
@@ -681,21 +681,21 @@ pg.base.activity_series_enemy_story = {}
 		id = 21
 	}
 	pg.base.activity_series_enemy_story[31] = {
-		pos_x = "-0.392969",
 		name = "叛恶者之歌",
-		label_key = "",
+		story = "HUANYINLAIDAOTONGXINXUEYUAN2",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "HUANYINLAIDAOTONGXINXUEYUAN2",
+		pos_x = "-0.392969",
 		pos_y = "-0.342708",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 31,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 31,
 		trigger_type = {
 			1
 		},
@@ -704,21 +704,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[32] = {
-		pos_x = "-0.153906",
 		name = "组成乐队吧♪",
-		label_key = "",
+		story = "1819601",
 		type = 3,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "1819601",
+		pos_x = "-0.153906",
 		pos_y = "-0.152083",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 32,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 32,
 		trigger_type = {
 			3
 		},
@@ -727,21 +727,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[33] = {
-		pos_x = "0.005469",
 		name = "巨大指挥官",
-		label_key = "",
+		story = "1819602",
 		type = 3,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "1819602",
+		pos_x = "0.005469",
 		pos_y = "-0.419792",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 33,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 33,
 		trigger_type = {
 			3
 		},
@@ -750,21 +750,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[34] = {
-		pos_x = "0.105469",
 		name = "健康活力Fight",
-		label_key = "",
+		story = "1819603",
 		type = 3,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "1819603",
+		pos_x = "0.105469",
 		pos_y = "-0.053125",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 34,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 34,
 		trigger_type = {
 			3
 		},
@@ -773,21 +773,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[35] = {
-		pos_x = "0.126563",
 		name = "拯救老师大作战",
-		label_key = "",
+		story = "HUANYINLAIDAOTONGXINXUEYUAN6",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "HUANYINLAIDAOTONGXINXUEYUAN6",
+		pos_x = "0.126563",
 		pos_y = "-0.34375",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 35,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 35,
 		trigger_type = {
 			3
 		},
@@ -796,21 +796,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[36] = {
-		pos_x = "0.607031",
 		name = "与童心重逢之时",
-		label_key = "",
+		story = "1819604",
 		type = 3,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "1819604",
+		pos_x = "0.607031",
 		pos_y = "0.657292",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 36,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 36,
 		trigger_type = {
 			3
 		},
@@ -819,21 +819,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[37] = {
-		pos_x = "0.846094",
 		name = "失控的童心",
-		label_key = "",
+		story = "1819605",
 		type = 3,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "1819605",
+		pos_x = "0.846094",
 		pos_y = "0.847917",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 37,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 37,
 		trigger_type = {
 			3
 		},
@@ -842,21 +842,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[38] = {
-		pos_x = "1.005469",
 		name = "愿童心永驻",
-		label_key = "",
+		story = "HUANYINLAIDAOTONGXINXUEYUAN9",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "HUANYINLAIDAOTONGXINXUEYUAN9",
+		pos_x = "1.005469",
 		pos_y = "0.580208",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 38,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 38,
 		trigger_type = {
 			3
 		},
@@ -865,21 +865,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[39] = {
-		pos_x = "",
 		name = "CH-1 爆炸疑云",
-		label_key = "",
+		story = "MICAIDUSHIDEXUNZONGZHE2",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "MICAIDUSHIDEXUNZONGZHE2",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 39,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 39,
 		trigger_type = {
 			1
 		},
@@ -888,21 +888,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[40] = {
-		pos_x = "",
 		name = "CH-2 兔警官探案中",
-		label_key = "",
+		story = "MICAIDUSHIDEXUNZONGZHE3",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "MICAIDUSHIDEXUNZONGZHE3",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 40,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 40,
 		trigger_type = {
 			3
 		},
@@ -911,21 +911,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[41] = {
-		pos_x = "",
 		name = "CH-3 战略性约会进行时",
-		label_key = "",
+		story = "MICAIDUSHIDEXUNZONGZHE4",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "MICAIDUSHIDEXUNZONGZHE4",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 41,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 41,
 		trigger_type = {
 			3
 		},
@@ -934,21 +934,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[42] = {
-		pos_x = "",
 		name = "CH-4 公路维和组，出击！",
-		label_key = "",
+		story = "MICAIDUSHIDEXUNZONGZHE5",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "MICAIDUSHIDEXUNZONGZHE5",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 42,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 42,
 		trigger_type = {
 			3
 		},
@@ -957,21 +957,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[43] = {
-		pos_x = "",
 		name = "CH-5 问题的关键",
-		label_key = "",
+		story = "MICAIDUSHIDEXUNZONGZHE6",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "MICAIDUSHIDEXUNZONGZHE6",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 43,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 43,
 		trigger_type = {
 			3
 		},
@@ -980,21 +980,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[44] = {
-		pos_x = "",
 		name = "CH-6 说来话长",
-		label_key = "",
+		story = "MICAIDUSHIDEXUNZONGZHE7",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "MICAIDUSHIDEXUNZONGZHE7",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 44,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 44,
 		trigger_type = {
 			3
 		},
@@ -1003,21 +1003,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[45] = {
-		pos_x = "",
 		name = "CH-7 谈心教室",
-		label_key = "",
+		story = "MICAIDUSHIDEXUNZONGZHE8",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "MICAIDUSHIDEXUNZONGZHE8",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 45,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 45,
 		trigger_type = {
 			3
 		},
@@ -1026,21 +1026,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[46] = {
-		pos_x = "",
 		name = "CH-8 迷彩都市之夜",
-		label_key = "",
+		story = "MICAIDUSHIDEXUNZONGZHE9",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "MICAIDUSHIDEXUNZONGZHE9",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 46,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 46,
 		trigger_type = {
 			3
 		},
@@ -1049,21 +1049,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[47] = {
-		pos_x = "",
 		name = "CH-9 谁是卧底？",
-		label_key = "",
+		story = "MICAIDUSHIDEXUNZONGZHE10",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "MICAIDUSHIDEXUNZONGZHE10",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 47,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 47,
 		trigger_type = {
 			3
 		},
@@ -1072,21 +1072,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[48] = {
-		pos_x = "-0.325271",
 		name = "EPS-1 一次调查",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN1",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_1",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN1",
+		pos_x = "-0.325271",
 		pos_y = "0.00713",
 		change_bgm = "Yumia-az-theme-pv",
-		line = 0,
 		params = "",
-		id = 48,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_1",
+		line = 0,
 		pass_awards = 0,
+		id = 48,
 		trigger_type = {
 			4
 		},
@@ -1095,21 +1095,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[49] = {
-		pos_x = "-0.110833",
 		name = "EPS-2 一场寻宝",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN2",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_1",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN2",
+		pos_x = "-0.110833",
 		pos_y = "-0.179444",
 		change_bgm = "Yumia-az-theme-pv",
-		line = 0,
 		params = "",
-		id = 49,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_1",
+		line = 0,
 		pass_awards = 0,
+		id = 49,
 		trigger_type = {
 			3,
 			4
@@ -1120,21 +1120,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[50] = {
-		pos_x = "0.205729",
 		name = "EPS-3 一次冒险",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN3",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_2",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN3",
+		pos_x = "0.205729",
 		pos_y = "-0.285",
 		change_bgm = "Yumia-1",
-		line = 0,
 		params = "",
-		id = 50,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_2",
+		line = 0,
 		pass_awards = 0,
+		id = 50,
 		trigger_type = {
 			3,
 			4
@@ -1145,21 +1145,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[51] = {
-		pos_x = "-0.32651",
 		name = "EP1-1 起始之海",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN4",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_2",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN4",
+		pos_x = "-0.32651",
 		pos_y = "-0.258704",
 		change_bgm = "Yumia-1",
-		line = 0,
 		params = "",
-		id = 51,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_2",
+		line = 0,
 		pass_awards = 0,
+		id = 51,
 		trigger_type = {
 			3,
 			4
@@ -1170,21 +1170,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[52] = {
-		pos_x = "-0.326771",
 		name = "EP1-2 舒适海滩",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN5",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_2",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN5",
+		pos_x = "-0.326771",
 		pos_y = "-0.016944",
 		change_bgm = "Yumia-1",
-		line = 0,
 		params = "",
-		id = 52,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_2",
+		line = 0,
 		pass_awards = 0,
+		id = 52,
 		trigger_type = {
 			3,
 			4
@@ -1195,21 +1195,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[53] = {
-		pos_x = "0.113",
 		name = "EP1-3 险峻石滩",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN6",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_2",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN6",
+		pos_x = "0.113",
 		pos_y = "-0.128",
 		change_bgm = "Yumia-1",
-		line = 0,
 		params = "",
-		id = 53,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_2",
+		line = 0,
 		pass_awards = 0,
+		id = 53,
 		trigger_type = {
 			3,
 			4
@@ -1220,21 +1220,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[54] = {
-		pos_x = "-0.119792",
 		name = "EP1-4 合流·其一",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN7",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_2",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN7",
+		pos_x = "-0.119792",
 		pos_y = "-0.23463",
 		change_bgm = "Yumia-1",
-		line = 0,
 		params = "",
-		id = 54,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_2",
+		line = 0,
 		pass_awards = 0,
+		id = 54,
 		trigger_type = {
 			3,
 			4
@@ -1245,21 +1245,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[55] = {
-		pos_x = "0.100521",
 		name = "EP1-5 合流·其二",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN8",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_2",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN8",
+		pos_x = "0.100521",
 		pos_y = "-0.244444",
 		change_bgm = "Yumia-1",
-		line = 0,
 		params = "",
-		id = 55,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_2",
+		line = 0,
 		pass_awards = 0,
+		id = 55,
 		trigger_type = {
 			3,
 			4
@@ -1270,21 +1270,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[56] = {
-		pos_x = "-0.016146",
 		name = "EP1-6 天际塔：起始区段",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN9",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_2",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN9",
+		pos_x = "-0.016146",
 		pos_y = "-0.211111",
 		change_bgm = "Yumia-1",
-		line = 0,
 		params = "",
-		id = 56,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_2",
+		line = 0,
 		pass_awards = 0,
+		id = 56,
 		trigger_type = {
 			3,
 			4
@@ -1295,20 +1295,20 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[57] = {
-		pos_x = "-0.032813",
 		name = "EP1-7 向上进发",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN10",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_3",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN10",
+		pos_x = "-0.032813",
 		pos_y = "-0.168519",
 		change_bgm = "Yumia-7",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_3",
 		line = 0,
 		pass_awards = 0,
 		id = 57,
-		icon = "",
 		trigger_type = {
 			3,
 			4
@@ -1329,21 +1329,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[58] = {
-		pos_x = "-0.114583",
 		name = "EP2-1 丰水湖",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN11",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_3",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN11",
+		pos_x = "-0.114583",
 		pos_y = "-0.113889",
 		change_bgm = "Yumia-7",
-		line = 0,
 		params = "",
-		id = 58,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_3",
+		line = 0,
 		pass_awards = 0,
+		id = 58,
 		trigger_type = {
 			3,
 			4
@@ -1354,21 +1354,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[59] = {
-		pos_x = "-0.186979",
 		name = "EP2-2 丰饶林地",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN12",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_3",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN12",
+		pos_x = "-0.186979",
 		pos_y = "-0.005556",
 		change_bgm = "Yumia-7",
-		line = 0,
 		params = "",
-		id = 59,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_3",
+		line = 0,
 		pass_awards = 0,
+		id = 59,
 		trigger_type = {
 			3,
 			4
@@ -1379,21 +1379,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[60] = {
-		pos_x = "-0.233333",
 		name = "EP2-3 青草区",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN13",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_3",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN13",
+		pos_x = "-0.233333",
 		pos_y = "0.073148",
 		change_bgm = "Yumia-7",
-		line = 0,
 		params = "",
-		id = 60,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_3",
+		line = 0,
 		pass_awards = 0,
+		id = 60,
 		trigger_type = {
 			3,
 			4
@@ -1404,21 +1404,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[61] = {
-		pos_x = "-0.313542",
 		name = "EP2-4 腐草区",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN14",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_3",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN14",
+		pos_x = "-0.313542",
 		pos_y = "0.153704",
 		change_bgm = "Yumia-7",
-		line = 0,
 		params = "",
-		id = 61,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_3",
+		line = 0,
 		pass_awards = 0,
+		id = 61,
 		trigger_type = {
 			3,
 			4
@@ -1429,21 +1429,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[62] = {
-		pos_x = "-0.371354",
 		name = "EP2-5 腐水河流",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN15",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_3",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN15",
+		pos_x = "-0.371354",
 		pos_y = "0.253704",
 		change_bgm = "Yumia-7",
-		line = 0,
 		params = "",
-		id = 62,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_3",
+		line = 0,
 		pass_awards = 0,
+		id = 62,
 		trigger_type = {
 			3,
 			4
@@ -1454,21 +1454,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[63] = {
-		pos_x = "-0.323958",
 		name = "EP2-6 废弃村落",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN16",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_3",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN16",
+		pos_x = "-0.323958",
 		pos_y = "0.25",
 		change_bgm = "Yumia-7",
-		line = 0,
 		params = "",
-		id = 63,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_3",
+		line = 0,
 		pass_awards = 0,
+		id = 63,
 		trigger_type = {
 			3,
 			4
@@ -1479,21 +1479,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[64] = {
-		pos_x = "-0.247396",
 		name = "EP2-7 腐水湖",
-		label_key = "",
+		story = "1947001",
 		type = 3,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_3",
-		en_name = "",
-		story = "1947001",
+		pos_x = "-0.247396",
 		pos_y = "0.269444",
 		change_bgm = "Yumia-7",
-		line = 0,
 		params = "",
-		id = 64,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_3",
+		line = 0,
 		pass_awards = 0,
+		id = 64,
 		trigger_type = {
 			3,
 			4
@@ -1504,21 +1504,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[65] = {
-		pos_x = "-0.171875",
 		name = "EP2-8 天际塔：L1区段",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN18",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_4",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN18",
+		pos_x = "-0.171875",
 		pos_y = "0.213889",
 		change_bgm = "Yumia-20",
-		line = 0,
 		params = "",
-		id = 65,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_4",
+		line = 0,
 		pass_awards = 0,
+		id = 65,
 		trigger_type = {
 			3,
 			4
@@ -1529,20 +1529,20 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[66] = {
-		pos_x = "-0.104167",
 		name = "EP3-1 腐水海",
-		label_key = "",
+		story = "1947002",
 		type = 3,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_4",
-		en_name = "",
-		story = "1947002",
+		pos_x = "-0.104167",
 		pos_y = "0.301852",
 		change_bgm = "Yumia-20",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_4",
 		line = 0,
 		pass_awards = 0,
 		id = 66,
-		icon = "",
 		trigger_type = {
 			3,
 			4
@@ -1563,21 +1563,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[67] = {
-		pos_x = "-0.054167",
 		name = "EP3-2 腐蚀林地",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN20",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_4",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN20",
+		pos_x = "-0.054167",
 		pos_y = "0.186111",
 		change_bgm = "Yumia-20",
-		line = 0,
 		params = "",
-		id = 67,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_4",
+		line = 0,
 		pass_awards = 0,
+		id = 67,
 		trigger_type = {
 			3,
 			4
@@ -1588,21 +1588,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[68] = {
-		pos_x = "0.001563",
 		name = "EP3-3 死亡荒原",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN21",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_4",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN21",
+		pos_x = "0.001563",
 		pos_y = "0.088889",
 		change_bgm = "Yumia-20",
-		line = 0,
 		params = "",
-		id = 68,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_4",
+		line = 0,
 		pass_awards = 0,
+		id = 68,
 		trigger_type = {
 			3,
 			4
@@ -1613,21 +1613,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[69] = {
-		pos_x = "0.059375",
 		name = "EP3-4 废弃哨站",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN22",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_4",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN22",
+		pos_x = "0.059375",
 		pos_y = "-0.066667",
 		change_bgm = "Yumia-20",
-		line = 0,
 		params = "",
-		id = 69,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_4",
+		line = 0,
 		pass_awards = 0,
+		id = 69,
 		trigger_type = {
 			3,
 			4
@@ -1638,21 +1638,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[70] = {
-		pos_x = "0.116146",
 		name = "EP3-5 大裂谷",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN23",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_4",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN23",
+		pos_x = "0.116146",
 		pos_y = "-0.148148",
 		change_bgm = "Yumia-20",
-		line = 0,
 		params = "",
-		id = 70,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_4",
+		line = 0,
 		pass_awards = 0,
+		id = 70,
 		trigger_type = {
 			3,
 			4
@@ -1663,21 +1663,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[71] = {
-		pos_x = "0.319792",
 		name = "EP3-6 天际塔：L2区段",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN24",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_5",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN24",
+		pos_x = "0.319792",
 		pos_y = "-0.117593",
 		change_bgm = "Yumia-28",
-		line = 0,
 		params = "",
-		id = 71,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_5",
+		line = 0,
 		pass_awards = 0,
+		id = 71,
 		trigger_type = {
 			3,
 			4
@@ -1688,20 +1688,20 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[72] = {
-		pos_x = "0.322917",
 		name = "EP4-1 鬼影群山",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN25",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_5",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN25",
+		pos_x = "0.322917",
 		pos_y = "-0.042593",
 		change_bgm = "Yumia-28",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_5",
 		line = 0,
 		pass_awards = 0,
 		id = 72,
-		icon = "",
 		trigger_type = {
 			3,
 			4
@@ -1722,21 +1722,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[73] = {
-		pos_x = "0.145312",
 		name = "EP4-2 废弃都市",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN26",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_5",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN26",
+		pos_x = "0.145312",
 		pos_y = "0.092593",
 		change_bgm = "Yumia-28",
-		line = 0,
 		params = "",
-		id = 73,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_5",
+		line = 0,
 		pass_awards = 0,
+		id = 73,
 		trigger_type = {
 			3,
 			4
@@ -1747,21 +1747,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[74] = {
-		pos_x = "0.110417",
 		name = "EP4-3 天际塔：L3区段",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN27",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_6",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN27",
+		pos_x = "0.110417",
 		pos_y = "0.249074",
 		change_bgm = "Yumia-53",
-		line = 0,
 		params = "",
-		id = 74,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_6",
+		line = 0,
 		pass_awards = 0,
+		id = 74,
 		trigger_type = {
 			3,
 			4
@@ -1772,20 +1772,20 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[75] = {
-		pos_x = "0.197917",
 		name = "EP5-1 天际海",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN28",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_6",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN28",
+		pos_x = "0.197917",
 		pos_y = "0.315741",
 		change_bgm = "Yumia-53",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_6",
 		line = 0,
 		pass_awards = 0,
 		id = 75,
-		icon = "",
 		trigger_type = {
 			3,
 			4
@@ -1806,21 +1806,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[76] = {
-		pos_x = "0.278646",
 		name = "EP5-2 大护盾",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN29",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_6",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN29",
+		pos_x = "0.278646",
 		pos_y = "0.239815",
 		change_bgm = "Yumia-53",
-		line = 0,
 		params = "",
-		id = 76,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_6",
+		line = 0,
 		pass_awards = 0,
+		id = 76,
 		trigger_type = {
 			3,
 			4
@@ -1831,21 +1831,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[77] = {
-		pos_x = "0.313542",
 		name = "EP5-3 核心都市区",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN30",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_6",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN30",
+		pos_x = "0.313542",
 		pos_y = "0.181481",
 		change_bgm = "Yumia-53",
-		line = 0,
 		params = "",
-		id = 77,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_6",
+		line = 0,
 		pass_awards = 0,
+		id = 77,
 		trigger_type = {
 			3,
 			4
@@ -1856,21 +1856,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[78] = {
-		pos_x = "0.311979",
 		name = "EP5-4 天际塔：塔尖区段",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN31",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_6",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN31",
+		pos_x = "0.311979",
 		pos_y = "0.293519",
 		change_bgm = "Yumia-az-theme-pv",
-		line = 0,
 		params = "",
-		id = 78,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_6",
+		line = 0,
 		pass_awards = 0,
+		id = 78,
 		trigger_type = {
 			3,
 			4
@@ -1881,21 +1881,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[79] = {
-		pos_x = "0.348958",
 		name = "EP5-5 决战",
-		label_key = "",
+		story = "1947003",
 		type = 3,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_1",
-		en_name = "",
-		story = "1947003",
+		pos_x = "0.348958",
 		pos_y = "0.250926",
 		change_bgm = "Yumia-az-theme-pv",
-		line = 0,
 		params = "",
-		id = 79,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_1",
+		line = 0,
 		pass_awards = 0,
+		id = 79,
 		trigger_type = {
 			3,
 			4
@@ -1906,21 +1906,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[80] = {
-		pos_x = "-0.150521",
 		name = "EPS-4 尾声",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN33",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_1",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN33",
+		pos_x = "-0.150521",
 		pos_y = "0.012963",
 		change_bgm = "Yumia-az-theme-pv",
-		line = 0,
 		params = "",
-		id = 80,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_1",
+		line = 0,
 		pass_awards = 0,
+		id = 80,
 		trigger_type = {
 			3,
 			4
@@ -1931,21 +1931,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[81] = {
-		pos_x = "0.133854",
 		name = "EPS-5 尾声的尾声",
-		label_key = "",
+		story = "YOUMIYAGUANQIAPIAN34",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_yumia_story_mode_7",
-		en_name = "",
-		story = "YOUMIYAGUANQIAPIAN34",
+		pos_x = "0.133854",
 		pos_y = "0.012963",
 		change_bgm = "Yumia-az-story",
-		line = 0,
 		params = "",
-		id = 81,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_yumia_story_mode_7",
+		line = 0,
 		pass_awards = 0,
+		id = 81,
 		trigger_type = {
 			3,
 			4
@@ -1956,21 +1956,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[82] = {
-		pos_x = "-0.036458",
 		name = "起始区段",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "-0.036458",
 		pos_y = "-0.237963",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 82,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 82,
 		trigger_type = {
 			3,
 			4
@@ -1981,21 +1981,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[83] = {
-		pos_x = "0.041146",
 		name = "险峻石滩",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "0.041146",
 		pos_y = "-0.312037",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 83,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 83,
 		trigger_type = {
 			3,
 			4
@@ -2006,21 +2006,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[84] = {
-		pos_x = "-0.349479",
 		name = "起始之海",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "-0.349479",
 		pos_y = "-0.22963",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 84,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 84,
 		trigger_type = {
 			3,
 			4
@@ -2031,21 +2031,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[85] = {
-		pos_x = "-0.331771",
 		name = "舒适海滩",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "-0.331771",
 		pos_y = "-0.019444",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 85,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 85,
 		trigger_type = {
 			3,
 			4
@@ -2056,21 +2056,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[86] = {
-		pos_x = "-0.124479",
 		name = "丰水湖",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "-0.124479",
 		pos_y = "-0.10463",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 86,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 86,
 		trigger_type = {
 			3,
 			4
@@ -2081,21 +2081,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[87] = {
-		pos_x = "-0.252604",
 		name = "丰饶林地",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "-0.252604",
 		pos_y = "0.072222",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 87,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 87,
 		trigger_type = {
 			3,
 			4
@@ -2106,21 +2106,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[88] = {
-		pos_x = "-0.210417",
 		name = "L1区段",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "-0.210417",
 		pos_y = "0.221296",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 88,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 88,
 		trigger_type = {
 			3,
 			4
@@ -2131,21 +2131,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[89] = {
-		pos_x = "-0.360417",
 		name = "废弃村落",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "-0.360417",
 		pos_y = "0.211111",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 89,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 89,
 		trigger_type = {
 			3,
 			4
@@ -2156,21 +2156,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[90] = {
-		pos_x = "-0.304688",
 		name = "腐水湖",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "-0.304688",
 		pos_y = "0.306481",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 90,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 90,
 		trigger_type = {
 			3,
 			4
@@ -2181,21 +2181,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[91] = {
-		pos_x = "-0.102604",
 		name = "腐水海",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "-0.102604",
 		pos_y = "0.342593",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 91,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 91,
 		trigger_type = {
 			3,
 			4
@@ -2206,21 +2206,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[92] = {
-		pos_x = "-0.069792",
 		name = "腐蚀林地",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "-0.069792",
 		pos_y = "0.19537",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 92,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 92,
 		trigger_type = {
 			3,
 			4
@@ -2231,21 +2231,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[93] = {
-		pos_x = "0.014583",
 		name = "死亡荒原",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "0.014583",
 		pos_y = "-0.00463",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 93,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 93,
 		trigger_type = {
 			3,
 			4
@@ -2256,21 +2256,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[94] = {
-		pos_x = "0.054167",
 		name = "废弃哨站",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "0.054167",
 		pos_y = "-0.101852",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 94,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 94,
 		trigger_type = {
 			3,
 			4
@@ -2281,21 +2281,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[95] = {
-		pos_x = "0.1375",
 		name = "大裂谷",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "0.1375",
 		pos_y = "-0.175926",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 95,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 95,
 		trigger_type = {
 			3,
 			4
@@ -2306,21 +2306,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[96] = {
-		pos_x = "0.315104",
 		name = "L2区段",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "0.315104",
 		pos_y = "-0.17037",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 96,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 96,
 		trigger_type = {
 			3,
 			4
@@ -2331,21 +2331,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[97] = {
-		pos_x = "0.335938",
 		name = "鬼影群山",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "0.335938",
 		pos_y = "-0.026852",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 97,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 97,
 		trigger_type = {
 			3,
 			4
@@ -2356,21 +2356,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[98] = {
-		pos_x = "0.102604",
 		name = "废弃都市",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "0.102604",
 		pos_y = "0.112963",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 98,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 98,
 		trigger_type = {
 			3,
 			4
@@ -2381,21 +2381,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[99] = {
-		pos_x = "0.097396",
 		name = "L3区段",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "0.097396",
 		pos_y = "0.236111",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 99,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 99,
 		trigger_type = {
 			3,
 			4
@@ -2406,21 +2406,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[100] = {
-		pos_x = "-0.036458",
 		name = "起始区段",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "-0.036458",
 		pos_y = "-0.237963",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 100,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 100,
 		trigger_type = {
 			3
 		},
@@ -2429,21 +2429,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[101] = {
-		pos_x = "0.041146",
 		name = "险峻石滩",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "0.041146",
 		pos_y = "-0.312037",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 101,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 101,
 		trigger_type = {
 			3
 		},
@@ -2452,21 +2452,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[102] = {
-		pos_x = "-0.349479",
 		name = "起始之海",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "-0.349479",
 		pos_y = "-0.22963",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 102,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 102,
 		trigger_type = {
 			3
 		},
@@ -2475,21 +2475,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[103] = {
-		pos_x = "-0.331771",
 		name = "舒适海滩",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "-0.331771",
 		pos_y = "-0.019444",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 103,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 103,
 		trigger_type = {
 			3
 		},
@@ -2498,21 +2498,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[104] = {
-		pos_x = "-0.124479",
 		name = "丰水湖",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "-0.124479",
 		pos_y = "-0.10463",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 104,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 104,
 		trigger_type = {
 			3
 		},
@@ -2521,21 +2521,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[105] = {
-		pos_x = "-0.252604",
 		name = "丰饶林地",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "-0.252604",
 		pos_y = "0.072222",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 105,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 105,
 		trigger_type = {
 			3
 		},
@@ -2544,21 +2544,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[106] = {
-		pos_x = "-0.210417",
 		name = "L1区段",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "-0.210417",
 		pos_y = "0.221296",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 106,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 106,
 		trigger_type = {
 			3
 		},
@@ -2567,21 +2567,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[107] = {
-		pos_x = "-0.360417",
 		name = "废弃村落",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "-0.360417",
 		pos_y = "0.211111",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 107,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 107,
 		trigger_type = {
 			3
 		},
@@ -2590,21 +2590,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[108] = {
-		pos_x = "-0.304688",
 		name = "腐水湖",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "-0.304688",
 		pos_y = "0.306481",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 108,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 108,
 		trigger_type = {
 			3
 		},
@@ -2613,21 +2613,21 @@ pg.base.activity_series_enemy_story = {}
 		}
 	}
 	pg.base.activity_series_enemy_story[109] = {
-		pos_x = "-0.102604",
 		name = "腐水海",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "-0.102604",
 		pos_y = "0.342593",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 109,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 109,
 		trigger_type = {
 			3
 		},
@@ -2638,21 +2638,21 @@ pg.base.activity_series_enemy_story = {}
 end)()
 ;(function()
 	pg.base.activity_series_enemy_story[110] = {
-		pos_x = "-0.069792",
 		name = "腐蚀林地",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "-0.069792",
 		pos_y = "0.19537",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 110,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 110,
 		trigger_type = {
 			3
 		},
@@ -2661,21 +2661,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[111] = {
-		pos_x = "0.014583",
 		name = "死亡荒原",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "0.014583",
 		pos_y = "-0.00463",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 111,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 111,
 		trigger_type = {
 			3
 		},
@@ -2684,21 +2684,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[112] = {
-		pos_x = "0.054167",
 		name = "废弃哨站",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "0.054167",
 		pos_y = "-0.101852",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 112,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 112,
 		trigger_type = {
 			3
 		},
@@ -2707,21 +2707,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[113] = {
-		pos_x = "0.1375",
 		name = "大裂谷",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "0.1375",
 		pos_y = "-0.175926",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 113,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 113,
 		trigger_type = {
 			3
 		},
@@ -2730,21 +2730,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[114] = {
-		pos_x = "0.315104",
 		name = "L2区段",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "0.315104",
 		pos_y = "-0.17037",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 114,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 114,
 		trigger_type = {
 			3
 		},
@@ -2753,21 +2753,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[115] = {
-		pos_x = "0.335938",
 		name = "鬼影群山",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "0.335938",
 		pos_y = "-0.026852",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 115,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 115,
 		trigger_type = {
 			3
 		},
@@ -2776,21 +2776,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[116] = {
-		pos_x = "0.102604",
 		name = "废弃都市",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "0.102604",
 		pos_y = "0.112963",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 116,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 116,
 		trigger_type = {
 			3
 		},
@@ -2799,21 +2799,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[117] = {
-		pos_x = "0.097396",
 		name = "L3区段",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "0.097396",
 		pos_y = "0.236111",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 117,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 117,
 		trigger_type = {
 			3
 		},
@@ -2822,21 +2822,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[118] = {
-		pos_x = "0.173958",
 		name = "天际海",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "0.173958",
 		pos_y = "0.378704",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 118,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 118,
 		trigger_type = {
 			3
 		},
@@ -2845,21 +2845,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[119] = {
-		pos_x = "0.322917",
 		name = "塔尖区段",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "0.322917",
 		pos_y = "0.294444",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 119,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 119,
 		trigger_type = {
 			3
 		},
@@ -2868,21 +2868,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[120] = {
-		pos_x = "0.319271",
 		name = "核心都市区",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "",
+		pos_x = "0.319271",
 		pos_y = "0.207407",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 120,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 120,
 		trigger_type = {
 			3
 		},
@@ -2891,21 +2891,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[121] = {
-		pos_x = "-0.055729",
 		name = "EP1-1 初见即毕业",
-		label_key = "",
+		story = "QIYUANXIADEMIMI2",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_masaina_story_mode_1",
-		en_name = "",
-		story = "QIYUANXIADEMIMI2",
+		pos_x = "-0.055729",
 		pos_y = "0.207407",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 121,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_masaina_story_mode_1",
+		line = 0,
 		pass_awards = 0,
+		id = 121,
 		trigger_type = {
 			4
 		},
@@ -2914,21 +2914,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[122] = {
-		pos_x = "-0.055729",
 		name = "EP1-2 初入奇渊",
-		label_key = "",
+		story = "QIYUANXIADEMIMI3",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "QIYUANXIADEMIMI3",
+		pos_x = "-0.055729",
 		pos_y = "0.207407",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 122,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 122,
 		trigger_type = {
 			3,
 			4
@@ -2939,21 +2939,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[123] = {
-		pos_x = "-0.055729",
 		name = "EP1-3 再见还是毕业",
-		label_key = "",
+		story = "QIYUANXIADEMIMI4",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "QIYUANXIADEMIMI4",
+		pos_x = "-0.055729",
 		pos_y = "0.207407",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 123,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 123,
 		trigger_type = {
 			3,
 			4
@@ -2964,21 +2964,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[124] = {
-		pos_x = "-0.055729",
 		name = "EP1-4 再度启程",
-		label_key = "",
+		story = "QIYUANXIADEMIMI5",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_masaina_story_mode_2",
-		en_name = "",
-		story = "QIYUANXIADEMIMI5",
+		pos_x = "-0.055729",
 		pos_y = "0.207407",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 124,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_masaina_story_mode_2",
+		line = 0,
 		pass_awards = 0,
+		id = 124,
 		trigger_type = {
 			3,
 			4
@@ -2989,21 +2989,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[125] = {
-		pos_x = "-0.111979",
 		name = "EP2-1 冰喉峡谷",
-		label_key = "",
+		story = "QIYUANXIADEMIMI6",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "QIYUANXIADEMIMI6",
+		pos_x = "-0.111979",
 		pos_y = "0.058333",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 125,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 125,
 		trigger_type = {
 			3,
 			4
@@ -3014,21 +3014,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[126] = {
-		pos_x = "-0.141667",
 		name = "EP2-2 极光之地",
-		label_key = "",
+		story = "QIYUANXIADEMIMI7",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "QIYUANXIADEMIMI7",
+		pos_x = "-0.141667",
 		pos_y = "0.026852",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 126,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 126,
 		trigger_type = {
 			3,
 			4
@@ -3039,21 +3039,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[127] = {
-		pos_x = "-0.171354",
 		name = "EP2-3 陷阱",
-		label_key = "",
+		story = "QIYUANXIADEMIMI8",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "QIYUANXIADEMIMI8",
+		pos_x = "-0.171354",
 		pos_y = "-0.019444",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 127,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 127,
 		trigger_type = {
 			3,
 			4
@@ -3064,21 +3064,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[128] = {
-		pos_x = "-0.255208",
 		name = "EP2-4 重逢",
-		label_key = "",
+		story = "QIYUANXIADEMIMI9",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "QIYUANXIADEMIMI9",
+		pos_x = "-0.255208",
 		pos_y = "0.033333",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 128,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 128,
 		trigger_type = {
 			3,
 			4
@@ -3089,21 +3089,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[129] = {
-		pos_x = "-0.2",
 		name = "EP2-5 过去的事",
-		label_key = "",
+		story = "QIYUANXIADEMIMI10",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "QIYUANXIADEMIMI10",
+		pos_x = "-0.2",
 		pos_y = "0.137963",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 129,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 129,
 		trigger_type = {
 			3,
 			4
@@ -3114,21 +3114,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[130] = {
-		pos_x = "-0.320312",
 		name = "EP2-6 古老的馈赠",
-		label_key = "",
+		story = "QIYUANXIADEMIMI11",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "QIYUANXIADEMIMI11",
+		pos_x = "-0.320312",
 		pos_y = "0.159259",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 130,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 130,
 		trigger_type = {
 			3,
 			4
@@ -3139,21 +3139,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[131] = {
-		pos_x = "-0.26875",
 		name = "EP2-7 寒冬要塞",
-		label_key = "",
+		story = "QIYUANXIADEMIMI12",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_masaina_story_mode_3",
-		en_name = "",
-		story = "QIYUANXIADEMIMI12",
+		pos_x = "-0.26875",
 		pos_y = "-0.139815",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 131,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_masaina_story_mode_3",
+		line = 0,
 		pass_awards = 0,
+		id = 131,
 		trigger_type = {
 			3,
 			4
@@ -3164,21 +3164,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[132] = {
-		pos_x = "0.002083",
 		name = "EP3-1 秽沼瘴潭之战",
-		label_key = "",
+		story = "1956001",
 		type = 3,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "1956001",
+		pos_x = "0.002083",
 		pos_y = "0.285185",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 132,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 132,
 		trigger_type = {
 			3,
 			4
@@ -3189,21 +3189,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[133] = {
-		pos_x = "0.103125",
 		name = "EP3-2 异化法师营地",
-		label_key = "",
+		story = "QIYUANXIADEMIMI14",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "QIYUANXIADEMIMI14",
+		pos_x = "0.103125",
 		pos_y = "0.285185",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 133,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 133,
 		trigger_type = {
 			3,
 			4
@@ -3214,21 +3214,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[134] = {
-		pos_x = "0.164062",
 		name = "EP3-3 结盟仪式",
-		label_key = "",
+		story = "QIYUANXIADEMIMI15",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "QIYUANXIADEMIMI15",
+		pos_x = "0.164062",
 		pos_y = "0.172222",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 134,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 134,
 		trigger_type = {
 			3,
 			4
@@ -3239,21 +3239,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[135] = {
-		pos_x = "0.135938",
 		name = "EP3-4 和谈生变",
-		label_key = "",
+		story = "1956002",
 		type = 3,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "1956002",
+		pos_x = "0.135938",
 		pos_y = "0.152778",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 135,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 135,
 		trigger_type = {
 			3,
 			4
@@ -3264,21 +3264,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[136] = {
-		pos_x = "0.265625",
 		name = "EP3-5 预言之子",
-		label_key = "",
+		story = "QIYUANXIADEMIMI17",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_masaina_story_mode_4",
-		en_name = "",
-		story = "QIYUANXIADEMIMI17",
+		pos_x = "0.265625",
 		pos_y = "0.05",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 136,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_masaina_story_mode_4",
+		line = 0,
 		pass_awards = 0,
+		id = 136,
 		trigger_type = {
 			3,
 			4
@@ -3289,21 +3289,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[137] = {
-		pos_x = "0.045312",
 		name = "EP4-1 遗忘之地",
-		label_key = "",
+		story = "1956003",
 		type = 3,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "1956003",
+		pos_x = "0.045312",
 		pos_y = "0.005556",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 137,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 137,
 		trigger_type = {
 			3,
 			4
@@ -3314,21 +3314,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[138] = {
-		pos_x = "0.091146",
 		name = "EP4-2 不落要塞",
-		label_key = "",
+		story = "QIYUANXIADEMIMI19",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "QIYUANXIADEMIMI19",
+		pos_x = "0.091146",
 		pos_y = "-0.038889",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 138,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 138,
 		trigger_type = {
 			3,
 			4
@@ -3339,21 +3339,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[139] = {
-		pos_x = "0.039062",
 		name = "EP4-3 幻影之境",
-		label_key = "",
+		story = "1956004",
 		type = 3,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "1956004",
+		pos_x = "0.039062",
 		pos_y = "-0.112037",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 139,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 139,
 		trigger_type = {
 			3,
 			4
@@ -3364,21 +3364,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[140] = {
-		pos_x = "0.198958",
 		name = "EP4-4 黎明的终战",
-		label_key = "",
+		story = "QIYUANXIADEMIMI21",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "QIYUANXIADEMIMI21",
+		pos_x = "0.198958",
 		pos_y = "-0.19537",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 140,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 140,
 		trigger_type = {
 			3,
 			4
@@ -3389,21 +3389,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[141] = {
-		pos_x = "0.263542",
 		name = "EP4-5 神庙漫步",
-		label_key = "",
+		story = "QIYUANXIADEMIMI22",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "QIYUANXIADEMIMI22",
+		pos_x = "0.263542",
 		pos_y = "-0.286111",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 141,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 141,
 		trigger_type = {
 			3,
 			4
@@ -3414,21 +3414,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[142] = {
-		pos_x = "0.353125",
 		name = "EP4-6 回忆觉醒",
-		label_key = "",
+		story = "QIYUANXIADEMIMI23",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "QIYUANXIADEMIMI23",
+		pos_x = "0.353125",
 		pos_y = "-0.265741",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 142,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 142,
 		trigger_type = {
 			3,
 			4
@@ -3439,21 +3439,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[143] = {
-		pos_x = "-0.044792",
 		name = "EP4-7 寂灭魔法塔",
-		label_key = "",
+		story = "QIYUANXIADEMIMI24",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "QIYUANXIADEMIMI24",
+		pos_x = "-0.044792",
 		pos_y = "-0.053704",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 143,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 143,
 		trigger_type = {
 			3,
 			4
@@ -3464,21 +3464,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[144] = {
-		pos_x = "0.355729",
 		name = "EP4-8 逝去的时代",
-		label_key = "",
+		story = "QIYUANXIADEMIMI25",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "QIYUANXIADEMIMI25",
+		pos_x = "0.355729",
 		pos_y = "-0.251852",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 144,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 144,
 		trigger_type = {
 			3,
 			4
@@ -3489,21 +3489,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[145] = {
-		pos_x = "0.35",
 		name = "EP4-9 沉睡之地",
-		label_key = "",
+		story = "QIYUANXIADEMIMI26",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_masaina_story_mode_5",
-		en_name = "",
-		story = "QIYUANXIADEMIMI26",
+		pos_x = "0.35",
 		pos_y = "-0.160185",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 145,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_masaina_story_mode_5",
+		line = 0,
 		pass_awards = 0,
+		id = 145,
 		trigger_type = {
 			3,
 			4
@@ -3514,21 +3514,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[146] = {
-		pos_x = "0.336458",
 		name = "EP5-1 反攻的第一枪",
-		label_key = "",
+		story = "QIYUANXIADEMIMI27",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "QIYUANXIADEMIMI27",
+		pos_x = "0.336458",
 		pos_y = "-0.026852",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 146,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 146,
 		trigger_type = {
 			3,
 			4
@@ -3539,21 +3539,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[147] = {
-		pos_x = "-0.053125",
 		name = "EP5-2 恩泽城之战",
-		label_key = "",
+		story = "1956005",
 		type = 3,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "1956005",
+		pos_x = "-0.053125",
 		pos_y = "0.142593",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 147,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 147,
 		trigger_type = {
 			3,
 			4
@@ -3564,21 +3564,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[148] = {
-		pos_x = "-0.053125",
 		name = "EP5-3 终结与新生",
-		label_key = "",
+		story = "QIYUANXIADEMIMI29",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_masaina_story_mode_4",
-		en_name = "",
-		story = "QIYUANXIADEMIMI29",
+		pos_x = "-0.053125",
 		pos_y = "0.142593",
 		change_bgm = "story-enzecheng-theme",
-		line = 0,
 		params = "",
-		id = 148,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_masaina_story_mode_4",
+		line = 0,
 		pass_awards = 0,
+		id = 148,
 		trigger_type = {
 			3,
 			4
@@ -3589,21 +3589,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[149] = {
-		pos_x = "-0.053125",
 		name = "恩泽城",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "Benedictus",
-		story = "",
+		pos_x = "-0.053125",
 		pos_y = "0.142593",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 149,
 		icon = "",
+		label_key = "",
+		en_name = "Benedictus",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 149,
 		trigger_type = {
 			3,
 			4
@@ -3614,21 +3614,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[150] = {
-		pos_x = "-0.128646",
 		name = "冰喉峡谷",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "IcemawGorge",
-		story = "",
+		pos_x = "-0.128646",
 		pos_y = "0.030556",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 150,
 		icon = "",
+		label_key = "",
+		en_name = "IcemawGorge",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 150,
 		trigger_type = {
 			3
 		},
@@ -3637,21 +3637,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[151] = {
-		pos_x = "-0.191146",
 		name = "极光之地",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "LandofAuroras",
-		story = "",
+		pos_x = "-0.191146",
 		pos_y = "-0.028704",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 151,
 		icon = "",
+		label_key = "",
+		en_name = "LandofAuroras",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 151,
 		trigger_type = {
 			3
 		},
@@ -3660,21 +3660,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[152] = {
-		pos_x = "-0.198437",
 		name = "永寂冰湖",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "NevermeltingLake",
-		story = "",
+		pos_x = "-0.198437",
 		pos_y = "0.139815",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 152,
 		icon = "",
+		label_key = "",
+		en_name = "NevermeltingLake",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 152,
 		trigger_type = {
 			3
 		},
@@ -3683,21 +3683,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[153] = {
-		pos_x = "-0.281771",
 		name = "噬光苔原",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "LightbaneTundra",
-		story = "",
+		pos_x = "-0.281771",
 		pos_y = "0.055556",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 153,
 		icon = "",
+		label_key = "",
+		en_name = "LightbaneTundra",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 153,
 		trigger_type = {
 			3
 		},
@@ -3706,21 +3706,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[154] = {
-		pos_x = "-0.324479",
 		name = "古代遗迹",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "AncientRuins",
-		story = "",
+		pos_x = "-0.324479",
 		pos_y = "0.163889",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 154,
 		icon = "",
+		label_key = "",
+		en_name = "AncientRuins",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 154,
 		trigger_type = {
 			3
 		},
@@ -3729,21 +3729,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[155] = {
-		pos_x = "-0.260937",
 		name = "寒冬要塞",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "Frostheim",
-		story = "",
+		pos_x = "-0.260937",
 		pos_y = "-0.221296",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 155,
 		icon = "",
+		label_key = "",
+		en_name = "Frostheim",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 155,
 		trigger_type = {
 			3
 		},
@@ -3752,21 +3752,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[156] = {
-		pos_x = "0.022917",
 		name = "秽沼瘴潭",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "MiasmicSwamp",
-		story = "",
+		pos_x = "0.022917",
 		pos_y = "0.273148",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 156,
 		icon = "",
+		label_key = "",
+		en_name = "MiasmicSwamp",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 156,
 		trigger_type = {
 			3
 		},
@@ -3775,21 +3775,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[157] = {
-		pos_x = "0.113542",
 		name = "异化法师营地",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "DerelictusHold",
-		story = "",
+		pos_x = "0.113542",
 		pos_y = "0.242",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 157,
 		icon = "",
+		label_key = "",
+		en_name = "DerelictusHold",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 157,
 		trigger_type = {
 			3
 		},
@@ -3798,21 +3798,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[158] = {
-		pos_x = "0.126563",
 		name = "低语林地",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "WhisperingGrove",
-		story = "",
+		pos_x = "0.126563",
 		pos_y = "0.125926",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 158,
 		icon = "",
+		label_key = "",
+		en_name = "WhisperingGrove",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 158,
 		trigger_type = {
 			3
 		},
@@ -3821,21 +3821,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[159] = {
-		pos_x = "0.200521",
 		name = "腐心树",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "HollowheartTree",
-		story = "",
+		pos_x = "0.200521",
 		pos_y = "0.314815",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 159,
 		icon = "",
+		label_key = "",
+		en_name = "HollowheartTree",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 159,
 		trigger_type = {
 			3
 		},
@@ -3844,21 +3844,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[160] = {
-		pos_x = "0.270312",
 		name = "暗夜魔宫",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "Pandemonium",
-		story = "",
+		pos_x = "0.270312",
 		pos_y = "0.047222",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 160,
 		icon = "",
+		label_key = "",
+		en_name = "Pandemonium",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 160,
 		trigger_type = {
 			3
 		},
@@ -3867,21 +3867,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[161] = {
-		pos_x = "0.197396",
 		name = "遗忘之地",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "ForgottenReach",
-		story = "",
+		pos_x = "0.197396",
 		pos_y = "-0.188889",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 161,
 		icon = "",
+		label_key = "",
+		en_name = "ForgottenReach",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 161,
 		trigger_type = {
 			3
 		},
@@ -3890,21 +3890,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[162] = {
-		pos_x = "0.086979",
 		name = "破碎之地",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "ShatteredLands",
-		story = "",
+		pos_x = "0.086979",
 		pos_y = "-0.107407",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 162,
 		icon = "",
+		label_key = "",
+		en_name = "ShatteredLands",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 162,
 		trigger_type = {
 			3
 		},
@@ -3913,21 +3913,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[163] = {
-		pos_x = "-0.026042",
 		name = "寂灭魔法塔",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "SpireofCycles",
-		story = "",
+		pos_x = "-0.026042",
 		pos_y = "-0.057407",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 163,
 		icon = "",
+		label_key = "",
+		en_name = "SpireofCycles",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 163,
 		trigger_type = {
 			3
 		},
@@ -3936,21 +3936,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[164] = {
-		pos_x = "0.353125",
 		name = "古战场遗迹",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "AncientBattlefieldRuins",
-		story = "",
+		pos_x = "0.353125",
 		pos_y = "-0.271296",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 164,
 		icon = "",
+		label_key = "",
+		en_name = "AncientBattlefieldRuins",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 164,
 		trigger_type = {
 			3
 		},
@@ -3959,21 +3959,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[165] = {
-		pos_x = "0.341146",
 		name = "静默树庭",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "SilentGrove",
-		story = "",
+		pos_x = "0.341146",
 		pos_y = "-0.139815",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 165,
 		icon = "",
+		label_key = "",
+		en_name = "SilentGrove",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 165,
 		trigger_type = {
 			3
 		},
@@ -3982,21 +3982,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[166] = {
-		pos_x = "-0.053125",
 		name = "恩泽城",
-		label_key = "",
+		story = "",
 		type = 4,
 		change_prefab = "",
-		change_background = "",
-		en_name = "Benedictus",
-		story = "",
+		pos_x = "-0.053125",
 		pos_y = "0.142593",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 166,
 		icon = "",
+		label_key = "",
+		en_name = "Benedictus",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 166,
 		trigger_type = {
 			3
 		},
@@ -4005,20 +4005,20 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[167] = {
-		pos_x = "0.122917",
 		name = "VR-0",
-		label_key = "",
+		story = "MANYOUZHEZHAOMUJIHUA1",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "MANYOUZHEZHAOMUJIHUA1",
+		pos_x = "0.122917",
 		pos_y = "-0.118519",
 		change_bgm = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
 		line = 0,
 		pass_awards = 0,
 		id = 167,
-		icon = "",
 		trigger_type = {
 			1
 		},
@@ -4033,20 +4033,20 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[168] = {
-		pos_x = "0.042188",
 		name = "VR-1",
-		label_key = "",
+		story = "MANYOUZHEZHAOMUJIHUA2",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "MANYOUZHEZHAOMUJIHUA2",
+		pos_x = "0.042188",
 		pos_y = "0.215741",
 		change_bgm = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
 		line = 0,
 		pass_awards = 0,
 		id = 168,
-		icon = "",
 		trigger_type = {
 			3
 		},
@@ -4061,20 +4061,20 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[169] = {
-		pos_x = "-0.0625",
 		name = "VR-2",
-		label_key = "",
+		story = "MANYOUZHEZHAOMUJIHUA3",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "MANYOUZHEZHAOMUJIHUA3",
+		pos_x = "-0.0625",
 		pos_y = "0.033333",
 		change_bgm = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
 		line = 0,
 		pass_awards = 0,
 		id = 169,
-		icon = "",
 		trigger_type = {
 			3
 		},
@@ -4089,20 +4089,20 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[170] = {
-		pos_x = "-0.21875",
 		name = "VR-3",
-		label_key = "",
+		story = "MANYOUZHEZHAOMUJIHUA4",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "MANYOUZHEZHAOMUJIHUA4",
+		pos_x = "-0.21875",
 		pos_y = "-0.118519",
 		change_bgm = "",
+		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "",
 		line = 0,
 		pass_awards = 0,
 		id = 170,
-		icon = "",
 		trigger_type = {
 			3
 		},
@@ -4117,19 +4117,19 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[171] = {
-		pos_x = "-0.285417",
 		name = "VR-4",
-		pos_y = "0.156481",
+		story = "MANYOUZHEZHAOMUJIHUA5",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "MANYOUZHEZHAOMUJIHUA5",
-		line = 0,
+		pos_x = "-0.285417",
+		pos_y = "0.156481",
 		change_bgm = "",
+		icon = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
 		id = 171,
-		icon = "",
 		trigger_type = {
 			3
 		},
@@ -4143,24 +4143,24 @@ end)()
 			}
 		},
 		label_key = {
-			flagID = 1,
-			flagIndex = 1
+			flagIndex = 1,
+			flagID = 1
 		}
 	}
 	pg.base.activity_series_enemy_story[172] = {
-		pos_x = "-0.19375",
 		name = "VR-5",
-		pos_y = "0.387037",
+		story = "MANYOUZHEZHAOMUJIHUA6",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "MANYOUZHEZHAOMUJIHUA6",
-		line = 0,
+		pos_x = "-0.19375",
+		pos_y = "0.387037",
 		change_bgm = "",
+		icon = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
 		id = 172,
-		icon = "",
 		trigger_type = {
 			3
 		},
@@ -4174,24 +4174,24 @@ end)()
 			}
 		},
 		label_key = {
-			flagID = 1,
-			flagIndex = 2
+			flagIndex = 2,
+			flagID = 1
 		}
 	}
 	pg.base.activity_series_enemy_story[173] = {
-		pos_x = "0.058854",
 		name = "VR-6",
-		pos_y = "0.443519",
+		story = "MANYOUZHEZHAOMUJIHUA7",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "MANYOUZHEZHAOMUJIHUA7",
-		line = 0,
+		pos_x = "0.058854",
+		pos_y = "0.443519",
 		change_bgm = "",
+		icon = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
 		id = 173,
-		icon = "",
 		trigger_type = {
 			3
 		},
@@ -4205,24 +4205,24 @@ end)()
 			}
 		},
 		label_key = {
-			flagID = 1,
-			flagIndex = 3
+			flagIndex = 3,
+			flagID = 1
 		}
 	}
 	pg.base.activity_series_enemy_story[174] = {
-		pos_x = "0.361458",
 		name = "VR-7",
-		pos_y = "0.405556",
+		story = "MANYOUZHEZHAOMUJIHUA8",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "MANYOUZHEZHAOMUJIHUA8",
-		line = 0,
+		pos_x = "0.361458",
+		pos_y = "0.405556",
 		change_bgm = "",
+		icon = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
 		id = 174,
-		icon = "",
 		trigger_type = {
 			3
 		},
@@ -4236,24 +4236,24 @@ end)()
 			}
 		},
 		label_key = {
-			flagID = 1,
-			flagIndex = 4
+			flagIndex = 4,
+			flagID = 1
 		}
 	}
 	pg.base.activity_series_enemy_story[175] = {
-		pos_x = "0.316146",
 		name = "VR-8",
-		pos_y = "0.215741",
+		story = "MANYOUZHEZHAOMUJIHUA9",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "MANYOUZHEZHAOMUJIHUA9",
-		line = 0,
+		pos_x = "0.316146",
+		pos_y = "0.215741",
 		change_bgm = "",
+		icon = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
 		id = 175,
-		icon = "",
 		trigger_type = {
 			3
 		},
@@ -4267,24 +4267,24 @@ end)()
 			}
 		},
 		label_key = {
-			flagID = 1,
-			flagIndex = 5
+			flagIndex = 5,
+			flagID = 1
 		}
 	}
 	pg.base.activity_series_enemy_story[176] = {
-		pos_x = "0.328125",
 		name = "VR-9",
-		pos_y = "-0.010185",
+		story = "MANYOUZHEZHAOMUJIHUA10",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "MANYOUZHEZHAOMUJIHUA10",
-		line = 0,
+		pos_x = "0.328125",
+		pos_y = "-0.010185",
 		change_bgm = "",
+		icon = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
 		id = 176,
-		icon = "",
 		trigger_type = {
 			3
 		},
@@ -4298,26 +4298,26 @@ end)()
 			}
 		},
 		label_key = {
-			flagID = 1,
-			flagIndex = 6
+			flagIndex = 6,
+			flagID = 1
 		}
 	}
 	pg.base.activity_series_enemy_story[177] = {
-		pos_x = "",
 		name = "WN-1 病房逃生！",
-		label_key = "",
+		story = "GUAITANJISHI2",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "GUAITANJISHI2",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 177,
 		icon = "icon_talk",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 177,
 		trigger_type = {
 			1
 		},
@@ -4326,21 +4326,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[178] = {
-		pos_x = "",
 		name = "WN-2 无限回廊",
-		label_key = "",
+		story = "GUAITANJISHI3",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "GUAITANJISHI3",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 178,
 		icon = "icon_talk",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 178,
 		trigger_type = {
 			3
 		},
@@ -4349,21 +4349,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[179] = {
-		pos_x = "",
 		name = "WN-3 游戏的幕后",
-		label_key = "",
+		story = "GUAITANJISHI4",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "GUAITANJISHI4",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 179,
 		icon = "icon_talk",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 179,
 		trigger_type = {
 			3
 		},
@@ -4372,21 +4372,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[180] = {
-		pos_x = "",
 		name = "WN-4 渡河",
-		label_key = "",
+		story = "GUAITANJISHI5",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "GUAITANJISHI5",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 180,
 		icon = "icon_talk",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 180,
 		trigger_type = {
 			3
 		},
@@ -4395,21 +4395,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[181] = {
-		pos_x = "",
 		name = "WN-5 古怪的门扉",
-		label_key = "",
+		story = "GUAITANJISHI6",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "GUAITANJISHI6",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 181,
 		icon = "icon_talk",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 181,
 		trigger_type = {
 			3
 		},
@@ -4418,21 +4418,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[182] = {
-		pos_x = "",
 		name = "WN-6 邪恶院长的手术时间",
-		label_key = "",
+		story = "GUAITANJISHI7",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "GUAITANJISHI7",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 182,
 		icon = "icon_talk",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 182,
 		trigger_type = {
 			3
 		},
@@ -4441,21 +4441,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[183] = {
-		pos_x = "",
 		name = "WN-7 重逢与希望",
-		label_key = "",
+		story = "GUAITANJISHI8",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "GUAITANJISHI8",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 183,
 		icon = "icon_talk",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 183,
 		trigger_type = {
 			3
 		},
@@ -4464,21 +4464,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[184] = {
-		pos_x = "",
 		name = "WN-8 真实之欲",
-		label_key = "",
+		story = "GUAITANJISHI9",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "GUAITANJISHI9",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 184,
 		icon = "icon_talk",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 184,
 		trigger_type = {
 			3
 		},
@@ -4487,21 +4487,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[185] = {
-		pos_x = "",
 		name = "WN-9 此路不通",
-		label_key = "",
+		story = "2049601",
 		type = 3,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "2049601",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 185,
 		icon = "icon_battle",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 185,
 		trigger_type = {
 			3
 		},
@@ -4510,21 +4510,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[186] = {
-		pos_x = "",
 		name = "WN-10 飞越白夜",
-		label_key = "",
+		story = "2049602",
 		type = 3,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "2049602",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 186,
 		icon = "icon_battle",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 186,
 		trigger_type = {
 			3
 		},
@@ -4533,21 +4533,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[187] = {
-		pos_x = "",
 		name = "WN-11 后日谈",
-		label_key = "",
+		story = "GUAITANJISHI12",
 		type = 1,
 		change_prefab = "",
-		change_background = "",
-		en_name = "",
-		story = "GUAITANJISHI12",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "",
-		line = 0,
 		params = "",
-		id = 187,
 		icon = "icon_talk",
+		label_key = "",
+		en_name = "",
+		change_background = "",
+		line = 0,
 		pass_awards = 0,
+		id = 187,
 		trigger_type = {
 			3
 		},
@@ -4556,21 +4556,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[188] = {
-		pos_x = "",
 		name = "EPS-1恋爱游戏启动中！",
-		label_key = "",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG1",
 		type = 1,
 		change_prefab = "",
-		change_background = "star_level_bg_156",
-		en_name = "",
-		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG1",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "story-richang-afterschool",
-		line = 0,
 		params = "",
-		id = 188,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_156",
+		line = 0,
 		pass_awards = 0,
+		id = 188,
 		trigger_type = {
 			1
 		},
@@ -4579,21 +4579,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[189] = {
-		pos_x = "",
 		name = "EPS-2入学日",
-		label_key = "",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG2",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_zhenlixueyuan_1",
-		en_name = "",
-		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG2",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "story-richang-afterschool",
-		line = 0,
 		params = "",
-		id = 189,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_zhenlixueyuan_1",
+		line = 0,
 		pass_awards = 0,
+		id = 189,
 		trigger_type = {
 			3
 		},
@@ -4602,21 +4602,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[190] = {
-		pos_x = "",
 		name = "EPS-3帮手",
-		label_key = "",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG3",
 		type = 1,
 		change_prefab = "",
-		change_background = "star_level_bg_381",
-		en_name = "",
-		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG3",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "story-richang-afterschool",
-		line = 0,
 		params = "",
-		id = 190,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_381",
+		line = 0,
 		pass_awards = 0,
+		id = 190,
 		trigger_type = {
 			3
 		},
@@ -4625,21 +4625,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[191] = {
-		pos_x = "",
 		name = "EPS-4.1课后辅导",
-		label_key = "",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG4-1",
 		type = 1,
 		change_prefab = "",
-		change_background = "star_level_bg_501",
-		en_name = "",
-		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG4-1",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "story-richang-afterschool",
-		line = 0,
 		params = "",
-		id = 191,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_501",
+		line = 0,
 		pass_awards = 0,
+		id = 191,
 		trigger_type = {
 			5
 		},
@@ -4655,21 +4655,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[192] = {
-		pos_x = "",
 		name = "EPS-4.2天台的午餐时间",
-		label_key = "",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG4-2",
 		type = 1,
 		change_prefab = "",
-		change_background = "star_level_bg_605",
-		en_name = "",
-		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG4-2",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "story-richang-afterschool",
-		line = 0,
 		params = "",
-		id = 192,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_605",
+		line = 0,
 		pass_awards = 0,
+		id = 192,
 		trigger_type = {
 			5
 		},
@@ -4685,21 +4685,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[193] = {
-		pos_x = "",
 		name = "EPS-4.3伪装情侣",
-		label_key = "",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG4-3",
 		type = 1,
 		change_prefab = "",
-		change_background = "star_level_bg_178",
-		en_name = "",
-		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG4-3",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "story-richang-afterschool",
-		line = 0,
 		params = "",
-		id = 193,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_178",
+		line = 0,
 		pass_awards = 0,
+		id = 193,
 		trigger_type = {
 			5
 		},
@@ -4715,21 +4715,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[194] = {
-		pos_x = "",
 		name = "EPS-5圣杯的传闻",
-		label_key = "",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG5",
 		type = 1,
 		change_prefab = "",
-		change_background = "star_level_bg_130",
-		en_name = "",
-		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG5",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "story-richang-afterschool",
-		line = 0,
 		params = "",
-		id = 194,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_130",
+		line = 0,
 		pass_awards = 0,
+		id = 194,
 		trigger_type = {
 			6
 		},
@@ -4742,21 +4742,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[195] = {
-		pos_x = "",
 		name = "EPS-6许愿与怪物",
-		label_key = "",
+		story = "2079601",
 		type = 3,
 		change_prefab = "",
-		change_background = "star_level_bg_311",
-		en_name = "",
-		story = "2079601",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "story-richang-afterschool",
-		line = 0,
 		params = "",
-		id = 195,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_311",
+		line = 0,
 		pass_awards = 0,
+		id = 195,
 		trigger_type = {
 			3
 		},
@@ -4765,21 +4765,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[196] = {
-		pos_x = "",
 		name = "EPS-7舞会与抉择",
-		label_key = "",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG7",
 		type = 1,
 		change_prefab = "",
-		change_background = "star_level_bg_600",
-		en_name = "",
-		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG7",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "story-richang-afterschool",
-		line = 0,
 		params = "",
-		id = 196,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_600",
+		line = 0,
 		pass_awards = 0,
+		id = 196,
 		trigger_type = {
 			3
 		},
@@ -4788,21 +4788,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[197] = {
-		pos_x = "",
 		name = "EPS-8.1预演一曲",
-		label_key = "",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG8-1",
 		type = 1,
 		change_prefab = "",
-		change_background = "star_level_bg_600",
-		en_name = "",
-		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG8-1",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "story-richang-afterschool",
-		line = 0,
 		params = "",
-		id = 197,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_600",
+		line = 0,
 		pass_awards = 0,
+		id = 197,
 		trigger_type = {
 			5
 		},
@@ -4818,21 +4818,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[198] = {
-		pos_x = "",
 		name = "EPS-8.2裙摆之间",
-		label_key = "",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG8-2",
 		type = 1,
 		change_prefab = "",
-		change_background = "star_level_bg_178",
-		en_name = "",
-		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG8-2",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "story-richang-afterschool",
-		line = 0,
 		params = "",
-		id = 198,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_178",
+		line = 0,
 		pass_awards = 0,
+		id = 198,
 		trigger_type = {
 			5
 		},
@@ -4848,21 +4848,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[199] = {
-		pos_x = "",
 		name = "EPS-8.3旧梦巡礼",
-		label_key = "",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG8-3",
 		type = 1,
 		change_prefab = "",
-		change_background = "star_level_bg_381",
-		en_name = "",
-		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG8-3",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "story-richang-afterschool",
-		line = 0,
 		params = "",
-		id = 199,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_381",
+		line = 0,
 		pass_awards = 0,
+		id = 199,
 		trigger_type = {
 			5
 		},
@@ -4878,21 +4878,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[200] = {
-		pos_x = "",
 		name = "EPS-9毕业前夕",
-		label_key = "",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG9",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_zhenlixueyuan_2",
-		en_name = "",
-		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG9",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "story-richang-afterschool",
-		line = 0,
 		params = "",
-		id = 200,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_zhenlixueyuan_2",
+		line = 0,
 		pass_awards = 0,
+		id = 200,
 		trigger_type = {
 			6
 		},
@@ -4905,21 +4905,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[201] = {
-		pos_x = "",
 		name = "EPS-10她想留住的昨天",
-		label_key = "",
+		story = "2079602",
 		type = 3,
 		change_prefab = "",
-		change_background = "star_level_bg_177",
-		en_name = "",
-		story = "2079602",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "story-richang-afterschool",
-		line = 0,
 		params = "",
-		id = 201,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "star_level_bg_177",
+		line = 0,
 		pass_awards = 0,
+		id = 201,
 		trigger_type = {
 			3
 		},
@@ -4928,21 +4928,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[202] = {
-		pos_x = "",
 		name = "EPS-11.1第三次入学",
-		label_key = "",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG11-1",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_highschool_future",
-		en_name = "",
-		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG11-1",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "story-richang-afterschool",
-		line = 0,
 		params = "",
-		id = 202,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_highschool_future",
+		line = 0,
 		pass_awards = 0,
+		id = 202,
 		trigger_type = {
 			5
 		},
@@ -4958,21 +4958,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[203] = {
-		pos_x = "",
 		name = "EPS-11.2女皇的贴身保镖",
-		label_key = "",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG11-2",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_highschool_future",
-		en_name = "",
-		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG11-2",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "story-richang-afterschool",
-		line = 0,
 		params = "",
-		id = 203,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_highschool_future",
+		line = 0,
 		pass_awards = 0,
+		id = 203,
 		trigger_type = {
 			5
 		},
@@ -4988,21 +4988,21 @@ end)()
 		}
 	}
 	pg.base.activity_series_enemy_story[204] = {
-		pos_x = "",
 		name = "EPS-11.3起舞于明日",
-		label_key = "",
+		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG11-3",
 		type = 1,
 		change_prefab = "",
-		change_background = "bg_zhenlixueyuan_2",
-		en_name = "",
-		story = "ZHENLIXUEYUANDEZHUANXIAOSHENG11-3",
+		pos_x = "",
 		pos_y = "",
 		change_bgm = "story-richang-afterschool",
-		line = 0,
 		params = "",
-		id = 204,
 		icon = "",
+		label_key = "",
+		en_name = "",
+		change_background = "bg_zhenlixueyuan_2",
+		line = 0,
 		pass_awards = 0,
+		id = 204,
 		trigger_type = {
 			5
 		},

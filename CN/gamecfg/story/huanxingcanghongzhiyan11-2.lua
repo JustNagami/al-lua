@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_zhuiluo_2",
+			bgm = "battle-againstfate",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "穿越一片厚重的烟尘，周围的环境陡然变化，仿佛进入了一个全新的世界中。",
-			bgm = "battle-againstfate",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,10 +49,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9704050,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "难道幻境也是这个怪异世界的组成部分么……",
 			typewriter = {
 				speed = 0.05,
@@ -60,8 +60,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "抬头望去，此前只能听到声音的舰载机群，如今清晰可见。",
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "而舰载机群锁定的目标，是一只翱翔于天空中的巨鸟。",
@@ -82,8 +82,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "chongying_m_hangmu",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.75
@@ -102,12 +102,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_zhuiluo_2",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -153,8 +153,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "攻击没有起到效果，舰载机群在巨鸟的反击中顷刻消失了。",
@@ -180,10 +180,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9704050,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "这些怪物究竟是什么来路呢……",
 			typewriter = {
 				speed = 0.05,
@@ -191,8 +191,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "战斗的声音已经停止了。",
@@ -202,8 +202,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "刚才的舰载机似乎是最后一轮徒劳的攻势，海域中残骸遍地，战斗的结果已经显而易见。",
@@ -213,12 +213,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_zhuiluo_2",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -333,10 +333,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9704050,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "……不行，她的伤好严重，再打下去会没命的！",
 			typewriter = {
 				speed = 0.05,
@@ -344,8 +344,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "在仔细权衡自己当前的处境和敌人的危险性之前，身体先于大脑而行。",
@@ -355,12 +355,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_zhuiluo_2",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -406,8 +406,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "伴随着炮击声，少女的身影切入了战场——",

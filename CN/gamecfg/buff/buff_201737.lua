@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026信标BOSS 雷根斯堡meta 阶段式胜利效果",
 	init_effect = "",
+	name = "2026信标BOSS 雷根斯堡meta 阶段式胜利效果",
+	time = 0,
 	stack = 99,
 	id = 201737,
 	picture = "",
@@ -15,8 +15,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 1500
+				number = 1500,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -27,8 +27,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "torpedoPower",
-				number = 1500
+				number = 1500,
+				attr = "torpedoPower"
 			}
 		}
 	}

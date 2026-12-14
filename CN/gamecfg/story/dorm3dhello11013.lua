@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO11013",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO11013",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 10517,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_NewJersey_other/drom3d_NewJersey_hello13",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "wow！honey，你太会给我惊喜了！我刚刚还在想你呢，如果没有你，感觉今天冰激凌都会变得难吃呢！",
-			voice = "event:/dorm/drom3d_NewJersey_other/drom3d_NewJersey_hello13",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

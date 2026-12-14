@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DINGXIANGZHEDIE2",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DINGXIANGZHEDIE2",
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_port_ny_future",
-			stopbgm = true,
-			say = "窗外的景色如同画卷一般在玻璃之后倒退着。",
 			bgmDelay = 2,
 			bgm = "theme-dailyfuture",
+			stopbgm = true,
+			say = "窗外的景色如同画卷一般在玻璃之后倒退着。",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "映入眼中的一切除了都是从未见过的风景之外，没有任何其他异常之处。",
 			typewriter = {
@@ -38,8 +38,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "景色逼真、连续，又广大。既没有梦的缥缈，也不像是被设定好的虚拟场景。",
 			typewriter = {
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "或许……这一切就是真实的，而造成现状的原因可能真的与时空旅行有关吧。",
 			typewriter = {
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "在发散思维的过程中，轿车的速度已经逐渐放缓，最终停在了大学内的停车场中。",
 			typewriter = {
@@ -71,10 +71,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "老师，我们到了，请下车吧。",
 			painting = {
 				alpha = 0.3,
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "安洁就在这里么？",
 			typewriter = {
@@ -99,10 +99,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不，还要再向里面走一阵子，因为前面是步行街，没法开车过去，只能先停在这。",
 			painting = {
 				alpha = 0.3,
@@ -114,8 +114,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "下车之后环顾四周，作为一所大学，建筑的风格与布局都与印象中差别不大。",
 			typewriter = {
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_ny_future",
 			say = "和外面的摩天楼一样，校园之中也被安放了一些没见过的科技设备。不过作为一所大学来说————",
 			typewriter = {
@@ -143,10 +143,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊~博士今天来了之后第一句感叹的也是这个！",
 			painting = {
 				alpha = 0.3,
@@ -158,8 +158,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -168,12 +168,12 @@ return {
 			}
 		},
 		{
-			actor = 103260,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103260,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "也许是休息日的缘故？再加上现在蓬勃发展的虚拟娱乐产业的原因？",
 			painting = {
 				alpha = 0.3,
@@ -188,10 +188,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过空旷点也不是坏事，至少不用苦恼车子停到哪里了。",
 			painting = {
 				alpha = 0.3,
@@ -206,10 +206,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊，博士发消息来了，说她们已经忙完了，一会在一楼门口等我们。",
 			painting = {
 				alpha = 0.3,
@@ -221,12 +221,12 @@ return {
 			}
 		},
 		{
-			actor = 103260,
 			side = 2,
 			bgName = "bg_port_ny_future",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103260,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们也开始移动吧。跟紧我，老师。这个大学其实还是相当大的，小心别迷路了哦。",
 			painting = {
 				alpha = 0.3,
@@ -238,29 +238,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			stopbgm = true,
+			side = 2,
 			bgName = "bg_highschool_future",
-			nameColor = "#A9F548FF",
-			say = "一段时间后，我们在校史馆的楼下见到了正在等候的一行人。",
 			bgmDelay = 2,
 			bgm = "theme-schoolfuture",
+			nameColor = "#A9F548FF",
+			say = "一段时间后，我们在校史馆的楼下见到了正在等候的一行人。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -268,8 +268,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_highschool_future",
 			say = "她们中的大多数都与北安普敦一样，面孔虽然能很轻易地辨认，但衣着似乎又和记忆中的样子截然不同。",
 			typewriter = {
@@ -278,8 +278,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_highschool_future",
 			say = "不过那位站在最前面的女性……",
 			typewriter = {
@@ -288,13 +288,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "？？",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "？？",
+			hidePaintObj = true,
 			say = "哟，助手，你终于来了！",
 			painting = {
 				alpha = 0.3,
@@ -306,8 +306,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -326,13 +326,13 @@ return {
 			}
 		},
 		{
-			actorName = "安洁",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_highschool_future",
 			dir = 1,
 			optionFlag = 1,
 			actor = 900332,
-			nameColor = "#A9F548FF",
+			actorName = "安洁",
 			hidePaintObj = true,
 			say = "？这是什么表达“好久不见”的新型冷笑话么？",
 			painting = {
@@ -345,13 +345,13 @@ return {
 			}
 		},
 		{
-			actorName = "安洁",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_highschool_future",
 			dir = 1,
 			optionFlag = 2,
 			actor = 900332,
-			nameColor = "#A9F548FF",
+			actorName = "安洁",
 			hidePaintObj = true,
 			say = "……啊！这个人居然在装不认识我！",
 			painting = {
@@ -364,8 +364,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -374,13 +374,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "真是的，没去接你是因为飞机的错！飞机晚点了我也没办法嘛！",
 			painting = {
 				alpha = 0.3,
@@ -416,13 +416,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "唉，难道我就能阻止飞机晚点吗？说得好像飞机怎么跑我能决定一样。",
 			painting = {
 				alpha = 0.3,
@@ -434,8 +434,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_highschool_future",
 			say = "安洁摆出一副无可奈何的样子，但站在旁边的一行人却露出了奇妙的神色。",
 			typewriter = {
@@ -444,8 +444,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_highschool_future",
 			say = "看来事情不全是安洁说的这样。",
 			typewriter = {
@@ -457,10 +457,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……但是安洁，那架晚点的飞机不是你自己的专机么？",
 			painting = {
 				alpha = 0.3,
@@ -475,10 +475,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107270,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊，你还是说了呢……",
 			painting = {
 				alpha = 0.3,
@@ -490,13 +490,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "咳、不是说好不跟助手提这件事的么！",
 			painting = {
 				alpha = 0.3,
@@ -504,8 +504,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -521,10 +521,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "反正之后还要坐那架飞机走，瞒不住的吧？",
 			painting = {
 				alpha = 0.3,
@@ -536,13 +536,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "欸……糟糕…………",
 			painting = {
 				alpha = 0.3,
@@ -554,8 +554,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_highschool_future",
 			say = "…………原来如此。",
 			typewriter = {
@@ -570,8 +570,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_highschool_future",
 			say = "就算是专机有些时候也是会出现意外情况的。反正也没有等很久，不用太在意了。",
 			typewriter = {
@@ -580,8 +580,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_highschool_future",
 			say = "（倒不如说因为这样，多获得了一些收集情报的时间）",
 			typewriter = {
@@ -590,13 +590,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "没错没错，生活中总是像这样充满着意外的！不愧是通情达理的助手。",
 			painting = {
 				alpha = 0.3,
@@ -608,8 +608,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -621,10 +621,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没想到老师本人都替她开脱了~那这次就算咯~",
 			painting = {
 				alpha = 0.3,
@@ -639,10 +639,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107270,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "老师你这样做只会让博士变得越来越得意忘形，没有时间观念的问题也会越来越严重哦。",
 			painting = {
 				alpha = 0.3,
@@ -654,13 +654,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "助·手·都·说·不·在·意·了，兰利————",
 			painting = {
 				alpha = 0.3,
@@ -672,8 +672,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -691,10 +691,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107270,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "疼、疼疼疼疼，别突然捏我脸啊！",
 			painting = {
 				alpha = 0.3,
@@ -706,8 +706,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -722,13 +722,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "呼……本来想着好久没见了，我还准备了一整套帅气的开场白呢，现在全泡汤了。",
 			painting = {
 				alpha = 0.3,
@@ -743,10 +743,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "造成这一切的主要原因应该归结于……",
 			painting = {
 				alpha = 0.3,
@@ -758,13 +758,13 @@ return {
 			}
 		},
 		{
-			actorName = "安洁",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_highschool_future",
 			dir = 1,
 			fontsize = 60,
 			actor = 900332,
-			nameColor = "#A9F548FF",
+			actorName = "安洁",
 			hidePaintObj = true,
 			say = "嗯？",
 			painting = {
@@ -780,10 +780,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "归结于晚点的飞机！",
 			painting = {
 				alpha = 0.3,
@@ -795,8 +795,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -805,13 +805,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "嗯~没错，就是这样，这件事过去了！",
 			painting = {
 				alpha = 0.3,
@@ -823,13 +823,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "来，哈曼也别躲了~过来跟我的助手打个招呼。",
 			painting = {
 				alpha = 0.3,
@@ -841,13 +841,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "这个孩子叫哈曼，助手你也应该是第一次见这个孩子吧？",
 			painting = {
 				alpha = 0.3,
@@ -859,8 +859,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_highschool_future",
 			say = "（哈曼么……严格来说其实并不是第一次。）",
 			typewriter = {
@@ -872,10 +872,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101500,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哈…哈曼哪里有躲啦！……唔…助…助手好。",
 			painting = {
 				alpha = 0.3,
@@ -887,8 +887,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -900,10 +900,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107270,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不对哦，老师是安洁博士的助手，哈曼要说老师好才对。",
 			painting = {
 				alpha = 0.3,
@@ -918,10 +918,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101500,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸……是，老…老师好。",
 			painting = {
 				alpha = 0.3,
@@ -936,10 +936,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘿嘿，老师我跟你说，兰利她现在也是老师了哦。",
 			painting = {
 				alpha = 0.3,
@@ -954,10 +954,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107270,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "惭愧，我和老师您比起来还有很大的差距呢。",
 			painting = {
 				alpha = 0.3,
@@ -972,10 +972,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "老师，好久不见。最近您的研究还顺利么？",
 			painting = {
 				alpha = 0.3,
@@ -987,8 +987,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_highschool_future",
 			say = "…………………约克城。",
 			typewriter = {
@@ -997,8 +997,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_highschool_future",
 			say = "往昔的画面如同潮水般涌出。",
 			typewriter = {
@@ -1007,8 +1007,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_highschool_future",
 			say = "我依然记得在她进入封闭治疗前的最后一天，那个米色窗帘前面色苍白但依然面带微笑的身影。",
 			typewriter = {
@@ -1017,8 +1017,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_highschool_future",
 			say = "没想到在那日之后会在这里，以这种形式与约克城重逢……",
 			typewriter = {
@@ -1030,10 +1030,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………？老师您有什么不舒服的地方么？",
 			painting = {
 				alpha = 0.3,
@@ -1045,8 +1045,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_highschool_future",
 			say = "也许是因为旅途劳累的关系吧……我没事。",
 			typewriter = {
@@ -1061,12 +1061,12 @@ return {
 			}
 		},
 		{
-			actor = 107100,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107100,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，好久不见~",
 			painting = {
 				alpha = 0.3,
@@ -1078,13 +1078,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "OK，那么招呼也都打完了，该继续推进我们的下一项日程了。",
 			painting = {
 				alpha = 0.3,
@@ -1096,8 +1096,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1109,10 +1109,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "下一项日程我记得是，博士要和老师一起去跟加菲尔德将军开会？",
 			painting = {
 				alpha = 0.3,
@@ -1124,13 +1124,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "不错~但那是下一项重要日程，而不是下一项日程！",
 			painting = {
 				alpha = 0.3,
@@ -1142,13 +1142,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "哼哼哼，大家难得出来一次，我想带大家逛逛我的母校。",
 			painting = {
 				alpha = 0.3,
@@ -1160,13 +1160,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "所以我把跟加菲尔德的会安排到明天了，空出了一段额外时间。",
 			painting = {
 				alpha = 0.3,
@@ -1178,13 +1178,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "大家可以在这里尽情闲逛，到明天之前的所有时间都是——休假！",
 			painting = {
 				alpha = 0.3,
@@ -1205,10 +1205,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哇哦……不愧是安洁！安排得真周到！",
 			painting = {
 				alpha = 0.3,
@@ -1220,8 +1220,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1239,10 +1239,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那我们首先从哪里开始呢？",
 			painting = {
 				alpha = 0.3,
@@ -1254,13 +1254,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "让我想想……快到午饭时间了，我有一家以前上学的时候很爱吃的店，不知道是不是还开着。",
 			painting = {
 				alpha = 0.3,
@@ -1272,13 +1272,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "如果还开着的话，我们就过去先吃个午饭。",
 			painting = {
 				alpha = 0.3,
@@ -1290,13 +1290,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "之后的话，可以去逛逛纪念品街，看看电影之类的也可以考虑哦？",
 			painting = {
 				alpha = 0.3,
@@ -1311,10 +1311,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107270,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那我们就先去吃饭，等吃饱之后再计划后面的行程吧。",
 			painting = {
 				alpha = 0.3,
@@ -1326,12 +1326,12 @@ return {
 			}
 		},
 		{
-			actor = 107270,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107270,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "博士，店名发我一下，我来帮您查一查它现在的情况。",
 			painting = {
 				alpha = 0.3,
@@ -1343,13 +1343,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "好哦，店名是——葛莱娜泰（Granate）。",
 			painting = {
 				alpha = 0.3,
@@ -1361,12 +1361,12 @@ return {
 			}
 		},
 		{
-			actor = 107270,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107270,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "葛莱娜泰是么，了解。",
 			painting = {
 				alpha = 0.3,
@@ -1378,8 +1378,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_highschool_future",
 			say = "在谈话之中……突然注意到一件事。",
 			typewriter = {
@@ -1394,13 +1394,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "啊，那孩子没跟你说么？坏了坏了，肯定是忙晕了……",
 			painting = {
 				alpha = 0.3,
@@ -1412,13 +1412,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "她在准备明天测试的事，要到晚些时候才能跟我们汇合。",
 			painting = {
 				alpha = 0.3,
@@ -1430,13 +1430,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "唉~真是太惨了，这次休假她赶不上咯。",
 			painting = {
 				alpha = 0.3,
@@ -1448,13 +1448,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "不过你倒是提醒我了，一会买纪念品的时候也得给她带一个才是。",
 			painting = {
 				alpha = 0.3,
@@ -1466,12 +1466,12 @@ return {
 			}
 		},
 		{
-			actor = 107270,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107270,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "博士，那家店还在，而且正在营业中。",
 			painting = {
 				alpha = 0.3,
@@ -1483,13 +1483,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#A9F548FF",
-			bgName = "bg_highschool_future",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "安洁",
 			side = 2,
+			bgName = "bg_highschool_future",
+			dir = 1,
+			actor = 900332,
+			actorName = "安洁",
+			hidePaintObj = true,
 			say = "太好了，那大家就跟我一起出发吧~",
 			painting = {
 				alpha = 0.3,
@@ -1501,8 +1501,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1514,10 +1514,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哈曼，跟紧我们别走丢哦。",
 			painting = {
 				alpha = 0.3,
@@ -1529,12 +1529,12 @@ return {
 			}
 		},
 		{
-			actor = 101500,
-			side = 2,
 			bgName = "bg_highschool_future",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 101500,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哈，哈曼才不会走丢呢！",
 			painting = {
 				alpha = 0.3,
@@ -1546,8 +1546,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

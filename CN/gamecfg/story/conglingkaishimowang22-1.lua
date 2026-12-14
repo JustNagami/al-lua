@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_6",
-			say = "魔王军械库——戴蒙赫勒（Dämonenhöhle）魔窟。",
 			bgm = "theme-shallowoftheworld",
+			say = "魔王军械库——戴蒙赫勒（Dämonenhöhle）魔窟。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_6",
 			say = "一座位于炎狱湖的中心的魔王军战略要地。",
 			typewriter = {
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_6",
 			say = "炎狱湖中终年流淌的灼热岩浆包围着这处堡垒，成为了无数进攻者的噩梦。",
 			typewriter = {
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_6",
 			say = "而由巨龙领主统帅的天空猎杀队则以此为基地，永无止境的袭扰着守望长城。",
 			typewriter = {
@@ -62,11 +62,11 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "bg_camelot_6",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "……这一切，该在今天结束了。",
 			painting = {
@@ -79,11 +79,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_camelot_6",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "又见面了啊，手下败将。",
@@ -97,11 +97,11 @@ return {
 			}
 		},
 		{
-			actor = 201371,
 			side = 2,
 			bgName = "bg_camelot_6",
 			factiontag = "药剂师",
 			dir = 1,
+			actor = 201371,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "上次让你夹着尾巴跑了，这次可不会让你再跑一次了哦~",
@@ -117,9 +117,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_camelot_6",
 			factiontag = "巨龙领主",
 			dir = 1,
+			bgName = "bg_camelot_6",
 			actor = 403022,
 			nameColor = "#FF9B93",
 			say = "哈啊？……你们是认真的么？",
@@ -132,17 +132,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -150,11 +150,11 @@ return {
 			}
 		},
 		{
-			actor = 403022,
 			side = 2,
 			bgName = "bg_camelot_6",
 			factiontag = "巨龙领主",
 			dir = 1,
+			actor = 403022,
 			nameColor = "#FF9B93",
 			say = "我承认，上次守望城墙之战的失败是我大意了。",
 			painting = {
@@ -185,11 +185,11 @@ return {
 			}
 		},
 		{
-			actor = 202341,
 			side = 2,
 			bgName = "bg_camelot_6",
 			factiontag = "神官",
 			dir = 1,
+			actor = 202341,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没错。怎么，你怕了么？",
@@ -203,11 +203,11 @@ return {
 			}
 		},
 		{
-			actor = 202341,
 			side = 2,
 			bgName = "bg_camelot_6",
 			factiontag = "神官",
 			dir = 1,
+			actor = 202341,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "要是怕了的话就赶快投降吧~",
@@ -275,8 +275,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "黑暗骑士啾莱姆",
+			side = 2,
 			bgName = "bg_camelot_6",
 			nameColor = "#FF9B93",
 			say = "Dark啾——Dark啾——！",
@@ -286,8 +286,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 2,
 					name = "jiulaimu_zhanlie",
+					time = 2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -304,9 +304,9 @@ return {
 					}
 				},
 				{
-					delay = 0.3,
 					name = "jiulaimu_zhanlie",
 					time = 2,
+					delay = 0.3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -323,9 +323,9 @@ return {
 					}
 				},
 				{
-					delay = 0.7,
 					name = "jiulaimu_zhanlie",
 					time = 2,
+					delay = 0.7,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -346,9 +346,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_camelot_6",
 			factiontag = "神官",
 			dir = 1,
+			bgName = "bg_camelot_6",
 			actor = 236031,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -362,17 +362,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -398,27 +398,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
-			say = "伴随着悠扬的号角声，我们向着远方的魔物大军主动发起了冲锋。",
 			bgm = "theme-tempest",
+			say = "伴随着悠扬的号角声，我们向着远方的魔物大军主动发起了冲锋。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -426,8 +426,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			say = "自然——发起冲锋的不止我们六人。",
 			typewriter = {
@@ -436,8 +436,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			say = "海潮声此起彼伏，一个又一个海盗亡灵，一艘又一艘幽灵船加入了冲锋的军势。",
 			typewriter = {
@@ -446,8 +446,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			say = "冲锋每一秒都比前一秒更浩大，更喧哗。",
 			typewriter = {
@@ -528,11 +528,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
-			bgName = "star_level_bg_525",
 			factiontag = "开拓与冒险之神",
 			dir = 1,
+			bgName = "star_level_bg_525",
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			say = "是啊是啊，我还没做过这么有趣的事呢！",
 			painting = {
@@ -544,17 +544,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.25,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = false,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -580,11 +580,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "开拓与冒险之神",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			say = "没错没错~大家好久不见呀~",
 			painting = {
@@ -615,11 +615,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "开拓与冒险之神",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			say = "没想到竟然赶上了这么有趣的场面！",
 			painting = {
@@ -650,11 +650,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "开拓与冒险之神",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			say = "这场狂欢盛会也算我一个吧~",
 			painting = {

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_182",
+			bgm = "story-fantasyland-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "随着噩梦的消散，游乐园中的景象又恢复了以往的模样。",
-			bgm = "story-fantasyland-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "园内的灯光已然亮起，将整个游乐园笼罩在一片梦幻般的光晕中",
@@ -47,10 +47,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "竟已入夜了么……",
 			typewriter = {
 				speed = 0.05,
@@ -74,10 +74,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "吾只是……",
 			typewriter = {
 				speed = 0.05,
@@ -100,10 +100,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_182",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咳……是汝这么想的，吾可什么都没说。",
 			typewriter = {
 				speed = 0.05,
@@ -111,8 +111,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			say = "大约是被我说中心思，{namecode:74:长门}有些不好意思地偏过头去。",
@@ -234,8 +234,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "众人",
+			side = 2,
 			bgName = "star_level_bg_182",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -246,27 +246,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_610",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_610",
 			say = "梦幻乐园·夜间·水上乐园区域",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -277,10 +277,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_610",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900455,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哦~看来你们已经解决了那些奇怪的事情？",
 			typewriter = {
 				speed = 0.05,
@@ -296,10 +296,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_610",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900455,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那正好，陪本小姐一起玩儿吧？尤其是你！指挥官！",
 			typewriter = {
 				speed = 0.05,
@@ -307,14 +307,14 @@ return {
 			}
 		},
 		{
-			actor = 900455,
 			side = 2,
 			bgName = "star_level_bg_610",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "本小姐可是在这里等了你一整天……",
 			fontsize = 24,
+			actor = 900455,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "本小姐可是在这里等了你一整天……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -324,10 +324,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_610",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900455,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "白天的时候居然没找到本小姐，真是的！现在快来陪本小姐，本小姐就原谅你！",
 			typewriter = {
 				speed = 0.05,
@@ -369,10 +369,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_610",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900455,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "喂喂！什么意思嘛！",
 			typewriter = {
 				speed = 0.05,
@@ -421,13 +421,13 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "star_level_bg_610",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵呵呵……那{namecode:91:赤城}就暂且忍耐，等待着指挥官了♡",
 			typewriter = {
 				speed = 0.05,
@@ -486,10 +486,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_610",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……不过夜间的水上乐园，{namecode:161:天城}先前倒是少有机会体验。",
 			typewriter = {
 				speed = 0.05,
@@ -500,10 +500,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_610",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307151,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不如……？",
 			typewriter = {
 				speed = 0.05,
@@ -537,8 +537,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_610",
 			hidePaintObj = true,
 			say = "冲一脸期待的少女们点了点头后，便和她们走向了泳池中央的巨大滑梯。",
@@ -548,27 +548,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_610",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_610",
 			say = "在水上乐园尽情游玩过后，一行人擦干了头发，换上了干净衣服。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -592,10 +592,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_610",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "刚刚的话题和打水仗都有点刺激呢，要不要去坐旋转木马放松一下~？",
 			typewriter = {
 				speed = 0.05,
@@ -616,8 +616,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_610",
 			hidePaintObj = true,
 			say = "在征求了大家的意见后，果断朝着旋转木马的方向继续前进。",
@@ -627,8 +627,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_610",
 			hidePaintObj = true,
 			say = "伴随着悦耳的音乐，能看到旋转木马在灯光下缓缓旋转，以及旋转木马上的身影——",
@@ -653,10 +653,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_610",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900457,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯？主人……还有重樱的诸位，都是来乘坐旋转木马的么。",
 			typewriter = {
 				speed = 0.05,
@@ -664,8 +664,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_610",
 			hidePaintObj = true,
 			say = "格罗斯特说着，轻巧地从旋转木马上翻身跃下，稳稳地降落到我面前，行了个礼。",
@@ -678,10 +678,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_610",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900457,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "方才的是危险动作，请勿模仿。",
 			typewriter = {
 				speed = 0.05,
@@ -702,8 +702,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_610",
 			hidePaintObj = true,
 			say = "少女微微一笑，以更加轻灵的方式跃上了旋转木马。",
@@ -716,10 +716,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_610",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900457,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:92:加贺}小姐……",
 			typewriter = {
 				speed = 0.05,
@@ -765,8 +765,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_610",
 			hidePaintObj = true,
 			say = "待设施安全停下后，大家陆续坐上了旋转木马。",
@@ -776,8 +776,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_610",
 			hidePaintObj = true,
 			say = "之后随着重新启动的木马缓缓转动，享受着这温馨的时刻。",
@@ -787,8 +787,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_610",
 			hidePaintObj = true,
 			say = "一圈结束，就在大家思考接下来要去何处时，夜空中绽放出第一朵烟花。",
@@ -798,12 +798,12 @@ return {
 			}
 		},
 		{
-			actor = 302260,
 			side = 2,
 			bgName = "star_level_bg_610",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 302260,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊，第一轮烟花表演开始了……！",
 			typewriter = {
 				speed = 0.05,
@@ -811,8 +811,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -821,8 +821,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_610",
 			hidePaintObj = true,
 			say = "{namecode:233:绫濑}的话音刚落，更多的烟花接连升空。",
@@ -832,8 +832,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_610",
 			hidePaintObj = true,
 			say = "五彩缤纷的光芒交织在一起，将夜空装点得如梦似幻。",
@@ -856,8 +856,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_610",
 			hidePaintObj = true,
 			say = "脚步声被淹没在烟花绽放时所发出的巨响之中，我完全没注意到皇家方舟的靠近。",
@@ -879,12 +879,12 @@ return {
 			}
 		},
 		{
-			actor = 202340,
 			side = 2,
 			bgName = "star_level_bg_610",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202340,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "错啦！不是皇家方舟在找哦！",
 			typewriter = {
 				speed = 0.05,
@@ -892,8 +892,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -915,12 +915,12 @@ return {
 			}
 		},
 		{
-			actor = 202340,
 			side = 2,
 			bgName = "star_level_bg_610",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202340,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这第一轮烟花表演，指挥官可不能缺席哦~！",
 			typewriter = {
 				speed = 0.05,
@@ -928,8 +928,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

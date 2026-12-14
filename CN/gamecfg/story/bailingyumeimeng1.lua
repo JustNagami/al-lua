@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "BAILINGYUMEIMENG1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "BAILINGYUMEIMENG1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"白领与美梦\n\n<size=45>高效工作时间</size>",
@@ -17,8 +17,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			sequence = {
 				{
 					"<size=51>「这里是在梦的世界中发生的故事。」</size>",
@@ -35,13 +35,13 @@ return {
 			}
 		},
 		{
-			side = 2,
+			say = "碧蓝航线科技有限公司·公司总部大楼",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
-			bgm = "theme-schoolfuture",
+			side = 2,
 			bgmDelay = 1,
-			say = "碧蓝航线科技有限公司·公司总部大楼",
+			bgm = "theme-schoolfuture",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -358,11 +358,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			withoutActorName = true,
 			side = 2,
 			bgName = "star_level_bg_169",
 			spine = true,
-			withoutActorName = true,
+			dir = 1,
 			actor = 203011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -396,11 +396,11 @@ return {
 			}
 		},
 		{
-			actor = 203011,
 			side = 2,
 			bgName = "star_level_bg_169",
 			spine = true,
 			dir = 1,
+			actor = 203011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……",
@@ -452,11 +452,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			withoutActorName = true,
 			side = 2,
 			bgName = "star_level_bg_169",
 			spine = true,
-			withoutActorName = true,
+			dir = 1,
 			actor = 203011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,

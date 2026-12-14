@@ -4,18 +4,18 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
-			bgm = "story-richang-2",
+			side = 2,
 			say = "边境城镇·铁匠铺",
+			bgm = "story-richang-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			actorName = "系统提示",
+			side = 2,
 			nameColor = "#A9F548FF",
 			say = "为了迎接更加困难的战斗，首先强化一下装备吧。",
 			typewriter = {
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "系统提示",
+			side = 2,
 			nameColor = "#A9F548FF",
 			say = "失去了金钱100G，当前剩余金钱100G，获得了道具 战士之斧+1。",
 			typewriter = {
@@ -83,17 +83,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "系统提示",
+			side = 2,
 			nameColor = "#A9F548FF",
 			say = "失去了金钱100G，当前剩余金钱0G，失去了道具 战士之斧+1。",
 			typewriter = {
@@ -160,17 +160,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -214,8 +214,8 @@ return {
 			expression = 7,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 431232,
 			dir = 1,
+			actor = 431232,
 			say = "…………我，我的战士之斧碎掉了？！",
 			painting = {
 				alpha = 0.3,
@@ -230,8 +230,8 @@ return {
 			expression = 6,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 431232,
 			dir = 1,
+			actor = 431232,
 			say = "钱包也……归零了？！",
 			painting = {
 				alpha = 0.3,
@@ -246,8 +246,8 @@ return {
 			expression = 3,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 431232,
 			dir = 1,
+			actor = 431232,
 			say = "啊哈、哈、哈…………",
 			painting = {
 				alpha = 0.3,
@@ -262,8 +262,8 @@ return {
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 431232,
 			dir = 1,
+			actor = 431232,
 			say = "接下来要重新开始赚钱了啊……呜呜呜…………",
 			painting = {
 				alpha = 0.3,

@@ -1,17 +1,17 @@
 return {
-	id = "MAOZIHUODONG11",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "MAOZIHUODONG11",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 102090,
 			nameColor = "#a9f548",
 			side = 2,
-			bgm = "bgm-cccp3",
 			dir = 1,
 			say = "前方发现一支塞壬精英舰队，旗舰是…执行者II型么？",
+			bgm = "bgm-cccp3",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "太好了，这支舰队可以作为突破口，突破这处薄弱点继续前进吧！",
 			typewriter = {
 				speed = 0.05,
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "嗯？周围突然变亮了，那个是……",
 			typewriter = {
 				speed = 0.05,
@@ -66,8 +66,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			say = "不、不好！那是塞壬瞄准后方的攻击！指挥官小心！！",
 			typewriter = {
 				speed = 0.05,
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "超远距离狙击？！糟了！",
 			typewriter = {
 				speed = 0.05,
@@ -92,10 +92,10 @@ return {
 			}
 		},
 		{
-			actor = 105140,
 			side = 2,
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 105140,
+			nameColor = "#a9f548",
 			say = "啊啊啊啊啊啊啊啊啊啊啊啊啊！休想得逞！！！！！",
 			flashout = {
 				dur = 0.5,
@@ -122,11 +122,11 @@ return {
 			}
 		},
 		{
-			say = "南达科他径直冲向高速袭来的光束，火花与雷鸣在她的盾牌上剧烈的滚动着",
 			side = 2,
 			bgName = "bg_cccp_1",
 			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			say = "南达科他径直冲向高速袭来的光束，火花与雷鸣在她的盾牌上剧烈的滚动着",
 			flashout = {
 				dur = 0.25,
 				alpha = {
@@ -189,8 +189,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "南达科他",
+			side = 1,
 			bgName = "bg_cccp_1",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -205,8 +205,8 @@ return {
 			}
 		},
 		{
-			side = 0,
 			actorName = "水星纪念",
+			side = 0,
 			bgName = "bg_cccp_1",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -221,9 +221,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_cccp_1",
+			dir = 1,
 			say = "因为水星纪念及时接管了控制权，指挥舰得以在千钧一发之际错开了攻击",
 			typewriter = {
 				speed = 0.05,
@@ -235,9 +235,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_cccp_1",
+			dir = 1,
 			say = "可是，如果没有南达科他的盾牌，光束接下来将会直接命中错失了躲闪时机的水星纪念",
 			typewriter = {
 				speed = 0.05,
@@ -249,8 +249,8 @@ return {
 			}
 		},
 		{
-			side = 0,
 			actorName = "水星纪念",
+			side = 0,
 			bgName = "bg_cccp_1",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -265,8 +265,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "南达科他",
+			side = 1,
 			bgName = "bg_cccp_1",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -283,9 +283,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			actor = 107030,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "刚刚到底发生了什么事…？！南达科他，汇报损伤情况！",
 			typewriter = {
 				speed = 0.05,
@@ -297,8 +297,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -324,9 +324,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			actor = 107030,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "仅仅吃了一下攻击就导致了战列舰的电力系统故障？！",
 			typewriter = {
 				speed = 0.05,
@@ -338,8 +338,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -363,8 +363,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "竟然是伪装成旧型的新型号？！",
 			typewriter = {
 				speed = 0.05,
@@ -382,8 +382,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "竟然是伪装成旧型的新型号？！",
 			painting = {
 				alpha = 0.3,

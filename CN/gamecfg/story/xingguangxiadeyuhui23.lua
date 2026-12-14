@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			bgm = "theme-akagi-meta",
@@ -28,27 +28,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_5",
 			say = "三色蝴蝶构成的圆环隔绝了内外，其中似乎形成了一处独立的空间。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -56,27 +56,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_port_niuyue",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_port_niuyue",
 			say = "港口中，一艘艘货船忙碌地穿梭着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -114,11 +114,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_port_niuyue",
 			factiontag = "追踪指针",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "并非如此，这只是我们从阵法之中看到的景象。",
@@ -143,11 +143,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_port_niuyue",
 			factiontag = "追踪指针",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "如何，心中有感应么？",
@@ -157,11 +157,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_port_niuyue",
 			factiontag = "引导标记",
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我什么都没感觉出来……",
@@ -186,10 +186,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_5",
 			hidePaintObj = true,
+			side = 2,
 			say = "一股金光从天而降，而后以{namecode:91:赤城}为中心向外形成了一道向外扩散的冲击波。",
 			typewriter = {
 				speed = 0.05,
@@ -207,10 +207,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_5",
 			hidePaintObj = true,
+			side = 2,
 			say = "转瞬间，忙碌的NY港就如同泡沫般消散了。",
 			typewriter = {
 				speed = 0.05,
@@ -243,11 +243,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "star_level_bg_5",
 			factiontag = "追踪指针",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "因为搜索结束，我把区域被排除了而已……",
@@ -272,11 +272,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "star_level_bg_5",
 			factiontag = "引导标记",
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……",
@@ -301,27 +301,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_xiangting_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_xiangting_3",
 			say = "混乱的天象在这片海域中肆虐着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -359,11 +359,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_xiangting_3",
 			factiontag = "引导标记",
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……没有。",
@@ -373,12 +373,12 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "star_level_bg_5",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "继续。",
 			typewriter = {
 				speed = 0.05,
@@ -396,9 +396,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_luoxuan_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "薄暮中，岛屿上的亮光闪烁着。",
 			typewriter = {
@@ -406,17 +406,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -449,11 +449,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_luoxuan_2",
 			factiontag = "引导标记",
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "要是以后再有军事调动……",
@@ -543,11 +543,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "star_level_bg_5",
 			factiontag = "追踪指针",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呵……自然是加快些速度。",
@@ -572,27 +572,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_tieyiqingfeng_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_tieyiqingfeng_2",
 			say = "高空下，帕克菲克洋诸{namecode:18:岛风}光一览无余。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -615,8 +615,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -640,11 +640,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
 			factiontag = "引导标记",
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……你的脸色好差，没事吧？！",
@@ -669,8 +669,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -739,11 +739,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
 			factiontag = "追踪指针",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在哪里！",
@@ -783,11 +783,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_2",
 			factiontag = "追踪指针",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "走！",
@@ -807,9 +807,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_map_northsea",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "凌冽的寒风裹挟着冰霜肆虐着。",
 			typewriter = {
@@ -817,17 +817,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -875,11 +875,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_map_northsea",
 			factiontag = "追踪指针",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "缩小范围继续找！",
@@ -899,28 +899,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_cccpv2_2",
+			bgm = "deepblue-image",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "幽蓝下，冰块般的巨大立方体静静陈列在海床上。",
-			bgm = "deepblue-image",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -938,11 +938,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_cccpv2_2",
 			factiontag = "引导标记",
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……这里是什么地方？",
@@ -967,11 +967,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_cccpv2_2",
 			factiontag = "追踪指针",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "难道是水面下的镜面海域……？",
@@ -1006,11 +1006,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_cccpv2_2",
 			factiontag = "追踪指针",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "咳、看来是找对地方了……继续。",
@@ -1030,11 +1030,11 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
-			bgName = "bg_cccpv2_10",
 			factiontag = "引导标记",
 			dir = 1,
+			bgName = "bg_cccpv2_10",
+			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "咦……这次周围没有发生变化！",
@@ -1043,17 +1043,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1091,11 +1091,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_cccpv2_10",
 			factiontag = "追踪指针",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呵……让我看看下面究竟藏了些什么东西。",
@@ -1135,11 +1135,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_cccpv2_10",
 			factiontag = "追踪指针",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "开门、！",
@@ -1194,28 +1194,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yuhui_4",
+			bgm = "story-ironblood-strong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "星光下，战火熊熊燃烧着。",
-			bgm = "story-ironblood-strong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1248,11 +1248,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_yuhui_4",
 			factiontag = "追踪指针",
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "咳、走！",
@@ -1262,28 +1262,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_147",
+			bgm = "theme-themagiciani",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "明亮的阳光洒在桌椅上，带来了温暖的气息。",
-			bgm = "theme-themagiciani",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0

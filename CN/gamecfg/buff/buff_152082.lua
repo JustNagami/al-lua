@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 152081,
-				target = "TargetAllHelp",
-				killer = "self"
+				killer = "self",
+				target = "TargetAllHelp"
 			}
 		},
 		{
@@ -18,8 +18,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 152081,
-				target = "TargetAllHelp",
-				killer = "child"
+				killer = "child",
+				target = "TargetAllHelp"
 			}
 		}
 	},
@@ -33,14 +33,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 152082,
 	picture = "",
 	desc = "",
 	stack = 10,
-	id = 152082,
+	color = "red",
 	icon = 152080,
 	last_effect = ""
 }

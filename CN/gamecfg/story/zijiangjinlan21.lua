@@ -1,21 +1,21 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "ZIJIANGJINLAN21",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "ZIJIANGJINLAN21",
 	fadein = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_wuzang_bg11",
+			nameColor = "#A9F548FF",
+			bgm = "musashi-1",
 			stopbgm = true,
 			say = "大棋盘·{namecode:91}控制区 第七回合",
-			bgm = "musashi-1",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -39,8 +39,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_wuzang_bg11",
-			actor = 306070,
 			dir = 1,
+			actor = 306070,
 			nameColor = "#A9F548FF",
 			say = "太好了，{namecode:91}前辈准备的事件「技术革新」终于触发了！本回合，拥有最多舰载机武器的我们将处于巨大的优势中。",
 			painting = {
@@ -88,8 +88,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg11",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			say = "{namecode:79}后退至E6，把{namecode:82}进攻中心据点的通道留出来。",
 			painting = {
@@ -102,11 +102,11 @@ return {
 			}
 		},
 		{
-			actor = 305020,
 			side = 2,
 			bgName = "bg_wuzang_bg11",
-			nameColor = "#A9F548FF",
 			dir = 1,
+			actor = 305020,
+			nameColor = "#A9F548FF",
 			say = "欸~~救命呀~~~我已经在中间吃了好几轮伤害了，快不行了！",
 			painting = {
 				alpha = 0.3,
@@ -126,8 +126,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_wuzang_bg11",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			say = "别以为我看不到你的状态栏，技能一个没用过，损伤也还不到三成，给我老实呆在里面。",
 			painting = {
@@ -159,8 +159,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_wuzang_bg11",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			say = "{namecode:5}的话，很不幸，你的所有撤离通道都被封死了，暂时先呆在原地，等待后续指令。",
 			painting = {
@@ -210,8 +210,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_wuzang_bg11",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			say = "呵呵，总之，中心据点的战斗就由我们先打响吧~",
 			painting = {
@@ -224,8 +224,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuzang_bg11",
 			say = "大棋盘·{namecode:82}控制区 第七回合",
 			typewriter = {
@@ -233,17 +233,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -270,8 +270,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg11",
-			actor = 305110,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
 			say = "{namecode:70}，你觉得{namecode:91}为什么要让{namecode:79}撤退，把E5这个接触点留空给我们？",
 			painting = {
@@ -287,8 +287,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg11",
-			actor = 304010,
 			dir = 1,
+			actor = 304010,
 			nameColor = "#A9F548FF",
 			say = "也许是因为我们彻底控制了边界，她害怕过于冒进致使{namecode:79}也像{namecode:39}{namecode:5}那样陷入死地？",
 			painting = {
@@ -368,8 +368,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg11",
-			actor = 305110,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
 			say = "{namecode:73}进入E5保持与中心据点的接触，之后与{namecode:70}一同对位于中心区域的塔进行一轮试探性进攻。",
 			painting = {
@@ -401,8 +401,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_wuzang_bg11",
-			actor = 303100,
 			dir = 1,
+			actor = 303100,
 			nameColor = "#A9F548FF",
 			say = "欸？我不参与吗？大前辈，这个边界据点只靠你们打不掉啊……？",
 			painting = {
@@ -418,8 +418,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg11",
-			actor = 305110,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
 			say = "这正是关键。在我们结束之后，边界据点就能让{namecode:74}用最小的代价将其收下。",
 			painting = {

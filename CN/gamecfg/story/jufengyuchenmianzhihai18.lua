@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv2_cg7",
+			bgm = "theme-ganjisawai",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "冈依沙瓦号座舰的舰长室中，一场颇具浪漫气息的晚宴正在进行中。",
-			bgm = "theme-ganjisawai",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "典雅又华丽的船舱中，丰盛的晚餐已经备好了。",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "烛光摇曳，伴随着不知名香料的气息，屋内充满了神秘的氛围。",
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "不过——",
@@ -120,12 +120,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv2_cg7",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -171,8 +171,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "船外，密集的炮火正在无情轰炸着陷入黑暗的大海。",
@@ -289,8 +289,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "姑且拿起摆放在餐桌上的小餐包尝了一口。",
@@ -503,12 +503,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_jufengv2_cg7",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -554,8 +554,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "如同展示力量一般，一轮齐射在海面上引起了夺目的火光。",
@@ -852,8 +852,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "少女故作无辜地耸了耸肩。",
@@ -897,8 +897,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "当听到“放松”这两个字的时候，无尽的倦意忽然涌起。",
@@ -956,8 +956,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "少女露出了一个甜美的笑容。",
@@ -967,9 +967,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg7",
-			mode = 8,
 			nextBgName = "bg_jufengv2_cg7",
+			mode = 8,
+			bgName = "bg_jufengv2_cg7",
 			blurTimeFactor = {
 				1,
 				1
@@ -990,8 +990,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg7",
 			hidePaintObj = true,
 			say = "眼皮沉重到无法抬起，视野中的一切正在变得模糊不清。",
@@ -1018,8 +1018,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "意识逐渐远去之时，似乎先一步落入了一个温暖而柔软的怀抱中。",
@@ -1028,17 +1028,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1061,12 +1061,12 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
-			nameColor = "#A9F548FF",
 			factiontag = "浮动宝库",
 			dir = 1,
 			blackBg = true,
+			actor = 9600070,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "无需告别之语。",
 			typewriter = {

@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO22004",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO22004",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 20707,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_implacable_hello4/drom3d_implacable_hello4",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "衣领有些歪了哦~请靠过来些，让我为你理好……",
-			voice = "event:/dorm/drom3d_implacable_hello4/drom3d_implacable_hello4",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

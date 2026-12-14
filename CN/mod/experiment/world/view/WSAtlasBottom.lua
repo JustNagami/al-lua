@@ -1,16 +1,16 @@
 local var_0_0 = class("WSAtlasBottom", import("...BaseEntity"))
 
 var_0_0.Fields = {
+	btnShop = "userdata",
 	rtBg = "userdata",
-	transform = "userdata",
-	btnBoss = "userdata",
 	btnOverview = "userdata",
-	btnCollection = "userdata",
-	rtButton = "userdata",
+	transform = "userdata",
 	wsTimer = "table",
+	rtButton = "userdata",
+	btnBoss = "userdata",
 	comSilder = "userdata",
 	twId = "number",
-	btnShop = "userdata",
+	btnCollection = "userdata",
 	btnDailyTask = "userdata"
 }
 var_0_0.EventUpdateScale = "WSAtlasBottom.EventUpdateScale"

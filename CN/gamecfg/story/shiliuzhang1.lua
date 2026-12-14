@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
-			blackBg = true,
 			typewriterTime = 0.02,
+			blackBg = true,
 			bgm = "musashi-2",
 			sequence = {
 				{
@@ -26,10 +26,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
-			say = "\t指挥官，我方水下支援舰队已经发现敌方高威胁目标，开始进行攻击。",
+			side = 2,
 			hidePaintObj = true,
+			say = "\t指挥官，我方水下支援舰队已经发现敌方高威胁目标，开始进行攻击。",
 			effects = {
 				{
 					active = true,

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"大海之音\n\n<size=45>二 露营之家</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_597",
+			bgm = "theme-SeaAndSun-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "时间无声流逝，落日将天空染成了漂亮的橙色。",
-			bgm = "theme-SeaAndSun-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "珍珠号检视着最后一处摊位上的商品，有些遗憾地摇了摇头。",
@@ -145,8 +145,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "说到这里，她突然愣住了，总是带着微笑的脸上闪过了一丝惊愕。",
@@ -198,26 +198,26 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_597",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 9600140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊……真的开走了……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -225,8 +225,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "我和珍珠号伫立在海岸边。远方，本日的最后一班客船正在远去，渐渐化作海平线上一个模糊的小点。",
@@ -249,8 +249,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "珍珠号定定地看了许久，忽然转过身来，张开双臂做出了拥抱的动作，似乎在比划着什么。",
@@ -260,8 +260,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "随后，她露出了有些不好意思的表情。",
@@ -401,8 +401,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "暮色渐沉，集市上陆续亮起点点灯火，如同一片落在地上的星河。",

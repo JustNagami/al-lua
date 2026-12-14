@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_301",
+			bgm = "battle-ironblood-defence",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "两小时后——",
-			bgm = "battle-ironblood-defence",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "在净化装置有条不紊的运作下，第一批能源金晶已经完成了净化处理。",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "{namecode:542:弗里茨·鲁梅}和{namecode:541:杜伊斯堡}已经与{namecode:426:希佩尔}·META一同来到了能源塔中，其他人则在镜面海域内侧清理着过于靠近基地的敌人。",
@@ -88,8 +88,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "不出所料，{namecode:426:希佩尔}在看到能源金晶后露出了疑惑的表情。",
@@ -112,8 +112,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "所谓加工，就是设法激活神石的性质，将常人无法直接使用的能源金晶转化{namecode:426:希佩尔}·META能够使用的，增幅自身战斗力的物品。",
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "不过重樱的这一套方法实在是难以言传，还是直接行动，用结果来说服众人吧。",
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "根据{namecode:91:赤城}的方法，我拿出一块净化打磨后的能源金晶块，贴近额头静静感受着。",
@@ -158,28 +158,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "恍然间，我来到了这片空间。",
-			hidePaintObj = true,
 			blackBg = true,
 			bgm = "story-startravel",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "恍然间，我来到了这片空间。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "无垠、广袤、虚无，方位与时间似乎在此处失去了意义。",
@@ -237,8 +237,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "我的意识开始被拉扯，被溶解……缓缓消逝在这片无垠的广袤与虚无中。",
@@ -261,13 +261,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
+			blackBg = true,
+			soundeffect = "event:/ui/fengling",
 			stopbgm = true,
 			hidePaintObj = true,
 			say = "就在意识将要消散之际……耳边响起了熟悉的风铃声。",
-			blackBg = true,
-			soundeffect = "event:/ui/fengling",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -280,30 +280,30 @@ return {
 			}
 		},
 		{
-			actor = 403010,
-			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#5CFFC0",
-			say = "哈？要送我的礼物为什么要来问我？！",
 			bgm = "bgm-waterwave",
+			actor = 403010,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
+			say = "哈？要送我的礼物为什么要来问我？！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -314,10 +314,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CFFC0",
 			actor = 403010,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "你真是笨蛋么？！",
 			typewriter = {
 				speed = 0.05,
@@ -328,10 +328,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CFFC0",
 			actor = 403010,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
 			say = "哼，下不为例，可不是为了帮你哦！",
 			typewriter = {
 				speed = 0.05,
@@ -355,27 +355,27 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "（刚刚……发生了什么？）",
 			bgm = "battle-ironblood-defence",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "（刚刚……发生了什么？）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "明明是一瞬之前的记忆，却顷刻间烟消云散。",
@@ -394,8 +394,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "我茫然地抬起头，迎来的是众人更加茫然的目光。",
@@ -421,10 +421,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{playername}阁下，你居然……真的成功了？",
 			typewriter = {
 				speed = 0.05,
@@ -448,10 +448,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_301",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……这不科学吧。",
 			typewriter = {
 				speed = 0.05,
@@ -472,8 +472,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_301",
 			hidePaintObj = true,
 			say = "这时我才注意到，原本被我握在手中的能源金晶，此刻已经变为了一个包装精美的小巧礼盒。",
@@ -626,27 +626,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_yuhui_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_yuhui_3",
 			say = "再之后，我与{namecode:542:弗里茨·鲁梅}争分夺秒对于基地的防御体系进行了最后的部署。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -654,8 +654,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_3",
 			hidePaintObj = true,
 			say = "而后我独自前往了一号永恒之星，操作第三座控制台将镜面海域转为了防御模式。",

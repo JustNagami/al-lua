@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"埋葬于彼岸之花\n\n<size=45>战前准备</size>",
@@ -14,12 +14,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
 			hidePaintObj = true,
-			say = "会议室中，讨论已经接近了尾声。",
 			bgm = "theme-shinanometa",
+			say = "会议室中，讨论已经接近了尾声。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -68,10 +68,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "仪式是基于重樱大结界进行的。在仪式进行期间，大结界将会封闭，重樱群岛已经被彻底孤立了。",
 			typewriter = {
 				speed = 0.05,
@@ -82,10 +82,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "外部的人想要进来，除非我们先从内部打破结界才行。",
 			typewriter = {
 				speed = 0.05,
@@ -109,10 +109,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "因为{namecode:83:大和}级与海若的特殊关系， 目前也只有我一个人能够利用神木移动到核心法阵中。",
 			typewriter = {
 				speed = 0.05,
@@ -123,10 +123,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "与此同时，外部的指挥权就交给你了，{namecode:82:三笠}。",
 			typewriter = {
 				speed = 0.05,
@@ -137,10 +137,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如果我成功阻止了仪式，自然最好。",
 			typewriter = {
 				speed = 0.05,
@@ -151,10 +151,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "就算我失败了，我也一定会将大结界砍出一道缺口。届时……你就可以执行你的计划了。",
 			typewriter = {
 				speed = 0.05,
@@ -178,10 +178,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不用在意我。就算我真遭不测，还有诸位，还有{namecode:74:长门}与{namecode:182:信浓}，还有{namecode:83:大和}，重樱不会失去未来的。",
 			typewriter = {
 				speed = 0.05,
@@ -192,10 +192,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好了，事情就这么定了。",
 			typewriter = {
 				speed = 0.05,
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
 			hidePaintObj = true,
 			say = "如此这般，{namecode:84:武藏}单方面宣布了会议的结束，而后推门走出了会议室。",
@@ -214,28 +214,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_192",
+			bgm = "musashi-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "会议室门外——",
-			bgm = "musashi-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -282,12 +282,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "star_level_bg_192",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……糟、糟糕！",
 			typewriter = {
 				speed = 0.05,
@@ -300,29 +300,29 @@ return {
 			}
 		},
 		{
-			actor = 305100,
-			side = 2,
 			bgName = "star_level_bg_192",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 305100,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -369,8 +369,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_192",
 			hidePaintObj = true,
 			say = "说完后，{namecode:84:武藏}头也不回地离开了。",
@@ -419,27 +419,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_510",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_510",
 			say = "{namecode:96:瑞鹤}在庭院中寻找了好几圈，终于找到了正在一处拐角维持秩序的{namecode:88:瑞凤}。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -447,8 +447,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_510",
 			hidePaintObj = true,
 			say = "在听到了{namecode:96:瑞鹤}专属的会议内容后，一向活泼的{namecode:88:瑞凤}也陷入了沉思中。",
@@ -474,10 +474,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔……仪式的核心法阵被设置在龙宫城中么。",
 			typewriter = {
 				speed = 0.05,
@@ -501,10 +501,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "然后……{namecode:84:武藏}大人是说因为{namecode:83:大和}级与海若的特殊关系，所以只有她才能利用神木移动核心法阵中，对吧？",
 			typewriter = {
 				speed = 0.05,
@@ -528,10 +528,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "对了！以前有一次出门玩的时候，我想让{namecode:292:四万十}大人教教我如何利用神木移动，当时她送了我一枚玉牌。",
 			typewriter = {
 				speed = 0.05,
@@ -555,10 +555,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我当时听到之后，觉得用如此珍贵的玉牌进行游戏实在有些胡闹……就好好收藏起来了。",
 			typewriter = {
 				speed = 0.05,
@@ -566,12 +566,12 @@ return {
 			}
 		},
 		{
-			actor = 306040,
 			side = 2,
 			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 306040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "给，{namecode:96:瑞鹤}姐姐！你用这个，就能穿越神木追上{namecode:84:武藏}大人了！",
 			typewriter = {
 				speed = 0.05,
@@ -651,28 +651,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_510",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔……这个是{namecode:294:云仙}大人送的……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -680,12 +680,12 @@ return {
 			}
 		},
 		{
-			actor = 306040,
 			side = 2,
 			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 306040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "然后这个是{namecode:152:伊吹}姐姐送的……",
 			typewriter = {
 				speed = 0.05,
@@ -706,10 +706,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大前辈送的……{namecode:74:长门}大人送的……{namecode:83:大和}大人送的……{namecode:84:武藏}大人送的……",
 			typewriter = {
 				speed = 0.05,
@@ -727,12 +727,12 @@ return {
 			}
 		},
 		{
-			actor = 306040,
 			side = 2,
 			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 306040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:91:赤城}姐姐送的……{namecode:92:加贺}姐姐送的……{namecode:81:土佐}大人送的……{namecode:89:凤翔}姐姐送的……",
 			typewriter = {
 				speed = 0.05,
@@ -753,10 +753,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "还有……",
 			typewriter = {
 				speed = 0.05,
@@ -774,10 +774,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_510",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			say = "一件接着一件，{namecode:88:瑞凤}拿出的道具很快就摆满了一整张桌子。",
 			effects = {
 				{
@@ -795,12 +795,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "star_level_bg_510",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（天啊……重樱到底还有什么人是没送给过她东西的……）",
 			effects = {
 				{
@@ -831,23 +831,23 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "theme-akagi-inside",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

@@ -6,8 +6,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_1_StLouisRadar",
-				number = -0.1
+				number = -0.1,
+				attr = "DMG_FROM_TAG_1_StLouisRadar"
 			}
 		}
 	},
@@ -19,8 +19,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_StLouisRadar",
-					number = -0.1
+					number = -0.1,
+					attr = "DMG_FROM_TAG_1_StLouisRadar"
 				}
 			}
 		}
@@ -33,8 +33,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_StLouisRadar",
-					number = -0.111
+					number = -0.111,
+					attr = "DMG_FROM_TAG_1_StLouisRadar"
 				}
 			}
 		}
@@ -47,8 +47,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_StLouisRadar",
-					number = -0.122
+					number = -0.122,
+					attr = "DMG_FROM_TAG_1_StLouisRadar"
 				}
 			}
 		}
@@ -61,8 +61,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_StLouisRadar",
-					number = -0.133
+					number = -0.133,
+					attr = "DMG_FROM_TAG_1_StLouisRadar"
 				}
 			}
 		}
@@ -75,8 +75,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_StLouisRadar",
-					number = -0.144
+					number = -0.144,
+					attr = "DMG_FROM_TAG_1_StLouisRadar"
 				}
 			}
 		}
@@ -89,8 +89,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_StLouisRadar",
-					number = -0.155
+					number = -0.155,
+					attr = "DMG_FROM_TAG_1_StLouisRadar"
 				}
 			}
 		}
@@ -103,8 +103,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_StLouisRadar",
-					number = -0.166
+					number = -0.166,
+					attr = "DMG_FROM_TAG_1_StLouisRadar"
 				}
 			}
 		}
@@ -117,8 +117,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_StLouisRadar",
-					number = -0.177
+					number = -0.177,
+					attr = "DMG_FROM_TAG_1_StLouisRadar"
 				}
 			}
 		}
@@ -131,8 +131,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_StLouisRadar",
-					number = -0.188
+					number = -0.188,
+					attr = "DMG_FROM_TAG_1_StLouisRadar"
 				}
 			}
 		}
@@ -145,19 +145,19 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_StLouisRadar",
-					number = -0.2
+					number = -0.2,
+					attr = "DMG_FROM_TAG_1_StLouisRadar"
 				}
 			}
 		}
 	},
-	color = "blue",
+	id = 1010885,
 	name = "",
 	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1010885,
+	color = "blue",
 	icon = 1010880,
 	last_effect = ""
 }

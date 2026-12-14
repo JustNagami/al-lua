@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"埋葬于彼岸之花\n\n<size=45>剑碎</size>",
@@ -14,24 +14,24 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
 			hidePaintObj = true,
-			say = "针对八云山的攻击，仿佛永无止境般地持续着。",
 			bgm = "battle-unzen-2",
+			say = "针对八云山的攻击，仿佛永无止境般地持续着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_508",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -145,10 +145,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:181:鬼怒}、{namecode:140:旗风}、{namecode:134:松风}、{namecode:192:追风}，随我出战！",
 			typewriter = {
 				speed = 0.05,
@@ -161,28 +161,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_521",
+			bgm = "theme-misaka",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "顺着山路一路向下，{namecode:82:三笠}一行人如同一柄尖矛切割着黑色的洪流。",
-			bgm = "theme-misaka",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -190,12 +190,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_521",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -257,10 +257,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301790,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "狐、兔、鱼、鸦、鬼……",
 			typewriter = {
 				speed = 0.05,
@@ -323,10 +323,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301790,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "人老了，就爱感慨了？",
 			typewriter = {
 				speed = 0.05,
@@ -350,10 +350,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯——那次{namecode:134:松风}和{namecode:192:追风}不在，不能算。",
 			typewriter = {
 				speed = 0.05,
@@ -400,27 +400,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_521",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_521",
 			say = "大约一刻钟后——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -431,10 +431,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大前辈，结界封闭仪式即将完成，请迅速撤回。",
 			typewriter = {
 				speed = 0.05,
@@ -445,10 +445,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "明白。",
 			typewriter = {
 				speed = 0.05,
@@ -485,10 +485,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……你们身上都有伤，撤退不便。",
 			typewriter = {
 				speed = 0.05,
@@ -499,10 +499,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "诸位先走，我来殿后。",
 			typewriter = {
 				speed = 0.05,
@@ -536,8 +536,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "{namecode:82:三笠}看向受伤的友人，然后看向如潮水般涌来的敌人。",
@@ -547,8 +547,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "她露出了微笑，而后义无反顾地冲入了洪流之中。",
@@ -558,9 +558,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_521",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "炮弹裹挟着硝烟与死亡肆意飞舞着。",
 			typewriter = {
@@ -568,17 +568,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -586,15 +586,15 @@ return {
 			},
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = true
 				}
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "身体受到的创伤，如今已经难以计数了。",
@@ -604,8 +604,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "{namecode:82:三笠}只是在意志与本能的驱使下继续战斗着，在黑色的洪流中掀起一阵又一阵波澜。",
@@ -618,10 +618,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（如此绝望又实力悬殊的战斗……）",
 			typewriter = {
 				speed = 0.05,
@@ -645,10 +645,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（今日之果，昨日之因……我怎能说从未预料到如此局面呢？）",
 			typewriter = {
 				speed = 0.05,
@@ -659,10 +659,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（能采取铁腕手段予以阻止的机会，也并非一次两次……）",
 			typewriter = {
 				speed = 0.05,
@@ -686,10 +686,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（永远都在消极调和……永远都在事后弥补……）",
 			typewriter = {
 				speed = 0.05,
@@ -700,10 +700,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（呵呵……可能，我也只是想再见你一面吧。）",
 			typewriter = {
 				speed = 0.05,
@@ -714,10 +714,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（再听听你的排兵布阵，再和你下一局棋……）",
 			typewriter = {
 				speed = 0.05,
@@ -741,10 +741,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（……呵呵。所以，这就是我该承担的责任。）",
 			typewriter = {
 				speed = 0.05,
@@ -768,10 +768,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（{namecode:74:长门}……就当是我作为大前辈的任性好了。）",
 			typewriter = {
 				speed = 0.05,
@@ -782,10 +782,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（接下来的事，就拜托你了——）",
 			typewriter = {
 				speed = 0.05,
@@ -793,19 +793,19 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_521",
-			mode = 8,
 			nextBgName = "star_level_bg_521",
+			mode = 8,
+			bgName = "star_level_bg_521",
 			blurTimeFactor = {
 				0.7,
 				1
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
+			side = 2,
 			say = "在视野彻底坠入黑暗之前，金色的蝴蝶群迎风起舞，迸发出如同旭日般的光芒——",
 			typewriter = {
 				speed = 0.05,

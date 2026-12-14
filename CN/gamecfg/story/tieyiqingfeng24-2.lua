@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 900011,
 			nameColor = "#FF9B93",
-			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			actorName = "测试者",
 			side = 2,
-			say = "——通告，这是你们回头的最后机会。",
+			bgName = "star_level_bg_504",
 			bgm = "battle-donghuang-static",
+			actor = 900011,
+			actorName = "测试者",
+			hidePaintObj = true,
+			say = "——通告，这是你们回头的最后机会。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,12 +35,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -124,13 +124,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "滴——",
 			soundeffect = "event:/ui/didi",
+			say = "滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -140,10 +140,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，我方在前进路线上发现了测试者的量产型机体。",
 			typewriter = {
 				speed = 0.05,
@@ -166,10 +166,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "十成把握。",
 			typewriter = {
 				speed = 0.05,
@@ -180,10 +180,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们这边同样目击到了测试者的量产型机体，数量在十台以上。",
 			typewriter = {
 				speed = 0.05,

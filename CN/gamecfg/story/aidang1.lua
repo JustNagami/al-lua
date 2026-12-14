@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "AIDANG1",
-	once = true,
 	fadeType = 1,
+	once = true,
+	id = "AIDANG1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"和姐姐的一日约会\n\n<size=45>一 约会的邀请</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "港区·指挥室",
-			side = 2,
 			bgName = "bg_story_task",
+			side = 2,
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
+			say = "港区·指挥室",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -46,9 +46,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "值班——港区的日常工作模式之一。",
 			typewriter = {
 				speed = 0.05,
@@ -56,9 +56,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "即使是无须战斗的日常，港区中仍有大大小小的事务需要处理。",
 			typewriter = {
 				speed = 0.05,
@@ -66,9 +66,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "因此，偶尔也会有着即便第二天是休息日，但前一天的夜晚也需要值班的情况存在。",
 			typewriter = {
 				speed = 0.05,
@@ -89,11 +89,11 @@ return {
 			}
 		},
 		{
-			actor = 303120,
 			nameColor = "#a9f548",
-			bgName = "bg_story_task",
 			side = 2,
+			bgName = "bg_story_task",
 			dir = 1,
+			actor = 303120,
 			actorName = "{namecode:67}",
 			say = "明天不用值班，你只管休息，夜班就交给姐姐我吧。",
 			typewriter = {
@@ -112,11 +112,11 @@ return {
 			}
 		},
 		{
-			actor = 303120,
 			nameColor = "#a9f548",
-			bgName = "bg_story_task",
 			side = 2,
+			bgName = "bg_story_task",
 			dir = 1,
+			actor = 303120,
 			actorName = "{namecode:67}",
 			say = "啊啦，约会？……开玩笑的。",
 			typewriter = {
@@ -129,11 +129,11 @@ return {
 			}
 		},
 		{
-			actor = 303120,
 			nameColor = "#a9f548",
-			bgName = "bg_story_task",
 			side = 2,
+			bgName = "bg_story_task",
 			dir = 1,
+			actor = 303120,
 			actorName = "{namecode:67}",
 			say = "不过“明天陪我去买东西吧”这种话，未免太无趣了吧？姐姐想听的是别的话呢。",
 			typewriter = {
@@ -146,11 +146,11 @@ return {
 			}
 		},
 		{
-			actor = 303120,
 			nameColor = "#a9f548",
-			bgName = "bg_story_task",
 			side = 2,
+			bgName = "bg_story_task",
 			dir = 1,
+			actor = 303120,
 			actorName = "{namecode:67}",
 			say = "反正明天看来也没什么事，什么时候回去都没关系，陪陪你也行啊。",
 			typewriter = {
@@ -163,11 +163,11 @@ return {
 			}
 		},
 		{
-			actor = 303120,
 			nameColor = "#a9f548",
-			bgName = "bg_story_task",
 			side = 2,
+			bgName = "bg_story_task",
 			dir = 1,
+			actor = 303120,
 			actorName = "{namecode:67}",
 			say = "然后呢，你想买什么？",
 			typewriter = {
@@ -186,11 +186,11 @@ return {
 			}
 		},
 		{
-			actor = 303120,
 			nameColor = "#a9f548",
-			bgName = "bg_story_task",
 			side = 2,
+			bgName = "bg_story_task",
 			dir = 1,
+			actor = 303120,
 			actorName = "{namecode:67}",
 			say = "唔，还真是“港区买不到但也不至于出远门网购又太麻烦的”东西大集合啊……",
 			typewriter = {
@@ -203,11 +203,11 @@ return {
 			}
 		},
 		{
-			actor = 303120,
 			nameColor = "#a9f548",
-			bgName = "bg_story_task",
 			side = 2,
+			bgName = "bg_story_task",
 			dir = 1,
+			actor = 303120,
 			actorName = "{namecode:67}",
 			say = "你还真是准备充分呢，这样一来姐姐也可以放心让你带路啦。",
 			typewriter = {
@@ -220,11 +220,11 @@ return {
 			}
 		},
 		{
-			actor = 303120,
 			nameColor = "#a9f548",
-			bgName = "bg_story_task",
 			side = 2,
+			bgName = "bg_story_task",
 			dir = 1,
+			actor = 303120,
 			actorName = "{namecode:67}",
 			say = "好了，明天还要早起，今天你就早点睡吧。",
 			typewriter = {
@@ -237,11 +237,11 @@ return {
 			}
 		},
 		{
-			actor = 303120,
 			nameColor = "#a9f548",
-			bgName = "bg_story_task",
 			side = 2,
+			bgName = "bg_story_task",
 			dir = 1,
+			actor = 303120,
 			actorName = "{namecode:67}",
 			say = "我很期待和指挥官逛街哦♪",
 			typewriter = {

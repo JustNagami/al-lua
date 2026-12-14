@@ -1,7 +1,7 @@
 return {
-	time = 10,
-	name = "2025荷兰活动 堤坝防御带",
 	init_effect = "",
+	name = "2025荷兰活动 堤坝防御带",
+	time = 10,
 	stack = 1,
 	id = 201368,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 201365,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -32,8 +32,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 201366,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -50,8 +50,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 201367,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"

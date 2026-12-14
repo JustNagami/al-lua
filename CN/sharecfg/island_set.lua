@@ -133,8 +133,8 @@ pg.base.island_set = {}
 		key_value_int = 0
 	}
 	pg.base.island_set.order_change_time = {
-		key_value_int = 0,
 		key = "order_change_time",
+		key_value_int = 0,
 		key_value_varchar = {
 			{
 				5,
@@ -158,8 +158,8 @@ pg.base.island_set = {}
 		key_value_int = 10
 	}
 	pg.base.island_set.oeder_difficulty_coefficient = {
-		key_value_int = 0,
 		key = "oeder_difficulty_coefficient",
+		key_value_int = 0,
 		key_value_varchar = {
 			80,
 			150
@@ -171,8 +171,8 @@ pg.base.island_set = {}
 		key_value_int = 100
 	}
 	pg.base.island_set.order_ship_award_coefficient = {
-		key_value_int = 0,
 		key = "order_ship_award_coefficient",
+		key_value_int = 0,
 		key_value_varchar = {
 			1,
 			25,
@@ -185,8 +185,8 @@ pg.base.island_set = {}
 		key_value_int = 1
 	}
 	pg.base.island_set.order_award_proportion = {
-		key_value_int = 0,
 		key = "order_award_proportion",
+		key_value_int = 0,
 		key_value_varchar = {
 			{
 				1,
@@ -202,8 +202,8 @@ pg.base.island_set = {}
 		}
 	}
 	pg.base.island_set.order_value_exp_ratio = {
-		key_value_int = 0,
 		key = "order_value_exp_ratio",
+		key_value_int = 0,
 		key_value_varchar = {
 			1,
 			0.5
@@ -230,8 +230,8 @@ pg.base.island_set = {}
 		key_value_int = 28800
 	}
 	pg.base.island_set.order_special_probability = {
-		key_value_int = 0,
 		key = "order_special_probability",
+		key_value_int = 0,
 		key_value_varchar = {
 			20,
 			5
@@ -243,8 +243,8 @@ pg.base.island_set = {}
 		key_value_int = 900
 	}
 	pg.base.island_set.island_daily_task_reward = {
-		key_value_int = 0,
 		key = "island_daily_task_reward",
+		key_value_int = 0,
 		key_value_varchar = {
 			{
 				101655,
@@ -262,8 +262,8 @@ pg.base.island_set = {}
 		key_value_int = 3
 	}
 	pg.base.island_set.ship_attribute_value = {
-		key_value_int = 0,
 		key = "ship_attribute_value",
+		key_value_int = 0,
 		key_value_varchar = {
 			20,
 			16,
@@ -283,8 +283,8 @@ pg.base.island_set = {}
 		key_value_int = 10
 	}
 	pg.base.island_set.mining_recovery_time = {
-		key_value_int = 0,
 		key = "mining_recovery_time",
+		key_value_int = 0,
 		key_value_varchar = {
 			{
 				2001,
@@ -334,8 +334,8 @@ pg.base.island_set = {}
 		key_value_int = 10800
 	}
 	pg.base.island_set.collection_point_recovery_time = {
-		key_value_int = 0,
 		key = "collection_point_recovery_time",
+		key_value_int = 0,
 		key_value_varchar = {
 			{
 				401,
@@ -348,8 +348,8 @@ pg.base.island_set = {}
 		}
 	}
 	pg.base.island_set.mission_gather_point = {
-		key_value_int = 0,
 		key = "mission_gather_point",
+		key_value_int = 0,
 		key_value_varchar = {
 			{
 				2005,
@@ -362,8 +362,8 @@ pg.base.island_set = {}
 		}
 	}
 	pg.base.island_set.mining_default_slot = {
-		key_value_int = 0,
 		key = "mining_default_slot",
+		key_value_int = 0,
 		key_value_varchar = {
 			{
 				401,
@@ -396,8 +396,8 @@ pg.base.island_set = {}
 		}
 	}
 	pg.base.island_set.mining_auto_parameters = {
-		key_value_int = 0,
 		key = "mining_auto_parameters",
+		key_value_int = 0,
 		key_value_varchar = {
 			{
 				401,
@@ -426,8 +426,8 @@ pg.base.island_set = {}
 		key_value_int = 100
 	}
 	pg.base.island_set.detection_parameters = {
-		key_value_int = 0,
 		key = "detection_parameters",
+		key_value_int = 0,
 		key_value_varchar = {
 			170,
 			3,
@@ -435,8 +435,8 @@ pg.base.island_set = {}
 		}
 	}
 	pg.base.island_set.player_movement_parameters = {
-		key_value_int = 0,
 		key = "player_movement_parameters",
+		key_value_int = 0,
 		key_value_varchar = {
 			5,
 			6.5,
@@ -454,8 +454,8 @@ pg.base.island_set = {}
 		key_value_int = 10040042
 	}
 	pg.base.island_set.mining_ore_spawn_point = {
-		key_value_int = 0,
 		key = "mining_ore_spawn_point",
+		key_value_int = 0,
 		key_value_varchar = {
 			10040003,
 			10040004,
@@ -469,8 +469,8 @@ pg.base.island_set = {}
 		}
 	}
 	pg.base.island_set.task_daily = {
-		key_value_int = 0,
 		key = "task_daily",
+		key_value_int = 0,
 		key_value_varchar = {
 			{
 				14,
@@ -531,8 +531,8 @@ pg.base.island_set = {}
 		}
 	}
 	pg.base.island_set.task_weekly = {
-		key_value_int = 0,
 		key = "task_weekly",
+		key_value_int = 0,
 		key_value_varchar = {
 			{
 				21,
@@ -581,8 +581,8 @@ pg.base.island_set = {}
 		key_value_int = 4
 	}
 	pg.base.island_set.season_pt = {
-		key_value_int = 0,
 		key = "season_pt",
+		key_value_int = 0,
 		key_value_varchar = {
 			"岛屿开发PT",
 			"IslandProps/season_pt"
@@ -634,8 +634,8 @@ pg.base.island_set = {}
 		key_value_int = 100
 	}
 	pg.base.island_set.main_page_function_unlock = {
-		key_value_int = 0,
 		key = "main_page_function_unlock",
+		key_value_int = 0,
 		key_value_varchar = {
 			0,
 			0,
@@ -643,8 +643,8 @@ pg.base.island_set = {}
 		}
 	}
 	pg.base.island_set.farm_empty_state_info = {
-		key_value_int = 0,
 		key = "farm_empty_state_info",
+		key_value_int = 0,
 		key_value_varchar = {
 			"无作物",
 			"islandprops/plant_seedings"
@@ -666,8 +666,8 @@ pg.base.island_set = {}
 		key_value_int = 3000
 	}
 	pg.base.island_set.island_build_expansion = {
-		key_value_int = 0,
 		key = "island_build_expansion",
+		key_value_int = 0,
 		key_value_varchar = {
 			{
 				1,
@@ -690,8 +690,8 @@ pg.base.island_set = {}
 		}
 	}
 	pg.base.island_set.island_pre_placement = {
-		key_value_int = 0,
 		key = "island_pre_placement",
+		key_value_int = 0,
 		key_value_varchar = {
 			{
 				1,
@@ -713,8 +713,8 @@ pg.base.island_set = {}
 		key_value_int = 20004
 	}
 	pg.base.island_set.island_manage_bubble_resource = {
-		key_value_int = 0,
 		key = "island_manage_bubble_resource",
+		key_value_int = 0,
 		key_value_varchar = {
 			"island/islandmanagebubble/manage_1",
 			"island/islandmanagebubble/manage_2",
@@ -726,24 +726,24 @@ pg.base.island_set = {}
 		}
 	}
 	pg.base.island_set.island_manage_bubble_duration = {
-		key_value_int = 0,
 		key = "island_manage_bubble_duration",
+		key_value_int = 0,
 		key_value_varchar = {
 			2,
 			3
 		}
 	}
 	pg.base.island_set.island_manage_bubble_cd = {
-		key_value_int = 0,
 		key = "island_manage_bubble_cd",
+		key_value_int = 0,
 		key_value_varchar = {
 			2,
 			10
 		}
 	}
 	pg.base.island_set.island_manage_customer_list = {
-		key_value_int = 0,
 		key = "island_manage_customer_list",
+		key_value_int = 0,
 		key_value_varchar = {
 			100100,
 			100200,
@@ -758,8 +758,8 @@ pg.base.island_set = {}
 		key_value_int = 2
 	}
 	pg.base.island_set.initial_dress = {
-		key_value_int = 0,
 		key = "initial_dress",
+		key_value_int = 0,
 		key_value_varchar = {
 			1040001,
 			1040002,
@@ -792,8 +792,8 @@ pg.base.island_set = {}
 		key_value_int = 10030001
 	}
 	pg.base.island_set.initial_furniture = {
-		key_value_int = 0,
 		key = "initial_furniture",
+		key_value_int = 0,
 		key_value_varchar = {
 			{
 				10201,
@@ -878,8 +878,8 @@ pg.base.island_set = {}
 		}
 	}
 	pg.base.island_set.information_hud_height = {
-		key_value_int = 0,
 		key = "information_hud_height",
+		key_value_int = 0,
 		key_value_varchar = {
 			{
 				10040003,
@@ -909,8 +909,8 @@ pg.base.island_set = {}
 		key_value_int = 99999999
 	}
 	pg.base.island_set.default_dress = {
-		key_value_int = 0,
 		key = "default_dress",
+		key_value_int = 0,
 		key_value_varchar = {
 			1040003,
 			1050006,
@@ -924,8 +924,8 @@ pg.base.island_set = {}
 		key_value_int = 12
 	}
 	pg.base.island_set.initial_dress_colordiff = {
-		key_value_int = 0,
 		key = "initial_dress_colordiff",
+		key_value_int = 0,
 		key_value_varchar = {
 			104000101,
 			104000102,
@@ -936,8 +936,8 @@ pg.base.island_set = {}
 		}
 	}
 	pg.base.island_set.post_manage_produce = {
-		key_value_int = 0,
 		key = "post_manage_produce",
+		key_value_int = 0,
 		key_value_varchar = {
 			101,
 			102,
@@ -958,8 +958,8 @@ pg.base.island_set = {}
 		}
 	}
 	pg.base.island_set.post_manage_operate = {
-		key_value_int = 0,
 		key = "post_manage_operate",
+		key_value_int = 0,
 		key_value_varchar = {
 			601,
 			602,
@@ -969,8 +969,8 @@ pg.base.island_set = {}
 		}
 	}
 	pg.base.island_set.island_default_building = {
-		key_value_int = 0,
 		key = "island_default_building",
+		key_value_int = 0,
 		key_value_varchar = {
 			10201,
 			{
@@ -1021,8 +1021,8 @@ pg.base.island_set = {}
 		key_value_int = 4
 	}
 	pg.base.island_set.island_default_name = {
-		key_value_int = 0,
 		key = "island_default_name",
+		key_value_int = 0,
 		key_value_varchar = {
 			"的小岛"
 		}
@@ -1048,8 +1048,8 @@ pg.base.island_set = {}
 		key_value_int = 4
 	}
 	pg.base.island_set.default_action = {
-		key_value_int = 0,
 		key = "default_action",
+		key_value_int = 0,
 		key_value_varchar = {
 			1000,
 			1001,
@@ -1060,8 +1060,8 @@ pg.base.island_set = {}
 		}
 	}
 	pg.base.island_set.island_photohight_FPS = {
-		key_value_int = 0,
 		key = "island_photohight_FPS",
+		key_value_int = 0,
 		key_value_varchar = {
 			1.6,
 			1,
@@ -1069,8 +1069,8 @@ pg.base.island_set = {}
 		}
 	}
 	pg.base.island_set.island_photohight_TPS = {
-		key_value_int = 0,
 		key = "island_photohight_TPS",
+		key_value_int = 0,
 		key_value_varchar = {
 			2,
 			1,
@@ -1078,8 +1078,8 @@ pg.base.island_set = {}
 		}
 	}
 	pg.base.island_set.island_dress_follow_param = {
-		key_value_int = 0,
 		key = "island_dress_follow_param",
+		key_value_int = 0,
 		key_value_varchar = {
 			0.01,
 			10,
@@ -1087,8 +1087,8 @@ pg.base.island_set = {}
 		}
 	}
 	pg.base.island_set.island_ticket_shopid = {
-		key_value_int = 0,
 		key = "island_ticket_shopid",
+		key_value_int = 0,
 		key_value_varchar = {
 			{
 				1,
@@ -1108,8 +1108,8 @@ pg.base.island_set = {}
 		key_value_int = 3
 	}
 	pg.base.island_set.island_corncup_return_mail_content = {
-		key_value_int = 0,
 		key = "island_corncup_return_mail_content",
+		key_value_int = 0,
 		key_value_varchar = {
 			"岛屿科技额外消耗资源返还",
 			"感谢指挥官在岛屿计划中作出的贡献喵~"
@@ -1133,8 +1133,8 @@ end)()
 		key_value_int = 3
 	}
 	pg.base.island_set.island_shiporder_refresh = {
-		key_value_int = 0,
 		key = "island_shiporder_refresh",
+		key_value_int = 0,
 		key_value_varchar = {
 			10800,
 			64800
@@ -1156,8 +1156,8 @@ end)()
 		key_value_int = 99999
 	}
 	pg.base.island_set.treasure_week_limit = {
-		key_value_int = 0,
 		key = "treasure_week_limit",
+		key_value_int = 0,
 		key_value_varchar = {
 			200,
 			200
@@ -1169,32 +1169,32 @@ end)()
 		key_value_int = 20
 	}
 	pg.base.island_set.treasure_return_random = {
-		key_value_int = 0,
 		key = "treasure_return_random",
+		key_value_int = 0,
 		key_value_varchar = {
 			3000,
 			11000
 		}
 	}
 	pg.base.island_set.treasure_price_limit = {
-		key_value_int = 0,
 		key = "treasure_price_limit",
+		key_value_int = 0,
 		key_value_varchar = {
 			200,
 			1000
 		}
 	}
 	pg.base.island_set.treasure_price_initial = {
-		key_value_int = 0,
 		key = "treasure_price_initial",
+		key_value_int = 0,
 		key_value_varchar = {
 			200,
 			850
 		}
 	}
 	pg.base.island_set.treasure_price_parameter = {
-		key_value_int = 0,
 		key = "treasure_price_parameter",
+		key_value_int = 0,
 		key_value_varchar = {
 			0.5,
 			{
@@ -1205,8 +1205,8 @@ end)()
 		}
 	}
 	pg.base.island_set.treasure_price_weight_group = {
-		key_value_int = 0,
 		key = "treasure_price_weight_group",
+		key_value_int = 0,
 		key_value_varchar = {
 			{
 				0,
@@ -1228,8 +1228,8 @@ end)()
 		key_value_int = 110
 	}
 	pg.base.island_set.treasure_price_scale_y = {
-		key_value_int = 0,
 		key = "treasure_price_scale_y",
+		key_value_int = 0,
 		key_value_varchar = {
 			0,
 			200,
@@ -1245,8 +1245,8 @@ end)()
 		key_value_int = 3
 	}
 	pg.base.island_set.island_fishery_bubble_vfx = {
-		key_value_int = 0,
 		key = "island_fishery_bubble_vfx",
+		key_value_int = 0,
 		key_value_varchar = {
 			{
 				20101,
@@ -1263,15 +1263,15 @@ end)()
 		}
 	}
 	pg.base.island_set.daily_task_follow_action = {
-		key_value_int = 0,
 		key = "daily_task_follow_action",
+		key_value_int = 0,
 		key_value_varchar = {
 			"clap"
 		}
 	}
 	pg.base.island_set.weekly_task_follow_action = {
-		key_value_int = 0,
 		key = "weekly_task_follow_action",
+		key_value_int = 0,
 		key_value_varchar = {
 			"clap"
 		}

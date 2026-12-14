@@ -7,24 +7,24 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yujin_3",
+			bgm = "battle-tulipa",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "舰队全速行驶，很快，被炮火点亮的海岸线便映入眼帘。",
-			bgm = "battle-tulipa",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yujin_3",
 			hidePaintObj = true,
 			say = "堤坝防御带的各处都在交战，但是预想中的惨状没有出现。",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yujin_3",
 			hidePaintObj = true,
 			say = "防线依然在坚持，而且战况远好于预期。",
@@ -62,24 +62,24 @@ return {
 			}
 		},
 		{
-			actor = 405020,
-			side = 2,
 			bgName = "bg_yujin_3",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
+			actor = 405020,
+			nameColor = "#A9F548FF",
 			say = "{namecode:424:莱比锡}，{namecode:446:纽伦堡}，配合郁金王国的岸防火力将敌人先头部队消灭。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -95,10 +95,10 @@ return {
 			}
 		},
 		{
-			actor = 402040,
 			nameColor = "#A9F548FF",
-			bgName = "bg_yujin_3",
 			side = 0,
+			bgName = "bg_yujin_3",
+			actor = 402040,
 			dir = 1,
 			hideOther = true,
 			actorName = "{namecode:424:莱比锡}&{namecode:446:纽伦堡}",
@@ -143,24 +143,24 @@ return {
 			}
 		},
 		{
-			actor = 702010,
-			side = 2,
 			bgName = "bg_yujin_3",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
+			actor = 702010,
+			nameColor = "#A9F548FF",
 			say = "哦？铁血舰队算是和我们想到一起去了。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -188,10 +188,10 @@ return {
 			}
 		},
 		{
-			actor = 702060,
 			nameColor = "#A9F548FF",
-			bgName = "bg_yujin_3",
 			side = 0,
+			bgName = "bg_yujin_3",
+			actor = 702060,
 			dir = 1,
 			hideOther = true,
 			actorName = "摩尔曼斯克&威严",
@@ -214,9 +214,9 @@ return {
 		{
 			expression = 6,
 			side = 2,
+			dir = 1,
 			bgName = "bg_yujin_3",
 			actor = 1102010,
-			dir = 1,
 			nameColor = "#A9F548FF",
 			say = "我们居然有援军……？！",
 			typewriter = {
@@ -224,17 +224,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -335,9 +335,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_yujin_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……超·无畏级根除武装「福尔尼德」。",
 			typewriter = {
 				speed = 0.05,
@@ -345,8 +345,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "unknown3_jianzhuang",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1
@@ -368,9 +368,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_yujin_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "消灭了你们，此行任务才算最终圆满呢。",
 			typewriter = {
 				speed = 0.05,
@@ -378,8 +378,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "unknown3_jianzhuang",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1

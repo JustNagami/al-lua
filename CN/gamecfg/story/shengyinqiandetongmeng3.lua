@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_aircraft_future",
+			bgm = "theme-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "战斗结束后，审判号变回了基地车的形态，我们在会客室中当面见到了龙骑兵·META。",
-			bgm = "theme-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "不出所料，由于认知差距过大，例行的介绍环节进行得并不顺利。",
@@ -70,11 +70,11 @@ return {
 			}
 		},
 		{
-			actor = 9701110,
 			side = 2,
 			bgName = "bg_aircraft_future",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9701110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "那你们这个佣兵团非常厉害啊，居然连神之战车都能搞到手！",
@@ -84,11 +84,11 @@ return {
 			}
 		},
 		{
-			actor = 9701110,
 			side = 2,
 			bgName = "bg_aircraft_future",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9701110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "……它叫审判号是么，真是个名副其实的好名字啊~",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "我本来想解释些什么，但一想到这个故事要从审判者计划……至少要从塞壬和实验场开始说起，我决定——",
@@ -122,27 +122,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_aircraft_future",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_aircraft_future",
 			say = "在互通姓名的时候，我发现，龙骑兵·META对于孟菲斯和海伦娜等人的名字没反应，对于克莱蒙梭也没有特别的反应。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "反而是在见到{namecode:427:欧根亲王}的时候神色变得庄重起来，而在见到{namecode:479:美因茨}后更是直接愣在了原地。",
@@ -264,8 +264,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "克莱蒙梭和我对视了一眼，而后我们一同看到了{namecode:428:欧根}使来的眼色。",
@@ -275,8 +275,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "简单的交锋后，{namecode:428:欧根}败下阵来，毕竟看上去相比我这个佣兵团大团长，龙骑兵·META明显对她更尊敬一些。",
@@ -286,8 +286,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "这个继续话题套话的任务自然也交到了她的身上。",
@@ -300,10 +300,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咳~龙骑兵小姐，你是要返回雷根斯堡交任务对吧？",
 			typewriter = {
 				speed = 0.05,
@@ -314,10 +314,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们也正好缺一个去那里的向导，可否接受我们的雇佣委托呢？",
 			typewriter = {
 				speed = 0.05,
@@ -343,10 +343,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "成交~那我们就坐在审判号上边走边聊吧。",
 			typewriter = {
 				speed = 0.05,
@@ -357,10 +357,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_aircraft_future",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你刚刚提到的事，我其实非常感兴趣~你还有什么值得关注的事可以跟我们分享一下么？",
 			typewriter = {
 				speed = 0.05,
@@ -370,9 +370,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "bg_aircraft_future",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			bgName = "bg_aircraft_future",
 			actor = 9701110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -382,17 +382,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -447,9 +447,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_aircraft_future",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			bgName = "bg_aircraft_future",
 			actor = 9701110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -459,17 +459,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -569,9 +569,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_aircraft_future",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			bgName = "bg_aircraft_future",
 			actor = 9701110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -581,17 +581,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -661,9 +661,9 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "bg_aircraft_future",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			bgName = "bg_aircraft_future",
 			actor = 9701110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -673,17 +673,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -721,27 +721,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_aircraft_future",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_aircraft_future",
 			say = "毫无疑问，健谈的龙骑兵·META是一名优秀的情报提供者。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -749,8 +749,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "从天下大事到吃喝玩乐，我从这些只言片语中缓慢拼凑出了这个实验场的基本情况。",
@@ -760,8 +760,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "这个世界的主导势力名叫神圣联合帝国，势力范围位于欧罗巴大陆内。",
@@ -771,8 +771,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "帝国境外的区域，除了少部分幸存外，大多数都已经被黑境吞没了。",
@@ -782,8 +782,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "帝国的整体时代大概位于中世纪中晚期，科技等级甚至比撒丁尼亚联盟还要低。",

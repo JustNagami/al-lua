@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_518",
+			bgm = "story-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在龙骑兵的引导下，审判号有条不紊地向着雷根斯堡市区前进着。",
-			bgm = "story-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "一路上的风景来看，这里的地形……从黑境中幸存的和实验场β大致相似。",
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "但是和撒丁尼亚联盟的时候有同一个特点，水网的密度大大增加了。",
@@ -51,11 +51,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
-			bgName = "star_level_bg_518",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			bgName = "star_level_bg_518",
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "我是{namecode:516:雷根斯堡}大主教，帝国选侯，亦是此地的管理者。",
@@ -64,17 +64,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "看来城外的哨卡早已发现了我们的行踪，负责此地的{namecode:516:雷根斯堡}大主教决定在城外关卡前搞清楚我们的身份。",
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "说不上算是意料之外，还是意料之中，此地的管理者，帝国七大选侯之一的{namecode:516:雷根斯堡}大主教，正是舰船{namecode:516:雷根斯堡}。",
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "明显采用了可控META化技术的她此时正坐在一辆塞壬II型风格的机械战车上。",
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "身边环绕着战斗无人机，和一旁拿着盾牌与长枪的骑士随从形成了鲜明对比。",
@@ -157,9 +157,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……",
 			typewriter = {
 				speed = 0.05,
@@ -177,13 +177,13 @@ return {
 			}
 		},
 		{
-			actor = 403030,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 403030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一味地盲目使用塞壬科技，是会变成这样的怪异组合呢~",
 			typewriter = {
 				speed = 0.05,
@@ -266,9 +266,9 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_518",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			bgName = "star_level_bg_518",
 			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -278,17 +278,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

@@ -34,12 +34,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 801850,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801850,
+	color = "red",
 	icon = 801850,
 	last_effect = ""
 }

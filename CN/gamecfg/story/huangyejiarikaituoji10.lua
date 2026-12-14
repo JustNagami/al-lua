@@ -6,12 +6,12 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_176",
-			portrait = 901042,
 			dir = 1,
-			actorName = "凯尔圣",
-			bgm = "story-richang-westdaily",
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_176",
+			bgm = "story-richang-westdaily",
+			portrait = 901042,
+			actorName = "凯尔圣",
 			hidePaintObj = true,
 			say = "呀——！！！停、停下——！！！",
 			typewriter = {
@@ -19,17 +19,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "朝着声音的方向赶去，来到了临时筑起的牛圈外，看到了这样的景象——",
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "凯尔圣一步步照着我的指示做，牛的跳跃力度逐渐减弱。",
@@ -194,8 +194,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "推开牛圈的门，抱起角落里的干草，缓慢地靠近了牛。",
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "点点头，继续小心翼翼地靠近它，将干草放在了它面前。",
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "又缓缓地退后，朝它伸出了手。",
@@ -257,27 +257,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_176",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_176",
 			say = "对峙了数分钟，牛终于停止了跳跃，用鼻子哼哼出气后，低头吃起了干草。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "慢慢走到牛身侧，朝惊魂未定、几乎脱力的凯尔圣伸出了手。",
@@ -350,8 +350,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "少女颤抖着握住了我的手，但她没有即刻从牛背上下来。",
@@ -361,11 +361,11 @@ return {
 			}
 		},
 		{
-			actor = 901042,
 			side = 2,
 			bgName = "star_level_bg_176",
 			spine = true,
 			dir = 1,
+			actor = 901042,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指、指挥官，我还有些害怕……我的动作会不会又吓到它……？",
@@ -415,8 +415,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "凯尔圣长呼出一口气，开始了行动。",
@@ -426,8 +426,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "可她刚侧过身体——",
@@ -471,9 +471,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_176",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_176",
 			actor = 901042,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -483,17 +483,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -501,8 +501,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "凯尔圣从牛背上滑落，跌入了我的怀中。",
@@ -512,8 +512,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "她的身体因为惊吓而颤抖发烫，双手紧紧攥着我胸口的衣服。",

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"埋葬于彼岸之花\n\n<size=45>紧随噩梦而来之事</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_192",
 			hidePaintObj = true,
-			say = "不久后，{namecode:90:龙骧}就带来了{namecode:85:飞鹰}与{namecode:86:隼鹰}，{namecode:88:瑞凤}也准备好了要玩的游戏。",
 			bgm = "story-richang-light",
+			say = "不久后，{namecode:90:龙骧}就带来了{namecode:85:飞鹰}与{namecode:86:隼鹰}，{namecode:88:瑞凤}也准备好了要玩的游戏。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_192",
 			hidePaintObj = true,
 			say = "少女们一直畅玩到深夜，最后才各自洗漱回房，沉沉睡去。",
@@ -37,28 +37,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_tiancheng6",
+			bgm = "story-4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "重樱离岛·圣域？？？",
-			bgm = "story-4",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -121,10 +121,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_tiancheng6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "神子大人……你是，{namecode:161:天城}的近侍？",
 			typewriter = {
 				speed = 0.05,
@@ -135,10 +135,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_tiancheng6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "请退下，我们有十分重要的事要找她商量。",
 			typewriter = {
 				speed = 0.05,
@@ -250,28 +250,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_tiancheng6",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -396,12 +396,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_story_tiancheng6",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -450,10 +450,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_tiancheng6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "放肆，退下。",
 			typewriter = {
 				speed = 0.05,
@@ -477,10 +477,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_tiancheng6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:96:瑞鹤}、{namecode:95:翔鹤}，还有{namecode:82:三笠}前辈，非常抱歉……我的近侍出手没轻重，让诸位受伤了。",
 			typewriter = {
 				speed = 0.05,
@@ -530,10 +530,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_tiancheng6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不错~这些年来我一直在神木之中沉睡，我们还是初次见面吧，{namecode:96:瑞鹤}。",
 			typewriter = {
 				speed = 0.05,
@@ -570,10 +570,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_tiancheng6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哪里不太对……？呵呵，听你这么一说我也有些好奇了。",
 			typewriter = {
 				speed = 0.05,
@@ -584,10 +584,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_tiancheng6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不妨说来听听，你觉得“哪里”不太对？",
 			typewriter = {
 				speed = 0.05,
@@ -621,29 +621,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？",
+			side = 2,
 			stopbgm = true,
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			blackBg = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "醒醒——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -651,8 +651,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？",
+			side = 2,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
@@ -663,8 +663,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 8,
+			blackBg = true,
 			nextBgName = "star_level_bg_508",
 			close = 0,
 			blurTimeFactor = {
@@ -673,14 +673,14 @@ return {
 			}
 		},
 		{
-			actor = 306040,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "{namecode:96:瑞鹤}姐姐，你终于醒了！",
 			bgm = "musashi-2",
+			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "{namecode:96:瑞鹤}姐姐，你终于醒了！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -734,10 +734,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你快看窗外，那才是真正的不正常的怪事呢！",
 			typewriter = {
 				speed = 0.05,
@@ -758,8 +758,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
 			hidePaintObj = true,
 			say = "在叫醒{namecode:96:瑞鹤}之前，屋内的窗帘已经被{namecode:88:瑞凤}提前拉开了。",
@@ -769,8 +769,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
 			hidePaintObj = true,
 			say = "透过玻璃，{namecode:96:瑞鹤}可以很清楚地看到正在街道上所发生的变化。",
@@ -780,8 +780,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
 			hidePaintObj = true,
 			say = "树木由高变矮，房屋由旧变新。一切事物都仿佛被按下了倒带键，向着名为“过去”的景象复原着。",
@@ -833,10 +833,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那是当然啦~这里可是被{namecode:83:大和}大人亲自制作的结界保护着呢！",
 			typewriter = {
 				speed = 0.05,
@@ -873,10 +873,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "对了，{namecode:84:武藏}大人刚才发来消息，说外面街道上的异常现象是因为大结界遭到了不明人员的进攻。",
 			typewriter = {
 				speed = 0.05,
@@ -936,23 +936,23 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "theme-akagi-inside",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

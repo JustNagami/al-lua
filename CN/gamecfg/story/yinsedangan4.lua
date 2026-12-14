@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YINSEDANGAN4",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YINSEDANGAN4",
 	fadein = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			sequence = {
 				{
 					"<size=51>权限验证中————————————</size>",
@@ -35,10 +35,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_1100",
 			paintingNoise = true,
 			dir = 1,
 			bgmDelay = 1,
+			bgName = "star_level_bg_1100",
 			bgm = "bsm-2",
 			actor = 107030,
 			nameColor = "#a9f548",
@@ -65,8 +65,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "终于在凌晨时分，我抵达了指定区域。",
 			typewriter = {
@@ -100,8 +100,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "舰载机在夜幕中穿行着，掠过宛如星空一般的海面。",
 			typewriter = {
@@ -153,8 +153,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "心中萦绕着这个念头，我加快了搜索步调。",
 			typewriter = {
@@ -188,8 +188,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "{namecode:94}似乎依靠自身动力前进了一段距离，最终还是倒在了她们稍远处的地方。",
 			typewriter = {
@@ -241,8 +241,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "因为距离过远，我无法分辨具体型号。",
 			typewriter = {
@@ -258,8 +258,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "难道塞壬打算替我们完成最后的收尾工作么，一瞬间我产生了这样的想法。",
 			typewriter = {
@@ -293,8 +293,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "我也将舰载机隐藏在云层之中，静静观察着事态的变化。",
 			typewriter = {
@@ -310,8 +310,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "然后……冲击出现了。",
 			typewriter = {
@@ -345,8 +345,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "红黑色的冲击将塞壬人型单位击出数十米远。当然，这也可能是它主动采取规避手段的表现。",
 			typewriter = {
@@ -362,8 +362,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "冲击波的影响的范围极广，我的舰载机虽然因为距离过远幸免于难，但是更近一些的塞壬量产型舰队就没这么好运了。",
 			typewriter = {
@@ -379,8 +379,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "奇怪的是，处于冲击正中心位置的{namecode:91}与{namecode:92}却好像没有受到任何影响。",
 			typewriter = {
@@ -432,8 +432,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "不过…………我认为，她应该是舰船。",
 			typewriter = {
@@ -449,8 +449,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "而且我对她有一种仿佛曾经在哪里见过的熟悉感。",
 			typewriter = {
@@ -466,8 +466,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "究竟是为什么呢………………",
 			typewriter = {
@@ -483,8 +483,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 900284,
 			dir = 1,
+			actor = 900284,
 			nameColor = "#a9f548",
 			say = "数据解析异常————————————",
 			typewriter = {
@@ -500,9 +500,9 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actor = 900284,
 			dir = 1,
 			blackBg = true,
+			actor = 900284,
 			nameColor = "#a9f548",
 			say = "播放中断————————————",
 			typewriter = {

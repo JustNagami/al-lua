@@ -7,9 +7,9 @@ return {
 	},
 	scripts = {
 		{
-			asideType = 4,
 			mode = 1,
 			bgName = "bg_ninjacity_1",
+			asideType = 4,
 			stopbgm = true,
 			spacing = 30,
 			bgm = "story-ninjacity",
@@ -39,9 +39,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			bgName = "bg_ninjacity_cg1",
 			rectOffset = {
 				400,
@@ -50,17 +50,17 @@ return {
 				400
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -96,8 +96,8 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "star_level_bg_508",
 			dir = 1,
+			bgName = "star_level_bg_508",
 			bgm = "sk-az-battle",
 			actor = 301820,
 			nameColor = "#A9F548FF",
@@ -108,17 +108,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -129,10 +129,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这场史无前例的大地震破坏了守护结界，外面那些窥伺宝物的坏忍者已经潜入城内，伺机而动！",
 			typewriter = {
 				speed = 0.05,
@@ -208,10 +208,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咳咳！不用在意这些细节！",
 			typewriter = {
 				speed = 0.05,
@@ -222,10 +222,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "总、总之，请您先下达指令吧，我们接下来首要的任务应该是——",
 			typewriter = {
 				speed = 0.05,
@@ -347,10 +347,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是，城主指挥官！",
 			typewriter = {
 				speed = 0.05,
@@ -374,10 +374,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301840,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "明白！{namecode:27:凉月}和噗太定当全力以赴的！",
 			typewriter = {
 				speed = 0.05,
@@ -414,10 +414,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "然后……{namecode:18:岛风}，时机成熟的时候，就拜托你去向盟友们发去支援信件了！",
 			typewriter = {
 				speed = 0.05,
@@ -428,10 +428,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301290,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我已经准备好全速前进啦~",
 			typewriter = {
 				speed = 0.05,
@@ -465,8 +465,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

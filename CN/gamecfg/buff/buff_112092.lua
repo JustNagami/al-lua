@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0.7,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 112092,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 112092,
+	color = "red",
 	icon = 112090,
 	last_effect = "",
 	effect_list = {

@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_531",
-			say = "午后的阳光温柔地照耀着修行地，漫天的樱花缓缓随风飘落。",
 			bgm = "sk-az-pv2",
+			say = "午后的阳光温柔地照耀着修行地，漫天的樱花缓缓随风飘落。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			bgName = "star_level_bg_531",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "而后，我注意到了远处屋顶上那一抹不寻常的身影。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -65,8 +65,8 @@ return {
 			bgName = "star_level_bg_531",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "屋顶之上，一位平躺的少女随意摇动着毛茸茸的尾巴。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -78,8 +78,8 @@ return {
 			bgName = "star_level_bg_531",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "即便看不到她身旁漂浮着的几点鬼火，也不难猜出她的身份。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -113,11 +113,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_531",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 302271,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你这是在……修行？",
 			typewriter = {
 				speed = 0.05,
@@ -140,11 +140,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_531",
-			actor = 302271,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302271,
 			nameColor = "#A9F548FF",
 			say = "狐妖少女满足地伸了个懒腰，看起来完全就是在享受午后的休憩。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -202,11 +202,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_531",
-			actor = 302271,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302271,
 			nameColor = "#A9F548FF",
 			say = "少女慵懒地摇了摇尾巴，拂开身旁飘落的花瓣，为我开辟出一小块地方。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -216,11 +216,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_531",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 302271,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "晒太阳修行么……倒是新奇。",
 			typewriter = {
 				speed = 0.05,
@@ -239,29 +239,29 @@ return {
 			}
 		},
 		{
-			actor = 302271,
-			side = 2,
 			bgName = "star_level_bg_531",
-			nameColor = "#A9F548FF",
+			side = 2,
 			withoutActorName = true,
-			say = "于是，我在狐妖少女身旁躺下，与她感受着温暖的阳光。",
 			hideRecordIco = true,
+			actor = 302271,
+			nameColor = "#A9F548FF",
+			say = "于是，我在狐妖少女身旁躺下，与她感受着温暖的阳光。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -298,8 +298,8 @@ return {
 			bgName = "star_level_bg_531",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "相比灵气，我只感受到了一条悄悄在我身上游走的、毛茸茸的尾巴。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -346,8 +346,8 @@ return {
 			bgName = "star_level_bg_531",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "狐妖少女的柔软的尾巴尖在我的手心中勾了勾，而后俏皮地眨了眨眼睛。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -358,10 +358,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_531",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 302271,
 			nameColor = "#A9F548FF",
 			say = "也好，礼尚往来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -373,8 +373,8 @@ return {
 			bgName = "star_level_bg_531",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "我顺着毛的流向，我轻轻梳理着这毛茸茸的大尾巴。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -433,8 +433,8 @@ return {
 			bgName = "star_level_bg_531",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "少女舒服地眯起眼睛，蜷着身子向我靠近，尾巴也不自觉缠了上来。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -467,28 +467,28 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "star_level_bg_531",
-			actor = 302271,
 			withoutActorName = true,
+			bgName = "star_level_bg_531",
+			hideRecordIco = true,
+			actor = 302271,
 			nameColor = "#A9F548FF",
 			say = "就这样，与狐妖少女度过了悠闲的午后——",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

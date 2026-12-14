@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_163",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "翌日——",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,10 +52,10 @@ return {
 			portrait = 9600041,
 			side = 2,
 			bgName = "star_level_bg_163",
-			hidePaintObj = true,
+			actorName = "玛丽·西莱斯特号",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "玛丽·西莱斯特号",
+			hidePaintObj = true,
 			say = "……再次集结……",
 			typewriter = {
 				speed = 0.05,
@@ -66,10 +66,10 @@ return {
 			portrait = 9600090,
 			side = 2,
 			bgName = "star_level_bg_163",
-			hidePaintObj = true,
+			actorName = "和睦号",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "和睦号",
+			hidePaintObj = true,
 			say = "……三支主力都有调动迹象……",
 			typewriter = {
 				speed = 0.05,
@@ -80,10 +80,10 @@ return {
 			portrait = 9600060,
 			side = 2,
 			bgName = "star_level_bg_163",
-			hidePaintObj = true,
+			actorName = "加里冒险号",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "加里冒险号",
+			hidePaintObj = true,
 			say = "……还有魔姬的目击报告……",
 			typewriter = {
 				speed = 0.05,
@@ -363,11 +363,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_163",
-			hidePaintObj = true,
-			actorName = "魔法圣典",
 			nameColor = "#A9F548FF",
-			say = "【推荐任务】前往结盟会场，见证结盟仪式。",
 			hideRecordIco = true,
+			actorName = "魔法圣典",
+			hidePaintObj = true,
+			say = "【推荐任务】前往结盟会场，见证结盟仪式。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -438,27 +438,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_163",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_163",
 			say = "深夜——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -547,11 +547,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_163",
-			hidePaintObj = true,
-			actorName = "魔法圣典",
 			nameColor = "#A9F548FF",
-			say = "【人物补充】克莱蒙梭，你的同学，乌洛波洛斯魔法学院第17届优秀毕业生之一。",
 			hideRecordIco = true,
+			actorName = "魔法圣典",
+			hidePaintObj = true,
+			say = "【人物补充】克莱蒙梭，你的同学，乌洛波洛斯魔法学院第17届优秀毕业生之一。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

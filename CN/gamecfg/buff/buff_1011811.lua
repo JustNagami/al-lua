@@ -35,12 +35,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 1011811,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "奇数次主炮开火状态",
 	stack = 1,
-	id = 1011811,
+	color = "yellow",
 	icon = 11810,
 	last_effect = ""
 }

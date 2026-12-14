@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_shenguang_3",
+			bgm = "battle-shenguang-freely",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "出于安全和快捷的双重考虑，众人没有选择直接乘坐火车返回。",
-			bgm = "battle-shenguang-freely",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_3",
 			hidePaintObj = true,
 			say = "马可波罗听从卡尔杜齐的建议，决定首先从阿尔诺河前往撒丁教国境内的奥尔维耶托代表团辖区，而后坐火车转入特韦雷河，之后直达罗马城。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_3",
 			hidePaintObj = true,
 			say = "这样一来，位于佛罗伦萨共和国境内的阿尔诺河段无疑会成为整段返程路线中最危险的区域。",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_3",
 			hidePaintObj = true,
 			say = "因此，一行人正在河面上向着撒丁教国境内全速前进着。",
@@ -85,17 +85,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -103,11 +103,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我不信，安德烈亚那么聪明的人会想不到本圣座走这条路？",
@@ -152,12 +152,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_307",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -252,8 +252,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_307",
 			hidePaintObj = true,
 			say = "远方的黑雾中，缓缓驶出了两个身影。",
@@ -308,11 +308,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（META……？还是META，再加上安德烈亚·多利亚也是META……）",
@@ -337,11 +337,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（还偏偏有特伦托……真是，奇妙。）",
@@ -426,11 +426,11 @@ return {
 			}
 		},
 		{
-			actor = 9703010,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "威尼斯共和国",
 			dir = 1,
+			actor = 9703010,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "……记不清了。",
@@ -523,8 +523,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_307",
 			say = "说完，马可波罗便在众人错愕的眼神中展开了突击。",
 			typewriter = {

@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YONGYEZHICHENGDEMEIYING7",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YONGYEZHICHENGDEMEIYING7",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"永夜之城的魅影\n\n<size=45>七 逃离“古堡”</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "在不断爆炸的烟雾弹中不停地奔跑着，可却像是原地踏步一般，狭窄的走廊怎么也看不到尽头。",
 			side = 2,
 			bgName = "star_level_bg_156",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "theme-highseasfleet-reborn",
+			say = "在不断爆炸的烟雾弹中不停地奔跑着，可却像是原地踏步一般，狭窄的走廊怎么也看不到尽头。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -50,12 +50,12 @@ return {
 			}
 		},
 		{
-			actor = 202084,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202084,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "束手就擒吧，吸血鬼也好，吸血鬼的眷属也好——",
 			typewriter = {
 				speed = 0.05,
@@ -70,10 +70,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 404041,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "哎呀~真是紧张刺激的追逐战呢~",
 			typewriter = {
 				speed = 0.05,
@@ -85,9 +85,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
+			dir = 1,
 			say = "突然，从两侧的墙壁中出现了许多巨大的摆锤，摆动着将连贯的走廊分成了数段。",
 			typewriter = {
 				speed = 0.05,
@@ -102,10 +102,10 @@ return {
 			expression = 13,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 404041,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "咦？等等，追逐战的场景里有安排过这些机关吗？！",
 			typewriter = {
 				speed = 0.05,
@@ -117,8 +117,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -127,12 +127,12 @@ return {
 			}
 		},
 		{
-			actor = 405041,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 405041,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "嗯。这些机关是{namecode:428}和{namecode:98}临时新加的，从客观上来说你确实不知道。",
 			typewriter = {
 				speed = 0.05,
@@ -147,10 +147,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 404041,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "那你为什么不早点告诉我——",
 			typewriter = {
 				speed = 0.05,
@@ -165,10 +165,10 @@ return {
 			expression = 12,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 404041,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "呀——！！",
 			effects = {
 				{
@@ -186,8 +186,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = -2500,
+					type = "move",
 					delay = 1.2,
 					dur = 1,
 					x = 0
@@ -195,9 +195,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
+			dir = 1,
 			say = "{namecode:461}话音未落，突然掉了下去……",
 			effects = {
 				{
@@ -218,10 +218,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 405041,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "指挥官，你不用担心{namecode:461}，下面有足够多的缓冲软垫。",
 			typewriter = {
 				speed = 0.05,
@@ -236,10 +236,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 405041,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "那么，按照剧本，我也该在这里退场了。小心面前的地板，祝你能够顺利通关。",
 			typewriter = {
 				speed = 0.05,
@@ -251,9 +251,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
+			dir = 1,
 			say = "说完，{namecode:466}也跟着坠落了下去。",
 			typewriter = {
 				speed = 0.05,
@@ -265,12 +265,12 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 404031,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "这样一来，就只剩下你了。束手就擒吧！",
 			typewriter = {
 				speed = 0.05,
@@ -285,10 +285,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 202084,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "区区眷属还挺有能耐的，但是你又能坚持多久呢？",
 			typewriter = {
 				speed = 0.05,
@@ -300,9 +300,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
+			dir = 1,
 			say = "快速思考一下接下来应该采取的策略————",
 			typewriter = {
 				speed = 0.05,
@@ -374,12 +374,12 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			optionFlag = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -402,17 +402,17 @@ return {
 			}
 		},
 		{
-			actor = 404031,
-			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
 			optionFlag = 1,
+			actor = 404031,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "指挥官大人小心！",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -437,8 +437,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -467,13 +467,13 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 404031,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "指挥官大人，您没有受伤吧？！",
 			typewriter = {
 				speed = 0.05,
@@ -519,13 +519,13 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 404031,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "{namecode:428}说过，如果指挥官大人在这里落入陷阱的话，就直接前往终点……总之，我们先从这里上去吧？",
 			typewriter = {
 				speed = 0.05,
@@ -616,13 +616,13 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 404031,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "不愧是指挥官大人，慌乱之中也不乏谨慎呢。",
 			typewriter = {
 				speed = 0.05,
@@ -678,10 +678,10 @@ return {
 			actor = 312010,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "恭喜指挥官成功抵达终点喵！",
 			effects = {
 				{
@@ -699,14 +699,14 @@ return {
 			}
 		},
 		{
-			say = "一段时间后",
 			side = 2,
 			bgName = "star_level_bg_156",
 			dir = 1,
 			bgm = "story-1",
+			say = "一段时间后",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -731,12 +731,12 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "指挥官的宝贵反馈我都记下来了喵~",
 			typewriter = {
 				speed = 0.05,
@@ -748,12 +748,12 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "这样一来，“密室”的改进也有了方向，再次恭喜通关喵！",
 			typewriter = {
 				speed = 0.05,
@@ -765,8 +765,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -775,12 +775,12 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "虽然不清楚指挥官用了几次“续关”喵~",
 			typewriter = {
 				speed = 0.05,
@@ -792,12 +792,12 @@ return {
 			}
 		},
 		{
-			actor = 403030,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403030,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "这个嘛，我就不说了，看指挥官想不想说咯~",
 			typewriter = {
 				speed = 0.05,
@@ -809,12 +809,12 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "呼呼呼，等到改进完成之后，欢迎指挥官再来玩喵！",
 			typewriter = {
 				speed = 0.05,
@@ -826,12 +826,12 @@ return {
 			}
 		},
 		{
-			actor = 403030,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403030,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "参演NPC的同伴们也都很开心，等到密室改造结束之后请务必再来玩哦~",
 			typewriter = {
 				speed = 0.05,
@@ -843,9 +843,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
+			dir = 1,
 			say = "确实是远超想象的精彩密室。",
 			typewriter = {
 				speed = 0.05,

@@ -1,27 +1,27 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "JUFENGYUQINGCHUNZHIQUAN26",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "JUFENGYUQINGCHUNZHIQUAN26",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			stopbgm = true,
+			side = 2,
 			bgName = "bg_jufengv1_2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "在玛丽与圣马丁拖住提斯塔的时候，皇家财富一行也趁机登上了快船。",
 			bgm = "theme-tempest-up",
+			say = "在玛丽与圣马丁拖住提斯塔的时候，皇家财富一行也趁机登上了快船。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_2",
 			hidePaintObj = true,
 			say = "在相见的瞬间，皇家财富一个熊抱就扑了上来。",
@@ -60,11 +60,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv1_2",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一时间太激动了！总之你没事就好！",
@@ -78,11 +78,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "bg_jufengv1_2",
 			factiontag = "投资人",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "明明刚刚还一脸阴沉相呢。",
@@ -96,11 +96,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv1_2",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我可是船团的领袖嘛……慌慌张张也太不像话了……",
@@ -139,11 +139,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv1_2",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "谢、谢谢……//",
@@ -195,21 +195,21 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			bgName = "bg_jufengv1_cg5",
+			mode = 1,
 			bgm = "battle-temepest-1",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -227,12 +227,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "无敌桂冠",
-			nameColor = "#A9F548FF",
-			say = "投降吧，你已经没有退路了。",
-			actor = 9600020,
+			withoutPainting = true,
 			actorName = "圣马丁号",
+			actor = 9600020,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			withoutPainting = true,
+			say = "投降吧，你已经没有退路了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -243,12 +243,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "湖中倒影",
+			withoutPainting = true,
+			nameColor = "#A9F548FF",
+			actor = 900011,
 			actorName = "提斯塔",
+			hidePaintObj = true,
 			say = "嗬……嗬嗬嗬嗬……！",
-			actor = 900011,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			withoutPainting = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -259,12 +259,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "湖中倒影",
-			actorName = "提斯塔",
-			say = "既然如此，就为我陪葬吧！",
-			actor = 900011,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			withoutPainting = true,
+			nameColor = "#A9F548FF",
+			actor = 900011,
+			actorName = "提斯塔",
+			hidePaintObj = true,
+			say = "既然如此，就为我陪葬吧！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -275,12 +275,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "荣誉领袖",
-			nameColor = "#A9F548FF",
-			say = "她要做什么……？",
-			actor = 9600050,
-			actorName = "维达号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "维达号",
+			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "她要做什么……？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -292,12 +292,12 @@ return {
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "幽灵",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "我感觉到了风暴！她正在召唤规模空前的风暴！",
-			actor = 9600040,
-			actorName = "玛丽·西莱斯特号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "玛丽·西莱斯特号",
+			actor = 9600040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "我感觉到了风暴！她正在召唤规模空前的风暴！",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -312,12 +312,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "无敌桂冠",
-			nameColor = "#A9F548FF",
-			say = "必须阻止她。",
-			actor = 9600020,
-			actorName = "圣马丁号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "圣马丁号",
+			actor = 9600020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "必须阻止她。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -328,12 +328,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "无敌桂冠",
-			nameColor = "#A9F548FF",
-			say = "这么庞大的力量……肯定有什么东西在支撑她。",
-			actor = 9600020,
+			withoutPainting = true,
 			actorName = "圣马丁号",
+			actor = 9600020,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			withoutPainting = true,
+			say = "这么庞大的力量……肯定有什么东西在支撑她。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -344,12 +344,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "荣誉领袖",
+			withoutPainting = true,
+			actorName = "维达号",
+			actor = 9600050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我明白了！是青春之泉！",
-			actor = 9600050,
-			actorName = "维达号",
-			hidePaintObj = true,
-			withoutPainting = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -360,12 +360,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "荣誉领袖",
-			nameColor = "#A9F548FF",
-			say = "那个机械泉水就是它力量的来源！",
-			actor = 9600050,
-			actorName = "维达号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "维达号",
+			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "那个机械泉水就是它力量的来源！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -377,12 +377,12 @@ return {
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "投资人",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "那就摧毁它！",
-			actor = 9600030,
+			withoutPainting = true,
 			actorName = "金鹿号",
+			actor = 9600030,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			withoutPainting = true,
+			say = "那就摧毁它！",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -398,12 +398,12 @@ return {
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			withoutPainting = true,
+			actorName = "皇家财富号",
+			actor = 9600010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可要怎么样才能摧毁那么大的铁塔？",
-			actor = 9600010,
-			actorName = "皇家财富号",
-			hidePaintObj = true,
-			withoutPainting = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -419,12 +419,12 @@ return {
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "蓝洋新星",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "除非…除非……对了，维达，你的那个“流星”还能使用么？",
-			actor = 9600010,
-			actorName = "皇家财富号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "皇家财富号",
+			actor = 9600010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "除非…除非……对了，维达，你的那个“流星”还能使用么？",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -439,12 +439,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "荣誉领袖",
-			nameColor = "#A9F548FF",
-			say = "……让我试试！",
-			actor = 9600050,
-			actorName = "维达号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "维达号",
+			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "……让我试试！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -455,20 +455,20 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "荣誉领袖",
-			nameColor = "#A9F548FF",
-			say = "特米娜露！你在吗！",
-			actor = 9600050,
-			actorName = "维达号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "维达号",
+			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "特米娜露！你在吗！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			actorName = "魔导书·特米娜露",
+			side = 2,
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "旧世遗产",
 			hidePaintObj = true,
@@ -480,8 +480,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "魔导书·特米娜露",
+			side = 2,
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "旧世遗产",
 			hidePaintObj = true,
@@ -493,8 +493,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "魔导书·特米娜露",
+			side = 2,
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "旧世遗产",
 			hidePaintObj = true,
@@ -506,8 +506,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "魔导书·特米娜露",
+			side = 2,
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "旧世遗产",
 			hidePaintObj = true,
@@ -519,8 +519,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "魔导书·特米娜露",
+			side = 2,
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "旧世遗产",
 			nameColor = "#A9F548FF",
@@ -538,30 +538,30 @@ return {
 			}
 		},
 		{
-			actorName = "魔导书·特米娜露",
-			side = 2,
-			bgName = "bg_jufengv1_cg5",
 			factiontag = "旧世遗产",
+			side = 2,
+			actorName = "魔导书·特米娜露",
+			bgName = "bg_jufengv1_cg5",
+			bgm = "battle-temepest-2",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "授权通过。",
-			bgm = "battle-temepest-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -573,12 +573,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "荣誉领袖",
-			nameColor = "#A9F548FF",
-			say = "啊哈！成功了！！",
-			actor = 9600050,
+			withoutPainting = true,
 			actorName = "维达号",
+			actor = 9600050,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			withoutPainting = true,
+			say = "啊哈！成功了！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -589,12 +589,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "湖中倒影",
+			withoutPainting = true,
+			nameColor = "#A9F548FF",
+			actor = 900011,
 			actorName = "提斯塔",
+			hidePaintObj = true,
 			say = "我的秘密宝物？！",
-			actor = 900011,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			withoutPainting = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -605,12 +605,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "湖中倒影",
-			actorName = "提斯塔",
-			say = "这不可能！明明我才是秘宝的主人！！",
-			actor = 900011,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			withoutPainting = true,
+			nameColor = "#A9F548FF",
+			actor = 900011,
+			actorName = "提斯塔",
+			hidePaintObj = true,
+			say = "这不可能！明明我才是秘宝的主人！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -622,12 +622,12 @@ return {
 			bgName = "bg_jufengv1_cg5",
 			factiontag = "幽灵",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "趁现在！给她最后一击！",
-			actor = 9600040,
-			actorName = "玛丽·西莱斯特号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "玛丽·西莱斯特号",
+			actor = 9600040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "趁现在！给她最后一击！",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -638,8 +638,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_cg5",
 			hidePaintObj = true,
 			say = "就在提斯塔慌乱地应付着攻势时，一枚高速飞行的流星已经刺破了厚重的风暴云，径直奔向了“青春之泉”。",
@@ -649,21 +649,21 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			bgName = "bg_jufengv1_cg6",
+			mode = 1,
 			bgm = "theme-seaandsun-soft",
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -677,8 +677,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_cg6",
 			hidePaintObj = true,
 			say = "风暴散去了。",
@@ -688,8 +688,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_cg6",
 			hidePaintObj = true,
 			say = "看起来是失去了所有能源供应的提斯塔也在挣扎了几下后，直直沉入了水中。",
@@ -704,12 +704,12 @@ return {
 			bgName = "bg_jufengv1_cg6",
 			factiontag = "幽灵",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "结束了？",
-			actor = 9600040,
-			actorName = "玛丽·西莱斯特号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "玛丽·西莱斯特号",
+			actor = 9600040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "结束了？",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -724,12 +724,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg6",
 			factiontag = "无敌桂冠",
-			nameColor = "#A9F548FF",
-			say = "结束了。",
-			actor = 9600020,
-			actorName = "圣马丁号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "圣马丁号",
+			actor = 9600020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "结束了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -741,12 +741,12 @@ return {
 			bgName = "bg_jufengv1_cg6",
 			factiontag = "投资人",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "看来是这样。",
-			actor = 9600030,
+			withoutPainting = true,
 			actorName = "金鹿号",
+			actor = 9600030,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			withoutPainting = true,
+			say = "看来是这样。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -762,12 +762,12 @@ return {
 			bgName = "bg_jufengv1_cg6",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			withoutPainting = true,
+			actorName = "皇家财富号",
+			actor = 9600010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好耶！那就开个庆祝派对吧！",
-			actor = 9600010,
-			actorName = "皇家财富号",
-			hidePaintObj = true,
-			withoutPainting = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -783,12 +783,12 @@ return {
 			bgName = "bg_jufengv1_cg6",
 			factiontag = "蓝洋新星",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "就在沉没之地好了！那里的食材我还没试过呢~",
-			actor = 9600010,
+			withoutPainting = true,
 			actorName = "皇家财富号",
+			actor = 9600010,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			withoutPainting = true,
+			say = "就在沉没之地好了！那里的食材我还没试过呢~",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -804,12 +804,12 @@ return {
 			bgName = "bg_jufengv1_cg6",
 			factiontag = "隐居者",
 			dir = 1,
+			withoutPainting = true,
+			actorName = "加里冒险号",
+			actor = 9600060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哈……？你难道指的是那些“船”……",
-			actor = 9600060,
-			actorName = "加里冒险号",
-			hidePaintObj = true,
-			withoutPainting = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -825,12 +825,12 @@ return {
 			bgName = "bg_jufengv1_cg6",
 			factiontag = "隐居者",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "算了……你们开心就好……",
-			actor = 9600060,
-			actorName = "加里冒险号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "加里冒险号",
+			actor = 9600060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "算了……你们开心就好……",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -841,8 +841,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_cg6",
 			hidePaintObj = true,
 			say = "一场冒险落幕了。",
@@ -852,8 +852,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_cg6",
 			hidePaintObj = true,
 			say = "但一段故事 才刚刚开始——",

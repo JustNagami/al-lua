@@ -1,12 +1,12 @@
 return {
-	time = 1,
-	name = "2024大凤meta 主动清除场上召唤物",
 	init_effect = "",
+	name = "2024大凤meta 主动清除场上召唤物",
+	time = 1,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201174,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffAddBuff",

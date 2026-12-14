@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "AFULEER3",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "AFULEER3",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"阿芙乐尔和愉快的伙伴们\n\n<size=45>三、特别的欢迎会</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "某日",
 			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
+			say = "某日",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -98,15 +98,15 @@ return {
 			}
 		},
 		{
-			actor = 702010,
 			side = 2,
 			bgName = "star_level_bg_107",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 702010,
+			nameColor = "#a9f548",
 			say = "……有人吗？",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -147,15 +147,15 @@ return {
 			}
 		},
 		{
-			nameColor = "#a9f548",
 			side = 2,
 			bgName = "star_level_bg_107",
-			actorName = "???",
 			dir = 1,
+			nameColor = "#a9f548",
+			actorName = "???",
 			say = "阿芙乐尔来了！",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -180,11 +180,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "北方联合众人",
+			side = 2,
 			bgName = "star_level_bg_107",
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "阿芙乐尔！",
 			typewriter = {
 				speed = 0.05,
@@ -201,11 +201,11 @@ return {
 			}
 		},
 		{
-			say = "随着两声炮响，礼花与丝带在房间里飘散开来。",
 			side = 2,
 			bgName = "star_level_bg_107",
 			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			say = "随着两声炮响，礼花与丝带在房间里飘散开来。",
 			effects = {
 				{
 					active = true,
@@ -257,8 +257,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_107",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "哈哈，没想到阿芙乐尔居然把指挥官带来了呢～不错嘛♪",
 			typewriter = {
@@ -271,8 +271,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -300,8 +300,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_107",
-			actor = 705050,
 			dir = 1,
+			actor = 705050,
 			nameColor = "#a9f548",
 			say = "阿芙乐尔同志，我们为你准备了一个特别的欢迎会！",
 			effects = {
@@ -355,8 +355,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_107",
-			actor = 701030,
 			dir = 1,
+			actor = 701030,
 			nameColor = "#a9f548",
 			say = "啊啊，这个欢迎会是我提出来的。关于这个问题其实我也想过。",
 			typewriter = {
@@ -372,8 +372,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_107",
-			actor = 701030,
 			dir = 1,
+			actor = 701030,
 			nameColor = "#a9f548",
 			say = "不过，反正都是欢迎，与其让阿芙乐尔为我们大家办欢迎会，不如就让我们为阿芙乐尔办一个欢迎会嘛！对吧？",
 			typewriter = {
@@ -386,8 +386,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -399,8 +399,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_107",
-			actor = 701030,
 			dir = 1,
+			actor = 701030,
 			nameColor = "#a9f548",
 			say = "而且，这个欢迎会也能看作是“欢迎阿芙乐尔同志回归”的欢迎会！我说的没错吧？嘿嘿~",
 			typewriter = {
@@ -416,8 +416,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_107",
-			actor = 701040,
 			dir = 1,
+			actor = 701040,
 			nameColor = "#a9f548",
 			say = "塔什干也觉得这个想法很棒，所以和大家一起准备了这个欢迎会。",
 			typewriter = {
@@ -446,9 +446,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_107",
+			dir = 1,
 			say = "阿芙乐尔脸上露出了会心的微笑。",
 			typewriter = {
 				speed = 0.05,
@@ -479,8 +479,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_107",
-			actor = 701020,
 			dir = 1,
+			actor = 701020,
 			nameColor = "#a9f548",
 			say = "嗯，可可也有很多很多呢。",
 			typewriter = {
@@ -496,8 +496,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_107",
-			actor = 701020,
 			dir = 1,
+			actor = 701020,
 			nameColor = "#a9f548",
 			say = "咕嘟咕嘟~",
 			typewriter = {
@@ -513,8 +513,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_107",
-			actor = 702030,
 			dir = 1,
+			actor = 702030,
 			nameColor = "#a9f548",
 			say = "威严，慢点喝～",
 			typewriter = {
@@ -543,11 +543,11 @@ return {
 			}
 		},
 		{
-			actor = 702010,
 			side = 2,
 			bgName = "star_level_bg_107",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 702010,
+			nameColor = "#a9f548",
 			say = "γpa！",
 			effects = {
 				{
@@ -565,8 +565,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -575,12 +575,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "star_level_bg_107",
-			actorName = "北方联合众人",
 			dir = 1,
 			blackBg = true,
+			actorName = "北方联合众人",
 			say = "γpa！",
 			effects = {
 				{

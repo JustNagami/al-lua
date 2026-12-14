@@ -19,8 +19,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 30611,
+				target = "TargetSelf",
 				countType = 30611
 			}
 		},
@@ -43,8 +43,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 30613,
+				target = "TargetSelf",
 				countType = 30612
 			}
 		}
@@ -55,12 +55,12 @@ return {
 	desc_get = "主炮每进行9次攻击，触发",
 	name = "",
 	init_effect = "",
+	id = 30611,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "主炮每进行9次攻击，触发",
 	stack = 1,
-	id = 30611,
+	color = "red",
 	icon = 20200,
 	last_effect = ""
 }

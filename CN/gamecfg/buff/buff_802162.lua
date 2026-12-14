@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 1500
+				number = 1500,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -25,8 +25,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = 1500
+				number = 1500,
+				attr = "attackRating"
 			}
 		}
 	},
@@ -39,8 +39,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1500
+					number = 1500,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -50,34 +50,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 1500
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "cannonPower",
-					number = 1600
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "attackRating",
-					number = 1600
+					number = 1500,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -91,8 +65,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1700
+					number = 1600,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -102,8 +76,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 1700
+					number = 1600,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -117,8 +91,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1900
+					number = 1700,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -128,8 +102,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 1900
+					number = 1700,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -143,8 +117,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 2000
+					number = 1900,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -154,8 +128,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 2000
+					number = 1900,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -169,8 +143,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 2100
+					number = 2000,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -180,8 +154,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 2100
+					number = 2000,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -195,8 +169,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 2300
+					number = 2100,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -206,8 +180,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 2300
+					number = 2100,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -221,8 +195,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 2500
+					number = 2300,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -232,8 +206,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 2500
+					number = 2300,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -247,8 +221,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 2700
+					number = 2500,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -258,8 +232,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 2700
+					number = 2500,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -273,8 +247,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 3000
+					number = 2700,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -284,20 +258,46 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 3000
+					number = 2700,
+					attr = "attackRating"
 				}
 			}
 		}
 	},
-	time = 10,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 3000,
+					attr = "cannonPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 3000,
+					attr = "attackRating"
+				}
+			}
+		}
+	},
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 802162,
+	time = 10,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 802162,
+	color = "red",
 	icon = 802160,
 	last_effect = ""
 }

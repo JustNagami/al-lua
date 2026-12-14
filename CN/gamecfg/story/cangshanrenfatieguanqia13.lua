@@ -1,26 +1,26 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "CANGSHANRENFATIEGUANQIA13",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "CANGSHANRENFATIEGUANQIA13",
 	fadein = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kagura_2",
 			hidePaintObj = true,
-			say = "镜面海域·风云城外围区域",
 			bgm = "sk-az-battle",
+			say = "镜面海域·风云城外围区域",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kagura_2",
 			hidePaintObj = true,
 			say = "（机关转动声——）",
@@ -33,10 +33,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_kagura_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11000030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "本以为打开这扇门会很困难……没想到意外地简单呢。",
 			painting = {
 				alpha = 0.3,
@@ -76,10 +76,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_kagura_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103240,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔……这是塞壬出于某些目的而制作的，所以不能以常识进行评判。",
 			painting = {
 				alpha = 0.3,
@@ -94,10 +94,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_kagura_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103240,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "相比起实际的功能，或许象征意义更重要吧……",
 			painting = {
 				alpha = 0.3,
@@ -109,12 +109,12 @@ return {
 			}
 		},
 		{
-			actor = 102260,
 			side = 2,
 			bgName = "bg_kagura_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102260,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "反正没有白费体力不是很好嘛~",
 			painting = {
 				alpha = 0.3,
@@ -129,10 +129,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_kagura_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11000010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好了，进去吧！大家跟着我！！",
 			painting = {
 				alpha = 0.3,
@@ -147,10 +147,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_kagura_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11000040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等等飞鸟小姐！多少还是警惕些……",
 			painting = {
 				alpha = 0.3,
@@ -162,8 +162,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kagura_2",
 			hidePaintObj = true,
 			say = "——！！",
@@ -173,12 +173,12 @@ return {
 			}
 		},
 		{
-			actor = 11000040,
 			side = 2,
 			bgName = "bg_kagura_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 11000040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸！？这是……这种感觉是……雪不归小姐……！？",
 			painting = {
 				alpha = 0.3,
@@ -190,12 +190,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_kagura_2",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -241,12 +241,12 @@ return {
 			}
 		},
 		{
-			actor = 301090,
 			side = 2,
 			bgName = "bg_kagura_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊？这个是爆炸声？到底是从哪里……啊！天守阁冒烟了！",
 			painting = {
 				alpha = 0.3,
@@ -261,10 +261,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_kagura_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "有其他人在进攻天守阁？！不对……这片海域除了我们之外有动机进攻塞壬的人，难道说……",
 			painting = {
 				alpha = 0.3,
@@ -279,10 +279,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_kagura_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11000040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一定是雪不归小姐那边发生了什么事，或许是她自己采取了某些行动……",
 			painting = {
 				alpha = 0.3,
@@ -297,10 +297,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_kagura_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11000010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "雪不归小姐绝不会任人宰割的哦！肯定是她反击了！我们也要尽快赶过去才是！",
 			painting = {
 				alpha = 0.3,
@@ -315,10 +315,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_kagura_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11000010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "雪不归小姐等等！我们这就来～！",
 			painting = {
 				alpha = 0.3,
@@ -330,27 +330,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_kagura_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_kagura_2",
 			say = "滋——滋——（电流声）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -358,12 +358,12 @@ return {
 			}
 		},
 		{
-			actor = 319010,
 			side = 2,
 			bgName = "bg_kagura_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 319010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那是……什么？看起来像是三扇门……还有类似告示牌的东西……",
 			painting = {
 				alpha = 0.3,
@@ -375,12 +375,12 @@ return {
 			}
 		},
 		{
-			actor = 301090,
 			side = 2,
 			bgName = "bg_kagura_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我看看……",
 			painting = {
 				alpha = 0.3,
@@ -392,8 +392,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "标志牌",
+			side = 2,
 			bgName = "bg_kagura_2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -407,10 +407,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_kagura_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11000060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好像……触发了什么任务事件？",
 			painting = {
 				alpha = 0.3,
@@ -425,10 +425,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_kagura_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊——对，确实给人这种感觉呢……",
 			painting = {
 				alpha = 0.3,

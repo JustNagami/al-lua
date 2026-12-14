@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			bgm = "theme-donghuang",
-			say = "滴——",
 			soundeffect = "event:/ui/didi",
+			bgm = "theme-donghuang",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -38,10 +38,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，舰队已经顺利抵达预定海域，已经能看到塞壬的外围防线了。",
 			typewriter = {
 				speed = 0.05,
@@ -64,10 +64,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "北海风暴解析舰队已经抵达预定海域，等待总攻命令。",
 			typewriter = {
 				speed = 0.05,
@@ -78,10 +78,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "报告指挥官，我这边也一样，南海风暴解析舰队已经抵达预定海域，等待总攻命令。",
 			typewriter = {
 				speed = 0.05,
@@ -89,29 +89,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "滴——",
 			soundeffect = "event:/ui/didi",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -207,10 +207,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……你就是指挥官同志？多阵营联合行动么……真是好大的手笔。我会关注你的表现的。",
 			typewriter = {
 				speed = 0.05,
@@ -218,29 +218,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "滴——",
 			soundeffect = "event:/ui/didi",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -251,10 +251,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 407030,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "指挥官，还有东煌的诸位，我是{namecode:471:彼得}·史特拉赛。",
 			typewriter = {
 				speed = 0.05,
@@ -265,10 +265,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 407030,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "现在带领铁血{namecode:435:俾斯麦}海浮岛要塞驻防诸舰队前来支援本次针对塞壬马里亚纳群岛要塞群的作战行动。",
 			typewriter = {
 				speed = 0.05,
@@ -279,10 +279,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "铁血计划舰舰队所属，{namecode:521:兴登堡}，等待总攻命令。",
 			typewriter = {
 				speed = 0.05,
@@ -308,10 +308,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，每次见到你的时候都是大场面啊，真是有趣。",
 			typewriter = {
 				speed = 0.05,
@@ -352,10 +352,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "鸢尾骑士福尔班，奉黎塞留圣座的命令前来支援指挥官的战役行动。",
 			typewriter = {
 				speed = 0.05,
@@ -378,10 +378,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只恢复了很短的时间，黎塞留圣座目前正在处理欧罗巴的幻境问题。",
 			typewriter = {
 				speed = 0.05,
@@ -401,29 +401,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "滴——",
 			soundeffect = "event:/ui/didi",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -434,10 +434,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，吾乃{namecode:74:长门}，如约带领舰队前来支援。",
 			typewriter = {
 				speed = 0.05,
@@ -490,10 +490,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "约克城姐的判断没有问题，她作为{namecode:524:圣地亚哥}司令部的负责人，在后方混乱未消时，确实应该坐镇司令部。",
 			typewriter = {
 				speed = 0.05,
@@ -504,10 +504,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼，她也是这么跟我说的，说什么“和指挥官见面，以后总有机会的……”",
 			typewriter = {
 				speed = 0.05,
@@ -533,10 +533,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咳、大黄蜂……",
 			typewriter = {
 				speed = 0.05,
@@ -547,10 +547,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "糟糕，指挥官，企业姐生气了，我不说了！",
 			typewriter = {
 				speed = 0.05,

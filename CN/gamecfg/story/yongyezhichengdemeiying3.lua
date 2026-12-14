@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YONGYEZHICHENGDEMEIYING3",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YONGYEZHICHENGDEMEIYING3",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"永夜之城的魅影\n\n<size=45>三 不胜的诅咒</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "果然，结果是平局。",
 			side = 2,
 			bgName = "star_level_bg_156",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "theme-highseasfleet-reborn",
+			say = "果然，结果是平局。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -50,12 +50,12 @@ return {
 			}
 		},
 		{
-			actor = 403111,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403111,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "看来，和之前相比并没有什么变化呢。",
 			typewriter = {
 				speed = 0.05,
@@ -70,10 +70,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 402071,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "持续在这棋局里的诅咒，终究无法被打破，实在可惜。",
 			typewriter = {
 				speed = 0.05,
@@ -88,10 +88,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 402071,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "但就这么吸干你的话，也只能解一时之渴，无法排解这困扰吾许久的乏闷感……",
 			typewriter = {
 				speed = 0.05,
@@ -103,12 +103,12 @@ return {
 			}
 		},
 		{
-			actor = 402071,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "我改变主意了~如果你愿意服从于我，今后永远留在这里作为我的宠物取悦我，我就将给予你无忧无虑的生活，以及人类梦寐以求的永生~",
 			typewriter = {
 				speed = 0.05,
@@ -123,10 +123,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 402071,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "亦或是，吾再给予你一次对弈的机会。但你若没能把握住这最后的机会，等待你的就只有成为食粮的悲惨下场了。",
 			typewriter = {
 				speed = 0.05,
@@ -138,12 +138,12 @@ return {
 			}
 		},
 		{
-			actor = 402071,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 402071,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "识时务者为俊杰，你应该知道哪一边才是对你而言是正确的选择吧~?",
 			typewriter = {
 				speed = 0.05,
@@ -155,9 +155,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
+			dir = 1,
 			say = "这是要做出选择的意思么……如果选错的话，看来会有非常危险的后果……",
 			typewriter = {
 				speed = 0.05,
@@ -179,13 +179,13 @@ return {
 			}
 		},
 		{
-			actor = 403111,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 403111,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "哎呀，居然选择了服从么，真是软弱呢~",
 			typewriter = {
 				speed = 0.05,
@@ -216,13 +216,13 @@ return {
 			}
 		},
 		{
-			actor = 402071,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 402071,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "我还需要时间准备隶属之契与初拥之仪，在那之前就在我的怀里好好躺着，于梦乡之中静静等待吧~",
 			typewriter = {
 				speed = 0.05,
@@ -268,12 +268,12 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			optionFlag = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -296,14 +296,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			bgName = "star_level_bg_156",
+			side = 2,
 			dir = 1,
 			optionFlag = 1,
 			say = "醒来的时候，{namecode:457}和{namecode:448}已经不见了，桌上只剩下了一个镶嵌着红宝石的项链。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -384,9 +384,9 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_156",
-			blackBg = true,
-			dir = 1,
 			optionFlag = 1,
+			dir = 1,
+			blackBg = true,
 			actor = 403030,
 			nameColor = "#a9f548",
 			hidePaintObj = true,
@@ -505,16 +505,16 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_156",
 			dir = 1,
 			optionFlag = 2,
+			bgName = "star_level_bg_156",
 			actor = 403111,
 			nameColor = "#a9f548",
 			hidePaintObj = true,
 			say = "对局结束。取得胜利的是……{namecode:448}。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -539,13 +539,13 @@ return {
 			}
 		},
 		{
-			actor = 403111,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 403111,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "没有试图赢下对局，而是故意将胜利拱手相让么！",
 			typewriter = {
 				speed = 0.05,
@@ -576,13 +576,13 @@ return {
 			}
 		},
 		{
-			actor = 402071,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 402071,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "虽然很可惜，不过我也必须按规则办事……你可以离开了，人类。",
 			typewriter = {
 				speed = 0.05,
@@ -628,13 +628,13 @@ return {
 			}
 		},
 		{
-			actor = 403111,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 403111,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "这个项链叫做“血之诅咒项链”。记住它的名字，以后你会用上的。",
 			typewriter = {
 				speed = 0.05,
@@ -646,11 +646,11 @@ return {
 			}
 		},
 		{
-			optionFlag = 2,
+			blackBg = true,
 			side = 2,
 			bgName = "star_level_bg_156",
 			dir = 1,
-			blackBg = true,
+			optionFlag = 2,
 			say = "通往其他房间的门打开了，这一关……就算过了吧？",
 			typewriter = {
 				speed = 0.05,

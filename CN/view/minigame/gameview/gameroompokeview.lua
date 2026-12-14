@@ -22,33 +22,33 @@ local var_0_14 = 90
 local var_0_15 = {
 	{
 		speed = 60,
-		type = 1,
-		enable_time = 1,
 		life = 1,
+		enable_time = 1,
+		type = 1,
 		score = 100,
 		damage_time = 1
 	},
 	{
 		speed = 65,
-		type = 2,
-		enable_time = 1,
 		life = 1,
+		enable_time = 1,
+		type = 2,
 		score = 150,
 		damage_time = 1
 	},
 	{
 		speed = 50,
-		type = 3,
-		enable_time = 2,
 		life = 2,
+		enable_time = 2,
+		type = 3,
 		score = 200,
 		damage_time = 1
 	},
 	{
 		speed = 55,
-		type = 4,
-		enable_time = 1,
 		life = 1,
+		enable_time = 1,
+		type = 4,
 		score = 150,
 		damage_time = 1
 	}

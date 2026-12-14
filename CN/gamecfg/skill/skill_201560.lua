@@ -22,8 +22,8 @@ return {
 			}
 		}
 	},
-	id = 201560,
-	name = "2025约战联动 L4 BOSS 反击弹幕",
 	cd = 0,
-	painting = 0
+	name = "2025约战联动 L4 BOSS 反击弹幕",
+	painting = 0,
+	id = 201560
 }

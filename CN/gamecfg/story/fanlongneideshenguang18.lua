@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "theme-marcopolo",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在修改了五版之后，马可波罗圣座终于满意了。",
-			bgm = "theme-marcopolo",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -98,11 +98,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哼哼~本圣座想要修改一下末日审判仪式的流程，进而修改仪式的最终结果。",
@@ -177,11 +177,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我的意思是，说真的……这张画里的形象真的很奇怪啊……",
@@ -206,11 +206,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "本圣座也不瞒你了，安德烈亚说的关于剧本、枷锁的事都是真的。",
@@ -280,11 +280,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "而这里，就是一个塞壬的实验场。",
@@ -309,11 +309,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "世界，即是樊笼。",
@@ -353,11 +353,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "达芬奇肯定也发现了，不然你们不会坚持把信仰之力叫作心念，老实说我还挺喜欢这个称呼的。",
@@ -412,11 +412,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "是啊，她们看到本圣座的出现，想到了本圣座可能调动的神之兵器，所以慌乱了。",
@@ -441,11 +441,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……那你想打么？",
@@ -455,11 +455,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不想啊！",
@@ -579,11 +579,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呵呵，本圣座在上一次失败之后，可是做了充分的反思的。",
@@ -638,11 +638,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "咳，那就是一个复杂的故事了，以后有机会跟你说。",
@@ -652,11 +652,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……那“骗过去”呢，又是指什么？",
@@ -681,11 +681,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "简单，把卡尔杜齐她们也拉入伙，她们虽然嘴上不说，不过心里怎么想的我知道，你放心吧！",
@@ -710,11 +710,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这样，你回去一趟，就说仪式准备出现了一些问题，把她们先骗过来。",

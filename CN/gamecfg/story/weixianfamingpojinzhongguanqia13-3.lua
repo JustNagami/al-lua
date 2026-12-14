@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "在敌人的重围下，撤退之路并非一帆风顺。",
 			bgm = "story-richang-refreshing",
+			say = "在敌人的重围下，撤退之路并非一帆风顺。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -68,11 +68,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "轰——————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -133,8 +133,8 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 11100030,
 			dir = 1,
+			actor = 11100030,
 			nameColor = "#A9F548FF",
 			say = "春菜！古手川！",
 			typewriter = {
@@ -143,8 +143,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -153,8 +153,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "转瞬间，西连寺春菜与古手川唯就在复制体的裹挟下，从战场上消失了。",
 			typewriter = {

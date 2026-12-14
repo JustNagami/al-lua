@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
-			say = "疾驰的{namecode:18:岛风}带来了远方的传信，据说回应邀请的是一位武艺高强的浪人。",
 			bgm = "sk-az-pv2",
+			say = "疾驰的{namecode:18:岛风}带来了远方的传信，据说回应邀请的是一位武艺高强的浪人。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			say = "根据回信中留下的地址，我来到一处偏僻的竹林。",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			say = "走得越深，四周的断竹就越多，不难看出，这还是位勤于训练的盟友。",
 			typewriter = {
@@ -98,8 +98,8 @@ return {
 			bgName = "star_level_bg_520",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "手持竹刀的少女刚刚结束一轮挥砍，汗水顺着她的额间滑落。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -111,8 +111,8 @@ return {
 			bgName = "star_level_bg_520",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "注意到我的到来后，她朝我微微颔首执意。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -161,11 +161,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_520",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 205023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "这片竹林里的断竹……都是你的手笔么？",
 			typewriter = {
 				speed = 0.05,
@@ -189,11 +189,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 205023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "用的竹刀？",
 			typewriter = {
 				speed = 0.05,
@@ -243,11 +243,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_520",
-			actor = 205023,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 205023,
 			nameColor = "#A9F548FF",
 			say = "话音刚落，不知从何处飞来的西瓜，在我眼前顷刻间变为整齐地两半。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -270,11 +270,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_520",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 205023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "很甜，好瓜。",
 			typewriter = {
 				speed = 0.05,
@@ -298,11 +298,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 205023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "身手不凡，我很满意，你被雇佣了。",
 			typewriter = {
 				speed = 0.05,
@@ -313,11 +313,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 205023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "城内独立住所，免费一日三餐，提供盔甲武器，除此之外你还可以随意使用各处训练场地。",
 			typewriter = {
 				speed = 0.05,
@@ -328,11 +328,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 205023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "作为交换，我需要你协助我维护城内的治安秩序。",
 			typewriter = {
 				speed = 0.05,

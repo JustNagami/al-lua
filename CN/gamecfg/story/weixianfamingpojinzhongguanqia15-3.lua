@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-richang-7",
 			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
+			bgm = "story-richang-7",
 			nameColor = "#A9F548FF",
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,10 +72,10 @@ return {
 			}
 		},
 		{
-			hideOther = true,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_504",
 			side = 0,
+			bgName = "star_level_bg_504",
+			hideOther = true,
 			dir = 1,
 			actor = 11100050,
 			actorName = "西连寺春菜&古手川唯",
@@ -88,8 +88,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 11100060,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0

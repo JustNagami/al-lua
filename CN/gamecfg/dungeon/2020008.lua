@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-80,
 				20,
@@ -113,8 +113,8 @@ return {
 							interval = 10,
 							onceNumber = 6,
 							formation = 10006,
-							delay = 0,
 							templateID = 3386070,
+							delay = 0,
 							totalNumber = 6,
 							weaponID = {
 								3386080
@@ -209,8 +209,8 @@ return {
 					}
 				},
 				{
-					triggerType = 0,
 					key = true,
+					triggerType = 0,
 					waveIndex = 103,
 					conditionType = 1,
 					preWaves = {
@@ -221,8 +221,8 @@ return {
 					spawn = {
 						{
 							deadFX = "youeryuan_bomb",
-							reinforceDelay = 6,
 							monsterTemplateID = 16840105,
+							reinforceDelay = 6,
 							delay = 0,
 							corrdinate = {
 								-5,
@@ -290,8 +290,8 @@ return {
 							interval = 10,
 							onceNumber = 6,
 							formation = 10006,
-							delay = 0,
 							templateID = 3386065,
+							delay = 0,
 							totalNumber = 6,
 							weaponID = {
 								3386075,
@@ -355,9 +355,9 @@ return {
 					spawn = {
 						{
 							deadFX = "None",
+							sickness = 0.1,
 							delay = 0,
 							monsterTemplateID = 16695010,
-							sickness = 0.1,
 							corrdinate = {
 								-30,
 								0,

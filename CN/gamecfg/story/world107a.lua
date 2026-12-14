@@ -1,17 +1,17 @@
 return {
-	id = "WORLD107A",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD107A",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 103160,
 			nameColor = "#a9f548",
 			side = 2,
-			bgm = "bsm-1",
 			dir = 1,
 			say = "我们明明已经这么深入NA海域内部了，情况有些不对，敌人还是太少了......",
+			bgm = "bsm-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -67,8 +67,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "又有一批海图要作废了。",
 			typewriter = {
 				speed = 0.05,
@@ -83,8 +83,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107060,
 			dir = 1,
+			actor = 107060,
 			say = "根据以往的战斗经验，只有在舰队指挥系统遭受毁灭性打击的时候塞壬才会出现这样的战斗模式。",
 			typewriter = {
 				speed = 0.05,
@@ -99,8 +99,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107060,
 			dir = 1,
+			actor = 107060,
 			say = "可是要怎么做才能让这么大范围内的塞壬指挥遭受到毁灭性打击......",
 			typewriter = {
 				speed = 0.05,
@@ -115,8 +115,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 103160,
 			dir = 1,
+			actor = 103160,
 			say = "只有中枢指挥系统出现异常这一个可能了。如果这样的话，不论是低下的指挥效率还是异常的舰队部署都能解释得通了。",
 			typewriter = {
 				speed = 0.05,
@@ -131,8 +131,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107070,
 			dir = 1,
+			actor = 107070,
 			say = "可是我们刚刚才在百慕大海域和塞壬苦战了一场哦？我是觉得那批塞壬绝对是受到高级塞壬直接指挥的啦。",
 			typewriter = {
 				speed = 0.05,
@@ -161,9 +161,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 103160,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "哼哼，不论原因是什么，现在绝对是我们夺回整片NA海域的大好时机，指挥部选择的时机太漂亮了！",
 			typewriter = {
 				speed = 0.05,
@@ -175,8 +175,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -185,8 +185,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "嗯，没错。总之一边战斗，一边寻找塞壬陷入异常的原因吧。",
 			typewriter = {
 				speed = 0.05,

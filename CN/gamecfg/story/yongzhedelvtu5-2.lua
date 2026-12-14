@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
+			soundeffect = "event:/battle/boom2",
 			side = 2,
+			nameColor = "#A9F548FF",
 			actorName = "系统提示",
 			bgm = "login-2022401jp",
 			say = "标枪 使用 亿万斩击 对魔王 造成了100000000点伤害，魔王被击败了。",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			actorName = "系统提示",
 			say = "获得了道具 魔王宝物库的钥匙。",
 			typewriter = {
@@ -101,9 +101,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
+			dir = 1,
 			actor = 201217,
 			nameColor = "#A9F548FF",
-			dir = 1,
 			say = "这个就是…………只有传说级的勇者才能使用的传说级武器？！",
 			painting = {
 				alpha = 0.3,
@@ -133,8 +133,8 @@ return {
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 201217,
 			dir = 1,
+			actor = 201217,
 			say = "…………虽然看起来有点奇怪，但是攻击力确实提升了？！",
 			painting = {
 				alpha = 0.3,
@@ -149,8 +149,8 @@ return {
 			expression = 4,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 201217,
 			dir = 1,
+			actor = 201217,
 			say = "哎嘿嘿，这样也不错呢~！",
 			painting = {
 				alpha = 0.3,
@@ -162,8 +162,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "系统提示",
+			side = 2,
 			nameColor = "#A9F548FF",
 			say = "就这样，魔王被消灭了，世界迎来了和平。",
 			typewriter = {
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "系统提示",
+			side = 2,
 			nameColor = "#A9F548FF",
 			say = "——THE END——",
 			typewriter = {

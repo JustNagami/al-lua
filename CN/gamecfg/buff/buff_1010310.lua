@@ -6,9 +6,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 1010310,
 				target = "TargetSelf",
-				time = 35,
-				skill_id = 1010310
+				time = 35
 			}
 		},
 		{
@@ -18,8 +18,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 5,
 				target = "TargetSelf",
+				time = 5,
 				skill_id = 1010311
 			}
 		},
@@ -42,9 +42,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 1010310,
 					target = "TargetSelf",
-					time = 35,
-					skill_id = 1010310
+					time = 35
 				}
 			},
 			{
@@ -54,8 +54,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 5,
 					target = "TargetSelf",
+					time = 5,
 					skill_id = 1010311
 				}
 			},
@@ -79,9 +79,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 1010310,
 					target = "TargetSelf",
-					time = 33,
-					skill_id = 1010310
+					time = 33
 				}
 			},
 			{
@@ -91,8 +91,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 5,
 					target = "TargetSelf",
+					time = 5,
 					skill_id = 1010311
 				}
 			},
@@ -116,9 +116,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 1010310,
 					target = "TargetSelf",
-					time = 31,
-					skill_id = 1010310
+					time = 31
 				}
 			},
 			{
@@ -128,8 +128,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 5,
 					target = "TargetSelf",
+					time = 5,
 					skill_id = 1010311
 				}
 			},
@@ -153,9 +153,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 1010310,
 					target = "TargetSelf",
-					time = 29,
-					skill_id = 1010310
+					time = 29
 				}
 			},
 			{
@@ -165,8 +165,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 5,
 					target = "TargetSelf",
+					time = 5,
 					skill_id = 1010311
 				}
 			},
@@ -190,9 +190,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 1010310,
 					target = "TargetSelf",
-					time = 27,
-					skill_id = 1010310
+					time = 27
 				}
 			},
 			{
@@ -202,8 +202,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 5,
 					target = "TargetSelf",
+					time = 5,
 					skill_id = 1010311
 				}
 			},
@@ -227,9 +227,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 1010310,
 					target = "TargetSelf",
-					time = 25,
-					skill_id = 1010310
+					time = 25
 				}
 			},
 			{
@@ -239,8 +239,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 5,
 					target = "TargetSelf",
+					time = 5,
 					skill_id = 1010311
 				}
 			},
@@ -264,9 +264,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 1010310,
 					target = "TargetSelf",
-					time = 23,
-					skill_id = 1010310
+					time = 23
 				}
 			},
 			{
@@ -276,8 +276,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 5,
 					target = "TargetSelf",
+					time = 5,
 					skill_id = 1010311
 				}
 			},
@@ -301,9 +301,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 1010310,
 					target = "TargetSelf",
-					time = 21,
-					skill_id = 1010310
+					time = 21
 				}
 			},
 			{
@@ -313,8 +313,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 5,
 					target = "TargetSelf",
+					time = 5,
 					skill_id = 1010311
 				}
 			},
@@ -338,9 +338,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 1010310,
 					target = "TargetSelf",
-					time = 18,
-					skill_id = 1010310
+					time = 18
 				}
 			},
 			{
@@ -350,8 +350,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 5,
 					target = "TargetSelf",
+					time = 5,
 					skill_id = 1010311
 				}
 			},
@@ -375,9 +375,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 1010310,
 					target = "TargetSelf",
-					time = 15,
-					skill_id = 1010310
+					time = 15
 				}
 			},
 			{
@@ -387,8 +387,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 5,
 					target = "TargetSelf",
+					time = 5,
 					skill_id = 1010311
 				}
 			},
@@ -407,12 +407,12 @@ return {
 	desc_get = "",
 	name = "神射手 +",
 	init_effect = "",
+	id = 1010310,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1010310,
+	color = "red",
 	icon = 10310,
 	last_effect = ""
 }

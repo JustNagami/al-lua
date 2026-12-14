@@ -2,15 +2,15 @@ return {
 	uiEffect = "",
 	name = "",
 	cd = 0,
-	picture = "0",
-	id = 151042,
 	castCV = "",
+	id = 151042,
+	picture = "0",
 	desc = "",
 	effect_list = {
 		{
-			type = "BattleSkillHeal",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillHeal",
 			target_choise = {
 				"TargetPlayerVanguardFleet",
 				"TargetHelpLeastHPRatio"

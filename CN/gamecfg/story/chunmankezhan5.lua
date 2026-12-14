@@ -17,9 +17,9 @@ return {
 				}
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "为庆祝客栈的生意蒸蒸日上，莫斯科和镇海联手在客栈中为我办了一场庆功宴，邀请了客栈的所有人。",
@@ -38,8 +38,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "但是去往宴会的路上，我却被拦住了去路。",
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "怨仇",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:521:兴登堡}",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "一声清越的弦音响起，不知藏在何处的乐声悠然飘来——",
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "怨仇和{namecode:521:兴登堡}环绕着舞台中央的立柱，舒展着柔韧的身姿。",
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "怨仇",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "怨仇",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:521:兴登堡}",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "作为她们视线焦点的我，只觉得台上的身影有种吸引人的魔力，确实让人有些挪不开眼。",
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "最终，在一段急促如雨点的琵琶声中，两人的动作定格，而我已经不知不觉走到了台边。",
@@ -158,8 +158,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "怨仇",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -171,8 +171,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:521:兴登堡}",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -197,8 +197,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "怨仇",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:521:兴登堡}",
+			side = 2,
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			dir = 1,
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "两人一左一右，将我围在中间，空气中弥漫着未尽的气氛与淡淡的馨香。",
@@ -234,8 +234,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_3",
 			hidePaintObj = true,
 			say = "庆典在欢声笑语中继续着，确是一幅令人心醉神驰的光景。",
@@ -245,27 +245,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_197",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_197",
 			say = "与此同时，庆典的另一边——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -276,10 +276,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502037,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是三丝春卷……唔，好辣。",
 			typewriter = {
 				speed = 0.05,
@@ -287,13 +287,13 @@ return {
 			}
 		},
 		{
-			actor = 501050,
+			say = "我特意刷了一层辣椒油……为了庆祝客栈越开越红火，我们的菜式，当然也要红红火火哦。",
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501050,
 			nameColor = "#A9F548FF",
-			say = "我特意刷了一层辣椒油……为了庆祝客栈越开越红火，我们的菜式，当然也要红红火火哦。",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -100,
 				y = -100
@@ -317,13 +317,13 @@ return {
 			}
 		},
 		{
-			actor = 501050,
+			say = "放心，那边还有不辣的龙虾和烤鸭，分量管够，看起来也很喜庆。",
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501050,
 			nameColor = "#A9F548FF",
-			say = "放心，那边还有不辣的龙虾和烤鸭，分量管够，看起来也很喜庆。",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -100,
 				y = -100
@@ -350,10 +350,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "能看着这里从原先的小客栈，一步步扩建壮大……感觉还是蛮特别的~",
 			typewriter = {
 				speed = 0.05,
@@ -364,10 +364,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101550,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，而且系统稳定性历经多次检验，表现良好，值得肯定。",
 			typewriter = {
 				speed = 0.05,
@@ -404,10 +404,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这样一来，本次测试到此就可以圆满结束了。",
 			typewriter = {
 				speed = 0.05,
@@ -418,10 +418,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过，如果掌柜同志愿意——我们还可以让这段有趣的游戏时光，再延长一些。",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如何，你的回答是？",
 			typewriter = {
 				speed = 0.05,
@@ -456,10 +456,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，说得对。之前是为了测试，现在……就当是好好放松一下吧。",
 			typewriter = {
 				speed = 0.05,
@@ -470,10 +470,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么，我的挚友——愿你能在这间客栈里，度过一段愉快的时光。",
 			typewriter = {
 				speed = 0.05,

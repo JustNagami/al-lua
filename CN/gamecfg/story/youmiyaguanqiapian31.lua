@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 201390,
-			side = 2,
 			bgName = "bg_story_tower",
-			bgm = "yumia-az-battle",
+			side = 2,
 			dir = 1,
+			soundeffect = "event:/ui/koushao",
+			bgm = "yumia-az-battle",
+			actor = 201390,
 			nameColor = "#A9F548FF",
 			say = "啸啸（吹哨声）——大家快看，这里也有高塔的区段！",
-			soundeffect = "event:/ui/koushao",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -99,28 +99,28 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
-			side = 2,
 			bgName = "bg_story_tower",
+			side = 2,
+			oldPhoto = true,
+			bgm = "battle-dos-onstage",
 			nameColor = "#A9F548FF",
 			say = "净化亲站在塔尖区段的入口前凝视着。",
-			bgm = "battle-dos-onstage",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -212,28 +212,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_story_tower",
-			actor = 11300010,
 			dir = 1,
+			bgName = "bg_story_tower",
+			bgm = "yumia-az-battle",
+			actor = 11300010,
 			nameColor = "#A9F548FF",
 			say = "……维序机关啊。",
-			bgm = "yumia-az-battle",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -330,8 +330,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			say = "砰——",
 			typewriter = {
@@ -340,8 +340,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_tower",
 			say = "优米雅突然开枪，将前方道路上的折梯击落了下来。",
 			typewriter = {

@@ -4,18 +4,18 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "雨幕中，勉强突围的白鹰舰队向着锚地的方向疾驰着。",
 			bgm = "story-6",
+			say = "雨幕中，勉强突围的白鹰舰队向着锚地的方向疾驰着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -83,11 +83,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "轰————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -181,11 +181,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "轰————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -279,11 +279,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "轰————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -401,28 +401,28 @@ return {
 			}
 		},
 		{
-			actor = 9702010,
-			side = 2,
 			bgName = "star_level_bg_504",
-			nameColor = "#FFC960",
+			side = 2,
 			dir = 1,
+			actor = 9702010,
+			nameColor = "#FFC960",
 			say = "诸位……嗯，白鹰舰队的诸位。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -443,8 +443,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "暴雨在不知不觉间停息了，一束阳光用力穿透阴云，点亮了阴郁的海面。",
 			typewriter = {

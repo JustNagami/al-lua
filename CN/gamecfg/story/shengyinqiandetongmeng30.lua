@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-hrr-pv",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -38,8 +38,8 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_504",
 			factiontag = "神圣联合帝国",
+			bgName = "star_level_bg_504",
 			actor = 405070,
 			nameColor = "#A9F548FF",
 			say = "……直至生命的最后一刻，或者战争取得完全胜利。",
@@ -48,9 +48,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "河道之上，{namecode:564:伯利欣根}正带领着自己的小队成员，以及来自撒丁尼亚联盟的援军共同驰援{namecode:552:雷根斯堡·META}所坚守的东南边境线。",
 			typewriter = {
@@ -96,17 +96,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -114,8 +114,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "连续两座黑色通天塔的崩塌令各部队士气大增，一直以来笼罩在帝国上空的绝望和阴霾开始消散了。",
 			typewriter = {

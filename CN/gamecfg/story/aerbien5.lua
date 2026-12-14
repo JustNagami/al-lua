@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_520",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "后山·森林深处",
+			bgName = "star_level_bg_520",
 			bgm = "story-richang-10",
+			say = "后山·森林深处",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "在微暗的林间又走了一会儿，我们依然没有找到明确的方向。阿尔比恩的脚步慢了下来，肩膀低垂。",
@@ -63,10 +63,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官……？",
 			typewriter = {
 				speed = 0.05,
@@ -103,10 +103,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呜……可是……",
 			typewriter = {
 				speed = 0.05,
@@ -143,10 +143,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "您……都记得呢……",
 			typewriter = {
 				speed = 0.05,
@@ -180,8 +180,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "阿尔比恩看着我，轻轻点了点头。我们站在林间的微光里，一同闭上了眼睛。",
@@ -207,10 +207,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……虫鸣变密了……有落叶轻轻滚下山坡……还有……",
 			typewriter = {
 				speed = 0.05,
@@ -221,10 +221,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是水流的声音！虽然很远，但风把它带来了……",
 			typewriter = {
 				speed = 0.05,
@@ -235,10 +235,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，您说得对……风真的在为我们指路呢！",
 			typewriter = {
 				speed = 0.05,
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "阿尔比恩忍不住轻轻握住我的双手，原地转了个小圈，脸上终于露出了开心的笑容。",
@@ -260,10 +260,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "谢谢您……刚才我太慌张了，连自己最相信的“风之耳语”都没好好去听……",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "明明准备了那么久，想给您最好的体验，却因为太着急反而迷了路……",
 			typewriter = {
 				speed = 0.05,
@@ -298,10 +298,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "阿尔比恩没有搞砸，你用心准备的每一件事，我都有感受到。",
 			typewriter = {
 				speed = 0.05,
@@ -327,10 +327,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "就算真的搞砸也没关系，能和阿尔比恩这样牵着手在森林里走，也很开心的。",
 			typewriter = {
 				speed = 0.05,
@@ -353,8 +353,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "阿尔比恩的神情终于松弛下来，像放下了肩上的重担。",
@@ -367,10 +367,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "其实我知道……是我太想让您觉得“和阿尔比恩一起的时光真美好”了。",
 			typewriter = {
 				speed = 0.05,
@@ -381,10 +381,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怀着这种想法，反而让我连平时最擅长的事都做不好了……",
 			typewriter = {
 				speed = 0.05,
@@ -408,10 +408,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "连迷路……也是吗？",
 			typewriter = {
 				speed = 0.05,
@@ -448,10 +448,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯！",
 			typewriter = {
 				speed = 0.05,
@@ -459,27 +459,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_521",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_521",
 			say = "循着风带来的水声，我们在林间穿行。不知何时，天色已悄悄暗了下来。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -490,10 +490,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官……天好像黑了……",
 			typewriter = {
 				speed = 0.05,
@@ -504,10 +504,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我从来没有在这么晚的时候来过森林深处……虽然不害怕，但总觉得……四周的声音都不一样了。",
 			typewriter = {
 				speed = 0.05,
@@ -515,8 +515,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "暮色中的森林确实换了一副模样，熟悉的窸窣声在昏暗里变得有些陌生，阿尔比恩不自觉地贴近了我。",
@@ -542,10 +542,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不……不会！",
 			typewriter = {
 				speed = 0.05,
@@ -569,10 +569,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只是……",
 			typewriter = {
 				speed = 0.05,
@@ -580,8 +580,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "或许是夜晚气温逐渐降低，阿尔比恩轻轻地颤抖了起来。",
@@ -591,8 +591,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "我将外套脱下，披在阿尔比恩身上。",
@@ -605,10 +605,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊……那指挥官您……不会冷吗？",
 			typewriter = {
 				speed = 0.05,
@@ -632,10 +632,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那……",
 			typewriter = {
 				speed = 0.05,
@@ -643,8 +643,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "阿尔比恩沉默了一下，突然紧紧地贴住了我。隔着衣服，我感觉到了少女微微升高的体温。",
@@ -670,10 +670,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "虽然……可能不太好走路……",
 			typewriter = {
 				speed = 0.05,
@@ -697,10 +697,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过——这样很暖和呢……比任何时候……都要暖……",
 			typewriter = {
 				speed = 0.05,
@@ -708,8 +708,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "就在我们说话时，一点微弱的莹绿色亮光，忽然从身侧的草丛里悠悠升起。",
@@ -732,8 +732,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "接着是第二点、第三点……星星点点的暖光在林间陆续浮现，像被夜色唤醒的梦境。",
@@ -746,10 +746,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是萤火虫……！",
 			typewriter = {
 				speed = 0.05,
@@ -760,10 +760,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "有萤火虫的话，就说明附近一定有干净的水源……",
 			typewriter = {
 				speed = 0.05,
@@ -774,10 +774,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_521",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们跟着它们走吧？这次一定……能走到想去的地方。",
 			typewriter = {
 				speed = 0.05,

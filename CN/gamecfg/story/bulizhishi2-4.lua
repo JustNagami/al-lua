@@ -1,16 +1,16 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "BULIZHISHI2-4",
-	once = true,
 	fadeType = 1,
+	once = true,
+	id = "BULIZHISHI2-4",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
-			side = 2,
-			bgm = "battle-boss-1",
 			say = "在三只布里如潮水一般的攻势下面，净化者渐渐开始支撑不住，终于露出破绽————",
+			side = 2,
+			dir = 1,
+			bgm = "battle-boss-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -36,8 +36,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -46,10 +46,10 @@ return {
 			}
 		},
 		{
-			actor = 100010,
 			nameColor = "#a9f548",
 			side = 2,
 			dir = 1,
+			actor = 100010,
 			say = "接下我这突破天际的钻头purin！",
 			effects = {
 				{
@@ -85,8 +85,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 100020,
 			dir = 1,
+			actor = 100020,
 			say = "以及我这击坠星辰的锤子burin！",
 			typewriter = {
 				speed = 0.05,
@@ -101,8 +101,8 @@ return {
 			expression = 1,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actor = 900233,
 			dir = 1,
+			actor = 900233,
 			say = "呜啊————本净化者竟然会输！？！这不可能！",
 			typewriter = {
 				speed = 0.05,
@@ -114,10 +114,10 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
-			say = "巨大的爆炸声后，净化者狼狈地逃离了战场。",
+			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			say = "巨大的爆炸声后，净化者狼狈地逃离了战场。",
 			effects = {
 				{
 					active = false,
@@ -173,11 +173,11 @@ return {
 			}
 		},
 		{
-			hideOther = true,
 			nameColor = "#a9f548",
 			side = 0,
-			actor = 100000,
+			hideOther = true,
 			dir = 1,
+			actor = 100000,
 			actorName = "布里三姐妹",
 			say = "赢啦，我们赢啦buli！\n赢啦，我们赢啦purin！\n赢啦，我们赢啦burin！",
 			dialogShake = {
@@ -209,8 +209,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "就这样，三只布里合力挫败了塞壬的进攻，世界暂时迎来了和平。",
 			typewriter = {
 				speed = 0.05,
@@ -222,8 +222,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "可是，布里三姐妹的故事仍未停止。",
 			typewriter = {
 				speed = 0.05,
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "下次她们会在梦中迎来怎样的冒险呢？",
 			typewriter = {
 				speed = 0.05,
@@ -248,8 +248,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "欲知后事如何，请听下回分解——————",
 			typewriter = {
 				speed = 0.05,

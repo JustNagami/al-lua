@@ -1,13 +1,13 @@
 return {
-	id = "JIDIFENGBAO6-1",
+	fadeType = 2,
 	mode = 2,
 	once = true,
-	fadeType = 2,
+	id = "JIDIFENGBAO6-1",
 	fadein = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			typewriterTime = 0.05,
+			mode = 1,
 			asideType = 3,
 			sequence = {
 				{
@@ -27,13 +27,13 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 701030,
 			nameColor = "#A9F548FF",
-			dir = 1,
 			say = "天气好像变得更恶劣了……",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -57,10 +57,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 702030,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "距离北极点越近，天气就愈发恶劣呢。",
 			painting = {
 				alpha = 0.3,
@@ -74,10 +74,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 702030,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "明明这里都不算镜面海域内，也不知道清除者的气象武器究竟是什么原理。",
 			painting = {
 				alpha = 0.3,
@@ -103,10 +103,10 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 707010,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 707010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "糟糕，东北方向发现清除者！",
 			painting = {
 				alpha = 0.3,
@@ -120,10 +120,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 701030,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 701030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "借助风雪和电磁干扰的掩护已经接近到这个位置了？！",
 			painting = {
 				alpha = 0.3,
@@ -135,8 +135,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -147,10 +147,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 900266,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900266,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "北极点要塞就在前方，不用继续规避了。",
 			painting = {
 				alpha = 0.3,
@@ -164,10 +164,10 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 900266,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900266,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "集中火力，消灭它！",
 			painting = {
 				alpha = 0.3,

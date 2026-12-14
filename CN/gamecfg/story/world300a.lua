@@ -1,16 +1,16 @@
 return {
-	id = "WORLD300A",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD300A",
 	fadein = 1.5,
 	scripts = {
 		{
-			bgm = "level02",
+			say = "NA海域·白鹰控制区",
 			side = 2,
 			dir = 1,
 			bgmDelay = 2,
-			say = "NA海域·白鹰控制区",
+			bgm = "level02",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -54,8 +54,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107090,
 			dir = 1,
+			actor = 107090,
 			say = "我们的任务为稳步清理C战区，也就是西北NA海域，然后建立两处为总攻准备的前哨站。",
 			typewriter = {
 				speed = 0.05,
@@ -69,9 +69,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			actor = 107110,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "现在白鹰的实力已经今非昔比了，其中的变化就让塞壬好好领教一下吧！",
 			typewriter = {
 				speed = 0.05,
@@ -83,8 +83,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -156,8 +156,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			say = "没错！突破皇家封锁线的铁血舰队至今行踪不明，对于战役全局来说是个巨大的隐患......",
 			typewriter = {
 				speed = 0.05,
@@ -172,8 +172,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			say = "就是这一点我一直觉得很奇怪！铁血舰队好不容易突破了封锁却没有继续扩大战果，反而只是在大洋里找了个地方躲了起来？",
 			typewriter = {
 				speed = 0.05,
@@ -233,8 +233,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			say = "指挥部正在对内部进行彻查，不过战场上的调查就只能我们来做了。",
 			typewriter = {
 				speed = 0.05,

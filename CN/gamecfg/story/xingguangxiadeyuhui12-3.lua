@@ -7,29 +7,29 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "story-ironblood-strong",
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "轰————！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "story-ironblood-strong",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -94,10 +94,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我来殿后，所有人在沿航线三十海里处集结重整。",
 			typewriter = {
 				speed = 0.05,
@@ -219,12 +219,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_596",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -270,28 +270,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "象征量产舰被摧毁的爆炸声中，我的意识逐渐陷入沉寂。",
-			hidePaintObj = true,
 			blackBg = true,
 			bgm = "theme-themagiciani",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "象征量产舰被摧毁的爆炸声中，我的意识逐渐陷入沉寂。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -299,20 +299,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "刷刷——",
+			nameColor = "#A9F548FF",
+			soundeffect = "event:/ui/xipai",
 			hidePaintObj = true,
 			blackBg = true,
-			soundeffect = "event:/ui/xipai",
+			say = "刷刷——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "耳边，似乎传来了洗牌的声音——",

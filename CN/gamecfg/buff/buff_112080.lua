@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "Dead  Reaping",
 	time = 0,
-	color = "red",
+	name = "Dead  Reaping",
+	init_effect = "",
+	id = 112080,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 112080,
+	color = "red",
 	icon = 112080,
 	last_effect = "",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 112080
+				skill_id = 112080,
+				target = "TargetSelf"
 			}
 		}
 	}

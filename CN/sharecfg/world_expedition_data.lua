@@ -548,18 +548,18 @@ pg.base.world_expedition_data = {}
 
 ;(function()
 	pg.base.world_expedition_data[210000] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 210000,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -881,18 +881,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[210011] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 210011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -1214,18 +1214,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[210012] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 210012,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -1547,18 +1547,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[210013] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 210013,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -1880,18 +1880,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[210014] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 210014,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -2213,18 +2213,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[211011] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 211011,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -2546,18 +2546,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[211012] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 211012,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -2879,18 +2879,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[211013] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 211013,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -3212,18 +3212,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[211014] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 211014,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -3545,18 +3545,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[211015] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 211015,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -3878,18 +3878,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[211032] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 211032,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -4211,18 +4211,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[211211] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 211211,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -4544,18 +4544,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[211212] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 211212,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -4877,18 +4877,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[211213] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 211213,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -5210,18 +5210,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[211214] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 211214,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -5543,18 +5543,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[211215] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 211215,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -5876,18 +5876,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[211216] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 211216,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -6209,18 +6209,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[211217] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 211217,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -6542,18 +6542,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[211411] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 211411,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -6875,18 +6875,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[211412] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 211412,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -7208,18 +7208,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[211413] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 211413,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -7541,18 +7541,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[211611] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 211611,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -1000,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -7874,18 +7874,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[213011] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 213011,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -8207,18 +8207,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[213012] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 213012,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -8540,18 +8540,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[213013] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 213013,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -8873,18 +8873,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[213014] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 213014,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -9206,18 +9206,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[213015] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 213015,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -9539,18 +9539,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[213016] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 213016,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -9872,18 +9872,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[213017] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 213017,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -10205,18 +10205,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[213211] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 213211,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -10538,18 +10538,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[213212] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 213212,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -10871,18 +10871,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[213213] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 213213,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -11204,18 +11204,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[213411] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 213411,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -11537,18 +11537,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[213412] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 213412,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -11870,18 +11870,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[213413] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 213413,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -12203,18 +12203,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[213414] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 213414,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -12536,18 +12536,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[214011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 214011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -12869,18 +12869,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[214211] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 214211,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -12951,18 +12951,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[214212] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 214212,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -13033,18 +13033,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[214213] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 214213,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 3000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -13115,18 +13115,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[215011] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 215011,
-		battle_type = 1,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -13504,18 +13504,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[215012] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 215012,
-		battle_type = 1,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -13893,18 +13893,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[215013] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 215013,
-		battle_type = 1,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -14282,18 +14282,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[215014] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 215014,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -14671,18 +14671,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[215015] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 215015,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -15060,18 +15060,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[215016] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 215016,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -15449,18 +15449,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[215017] = {
-		bgm = "hunhe-battle",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 215017,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "hunhe-battle",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -15838,18 +15838,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[216011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 216011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -16171,18 +16171,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[220011] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 220011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -16504,18 +16504,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[220012] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 220012,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -16837,18 +16837,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[220013] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 220013,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -17170,18 +17170,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[221011] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 221011,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -17503,18 +17503,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[221012] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 221012,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -17836,18 +17836,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[221013] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 221013,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -18169,18 +18169,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[221014] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 221014,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -18502,18 +18502,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[221015] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 221015,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -18835,18 +18835,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[221211] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 221211,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -19168,18 +19168,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[221212] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 221212,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -19501,18 +19501,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[221213] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 221213,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -19834,18 +19834,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[221214] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 221214,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -20167,18 +20167,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[221215] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 221215,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -20500,18 +20500,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[221216] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 221216,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -20833,18 +20833,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[221411] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 221411,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -21166,18 +21166,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[221412] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 221412,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -21499,18 +21499,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[223011] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 223011,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -21832,18 +21832,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[223012] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 223012,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -22165,18 +22165,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[223013] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 223013,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -22498,18 +22498,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[223014] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 223014,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -22831,18 +22831,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[223015] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 223015,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -23164,18 +23164,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[223016] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 223016,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -23497,18 +23497,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[223211] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 223211,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -23830,18 +23830,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[223212] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 223212,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -24163,18 +24163,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[223411] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 223411,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -24496,18 +24496,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[223412] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 223412,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -24829,18 +24829,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[223413] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 223413,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -25162,18 +25162,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[223414] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 223414,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -25495,18 +25495,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[224011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 224011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -25828,18 +25828,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[224211] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 224211,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -26161,18 +26161,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[224212] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 224212,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -26494,18 +26494,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[224213] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 224213,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -26827,18 +26827,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[225011] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 225011,
-		battle_type = 1,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -27216,18 +27216,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[225012] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 225012,
-		battle_type = 1,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -27605,18 +27605,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[225013] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 225013,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -27994,18 +27994,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[225014] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 225014,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -28383,18 +28383,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[225015] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 225015,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -28772,18 +28772,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[225016] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 225016,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -29161,18 +29161,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[225017] = {
-		bgm = "battle-maid",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 225017,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-maid",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -29550,18 +29550,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[226011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 226011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -29883,18 +29883,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[230011] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 230011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -30216,18 +30216,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[230012] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 230012,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -30549,18 +30549,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[230013] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 230013,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -30882,18 +30882,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[230014] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 230014,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -31215,18 +31215,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[231011] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 231011,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -31548,18 +31548,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[231012] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 231012,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -31881,18 +31881,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[231013] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 231013,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -32214,18 +32214,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[231014] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 231014,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -32547,18 +32547,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[231211] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 231211,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -32880,18 +32880,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[231212] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 231212,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -33213,18 +33213,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[231213] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 231213,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -33546,18 +33546,18 @@ pg.base.world_expedition_data = {}
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[231214] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 231214,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -33881,18 +33881,18 @@ pg.base.world_expedition_data = {}
 end)()
 ;(function()
 	pg.base.world_expedition_data[231215] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 231215,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -34214,18 +34214,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[231216] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 231216,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -34547,18 +34547,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[231411] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 231411,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -34880,18 +34880,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[231412] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 231412,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -35213,18 +35213,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[231413] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 231413,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -35546,18 +35546,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[233011] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 233011,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -35879,18 +35879,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[233012] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 233012,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -36212,18 +36212,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[233013] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 233013,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -36545,18 +36545,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[233014] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 233014,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -36878,18 +36878,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[233015] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 233015,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -37211,18 +37211,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[233016] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 233016,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -37544,18 +37544,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[233211] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 233211,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -37877,18 +37877,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[233212] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 233212,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -38210,18 +38210,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[233213] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 233213,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -38543,18 +38543,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[233411] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 233411,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -38876,18 +38876,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[233412] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 233412,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -39209,18 +39209,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[233413] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 233413,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -39542,18 +39542,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[233414] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 233414,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -39875,18 +39875,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[234011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 234011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -40208,18 +40208,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[234211] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 234211,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -40541,18 +40541,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[234212] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 234212,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -40874,18 +40874,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[234213] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 234213,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -41207,18 +41207,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[235011] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 235011,
-		battle_type = 1,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -41596,18 +41596,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[235012] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 235012,
-		battle_type = 1,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -41985,18 +41985,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[235013] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 235013,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -42374,18 +42374,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[235014] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 235014,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -42763,18 +42763,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[235015] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 235015,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -43152,18 +43152,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[235016] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 235016,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -43541,18 +43541,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[235017] = {
-		bgm = "story-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 235017,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -43930,18 +43930,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[236011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 236011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -44263,18 +44263,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[240011] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 240011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -44596,18 +44596,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[240012] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 240012,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -44929,18 +44929,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[240013] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 240013,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -45262,18 +45262,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[240014] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 240014,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -45595,18 +45595,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[240015] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 240015,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -45928,18 +45928,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[240512] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 240512,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -46261,18 +46261,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[240513] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 240513,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -46594,18 +46594,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[240514] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 240514,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -46927,18 +46927,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[241011] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 241011,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -47260,18 +47260,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[241012] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 241012,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -47593,18 +47593,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[241013] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 241013,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -47926,18 +47926,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[241014] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 241014,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -48259,18 +48259,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[241015] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 241015,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -48592,18 +48592,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[241211] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 241211,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -48925,18 +48925,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[241212] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 241212,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -49258,18 +49258,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[241213] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 241213,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -49591,18 +49591,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[241214] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 241214,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -49924,18 +49924,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[241215] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 241215,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -50257,18 +50257,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[241216] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 241216,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -50590,18 +50590,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[241217] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 500,
 		id = 241217,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -50923,18 +50923,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[241411] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 241411,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -51256,18 +51256,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[241412] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 241412,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -51589,18 +51589,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[243011] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 243011,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -51922,18 +51922,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[243012] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 243012,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -52255,18 +52255,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[243013] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 243013,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -52588,18 +52588,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[243014] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 243014,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -52921,18 +52921,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[243015] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 243015,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -53254,18 +53254,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[243016] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 243016,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -53587,18 +53587,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[243017] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 243017,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -53920,18 +53920,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[243211] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 243211,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -54253,18 +54253,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[243212] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 243212,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -54586,18 +54586,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[243411] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 243411,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -54919,18 +54919,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[243412] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 243412,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -55252,18 +55252,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[243413] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 243413,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -55585,18 +55585,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[243414] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 243414,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -55918,18 +55918,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[244011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 244011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -56251,18 +56251,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[244211] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 244211,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -56584,18 +56584,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[244212] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 244212,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -56917,18 +56917,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[244213] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 244213,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -57250,18 +57250,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[245011] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 245011,
-		battle_type = 1,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -57639,18 +57639,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[245012] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 245012,
-		battle_type = 1,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -58028,18 +58028,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[245013] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 245013,
-		battle_type = 1,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -58417,18 +58417,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[245014] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 245014,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -58806,18 +58806,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[245015] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 245015,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -59195,18 +59195,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[245016] = {
-		bgm = "xinnong-2",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 245016,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "xinnong-2",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -59584,18 +59584,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[246011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 246011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -59917,18 +59917,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[250011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 250011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -60250,18 +60250,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[250012] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 250012,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -60583,18 +60583,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[250511] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 250511,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -60916,18 +60916,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[250512] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 250512,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -61249,18 +61249,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[251011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 251011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -61582,18 +61582,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[251211] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 251211,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -61915,18 +61915,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[251411] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 251411,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -62248,18 +62248,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[252011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 252011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -62581,18 +62581,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[252211] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 252211,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -62914,18 +62914,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[252411] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 252411,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -63247,18 +63247,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[253011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 253011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -63580,18 +63580,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[253211] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 253211,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -63913,18 +63913,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[254011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 254011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -64246,18 +64246,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[256011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 256011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -64579,18 +64579,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[260011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 260011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -64912,18 +64912,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[260012] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 260012,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -65245,18 +65245,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[260511] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 260511,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -65578,18 +65578,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[260512] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 260512,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -65911,18 +65911,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[261011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 261011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -66244,18 +66244,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[261211] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 261211,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -66577,18 +66577,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[261411] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 261411,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -66910,18 +66910,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[262011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 262011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -67243,18 +67243,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[262211] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 262211,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -67576,18 +67576,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[262411] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 262411,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -67911,18 +67911,18 @@ end)()
 end)()
 ;(function()
 	pg.base.world_expedition_data[263011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 263011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -68244,18 +68244,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[263211] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 263211,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -68577,18 +68577,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[264011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 264011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -68910,18 +68910,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[266011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 266011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -69243,18 +69243,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[270011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 270011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -69576,18 +69576,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[270012] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 270012,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -69909,18 +69909,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[270511] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 270511,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -70242,18 +70242,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[270512] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 270512,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -70575,18 +70575,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[271011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 271011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -70908,18 +70908,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[271211] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 271211,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -71241,18 +71241,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[271411] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 271411,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -71574,18 +71574,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[272011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 272011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -71907,18 +71907,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[272211] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 272211,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -72240,18 +72240,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[272411] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 272411,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -72573,18 +72573,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[273011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 273011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -72906,18 +72906,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[273211] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 273211,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -73239,18 +73239,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[274011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 274011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -73572,18 +73572,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[276011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 276011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -73905,18 +73905,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[280011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 280011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -74238,18 +74238,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[280012] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 280012,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -74571,18 +74571,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[280511] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 280511,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -74904,18 +74904,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[280512] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 280512,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -75237,18 +75237,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[281011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 281011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -75570,18 +75570,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[281211] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 281211,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -75903,18 +75903,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[281411] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 281411,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -76236,18 +76236,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[282011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 282011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -76569,18 +76569,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[282211] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 282211,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -76902,18 +76902,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[282411] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 282411,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -77235,18 +77235,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[283011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 283011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -77568,18 +77568,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[283211] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 283211,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -77901,18 +77901,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[284011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 284011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -78234,18 +78234,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[286011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 286011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -78567,18 +78567,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[290011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 290011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -78726,18 +78726,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[290012] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 290012,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -78885,18 +78885,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[290013] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 290013,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -79044,18 +79044,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[290021] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 290021,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -79203,18 +79203,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[290031] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 290031,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -79362,18 +79362,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[290041] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -2000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -2000,
 		id = 290041,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -2000,
+		expedition_sairenvalueB = -2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -79521,18 +79521,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291011] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 291011,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -79680,18 +79680,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291021] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 291021,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -79839,18 +79839,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291031] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 291031,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -79998,18 +79998,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291041] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 291041,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -80157,18 +80157,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291091] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 291091,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -80316,18 +80316,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291092] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 291092,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -80475,18 +80475,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291093] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 291093,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -80634,18 +80634,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291100] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 291100,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -80716,18 +80716,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291101] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 291101,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -80798,18 +80798,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291102] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 291102,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -80880,18 +80880,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291103] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 291103,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -80962,18 +80962,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291150] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 291150,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -81185,18 +81185,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291151] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 291151,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -81408,18 +81408,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291152] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 291152,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -81631,18 +81631,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291153] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 291153,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -81854,18 +81854,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291160] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 291160,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -82077,18 +82077,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291161] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = -500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 291161,
-		battle_type = 0,
+		expedition_sairenvalueC = -500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -82300,18 +82300,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291211] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 291211,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -82459,18 +82459,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291221] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 291221,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -82618,18 +82618,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291231] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 291231,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -82777,18 +82777,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291241] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 291241,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -82936,18 +82936,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291291] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 291291,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -83095,18 +83095,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291292] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 291292,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -83254,18 +83254,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291293] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 291293,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -83413,18 +83413,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291300] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 291300,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -83495,18 +83495,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291301] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 291301,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -83577,18 +83577,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291302] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 291302,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -83659,18 +83659,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291303] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 291303,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -83741,18 +83741,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291350] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 291350,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -83964,18 +83964,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291351] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 291351,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -84187,18 +84187,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291352] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 291352,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -84410,18 +84410,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291353] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 291353,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -84633,18 +84633,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291360] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 291360,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -84856,18 +84856,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291361] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 291361,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -85079,18 +85079,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291411] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 291411,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -85238,18 +85238,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291421] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 291421,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -85397,18 +85397,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291431] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 291431,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -85556,18 +85556,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291441] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 291441,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -85715,18 +85715,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291491] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 291491,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -85874,18 +85874,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291492] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 291492,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -86033,18 +86033,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291493] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 291493,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -86192,18 +86192,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291500] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 291500,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -86274,18 +86274,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291501] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 291501,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -86356,18 +86356,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291502] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 291502,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -86438,18 +86438,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291503] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 291503,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -86520,18 +86520,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291550] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 291550,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -86743,18 +86743,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291551] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 291551,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -86966,18 +86966,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291552] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 291552,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -87189,18 +87189,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291553] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 291553,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -87412,18 +87412,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291560] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 291560,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -87635,18 +87635,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291561] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 291561,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -87858,18 +87858,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291600] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = -500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 291600,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = -500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -88017,18 +88017,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[291601] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = -1000,
 		id = 291601,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = -1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -88176,18 +88176,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292000] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 292000,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -88258,18 +88258,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292001] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 292001,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -88340,18 +88340,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292002] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 292002,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -88422,18 +88422,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292003] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 292003,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -88504,18 +88504,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292010] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 292010,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -88586,18 +88586,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292011] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 292011,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -88668,18 +88668,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292012] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 292012,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -88750,18 +88750,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292013] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 292013,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -88832,18 +88832,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292020] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 292020,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -88916,18 +88916,18 @@ end)()
 end)()
 ;(function()
 	pg.base.world_expedition_data[292021] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 292021,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -88998,18 +88998,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292022] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 292022,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -89080,18 +89080,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292023] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 292023,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -89162,18 +89162,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292050] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 292050,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -89244,18 +89244,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292051] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 292051,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -89326,18 +89326,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292052] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 292052,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -89408,18 +89408,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292053] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 292053,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -89490,18 +89490,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292060] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 292060,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -89572,18 +89572,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292061] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 292061,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -89654,18 +89654,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292062] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 292062,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -89736,18 +89736,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292063] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 292063,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -89818,18 +89818,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292070] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 292070,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -89900,18 +89900,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292071] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 292071,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -89982,18 +89982,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292072] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 292072,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -90064,18 +90064,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292073] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 292073,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -90146,18 +90146,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292100] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 292100,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -90228,18 +90228,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292101] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 292101,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -90310,18 +90310,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292102] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 292102,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -90392,18 +90392,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292103] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 292103,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -90474,18 +90474,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292104] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 292104,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -90556,18 +90556,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292200] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 292200,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -90638,18 +90638,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292201] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 292201,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -90720,18 +90720,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292210] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 292210,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -90802,18 +90802,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292211] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 292211,
-		battle_type = 0,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -90884,18 +90884,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292220] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 292220,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -90966,18 +90966,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[292221] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 292221,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -91048,18 +91048,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293011] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 293011,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -91207,18 +91207,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293021] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 293021,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -91366,18 +91366,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293031] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 293031,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -91525,18 +91525,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293041] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 293041,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -91684,18 +91684,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293091] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 293091,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -91843,18 +91843,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293092] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 293092,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -92002,18 +92002,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293093] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 293093,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -92161,18 +92161,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293100] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 293100,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -92243,18 +92243,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293101] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 293101,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -92325,18 +92325,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293102] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 293102,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -92407,18 +92407,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293103] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 293103,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -92489,18 +92489,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293104] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 293104,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -92571,18 +92571,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293150] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 293150,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -92794,18 +92794,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293151] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 293151,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -93017,18 +93017,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293152] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 293152,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -93240,18 +93240,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293153] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 293153,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -93463,18 +93463,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293154] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 293154,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -93686,18 +93686,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293160] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 293160,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -93909,18 +93909,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293161] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 293161,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -94132,18 +94132,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293211] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 293211,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -94291,18 +94291,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293221] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 293221,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -94450,18 +94450,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293231] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 293231,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -94609,18 +94609,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293241] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 293241,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -94768,18 +94768,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293291] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 293291,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -94927,18 +94927,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293292] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 293292,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -95086,18 +95086,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293293] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 293293,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -95245,18 +95245,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293300] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 293300,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -95327,18 +95327,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293301] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 293301,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -95409,18 +95409,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293302] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 293302,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -95491,18 +95491,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293303] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 293303,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -95573,18 +95573,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293304] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 293304,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -95655,18 +95655,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293350] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 293350,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -95878,18 +95878,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293351] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 293351,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -96101,18 +96101,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293352] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 293352,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -96324,18 +96324,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293353] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 293353,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -96547,18 +96547,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293354] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 293354,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -96770,18 +96770,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293360] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 293360,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -96993,18 +96993,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293361] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 293361,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -97216,18 +97216,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293411] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 293411,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -97375,18 +97375,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293421] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 293421,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -97534,18 +97534,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293431] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 293431,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -97693,18 +97693,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293441] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 293441,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -97852,18 +97852,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293491] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 293491,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -98011,18 +98011,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293492] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 293492,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -98170,18 +98170,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293493] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 293493,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -98329,18 +98329,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293500] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 293500,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -98411,18 +98411,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293501] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 293501,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -98493,18 +98493,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293502] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 293502,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -98575,18 +98575,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293503] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 293503,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -98657,18 +98657,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293504] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 293504,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -98739,18 +98739,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293550] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 293550,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -98962,18 +98962,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293551] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 293551,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -99185,18 +99185,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293552] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 293552,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -99408,18 +99408,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293553] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 293553,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -99631,18 +99631,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293554] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 293554,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -99854,18 +99854,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293560] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 293560,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -100077,18 +100077,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[293561] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 293561,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -100300,18 +100300,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294001] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 294001,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 2,
+		exp_player = 10000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -100609,18 +100609,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294002] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 294002,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 2,
+		exp_player = 10000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -100918,18 +100918,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294003] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 294003,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 2,
+		exp_player = 10000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -101227,18 +101227,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294004] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 294004,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 2,
+		exp_player = 10000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -101536,18 +101536,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294005] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 294005,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 2,
+		exp_player = 10000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -101845,18 +101845,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294006] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1250,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1250,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1250,
 		id = 294006,
-		battle_type = 0,
+		expedition_sairenvalueC = 1250,
+		failed_morale = 2,
+		exp_player = 10000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1250,
+		expedition_sairenvalueB = 1250,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -102154,18 +102154,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294007] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1250,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1250,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1250,
 		id = 294007,
-		battle_type = 0,
+		expedition_sairenvalueC = 1250,
+		failed_morale = 2,
+		exp_player = 10000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1250,
+		expedition_sairenvalueB = 1250,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -102463,18 +102463,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294008] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1250,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1250,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1250,
 		id = 294008,
-		battle_type = 0,
+		expedition_sairenvalueC = 1250,
+		failed_morale = 2,
+		exp_player = 10000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1250,
+		expedition_sairenvalueB = 1250,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -102772,18 +102772,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294009] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1250,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1250,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1250,
 		id = 294009,
-		battle_type = 0,
+		expedition_sairenvalueC = 1250,
+		failed_morale = 2,
+		exp_player = 10000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1250,
+		expedition_sairenvalueB = 1250,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -103081,18 +103081,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294010] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1250,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1250,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1250,
 		id = 294010,
-		battle_type = 0,
+		expedition_sairenvalueC = 1250,
+		failed_morale = 2,
+		exp_player = 10000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1250,
+		expedition_sairenvalueB = 1250,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -103390,18 +103390,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294011] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 294011,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 2,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -103472,18 +103472,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294012] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 294012,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 2,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -103554,18 +103554,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294013] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 294013,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 2,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -103636,18 +103636,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294014] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 294014,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 2,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -103718,18 +103718,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294015] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 294015,
-		battle_type = 0,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 2,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -103800,18 +103800,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294016] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1250,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1250,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1250,
 		id = 294016,
-		battle_type = 0,
+		expedition_sairenvalueC = 1250,
+		failed_morale = 2,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1250,
+		expedition_sairenvalueB = 1250,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -103882,18 +103882,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294017] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1250,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1250,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1250,
 		id = 294017,
-		battle_type = 0,
+		expedition_sairenvalueC = 1250,
+		failed_morale = 2,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1250,
+		expedition_sairenvalueB = 1250,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -103966,18 +103966,18 @@ end)()
 end)()
 ;(function()
 	pg.base.world_expedition_data[294018] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1250,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1250,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1250,
 		id = 294018,
-		battle_type = 0,
+		expedition_sairenvalueC = 1250,
+		failed_morale = 2,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1250,
+		expedition_sairenvalueB = 1250,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -104048,18 +104048,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294019] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1250,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1250,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1250,
 		id = 294019,
-		battle_type = 0,
+		expedition_sairenvalueC = 1250,
+		failed_morale = 2,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1250,
+		expedition_sairenvalueB = 1250,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -104130,18 +104130,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294020] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1250,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1250,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1250,
 		id = 294020,
-		battle_type = 0,
+		expedition_sairenvalueC = 1250,
+		failed_morale = 2,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1250,
+		expedition_sairenvalueB = 1250,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -104212,18 +104212,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294021] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294021,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -104294,18 +104294,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294022] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294022,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -104376,18 +104376,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294023] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294023,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -104458,18 +104458,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294024] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294024,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -104540,18 +104540,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294025] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294025,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -104622,18 +104622,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294026] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294026,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -104704,18 +104704,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294027] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294027,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -104786,18 +104786,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294028] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294028,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -104868,18 +104868,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294029] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294029,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -104950,18 +104950,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294030] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294030,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -105032,18 +105032,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294040] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294040,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 2,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -105114,18 +105114,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294050] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294050,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -105423,18 +105423,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294051] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294051,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -105732,18 +105732,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294052] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294052,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -106041,18 +106041,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294053] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294053,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -106350,18 +106350,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294054] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294054,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -106432,18 +106432,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294055] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294055,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -106514,18 +106514,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294056] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294056,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -106596,18 +106596,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294057] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294057,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -106678,18 +106678,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294058] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294058,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -106760,18 +106760,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294059] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294059,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -106842,18 +106842,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294060] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294060,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -106924,18 +106924,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294061] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294061,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -107006,18 +107006,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294062] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294062,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -107245,18 +107245,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294063] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294063,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -107484,18 +107484,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294064] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294064,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -107723,18 +107723,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294065] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1500,
 		id = 294065,
-		battle_type = 0,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 1500,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -107962,18 +107962,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294111] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2500,
 		id = 294111,
-		battle_type = 1,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 2500,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -108185,18 +108185,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294112] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2500,
 		id = 294112,
-		battle_type = 1,
+		expedition_sairenvalueC = 500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1500,
+		expedition_sairenvalueB = 2500,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -108408,18 +108408,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294113] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2500,
 		id = 294113,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2500,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -108631,18 +108631,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294114] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2500,
 		id = 294114,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 2500,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -108854,18 +108854,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294115] = {
-		bgm = "story-6",
-		expedition_sairenvalueC = 1500,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 2500,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 294115,
-		battle_type = 1,
+		expedition_sairenvalueC = 1500,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "story-6",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 2500,
+		expedition_sairenvalueB = 1000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -109077,18 +109077,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294200] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 294200,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -109386,18 +109386,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294201] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 294201,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -109695,18 +109695,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294202] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 294202,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -110004,18 +110004,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294203] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 294203,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -110313,18 +110313,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294204] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 294204,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -110622,18 +110622,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294210] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 100,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 294210,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -110704,18 +110704,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294211] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 100,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 294211,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -110786,18 +110786,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294212] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 100,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 294212,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -110868,18 +110868,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294213] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 100,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 294213,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -110950,18 +110950,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294214] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 100,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 294214,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -111032,18 +111032,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294215] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 100,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 294215,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -111114,18 +111114,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294216] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 100,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 294216,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -111196,18 +111196,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294217] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 100,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 294217,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -111278,18 +111278,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294218] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 100,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 294218,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -111360,18 +111360,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294219] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 100,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 294219,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -111442,18 +111442,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294220] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 294220,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -111681,18 +111681,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294221] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 294221,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -111920,18 +111920,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294222] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 294222,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -112159,18 +112159,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294223] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 294223,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -112398,18 +112398,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[294224] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 100,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 294224,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -112637,18 +112637,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295011] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 2000,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 2000,
-		battle_spine_size = 100,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 295011,
-		battle_type = 1,
+		expedition_sairenvalueC = 2000,
+		failed_morale = 2,
+		exp_player = 10000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 2000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -112876,18 +112876,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295012] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 2000,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 2000,
-		battle_spine_size = 100,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 295012,
-		battle_type = 1,
+		expedition_sairenvalueC = 2000,
+		failed_morale = 2,
+		exp_player = 10000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 2000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -113115,18 +113115,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295013] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 2000,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 2000,
-		battle_spine_size = 100,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 295013,
-		battle_type = 1,
+		expedition_sairenvalueC = 2000,
+		failed_morale = 2,
+		exp_player = 10000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 2000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -113354,18 +113354,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295014] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 2000,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 2000,
-		battle_spine_size = 100,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 295014,
-		battle_type = 1,
+		expedition_sairenvalueC = 2000,
+		failed_morale = 2,
+		exp_player = 10000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 2000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -113593,18 +113593,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295015] = {
-		bgm = "battle-boss-4",
-		expedition_sairenvalueC = 2000,
-		morale_limit = 3,
-		failed_morale = 2,
-		expedition_sairenvalueA = 2000,
-		battle_spine_size = 100,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2000,
 		id = 295015,
-		battle_type = 1,
+		expedition_sairenvalueC = 2000,
+		failed_morale = 2,
+		exp_player = 10000,
+		bgm = "battle-boss-4",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 2000,
+		expedition_sairenvalueB = 2000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -113832,18 +113832,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295021] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 2500,
-		morale_limit = 0,
-		failed_morale = 1,
-		expedition_sairenvalueA = 2500,
-		battle_spine_size = 100,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2500,
 		id = 295021,
-		battle_type = 1,
+		expedition_sairenvalueC = 2500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "Battle-1",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 2500,
+		expedition_sairenvalueB = 2500,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -114001,18 +114001,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295022] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 2500,
-		morale_limit = 0,
-		failed_morale = 1,
-		expedition_sairenvalueA = 2500,
-		battle_spine_size = 100,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2500,
 		id = 295022,
-		battle_type = 1,
+		expedition_sairenvalueC = 2500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "Battle-1",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 2500,
+		expedition_sairenvalueB = 2500,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -114170,18 +114170,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295023] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 2500,
-		morale_limit = 0,
-		failed_morale = 1,
-		expedition_sairenvalueA = 2500,
-		battle_spine_size = 100,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2500,
 		id = 295023,
-		battle_type = 1,
+		expedition_sairenvalueC = 2500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "Battle-1",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 2500,
+		expedition_sairenvalueB = 2500,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -114339,18 +114339,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295024] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 2500,
-		morale_limit = 0,
-		failed_morale = 1,
-		expedition_sairenvalueA = 2500,
-		battle_spine_size = 100,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2500,
 		id = 295024,
-		battle_type = 1,
+		expedition_sairenvalueC = 2500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "Battle-1",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 2500,
+		expedition_sairenvalueB = 2500,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -114508,18 +114508,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295025] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 2500,
-		morale_limit = 0,
-		failed_morale = 1,
-		expedition_sairenvalueA = 2500,
-		battle_spine_size = 100,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 2500,
 		id = 295025,
-		battle_type = 1,
+		expedition_sairenvalueC = 2500,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "Battle-1",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 2500,
+		expedition_sairenvalueB = 2500,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -114629,18 +114629,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295026] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 0,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 100,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 295026,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "Battle-1",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -114798,18 +114798,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295027] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 0,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 100,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 295027,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "Battle-1",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -114967,18 +114967,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295028] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 0,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 100,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 295028,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "Battle-1",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -115136,18 +115136,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295029] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 0,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 100,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 295029,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "Battle-1",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -115305,18 +115305,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295030] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 1000,
-		morale_limit = 0,
-		failed_morale = 1,
-		expedition_sairenvalueA = 1000,
-		battle_spine_size = 100,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 1000,
 		id = 295030,
-		battle_type = 1,
+		expedition_sairenvalueC = 1000,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "Battle-1",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 1000,
+		expedition_sairenvalueB = 1000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -115450,18 +115450,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295100] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295100,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -115843,18 +115843,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295101] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295101,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -116236,18 +116236,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295102] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295102,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -116637,18 +116637,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295103] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295103,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -117038,18 +117038,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295104] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295104,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -117439,18 +117439,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295110] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295110,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -117832,18 +117832,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295111] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295111,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -118225,18 +118225,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295112] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295112,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -118626,18 +118626,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295113] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295113,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -119027,18 +119027,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295114] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295114,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -119428,18 +119428,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295120] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295120,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -119821,18 +119821,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295121] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295121,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -120214,18 +120214,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295122] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295122,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -120615,18 +120615,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295123] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295123,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -121016,18 +121016,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295124] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295124,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -121417,18 +121417,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295130] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295130,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -121810,18 +121810,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295131] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295131,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -122203,18 +122203,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295132] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295132,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -122604,18 +122604,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295133] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295133,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -123005,18 +123005,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295134] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295134,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -123406,18 +123406,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295140] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295140,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -123799,18 +123799,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295141] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295141,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -124192,18 +124192,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295142] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295142,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -124593,18 +124593,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295143] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295143,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -124994,18 +124994,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295144] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295144,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -125395,18 +125395,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295200] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295200,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -125483,18 +125483,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295201] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295201,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -125571,18 +125571,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295202] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295202,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -125659,18 +125659,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295203] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295203,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -125747,18 +125747,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[295204] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 5000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 5000,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 5000,
 		id = 295204,
-		battle_type = 1,
+		expedition_sairenvalueC = 5000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 0,
+		expedition_sairenvalueA = 5000,
+		expedition_sairenvalueB = 5000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -125837,18 +125837,18 @@ end)()
 end)()
 ;(function()
 	pg.base.world_expedition_data[297011] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 297011,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -126170,18 +126170,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[311041] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 311041,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -126503,18 +126503,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[312020] = {
-		bgm = "level02",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 312020,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "level02",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -126585,18 +126585,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[312021] = {
-		bgm = "level02",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 312021,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 0,
+		bgm = "level02",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -126693,18 +126693,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[312070] = {
-		bgm = "bsm-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 312070,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 10000,
+		bgm = "bsm-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -127026,18 +127026,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[312150] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 100,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 312150,
-		battle_type = 1,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -127380,18 +127380,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[312240] = {
-		bgm = "battle-executor-type1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 100,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 312240,
-		battle_type = 1,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 10000,
+		bgm = "battle-executor-type1",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -127734,18 +127734,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[312350] = {
-		bgm = "battle-arbitrator-type1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 312350,
-		battle_type = 1,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 10000,
+		bgm = "battle-arbitrator-type1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "world_boss_3",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -127816,18 +127816,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[312610] = {
-		bgm = "Battle-ashes-theme",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 100,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 312610,
-		battle_type = 1,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 10000,
+		bgm = "Battle-ashes-theme",
+		battle_spine_size = 100,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -127898,18 +127898,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[312640] = {
-		bgm = "Battle-ashes-theme",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 66,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 312640,
-		battle_type = 1,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 10000,
+		bgm = "Battle-ashes-theme",
+		battle_spine_size = 66,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -127980,18 +127980,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[312670] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 312670,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 10000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -128062,18 +128062,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[314001] = {
-		bgm = "battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 314001,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -128144,18 +128144,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[314002] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 314002,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -128477,18 +128477,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[314201] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 314201,
-		battle_type = 1,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "world_boss_1",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -128810,18 +128810,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[315000] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 8000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 8000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 8000,
 		id = 315000,
-		battle_type = 1,
+		expedition_sairenvalueC = 8000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "world_boss_1",
+		morale_limit = 3,
+		expedition_sairenvalueA = 8000,
+		expedition_sairenvalueB = 8000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -128892,18 +128892,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[315001] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 8000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 8000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 8000,
 		id = 315001,
-		battle_type = 1,
+		expedition_sairenvalueC = 8000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "world_boss_2",
+		morale_limit = 3,
+		expedition_sairenvalueA = 8000,
+		expedition_sairenvalueB = 8000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -128974,18 +128974,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[315002] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 8000,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 8000,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 8000,
 		id = 315002,
-		battle_type = 1,
+		expedition_sairenvalueC = 8000,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "world_boss_3",
+		morale_limit = 3,
+		expedition_sairenvalueA = 8000,
+		expedition_sairenvalueB = 8000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -129056,18 +129056,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[315010] = {
-		bgm = "battle-arbitrator-type1",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 1,
-		expedition_sairenvalueB = 3000,
 		id = 315010,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-arbitrator-type1",
+		battle_spine_size = 0,
+		phase_limit = 1,
 		battle_character = "world_boss_1",
+		morale_limit = 0,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -129403,18 +129403,18 @@ end)()
 		}
 	}
 	pg.base.world_expedition_data[315011] = {
-		bgm = "battle-arbitrator-type1",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 1,
-		expedition_sairenvalueB = 3000,
 		id = 315011,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-arbitrator-type1",
+		battle_spine_size = 0,
+		phase_limit = 1,
 		battle_character = "world_boss_2",
+		morale_limit = 0,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -129748,18 +129748,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[315012] = {
-		bgm = "battle-arbitrator-type1",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 1,
-		expedition_sairenvalueB = 3000,
 		id = 315012,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-arbitrator-type1",
+		battle_spine_size = 0,
+		phase_limit = 1,
 		battle_character = "world_boss_3",
+		morale_limit = 0,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -130095,18 +130095,18 @@ end)()
 		}
 	}
 	pg.base.world_expedition_data[315015] = {
-		bgm = "battle-arbitrator-type1",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 1,
-		expedition_sairenvalueB = 3000,
 		id = 315015,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-arbitrator-type1",
+		battle_spine_size = 0,
+		phase_limit = 1,
 		battle_character = "world_boss_1",
+		morale_limit = 0,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -130442,18 +130442,18 @@ end)()
 		}
 	}
 	pg.base.world_expedition_data[315016] = {
-		bgm = "battle-arbitrator-type1",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 1,
-		expedition_sairenvalueB = 3000,
 		id = 315016,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-arbitrator-type1",
+		battle_spine_size = 0,
+		phase_limit = 1,
 		battle_character = "world_boss_2",
+		morale_limit = 0,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -130787,18 +130787,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[315017] = {
-		bgm = "battle-arbitrator-type1",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 1,
-		expedition_sairenvalueB = 3000,
 		id = 315017,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-arbitrator-type1",
+		battle_spine_size = 0,
+		phase_limit = 1,
 		battle_character = "world_boss_3",
+		morale_limit = 0,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -131134,18 +131134,18 @@ end)()
 		}
 	}
 	pg.base.world_expedition_data[315020] = {
-		bgm = "battle-arbitrator-type1",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 2,
-		expedition_sairenvalueB = 3000,
 		id = 315020,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-arbitrator-type1",
+		battle_spine_size = 0,
+		phase_limit = 2,
 		battle_character = "world_boss_1",
+		morale_limit = 0,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -131431,18 +131431,18 @@ end)()
 		}
 	}
 	pg.base.world_expedition_data[315021] = {
-		bgm = "battle-arbitrator-type1",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 2,
-		expedition_sairenvalueB = 3000,
 		id = 315021,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-arbitrator-type1",
+		battle_spine_size = 0,
+		phase_limit = 2,
 		battle_character = "world_boss_2",
+		morale_limit = 0,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -131728,18 +131728,18 @@ end)()
 		}
 	}
 	pg.base.world_expedition_data[315022] = {
-		bgm = "battle-arbitrator-type1",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 2,
-		expedition_sairenvalueB = 3000,
 		id = 315022,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-arbitrator-type1",
+		battle_spine_size = 0,
+		phase_limit = 2,
 		battle_character = "world_boss_3",
+		morale_limit = 0,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -132025,18 +132025,18 @@ end)()
 		}
 	}
 	pg.base.world_expedition_data[315025] = {
-		bgm = "battle-arbitrator-type1",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 2,
-		expedition_sairenvalueB = 3000,
 		id = 315025,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-arbitrator-type1",
+		battle_spine_size = 0,
+		phase_limit = 2,
 		battle_character = "world_boss_1",
+		morale_limit = 0,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -132322,18 +132322,18 @@ end)()
 		}
 	}
 	pg.base.world_expedition_data[315026] = {
-		bgm = "battle-arbitrator-type1",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 2,
-		expedition_sairenvalueB = 3000,
 		id = 315026,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-arbitrator-type1",
+		battle_spine_size = 0,
+		phase_limit = 2,
 		battle_character = "world_boss_2",
+		morale_limit = 0,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -132619,18 +132619,18 @@ end)()
 		}
 	}
 	pg.base.world_expedition_data[315027] = {
-		bgm = "battle-arbitrator-type1",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 2,
-		expedition_sairenvalueB = 3000,
 		id = 315027,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-arbitrator-type1",
+		battle_spine_size = 0,
+		phase_limit = 2,
 		battle_character = "world_boss_3",
+		morale_limit = 0,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -132916,18 +132916,18 @@ end)()
 		}
 	}
 	pg.base.world_expedition_data[315028] = {
-		bgm = "battle-arbitrator-type1",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 0,
-		exp_player = 10000,
-		phase_limit = 2,
-		expedition_sairenvalueB = 3000,
 		id = 315028,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 3,
+		exp_player = 10000,
+		bgm = "battle-arbitrator-type1",
+		battle_spine_size = 0,
+		phase_limit = 2,
 		battle_character = "world_boss_3",
+		morale_limit = 0,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -133213,18 +133213,18 @@ end)()
 		}
 	}
 	pg.base.world_expedition_data[315030] = {
-		bgm = "battle-arbitrator-type1",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 315030,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 3,
+		exp_player = 0,
+		bgm = "battle-arbitrator-type1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "world_boss_1",
+		morale_limit = 0,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -133297,18 +133297,18 @@ end)()
 		}
 	}
 	pg.base.world_expedition_data[315031] = {
-		bgm = "battle-arbitrator-type1",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 315031,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 3,
+		exp_player = 0,
+		bgm = "battle-arbitrator-type1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "world_boss_2",
+		morale_limit = 0,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -133381,18 +133381,18 @@ end)()
 		}
 	}
 	pg.base.world_expedition_data[315032] = {
-		bgm = "battle-arbitrator-type1",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 315032,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 3,
+		exp_player = 0,
+		bgm = "battle-arbitrator-type1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "world_boss_3",
+		morale_limit = 0,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -133465,18 +133465,18 @@ end)()
 		}
 	}
 	pg.base.world_expedition_data[315033] = {
-		bgm = "battle-arbitrator-type1",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 315033,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 3,
+		exp_player = 0,
+		bgm = "battle-arbitrator-type1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "world_boss_1",
+		morale_limit = 0,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -133549,18 +133549,18 @@ end)()
 		}
 	}
 	pg.base.world_expedition_data[315034] = {
-		bgm = "battle-arbitrator-type1",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 315034,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 3,
+		exp_player = 0,
+		bgm = "battle-arbitrator-type1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "world_boss_2",
+		morale_limit = 0,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -133633,18 +133633,18 @@ end)()
 		}
 	}
 	pg.base.world_expedition_data[315035] = {
-		bgm = "battle-arbitrator-type1",
-		expedition_sairenvalueC = 3000,
-		morale_limit = 0,
-		failed_morale = 3,
-		expedition_sairenvalueA = 3000,
-		battle_spine_size = 0,
-		exp_player = 0,
-		phase_limit = 0,
-		expedition_sairenvalueB = 3000,
 		id = 315035,
-		battle_type = 1,
+		expedition_sairenvalueC = 3000,
+		failed_morale = 3,
+		exp_player = 0,
+		bgm = "battle-arbitrator-type1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "world_boss_3",
+		morale_limit = 0,
+		expedition_sairenvalueA = 3000,
+		expedition_sairenvalueB = 3000,
+		battle_type = 1,
 		exp_world = {
 			{
 				1,
@@ -133717,18 +133717,18 @@ end)()
 		}
 	}
 	pg.base.world_expedition_data[320000] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 320000,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -134050,18 +134050,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[320001] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 320001,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,
@@ -134383,18 +134383,18 @@ end)()
 		special_buff_display = {}
 	}
 	pg.base.world_expedition_data[320002] = {
-		bgm = "Battle-1",
-		expedition_sairenvalueC = 0,
-		morale_limit = 3,
-		failed_morale = 1,
-		expedition_sairenvalueA = 0,
-		battle_spine_size = 0,
-		exp_player = 8000,
-		phase_limit = 0,
-		expedition_sairenvalueB = 0,
 		id = 320002,
-		battle_type = 0,
+		expedition_sairenvalueC = 0,
+		failed_morale = 1,
+		exp_player = 8000,
+		bgm = "Battle-1",
+		battle_spine_size = 0,
+		phase_limit = 0,
 		battle_character = "",
+		morale_limit = 3,
+		expedition_sairenvalueA = 0,
+		expedition_sairenvalueB = 0,
+		battle_type = 0,
 		exp_world = {
 			{
 				1,

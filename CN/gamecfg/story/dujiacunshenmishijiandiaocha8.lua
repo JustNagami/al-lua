@@ -1,20 +1,20 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DUJIACUNSHENMISHIJIANDIAOCHA8",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DUJIACUNSHENMISHIJIANDIAOCHA8",
 	fadein = 1.5,
 	scripts = {
 		{
 			paintingNoise = true,
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			actorName = "剧中旁白",
-			stopbgm = true,
 			bgm = "cw-story",
 			actor = 307080,
-			nameColor = "#A9F548FF",
+			stopbgm = true,
 			hidePaintObj = true,
 			say = "那是一个炎炎夏日。晴空万里，艳阳高照。",
 			typewriter = {
@@ -22,17 +22,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,10 +43,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 101490,
 			actorName = "谜之声A",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊！旁白的声音换了？",
 			typewriter = {
 				speed = 0.05,
@@ -57,10 +57,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301890,
 			actorName = "谜之声B",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这次主角不也换了么……本场剧目的主角是指挥官，我们只是观众而已嘛！",
 			typewriter = {
 				speed = 0.05,
@@ -71,10 +71,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 501020,
 			actorName = "谜之声C",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘘，别出声，好好看！",
 			typewriter = {
 				speed = 0.05,
@@ -85,10 +85,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 307080,
 			actorName = "剧中旁白",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咳……那么妾身继续。",
 			typewriter = {
 				speed = 0.05,
@@ -99,10 +99,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
-			paintingNoise = true,
-			actorName = "剧中旁白",
-			actor = 307080,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			actor = 307080,
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "此刻，大军正沿着林间道路行走着。而领军的大将正坐轿子中，略显疲惫地眯着眼。",
 			typewriter = {
@@ -111,28 +111,28 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
+			side = 2,
+			actor = 0,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……轿子？这场剧目是古装剧……？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -143,10 +143,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
-			paintingNoise = true,
-			actorName = "剧中旁白",
-			actor = 307080,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			actor = 307080,
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "不错。领军的大将正坐在豪华的轿子中，身边被无数古玩珍宝所包围。",
 			typewriter = {
@@ -194,10 +194,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301290,
 			actorName = "跑得很快的近侍",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "报、报告主公！前线战况进展十分顺利！",
 			typewriter = {
 				speed = 0.05,
@@ -234,10 +234,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301900,
 			actorName = "得意的近侍",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "反而是对面，非但不投降，居然还敢抵抗~真是不识好歹！",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301290,
 			actorName = "跑得很快的近侍",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "似乎是在得知大军会行经此处后，自发组织起来为我们准备了美食美酒，以犒慰我军的辛劳！",
 			typewriter = {
 				speed = 0.05,
@@ -288,10 +288,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301900,
 			actorName = "得意的近侍",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哦~这些村民还真是识大体啊。那我们就干脆停下来休息一下好了！",
 			typewriter = {
 				speed = 0.05,
@@ -302,10 +302,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301820,
 			actorName = "优雅的近侍",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是啊大人……现在天气那么热，，周围的村民们又盛情难却，我们不如停下来休息一下吧？",
 			typewriter = {
 				speed = 0.05,
@@ -316,10 +316,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301820,
 			actorName = "优雅的近侍",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "休息的地方……就选附近山脚下的平整区域如何？虽然面积不大，不过也足够本阵扎营了。",
 			typewriter = {
 				speed = 0.05,
@@ -352,11 +352,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
+			nameColor = "#A9F548FF",
 			paintingNoise = true,
-			actorName = "剧中旁白",
 			optionFlag = 1,
 			actor = 307080,
-			nameColor = "#A9F548FF",
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "就这样，大军扎好了营帐，在村民提供的美食与美酒中放松休息了起来。",
 			typewriter = {
@@ -394,11 +394,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
+			nameColor = "#A9F548FF",
 			paintingNoise = true,
-			actorName = "剧中旁白",
 			optionFlag = 2,
 			actor = 307080,
-			nameColor = "#A9F548FF",
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "就这样，大军扎好了营帐，在村民提供的美食与美酒中放松休息了起来。",
 			typewriter = {
@@ -433,27 +433,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_111",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_111",
 			say = "此刻，我正坐在一顶豪华的大帐篷中。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -461,8 +461,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_111",
 			hidePaintObj = true,
 			say = "除了无数美食之外，身旁的帐篷中还有衣架、刀架、书架、宝物柜，甚至……宠物？",
@@ -538,10 +538,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 107030,
 			actorName = "魅力四射的舞女",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "有道理……那大人，接下来想对我们做什么呢……啊，大人！",
 			typewriter = {
 				speed = 0.05,
@@ -552,10 +552,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 107030,
 			actorName = "魅力四射的舞女",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "为什么您一直盯着她看？看看我嘛！您看我还特意起了名字，“魅力四射的舞女”！",
 			typewriter = {
 				speed = 0.05,
@@ -590,13 +590,13 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
+			soundeffect = "event:/ui/dalei",
 			bgm = "musashi-2",
+			actor = 307080,
 			actorName = "剧中旁白",
 			paintingNoise = true,
-			soundeffect = "event:/ui/dalei",
-			actor = 307080,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "祥和的氛围突然被一声惊雷打破。",
 			typewriter = {
@@ -604,17 +604,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -647,10 +647,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_508",
-			paintingNoise = true,
-			actorName = "剧中旁白",
-			actor = 307080,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			actor = 307080,
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "转瞬间，暴雨倾盆。",
 			typewriter = {
@@ -722,10 +722,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301290,
 			actorName = "跑得很快的近侍",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "真没想到，刚刚还是万里晴空，现在却突降大雨，主公您还是在帐篷里避雨吧！",
 			typewriter = {
 				speed = 0.05,
@@ -796,11 +796,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			paintingNoise = true,
-			actorName = "剧中旁白",
 			actor = 307080,
-			nameColor = "#A9F548FF",
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "与此同时，借助雷雨的掩护，一支骑兵部队已经悄然来到了山顶的进攻位置。",
 			typewriter = {
@@ -808,17 +808,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -928,28 +928,28 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
+			side = 2,
+			actor = 0,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -970,11 +970,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
+			nameColor = "#A9F548FF",
 			paintingNoise = true,
-			actorName = "剧中旁白",
 			optionFlag = 1,
 			actor = 307080,
-			nameColor = "#A9F548FF",
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "呵呵，您能喜欢就好。",
 			typewriter = {
@@ -986,10 +986,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_518",
-			actorName = "剧中旁白",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 307080,
-			nameColor = "#A9F548FF",
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "咳……妾身曾听说，只要骑着东西，都可以被算作骑兵。",
 			typewriter = {
@@ -1001,10 +1001,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			paintingNoise = true,
-			actorName = "剧中旁白",
-			actor = 307080,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			actor = 307080,
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "嗯……因为出战匆忙，这支骑兵部队的马匹装备并不统一。",
 			typewriter = {
@@ -1016,10 +1016,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 307080,
 			actorName = "剧中旁白",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过其中的每一个人都在主公的带领下散发着无穷斗志。",
 			typewriter = {
 				speed = 0.05,
@@ -1030,10 +1030,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 299033,
 			actorName = "可爱又得意的主公",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "亲爱的已经在山下摆好阵势等我们了呢~",
 			typewriter = {
 				speed = 0.05,
@@ -1044,10 +1044,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 299033,
 			actorName = "可爱又得意的主公",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "全军注意，准备战斗！",
 			typewriter = {
 				speed = 0.05,
@@ -1058,10 +1058,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 299033,
 			actorName = "可爱又得意的主公",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "目标只有——亲爱的一个人！",
 			typewriter = {
 				speed = 0.05,
@@ -1069,11 +1069,11 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
+			actor = 0,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不妙，形势非常不妙……扎营在四周的大军因为突发暴雨无法及时赶到。",
 			effects = {
 				{
@@ -1086,17 +1086,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1116,8 +1116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
 			hidePaintObj = true,
 			say = "转瞬间，喊杀声便来到了华丽的帐篷外。",
@@ -1127,8 +1127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
 			hidePaintObj = true,
 			say = "帐篷的门帘被挑开，全副武装的敌方主公走上前来。",
@@ -1153,10 +1153,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 299033,
 			actorName = "可爱又得意的主公",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "亲爱的~你已经无处可逃了哦！",
 			typewriter = {
 				speed = 0.05,
@@ -1167,10 +1167,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_508",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 299033,
 			actorName = "可爱又得意的主公",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "亲爱的————",
 			typewriter = {
 				speed = 0.05,
@@ -1178,8 +1178,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
 			hidePaintObj = true,
 			say = "然后敌方主将，径直扑了上来……？",
@@ -1191,11 +1191,11 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			actorName = "剧中旁白",
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			bgm = "cw-story",
 			actor = 307080,
-			nameColor = "#A9F548FF",
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "就这样，战斗结束了，和平重新降临了这片土地。",
 			typewriter = {
@@ -1203,17 +1203,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1223,11 +1223,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			nameColor = "#A9F548FF",
 			paintingNoise = true,
-			actorName = "剧中旁白",
 			blackBg = true,
 			actor = 307080,
-			nameColor = "#A9F548FF",
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "全剧终——",
 			typewriter = {
@@ -1255,12 +1255,12 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
-			nameColor = "#A9F548FF",
 			factiontag = "辛苦的秘书",
 			dir = 1,
 			blackBg = true,
+			actor = 102160,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "好了好了……戏演完了就别贴得那么近了！",
 			painting = {
@@ -1292,12 +1292,12 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
-			nameColor = "#A9F548FF",
 			factiontag = "辛苦的秘书",
 			dir = 1,
 			blackBg = true,
+			actor = 102160,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "从一开始就在了啊！",
 			painting = {

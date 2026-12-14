@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_chuansong",
-			say = "黑色的高墙近在咫尺。",
 			bgm = "theme-shallowoftheworld",
+			say = "黑色的高墙近在咫尺。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_chuansong",
 			say = "我们终于来到了旅途的最后一站——魔王城",
 			typewriter = {
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_chuansong",
 			say = "吸血鬼猎人们早已先我们一步等候在此，就如同她们此前所承诺的那样。",
 			typewriter = {
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_chuansong",
 			hidePaintObj = true,
 			say = "除此之外，还有一个意想不到的人。",
@@ -63,12 +63,12 @@ return {
 			}
 		},
 		{
-			actor = 403140,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403140,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "向诸位致以钢铁与巨龙之神的问候，无畏的勇者们。",
 			painting = {
 				alpha = 0.3,
@@ -83,10 +83,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "得知诸位即将进行魔王城的攻略作战，我特地代表教会前来支援。",
 			painting = {
 				alpha = 0.3,
@@ -98,12 +98,12 @@ return {
 			}
 		},
 		{
-			actor = 403140,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403140,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，魔王城厚重的大门，就交给我所带来的神之机械来处理吧~",
 			painting = {
 				alpha = 0.3,
@@ -115,28 +115,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_chuansong",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_chuansong",
 			hidePaintObj = true,
 			say = "钢铁巨龙迸发出的怒火撕裂了多重法阵保护下的魔王城大门。",
@@ -194,8 +194,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_chuansong",
 			hidePaintObj = true,
 			say = "骁勇善战的猎人们则撕碎了城内的正面防线，将我们一路护送至魔王的王座前。",
@@ -205,27 +205,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_156",
-			say = "魔王城·王座室",
 			bgm = "theme-vichy-church",
+			say = "魔王城·王座室",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -233,11 +233,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "魔王，勇者抚顺带领小队来讨伐你了哦！",
@@ -345,11 +345,11 @@ return {
 			}
 		},
 		{
-			actor = 203131,
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "魔王",
 			dir = 1,
+			actor = 203131,
 			nameColor = "#FF9B93",
 			live2d = "headtouch",
 			say = "也好，本魔王在此送你们最后一程就是了！",
@@ -394,11 +394,11 @@ return {
 			}
 		},
 		{
-			actor = 203131,
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "魔王",
 			dir = 1,
+			actor = 203131,
 			nameColor = "#FF9B93",
 			live2d = true,
 			say = "所谓魔王，就是要像这样，最后在魔王城的王座之上等着勇者送上门来的设定啊！",
@@ -412,11 +412,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没错，魔王就应该是这种设定才对啊！",
@@ -496,17 +496,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -514,13 +514,13 @@ return {
 			}
 		},
 		{
-			actorName = "利物浦",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_mmorpg_cg4",
 			factiontag = "神官",
 			dir = 1,
 			soundeffect = "event:/ui/kuaimen",
-			nameColor = "#A9F548FF",
+			actorName = "利物浦",
 			hidePaintObj = true,
 			say = "值得纪念的魔王讨伐之旅最终战，现在开始~！",
 			painting = {

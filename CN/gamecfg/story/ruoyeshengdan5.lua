@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "RUOYESHENGDAN5",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "RUOYESHENGDAN5",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"平安夜的姜饼物语\n\n<size=45>五 欢笑与祝福的平安夜</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "平安夜·派对会场",
 			side = 2,
 			bgName = "star_level_bg_100",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
+			say = "平安夜·派对会场",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -53,8 +53,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_100",
-			actor = 199012,
 			dir = 1,
+			actor = 199012,
 			nameColor = "#a9f548",
 			say = "呼~派对的准备顺利完成了，姜饼也都完成了，嘿嘿，多亏了大家的帮忙呢~",
 			typewriter = {
@@ -67,8 +67,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -80,8 +80,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_100",
-			actor = 101022,
 			dir = 1,
+			actor = 101022,
 			nameColor = "#a9f548",
 			say = "西雅图小姐烤的姜饼，很好吃哦",
 			typewriter = {
@@ -97,8 +97,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_100",
-			actor = 301541,
 			dir = 1,
+			actor = 301541,
 			nameColor = "#a9f548",
 			say = "兔兔造型，很可爱…",
 			typewriter = {
@@ -111,11 +111,11 @@ return {
 			}
 		},
 		{
-			actor = 102182,
 			side = 2,
 			bgName = "star_level_bg_100",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 102182,
+			nameColor = "#a9f548",
 			say = "呼呼呼…撒满了糖霜的甜蜜加强版姜饼…很棒！",
 			typewriter = {
 				speed = 0.05,
@@ -127,8 +127,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -169,15 +169,15 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_100",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 205010,
+			nameColor = "#a9f548",
 			say = "这、这是！？",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -202,8 +202,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 1,
 					dur = 0.15,
 					x = 0,
@@ -215,10 +215,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_100",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 299011,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "是为了陛下特别制作的姜饼雕像哦",
 			typewriter = {
 				speed = 0.05,
@@ -230,11 +230,11 @@ return {
 			}
 		},
 		{
-			actor = 205021,
 			side = 2,
 			bgName = "star_level_bg_100",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 205021,
+			nameColor = "#a9f548",
 			say = "名字就叫做《女王陛下的侧身像》！",
 			typewriter = {
 				speed = 0.05,
@@ -246,8 +246,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -291,10 +291,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_100",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 299011,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "哼哼，就算是你也该大吃一惊了吧",
 			typewriter = {
 				speed = 0.05,
@@ -306,8 +306,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -318,14 +318,14 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_100",
 			actor = 301231,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "姜、姜饼已经够了…我、我要吃点咸的东西！！",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -353,8 +353,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_100",
-			actor = 302052,
 			dir = 1,
+			actor = 302052,
 			nameColor = "#a9f548",
 			say = "啊，大家的礼物都放在圣诞树旁边了，没有拿的小伙伴都可以拿一个哦~",
 			typewriter = {
@@ -367,8 +367,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -380,8 +380,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_100",
-			actor = 302201,
 			dir = 1,
+			actor = 302201,
 			nameColor = "#a9f548",
 			say = "嘻嘻，不知道谁会拿到我准备的礼物呢，真让人期待啊~",
 			typewriter = {
@@ -397,10 +397,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_100",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 299011,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "真是的，说到礼物就开始吵吵闹闹起来了",
 			typewriter = {
 				speed = 0.05,
@@ -431,8 +431,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_100",
-			actor = 102182,
 			dir = 1,
+			actor = 102182,
 			nameColor = "#a9f548",
 			say = "毕竟是圣诞节嘛♪",
 			typewriter = {
@@ -448,8 +448,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_100",
-			actor = 199012,
 			dir = 1,
+			actor = 199012,
 			nameColor = "#a9f548",
 			say = "嘿嘿，说得好，肯定没问题的！好啦，大家一起来干一杯吧~圣诞快乐！",
 			typewriter = {
@@ -462,8 +462,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -472,12 +472,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "众人",
+			side = 2,
 			bgName = "star_level_bg_100",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			nameColor = "#a9f548",
 			say = "干杯~圣诞快乐！",
 			dialogShake = {
 				speed = 0.09,

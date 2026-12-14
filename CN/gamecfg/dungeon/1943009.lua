@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-70,
 				20,
@@ -89,8 +89,8 @@ return {
 							interval = 10,
 							onceNumber = 6,
 							formation = 10006,
-							delay = 0,
 							templateID = 3299083,
+							delay = 0,
 							totalNumber = 12,
 							weaponID = {
 								3299093,
@@ -236,8 +236,8 @@ return {
 							interval = 10,
 							onceNumber = 6,
 							formation = 10006,
-							delay = 0,
 							templateID = 3299078,
+							delay = 0,
 							totalNumber = 12,
 							weaponID = {
 								3299088

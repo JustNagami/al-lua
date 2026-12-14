@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DIEHAIMENGHUA26",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DIEHAIMENGHUA26",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			stopbgm = true,
-			actorName = "{namecode:182}",
 			dir = 1,
 			blackBg = true,
+			actorName = "{namecode:182}",
 			say = "阳光、鸟鸣、青草与花朵的芳香……",
 			flashin = {
 				delay = 1,
@@ -35,9 +35,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_103",
 			dir = 1,
 			bgmDelay = 2,
+			bgName = "star_level_bg_103",
 			bgm = "story-1",
 			actor = 307080,
 			nameColor = "#a9f548",
@@ -150,8 +150,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_103",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "现在是…什么情况？请问汝是…",
 			typewriter = {
@@ -183,8 +183,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_103",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "白鹰的，拉菲号驱逐舰…？！",
 			dialogShake = {
@@ -237,8 +237,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_103",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "……没有感受到敌意，也没有向妾身发动攻击？",
 			typewriter = {
@@ -254,9 +254,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_103",
-			actor = 307080,
 			dir = 1,
 			blackBg = true,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "又是和白鹰联合的梦么，可是并没有感受到硝烟的气息…这种感觉是……总之先收集情报吧。",
 			typewriter = {

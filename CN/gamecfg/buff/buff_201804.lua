@@ -1,7 +1,7 @@
 return {
-	time = 10,
-	name = "2026尼尔联动 A2近身斩击",
 	init_effect = "",
+	name = "2026尼尔联动 A2近身斩击",
+	time = 10,
 	stack = 1,
 	id = 201804,
 	picture = "",
@@ -23,8 +23,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 1.5,
-				skill_id = 201805
+				skill_id = 201805,
+				time = 1.5
 			}
 		}
 	}

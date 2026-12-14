@@ -47,32 +47,32 @@ local var_0_21 = 0.05
 local var_0_22 = 0.5
 local var_0_23 = {
 	[var_0_1] = {
-		name = "Yellow",
-		animator = "Amulet_Yellow_"
+		animator = "Amulet_Yellow_",
+		name = "Yellow"
 	},
 	[var_0_3] = {
-		name = "White",
-		animator = "Amulet_White_"
+		animator = "Amulet_White_",
+		name = "White"
 	},
 	[var_0_4] = {
-		name = "Red",
-		animator = "Amulet_Red_"
+		animator = "Amulet_Red_",
+		name = "Red"
 	},
 	[var_0_7] = {
-		name = "Purple",
-		animator = "Amulet_Purple_"
+		animator = "Amulet_Purple_",
+		name = "Purple"
 	},
 	[var_0_2] = {
-		name = "Green",
-		animator = "Amulet_Green_"
+		animator = "Amulet_Green_",
+		name = "Green"
 	},
 	[var_0_5] = {
-		name = "Blue",
-		animator = "Amulet_Blue_"
+		animator = "Amulet_Blue_",
+		name = "Blue"
 	},
 	[var_0_6] = {
-		name = "Black",
-		animator = "Amulet_Black_"
+		animator = "Amulet_Black_",
+		name = "Black"
 	}
 }
 

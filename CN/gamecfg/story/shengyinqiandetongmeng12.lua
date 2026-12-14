@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-shenguang-holy",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -35,19 +35,19 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_535",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这样就……可以了么？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_535",
 			hidePaintObj = true,
 			say = "大教堂中，{namecode:479:美因茨}有些茫然地站在{namecode:423:科隆}准备的海量烛台中。",
@@ -94,11 +94,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_535",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "感受此处，感受你的名称来历，感受其所蕴含的意义，感受其所承载的期冀。",
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_535",
 			hidePaintObj = true,
 			say = "{namecode:423:科隆}完成了最后的准备后，向我走了过来。",
@@ -162,11 +162,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_535",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "我认为，你只要站在仪式场地中就足够满足条件了。",
@@ -189,8 +189,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_535",
 			hidePaintObj = true,
 			say = "我仔细观察起大教堂的内部结构。",
@@ -200,8 +200,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_535",
 			hidePaintObj = true,
 			say = "虽然堆叠了大量符合这个时代的包装，但我仍然意识到，这处所谓的大教堂，只是某个巨型机械装置的壳。",
@@ -237,27 +237,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_535",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_535",
 			say = "{namecode:423:科隆}转身离开了，大教堂中只剩下我和{namecode:479:美因茨}两个人。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -265,8 +265,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_535",
 			hidePaintObj = true,
 			say = "随着氛围灯的亮起，教堂中传来了若有若无的齐颂之音。",
@@ -276,8 +276,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_535",
 			hidePaintObj = true,
 			say = "受到这种声音的影响，{namecode:479:美因茨}陷入了沉睡之中。",
@@ -300,27 +300,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_1104",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_1104",
 			say = "光芒凭空出现，填充了整个世界——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -331,11 +331,11 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_170",
+			nameColor = "#A9F548FF",
 			oldPhoto = true,
-			actorName = "索菲亚",
 			bgm = "theme-weimu",
 			actor = 900407,
-			nameColor = "#A9F548FF",
+			actorName = "索菲亚",
 			hidePaintObj = true,
 			say = "——对于历史上从未真正完工过的船，民众的群体认知中自然也没有形成对其的固有印象。",
 			typewriter = {
@@ -343,17 +343,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -364,10 +364,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_170",
-			oldPhoto = true,
-			actorName = "索菲亚",
-			actor = 900407,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900407,
+			actorName = "索菲亚",
 			hidePaintObj = true,
 			say = "对于这样的存在，要想使其能够通过心智魔方诞生。",
 			typewriter = {
@@ -379,10 +379,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_170",
-			oldPhoto = true,
-			actorName = "索菲亚",
-			actor = 900407,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900407,
+			actorName = "索菲亚",
 			hidePaintObj = true,
 			say = "我们首先需要完善其图纸设计，准备出详细到能够满足实际建造所需的资料。",
 			typewriter = {
@@ -394,10 +394,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_170",
-			oldPhoto = true,
-			actorName = "索菲亚",
-			actor = 900407,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900407,
+			actorName = "索菲亚",
 			hidePaintObj = true,
 			say = "随后——为其概念固化形象。",
 			typewriter = {
@@ -409,10 +409,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_170",
-			oldPhoto = true,
-			actorName = "索菲亚",
-			actor = 900407,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900407,
+			actorName = "索菲亚",
 			hidePaintObj = true,
 			say = "有同级舰实际被建造出的倒是好说一些，我们可以利用实际存在于世的同级舰，为其形象框定边界。",
 			typewriter = {
@@ -424,10 +424,10 @@ return {
 			expression = 15,
 			side = 2,
 			bgName = "star_level_bg_170",
-			oldPhoto = true,
-			actorName = "索菲亚",
-			actor = 900407,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900407,
+			actorName = "索菲亚",
 			hidePaintObj = true,
 			say = "如果连同级舰都没有实际存在过，就会更麻烦一些。",
 			typewriter = {
@@ -439,10 +439,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_170",
-			oldPhoto = true,
-			actorName = "索菲亚",
-			actor = 900407,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900407,
+			actorName = "索菲亚",
 			hidePaintObj = true,
 			say = "这种情况下，最好的着眼点是它的名字。",
 			typewriter = {
@@ -454,10 +454,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_170",
-			oldPhoto = true,
-			actorName = "索菲亚",
-			actor = 900407,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900407,
+			actorName = "索菲亚",
 			hidePaintObj = true,
 			say = "我们可以通过将其与名字的原型产生关联，进而尝试生成一个可认知可传播的具体印象。",
 			typewriter = {
@@ -469,10 +469,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_170",
-			oldPhoto = true,
-			actorName = "索菲亚",
-			actor = 900407,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 900407,
+			actorName = "索菲亚",
 			hidePaintObj = true,
 			say = "这些是目前我们所达成一致的部分，没错吧？",
 			typewriter = {
@@ -481,13 +481,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			oldPhoto = true,
-			bgName = "star_level_bg_170",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_170",
+			dir = 1,
+			actor = 900332,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错。不过其实我在想，既然名字和形象可以在一段时期内彼此独立存在。",
 			typewriter = {
 				speed = 0.05,
@@ -495,13 +495,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			oldPhoto = true,
-			bgName = "star_level_bg_170",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_170",
+			dir = 1,
+			actor = 900332,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么……由我先创造出一个形象，再用其与由我选定的名字进行概念绑定，接着通过心智魔方使其诞生……",
 			typewriter = {
 				speed = 0.05,
@@ -509,13 +509,13 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			oldPhoto = true,
-			bgName = "star_level_bg_170",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_170",
+			dir = 1,
+			actor = 900332,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这样的事，是不是也能做到呢……",
 			typewriter = {
 				speed = 0.05,
@@ -525,9 +525,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_596",
 			oldPhoto = true,
-			dir = 1,
 			actor = 405050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -537,17 +537,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -555,13 +555,13 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			oldPhoto = true,
-			bgName = "star_level_bg_596",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_596",
+			dir = 1,
+			actor = 499020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "无须诧异，我只是在计划舰的方向上更近了一步罢了。",
 			typewriter = {
 				speed = 0.05,
@@ -571,9 +571,9 @@ return {
 		{
 			expression = 9,
 			side = 2,
-			bgName = "star_level_bg_535",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			bgName = "star_level_bg_535",
 			oldPhoto = true,
 			actor = 9702100,
 			nameColor = "#FFC960",
@@ -584,17 +584,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -602,8 +602,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_535",
 			factiontag = "神圣联合帝国",
 			dir = 1,
@@ -620,26 +620,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "安洁和索菲亚提到的，难道是计划舰得以诞生的理论基础……？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -699,8 +699,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "如此看来，选侯认证仪式将会成功，{namecode:479:美因茨}将会获得更进一步的力量。",
@@ -710,8 +710,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "圣座召唤仪式也将会成功，因为有人已经先一步将圣座的概念和那个唯一的答案绑定了。",
@@ -721,8 +721,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "那个唯一的答案正通过一次又一次概念的认证不断积蓄着自己的力量……",

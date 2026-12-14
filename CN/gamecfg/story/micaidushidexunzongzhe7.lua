@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_spycity_2",
-			asideType = 4,
 			bgm = "story-antarctica-serious",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -67,32 +67,32 @@ return {
 			}
 		},
 		{
-			live2d = true,
 			side = 2,
-			bgName = "star_level_bg_116",
 			factiontag = "零课 警部",
 			dir = 1,
+			bgName = "star_level_bg_116",
+			live2dIdleIndex = 2,
 			bgm = "story-nonightcity",
 			actor = 404071,
 			nameColor = "#A9F548FF",
-			live2dIdleIndex = 2,
+			live2d = true,
 			say = "救命啊——有没有人，快来帮帮我——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -120,10 +120,10 @@ return {
 			bgName = "star_level_bg_116",
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "……你是，{namecode:547:曾克}警部？",
 			typewriter = {
@@ -137,10 +137,10 @@ return {
 			bgName = "star_level_bg_116",
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "这里不是零课的秘密据点么，你为什么会被关在这里？",
 			typewriter = {
@@ -184,10 +184,10 @@ return {
 			bgName = "star_level_bg_116",
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "真的好长……",
 			typewriter = {
@@ -201,10 +201,10 @@ return {
 			bgName = "star_level_bg_116",
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "（直接走流程还是……）",
 			typewriter = {
@@ -261,10 +261,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "（这下快多了。）",
 			typewriter = {
@@ -279,10 +279,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "那个女人是谁？",
 			typewriter = {
@@ -345,10 +345,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "好，我知道了。剩下的事我来接手吧。",
 			typewriter = {
@@ -507,10 +507,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "……然后在你专心看交易的时候，没注意到她们还有一个同伙从背后接近袭击了你？",
 			typewriter = {
@@ -525,10 +525,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "然后给你灌下了某种毒药，然后等你醒过来之后就发现身体变小了……？",
 			typewriter = {
@@ -702,10 +702,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "（…………真的太长了！）",
 			typewriter = {
@@ -720,10 +720,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "（她们拍摄用的胶卷难道不用钱么……那都是港区的预算啊。）",
 			typewriter = {
@@ -738,10 +738,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "停，{namecode:547:曾克}警部，说重点。",
 			typewriter = {
@@ -756,10 +756,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "是谁袭击了你，袭击者为什么能进入零课的据点？",
 			typewriter = {
@@ -838,10 +838,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "停——！已经可以了，知道这些已经足够了。",
 			typewriter = {
@@ -856,10 +856,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "你是什么时候被袭击的，{namecode:165:吾妻}老师离开多久了？",
 			typewriter = {
@@ -890,10 +890,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 404071,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "好——！剩下的事我来接手吧！",
 			typewriter = {
@@ -917,11 +917,11 @@ return {
 			}
 		},
 		{
-			actor = 404071,
 			side = 2,
 			bgName = "star_level_bg_116",
 			factiontag = "零课 警部",
 			dir = 1,
+			actor = 404071,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "啊，等等——走之前先把我放下来啊！",
@@ -933,28 +933,28 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_116",
-			factiontag = "导演",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "{namecode:98:明石}",
+			factiontag = "导演",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_116",
 			say = "CUT~喵！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

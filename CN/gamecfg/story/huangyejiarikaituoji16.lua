@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_178",
+			bgm = "story-richang-westdaily",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "幽灵的诅咒、同名的“布里斯托尔”、高昂的物价、变得频繁的沙尘暴。",
-			bgm = "story-richang-westdaily",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "数个关键词缠绕在一起，在隐约有些头绪的时候又重新混杂成一团。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "在等待贝尔口中的{namecode:416}来送东西的这段时间，我提出要在这附近转转后便从酒馆内离开了。",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "走出酒馆后，随手揭下一张小镇中张贴的有关解除诅咒的悬赏令，试图从中获取一些有价值的信息。",
@@ -123,9 +123,9 @@ return {
 			bgName = "star_level_bg_178",
 			factiontag = "惊慌失措的少女",
 			dir = 1,
-			actorName = "？？？",
-			actor = 901042,
 			nameColor = "#A9F548FF",
+			actor = 901042,
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "请、请小心呀呀呀——！快躲开呜呜呜……！",
 			typewriter = {
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "少女慌乱的尖叫声突然响起，打断了我的思考。",
@@ -145,8 +145,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "我这才发现自己不知何时走到了牧场附近，周围的奶牛安静地吃着草，除了——",
@@ -161,9 +161,9 @@ return {
 			bgName = "star_level_bg_178",
 			factiontag = "惊慌失措的少女",
 			dir = 1,
-			actorName = "？？？",
-			actor = 901042,
 			nameColor = "#A9F548FF",
+			actor = 901042,
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "呜、呜呜……请帮帮凯尔圣……",
 			typewriter = {
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "牛背上的少女努力保持着平衡，想要不被甩下去。",
@@ -193,12 +193,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_178",
 			factiontag = "指挥官",
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
+			actor = 0,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "…………！",
 			typewriter = {
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -251,8 +251,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "顺利解除了危机后，少女不住地向我表达着谢意。",
@@ -361,27 +361,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_178",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_178",
 			say = "顺着名为凯尔圣的牧场少女的指引，来到了附近的牛棚之中。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -553,8 +553,8 @@ return {
 			bgName = "star_level_bg_178",
 			factiontag = "赏金猎人",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "印第安纳",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官，你怎么在这里？",
 			typewriter = {
@@ -563,8 +563,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "熟悉的声音在身后响起。",
@@ -587,11 +587,11 @@ return {
 			}
 		},
 		{
-			actor = 105151,
 			side = 2,
 			bgName = "star_level_bg_178",
 			factiontag = "赏金猎人",
 			dir = 1,
+			actor = 105151,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我就说怎么匹兹堡她们会突然拜托我来找人……原来是法戈把你拖住了。",
@@ -616,8 +616,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "少女亲切友好的语调又突然恢复了最初的毫无情绪起伏。",
@@ -670,27 +670,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_178",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_178",
 			say = "重新回到了酒馆附近，大黄蜂等人便熟络地和印第安纳聊起天来。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -711,13 +711,13 @@ return {
 			}
 		},
 		{
-			actorName = "大黄蜂",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_178",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
 			actor = 107120,
-			nameColor = "#A9F548FF",
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "什么“你们”，明明是“我们”！",
 			typewriter = {
@@ -741,11 +741,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_178",
 			factiontag = "神秘女郎",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没错哟~这里的环境，比指挥官以前面对的环境要更松弛一些呢……",
@@ -755,8 +755,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "就在闲聊的时候，马蹄声响了起来。",
@@ -780,8 +780,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "在镇上其他人陆续把所需物品从{namecode:416}的马车上搬下来后，我找准时机前去和少女搭话。",
@@ -985,8 +985,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "{namecode:416}无意透露的信息，让一个模糊的想法在脑海中渐渐浮现。",

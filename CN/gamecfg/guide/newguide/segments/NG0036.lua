@@ -19,8 +19,8 @@ return {
 			style = {
 				text = "点击可切换单队连战与多队出击状态",
 				mode = 1,
-				posY = -136.5,
 				dir = 1,
+				posY = -136.5,
 				posX = 118.24,
 				ui = {
 					path = "OverlayCamera/Overlay/UIMain/BossRushFleetSelectUI(Clone)/Panel/Info/Modes"

@@ -19,8 +19,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 28281,
+				target = "TargetSelf",
 				countType = 282810
 			}
 		}
@@ -28,14 +28,14 @@ return {
 	{
 		desc = "主炮每进行12次攻击，触发全弹发射-迪盖·特鲁因级I"
 	},
-	init_effect = "",
-	name = "全弹发射",
 	time = 0,
-	color = "red",
+	name = "全弹发射",
+	init_effect = "",
+	id = 28281,
 	picture = "",
 	desc = "主炮每进行12次攻击，触发全弹发射-迪盖·特鲁因级I",
 	stack = 1,
-	id = 28281,
+	color = "red",
 	icon = 20100,
 	last_effect = ""
 }

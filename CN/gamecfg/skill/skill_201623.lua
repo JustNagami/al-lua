@@ -1,8 +1,8 @@
 return {
-	id = 201623,
-	name = "2025约战联动 角色支援 时崎狂三",
 	cd = 0,
+	name = "2025约战联动 角色支援 时崎狂三",
 	painting = 0,
+	id = 201623,
 	effect_list = {
 		{
 			target_choise = "TargetNil",
@@ -11,8 +11,8 @@ return {
 				delay = 0,
 				spawnData = {
 					deadFX = "shanshuo",
-					monsterTemplateID = 16795001,
 					sickness = 0.5,
+					monsterTemplateID = 16795001,
 					corrdinate = {
 						-58,
 						0,
@@ -29,9 +29,9 @@ return {
 							switchParam = 30
 						},
 						{
-							index = 1,
 							switchType = 1,
 							switchTo = 0,
+							index = 1,
 							switchParam = 300,
 							addBuff = {
 								200440

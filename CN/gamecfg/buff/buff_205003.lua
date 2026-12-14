@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "通用 章节判断标记",
 	time = 0,
+	name = "通用 章节判断标记",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

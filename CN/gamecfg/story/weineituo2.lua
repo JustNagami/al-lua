@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"撒丁威光入门指南\n\n<size=45>二 花园中的精致时光</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_702",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "港区·花园",
+			bgName = "star_level_bg_702",
 			bgm = "story-richang-11",
+			say = "港区·花园",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "她引我走向一片色彩渐变的花海。",
@@ -114,10 +114,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "真正的威光，在于理性与感性的完美平衡。",
 			typewriter = {
 				speed = 0.05,
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "说完，维内托带我来到花园中心的白色大理石凉亭下。",
@@ -188,8 +188,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "提前准备好的茶点在花园景致的衬托下，让它们看起来更加美味。",
@@ -202,10 +202,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "接下来，我们要开始对味蕾的探索了~指挥官，请告诉我您对这些茶点的第一印象。",
 			typewriter = {
 				speed = 0.05,
@@ -255,10 +255,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不——指挥官，请等一等！我看错了——",
 			typewriter = {
 				speed = 0.05,
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "瞬间一股极其浓郁，甚至有些呛人的芥末味道猛地冲上鼻腔！",
@@ -306,10 +306,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "抱歉……指挥官！",
 			typewriter = {
 				speed = 0.05,
@@ -317,8 +317,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_702",
 			hidePaintObj = true,
 			say = "她略显慌乱地递来水杯，脸上泛起一丝因计划出现纰漏而产生的红晕。",
@@ -331,10 +331,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，是我疏忽了，没能提前检查周全。",
 			typewriter = {
 				speed = 0.05,
@@ -371,10 +371,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_702",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "让您见笑了，请用这些奶油卷和萨芭雍安抚一下味蕾吧，它们能很好地中和刚才的刺激。",
 			typewriter = {
 				speed = 0.05,

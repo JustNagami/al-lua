@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DIEHAIMENGHUA31",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DIEHAIMENGHUA31",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "港区周边·演习海域",
 			side = 2,
 			bgName = "bg_story_nepu1",
 			dir = 1,
 			bgmDelay = 1,
 			bgm = "level02",
+			say = "港区周边·演习海域",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -51,8 +51,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_nepu1",
-			actor = 304050,
 			dir = 1,
+			actor = 304050,
 			nameColor = "#a9f548",
 			say = "呵呵，这次我方舰队的指挥是{namecode:182}哦，我只是作为军师稍微前来助助阵而已。",
 			typewriter = {
@@ -68,8 +68,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_nepu1",
-			actor = 306090,
 			dir = 1,
+			actor = 306090,
 			nameColor = "#a9f548",
 			say = "{namecode:182}加上{namecode:161}…听起来就是让人可靠的配置啊~",
 			typewriter = {
@@ -85,8 +85,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_nepu1",
-			actor = 306080,
 			dir = 1,
+			actor = 306080,
 			nameColor = "#a9f548",
 			say = "不过对面是指挥官亲自指挥的舰队，不能有丝毫大意。",
 			typewriter = {
@@ -99,12 +99,12 @@ return {
 			}
 		},
 		{
-			actor = 301840,
 			side = 2,
 			bgName = "bg_story_nepu1",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 301840,
+			nameColor = "#a9f548",
 			say = "{namecode:182}，舰队已经集结完毕，请下达命令吧。",
 			typewriter = {
 				speed = 0.05,

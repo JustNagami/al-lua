@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_115",
+			bgm = "story-richang-relax",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "今天就是TB的毕业舞会。",
-			bgm = "story-richang-relax",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "再一次检查了衣装，确认各处细节都没有问题后，我走向TB。",
@@ -44,14 +44,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg24",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "您终于来了呢，太好了。",
 			voice = "event:/educate/tb/educate-tb-story-31-15",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "您终于来了呢，太好了。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -61,17 +61,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -103,14 +103,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg24",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "听到您这么说，我很开心哦。",
 			voice = "event:/educate/tb/educate-tb-story-31-16",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "听到您这么说，我很开心哦。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg24",
 			hidePaintObj = true,
 			say = "她提起裙摆，伸手向我发出邀请。",
@@ -132,14 +132,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg24",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "不知我是否有幸与您共舞呢？",
 			voice = "event:/educate/tb/educate-tb-story-31-17",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "不知我是否有幸与您共舞呢？",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -162,32 +162,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg24",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "呵呵……偶尔我也会想抢先您一步嘛。",
 			voice = "event:/educate/tb/educate-tb-story-31-18",
-			painting = {
-				alpha = 0.3,
-				time = 1
-			},
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			}
-		},
-		{
-			side = 2,
-			actorName = "领航员-TB",
-			bgName = "bg_project_tb_cg24",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "舞会要开始了……再不入场的话，就要来不及了呢。",
-			voice = "event:/educate/tb/educate-tb-story-31-19",
+			say = "呵呵……偶尔我也会想抢先您一步嘛。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -198,8 +180,26 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "领航员-TB",
 			side = 2,
+			bgName = "bg_project_tb_cg24",
+			dir = 1,
+			voice = "event:/educate/tb/educate-tb-story-31-19",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "舞会要开始了……再不入场的话，就要来不及了呢。",
+			painting = {
+				alpha = 0.3,
+				time = 1
+			},
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			}
+		},
+		{
+			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg24",
 			hidePaintObj = true,
 			say = "我伸出手，少女的掌心柔软而温暖。",

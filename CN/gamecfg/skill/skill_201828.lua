@@ -12,8 +12,8 @@ return {
 					delay = 0,
 					spawnData = {
 						monsterTemplateID = 16886022,
-						sickness = 1,
 						damageSrcWarp = true,
+						sickness = 1,
 						corrdinate = {
 							-10,
 							0,
@@ -41,8 +41,8 @@ return {
 					delay = 0,
 					spawnData = {
 						monsterTemplateID = 16886042,
-						sickness = 1,
 						damageSrcWarp = true,
+						sickness = 1,
 						corrdinate = {
 							-10,
 							0,
@@ -67,8 +67,8 @@ return {
 					delay = 0,
 					spawnData = {
 						monsterTemplateID = 16886052,
-						sickness = 1,
 						damageSrcWarp = true,
+						sickness = 1,
 						corrdinate = {
 							-10,
 							0,
@@ -84,8 +84,8 @@ return {
 			}
 		}
 	},
-	id = 201828,
-	name = "2026本宁顿活动 侵蚀性络合物",
 	cd = 0,
-	painting = 0
+	name = "2026本宁顿活动 侵蚀性络合物",
+	painting = 0,
+	id = 201828
 }

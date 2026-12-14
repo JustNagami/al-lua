@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_starsea_core_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "夜色深邃，散步在城市各处的漫游者们已经就位，并追随我的指令同时行动——",
+			bgName = "bg_starsea_core_1",
 			bgm = "story-wanderingcity-pv",
+			say = "夜色深邃，散步在城市各处的漫游者们已经就位，并追随我的指令同时行动——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "刺耳的警报声在城市各处此起彼伏，利用这稍纵即逝的空档，我和{namecode:209:云龙}悄然潜入研究所。",
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "——能够接入零号协议密钥的终端机就在那里。",
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "系统重置成功了。没有爆炸，没有闪光，整座城市所有的灯光在同一瞬间暗了下去，又在下一秒，如同呼吸般重新亮起。",
@@ -61,9 +61,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_starsea_core_1",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_starsea_core_1",
 			spacing = 30,
 			soundeffect = "event:/ui/didi",
 			rectMargin = {
@@ -100,8 +100,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_1",
 			hidePaintObj = true,
 			say = "通缉令消失，被冻结的权限也逐渐解封，荆棘市重新拥抱秩序。",
@@ -114,10 +114,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_starsea_core_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "成功了……指挥官，你做到了！我会好好奖励你的哦~",
 			typewriter = {
 				speed = 0.05,
@@ -138,11 +138,11 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -176,20 +176,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "强烈的登出感如期而至。再度睁开眼时，已回到港区指挥室。",
+			bgName = "bg_story_task_2",
 			bgm = "story-richang-1",
+			say = "强烈的登出感如期而至。再度睁开眼时，已回到港区指挥室。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -200,10 +200,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官！你没事吧喵？！",
 			typewriter = {
 				speed = 0.05,
@@ -253,10 +253,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过这样一来，岂不是整个游戏的测试数据都被洗了一遍？我一个月的心血啊啊啊喵——！",
 			typewriter = {
 				speed = 0.05,
@@ -285,10 +285,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好像……是这么回事喵……",
 			typewriter = {
 				speed = 0.05,
@@ -312,10 +312,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "劫持游戏这么久，必须抓她来当游戏的测试员抵罪喵~！",
 			typewriter = {
 				speed = 0.05,
@@ -323,11 +323,11 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

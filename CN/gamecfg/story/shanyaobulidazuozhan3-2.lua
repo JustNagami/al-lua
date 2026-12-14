@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "theme-vanguard",
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "轰————！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "theme-vanguard",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -69,9 +69,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "iron★claw",
-			actorName = "铁爪恶魔",
-			actor = 403130,
 			nameColor = "#FF9B93",
+			actor = 403130,
+			actorName = "铁爪恶魔",
 			hidePaintObj = true,
 			say = "到此为止了。",
 			typewriter = {
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			hidePaintObj = true,
 			say = "伴随着巨龙的咆哮声，铁爪恶魔现身了。",
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			hidePaintObj = true,
 			say = "只是……",
@@ -102,11 +102,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "怎么只有你一个人？",
@@ -120,9 +120,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "iron★claw",
-			actorName = "铁爪恶魔",
-			actor = 403130,
 			nameColor = "#FF9B93",
+			actor = 403130,
+			actorName = "铁爪恶魔",
 			hidePaintObj = true,
 			say = "欸……由于某些更加古老的规则，我们作为反派联盟，只能一个一个按顺序和你们交战。",
 			typewriter = {
@@ -135,9 +135,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "iron★claw",
-			actorName = "铁爪恶魔",
-			actor = 403130,
 			nameColor = "#FF9B93",
+			actor = 403130,
+			actorName = "铁爪恶魔",
 			hidePaintObj = true,
 			say = "但是这场战斗，如你所见确实不公平。",
 			typewriter = {
@@ -150,9 +150,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "iron★claw",
-			actorName = "铁爪恶魔",
-			actor = 403130,
 			nameColor = "#FF9B93",
+			actor = 403130,
+			actorName = "铁爪恶魔",
 			hidePaintObj = true,
 			say = "小骑士，我们来单挑如何？",
 			typewriter = {
@@ -161,11 +161,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "好呀，是你我们四个单挑你一个，还是你一个单挑我们四个？",
@@ -175,11 +175,11 @@ return {
 			}
 		},
 		{
-			actor = 403130,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "iron★claw",
-			side = 2,
+			actor = 403130,
 			actorName = "铁爪恶魔",
 			hidePaintObj = true,
 			say = "……",
@@ -193,9 +193,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "iron★claw",
-			actorName = "铁爪恶魔",
-			actor = 403130,
 			nameColor = "#FF9B93",
+			actor = 403130,
+			actorName = "铁爪恶魔",
 			hidePaintObj = true,
 			say = "我是神出鬼没的铁爪恶魔，战斗经验比你们丰富一万倍，你们赢不了我的。",
 			typewriter = {
@@ -204,11 +204,11 @@ return {
 			}
 		},
 		{
-			actor = 100011,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "golden★purin",
 			dir = 1,
+			actor = 100011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "但是我们有四个人purin！",
@@ -222,9 +222,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "iron★claw",
-			actorName = "铁爪恶魔",
-			actor = 403130,
 			nameColor = "#FF9B93",
+			actor = 403130,
+			actorName = "铁爪恶魔",
 			hidePaintObj = true,
 			say = "……",
 			typewriter = {
@@ -237,9 +237,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "iron★claw",
-			actorName = "铁爪恶魔",
-			actor = 403130,
 			nameColor = "#FF9B93",
+			actor = 403130,
+			actorName = "铁爪恶魔",
 			hidePaintObj = true,
 			say = "我的巨龙机甲·铁爪可是会无限重生的……无限重生，明白么？你们赢不了我的。",
 			typewriter = {
@@ -248,11 +248,11 @@ return {
 			}
 		},
 		{
-			actor = 100020,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "super★burin",
 			dir = 1,
+			actor = 100020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "但是我们有四个人burin！",
@@ -262,11 +262,11 @@ return {
 			}
 		},
 		{
-			actor = 403130,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "iron★claw",
-			side = 2,
+			actor = 403130,
 			actorName = "铁爪恶魔",
 			hidePaintObj = true,
 			say = "……",

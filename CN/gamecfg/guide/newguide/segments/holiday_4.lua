@@ -7,15 +7,15 @@ return {
 			style = {
 				text = "室外娱乐区重建完成，解锁功能「假日大浴场」  ",
 				mode = 2,
-				dir = -1,
 				char = "char",
 				posY = -232.05,
+				dir = -1,
 				posX = -519.82,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/HolidayVillaMapUI(Clone)/ui/left/springBtn",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/HolidayVillaMapUI(Clone)/ui/left/springBtn"
 					}
 				}
 			}

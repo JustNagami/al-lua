@@ -21,10 +21,10 @@ return {
 				"onHPRatioUpdate"
 			},
 			arg_list = {
-				target = "TargetSelf",
+				skill_id = 802393,
 				hpSigned = 0,
 				hpUpperBound = 1,
-				skill_id = 802393,
+				target = "TargetSelf",
 				hpLowerBound = 0.5
 			}
 		},
@@ -35,10 +35,10 @@ return {
 				"onHPRatioUpdate"
 			},
 			arg_list = {
-				target = "TargetSelf",
+				skill_id = 802394,
 				hpSigned = 0,
 				hpUpperBound = 0.5,
-				skill_id = 802394,
+				target = "TargetSelf",
 				hpLowerBound = 0
 			}
 		},
@@ -49,8 +49,8 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 0.5,
-				target = "TargetSelf",
 				skill_id = 802391,
+				target = "TargetSelf",
 				quota = 1
 			}
 		}
@@ -65,14 +65,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 802390,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 802390,
+	color = "red",
 	icon = 802390,
 	last_effect = ""
 }

@@ -23,8 +23,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			say = "华丽指间寒芒一闪，数把手术刀如同银色流星般掷出，精准地封住了我们后退的路线，随后以极快的速度向我们冲来。",
@@ -47,11 +47,11 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_583",
 			factiontag = "护士长",
 			dir = 1,
+			actor = 299052,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "大人，时代变了。",
@@ -239,12 +239,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_583",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "在完全不讲道理的火力压制下，华丽很快就败下阵来。",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -308,10 +308,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘿嘿，这下总算是通关了吧！",
 			typewriter = {
 				speed = 0.05,
@@ -334,8 +334,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			say = "我走上前，握住了那扇门的把手，锈蚀的门扉在众人的注视中缓缓开启……",
@@ -347,9 +347,9 @@ return {
 		{
 			expression = 9,
 			side = 2,
-			bgName = "star_level_bg_583",
 			factiontag = "护士长",
 			dir = 1,
+			bgName = "star_level_bg_583",
 			actor = 299052,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -359,17 +359,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -380,10 +380,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401112,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "？？",
 			typewriter = {
 				speed = 0.05,
@@ -394,10 +394,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "？？？",
 			typewriter = {
 				speed = 0.05,
@@ -420,8 +420,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			say = "阀门背后并没有什么地下管道，也没有什么通往自由的道路……只有一堵实心的墙壁。",
@@ -433,9 +433,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "场务组长",
 			dir = 1,
+			bgName = "star_level_bg_306",
 			bgm = "story-richang-13",
 			actor = 401130,
 			nameColor = "#A9F548FF",
@@ -446,17 +446,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -468,11 +468,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "场景组长",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这边是场景组的拉斐尔~",
@@ -482,11 +482,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "场景组长",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你说地下室的管道门？那个只是装饰呀，当然不会真的在后面挖一条管道啦~",
@@ -496,11 +496,11 @@ return {
 			}
 		},
 		{
-			actor = 203140,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "演员",
 			dir = 1,
+			actor = 203140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "难道说……这里也是故意设置的陷阱？真正的逃生路线，其实藏在别的地方……？",
@@ -555,11 +555,11 @@ return {
 			}
 		},
 		{
-			actor = 408080,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "演员",
 			dir = 1,
+			actor = 408080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "应该是滑雪逃走才对吧！",
@@ -614,11 +614,11 @@ return {
 			}
 		},
 		{
-			actor = 203140,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "演员",
 			dir = 1,
+			actor = 203140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "可是我昨天晚上才刚更新过……",
@@ -688,13 +688,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "嘀嘀嘀——",
 			soundeffect = "event:/ui/didi",
+			say = "嘀嘀嘀——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -719,10 +719,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 0,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "咳，听得到我说话么？",
 			typewriter = {
 				speed = 0.05,
@@ -751,8 +751,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

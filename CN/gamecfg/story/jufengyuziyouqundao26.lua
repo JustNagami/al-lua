@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_539",
+			bgm = "theme-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "伴随着「栞佩拉之眼」被成功封印，围困自由群岛数日的骸骨兽群四散而去。",
-			bgm = "theme-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "一直笼罩在自由群岛上空的异样星空也消散了，让群岛失去了一层保护。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "但是，伴随着明媚的阳光洒下，沉积在岛上的阴霾被一扫而空，此地反而比之前宜居了许多。",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "不论如何，这场危机似乎终于过去了。",
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "在众人庆祝完毕，准备重返各自的生活轨迹时，安妮女王复仇号将所有人召集到主岛大厅，宣布了一个重大消息。",
@@ -91,17 +91,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -203,11 +203,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "要么依附于城邦联盟，成为有事出力，无事可弃的棋子。",
@@ -247,11 +247,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "所以我在发现自由群岛之后，没有将其独占，而是邀请诸位一同前来分享。",
@@ -321,11 +321,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "但从今往后，每一个有需要的人，都可以凭借自己的心意自由前来了。",
@@ -395,8 +395,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "讲至此处，众人哗然。",
@@ -406,8 +406,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "自由船团一方自然是欢欣鼓舞，而另一边，尤其是从刚才忍到现在的莱姆号终于忍不住了。",
@@ -417,11 +417,11 @@ return {
 			}
 		},
 		{
-			actor = 9600130,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "云墙守卫",
 			dir = 1,
+			actor = 9600130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……安妮女王复仇号，你疯了么？",
@@ -431,11 +431,11 @@ return {
 			}
 		},
 		{
-			actor = 9600130,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "云墙守卫",
 			dir = 1,
+			actor = 9600130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "擅自占岛为王……城邦联盟不会承认……也绝对不会容许有这样一个非法组织存在。",
@@ -445,11 +445,11 @@ return {
 			}
 		},
 		{
-			actor = 9600130,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "云墙守卫",
 			dir = 1,
+			actor = 9600130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你这是在挑战联盟整体的权威。",
@@ -489,11 +489,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "本次看在你们也出力不少又是临时客人的份上，我放你们平安回去。",
@@ -578,27 +578,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_177",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_177",
 			say = "云墙守卫不出众人所料地离开了，接下来安妮女王复仇号将目光对准了一直保持着沉默的女神教会。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -667,11 +667,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "此次战役能够成功，女神教会的贡献我是清楚知道的。",
@@ -681,11 +681,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "临行前，可需要财宝奖励？",
@@ -742,11 +742,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "抱歉了，就像我之前说的那样，自由群岛只欢迎向往自由之人。",
@@ -756,11 +756,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "身为女神教会祭祀的诸位，显然不在此之列。",
@@ -831,11 +831,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……你们将其称为女神级旧世遗产，想来对你们应该是很重要的",
@@ -923,11 +923,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……你人倒还挺好，那就让你做这个人情吧。",
@@ -968,27 +968,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_177",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_177",
 			say = "和平处理完女神教会的问题后，安妮女王复仇号又将目光看向了飓风船团。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1041,11 +1041,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在其行事愈发霸道的如今，能有这样一处世外避风港自然是一件大好事。",
@@ -1070,11 +1070,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我知道，所以我打算以飓风船团的法典为基础，建立自由城邦的律法。",
@@ -1114,8 +1114,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "大厅中欢呼声此起彼伏。",
@@ -1170,11 +1170,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "寻宝猎人",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "干杯~！",
@@ -1184,27 +1184,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_539",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_539",
 			say = "且不论未来如何，至少这一日的自由群岛是属于宴会与欢饮的。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1212,8 +1212,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "随着自由城邦的建立，城邦联盟的历史开启了一页新篇——",
@@ -1223,21 +1223,21 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 1,
+			mode = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

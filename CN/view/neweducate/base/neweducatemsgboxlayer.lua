@@ -2,9 +2,9 @@ local var_0_0 = class("NewEducateMsgBoxLayer", import("view.newEducate.base.NewE
 
 var_0_0.TYPE = {
 	SHOP = 3,
-	ITEM = 2,
+	RESET = 4,
 	BOX = 1,
-	RESET = 4
+	ITEM = 2
 }
 
 local var_0_1 = {

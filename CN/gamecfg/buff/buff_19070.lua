@@ -418,12 +418,12 @@ return {
 	desc_get = "主炮开火时，有概率朝自己前方直线发射一轮专属弹幕(依据技能等级)",
 	name = "神话之传承",
 	init_effect = "",
+	id = 19070,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "主炮开火时，有$1的概率朝自己前方直线发射一轮专属弹幕(依据技能等级)",
 	stack = 1,
-	id = 19070,
+	color = "red",
 	icon = 19070,
 	last_effect = ""
 }

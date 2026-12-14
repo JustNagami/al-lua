@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_176",
+			bgm = "theme-tulipa",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "奇渊第三平台·遗忘之地",
-			bgm = "theme-tulipa",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "借助暗夜魔宫的大型传送法阵，我们顺利抵达奇渊的最深处。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "向西南方向远眺，古代精灵王国的城市遗迹半埋沙中，",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "风中隐约传来铁靴踏过碎石的声响，可循声望去，却只有残破的旗帜在月光下缓缓飘动。",
@@ -72,10 +72,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_176",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好荒凉的情景，但是……指挥官，看那边！",
 			typewriter = {
 				speed = 0.05,
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "大胆指向城市遗迹的深处，魔法塔隐匿其间，一道淡蓝光柱直指天际。",
@@ -97,10 +97,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_176",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那个难道是……传说中矗立于第三层的寂灭魔法塔？",
 			typewriter = {
 				speed = 0.05,
@@ -134,27 +134,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_305",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_305",
 			say = "越过破碎的环状城垣，进入城市区域的我们一路畅通无阻。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -165,10 +165,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一路上也没见到什么危险的家伙嘛……不如说是压根没碰到活物的说？",
 			typewriter = {
 				speed = 0.05,
@@ -192,10 +192,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "就像仍有人在细心保养呢。",
 			typewriter = {
 				speed = 0.05,
@@ -257,10 +257,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
+			portrait = "zhihuiguan",
 			actor = 0,
 			nameColor = "#A9F548FF",
-			portrait = "zhihuiguan",
+			hidePaintObj = true,
 			say = "问题就是，谁在频繁地使用它们？",
 			typewriter = {
 				speed = 0.05,
@@ -297,10 +297,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "前面……不，身后也有吗？",
 			typewriter = {
 				speed = 0.05,
@@ -337,10 +337,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_305",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "左边和右边也……简直就像天罗地网一样把我们困住了嘛！",
 			typewriter = {
 				speed = 0.05,
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "沉睡的城市苏醒了。",
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "黑裙的少女们如傀儡列阵，步伐空洞而同步——相同的频率，相同的面孔，如同夜游的鬼魅。",

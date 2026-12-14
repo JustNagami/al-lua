@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRateExtra",
-				number = 0.01
+				number = 0.01,
+				attr = "dodgeRateExtra"
 			}
 		}
 	},
@@ -28,8 +28,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.01
+					number = 0.01,
+					attr = "dodgeRateExtra"
 				}
 			}
 		}
@@ -43,8 +43,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.014
+					number = 0.014,
+					attr = "dodgeRateExtra"
 				}
 			}
 		}
@@ -58,8 +58,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.018
+					number = 0.018,
+					attr = "dodgeRateExtra"
 				}
 			}
 		}
@@ -73,8 +73,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.022
+					number = 0.022,
+					attr = "dodgeRateExtra"
 				}
 			}
 		}
@@ -88,8 +88,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.026
+					number = 0.026,
+					attr = "dodgeRateExtra"
 				}
 			}
 		}
@@ -103,8 +103,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.03
+					number = 0.03,
+					attr = "dodgeRateExtra"
 				}
 			}
 		}
@@ -118,8 +118,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.035
+					number = 0.035,
+					attr = "dodgeRateExtra"
 				}
 			}
 		}
@@ -133,8 +133,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.04
+					number = 0.04,
+					attr = "dodgeRateExtra"
 				}
 			}
 		}
@@ -148,8 +148,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.045
+					number = 0.045,
+					attr = "dodgeRateExtra"
 				}
 			}
 		}
@@ -163,20 +163,20 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.05
+					number = 0.05,
+					attr = "dodgeRateExtra"
 				}
 			}
 		}
 	},
-	time = 10,
 	name = "",
 	init_effect = "",
-	color = "blue",
+	id = 802292,
+	time = 10,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 802292,
+	color = "blue",
 	icon = 802290,
 	last_effect = ""
 }

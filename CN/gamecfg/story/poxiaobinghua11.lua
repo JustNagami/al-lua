@@ -1,18 +1,18 @@
 return {
-	id = "POXIAOBINGHUA11",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "POXIAOBINGHUA11",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 5,
 			side = 2,
+			dir = 1,
+			bgm = "bgm-cccp",
 			actor = 701070,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "注意，塞壬防御舰队出现了。",
-			bgm = "bgm-cccp",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -23,8 +23,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -36,8 +36,8 @@ return {
 			expression = 6,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 702060,
 			dir = 1,
+			actor = 702060,
 			say = "真是的，明明不久前才刚刚清理过………",
 			typewriter = {
 				speed = 0.05,
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "看起来确实都是一些老旧型号。",
 			typewriter = {
 				speed = 0.05,
@@ -80,8 +80,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 702040,
 			dir = 1,
+			actor = 702040,
 			say = "在那个时期，就是这样的塞壬从大洋而来为全人类带来了一场深切的灾难……",
 			typewriter = {
 				speed = 0.05,
@@ -95,9 +95,9 @@ return {
 		{
 			expression = 8,
 			side = 2,
+			dir = 1,
 			actor = 702040,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "但是对于现在的我们来说，这样的敌人不值一提！同志们，时间宝贵，速战速决，γpa！",
 			effects = {
 				{

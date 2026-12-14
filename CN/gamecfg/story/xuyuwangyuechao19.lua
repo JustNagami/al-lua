@@ -1,27 +1,27 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "XUYUWANGYUECHAO19",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "XUYUWANGYUECHAO19",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			stopbgm = true,
+			side = 2,
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "黑暗与寒冷，肆虐的“息”中，充斥着哀嚎。",
 			bgm = "battle-unknown-approaching",
+			say = "黑暗与寒冷，肆虐的“息”中，充斥着哀嚎。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			say = "在破碎的浮空岛屿之间穿梭，寻找可能的幸存者。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			say = "一点亮光升上天空，循着光芒出现的方向，她找到了正在奋力战斗的众人。",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			say = "光柱将她们笼罩，远处被枯萎神木包裹的光芒闪烁了几下。",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			say = "悬着的心还未放下，几声熟悉的轰鸣再次让她提高了警惕。",
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			say = "舰载机勉强维持着飞行的平衡，但很快机群便失控坠毁了。",
@@ -140,8 +140,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			say = "踏入黑色的“海面”，向前方加速航行。",
@@ -151,28 +151,28 @@ return {
 			}
 		},
 		{
-			actor = 900402,
-			side = 2,
 			bgName = "bg_yunxian_3",
-			hidePaintObj = true,
+			side = 2,
+			actor = 900402,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "舰载机失去联络！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -196,10 +196,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yunxian_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "留在这里也不是办法，看来我们得自寻出路。",
 			painting = {
 				alpha = 0.3,
@@ -214,10 +214,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_yunxian_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "还是先把眼下的麻烦解决吧。",
 			painting = {
 				alpha = 0.3,
@@ -244,10 +244,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_yunxian_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "方位？",
 			painting = {
 				alpha = 0.3,
@@ -275,10 +275,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yunxian_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "什么，在背后？！",
 			painting = {
 				alpha = 0.3,
@@ -295,8 +295,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			say = "主炮调转方向。",
@@ -364,8 +364,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			say = "叮——！",
@@ -375,8 +375,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			say = "炮弹被弹开，烟尘四散。",
@@ -386,8 +386,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -398,12 +398,12 @@ return {
 			}
 		},
 		{
-			actor = 305130,
 			side = 2,
 			bgName = "bg_yunxian_3",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 305130,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "什么，有人？！",
 			painting = {
 				alpha = 0.3,
@@ -415,8 +415,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -430,10 +430,10 @@ return {
 			actor = 303190,
 			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
-			side = 2,
-			withoutActorName = true,
-			say = "将刀收入鞘中，刀刃上还能看到浅浅的弹痕。",
 			hidePaintEquip = true,
+			withoutActorName = true,
+			side = 2,
+			say = "将刀收入鞘中，刀刃上还能看到浅浅的弹痕。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -452,12 +452,12 @@ return {
 			}
 		},
 		{
-			actor = 305130,
 			side = 2,
 			bgName = "bg_yunxian_3",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 305130,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……对不起，请问您是？",
 			painting = {
 				alpha = 0.3,
@@ -469,8 +469,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			say = "记忆中的画面再次浮现。",
@@ -480,13 +480,13 @@ return {
 			}
 		},
 		{
-			actor = 305130,
 			actorName = "{namecode:295}",
-			bgName = "bg_yunxian_3",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_yunxian_3",
+			dir = 1,
+			actor = 305130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大……贤者……？",
 			painting = {
 				alpha = 0.3,
@@ -501,10 +501,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yunxian_3",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 303190,
 			actorName = "大贤者",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你们的朋友已被我转移到了安全地点，你们也赶快去和她们汇合。",
 			typewriter = {
 				speed = 0.05,
@@ -515,10 +515,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yunxian_3",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 303190,
 			actorName = "大贤者",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那里是这个空间中最后的净土，我残存的力量可以护你们周全。",
 			typewriter = {
 				speed = 0.05,
@@ -526,8 +526,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			say = "一道光柱出现在{namecode:295}她们的头顶。",
@@ -537,8 +537,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			say = "和之前不同的是，那个光柱跳动了几下之后便消失了。",
@@ -563,10 +563,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yunxian_3",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 303190,
 			actorName = "大贤者",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一下子消耗太多么，还是距离太远……",
 			typewriter = {
 				speed = 0.05,
@@ -590,10 +590,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yunxian_3",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 303190,
 			actorName = "大贤者",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "跟我来。",
 			typewriter = {
 				speed = 0.05,

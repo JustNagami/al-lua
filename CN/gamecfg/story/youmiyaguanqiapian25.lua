@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			bgName = "bg_yumia_4",
 			asideType = 1,
 			bgm = "yumia-az-theme-pv",
@@ -25,28 +25,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_582",
+			bgm = "yumia-az-story",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "搭乘维修完毕的升降电梯，一行人顺利进入了全新的区域。",
-			bgm = "yumia-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -83,10 +83,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_582",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "幽、幽灵吗……",
 			typewriter = {
 				speed = 0.05,
@@ -97,10 +97,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_582",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "听起来有些糟糕啊……",
 			typewriter = {
 				speed = 0.05,
@@ -111,10 +111,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_582",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "发现了——瞄准……射击！",
 			typewriter = {
 				speed = 0.05,
@@ -122,12 +122,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_582",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -176,10 +176,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_582",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "超级果断地开火了？！",
 			typewriter = {
 				speed = 0.05,
@@ -203,10 +203,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_582",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且这种从未见过的敌人，不知道会掉落什么新的素材呢……",
 			typewriter = {
 				speed = 0.05,
@@ -217,10 +217,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_582",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……幽灵这种打散就消失的魔物也能掉落素材吗？",
 			typewriter = {
 				speed = 0.05,
@@ -244,10 +244,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_582",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11300010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且——说不定也能添加到你的秘药里增加风味哦？",
 			typewriter = {
 				speed = 0.05,

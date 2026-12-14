@@ -1,15 +1,15 @@
 return {
-	id = "W700121",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W700121",
+	skipTip = false,
 	scripts = {
 		{
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 900284,
 			dir = 1,
+			actor = 900284,
 			say = "结果确认中：代行者VIII「Determination」已被击败，可以前往下一处模拟战海域。",
 			typewriter = {
 				speed = 0.05,

@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 60720,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 60720,
+	color = "red",
 	icon = 60720,
 	last_effect = "",
 	effect_list = {
@@ -16,8 +16,8 @@ return {
 				"onTakeDamage"
 			},
 			arg_list = {
-				maxHPRatio = 0.05,
-				countType = 60720
+				countType = 60720,
+				maxHPRatio = 0.05
 			}
 		},
 		{
@@ -27,8 +27,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 60720,
+				target = "TargetSelf",
 				countType = 60720
 			}
 		}

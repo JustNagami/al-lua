@@ -1,17 +1,17 @@
 return {
-	id = "SHENGYONGQU3",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "SHENGYONGQU3",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 207030,
 			nameColor = "#a9f548",
 			side = 2,
-			bgm = "level03",
 			dir = 1,
 			say = "说起来，为什么要选择这里作为目标呢？这里虽然风景不错，从战略角度来说却没有太高的价值吧。",
+			bgm = "level03",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -115,8 +115,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "呵呵，原来如此。你们的善意我心领了。",
 			typewriter = {
 				speed = 0.05,
@@ -131,8 +131,8 @@ return {
 			actor = 805010,
 			side = 2,
 			expression = 2,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "其实这里也没有传闻中那么夸张。确实，这次重要的不是夺回某片偏远的领土，而是夺回这片领土上的某样“东西”。",
 			typewriter = {
 				speed = 0.05,
@@ -147,8 +147,8 @@ return {
 			actor = 805010,
 			side = 2,
 			expression = 4,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "就像你们可能已经知道的，这片岛屿上有一座历史悠久的鸢尾圣堂，夺回圣堂重新置于自由鸢尾的控制之下，就是我们这次的主要目标。",
 			typewriter = {
 				speed = 0.05,
@@ -178,8 +178,8 @@ return {
 			actor = 805010,
 			side = 2,
 			expression = 4,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "维希教廷也是出于同样的理由，才会做出将舰队派到偏远地区驻防这一看似反常的举动。",
 			typewriter = {
 				speed = 0.05,
@@ -209,8 +209,8 @@ return {
 			actor = 805010,
 			side = 2,
 			expression = 3,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "没错，选择在这片远离凡世的美丽岛屿上修建圣堂，才能够更好的净化人的心灵吧。",
 			typewriter = {
 				speed = 0.05,
@@ -255,8 +255,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "…皇家的情报工作果然十分出色，直到开战前才详细说明圣堂的情况是我的疏忽。",
 			typewriter = {
 				speed = 0.05,
@@ -271,8 +271,8 @@ return {
 			actor = 805010,
 			side = 2,
 			expression = 2,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "接下来的战斗还需要我们齐心协力，让我们共同迎接胜利吧。",
 			typewriter = {
 				speed = 0.05,

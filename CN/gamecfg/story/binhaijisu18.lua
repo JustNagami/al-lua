@@ -8,12 +8,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_149",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "bar-soft",
+			hideRecordIco = true,
 			actor = 407042,
 			nameColor = "#A9F548FF",
 			say = "傍晚，我来到了海岸边准备散散步，碰巧遇到了看起来很眼熟的银灰色跑车。",
@@ -22,9 +22,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -61,14 +61,14 @@ return {
 			}
 		},
 		{
-			actor = 407042,
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 407042,
 			nameColor = "#A9F548FF",
 			say = "她抬手理了理被风拂乱的发丝，丝绸般的衣料贴合着身体曲线，在傍晚的光线下泛着奢华的光。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -107,10 +107,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 407042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "很适合你。",
 			typewriter = {
 				speed = 0.05,
@@ -131,14 +131,14 @@ return {
 			}
 		},
 		{
-			actor = 407042,
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 407042,
 			nameColor = "#A9F548FF",
 			say = "应她的邀请，我走去另一侧拉开车门坐下，车内弥漫着冷调香水混合海风的气息。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -171,14 +171,14 @@ return {
 			}
 		},
 		{
-			actor = 407042,
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 407042,
 			nameColor = "#A9F548FF",
 			say = "她侧过身，手臂搭在方向盘上，目光沉静。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -189,10 +189,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 407042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "所以，你愿意做这个投资人？",
 			typewriter = {
 				speed = 0.05,
@@ -213,14 +213,14 @@ return {
 			}
 		},
 		{
-			actor = 407042,
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 407042,
 			nameColor = "#A9F548FF",
 			say = "她顿了顿，忽然凑近了一些，仔细端详着我的脸。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -245,10 +245,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 407042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "有么？",
 			typewriter = {
 				speed = 0.05,
@@ -269,14 +269,14 @@ return {
 			}
 		},
 		{
-			actor = 407042,
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 407042,
 			nameColor = "#A9F548FF",
 			say = "她收回身，从后座拿出一个文件夹，但没有马上递过来，而是先放在了一边。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -300,10 +300,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 407042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……帮我放松？",
 			typewriter = {
 				speed = 0.05,
@@ -324,14 +324,14 @@ return {
 			}
 		},
 		{
-			actor = 407042,
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 407042,
 			nameColor = "#A9F548FF",
 			say = "她说着，伸出手，指尖轻轻碰了碰我的眉心，像是在把那道看不见的皱纹抹平。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -351,14 +351,14 @@ return {
 			}
 		},
 		{
-			actor = 407042,
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 407042,
 			nameColor = "#A9F548FF",
 			say = "我伸手握住了她还没来得及收回的手，微凉的指尖在被我握住的瞬间轻轻颤了一下。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -379,14 +379,14 @@ return {
 			}
 		},
 		{
-			actor = 407042,
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 407042,
 			nameColor = "#A9F548FF",
 			say = "我没有回答，倾身靠近的同时，将另一只手抬起，用指腹贴上她的脸颊。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -411,10 +411,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_149",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 407042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你不是要帮我放松么？",
 			typewriter = {
 				speed = 0.05,
@@ -485,10 +485,10 @@ return {
 			bgName = "star_level_bg_149",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 407042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "不喜欢？",
 			typewriter = {
 				speed = 0.05,

@@ -4,10 +4,10 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "轰————————！",
+			nameColor = "#A9F548FF",
 			soundeffect = "event:/battle/boom2",
+			say = "轰————————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -53,11 +53,11 @@ return {
 			}
 		},
 		{
-			actor = 9707030,
 			side = 2,
 			actorShadow = true,
-			nameColor = "#ff5c5c",
 			dir = 1,
+			actor = 9707030,
+			nameColor = "#ff5c5c",
 			say = "…………",
 			painting = {
 				alpha = 0.3,
@@ -77,10 +77,10 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 702070,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不妙……我们的攻击完全不能伤她分毫。",
 			painting = {
 				alpha = 0.3,
@@ -94,10 +94,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 705070,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但是另一个棋子很弱哦！",
 			painting = {
 				alpha = 0.3,
@@ -111,10 +111,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 705070,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "除了超级耐打之外一点战斗力都没有！",
 			painting = {
 				alpha = 0.3,
@@ -128,10 +128,10 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 705070,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不如我们先集中火力把那个弱弱的棋子打掉吧！",
 			painting = {
 				alpha = 0.3,
@@ -145,10 +145,10 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 703020,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 703020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不对……有陷阱的味道。",
 			painting = {
 				alpha = 0.3,
@@ -162,10 +162,10 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 702070,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你有什么发现么？",
 			painting = {
 				alpha = 0.3,
@@ -179,10 +179,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 703020,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 703020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只是直觉……但是我是凭直觉行事的。",
 			painting = {
 				alpha = 0.3,
@@ -196,10 +196,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 703020,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 703020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:530:同盟}同志相信我的直觉，你们呢？",
 			painting = {
 				alpha = 0.3,
@@ -213,10 +213,10 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 702070,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你是旗舰，战场上的事听你的。",
 			painting = {
 				alpha = 0.3,
@@ -230,10 +230,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 705070,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，你要下什么命令都不用客气！",
 			painting = {
 				alpha = 0.3,
@@ -247,10 +247,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 703020,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 703020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好，我们撤退。",
 			painting = {
 				alpha = 0.3,
@@ -264,10 +264,10 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 705070,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯————哎？！！！！",
 			painting = {
 				alpha = 0.3,
@@ -286,10 +286,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 703020,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 703020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "之后再解释，现在，全速撤退。",
 			painting = {
 				alpha = 0.3,
@@ -303,10 +303,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 705070,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是、是！",
 			painting = {
 				alpha = 0.3,
@@ -318,8 +318,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

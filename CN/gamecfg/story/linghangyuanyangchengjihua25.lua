@@ -5,28 +5,28 @@ return {
 	id = "LINGHANGYUANYANGCHENGJIHUA25",
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_151",
+			bgm = "qe-ova-9",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这座虚拟的小镇终于迎来了冬天。",
-			bgm = "qe-ova-9",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,9 +37,9 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_151",
-			tbActor = true,
-			dir = 1,
 			voice = "event:/educate/tb/educate-tb-33-laugh5",
+			dir = 1,
+			tbActor = true,
 			actor = 1300,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -57,9 +57,9 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_151",
-			tbActor = true,
-			dir = 1,
 			voice = "event:/educate/tb/educate-tb-33-laugh2",
+			dir = 1,
+			tbActor = true,
 			actor = 1300,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			hidePaintObj = true,
 			say = "她看着窗外，一脸兴奋。",
@@ -88,9 +88,9 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_151",
-			tbActor = true,
-			dir = 1,
 			voice = "event:/educate/tb/educate-tb-33-talking3",
+			dir = 1,
+			tbActor = true,
 			actor = 1300,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			hidePaintObj = true,
 			say = "还不等我反应，她就抓起我的手，带我跑出了门。",
@@ -116,27 +116,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_151",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_151",
 			say = "再度回到家中时，我已经累得走不动，只能坐在沙发上休息了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -144,8 +144,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			hidePaintObj = true,
 			say = "而TB还十分有精神的在家里进行着布置。",
@@ -182,9 +182,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_151",
-			tbActor = true,
-			dir = 1,
 			voice = "event:/educate/tb/educate-tb-33-answer4",
+			dir = 1,
+			tbActor = true,
 			actor = 1300,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -202,9 +202,9 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_151",
-			tbActor = true,
-			dir = 1,
 			voice = "event:/educate/tb/educate-tb-33-answer8",
+			dir = 1,
+			tbActor = true,
 			actor = 1300,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			hidePaintObj = true,
 			say = "说完，她就风一般从我面前跑走了。",
@@ -244,10 +244,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_151",
-			tbActor = true,
 			dir = 1,
+			bgName = "star_level_bg_151",
 			voice = "event:/educate/tb/educate-tb-33-talking1",
+			tbActor = true,
 			actor = 1300,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -261,17 +261,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -282,9 +282,9 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_151",
-			tbActor = true,
-			dir = 1,
 			voice = "event:/educate/tb/educate-tb-33-talking2",
+			dir = 1,
+			tbActor = true,
 			actor = 1300,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -299,8 +299,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			hidePaintObj = true,
 			say = "半梦半醒中，听到了TB的呼唤声。",
@@ -310,14 +310,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg19",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "锵锵——圣诞老人TB，堂堂登场！",
 			voice = "event:/educate/tb/educate-tb-story-33-4",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "锵锵——圣诞老人TB，堂堂登场！",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -327,17 +327,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -345,14 +345,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg19",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "嘿嘿，这身打扮很有圣诞气息吧？效果不错吧？",
 			voice = "event:/educate/tb/educate-tb-story-33-5",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "嘿嘿，这身打扮很有圣诞气息吧？效果不错吧？",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -375,14 +375,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg19",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "给你这个！",
 			voice = "event:/educate/tb/educate-tb-story-33-6",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "给你这个！",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -393,8 +393,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg19",
 			hidePaintObj = true,
 			say = "她把一个包装精美的小盒子递到我眼前。",
@@ -404,14 +404,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg19",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "光是准备这些布置就把我攒下来的零用钱花得差不多了……剩下的部分只够买这个。",
 			voice = "event:/educate/tb/educate-tb-story-33-7",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "光是准备这些布置就把我攒下来的零用钱花得差不多了……剩下的部分只够买这个。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -422,14 +422,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg19",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "不过这也是我精心挑选过的！可不要因为不够贵重就轻视我的心意哦？",
 			voice = "event:/educate/tb/educate-tb-story-33-8",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "不过这也是我精心挑选过的！可不要因为不够贵重就轻视我的心意哦？",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -452,32 +452,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg19",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "哼哼~那就好。",
 			voice = "event:/educate/tb/educate-tb-story-33-9",
-			painting = {
-				alpha = 0.3,
-				time = 1
-			},
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			}
-		},
-		{
-			side = 2,
-			actorName = "领航员-TB",
-			bgName = "bg_project_tb_cg19",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "Merry Christmas.",
-			voice = "event:/educate/tb/educate-tb-story-33-10",
+			say = "哼哼~那就好。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -488,8 +470,26 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "领航员-TB",
 			side = 2,
+			bgName = "bg_project_tb_cg19",
+			dir = 1,
+			voice = "event:/educate/tb/educate-tb-story-33-10",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "Merry Christmas.",
+			painting = {
+				alpha = 0.3,
+				time = 1
+			},
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			}
+		},
+		{
+			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg19",
 			hidePaintObj = true,
 			say = "在那之后，和TB一起度过了相当热闹的圣诞节。",

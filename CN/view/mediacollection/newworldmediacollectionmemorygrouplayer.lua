@@ -111,32 +111,32 @@ function var_0_0.OnInit(arg_2_0)
 			groupList = {
 				{
 					dropdown = false,
-					titleTxt = "indexsort_sort",
 					titleENTxt = "indexsort_indexeng",
+					titleTxt = "indexsort_sort",
 					tags = {
 						"sortIndex"
 					}
 				},
 				{
 					dropdown = false,
-					titleTxt = "world_collection_2",
 					titleENTxt = "indexsort_indexeng",
+					titleTxt = "world_collection_2",
 					tags = {
 						"progressIndex"
 					}
 				},
 				{
 					dropdown = false,
-					titleTxt = "indexsort_index",
 					titleENTxt = "indexsort_indexeng",
+					titleTxt = "indexsort_index",
 					tags = {
 						"typeIndex"
 					}
 				},
 				{
 					dropdown = false,
-					titleTxt = "indexsort_camp",
 					titleENTxt = "indexsort_campeng",
+					titleTxt = "indexsort_camp",
 					tags = {
 						"campIndex"
 					}

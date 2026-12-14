@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -22,12 +22,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_321",
+			bgm = "story-richang-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "清晨的阳光中，映入眼帘的是陌生的天花板。",
-			bgm = "story-richang-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -37,8 +37,8 @@ return {
 				3
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -85,8 +85,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_321",
 			hidePaintObj = true,
 			say = "穿好衣服离开房间时，隶属于皇家女仆队的卡律布狄斯已经等候在门外了。",
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_321",
 			hidePaintObj = true,
 			say = "话到嘴边时突然卡住了。",
@@ -149,10 +149,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错哦。",
 			typewriter = {
 				speed = 0.05,
@@ -176,10 +176,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202300,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "请跟我来吧，指挥官阁下，陛下正在庭院中等您共进早餐呢~",
 			typewriter = {
 				speed = 0.05,
@@ -187,9 +187,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_322",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "跟随卡律布狄斯来到庭院时，贝尔法斯特带领皇家女仆队恰好完成了早餐的准备。",
 			typewriter = {
@@ -201,17 +201,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_322",
 			hidePaintObj = true,
 			say = "青草地上摆放着一张长桌，伊丽莎白、前卫、君主、以及光辉姐妹都已入座。",
@@ -256,8 +256,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_322",
 			hidePaintObj = true,
 			say = "望向餐桌旁众人的笑脸，我却总感觉少了些什么。",
@@ -309,10 +309,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205015,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……鲸鱼？你们有印象么？",
 			typewriter = {
 				speed = 0.05,
@@ -336,10 +336,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "斯卡帕湾没有这样的大型水族馆，或许接下来去LD港……？",
 			typewriter = {
 				speed = 0.05,
@@ -363,10 +363,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_322",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过~这个方案需要时间，不知道指挥官有没有在皇家长期度假的打算呢~？",
 			typewriter = {
 				speed = 0.05,

@@ -6,8 +6,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			bgName = "bg_zhuiluo_2",
 			bgm = "battle-againstfate",
 			actor = 9704050,
 			nameColor = "#FFC960",
@@ -18,17 +18,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,12 +36,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_zhuiluo_2",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			hidePaintObj = true,
 			say = "如同字面意义上一般，空中飞舞的巨鸟连同其所藏身的云层一起，在{namecode:232:比叡·META}的攻击下彻底分崩离析。",
@@ -127,10 +127,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9704050,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "对你来说，我就是一个梦。对我来说，你也一样。",
 			typewriter = {
 				speed = 0.05,
@@ -141,10 +141,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9704050,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "但就算在梦境中，我也不能对你见死不救。",
 			typewriter = {
 				speed = 0.05,
@@ -168,10 +168,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9704050,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "之后的事……走一步看一步吧！",
 			typewriter = {
 				speed = 0.05,

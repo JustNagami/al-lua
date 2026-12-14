@@ -1,20 +1,20 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "LIMINGZHIAN3",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "LIMINGZHIAN3",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "在水星纪念和阿芙乐尔的护送下，米高扬号破冰船安全抵达了北联军港。",
 			side = 2,
 			bgName = "bg_story_bsmlevel",
 			dir = 1,
 			bgm = "blueocean-image",
+			say = "在水星纪念和阿芙乐尔的护送下，米高扬号破冰船安全抵达了北联军港。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -58,8 +58,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "可以说是印象深刻诶，毕竟那么宏大的开局最后只迎来了惨淡的收尾……",
 			typewriter = {
@@ -75,8 +75,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "记得那是极地舰队刚建立没多久的时候吧，信心满满的我们在计划着向极地中更深的未知探索。",
 			typewriter = {
@@ -108,8 +108,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "……最初极地舰队的主力，实验型潜航舰，还有包括这艘米高扬号破冰船在内的所有人员设备，甚至规模庞大的基地本身都消失了。",
 			typewriter = {
@@ -253,8 +253,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "这件事我倒是第一次知道，这么慌张也太不符合她的性格了。",
 			typewriter = {
@@ -270,8 +270,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "不过……也不是不能理解，我记得那次行动就是她亲自送舰队出发的吧……",
 			typewriter = {
@@ -367,8 +367,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "哎……？是指也许一开始我们的探索基地就建立在一片特殊的镜面海中么？",
 			typewriter = {
@@ -384,8 +384,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "确实有点可能……！这次米高扬号也是在镜面海域内被找到的。",
 			typewriter = {
@@ -401,8 +401,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "但是这没法解释为什么只有米高扬号在镜面海域里被我们发现了。",
 			typewriter = {
@@ -450,8 +450,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "……杂波事件？",
 			typewriter = {
@@ -531,8 +531,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "什么“恰好”啊……这不就是发送通讯的设备至今还在某处工作的意思么？！",
 			typewriter = {
@@ -564,8 +564,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "这也巧过头了……简直就像故意让我们在这时候发现一样。",
 			typewriter = {
@@ -597,8 +597,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "我们那位在铁血的可靠情报提供人还真是神通广大啊~",
 			typewriter = {
@@ -659,12 +659,12 @@ return {
 			}
 		},
 		{
-			actor = 702010,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 702010,
+			nameColor = "#a9f548",
 			say = "这恐怕才是{namecode:529:苏维埃同盟}想要的“答案”……",
 			typewriter = {
 				speed = 0.05,

@@ -11,10 +11,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
+			bgm = "story-nonightcity",
 			actor = 102351,
 			nameColor = "#A9F548FF",
 			say = "呜啊~指挥官的运气可真好呢，一上来就抽到了这两张惊喜卡~",
-			bgm = "story-nonightcity",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -256,8 +256,8 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_146",
 			spine = true,
+			bgName = "star_level_bg_146",
 			actor = 102351,
 			nameColor = "#A9F548FF",
 			say = "我又输啦——",
@@ -266,17 +266,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -284,14 +284,14 @@ return {
 			}
 		},
 		{
-			actor = 102351,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102351,
 			nameColor = "#A9F548FF",
 			say = "似曾相识的一幕，帕萨迪纳再次两轮皆输，又到了我抽卡的环节。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -428,10 +428,10 @@ return {
 			bgName = "star_level_bg_146",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 102351,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "那我就要开始干扰了？",
 			typewriter = {
 				speed = 0.05,

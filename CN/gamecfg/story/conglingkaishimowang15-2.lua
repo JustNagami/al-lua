@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_176",
+			bgm = "battle-ash-strong",
 			actorName = "狂野啾莱姆战士",
 			say = "吼啾——吼啾————！",
-			bgm = "battle-ash-strong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,8 +22,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 2.2,
 					name = "jiulaimu_zhongxun",
+					time = 2.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -40,9 +40,9 @@ return {
 					}
 				},
 				{
-					delay = 0.5,
 					name = "jiulaimu_zhongxun",
 					time = 2.6,
+					delay = 0.5,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -59,9 +59,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "jiulaimu_zhongxun",
 					time = 2.4,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -80,23 +80,23 @@ return {
 			},
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_01",
-					center = true
+					active = true
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "炎爆啾莱姆",
+			side = 2,
 			bgName = "star_level_bg_176",
 			nameColor = "#FF9B93",
 			say = "砰啾——砰啾————！",
@@ -115,8 +115,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1.1,
 					name = "jiulaimu_zibao",
+					time = 1.1,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -133,9 +133,9 @@ return {
 					}
 				},
 				{
-					delay = 0.5,
 					name = "jiulaimu_zibao",
 					time = 1.6,
+					delay = 0.5,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -152,9 +152,9 @@ return {
 					}
 				},
 				{
-					delay = 0.2,
 					name = "jiulaimu_zibao",
 					time = 1.2,
+					delay = 0.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -173,11 +173,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这……这些魔物的数量也太夸张了！我的剑要砍不过来了！",
@@ -216,11 +216,11 @@ return {
 			}
 		},
 		{
-			actor = 202341,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "神官",
 			dir = 1,
+			actor = 202341,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我也是……",
@@ -234,11 +234,11 @@ return {
 			}
 		},
 		{
-			actor = 201371,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "药剂师",
 			dir = 1,
+			actor = 201371,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "唔……你们先吃药恢复一下魔法，我还有些治疗药剂，这里暂时交给我吧！",
@@ -324,10 +324,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "？？？",
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			bgm = "battle-highseasfleet-reborn",
 			actor = 202084,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "我释放了扰乱魔物感知的烟雾，你们趁机补充一下状态。",
 			typewriter = {
@@ -342,23 +342,23 @@ return {
 			},
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = true
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -366,11 +366,11 @@ return {
 			}
 		},
 		{
-			actor = 202084,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "？？？",
-			side = 2,
+			actor = 202084,
 			actorName = "？？？",
 			hidePaintObj = true,
 			say = "嗯，让我看看……",
@@ -384,9 +384,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "？？？",
-			actorName = "？？？",
-			actor = 202084,
 			nameColor = "#A9F548FF",
+			actor = 202084,
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "一个勇者、两个神官、一个药剂师、一个指挥官，还有……",
 			typewriter = {
@@ -395,11 +395,11 @@ return {
 			}
 		},
 		{
-			actor = 202084,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "？？？",
-			side = 2,
+			actor = 202084,
 			actorName = "？？？",
 			hidePaintObj = true,
 			say = "呵，这不是王国的圣女么。",
@@ -445,11 +445,11 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "我还以为你们只存在于虚构的故事之中呢……",
 			painting = {
@@ -466,9 +466,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "？？？",
-			actorName = "？？？",
-			actor = 202084,
 			nameColor = "#A9F548FF",
+			actor = 202084,
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "因为对某些人来说，我们最好的归宿就是存在于故事中吧。",
 			typewriter = {
@@ -515,11 +515,11 @@ return {
 			}
 		},
 		{
-			actor = 202084,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 202084,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我还以为你们早就已经放弃夺回故土，成为了一群只会忽悠冒险者出来送死、自己躲在城墙后苟延残喘的懦夫了呢。",
@@ -533,11 +533,11 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "我不许你污蔑王国军的战士们！",
 			painting = {
@@ -624,11 +624,11 @@ return {
 			}
 		},
 		{
-			actor = 202084,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 202084,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在你出生之后，有过哪怕一次么？",
@@ -679,11 +679,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "咦？！你原来是偷跑出来的么？！",
@@ -697,11 +697,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这么说的话……我们就成了帮助圣女逃跑的从犯……",
@@ -715,11 +715,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "被王国军抓到的话……呃，这次肯定逃不掉坐牢了！",
@@ -769,11 +769,11 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "因此而产生的全部后果也由我一人承担，绝对不会连累各位。",
 			painting = {
@@ -857,12 +857,12 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "神圣教会圣女",
 			dir = 1,
 			optionFlag = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "好像确实是这样……没想到你竟然还有这一层考虑！",
 			painting = {
@@ -894,8 +894,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -924,8 +924,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -985,11 +985,11 @@ return {
 			}
 		},
 		{
-			actor = 202084,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 202084,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "回复得差不多了吧？",

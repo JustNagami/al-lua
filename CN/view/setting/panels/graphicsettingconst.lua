@@ -5,8 +5,8 @@ local var_0_0 = GraphicSettingConst
 var_0_0.PlayerGraphicLevelDorm = "dorm3d_graphics_settings_new"
 var_0_0.PlayerGraphicLevelIsland = "island3d_graphics_settings_new"
 var_0_0.SettingType = {
-	toggle = 1,
-	select = 2
+	select = 2,
+	toggle = 1
 }
 var_0_0.SettingLevel = {
 	High = 3,
@@ -23,9 +23,9 @@ var_0_0.assetPath = {
 var_0_0.settings = {
 	{
 		tips = "grapihcs3d_setting_gpgpu_warning",
-		playerPrefsname = "enableGPUDriver",
-		settingType = 1,
 		parameterId = 0,
+		settingType = 1,
+		playerPrefsname = "enableGPUDriver",
 		settingName = "grapihcs3d_setting_enable_gup_driver",
 		isShow = 1,
 		defaultValues = {
@@ -36,9 +36,9 @@ var_0_0.settings = {
 		}
 	},
 	{
-		parameterId = 3,
-		settingType = 2,
 		playerPrefsname = "gameOptions",
+		settingType = 2,
+		parameterId = 3,
 		settingName = "grapihcs3d_setting_global_illumination",
 		isShow = 1,
 		optionNames = {
@@ -61,9 +61,9 @@ var_0_0.settings = {
 		}
 	},
 	{
-		parameterId = 12,
-		settingType = 2,
 		playerPrefsname = "bloomIntensity",
+		settingType = 2,
+		parameterId = 12,
 		settingName = "grapihcs3d_setting_bloom_intensity",
 		isShow = 0,
 		optionNames = {
@@ -86,9 +86,9 @@ var_0_0.settings = {
 		}
 	},
 	{
-		parameterId = 2,
-		settingType = 2,
 		playerPrefsname = "resolution",
+		settingType = 2,
+		parameterId = 2,
 		settingName = "grapihcs3d_setting_resolution",
 		isShow = 1,
 		optionNames = {
@@ -109,9 +109,9 @@ var_0_0.settings = {
 		}
 	},
 	{
-		parameterId = 1,
-		settingType = 2,
 		playerPrefsname = "renderingQuality",
+		settingType = 2,
+		parameterId = 1,
 		settingName = "grapihcs3d_setting_rendering_quality",
 		isShow = 1,
 		optionNames = {
@@ -130,9 +130,9 @@ var_0_0.settings = {
 		}
 	},
 	{
-		parameterId = 4,
-		settingType = 2,
 		playerPrefsname = "shaderQuality",
+		settingType = 2,
+		parameterId = 4,
 		settingName = "grapihcs3d_setting_shader_quality",
 		isShow = 1,
 		optionNames = {
@@ -151,9 +151,9 @@ var_0_0.settings = {
 		}
 	},
 	{
-		parameterId = 5,
-		settingType = 1,
 		playerPrefsname = "enableAdditionalLights",
+		settingType = 1,
+		parameterId = 5,
 		settingName = "grapihcs3d_setting_enable_additional_lights",
 		isShow = 1,
 		defaultValues = {
@@ -164,9 +164,9 @@ var_0_0.settings = {
 		}
 	},
 	{
-		parameterId = 6,
-		settingType = 2,
 		playerPrefsname = "shadowQuality",
+		settingType = 2,
+		parameterId = 6,
 		settingName = "grapihcs3d_setting_shadow_quality",
 		isShow = 1,
 		optionNames = {
@@ -189,9 +189,9 @@ var_0_0.settings = {
 		}
 	},
 	{
-		parameterId = 7,
-		settingType = 2,
 		playerPrefsname = "shadowUpdateMode",
+		settingType = 2,
+		parameterId = 7,
 		settingName = "grapihcs3d_setting_shadow_update_mode",
 		isShow = 1,
 		optionNames = {
@@ -214,9 +214,9 @@ var_0_0.settings = {
 		}
 	},
 	{
-		parameterId = 21,
-		settingType = 2,
 		playerPrefsname = "lodQuality",
+		settingType = 2,
+		parameterId = 21,
 		settingName = "Lod",
 		isShow = 0,
 		optionNames = {
@@ -239,9 +239,9 @@ var_0_0.settings = {
 		}
 	},
 	{
-		parameterId = 18,
-		settingType = 1,
 		playerPrefsname = "enableAO",
+		settingType = 1,
+		parameterId = 18,
 		settingName = "AO",
 		isShow = 0,
 		defaultValues = {
@@ -252,9 +252,9 @@ var_0_0.settings = {
 		}
 	},
 	{
-		parameterId = 9,
-		settingType = 1,
 		playerPrefsname = "enablePostProcess",
+		settingType = 1,
+		parameterId = 9,
 		settingName = "grapihcs3d_setting_enable_post_process",
 		isShow = 1,
 		defaultValues = {
@@ -265,9 +265,9 @@ var_0_0.settings = {
 		}
 	},
 	{
-		parameterId = 8,
-		settingType = 1,
 		playerPrefsname = "enableReflection",
+		settingType = 1,
+		parameterId = 8,
 		settingName = "grapihcs3d_setting_enable_reflection",
 		isShow = 1,
 		defaultValues = {
@@ -279,9 +279,9 @@ var_0_0.settings = {
 	},
 	{
 		parentId = 12,
-		parameterId = 10,
-		settingType = 1,
 		playerPrefsname = "enablePostAntialiasing",
+		settingType = 1,
+		parameterId = 10,
 		settingName = "grapihcs3d_setting_enable_post_antialiasing",
 		isShow = 1,
 		defaultValues = {
@@ -293,9 +293,9 @@ var_0_0.settings = {
 	},
 	{
 		parentId = 12,
-		parameterId = 11,
-		settingType = 1,
 		playerPrefsname = "enableHDR",
+		settingType = 1,
+		parameterId = 11,
 		settingName = "grapihcs3d_setting_enable_hdr",
 		isShow = 1,
 		defaultValues = {
@@ -307,9 +307,9 @@ var_0_0.settings = {
 	},
 	{
 		parentId = 12,
-		parameterId = 13,
-		settingType = 1,
 		playerPrefsname = "enableDOF",
+		settingType = 1,
+		parameterId = 13,
 		settingName = "grapihcs3d_setting_enable_dof",
 		isShow = 1,
 		defaultValues = {
@@ -321,9 +321,9 @@ var_0_0.settings = {
 	},
 	{
 		parentId = 12,
-		parameterId = 14,
-		settingType = 1,
 		playerPrefsname = "enableDistort",
+		settingType = 1,
+		parameterId = 14,
 		settingName = "grapihcs3d_setting_enable_distort",
 		isShow = 1,
 		defaultValues = {
@@ -334,9 +334,9 @@ var_0_0.settings = {
 		}
 	},
 	{
-		parameterId = 15,
-		settingType = 1,
 		playerPrefsname = "enableFog",
+		settingType = 1,
+		parameterId = 15,
 		settingName = "雾",
 		isShow = 0,
 		defaultValues = {
@@ -347,9 +347,9 @@ var_0_0.settings = {
 		}
 	},
 	{
-		parameterId = 16,
-		settingType = 1,
 		playerPrefsname = "enableFlare",
+		settingType = 1,
+		parameterId = 16,
 		settingName = "grapihcs3d_setting_flare",
 		isShow = 1,
 		defaultValues = {
@@ -360,9 +360,9 @@ var_0_0.settings = {
 		}
 	},
 	{
-		parameterId = 17,
-		settingType = 1,
 		playerPrefsname = "enableLensFlare",
+		settingType = 1,
+		parameterId = 17,
 		settingName = "镜头炫光",
 		isShow = 0,
 		defaultValues = {
@@ -373,9 +373,9 @@ var_0_0.settings = {
 		}
 	},
 	{
-		parameterId = 19,
-		settingType = 2,
 		playerPrefsname = "characterQuality",
+		settingType = 2,
+		parameterId = 19,
 		settingName = "grapihcs3d_setting_character_quality",
 		isShow = 1,
 		optionNames = {
@@ -396,9 +396,9 @@ var_0_0.settings = {
 		}
 	},
 	{
-		parameterId = 20,
-		settingType = 2,
 		playerPrefsname = "terrainLayerQuality",
+		settingType = 2,
+		parameterId = 20,
 		settingName = "grapihcs3d_setting_terrain_layer_quality",
 		isShow = 1,
 		optionNames = {

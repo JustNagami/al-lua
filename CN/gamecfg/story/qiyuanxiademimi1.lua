@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_190",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "林间度假村中，花香混合着新鲜的空气吹入房间，带来了与海滨截然不同的体验。",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "就在如此盘算之时，房门外传来了敲门声——",
@@ -76,10 +76,10 @@ return {
 			portrait = 301290,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
+			actorName = "{namecode:18:岛风}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:18:岛风}",
+			hidePaintObj = true,
 			say = "指挥官！有你的文件到了，请查收！",
 			typewriter = {
 				speed = 0.05,
@@ -90,10 +90,10 @@ return {
 			portrait = 301290,
 			side = 2,
 			bgName = "star_level_bg_190",
-			hidePaintObj = true,
+			actorName = "{namecode:18:岛风}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:18:岛风}",
+			hidePaintObj = true,
 			say = "那么，我还有别的包裹要送，就先告辞了——！",
 			typewriter = {
 				speed = 0.05,
@@ -101,8 +101,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "而后，{namecode:18:岛风}如同风一般消失了。",
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "就在如此盘算之时，房间内开始出现了光——",
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "直到此时，我才终于意识到一件事——",
@@ -303,8 +303,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "攻略书上，根本没有写本次剧本的开始时间。",
@@ -314,8 +314,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			effects = {
 				{
 					active = true,
@@ -329,17 +329,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

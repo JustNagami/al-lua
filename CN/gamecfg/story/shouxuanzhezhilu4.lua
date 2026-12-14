@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"受选者之路\n\n<size=45>计划之内？</size>",
@@ -14,8 +14,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "NA海域·中心奇异点边缘",
@@ -35,28 +35,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_595",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "透过指挥甲板的玻璃，奇异点的入口形状已经清晰可见了。",
-			bgm = "battle-eagleunion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "鉴于马可波罗的存在是一个不宜公开的秘密，本次行动由审判庭一方独自负责。",
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "克莱蒙梭在完成部署后留在了欧罗巴吸引外部视线，护送则由可怖带领的审判庭人员负责。",
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "临行前，{namecode:182:信浓}在船舱中布置了与之前在审判庭地下据点中相同的示警法阵，以防万一。",
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "还好，此行一路顺风。",
@@ -110,28 +110,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_595",
 			actor = 801070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，距离约定的时间还有半个多小时，我们是直接进去，还是再等一会？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -168,10 +168,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好，那我再做一遍检查。",
 			typewriter = {
 				speed = 0.05,
@@ -182,10 +182,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "拉·加利索尼埃，“帽子小姐”状态如何？",
 			typewriter = {
 				speed = 0.05,
@@ -196,10 +196,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 902010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "“帽子小姐”还是老样子，示警法阵也没变化。",
 			typewriter = {
 				speed = 0.05,
@@ -233,8 +233,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "同样是为了行动的保密性，在任何联络和记录中，马可波罗的名字都是用代号表示的。",
@@ -244,8 +244,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "“帽子小姐”，就是本次行动中马可波罗的代号。",
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "这个代号是由克莱蒙梭亲自定下来的，不过当选理由不明。",
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "在出于好奇询问的时候，她也只说了“反正马可波罗没意见”这种话……",
@@ -277,8 +277,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "既然如此，其他人也自然是没意见的。",
@@ -288,8 +288,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "就这样，半小时顺利过去，我与这艘特制的审判庭量产型一同，再次进入了这个位于NA海域中心的奇异点中。",
@@ -299,27 +299,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_595",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_595",
 			say = "经历了一阵熟悉的眩晕感后，奇异点内与外部截然不同的海况出现在了眼前。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "望着窗户外涌动的暗红色云层，心中不禁涌现出些许感慨。",
@@ -364,8 +364,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "没错，眼前这种看上去危险又邪恶的环境，其实与外部普通的蓝天白云并没有什么区别。",
@@ -375,8 +375,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "奇异点内对于危险的判定是不能从颜色上判断的。",
@@ -389,11 +389,11 @@ return {
 			portrait = "tongxunqi",
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			actorName = "通讯器",
 			nameColor = "#A9F548FF",
-			say = "滴滴——",
 			soundeffect = "event:/ui/didi,",
+			actorName = "通讯器",
+			hidePaintObj = true,
+			say = "滴滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -489,10 +489,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9712010,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "放心吧，指挥官，我们会照顾好“帽子小姐”的。",
 			typewriter = {
 				speed = 0.05,
@@ -503,10 +503,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 902010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，可怖，示警法阵突然开始闪光了！",
 			typewriter = {
 				speed = 0.05,
@@ -545,10 +545,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 9701060,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "她已经在外部开始拦截了，让我们等到示警法阵恢复正常后再行动。",
 			typewriter = {
 				speed = 0.05,
@@ -598,10 +598,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 902010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，示警法阵的闪烁停止，光芒也熄灭了。",
 			typewriter = {
 				speed = 0.05,
@@ -680,28 +680,28 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
+			stopbgm = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "就这样，我推开了前往下层区的舱门。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -709,8 +709,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "映入眼帘的，是一片纯白构成的世界——",

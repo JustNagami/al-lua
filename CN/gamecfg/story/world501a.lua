@@ -1,15 +1,15 @@
 return {
-	id = "WORLD501A",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD501A",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
-			side = 2,
-			bgm = "xinnong-3",
 			say = "NA海域 核心区域外围海域",
+			side = 2,
+			dir = 1,
+			bgm = "xinnong-3",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -20,8 +20,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "出航之后，一直能感受到一股极具压迫感的视线……",
 			typewriter = {
 				speed = 0.05,
@@ -36,8 +36,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102260,
 			dir = 1,
+			actor = 102260,
 			say = "盯…………（无言）",
 			typewriter = {
 				speed = 0.05,
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "……………… ",
 			typewriter = {
 				speed = 0.05,
@@ -70,9 +70,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			actor = 102260,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "哇啊啊！指、指挥官，有什么需要我做的事么！",
 			typewriter = {
 				speed = 0.05,
@@ -94,8 +94,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -107,8 +107,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102260,
 			dir = 1,
+			actor = 102260,
 			say = "难……难道我的紧张被指挥官发现了……",
 			typewriter = {
 				speed = 0.05,
@@ -123,8 +123,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102230,
 			dir = 1,
+			actor = 102230,
 			say = "那种巨大的视线压迫感，没有发现才很奇怪。",
 			typewriter = {
 				speed = 0.05,
@@ -139,8 +139,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 103160,
 			dir = 1,
+			actor = 103160,
 			say = "整个舰队的温度都好像都因为你那热烈的眼神升高了好几度哦~",
 			typewriter = {
 				speed = 0.05,
@@ -154,9 +154,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 102260,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "哎？！！抱、抱歉！完全没有意识到……",
 			typewriter = {
 				speed = 0.05,
@@ -168,8 +168,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -181,8 +181,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102260,
 			dir = 1,
+			actor = 102260,
 			say = "我一直都在等待这一天……终于，第一次！能有和指挥官并肩战斗的机会了！我实在是无法抑制激动的心情嘛……",
 			typewriter = {
 				speed = 0.05,
@@ -194,8 +194,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "（……这种时候应该说些什么好。）",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 102260,
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 1,
+			actor = 102260,
+			nameColor = "#a9f548",
 			say = "这么说我这次就像是指挥官身边的助手型角色………嘿嘿嘿嘿…………",
 			typewriter = {
 				speed = 0.05,
@@ -254,11 +254,11 @@ return {
 			}
 		},
 		{
-			actor = 102260,
 			side = 2,
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 2,
+			actor = 102260,
+			nameColor = "#a9f548",
 			say = "啊啊啊啊啊！！请、请多指教！指挥官！我会全力支援你的，让我们潇洒的完成任务吧！",
 			typewriter = {
 				speed = 0.05,
@@ -270,8 +270,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -282,10 +282,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 102260,
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 2,
+			actor = 102260,
+			nameColor = "#a9f548",
 			say = "能和超级英雄一样的指挥官一起行动，哎？这么说我这次就像英雄身边的助手型角色………嘿嘿嘿嘿…………",
 			typewriter = {
 				speed = 0.05,
@@ -299,10 +299,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 102260,
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 3,
+			actor = 102260,
+			nameColor = "#a9f548",
 			say = "真、真的么！里诺啊，今天可能会是你记忆中最开心的一天！！",
 			typewriter = {
 				speed = 0.05,
@@ -314,8 +314,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -342,10 +342,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 102260,
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 3,
+			actor = 102260,
+			nameColor = "#a9f548",
 			say = "不过这么说我就像是指挥官身边的助手型角色一样了？嘿嘿嘿嘿…………",
 			typewriter = {
 				speed = 0.05,
@@ -359,11 +359,11 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
+			dir = 1,
+			voice = "event:/tb/17/tb-17",
 			actor = 900284,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "分析模块同步中：指挥官，舰队即将抵达预设侦察区域。",
-			voice = "event:/tb/17/tb-17",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -407,8 +407,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 103160,
 			dir = 1,
+			actor = 103160,
 			say = "虽然尺寸和颜色有差异，不过这种怪异的压迫感会不会也是某种奇异点？",
 			typewriter = {
 				speed = 0.05,
@@ -423,8 +423,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107060,
 			dir = 1,
+			actor = 107060,
 			say = "到目前为止，没有出现接近奇异点的那种异样感……",
 			typewriter = {
 				speed = 0.05,
@@ -454,8 +454,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107060,
 			dir = 1,
+			actor = 107060,
 			say = "等我们完全肃清海域中的塞壬后，再进行进一步———",
 			typewriter = {
 				speed = 0.05,
@@ -470,8 +470,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107060,
 			dir = 1,
+			actor = 107060,
 			say = "大家小心，塞壬开始行动了。",
 			typewriter = {
 				speed = 0.05,
@@ -485,11 +485,11 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
+			dir = 1,
+			voice = "event:/tb/16/tb-16",
 			actor = 900284,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "警告：发现塞壬舰队正在接近。建议，舰队进行应急准备。",
-			voice = "event:/tb/16/tb-16",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -503,8 +503,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102260,
 			dir = 1,
+			actor = 102260,
 			say = "居然比领航员系统的反应速度还快……真不愧是身经百战的企业！",
 			typewriter = {
 				speed = 0.05,
@@ -531,8 +531,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "注意避战。",
 			typewriter = {
 				speed = 0.05,
@@ -546,9 +546,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			actor = 107060,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "舰队改变航向适度远离中心区域，我们的任务是侦察，不要和塞壬硬碰硬！",
 			effects = {
 				{

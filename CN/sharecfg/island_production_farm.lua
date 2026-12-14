@@ -133,14 +133,14 @@ pg.base.island_production_farm = {}
 
 ;(function()
 	pg.base.island_production_farm[1] = {
-		idle_unit = 1001,
-		parent_slot = 10101,
+		id = 1,
 		slotId = 1001,
+		objId = 10010004,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 1,
-		objId = 10010004,
+		idle_unit = 1001,
+		parent_slot = 10101,
 		unlock_type = 0,
 		array = {
 			1,
@@ -148,14 +148,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[2] = {
-		idle_unit = 1001,
-		parent_slot = 10101,
+		id = 2,
 		slotId = 1002,
+		objId = 10010005,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 2,
-		objId = 10010005,
+		idle_unit = 1001,
+		parent_slot = 10101,
 		unlock_type = 0,
 		array = {
 			1,
@@ -163,14 +163,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[3] = {
-		idle_unit = 1001,
-		parent_slot = 10101,
+		id = 3,
 		slotId = 1003,
+		objId = 10010006,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 3,
-		objId = 10010006,
+		idle_unit = 1001,
+		parent_slot = 10101,
 		unlock_type = 0,
 		array = {
 			1,
@@ -178,14 +178,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[4] = {
-		idle_unit = 1001,
-		parent_slot = 10101,
+		id = 4,
 		slotId = 1004,
+		objId = 10010010,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 4,
-		objId = 10010010,
+		idle_unit = 1001,
+		parent_slot = 10101,
 		unlock_type = 0,
 		array = {
 			2,
@@ -193,14 +193,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[5] = {
-		idle_unit = 1001,
-		parent_slot = 10101,
+		id = 5,
 		slotId = 1005,
+		objId = 10010011,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 5,
-		objId = 10010011,
+		idle_unit = 1001,
+		parent_slot = 10101,
 		unlock_type = 0,
 		array = {
 			2,
@@ -208,14 +208,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[6] = {
-		idle_unit = 1001,
-		parent_slot = 10101,
+		id = 6,
 		slotId = 1006,
+		objId = 10010012,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 6,
-		objId = 10010012,
+		idle_unit = 1001,
+		parent_slot = 10101,
 		unlock_type = 0,
 		array = {
 			2,
@@ -223,14 +223,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[7] = {
-		idle_unit = 1001,
-		parent_slot = 10101,
+		id = 7,
 		slotId = 1007,
+		objId = 10010016,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 7,
-		objId = 10010016,
+		idle_unit = 1001,
+		parent_slot = 10101,
 		unlock_type = 0,
 		array = {
 			3,
@@ -238,14 +238,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[8] = {
-		idle_unit = 1001,
-		parent_slot = 10101,
+		id = 8,
 		slotId = 1008,
+		objId = 10010017,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 8,
-		objId = 10010017,
+		idle_unit = 1001,
+		parent_slot = 10101,
 		unlock_type = 0,
 		array = {
 			3,
@@ -253,14 +253,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[9] = {
-		idle_unit = 1001,
-		parent_slot = 10101,
+		id = 9,
 		slotId = 1009,
+		objId = 10010018,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 9,
-		objId = 10010018,
+		idle_unit = 1001,
+		parent_slot = 10101,
 		unlock_type = 0,
 		array = {
 			3,
@@ -268,14 +268,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[10] = {
-		idle_unit = 1001,
-		parent_slot = 10102,
+		id = 10,
 		slotId = 1010,
+		objId = 10010022,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 10,
-		objId = 10010022,
+		idle_unit = 1001,
+		parent_slot = 10102,
 		unlock_type = 1,
 		array = {
 			4,
@@ -283,14 +283,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[11] = {
-		idle_unit = 1001,
-		parent_slot = 10102,
+		id = 11,
 		slotId = 1011,
+		objId = 10010023,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 11,
-		objId = 10010023,
+		idle_unit = 1001,
+		parent_slot = 10102,
 		unlock_type = 1,
 		array = {
 			4,
@@ -298,14 +298,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[12] = {
-		idle_unit = 1001,
-		parent_slot = 10102,
+		id = 12,
 		slotId = 1012,
+		objId = 10010024,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 12,
-		objId = 10010024,
+		idle_unit = 1001,
+		parent_slot = 10102,
 		unlock_type = 1,
 		array = {
 			4,
@@ -313,14 +313,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[13] = {
-		idle_unit = 1001,
-		parent_slot = 10102,
+		id = 13,
 		slotId = 1013,
+		objId = 10010028,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 13,
-		objId = 10010028,
+		idle_unit = 1001,
+		parent_slot = 10102,
 		unlock_type = 1,
 		array = {
 			5,
@@ -328,14 +328,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[14] = {
-		idle_unit = 1001,
-		parent_slot = 10102,
+		id = 14,
 		slotId = 1014,
+		objId = 10010029,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 14,
-		objId = 10010029,
+		idle_unit = 1001,
+		parent_slot = 10102,
 		unlock_type = 1,
 		array = {
 			5,
@@ -343,14 +343,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[15] = {
-		idle_unit = 1001,
-		parent_slot = 10102,
+		id = 15,
 		slotId = 1015,
+		objId = 10010030,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 15,
-		objId = 10010030,
+		idle_unit = 1001,
+		parent_slot = 10102,
 		unlock_type = 1,
 		array = {
 			5,
@@ -358,14 +358,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[16] = {
-		idle_unit = 1001,
-		parent_slot = 10102,
+		id = 16,
 		slotId = 1016,
+		objId = 10010034,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 16,
-		objId = 10010034,
+		idle_unit = 1001,
+		parent_slot = 10102,
 		unlock_type = 1,
 		array = {
 			6,
@@ -373,14 +373,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[17] = {
-		idle_unit = 1001,
-		parent_slot = 10102,
+		id = 17,
 		slotId = 1017,
+		objId = 10010035,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 17,
-		objId = 10010035,
+		idle_unit = 1001,
+		parent_slot = 10102,
 		unlock_type = 1,
 		array = {
 			6,
@@ -388,14 +388,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[18] = {
-		idle_unit = 1001,
-		parent_slot = 10102,
+		id = 18,
 		slotId = 1018,
+		objId = 10010036,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 18,
-		objId = 10010036,
+		idle_unit = 1001,
+		parent_slot = 10102,
 		unlock_type = 1,
 		array = {
 			6,
@@ -403,14 +403,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[19] = {
-		idle_unit = 1001,
-		parent_slot = 10103,
+		id = 19,
 		slotId = 1019,
+		objId = 10010007,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 19,
-		objId = 10010007,
+		idle_unit = 1001,
+		parent_slot = 10103,
 		unlock_type = 1,
 		array = {
 			1,
@@ -418,14 +418,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[20] = {
-		idle_unit = 1001,
-		parent_slot = 10103,
+		id = 20,
 		slotId = 1020,
+		objId = 10010008,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 20,
-		objId = 10010008,
+		idle_unit = 1001,
+		parent_slot = 10103,
 		unlock_type = 1,
 		array = {
 			1,
@@ -433,14 +433,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[21] = {
-		idle_unit = 1001,
-		parent_slot = 10103,
+		id = 21,
 		slotId = 1021,
+		objId = 10010009,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 21,
-		objId = 10010009,
+		idle_unit = 1001,
+		parent_slot = 10103,
 		unlock_type = 1,
 		array = {
 			1,
@@ -448,14 +448,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[22] = {
-		idle_unit = 1001,
-		parent_slot = 10103,
+		id = 22,
 		slotId = 1022,
+		objId = 10010013,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 22,
-		objId = 10010013,
+		idle_unit = 1001,
+		parent_slot = 10103,
 		unlock_type = 1,
 		array = {
 			2,
@@ -463,14 +463,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[23] = {
-		idle_unit = 1001,
-		parent_slot = 10103,
+		id = 23,
 		slotId = 1023,
+		objId = 10010014,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 23,
-		objId = 10010014,
+		idle_unit = 1001,
+		parent_slot = 10103,
 		unlock_type = 1,
 		array = {
 			2,
@@ -478,14 +478,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[24] = {
-		idle_unit = 1001,
-		parent_slot = 10103,
+		id = 24,
 		slotId = 1024,
+		objId = 10010015,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 24,
-		objId = 10010015,
+		idle_unit = 1001,
+		parent_slot = 10103,
 		unlock_type = 1,
 		array = {
 			2,
@@ -493,14 +493,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[25] = {
-		idle_unit = 1001,
-		parent_slot = 10103,
+		id = 25,
 		slotId = 1025,
+		objId = 10010019,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 25,
-		objId = 10010019,
+		idle_unit = 1001,
+		parent_slot = 10103,
 		unlock_type = 1,
 		array = {
 			3,
@@ -508,14 +508,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[26] = {
-		idle_unit = 1001,
-		parent_slot = 10103,
+		id = 26,
 		slotId = 1026,
+		objId = 10010020,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 26,
-		objId = 10010020,
+		idle_unit = 1001,
+		parent_slot = 10103,
 		unlock_type = 1,
 		array = {
 			3,
@@ -523,14 +523,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[27] = {
-		idle_unit = 1001,
-		parent_slot = 10103,
+		id = 27,
 		slotId = 1027,
+		objId = 10010021,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 27,
-		objId = 10010021,
+		idle_unit = 1001,
+		parent_slot = 10103,
 		unlock_type = 1,
 		array = {
 			3,
@@ -538,14 +538,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[28] = {
-		idle_unit = 1001,
-		parent_slot = 10104,
+		id = 28,
 		slotId = 1028,
+		objId = 10010025,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 28,
-		objId = 10010025,
+		idle_unit = 1001,
+		parent_slot = 10104,
 		unlock_type = 1,
 		array = {
 			4,
@@ -553,14 +553,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[29] = {
-		idle_unit = 1001,
-		parent_slot = 10104,
+		id = 29,
 		slotId = 1029,
+		objId = 10010026,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 29,
-		objId = 10010026,
+		idle_unit = 1001,
+		parent_slot = 10104,
 		unlock_type = 1,
 		array = {
 			4,
@@ -568,14 +568,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[30] = {
-		idle_unit = 1001,
-		parent_slot = 10104,
+		id = 30,
 		slotId = 1030,
+		objId = 10010027,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 30,
-		objId = 10010027,
+		idle_unit = 1001,
+		parent_slot = 10104,
 		unlock_type = 1,
 		array = {
 			4,
@@ -583,14 +583,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[31] = {
-		idle_unit = 1001,
-		parent_slot = 10104,
+		id = 31,
 		slotId = 1031,
+		objId = 10010031,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 31,
-		objId = 10010031,
+		idle_unit = 1001,
+		parent_slot = 10104,
 		unlock_type = 1,
 		array = {
 			5,
@@ -598,14 +598,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[32] = {
-		idle_unit = 1001,
-		parent_slot = 10104,
+		id = 32,
 		slotId = 1032,
+		objId = 10010032,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 32,
-		objId = 10010032,
+		idle_unit = 1001,
+		parent_slot = 10104,
 		unlock_type = 1,
 		array = {
 			5,
@@ -613,14 +613,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[33] = {
-		idle_unit = 1001,
-		parent_slot = 10104,
+		id = 33,
 		slotId = 1033,
+		objId = 10010033,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 33,
-		objId = 10010033,
+		idle_unit = 1001,
+		parent_slot = 10104,
 		unlock_type = 1,
 		array = {
 			5,
@@ -628,14 +628,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[34] = {
-		idle_unit = 1001,
-		parent_slot = 10104,
+		id = 34,
 		slotId = 1034,
+		objId = 10010037,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 34,
-		objId = 10010037,
+		idle_unit = 1001,
+		parent_slot = 10104,
 		unlock_type = 1,
 		array = {
 			6,
@@ -643,14 +643,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[35] = {
-		idle_unit = 1001,
-		parent_slot = 10104,
+		id = 35,
 		slotId = 1035,
+		objId = 10010038,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 35,
-		objId = 10010038,
+		idle_unit = 1001,
+		parent_slot = 10104,
 		unlock_type = 1,
 		array = {
 			6,
@@ -658,14 +658,14 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[36] = {
-		idle_unit = 1001,
-		parent_slot = 10104,
+		id = 36,
 		slotId = 1036,
+		objId = 10010039,
 		place_id = 101,
 		unlock_unit = 1003,
 		work_unit = 1002,
-		id = 36,
-		objId = 10010039,
+		idle_unit = 1001,
+		parent_slot = 10104,
 		unlock_type = 1,
 		array = {
 			6,
@@ -673,267 +673,267 @@ pg.base.island_production_farm = {}
 		}
 	}
 	pg.base.island_production_farm[101] = {
-		idle_unit = 1014,
+		id = 101,
 		array = "",
 		slotId = 1101,
-		parent_slot = 50101,
+		objId = 10050010,
 		place_id = 501,
 		unlock_unit = 20153,
 		work_unit = 1014,
-		id = 101,
-		objId = 10050010,
+		idle_unit = 1014,
+		parent_slot = 50101,
 		unlock_type = 0
 	}
 	pg.base.island_production_farm[102] = {
-		idle_unit = 1014,
+		id = 102,
 		array = "",
 		slotId = 1102,
-		parent_slot = 50101,
+		objId = 10050011,
 		place_id = 501,
 		unlock_unit = 20153,
 		work_unit = 1014,
-		id = 102,
-		objId = 10050011,
+		idle_unit = 1014,
+		parent_slot = 50101,
 		unlock_type = 0
 	}
 	pg.base.island_production_farm[103] = {
-		idle_unit = 1014,
+		id = 103,
 		array = "",
 		slotId = 1103,
-		parent_slot = 50101,
+		objId = 10050012,
 		place_id = 501,
 		unlock_unit = 20153,
 		work_unit = 1014,
-		id = 103,
-		objId = 10050012,
+		idle_unit = 1014,
+		parent_slot = 50101,
 		unlock_type = 0
 	}
 	pg.base.island_production_farm[104] = {
-		idle_unit = 1014,
+		id = 104,
 		array = "",
 		slotId = 1104,
-		parent_slot = 50101,
+		objId = 10050013,
 		place_id = 501,
 		unlock_unit = 20153,
 		work_unit = 1014,
-		id = 104,
-		objId = 10050013,
+		idle_unit = 1014,
+		parent_slot = 50101,
 		unlock_type = 0
 	}
 	pg.base.island_production_farm[105] = {
-		idle_unit = 1014,
+		id = 105,
 		array = "",
 		slotId = 1105,
-		parent_slot = 50102,
+		objId = 10050014,
 		place_id = 501,
 		unlock_unit = 20153,
 		work_unit = 1014,
-		id = 105,
-		objId = 10050014,
+		idle_unit = 1014,
+		parent_slot = 50102,
 		unlock_type = 1
 	}
 	pg.base.island_production_farm[106] = {
-		idle_unit = 1014,
+		id = 106,
 		array = "",
 		slotId = 1106,
-		parent_slot = 50102,
+		objId = 10050015,
 		place_id = 501,
 		unlock_unit = 20153,
 		work_unit = 1014,
-		id = 106,
-		objId = 10050015,
+		idle_unit = 1014,
+		parent_slot = 50102,
 		unlock_type = 1
 	}
 	pg.base.island_production_farm[107] = {
-		idle_unit = 1014,
+		id = 107,
 		array = "",
 		slotId = 1107,
-		parent_slot = 50102,
+		objId = 10050016,
 		place_id = 501,
 		unlock_unit = 20153,
 		work_unit = 1014,
-		id = 107,
-		objId = 10050016,
+		idle_unit = 1014,
+		parent_slot = 50102,
 		unlock_type = 1
 	}
 	pg.base.island_production_farm[108] = {
-		idle_unit = 1014,
+		id = 108,
 		array = "",
 		slotId = 1108,
-		parent_slot = 50102,
+		objId = 10050017,
 		place_id = 501,
 		unlock_unit = 20153,
 		work_unit = 1014,
-		id = 108,
-		objId = 10050017,
+		idle_unit = 1014,
+		parent_slot = 50102,
 		unlock_type = 1
 	}
 	pg.base.island_production_farm[109] = {
-		idle_unit = 1014,
+		id = 109,
 		array = "",
 		slotId = 1109,
-		parent_slot = 50103,
+		objId = 10050018,
 		place_id = 501,
 		unlock_unit = 20153,
 		work_unit = 1014,
-		id = 109,
-		objId = 10050018,
+		idle_unit = 1014,
+		parent_slot = 50103,
 		unlock_type = 1
 	}
 	pg.base.island_production_farm[110] = {
-		idle_unit = 1014,
+		id = 110,
 		array = "",
 		slotId = 1110,
-		parent_slot = 50103,
+		objId = 10050019,
 		place_id = 501,
 		unlock_unit = 20153,
 		work_unit = 1014,
-		id = 110,
-		objId = 10050019,
+		idle_unit = 1014,
+		parent_slot = 50103,
 		unlock_type = 1
 	}
 	pg.base.island_production_farm[111] = {
-		idle_unit = 1014,
+		id = 111,
 		array = "",
 		slotId = 1111,
-		parent_slot = 50103,
+		objId = 10050020,
 		place_id = 501,
 		unlock_unit = 20153,
 		work_unit = 1014,
-		id = 111,
-		objId = 10050020,
+		idle_unit = 1014,
+		parent_slot = 50103,
 		unlock_type = 1
 	}
 	pg.base.island_production_farm[112] = {
-		idle_unit = 1014,
+		id = 112,
 		array = "",
 		slotId = 1112,
-		parent_slot = 50103,
+		objId = 10050021,
 		place_id = 501,
 		unlock_unit = 20153,
 		work_unit = 1014,
-		id = 112,
-		objId = 10050021,
+		idle_unit = 1014,
+		parent_slot = 50103,
 		unlock_type = 1
 	}
 	pg.base.island_production_farm[113] = {
-		idle_unit = 1014,
+		id = 113,
 		array = "",
 		slotId = 1113,
-		parent_slot = 50104,
+		objId = 10050022,
 		place_id = 501,
 		unlock_unit = 20153,
 		work_unit = 1014,
-		id = 113,
-		objId = 10050022,
+		idle_unit = 1014,
+		parent_slot = 50104,
 		unlock_type = 1
 	}
 	pg.base.island_production_farm[114] = {
-		idle_unit = 1014,
+		id = 114,
 		array = "",
 		slotId = 1114,
-		parent_slot = 50104,
+		objId = 10050023,
 		place_id = 501,
 		unlock_unit = 20153,
 		work_unit = 1014,
-		id = 114,
-		objId = 10050023,
+		idle_unit = 1014,
+		parent_slot = 50104,
 		unlock_type = 1
 	}
 	pg.base.island_production_farm[115] = {
-		idle_unit = 1014,
+		id = 115,
 		array = "",
 		slotId = 1115,
-		parent_slot = 50104,
+		objId = 10050024,
 		place_id = 501,
 		unlock_unit = 20153,
 		work_unit = 1014,
-		id = 115,
-		objId = 10050024,
+		idle_unit = 1014,
+		parent_slot = 50104,
 		unlock_type = 1
 	}
 	pg.base.island_production_farm[116] = {
-		idle_unit = 1014,
+		id = 116,
 		array = "",
 		slotId = 1116,
-		parent_slot = 50104,
+		objId = 10050025,
 		place_id = 501,
 		unlock_unit = 20153,
 		work_unit = 1014,
-		id = 116,
-		objId = 10050025,
+		idle_unit = 1014,
+		parent_slot = 50104,
 		unlock_type = 1
 	}
 	pg.base.island_production_farm[201] = {
-		idle_unit = 1014,
+		id = 201,
 		array = "",
 		slotId = 1201,
-		parent_slot = 60101,
+		objId = 10050026,
 		place_id = 502,
 		unlock_unit = 20152,
 		work_unit = 1014,
-		id = 201,
-		objId = 10050026,
+		idle_unit = 1014,
+		parent_slot = 60101,
 		unlock_type = 0
 	}
 	pg.base.island_production_farm[202] = {
-		idle_unit = 1014,
+		id = 202,
 		array = "",
 		slotId = 1202,
-		parent_slot = 60101,
+		objId = 10050027,
 		place_id = 502,
 		unlock_unit = 20152,
 		work_unit = 1014,
-		id = 202,
-		objId = 10050027,
+		idle_unit = 1014,
+		parent_slot = 60101,
 		unlock_type = 0
 	}
 	pg.base.island_production_farm[203] = {
-		idle_unit = 1014,
+		id = 203,
 		array = "",
 		slotId = 1203,
-		parent_slot = 60101,
+		objId = 10050028,
 		place_id = 502,
 		unlock_unit = 20152,
 		work_unit = 1014,
-		id = 203,
-		objId = 10050028,
+		idle_unit = 1014,
+		parent_slot = 60101,
 		unlock_type = 0
 	}
 	pg.base.island_production_farm[204] = {
-		idle_unit = 1014,
+		id = 204,
 		array = "",
 		slotId = 1204,
-		parent_slot = 60102,
+		objId = 10050029,
 		place_id = 502,
 		unlock_unit = 20152,
 		work_unit = 1014,
-		id = 204,
-		objId = 10050029,
+		idle_unit = 1014,
+		parent_slot = 60102,
 		unlock_type = 1
 	}
 	pg.base.island_production_farm[205] = {
-		idle_unit = 1014,
+		id = 205,
 		array = "",
 		slotId = 1205,
-		parent_slot = 60102,
+		objId = 10050030,
 		place_id = 502,
 		unlock_unit = 20152,
 		work_unit = 1014,
-		id = 205,
-		objId = 10050030,
+		idle_unit = 1014,
+		parent_slot = 60102,
 		unlock_type = 1
 	}
 	pg.base.island_production_farm[206] = {
-		idle_unit = 1014,
+		id = 206,
 		array = "",
 		slotId = 1206,
-		parent_slot = 60102,
+		objId = 10050031,
 		place_id = 502,
 		unlock_unit = 20152,
 		work_unit = 1014,
-		id = 206,
-		objId = 10050031,
+		idle_unit = 1014,
+		parent_slot = 60102,
 		unlock_type = 1
 	}
 end)()

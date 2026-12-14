@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
 			side = 2,
-			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_302",
 			bgm = "main-chunjie3",
+			hideRecordIco = true,
 			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "新春晚宴刚刚结束，奇尔沙治和我正走在回去的路上。",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,28 +39,28 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "夜色渐深，街上依旧残留着节日的热闹氛围，灯火通明，喜气洋洋。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "奇尔沙治提着手提包，脸上虽然表情一如往常，但眼中难掩满足之色。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -99,10 +99,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "是吗？你也能享受宴会真是太好了。",
 			typewriter = {
 				speed = 0.05,
@@ -114,10 +114,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "说到宴会，奇尔沙治，你今天的穿搭很适合宴会呢。",
 			typewriter = {
 				speed = 0.05,
@@ -125,14 +125,14 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "听到我主动提及服装，奇尔沙治的语气中略带着骄傲，开始打量着自己的穿着。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -167,14 +167,14 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "奇尔沙治抬起头看向我。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -195,14 +195,14 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "说完，奇尔沙治正想追上我，却突然停下脚步。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -237,14 +237,14 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "奇尔沙治一手提着手提袋，一手有些笨拙地调整着鞋子，看起来有些困难。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -265,11 +265,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "需要我帮忙吗？",
 			typewriter = {
 				speed = 0.05,
@@ -296,11 +296,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "但是你这样也很不方便吧。",
 			typewriter = {
 				speed = 0.05,
@@ -342,11 +342,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "我们找个地方坐下来调整吧。",
 			typewriter = {
 				speed = 0.05,
@@ -369,12 +369,12 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "而且现在也不太方便走路……",
 			typewriter = {
@@ -387,11 +387,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "那我来帮忙吧。",
 			typewriter = {
 				speed = 0.05,
@@ -414,14 +414,14 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "握住了奇尔沙治的手，她的身体也轻轻靠了过来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -442,14 +442,14 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "她低声呢喃，仿佛在自言自语。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -460,10 +460,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你说什么？",
 			typewriter = {
 				speed = 0.05,
@@ -485,28 +485,28 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "调整好鞋子后，奇尔沙治依然没有松开我的手。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "两人继续走着，交换着晚宴后的种种感受。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -517,10 +517,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "对了，奇尔沙治，新年你有什么愿望吗？",
 			typewriter = {
 				speed = 0.05,
@@ -546,10 +546,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "这的确很像是你会说的话。",
 			typewriter = {
 				speed = 0.05,
@@ -561,10 +561,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "不过你有没有想过，许一个只属于自己的愿望呢？",
 			typewriter = {
 				speed = 0.05,
@@ -586,14 +586,14 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "奇尔沙治陷入了沉思，片刻后抬起头，眼中闪烁着不同以往的光芒。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -604,10 +604,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "想到了吗？",
 			typewriter = {
 				speed = 0.05,
@@ -615,14 +615,14 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "奇尔沙治点了点头，随后又摇了摇头。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -657,28 +657,28 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "接着，我感到肩膀上传来一阵重量，低头看去，发现奇尔沙治靠在了我的肩上。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199042,
 			nameColor = "#A9F548FF",
 			say = "听着她平稳的呼吸声，从奇尔沙治嘴角淡淡的笑意来看，她应该很满意自己许下的愿望吧。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -689,10 +689,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "新年快乐，奇尔沙治。",
 			typewriter = {
 				speed = 0.05,
@@ -704,10 +704,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_302",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 199042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "愿你的愿望都能实现。",
 			typewriter = {
 				speed = 0.05,

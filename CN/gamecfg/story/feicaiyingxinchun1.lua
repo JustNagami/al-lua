@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "FEICAIYINGXINCHUN1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "FEICAIYINGXINCHUN1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"飞彩迎新春\n\n<size=45>一　春风送暖</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_102",
-			say = "新年前夕的港区后街——",
+			side = 2,
 			bgmDelay = 2,
 			bgm = "main-chunjie3",
+			nameColor = "#A9F548FF",
+			say = "新年前夕的港区后街——",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -49,10 +49,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_102",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊，指挥官~过年好呀。",
 			painting = {
 				alpha = 0.3,
@@ -77,10 +77,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_102",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "真是好巧，居然在这里碰到了指挥官。其实原本我正打算去指挥室找你呢。",
 			painting = {
 				alpha = 0.3,
@@ -92,12 +92,12 @@ return {
 			}
 		},
 		{
-			actor = 506020,
 			side = 2,
 			bgName = "star_level_bg_102",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 506020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过，指挥官是在巡视港区吗？",
 			painting = {
 				alpha = 0.3,
@@ -112,10 +112,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_102",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "明明假期将至，事务还是如此繁忙……真辛苦啊。",
 			painting = {
 				alpha = 0.3,
@@ -175,8 +175,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -204,8 +204,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -233,8 +233,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_102",
 			say = "嗯？说来听听？",
 			typewriter = {
@@ -246,10 +246,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_102",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是这样的……指挥官，我想扩建一下烟花工坊！",
 			painting = {
 				alpha = 0.3,
@@ -264,10 +264,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_102",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "春节本来就应该是大家聚在一起的热热闹闹的节日嘛。",
 			painting = {
 				alpha = 0.3,
@@ -279,12 +279,12 @@ return {
 			}
 		},
 		{
-			actor = 506020,
 			side = 2,
 			bgName = "star_level_bg_102",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 506020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而绚烂的烟花则是装点春节气氛的首选~",
 			painting = {
 				alpha = 0.3,
@@ -299,10 +299,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_102",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "港区现在虽然也有烟花工坊，不过能生产的烟花样式实在是有些单一。",
 			painting = {
 				alpha = 0.3,
@@ -317,10 +317,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_102",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以我想扩建一下烟花工坊，生产一些新款式的烟花，指挥官觉得怎么样呢？",
 			painting = {
 				alpha = 0.3,
@@ -332,8 +332,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_102",
 			say = "其实刚刚在巡视有些冷清的港区的时候，我已经在考虑这件事了。",
 			typewriter = {
@@ -342,8 +342,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_102",
 			say = "毕竟一提到春节，想到的自然便是鞭炮齐鸣礼花腾空的热闹场面。",
 			typewriter = {
@@ -352,8 +352,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_102",
 			say = "不过稍微有些吃惊，居然是华甲先提出来的这件事……没想到文静的她会喜欢爆炸与烟火。",
 			typewriter = {
@@ -365,10 +365,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_102",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，我可是很喜欢各种有趣又刺激的活动的哦？",
 			painting = {
 				alpha = 0.3,
@@ -380,12 +380,12 @@ return {
 			}
 		},
 		{
-			actor = 506020,
 			side = 2,
 			bgName = "star_level_bg_102",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 506020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "既然你同意了，那事不宜迟，咱们来一起做些准备吧~",
 			painting = {
 				alpha = 0.3,

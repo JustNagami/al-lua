@@ -23,9 +23,9 @@ function var_0_1.SetArgs(arg_2_0, arg_2_1, arg_2_2)
 	arg_2_0._atkAttrType = arg_2_0._tempData.arg_list.attack_attribute
 	arg_2_0._damage = arg_2_0._tempData.arg_list.damage
 	arg_2_0._forgeTmp = {
-		random_damage_rate = 0,
-		antisub_enhancement = 0,
 		ammo_type = 1,
+		antisub_enhancement = 0,
+		random_damage_rate = 0,
 		damage_type = {
 			1,
 			1,

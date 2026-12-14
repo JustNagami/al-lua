@@ -6,9 +6,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_525",
 			factiontag = "飓风海盗团",
 			dir = 1,
+			bgName = "star_level_bg_525",
 			bgm = "theme-tempest-up",
 			actor = 9600050,
 			nameColor = "#FEF15E",
@@ -22,17 +22,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,11 +40,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "飓风海盗团",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#FEF15E",
 			say = "你们看对面小队指挥官身上的气息……是不是有点眼熟？",
 			painting = {
@@ -111,11 +111,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "飓风海盗团",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#FEF15E",
 			say = "都是误会——",
 			painting = {
@@ -232,11 +232,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "飓风海盗团",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#FEF15E",
 			say = "我们在过去曾是一群在海上自由自在，偶尔小奸小恶一下的海盗。",
 			painting = {
@@ -303,11 +303,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "飓风海盗团",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#FEF15E",
 			say = "就在我们吃饭的时候，街道各处瞬间就乱成了一团。",
 			painting = {
@@ -464,11 +464,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呃……怎么说呢，明明应该是一个感人至深的悲伤故事。",
@@ -482,11 +482,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "为什么我感觉这么……好笑。",
@@ -500,11 +500,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "算啦，行侠仗义也是勇者分内之事！",
@@ -518,11 +518,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "之前从守望要塞里也拿了不少。不就是钱嘛，我们现在有的是~",
@@ -536,11 +536,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "给，你们看这些够不够？",
@@ -554,8 +554,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			say = "抚顺故作潇洒地拿出了一袋金币，重重的摔在地上。",
 			typewriter = {
@@ -582,11 +582,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "飓风海盗团",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#FEF15E",
 			say = "我……从没见过这种钱币。",
 			painting = {
@@ -617,11 +617,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "假、假钱？！这可是货真价实的王国金币啊？！",
@@ -635,8 +635,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

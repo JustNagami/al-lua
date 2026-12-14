@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_321",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "推开门的那一刻，映入眼帘的景象无论看多少次都让人震撼——",
+			bgName = "star_level_bg_321",
 			bgm = "story-richang-relax",
+			say = "推开门的那一刻，映入眼帘的景象无论看多少次都让人震撼——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_321",
 			hidePaintObj = true,
 			say = "画稿堆得像小山一样高，各种素材从桌面漫到地板，颜料管散落其间，像是风暴过后的现场。",
@@ -71,10 +71,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哎呀，这可是艺术家的日常~☆",
 			typewriter = {
 				speed = 0.05,
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_321",
 			hidePaintObj = true,
 			say = "拉斐尔取出画稿，一张张铺陈在地上——很快，整个房间的地面都被画纸覆盖。",
@@ -109,10 +109,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错~♪从各种角度，各种光线，各种状态下的指挥官！",
 			typewriter = {
 				speed = 0.05,
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_321",
 			hidePaintObj = true,
 			say = "看着这么多自己的画像铺满地面，这种感觉既壮观，又有点……微妙……",
@@ -173,10 +173,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我答不上来……明明每天都想画您，每天都观察您，结果画出来的都是这种生硬的东西！",
 			typewriter = {
 				speed = 0.05,
@@ -197,8 +197,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_321",
 			hidePaintObj = true,
 			say = "我沉默地看着满地的画稿，拉斐尔盯着我的侧脸，眼神从沮丧渐渐变得专注起来。",
@@ -211,10 +211,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，您现在在想什么？",
 			typewriter = {
 				speed = 0.05,
@@ -248,12 +248,12 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "您在心疼我吗？",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我……要怎么帮你？",
 			typewriter = {
 				speed = 0.05,
@@ -288,10 +288,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……没错。",
 			typewriter = {
 				speed = 0.05,
@@ -302,10 +302,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这个表情！这个表情就很有情感！",
 			typewriter = {
 				speed = 0.05,
@@ -313,8 +313,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_321",
 			hidePaintObj = true,
 			say = "她猛地凑近我的脸，几乎要贴到脸上来，吓得我往后一仰。",
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_321",
 			hidePaintObj = true,
 			say = "她拿出随身携带的素描本，飞快地画了几笔，然后蹲在地上翻找起来。",
@@ -351,10 +351,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这个瞬间的色调应该再暖一点……您刚才眼里的光，是那种很温柔的琥珀色……",
 			typewriter = {
 				speed = 0.05,
@@ -378,10 +378,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不……还是不对……",
 			typewriter = {
 				speed = 0.05,
@@ -389,8 +389,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_321",
 			hidePaintObj = true,
 			say = "拉斐尔把素描本合上，整个人往后一倒，躺在满地的画稿上。",
@@ -403,10 +403,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "画出来的和感受到的，中间隔着好远好远的距离。",
 			typewriter = {
 				speed = 0.05,
@@ -417,10 +417,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "明明您刚才看我的时候，我心里“咚”地跳了一下，可画出来就只剩一个表情符号了。",
 			typewriter = {
 				speed = 0.05,
@@ -444,10 +444,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……问题在于，我不知道怎么把那种“咚”的感觉，放进画里。",
 			typewriter = {
 				speed = 0.05,
@@ -455,8 +455,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_321",
 			hidePaintObj = true,
 			say = "房间里又安静了下来，只有窗外的风偶尔吹动画纸，发出轻微的沙沙声。",
@@ -469,10 +469,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "原来如此……！我想通了，我是天才~☆天才~☆",
 			typewriter = {
 				speed = 0.05,
@@ -480,8 +480,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_321",
 			hidePaintObj = true,
 			say = "拉斐尔愣了几秒，然后——猛地站起来，眼睛越来越亮。",
@@ -494,10 +494,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我没法画出来，是因为我一直只是在观察您，没有真正体验和您在一起的感觉！",
 			typewriter = {
 				speed = 0.05,
@@ -508,10 +508,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "既然让我产生“咚”的感觉的人是指挥官——",
 			typewriter = {
 				speed = 0.05,
@@ -522,10 +522,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那只要多和指挥官待在一起，多感受那种“咚”，问题不就解决了？",
 			typewriter = {
 				speed = 0.05,
@@ -549,10 +549,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以指挥官要陪我出去玩！体验和您在一起的感觉！直到那种“咚”的感觉多到满出来为止~♪",
 			typewriter = {
 				speed = 0.05,
@@ -563,10 +563,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "您说了要帮我的！现在不能反悔哦！",
 			typewriter = {
 				speed = 0.05,
@@ -574,8 +574,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_321",
 			hidePaintObj = true,
 			say = "她握住我的手，手心温热，力道大得有点不讲道理。但那双眼睛里的光芒，正明晃晃地闪耀着。",

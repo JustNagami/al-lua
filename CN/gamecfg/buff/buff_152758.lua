@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "减速",
 	time = 0.5,
+	name = "减速",
+	init_effect = "",
 	picture = "",
 	desc = "减速回复",
 	stack = 1,

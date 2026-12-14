@@ -18,8 +18,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 1013142,
+				target = "TargetSelf",
 				countType = 13141
 			}
 		},
@@ -41,8 +41,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 1013142,
+				target = "TargetSelf",
 				countType = 13142
 			}
 		}
@@ -60,12 +60,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 1013142,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "后排队友受伤计数触发",
 	stack = 10,
-	id = 1013142,
+	color = "yellow",
 	icon = 13140,
 	last_effect = ""
 }

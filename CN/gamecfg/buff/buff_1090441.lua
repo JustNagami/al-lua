@@ -14,8 +14,8 @@ return {
 			},
 			arg_list = {
 				group = 1090440,
-				attr = "damageRatioByAmmoType_2",
-				number = 0.15
+				number = 0.15,
+				attr = "damageRatioByAmmoType_2"
 			}
 		}
 	},
@@ -28,8 +28,8 @@ return {
 				},
 				arg_list = {
 					group = 1090440,
-					attr = "damageRatioByAmmoType_2",
-					number = 0.15
+					number = 0.15,
+					attr = "damageRatioByAmmoType_2"
 				}
 			}
 		}
@@ -43,8 +43,8 @@ return {
 				},
 				arg_list = {
 					group = 1090440,
-					attr = "damageRatioByAmmoType_2",
-					number = 0.172
+					number = 0.172,
+					attr = "damageRatioByAmmoType_2"
 				}
 			}
 		}
@@ -58,8 +58,8 @@ return {
 				},
 				arg_list = {
 					group = 1090440,
-					attr = "damageRatioByAmmoType_2",
-					number = 0.194
+					number = 0.194,
+					attr = "damageRatioByAmmoType_2"
 				}
 			}
 		}
@@ -73,8 +73,8 @@ return {
 				},
 				arg_list = {
 					group = 1090440,
-					attr = "damageRatioByAmmoType_2",
-					number = 0.216
+					number = 0.216,
+					attr = "damageRatioByAmmoType_2"
 				}
 			}
 		}
@@ -88,8 +88,8 @@ return {
 				},
 				arg_list = {
 					group = 1090440,
-					attr = "damageRatioByAmmoType_2",
-					number = 0.238
+					number = 0.238,
+					attr = "damageRatioByAmmoType_2"
 				}
 			}
 		}
@@ -103,8 +103,8 @@ return {
 				},
 				arg_list = {
 					group = 1090440,
-					attr = "damageRatioByAmmoType_2",
-					number = 0.26
+					number = 0.26,
+					attr = "damageRatioByAmmoType_2"
 				}
 			}
 		}
@@ -118,8 +118,8 @@ return {
 				},
 				arg_list = {
 					group = 1090440,
-					attr = "damageRatioByAmmoType_2",
-					number = 0.282
+					number = 0.282,
+					attr = "damageRatioByAmmoType_2"
 				}
 			}
 		}
@@ -133,8 +133,8 @@ return {
 				},
 				arg_list = {
 					group = 1090440,
-					attr = "damageRatioByAmmoType_2",
-					number = 0.304
+					number = 0.304,
+					attr = "damageRatioByAmmoType_2"
 				}
 			}
 		}
@@ -148,8 +148,8 @@ return {
 				},
 				arg_list = {
 					group = 1090440,
-					attr = "damageRatioByAmmoType_2",
-					number = 0.326
+					number = 0.326,
+					attr = "damageRatioByAmmoType_2"
 				}
 			}
 		}
@@ -163,20 +163,20 @@ return {
 				},
 				arg_list = {
 					group = 1090440,
-					attr = "damageRatioByAmmoType_2",
-					number = 0.35
+					number = 0.35,
+					attr = "damageRatioByAmmoType_2"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "MkV型穿甲弹",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 10904401,
+	time = 0,
 	picture = "",
 	desc = "穿甲弹伤害提高",
 	stack = 1,
-	id = 10904401,
+	color = "red",
 	icon = 2080,
 	last_effect = ""
 }

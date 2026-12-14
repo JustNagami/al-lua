@@ -1,17 +1,17 @@
 return {
-	id = "WORLD506B",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD506B",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 107090,
 			nameColor = "#a9f548",
 			side = 2,
-			bgm = "main-arbitrationsystem-theme",
 			dir = 1,
 			say = "指挥官……还有企业前辈！没想到能在这样的状况下与你们汇合！",
+			bgm = "main-arbitrationsystem-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -40,8 +40,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107090,
 			dir = 1,
+			actor = 107090,
 			say = "大家都在努力战斗，我们舰队也不能拖后腿嘛~",
 			typewriter = {
 				speed = 0.05,
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "帮大忙了……不过，后勤舰队为会在这里？",
 			typewriter = {
 				speed = 0.05,
@@ -174,8 +174,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107060,
 			dir = 1,
+			actor = 107060,
 			say = "就算如此……维修舰如此接近前线也太危险了。",
 			typewriter = {
 				speed = 0.05,
@@ -307,8 +307,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "在这种不明情况下，身边有后勤舰队真是可靠。",
 			typewriter = {
 				speed = 0.05,
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "舰队谨慎前进，海域中心消失的塞壬主力也许就隐藏在奇异点之中……",
 			typewriter = {
 				speed = 0.05,

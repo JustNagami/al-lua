@@ -8,20 +8,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_explorer_room2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "艾普洛在镜子前转了个圈，裙摆轻轻扬起。",
+			bgName = "bg_project_explorer_room2",
 			bgm = "qe-ova-13",
+			say = "艾普洛在镜子前转了个圈，裙摆轻轻扬起。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,14 +29,14 @@ return {
 			}
 		},
 		{
-			actor = 3003,
 			nameColor = "#A9F548FF",
-			bgName = "bg_project_explorer_room2",
-			hidePaintObj = true,
-			actorName = "艾普洛",
 			side = 2,
-			say = "衣服——完美！头发——也没问题！今天状态满分！",
+			bgName = "bg_project_explorer_room2",
 			tbActor = true,
+			actor = 3003,
+			actorName = "艾普洛",
+			hidePaintObj = true,
+			say = "衣服——完美！头发——也没问题！今天状态满分！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -46,10 +46,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_project_explorer_room2",
-			actorName = "艾普洛",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3003,
-			nameColor = "#A9F548FF",
+			actorName = "艾普洛",
 			hidePaintObj = true,
 			say = "{tb}，我要出门上学啦~",
 			typewriter = {
@@ -61,10 +61,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_project_explorer_room2",
-			actorName = "艾普洛",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3003,
-			nameColor = "#A9F548FF",
+			actorName = "艾普洛",
 			hidePaintObj = true,
 			say = "咦？外面下雨了呢……得换上雨鞋才行。",
 			typewriter = {
@@ -89,10 +89,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_project_explorer_room2",
-			actorName = "艾普洛",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3003,
-			nameColor = "#A9F548FF",
+			actorName = "艾普洛",
 			hidePaintObj = true,
 			say = "我已经不是小孩子啦，一个人也能——",
 			typewriter = {
@@ -101,8 +101,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room2",
 			hidePaintObj = true,
 			say = "话说到一半，她突然顿了顿，眼珠一转似乎有了别的主意。",
@@ -115,10 +115,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_project_explorer_room2",
-			actorName = "艾普洛",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3003,
-			nameColor = "#A9F548FF",
+			actorName = "艾普洛",
 			hidePaintObj = true,
 			say = "嘿嘿，如果你能送我的话，那当然是一百个愿意啦！",
 			typewriter = {
@@ -143,10 +143,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_project_explorer_room2",
-			actorName = "艾普洛",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3003,
-			nameColor = "#A9F548FF",
+			actorName = "艾普洛",
 			hidePaintObj = true,
 			say = "好耶——！",
 			typewriter = {
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg4",
 			mode = 1,
+			bgName = "bg_project_explorer_cg4",
 			sequence = {
 				{
 					"",
@@ -164,17 +164,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -182,8 +182,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			say = "雨水在伞面上敲出细密的节奏。艾普洛穿着嫩黄色的雨衣，脚步轻快地跟在我身边。",
@@ -193,8 +193,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -205,8 +205,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -217,8 +217,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			say = "就这么走出一段路后，她忽然发现我落在后面，于是停下脚步，朝我伸出手。",
@@ -265,8 +265,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -277,8 +277,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -302,8 +302,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -314,8 +314,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			say = "她朝我走近一步，手依然伸着，语气带着不容拒绝的期待。",
@@ -325,8 +325,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			say = "我无奈地摇了摇头，随后回握住她的手。",
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			say = "女孩的指尖沾着冰凉的雨水，掌心却温暖又柔软，此刻毫无保留地贴了过来。",
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -371,8 +371,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg4",
 			hidePaintObj = true,
 			say = "雨声簌簌，她的笑声清亮跃动，如同雨幕中最明快的一串音符。",

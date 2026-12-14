@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "XIONGYINGDEXUSHIGE21",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "XIONGYINGDEXUSHIGE21",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_roma_7",
-			stopbgm = true,
-			soundeffect = "event:/battle/boom2",
-			bgm = "story-roma-inside",
 			nameColor = "#A9F548FF",
+			bgm = "story-roma-inside",
+			soundeffect = "event:/battle/boom2",
+			stopbgm = true,
 			hidePaintObj = true,
+			bgName = "bg_roma_7",
 			say = "轰————————！",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -85,9 +85,9 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_roma_7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 601080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊真是的——这些敌人怎么打都打不完啊！",
 			painting = {
 				alpha = 0.3,
@@ -102,9 +102,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_roma_7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 601080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "尤其是天上的那些大鸟真烦！虽然没有远程攻击手段，但是我们也没有舰载机去处理！",
 			painting = {
 				alpha = 0.3,
@@ -119,9 +119,9 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_roma_7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "战况不妙……这么下去不是个办法，立刻寻找撤退路线！",
 			painting = {
 				alpha = 0.3,
@@ -136,9 +136,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_roma_7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 601090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "西边的那个岛怎么样？周围没看到敌人，地表还被密林覆盖。",
 			painting = {
 				alpha = 0.3,
@@ -153,9 +153,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_roma_7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 601090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只要能逃上去的话，幽灵舰队和幽灵鸟都拿我们没办法了。",
 			painting = {
 				alpha = 0.3,
@@ -170,9 +170,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_roma_7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 601080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那个位置……很不错！不过我们得首先突出眼前的重围才行！",
 			painting = {
 				alpha = 0.3,
@@ -187,9 +187,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_roma_7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "要逃跑的话，拉出足够的烟雾就行吧？就交给我吧——",
 			painting = {
 				alpha = 0.3,
@@ -204,9 +204,9 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_roma_7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "接招————！",
 			painting = {
 				alpha = 0.3,
@@ -221,14 +221,14 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_roma_7",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "达·芬奇浮出水面，向前方的水面抛出了某个物体。",
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_01",
-					center = true
+					active = true
 				}
 			},
 			painting = {
@@ -241,8 +241,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -286,9 +286,9 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_roma_7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "就是现在，大家停止开火，抓紧时间撤退了！",
 			painting = {
 				alpha = 0.3,
@@ -303,8 +303,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_roma_7",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "借助烟雾的掩护，众人顺利逃入了岛上的密林中。",
 			effects = {
 				{
@@ -321,17 +321,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -358,9 +358,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_roma_7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 601080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼……好险。这下总算安全了。",
 			painting = {
 				alpha = 0.3,
@@ -375,9 +375,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_roma_7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 601080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "达·芬奇，你刚才扔出去的是什么东西啊？",
 			painting = {
 				alpha = 0.3,
@@ -392,9 +392,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_roma_7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 601080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怎么突然变成了那么夸张的大机器！然后呼啦，整片海域就都被烟雾填满了！",
 			painting = {
 				alpha = 0.3,
@@ -409,9 +409,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_roma_7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 601090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "简直就像什么魔法道具一样……",
 			painting = {
 				alpha = 0.3,
@@ -426,9 +426,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_roma_7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这个……我也不清楚。原本我准备的只是一个能发射烟雾的诱饵而已。",
 			painting = {
 				alpha = 0.3,
@@ -443,9 +443,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_roma_7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过…………我好像有了一个想法，如果能验证的话……",
 			painting = {
 				alpha = 0.3,
@@ -476,9 +476,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_roma_7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你们快站到我的身后来！如果我的猜想是正确的话……",
 			painting = {
 				alpha = 0.3,
@@ -493,10 +493,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_roma_7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			blackBg = true,
 			actor = 608020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "接下来就要有有趣的事发生了————",
 			painting = {
 				alpha = 0.3,

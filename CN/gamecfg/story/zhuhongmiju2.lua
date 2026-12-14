@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"朱红迷局\n\n<size=45>阴云之下</size>",
@@ -14,12 +14,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_bsmlevel",
 			hidePaintObj = true,
-			say = "阴云之下，猎手与猎物正在海面上疾驰着。",
 			bgm = "bsm-3",
+			say = "阴云之下，猎手与猎物正在海面上疾驰着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -68,10 +68,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FF9B93",
 			actor = 207020,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "果然和预期的一样，这家伙是不会束手就擒的。",
 			typewriter = {
 				speed = 0.05,
@@ -82,10 +82,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FF9B93",
 			actor = 207020,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "想要拦截这个怪物，必须得先减慢她的航速。",
 			typewriter = {
 				speed = 0.05,
@@ -96,10 +96,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FF9B93",
 			actor = 207020,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "剑鱼818中队出击！目标，{namecode:435:俾斯麦}！",
 			typewriter = {
 				speed = 0.05,
@@ -112,28 +112,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_bsmlevel",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -206,12 +206,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_story_bsmlevel",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -273,10 +273,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 900262,
 			nameColor = "#FF9B93",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "以女王的名义，请你立刻解除武装，与我们返回皇家，接受应有的审判——",
 			typewriter = {
 				speed = 0.05,
@@ -313,10 +313,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……这里不需要你们插手。",
 			typewriter = {
 				speed = 0.05,
@@ -337,12 +337,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_story_bsmlevel",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -417,10 +417,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:435:俾斯麦}阁下，久等了，您没事吧？",
 			typewriter = {
 				speed = 0.05,
@@ -431,10 +431,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:441:腓特烈}和……你是……？",
 			typewriter = {
 				speed = 0.05,
@@ -445,10 +445,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:161:天城}。阁下不记得我了么？",
 			typewriter = {
 				speed = 0.05,
@@ -459,10 +459,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "重樱的……{namecode:161:天城}。{namecode:91:赤城}的……姐姐？",
 			typewriter = {
 				speed = 0.05,
@@ -473,10 +473,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你身后的那支黑色舰队是……？",
 			typewriter = {
 				speed = 0.05,
@@ -500,10 +500,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你已经安全了哦，{namecode:435:俾斯麦}阁下。",
 			typewriter = {
 				speed = 0.05,
@@ -514,10 +514,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我已经……安全了？",
 			typewriter = {
 				speed = 0.05,
@@ -525,8 +525,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_bsmlevel",
 			hidePaintObj = true,
 			say = "{namecode:435:俾斯麦}口中缓缓重复着这个词，似乎在细细品味它的味道。",
@@ -562,8 +562,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_bsmlevel",
 			hidePaintObj = true,
 			say = "{namecode:435:俾斯麦}的视线划过测试者，划过{namecode:161:天城}，划过{namecode:440:腓特烈大帝}，最后停留在舰装之中散发着漆黑光芒的心智魔方上。",
@@ -576,10 +576,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵……",
 			typewriter = {
 				speed = 0.05,
@@ -603,10 +603,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:441:腓特烈}，你亲自带人来救我，改变我在“围剿{namecode:435:俾斯麦}”事件中的最终命运——就是你的救援计划么？",
 			typewriter = {
 				speed = 0.05,
@@ -643,10 +643,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "因为这与我们的约定不同。",
 			typewriter = {
 				speed = 0.05,
@@ -670,10 +670,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以——这不是现实，对么？",
 			typewriter = {
 				speed = 0.05,
@@ -697,10 +697,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:435:俾斯麦}阁下……您究竟在说什么？",
 			typewriter = {
 				speed = 0.05,
@@ -724,10 +724,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "就让现实如此发展下去不好么？",
 			typewriter = {
 				speed = 0.05,
@@ -738,10 +738,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "人生路漫漫。回首过往，难免有尴尬、有遗憾、有血泪……更有错误。",
 			typewriter = {
 				speed = 0.05,
@@ -752,10 +752,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "然而，过去是未来的基石。",
 			typewriter = {
 				speed = 0.05,
@@ -779,10 +779,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不管这件事是尴尬，是遗憾，是血泪，亦或是错误。",
 			typewriter = {
 				speed = 0.05,
@@ -793,10 +793,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们能做的，都只有接受它。接受过去，才能真正迈向未来。",
 			typewriter = {
 				speed = 0.05,
@@ -804,8 +804,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_bsmlevel",
 			hidePaintObj = true,
 			say = "{namecode:435:俾斯麦}一边说着，一边让主炮开始了蓄能。",
@@ -815,8 +815,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_bsmlevel",
 			hidePaintObj = true,
 			say = "不祥的黑色光芒在炮口集中着，汇聚而成了一个微小的“点”。",
@@ -855,10 +855,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "就如同过去那般——测试者，我将用这股力量，再次粉碎你的舰队！",
 			typewriter = {
 				speed = 0.05,
@@ -869,10 +869,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而后——迎接我的终局！",
 			typewriter = {
 				speed = 0.05,
@@ -880,8 +880,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_bsmlevel",
 			hidePaintObj = true,
 			say = "黑色的光芒自微小的“点”中倾泻而出。吞没了冷漠的测试者，吞没了不解的{namecode:161:天城}，吞没了微笑的{namecode:440:腓特烈大帝}，亦吞没了操纵之人。",
@@ -891,28 +891,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "革律翁",
+			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "▁▂▃▄▅▆▇███*猛烈的咆哮*██▌",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -934,10 +934,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……看来，这里才是现实呢。",
 			typewriter = {
 				speed = 0.05,
@@ -954,10 +954,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你看……接受了过去，才有未来。",
 			typewriter = {
 				speed = 0.05,
@@ -968,10 +968,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "——更美好的未来。",
 			typewriter = {
 				speed = 0.05,

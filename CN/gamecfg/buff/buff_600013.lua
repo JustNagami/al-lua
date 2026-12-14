@@ -1,12 +1,12 @@
 return {
-	icon = 600013,
 	name = "",
 	time = 12,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 600013,
-	picture = "",
+	icon = 600013,
 	last_effect = "Darkness",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffCleanse",
@@ -26,8 +26,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_1_T_1",
-				number = 1
+				number = 1,
+				attr = "DMG_FROM_TAG_1_T_1"
 			}
 		},
 		{
@@ -37,8 +37,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_1_T_2",
-				number = 1
+				number = 1,
+				attr = "DMG_FROM_TAG_1_T_2"
 			}
 		},
 		{
@@ -48,8 +48,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_1_T_3",
-				number = 1
+				number = 1,
+				attr = "DMG_FROM_TAG_1_T_3"
 			}
 		},
 		{
@@ -59,8 +59,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_1_T_18",
-				number = 1
+				number = 1,
+				attr = "DMG_FROM_TAG_1_T_18"
 			}
 		},
 		{
@@ -70,8 +70,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_1_T_19",
-				number = 1
+				number = 1,
+				attr = "DMG_FROM_TAG_1_T_19"
 			}
 		},
 		{
@@ -81,8 +81,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_1_T_20",
-				number = 1
+				number = 1,
+				attr = "DMG_FROM_TAG_1_T_20"
 			}
 		},
 		{
@@ -92,8 +92,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_2_T_1",
-				number = 1
+				number = 1,
+				attr = "DMG_FROM_TAG_2_T_1"
 			}
 		},
 		{
@@ -103,8 +103,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_2_T_2",
-				number = 1
+				number = 1,
+				attr = "DMG_FROM_TAG_2_T_2"
 			}
 		},
 		{
@@ -114,8 +114,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_2_T_3",
-				number = 1
+				number = 1,
+				attr = "DMG_FROM_TAG_2_T_3"
 			}
 		},
 		{
@@ -125,8 +125,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_2_T_18",
-				number = 1
+				number = 1,
+				attr = "DMG_FROM_TAG_2_T_18"
 			}
 		},
 		{
@@ -136,8 +136,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_2_T_19",
-				number = 1
+				number = 1,
+				attr = "DMG_FROM_TAG_2_T_19"
 			}
 		},
 		{
@@ -147,8 +147,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_2_T_20",
-				number = 1
+				number = 1,
+				attr = "DMG_FROM_TAG_2_T_20"
 			}
 		},
 		{
@@ -158,8 +158,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_4_T_1",
-				number = 1
+				number = 1,
+				attr = "DMG_FROM_TAG_4_T_1"
 			}
 		}
 	}

@@ -15,29 +15,29 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 5,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 5,
 								setAI = 70277
 							},
 							{
-								switchType = 1,
+								switchParam = 50,
 								dive = "STATE_FLOAT",
 								switchTo = 2,
 								index = 1,
-								switchParam = 50,
+								switchType = 1,
 								addWeapon = {
 									3733,
 									3733
 								}
 							},
 							{
-								switchParam = -120,
+								switchType = 4,
 								dive = "STATE_RETREAT",
 								switchTo = 3,
 								index = 2,
-								switchType = 4
+								switchParam = -120
 							},
 							{
 								index = 3,
@@ -64,29 +64,29 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 5,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 5,
 								setAI = 70277
 							},
 							{
-								switchType = 1,
+								switchParam = 50,
 								dive = "STATE_FLOAT",
 								switchTo = 2,
 								index = 1,
-								switchParam = 50,
+								switchType = 1,
 								addWeapon = {
 									3733,
 									3733
 								}
 							},
 							{
-								switchParam = -120,
+								switchType = 4,
 								dive = "STATE_RETREAT",
 								switchTo = 3,
 								index = 2,
-								switchType = 4
+								switchParam = -120
 							},
 							{
 								index = 3,
@@ -109,29 +109,29 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 5,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 5,
 								setAI = 70277
 							},
 							{
-								switchType = 1,
+								switchParam = 50,
 								dive = "STATE_FLOAT",
 								switchTo = 2,
 								index = 1,
-								switchParam = 50,
+								switchType = 1,
 								addWeapon = {
 									3733,
 									3733
 								}
 							},
 							{
-								switchParam = -120,
+								switchType = 4,
 								dive = "STATE_RETREAT",
 								switchTo = 3,
 								index = 2,
-								switchType = 4
+								switchParam = -120
 							},
 							{
 								index = 3,
@@ -158,29 +158,29 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 5,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 5,
 								setAI = 70277
 							},
 							{
-								switchType = 1,
+								switchParam = 50,
 								dive = "STATE_FLOAT",
 								switchTo = 2,
 								index = 1,
-								switchParam = 50,
+								switchType = 1,
 								addWeapon = {
 									3733,
 									3733
 								}
 							},
 							{
-								switchParam = -120,
+								switchType = 4,
 								dive = "STATE_RETREAT",
 								switchTo = 3,
 								index = 2,
-								switchType = 4
+								switchParam = -120
 							},
 							{
 								index = 3,
@@ -203,29 +203,29 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 5,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 5,
 								setAI = 70277
 							},
 							{
-								switchType = 1,
+								switchParam = 50,
 								dive = "STATE_FLOAT",
 								switchTo = 2,
 								index = 1,
-								switchParam = 50,
+								switchType = 1,
 								addWeapon = {
 									3733,
 									3733
 								}
 							},
 							{
-								switchParam = -120,
+								switchType = 4,
 								dive = "STATE_RETREAT",
 								switchTo = 3,
 								index = 2,
-								switchType = 4
+								switchParam = -120
 							},
 							{
 								index = 3,
@@ -248,29 +248,29 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 5,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 5,
 								setAI = 70277
 							},
 							{
-								switchType = 1,
+								switchParam = 50,
 								dive = "STATE_FLOAT",
 								switchTo = 2,
 								index = 1,
-								switchParam = 50,
+								switchType = 1,
 								addWeapon = {
 									3733,
 									3733
 								}
 							},
 							{
-								switchParam = -120,
+								switchType = 4,
 								dive = "STATE_RETREAT",
 								switchTo = 3,
 								index = 2,
-								switchType = 4
+								switchParam = -120
 							},
 							{
 								index = 3,
@@ -282,8 +282,8 @@ return {
 			}
 		}
 	},
-	id = 201159,
-	name = "2024风帆二期活动 剧情战我方潜艇召唤",
 	cd = 0,
-	painting = 0
+	name = "2024风帆二期活动 剧情战我方潜艇召唤",
+	painting = 0,
+	id = 201159
 }

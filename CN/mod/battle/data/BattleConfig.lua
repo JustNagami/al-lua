@@ -184,48 +184,48 @@ var_0_0.WARNING_HP_RATE = 0.7
 var_0_0.WARNING_HP_RATE_MAIN = 0.3
 var_0_0.SKILL_BUTTON_DEFAULT_PREFERENCE = {}
 var_0_0.SKILL_BUTTON_DEFAULT_PREFERENCE[1] = {
-	x = 0.924,
 	scale = 1,
+	x = 0.924,
 	y = 0.135
 }
 var_0_0.SKILL_BUTTON_DEFAULT_PREFERENCE[2] = {
-	x = 0.81,
 	scale = 1,
+	x = 0.81,
 	y = 0.135
 }
 var_0_0.SKILL_BUTTON_DEFAULT_PREFERENCE[3] = {
-	x = 0.696,
 	scale = 1,
+	x = 0.696,
 	y = 0.135
 }
 var_0_0.SKILL_BUTTON_DEFAULT_PREFERENCE[4] = {
-	x = 0.58,
 	scale = 1,
+	x = 0.58,
 	y = 0.135
 }
 var_0_0.JOY_STICK_DEFAULT_PREFERENCE = {
-	x = 0.12,
 	scale = 1,
+	x = 0.12,
 	y = 0.183
 }
 var_0_0.AUTO_DEFAULT_PREFERENCE = {
-	x = 0.0625,
 	scale = 1,
+	x = 0.0625,
 	y = 0.925
 }
 var_0_0.DOT_CONFIG = {}
 var_0_0.DOT_CONFIG[1] = {
 	reduce = "igniteReduce",
-	shorten = "igniteShorten",
 	prolong = "igniteProlong",
+	shorten = "igniteShorten",
 	resist = "igniteResist",
 	enhance = "igniteEnhance",
 	hit = "ignite_accuracy"
 }
 var_0_0.DOT_CONFIG[2] = {
 	reduce = "floodingReduce",
-	shorten = "floodingShorten",
 	prolong = "floodingProlong",
+	shorten = "floodingShorten",
 	resist = "floodingResist",
 	enhance = "floodingEnhance",
 	hit = "flooding_accuracy"
@@ -234,8 +234,8 @@ var_0_0.DOT_CONFIG[10] = {}
 var_0_0.DOT_CONFIG[20516] = {}
 var_0_0.DOT_CONFIG_DEFAULT = {
 	reduce = 0,
-	shorten = 0,
 	prolong = 0,
+	shorten = 0,
 	resist = 0,
 	enhance = 0,
 	hit = 0
@@ -303,27 +303,27 @@ var_0_0.SONAR_DURATION_K = 0.1
 var_0_0.SONAR_INTERVAL_K = 0.1
 var_0_0.VAN_SONAR_PROPERTY = {
 	[ShipType.QuZhu] = {
-		maxRange = 100,
 		a = 2,
+		maxRange = 100,
 		minRange = 45,
 		b = 32
 	},
 	[ShipType.QingXun] = {
-		maxRange = 80,
 		a = 2.86,
+		maxRange = 80,
 		minRange = 30,
 		b = 0
 	},
 	[ShipType.DaoQuV] = {
-		maxRange = 100,
 		a = 2,
+		maxRange = 100,
 		minRange = 45,
 		b = 32
 	}
 }
 var_0_0.MAIN_SONAR_PROPERTY = {
-	maxRange = 15,
 	a = 24,
+	maxRange = 15,
 	minRange = 0
 }
 var_0_0.SUB_EXPOSE_LASTING_DURATION = 0.5
@@ -413,20 +413,20 @@ var_0_0.AIM_BIAS_MAX_RANGE_SUB = 25
 var_0_0.AIM_BIAS_ENEMY_INIT_TIME = 1.5
 var_0_0.FLEET_ATTR_CAP = {
 	kuangsanshuliang = 3,
-	shenpanzhijian = 6,
-	yuanchou = 9,
-	Judgement = 12,
+	huohun = 5,
 	YumiaManaFlow = 10,
+	Judgement = 12,
+	shenpanzhijian = 6,
 	kuangsanshijian = 50,
 	ReisalinAP = 99,
 	KansasSP = 3,
 	YumiaMANA = 100,
-	huohun = 5
+	yuanchou = 9
 }
 var_0_0.TARGET_SELECT_PRIORITY = {
-	C14_1 = 10,
-	leastHP = 998,
 	QEM_highlight = 99,
+	leastHP = 998,
+	C14_1 = 10,
 	C14_highlight = 11,
 	farthest = 999,
 	highlight = 99,
@@ -442,15 +442,15 @@ var_0_0.EQUIPMENT_ACTIVE_LIMITED_BY_TYPE = {
 }
 var_0_0.TRIGGER_PRIORITY = {
 	[ys.Battle.BattleConst.BuffEffectType.ON_TAKE_DAMAGE] = {
+		BattleBuffCastSkillDamageCount = 25,
 		BattleBuffRecordShield = 20,
-		BattleBuffBarrier = 20,
 		BattleBuffShield = 20,
 		BattleBuffLockHealth = 10,
 		BattleBuffOverHealingShield = 20,
-		BattleBuffRecoilShield = 19,
+		BattleBuffBarrier = 20,
 		BattleBuffCount = 30,
 		BattleBuffHPLink = 15,
-		BattleBuffCastSkillDamageCount = 25
+		BattleBuffRecoilShield = 19
 	}
 }
 var_0_0.TRIGGER_PRIORITY_LOWEST = 99

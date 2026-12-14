@@ -25,11 +25,11 @@ pg.base.island_fish = {}
 
 ;(function()
 	pg.base.island_fish[5001] = {
-		item_id = 5001,
 		name = "贝壳",
-		unit_id = 302500,
-		qte_effect = "fish_1",
+		item_id = 5001,
 		id = 5001,
+		qte_effect = "fish_1",
+		unit_id = 302500,
 		rarity = 1,
 		hard = 1,
 		bite_time = {
@@ -38,11 +38,11 @@ pg.base.island_fish = {}
 		}
 	}
 	pg.base.island_fish[5002] = {
-		item_id = 5002,
 		name = "鲶鱼",
-		unit_id = 303300,
-		qte_effect = "fish_1",
+		item_id = 5002,
 		id = 5002,
+		qte_effect = "fish_1",
+		unit_id = 303300,
 		rarity = 1,
 		hard = 1,
 		bite_time = {
@@ -51,11 +51,11 @@ pg.base.island_fish = {}
 		}
 	}
 	pg.base.island_fish[5003] = {
-		item_id = 5003,
 		name = "鲤鱼",
-		unit_id = 302400,
-		qte_effect = "fish_2",
+		item_id = 5003,
 		id = 5003,
+		qte_effect = "fish_2",
+		unit_id = 302400,
 		rarity = 2,
 		hard = 2,
 		bite_time = {
@@ -64,11 +64,11 @@ pg.base.island_fish = {}
 		}
 	}
 	pg.base.island_fish[5004] = {
-		item_id = 5004,
 		name = "鲫鱼",
-		unit_id = 303400,
-		qte_effect = "fish_2",
+		item_id = 5004,
 		id = 5004,
+		qte_effect = "fish_2",
+		unit_id = 303400,
 		rarity = 2,
 		hard = 2,
 		bite_time = {
@@ -77,11 +77,11 @@ pg.base.island_fish = {}
 		}
 	}
 	pg.base.island_fish[5005] = {
-		item_id = 5005,
 		name = "小河虾",
-		unit_id = 302300,
-		qte_effect = "fish_3",
+		item_id = 5005,
 		id = 5005,
+		qte_effect = "fish_3",
+		unit_id = 302300,
 		rarity = 3,
 		hard = 5,
 		bite_time = {
@@ -90,11 +90,11 @@ pg.base.island_fish = {}
 		}
 	}
 	pg.base.island_fish[5006] = {
-		item_id = 5006,
 		name = "小龙虾",
-		unit_id = 302600,
-		qte_effect = "fish_3",
+		item_id = 5006,
 		id = 5006,
+		qte_effect = "fish_3",
+		unit_id = 302600,
 		rarity = 3,
 		hard = 5,
 		bite_time = {
@@ -103,11 +103,11 @@ pg.base.island_fish = {}
 		}
 	}
 	pg.base.island_fish[5007] = {
-		item_id = 5007,
 		name = "鲈鱼",
-		unit_id = 303800,
-		qte_effect = "fish_4",
+		item_id = 5007,
 		id = 5007,
+		qte_effect = "fish_4",
+		unit_id = 303800,
 		rarity = 3,
 		hard = 8,
 		bite_time = {
@@ -116,11 +116,11 @@ pg.base.island_fish = {}
 		}
 	}
 	pg.base.island_fish[5008] = {
-		item_id = 5008,
 		name = "螃蟹",
-		unit_id = 303100,
-		qte_effect = "fish_4",
+		item_id = 5008,
 		id = 5008,
+		qte_effect = "fish_4",
+		unit_id = 303100,
 		rarity = 4,
 		hard = 8,
 		bite_time = {
@@ -129,11 +129,11 @@ pg.base.island_fish = {}
 		}
 	}
 	pg.base.island_fish[5101] = {
-		item_id = 5101,
 		name = "鱿鱼",
-		unit_id = 302900,
-		qte_effect = "fish_2",
+		item_id = 5101,
 		id = 5101,
+		qte_effect = "fish_2",
+		unit_id = 302900,
 		rarity = 1,
 		hard = 2,
 		bite_time = {
@@ -142,11 +142,11 @@ pg.base.island_fish = {}
 		}
 	}
 	pg.base.island_fish[5102] = {
-		item_id = 5102,
 		name = "马鲛鱼",
-		unit_id = 303500,
-		qte_effect = "fish_2",
+		item_id = 5102,
 		id = 5102,
+		qte_effect = "fish_2",
+		unit_id = 303500,
 		rarity = 2,
 		hard = 2,
 		bite_time = {
@@ -155,11 +155,11 @@ pg.base.island_fish = {}
 		}
 	}
 	pg.base.island_fish[5103] = {
-		item_id = 5103,
 		name = "金枪鱼",
-		unit_id = 303000,
-		qte_effect = "fish_2",
+		item_id = 5103,
 		id = 5103,
+		qte_effect = "fish_2",
+		unit_id = 303000,
 		rarity = 3,
 		hard = 2,
 		bite_time = {
@@ -168,11 +168,11 @@ pg.base.island_fish = {}
 		}
 	}
 	pg.base.island_fish[5104] = {
-		item_id = 5104,
 		name = "三文鱼",
-		unit_id = 302700,
-		qte_effect = "fish_3",
+		item_id = 5104,
 		id = 5104,
+		qte_effect = "fish_3",
+		unit_id = 302700,
 		rarity = 3,
 		hard = 5,
 		bite_time = {
@@ -181,11 +181,11 @@ pg.base.island_fish = {}
 		}
 	}
 	pg.base.island_fish[5105] = {
-		item_id = 5105,
 		name = "红鲷鱼",
-		unit_id = 303600,
-		qte_effect = "fish_3",
+		item_id = 5105,
 		id = 5105,
+		qte_effect = "fish_3",
+		unit_id = 303600,
 		rarity = 1,
 		hard = 5,
 		bite_time = {
@@ -194,11 +194,11 @@ pg.base.island_fish = {}
 		}
 	}
 	pg.base.island_fish[5106] = {
-		item_id = 5106,
 		name = "黑鲷鱼",
-		unit_id = 303900,
-		qte_effect = "fish_4",
+		item_id = 5106,
 		id = 5106,
+		qte_effect = "fish_4",
+		unit_id = 303900,
 		rarity = 2,
 		hard = 8,
 		bite_time = {
@@ -207,11 +207,11 @@ pg.base.island_fish = {}
 		}
 	}
 	pg.base.island_fish[5107] = {
-		item_id = 5107,
 		name = "黄鳍金枪鱼",
-		unit_id = 303700,
-		qte_effect = "fish_4",
+		item_id = 5107,
 		id = 5107,
+		qte_effect = "fish_4",
+		unit_id = 303700,
 		rarity = 4,
 		hard = 8,
 		bite_time = {
@@ -220,11 +220,11 @@ pg.base.island_fish = {}
 		}
 	}
 	pg.base.island_fish[5108] = {
-		item_id = 5108,
 		name = "海参",
-		unit_id = 302800,
-		qte_effect = "fish_4",
+		item_id = 5108,
 		id = 5108,
+		qte_effect = "fish_4",
+		unit_id = 302800,
 		rarity = 4,
 		hard = 8,
 		bite_time = {

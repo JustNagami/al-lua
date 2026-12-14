@@ -3,8 +3,8 @@ return {
 	stages = {
 		{
 			stageIndex = 1,
-			backGroundStageID = 1,
 			timeCount = 180,
+			backGroundStageID = 1,
 			totalArea = {
 				-80,
 				20,
@@ -215,16 +215,16 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 1.5,
+									switchType = 1,
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 1.5,
 									setAI = 70252
 								},
 								{
-									index = 1,
 									switchType = 1,
 									switchTo = 2,
+									index = 1,
 									switchParam = 10,
 									addWeapon = {
 										3433101,
@@ -232,10 +232,10 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 2,
 									switchTo = 3,
 									index = 2,
-									switchParam = 2,
+									switchType = 1,
 									setAI = 75016,
 									addWeapon = {
 										3433103,
@@ -245,9 +245,9 @@ return {
 									}
 								},
 								{
-									index = 3,
 									switchType = 1,
 									switchTo = 4,
+									index = 3,
 									switchParam = 13,
 									removeWeapon = {
 										3433101,
@@ -255,10 +255,10 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 3,
 									switchTo = 1,
 									index = 4,
-									switchParam = 3,
+									switchType = 1,
 									setAI = 70252,
 									removeWeapon = {
 										3433103,

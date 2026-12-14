@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 111074,
-				target = "TargetSelf",
 				time = 1,
+				target = "TargetSelf",
 				quota = 1
 			}
 		},
@@ -29,8 +29,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 111074,
-				target = "TargetSelf",
-				time = 20
+				time = 20,
+				target = "TargetSelf"
 			}
 		}
 	},

@@ -1,19 +1,19 @@
 return {
-	id = "WORLD304E",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD304E",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 3,
 			side = 2,
-			actor = 900286,
-			nameColor = "#ff5c5c",
 			dir = 1,
 			blackBg = true,
-			say = "只依靠一种型号代行者有点不太够么，那稍微再增加点......",
 			bgm = "xinnong-2",
+			actor = 900286,
+			nameColor = "#ff5c5c",
+			say = "只依靠一种型号代行者有点不太够么，那稍微再增加点......",
 			flashin = {
 				delay = 0.1,
 				dur = 0.1,
@@ -33,12 +33,12 @@ return {
 			}
 		},
 		{
-			actor = 900287,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
 			blackBg = true,
+			actor = 900287,
+			actorName = "？？？",
 			say = "XIV，发现G的行踪了.......你这是在？别玩了，快回来。",
 			typewriter = {
 				speed = 0.05,
@@ -52,10 +52,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 900286,
-			nameColor = "#ff5c5c",
 			dir = 1,
 			blackBg = true,
+			actor = 900286,
+			nameColor = "#ff5c5c",
 			say = "终于抓到了么......代行者XIV「Equilibrium」，隐匿。",
 			typewriter = {
 				speed = 0.05,
@@ -67,16 +67,16 @@ return {
 			}
 		},
 		{
-			actor = 105140,
 			side = 2,
-			nameColor = "#a9f548",
-			say = "敌人的攻击突然全部停止了，不对！连敌人本身都消失了？",
 			dir = 1,
 			bgmDelay = 1,
 			bgm = "xinnong-3",
+			actor = 105140,
+			nameColor = "#a9f548",
+			say = "敌人的攻击突然全部停止了，不对！连敌人本身都消失了？",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -101,8 +101,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -129,8 +129,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			say = "这就是我刚才想说的能被这些奇怪塞壬近身的复杂原因......",
 			typewriter = {
 				speed = 0.05,
@@ -145,8 +145,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107380,
 			dir = 1,
+			actor = 107380,
 			say = "现在亲眼见到也不得不相信了，这些塞壬可能真的使用了某种光学隐身技术.......这就是仲裁机关么。",
 			typewriter = {
 				speed = 0.05,
@@ -160,11 +160,11 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
+			dir = 1,
+			voice = "event:/tb/26/tb-26",
 			actor = 900284,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "状态更新中：系统故障已经排除完毕，与主机的连接已恢复，请问是否要将作战记录发送至司令部？",
-			voice = "event:/tb/26/tb-26",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -208,8 +208,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			say = "不对劲......大家有在海面上看到任何战斗中被破坏的敌人残骸么？",
 			typewriter = {
 				speed = 0.05,
@@ -299,8 +299,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107090,
 			dir = 1,
+			actor = 107090,
 			say = "只要建立了前哨站，我们就可以进行就地维护了。大家再坚持一下，继续前进！",
 			typewriter = {
 				speed = 0.05,

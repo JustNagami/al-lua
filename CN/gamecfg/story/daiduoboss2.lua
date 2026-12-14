@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DAIDUOBOSS2",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DAIDUOBOSS2",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"战斗！皇家女仆队2nd\n\n<size=45>二　纽卡斯尔的秘策</size>",
@@ -19,16 +19,16 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_story_nepu2",
 			dir = 1,
 			bgmDelay = 2,
+			bgName = "bg_story_nepu2",
 			bgm = "battle-boss-5",
 			actor = 202040,
 			nameColor = "#a9f548",
 			say = "按照这种感觉开始应该没问题吧。不愧是主人的舰队，攻势好强…！",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -72,8 +72,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			actor = 202260,
 			dir = 1,
+			actor = 202260,
 			nameColor = "#a9f548",
 			say = "没问题吧？第一防线已经被突破了…",
 			typewriter = {
@@ -89,8 +89,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			actor = 202260,
 			dir = 1,
+			actor = 202260,
 			nameColor = "#a9f548",
 			say = "不会让人觉得“原来女仆队这么弱”吧…毕竟港区各个阵营的舰船那么多，果然还是应该一开始就全力作战才好吧？",
 			typewriter = {
@@ -122,8 +122,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			actor = 202040,
 			dir = 1,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "刚才的舰队攻势虽然强，不过可以感觉出还没有发挥出全力。如果我们全力迎击的话，主人也会立刻全力强攻吧…然后大概就会陷入混战了",
 			typewriter = {
@@ -187,8 +187,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			actor = 202040,
 			dir = 1,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "无论如何，比起突然放水或者突然强攻，还是一点点提升难度更合适一些……",
 			typewriter = {
@@ -204,8 +204,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			actor = 202040,
 			dir = 1,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "死缠烂打，纠缠到底…直到最后只剩下黛朵和主人——",
 			typewriter = {
@@ -221,8 +221,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			actor = 202040,
 			dir = 1,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "啊~主人…黛朵的主人……",
 			typewriter = {
@@ -299,12 +299,12 @@ return {
 			}
 		},
 		{
-			actor = 202190,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 202190,
+			nameColor = "#a9f548",
 			say = "咳咳，待在这边也没有意义了，让我们转移到下一个防线去吧",
 			typewriter = {
 				speed = 0.05,

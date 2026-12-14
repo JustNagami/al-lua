@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_project_tb_cg6",
+			side = 2,
+			bgm = "qe-ova-1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "她走近玻璃，抬着头看向里面游弋的海洋生物们。",
-			bgm = "qe-ova-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -45,14 +45,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "嗯……很温暖。",
 			voice = "event:/educate/tb/educate-tb-story-1-8",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "嗯……很温暖。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -87,14 +87,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "不……是蓝色的水。",
 			voice = "event:/educate/tb/educate-tb-story-1-9",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "不……是蓝色的水。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -117,8 +117,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg6",
 			hidePaintObj = true,
 			say = "原来是在说大海。",
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg6",
 			hidePaintObj = true,
 			say = "即便是虚拟世界中的海水，也会让她产生亲切感吗？",
@@ -163,14 +163,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "嗯……",
 			voice = "event:/educate/tb/educate-tb-story-1-10",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "嗯……",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -181,8 +181,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg6",
 			hidePaintObj = true,
 			say = "她有些茫然地回应着我。",
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg6",
 			hidePaintObj = true,
 			say = "也是……以她现在所具备的认知能力，要理解这些可能还是有些困难。",
@@ -215,8 +215,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg6",
 			hidePaintObj = true,
 			say = "她点了点头。",

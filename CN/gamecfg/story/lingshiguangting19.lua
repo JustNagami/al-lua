@@ -1,9 +1,9 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "LINGSHIGUANGTING19",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "LINGSHIGUANGTING19",
 	fadein = 1.5,
 	scripts = {
 		{
@@ -48,10 +48,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_endingsong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 205050,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "啊，此处设施的入口在庆典期间会全程封闭，这一片就不用布置装饰了。",
 			typewriter = {
 				speed = 0.05,
@@ -69,9 +69,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_3",
+			dir = 1,
 			say = "斯卡帕湾内，乔治五世正在忙碌筹备着之后将要于此举办的庆典。",
 			typewriter = {
 				speed = 0.05,
@@ -83,12 +83,12 @@ return {
 			}
 		},
 		{
-			actor = 299020,
 			side = 2,
 			bgName = "bg_endingsong_3",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299020,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "……早啊，乔治五世。",
 			typewriter = {
 				speed = 0.05,
@@ -103,10 +103,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_endingsong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 205050,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "早啊，君主。对于庆典有兴趣的话，我可以向陛下申请你的外出许可哟？",
 			typewriter = {
 				speed = 0.05,
@@ -118,12 +118,12 @@ return {
 			}
 		},
 		{
-			actor = 299020,
 			side = 2,
 			bgName = "bg_endingsong_3",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299020,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "不必了，我没有去参观的打算。我只是想和你进行一场决斗。",
 			typewriter = {
 				speed = 0.05,
@@ -138,10 +138,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_endingsong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 205050,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "决斗么……？现在恐怕不行。",
 			typewriter = {
 				speed = 0.05,
@@ -156,10 +156,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_endingsong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 205050,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "如你所见，陛下指派我负责此次庆典的筹备工作，现在实在是抽不开身，等我忙完这些事吧。",
 			typewriter = {
 				speed = 0.05,
@@ -171,12 +171,12 @@ return {
 			}
 		},
 		{
-			actor = 299020,
 			side = 2,
 			bgName = "bg_endingsong_3",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299020,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "（果然又是这样，就连KGV也在为皇家做着自己的贡献，没有丝毫价值的我如何与之相提并论呢……）",
 			typewriter = {
 				speed = 0.05,
@@ -188,12 +188,12 @@ return {
 			}
 		},
 		{
-			actor = 299020,
 			side = 2,
 			bgName = "bg_endingsong_3",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299020,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "这样啊……那我就继续去训练了。",
 			typewriter = {
 				speed = 0.05,
@@ -208,10 +208,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_endingsong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 205050,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "等——走掉了。",
 			typewriter = {
 				speed = 0.05,
@@ -226,10 +226,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_endingsong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 205050,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "（该不会被误会什么了吧……）",
 			typewriter = {
 				speed = 0.05,
@@ -244,10 +244,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_endingsong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 205050,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "（其实我也不太认可将计划舰完全封闭的决策，等忙完庆典之后跟陛下聊聊吧……）",
 			typewriter = {
 				speed = 0.05,
@@ -259,8 +259,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			blackBg = true,
 			effects = {
 				{

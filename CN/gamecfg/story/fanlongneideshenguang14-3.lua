@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "battle-shenguang-freely",
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "轰——————！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "battle-shenguang-freely",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -102,12 +102,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_307",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -153,11 +153,11 @@ return {
 			}
 		},
 		{
-			actor = 9703010,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "威尼斯共和国",
 			dir = 1,
+			actor = 9703010,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "没想到，我们竟然会落入下风……",
@@ -167,11 +167,11 @@ return {
 			}
 		},
 		{
-			actor = 9703060,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "威尼斯共和国",
 			dir = 1,
+			actor = 9703060,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "临时决定的阻击计划，确实难以周全。",
@@ -181,11 +181,11 @@ return {
 			}
 		},
 		{
-			actor = 9703060,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "威尼斯共和国",
 			dir = 1,
+			actor = 9703060,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "我们已经没有取胜的可能了，不必继续纠缠。",
@@ -195,11 +195,11 @@ return {
 			}
 		},
 		{
-			actor = 9703010,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "威尼斯共和国",
 			dir = 1,
+			actor = 9703010,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "哎——也只能放弃这次斩首的机会了。",
@@ -209,11 +209,11 @@ return {
 			}
 		},
 		{
-			actor = 9703010,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "威尼斯共和国",
 			dir = 1,
+			actor = 9703010,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "圣座冕下，我们正面战场上见。",
@@ -223,8 +223,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 1,
 					dur = 1,
 					x = 2500
@@ -290,11 +290,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "本圣座知道，追她们做什么？跑去另一个伏击圈自投罗网么？",

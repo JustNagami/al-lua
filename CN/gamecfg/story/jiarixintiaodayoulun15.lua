@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_131",
+			bgm = "login_us_0401",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "今夜，线人飞云和大青花鱼汇报，邮轮各处再次出现了不可思议事件。",
-			bgm = "login_us_0401",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_131",
 			hidePaintObj = true,
 			say = "受影响的区域包括、水族馆、教室、弹药库等地。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_131",
 			hidePaintObj = true,
 			say = "因此，邮轮不可思议事件特别调查小队再次进行了紧急会议。",
@@ -57,11 +57,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_131",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咳！感谢大家在百忙之中抽空而来。",
 			painting = {
 				alpha = 0.3,
@@ -72,17 +72,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -90,12 +90,12 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "相信大家在来的路上已经明白本次特别会议召开的原因了！",
 			painting = {
 				alpha = 0.3,
@@ -110,10 +110,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "阿尔萨斯表示诧异……没想到异常事件居然再次发生了。",
 			painting = {
 				alpha = 0.3,
@@ -125,12 +125,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼哼~我就知道没有那么简单！",
 			painting = {
 				alpha = 0.3,
@@ -142,8 +142,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -152,12 +152,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "明明是七大不可思议事件，怎么可能只解决到第三个就彻底结束了！",
 			painting = {
 				alpha = 0.3,
@@ -172,10 +172,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么首先有请一号嫌疑人，玛丽·西莱斯特。关于这件事，你有什么要供述的么？",
 			painting = {
 				alpha = 0.3,
@@ -187,12 +187,12 @@ return {
 			}
 		},
 		{
-			actor = 107094,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107094,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你有权保持沉默，但你所说的话将被记录下来，并作为呈堂证供！",
 			painting = {
 				alpha = 0.3,
@@ -207,10 +207,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我发誓，新出现的异常事件绝对不是我做的。",
 			painting = {
 				alpha = 0.3,
@@ -225,10 +225,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你们想，飓风船团已经成功“劫船”。我的目的已经达成，根本没必要继续藏下去了。",
 			painting = {
 				alpha = 0.3,
@@ -243,10 +243,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "况且……恶作剧既然已经被发现了，再继续进行下去岂不是太自讨没趣了？",
 			painting = {
 				alpha = 0.3,
@@ -261,10 +261,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯——很有道理。",
 			painting = {
 				alpha = 0.3,
@@ -348,10 +348,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "无法逃离的……走廊？那是什么。",
 			painting = {
 				alpha = 0.3,
@@ -378,10 +378,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔……不是。",
 			painting = {
 				alpha = 0.3,
@@ -396,10 +396,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我虽然在因为寻找食物的原因多次经过了走廊，不过并没有在那里释放海雾作掩护，毕竟我也不需要。",
 			painting = {
 				alpha = 0.3,
@@ -444,10 +444,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_131",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当然是和你去露天水吧喝一杯~这个还用选么！",
 			painting = {
 				alpha = 0.3,

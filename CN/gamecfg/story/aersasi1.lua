@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"阿尔萨斯过热中！\n\n<size=45>一　完美的守护之剑</size>",
@@ -14,29 +14,29 @@ return {
 			}
 		},
 		{
-			fontsize = 39,
-			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "前往指挥室的路上，少女正神采奕奕大步向前走着。",
+			side = 2,
 			bgm = "story-richang-6",
+			fontsize = 39,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "前往指挥室的路上，少女正神采奕奕大步向前走着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -44,12 +44,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
+			side = 2,
 			say = "即使此时被面具所遮盖，依然能从少女嘴角的弧度和歌声中感受到她的兴奋。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -86,14 +86,14 @@ return {
 			}
 		},
 		{
-			actor = 805030,
 			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "与指挥官相伴~无所畏惧地并肩作战♪~",
 			fontsize = 39,
+			actor = 805030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "与指挥官相伴~无所畏惧地并肩作战♪~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -145,26 +145,26 @@ return {
 			}
 		},
 		{
-			actor = 805030,
 			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "没错！阿尔萨斯接到了命令。花剑不用羡慕，阿尔萨斯认为只要表现优异就会有机会的！",
 			fontsize = 39,
+			actor = 805030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "没错！阿尔萨斯接到了命令。花剑不用羡慕，阿尔萨斯认为只要表现优异就会有机会的！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
+			side = 2,
 			say = "少女认真地向面前两位小小的骑士解释着。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -246,14 +246,14 @@ return {
 			}
 		},
 		{
-			actor = 901060,
 			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "嗯、嗯……",
 			fontsize = 39,
+			actor = 901060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "嗯、嗯……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -290,38 +290,38 @@ return {
 			}
 		},
 		{
-			actor = 805030,
 			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
 			dir = 1,
+			fontsize = 39,
+			actor = 805030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么，阿尔萨斯就先告辞了。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
+			side = 2,
 			say = "在简单地点头告别后，少女继续哼着她自创的曲调前行。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_511",
 			hidePaintObj = true,
+			side = 2,
 			say = "而留在原地的花剑则是用有些担忧的目光看向了对方的背影。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -343,14 +343,14 @@ return {
 			}
 		},
 		{
-			actor = 901060,
 			side = 2,
 			bgName = "star_level_bg_511",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "应、应该没问题……！",
 			fontsize = 39,
+			actor = 901060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "应、应该没问题……！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -402,28 +402,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_story_task_2",
+			side = 2,
+			fontsize = 39,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "港区·指挥室",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -431,26 +431,26 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "在一阵敲门声响起后，一道身影走入了指挥室中。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 805030,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "属于鸢尾的圣迹、人类难以企及之幻梦，指挥官的守护之剑——",
 			fontsize = 39,
+			actor = 805030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "属于鸢尾的圣迹、人类难以企及之幻梦，指挥官的守护之剑——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

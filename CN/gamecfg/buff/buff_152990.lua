@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				type = 23,
-				number = 0.25
+				number = 0.25,
+				type = 23
 			}
 		},
 		{
@@ -17,8 +17,8 @@ return {
 				"onTakeDamage"
 			},
 			arg_list = {
-				maxHPRatio = 0.05,
-				countType = 152990
+				countType = 152990,
+				maxHPRatio = 0.05
 			}
 		},
 		{
@@ -28,8 +28,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 152990,
+				target = "TargetSelf",
 				countType = 152990
 			}
 		},
@@ -87,12 +87,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 152990,
 	time = 0,
-	color = "",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152990,
+	color = "",
 	icon = 152990,
 	last_effect = ""
 }

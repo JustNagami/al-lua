@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "2024阿尔萨斯活动SP 死神之影召唤浮游炮1",
 	cd = 0,
-	painting = 0,
-	id = 200936,
 	picture = "0",
 	aniEffect = "",
 	desc = "",
+	painting = 0,
+	id = 200936,
 	effect_list = {
 		{
 			target_choise = "TargetNil",
@@ -23,26 +23,26 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 0.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 0.5,
 							setAI = 20006
 						},
 						{
-							index = 1,
 							switchType = 1,
 							switchTo = 2,
+							index = 1,
 							switchParam = 6,
 							addWeapon = {
 								3154004
 							}
 						},
 						{
-							switchType = 1,
+							switchParam = 300,
 							switchTo = 1,
 							index = 2,
-							switchParam = 300,
+							switchType = 1,
 							setAI = 70149,
 							addWeapon = {
 								3154005
@@ -70,26 +70,26 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 0.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 0.5,
 							setAI = 20006
 						},
 						{
-							index = 1,
 							switchType = 1,
 							switchTo = 2,
+							index = 1,
 							switchParam = 6,
 							addWeapon = {
 								3154004
 							}
 						},
 						{
-							switchType = 1,
+							switchParam = 300,
 							switchTo = 1,
 							index = 2,
-							switchParam = 300,
+							switchType = 1,
 							setAI = 70149,
 							addWeapon = {
 								3154005
@@ -117,26 +117,26 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 0.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 0.5,
 							setAI = 20006
 						},
 						{
-							index = 1,
 							switchType = 1,
 							switchTo = 2,
+							index = 1,
 							switchParam = 6,
 							addWeapon = {
 								3154004
 							}
 						},
 						{
-							switchType = 1,
+							switchParam = 300,
 							switchTo = 1,
 							index = 2,
-							switchParam = 300,
+							switchType = 1,
 							setAI = 70149,
 							addWeapon = {
 								3154005
@@ -163,26 +163,26 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 0.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 0.5,
 							setAI = 20006
 						},
 						{
-							index = 1,
 							switchType = 1,
 							switchTo = 2,
+							index = 1,
 							switchParam = 6,
 							addWeapon = {
 								3154004
 							}
 						},
 						{
-							switchType = 1,
+							switchParam = 300,
 							switchTo = 1,
 							index = 2,
-							switchParam = 300,
+							switchType = 1,
 							setAI = 70150,
 							addWeapon = {
 								3154005
@@ -209,26 +209,26 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 0.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 0.5,
 							setAI = 20006
 						},
 						{
-							index = 1,
 							switchType = 1,
 							switchTo = 2,
+							index = 1,
 							switchParam = 6,
 							addWeapon = {
 								3154004
 							}
 						},
 						{
-							switchType = 1,
+							switchParam = 300,
 							switchTo = 1,
 							index = 2,
-							switchParam = 300,
+							switchType = 1,
 							setAI = 70150,
 							addWeapon = {
 								3154005
@@ -255,26 +255,26 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 0.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 0.5,
 							setAI = 20006
 						},
 						{
-							index = 1,
 							switchType = 1,
 							switchTo = 2,
+							index = 1,
 							switchParam = 6,
 							addWeapon = {
 								3154004
 							}
 						},
 						{
-							switchType = 1,
+							switchParam = 300,
 							switchTo = 1,
 							index = 2,
-							switchParam = 300,
+							switchType = 1,
 							setAI = 70150,
 							addWeapon = {
 								3154005

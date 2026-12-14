@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_186",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "起步很干净，拥挤的一号弯近在眼前。",
+			bgName = "star_level_bg_186",
 			bgm = "story-cardrive-stand",
+			say = "起步很干净，拥挤的一号弯近在眼前。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "我提前占住内线，减速点控制得刚好，赛车在一片刹车烟尘与引擎嘶吼中切进弯心。",
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "身后几辆车几乎贴着我的尾翼通过，所有人都在抢占位置，但至少这一刻，我还守在最前面。",
@@ -94,10 +94,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107097,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "很好，继续按自己的节奏跑。",
 			typewriter = {
 				speed = 0.05,
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "起跑后的前几圈，我始终把赛车维持在相对稳定的区间。",
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "不去做过于激进的防守，也不把轮胎浪费在没有必要的细小拉扯上。",
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "然而，正赛和排位赛终究不同。",
@@ -138,8 +138,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "一圈之内该快到什么程度、该在哪里节省轮胎、什么时候利用车流、什么时候放弃纠缠保住节奏……",
@@ -149,8 +149,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "经验、耐心与对长距离节奏的把控，开始一点一点显出重量。",
@@ -176,10 +176,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "她抓住了出弯牵引更好的机会，在长直道尾端完成了超越！",
 			typewriter = {
 				speed = 0.05,
@@ -203,10 +203,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊啊，这就是正赛啊，哪怕起步领先，想守住位置也没那么容易！",
 			typewriter = {
 				speed = 0.05,
@@ -214,8 +214,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "企业的动作果断而精准，没有浪费任何一处可利用的路段。",
@@ -252,10 +252,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107097,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "长距离比赛中，经验丰富的人总能在每一圈都多拿走一点时间。",
 			typewriter = {
 				speed = 0.05,
@@ -266,10 +266,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107097,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，我们现在要做的是……",
 			typewriter = {
 				speed = 0.05,
@@ -293,10 +293,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107097,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错。",
 			typewriter = {
 				speed = 0.05,
@@ -304,8 +304,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "但局势并没有因此好转。",
@@ -315,8 +315,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "一次防守，两次路线让位，因为在对轮胎和车流的处理上缺乏经验，我渐渐被前面的车手甩开。",
@@ -329,10 +329,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "比赛进行到一个半小时后，场上局势已经发生了明显变化！",
 			typewriter = {
 				speed = 0.05,
@@ -366,8 +366,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "当我再次驶过主看台时，大屏幕上的排名定格在第六。",
@@ -377,8 +377,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "杆位发车带来的短暂光芒，被漫长的比赛冲刷殆尽。",
@@ -388,8 +388,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "但也就在这一刻，我反而彻底冷静了下来。",
@@ -399,8 +399,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "我终于明白了一件事——这不是我一个人的比赛。",

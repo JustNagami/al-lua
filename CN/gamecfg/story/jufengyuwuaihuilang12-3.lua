@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
-			say = "在长蛇海怪与骸骨兽群的夹击下，众人一边与之周旋，一边不断调整位置。",
 			bgm = "theme-tempest",
+			say = "在长蛇海怪与骸骨兽群的夹击下，众人一边与之周旋，一边不断调整位置。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			say = "终于——",
 			typewriter = {
@@ -34,8 +34,8 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_525",
 			mode = 1,
+			bgName = "star_level_bg_525",
 			sequence = {
 				{
 					"",
@@ -44,8 +44,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "fengfan_haigu_boss03",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -64,9 +64,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
+			side = 2,
 			shakeTime = 2,
 			say = "吼—————！！！",
 			typewriter = {
@@ -81,8 +81,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "fengfan_haigu_boss03",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -121,11 +121,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
-			say = "轰————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -171,8 +171,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			say = "在塞利米耶号的幻影逐渐成形、安妮女王复仇号的黑暗也覆盖住大片海域时，星空深处忽然又一次传来了低语。",
 			typewriter = {
@@ -181,13 +181,13 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_594",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_594",
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -207,13 +207,13 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			nameColor = "#FEF15E",
-			bgName = "star_level_bg_594",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "？？？",
 			side = 2,
+			bgName = "star_level_bg_594",
+			dir = 1,
+			actor = 9600170,
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "……活捉……",
 			typewriter = {
 				speed = 0.05,
@@ -223,8 +223,8 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			bgName = "star_level_bg_525",
 			factiontag = "指挥官",
+			bgName = "star_level_bg_525",
 			actor = 0,
 			nameColor = "#A9F548FF",
 			say = "…………",
@@ -233,9 +233,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -256,8 +256,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			say = "我和塞利米耶号简短地对视了一眼。",
 			typewriter = {
@@ -298,8 +298,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			say = "作为唯二听到此声音的人，我们转瞬间达成了一致意见。",
 			typewriter = {

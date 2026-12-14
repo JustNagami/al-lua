@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DDAILYCONVERSATION3018",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DDAILYCONVERSATION3018",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 19903,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			dir = 1,
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 19903,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			dir = 1,
@@ -36,11 +36,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 19903,
+			side = 2,
+			dir = 1,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "然后，寻找丢掉的，7颗星星圆球！",
 			typewriter = {
 				speed = 0.05,
@@ -82,12 +82,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 19903,
-			nameColor = "#FFFFFF",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
 			optionFlag = 1,
+			nameColor = "#FFFFFF",
+			hidePaintObj = true,
 			say = "欸……？安克雷奇……不明白！",
 			typewriter = {
 				speed = 0.05,
@@ -101,8 +101,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 19903,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			dir = 1,
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 19903,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			dir = 1,

@@ -1,17 +1,17 @@
 return {
-	id = "HUAPOHAIKONGZHIYI3",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "HUAPOHAIKONGZHIYI3",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 102260,
 			side = 2,
-			nameColor = "#a9f548",
-			say = "普林斯顿，刚刚的战斗实在太帅了...你好厉害啊！",
 			dir = 1,
 			bgm = "battle-boss-1",
+			actor = 102260,
+			nameColor = "#a9f548",
+			say = "普林斯顿，刚刚的战斗实在太帅了...你好厉害啊！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,8 +22,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -35,8 +35,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107230,
 			dir = 1,
+			actor = 107230,
 			say = "...哎？",
 			typewriter = {
 				speed = 0.05,
@@ -66,8 +66,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107230,
 			dir = 1,
+			actor = 107230,
 			say = "……那是因为我有一个好老师。",
 			typewriter = {
 				speed = 0.05,
@@ -82,8 +82,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102230,
 			dir = 1,
+			actor = 102230,
 			say = "好老师是指……？",
 			typewriter = {
 				speed = 0.05,
@@ -98,8 +98,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107230,
 			dir = 1,
+			actor = 107230,
 			say = "萨拉托加前辈。我在来到这里之前，曾经和萨拉托加前辈共同战斗过一段时间。",
 			typewriter = {
 				speed = 0.05,
@@ -114,8 +114,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107230,
 			dir = 1,
+			actor = 107230,
 			say = "我的战斗技巧也基本都是萨拉托加前辈传授的。",
 			typewriter = {
 				speed = 0.05,
@@ -130,8 +130,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107230,
 			dir = 1,
+			actor = 107230,
 			say = "在我看来，前辈的战斗技巧甚至能称为战斗艺术。没有亲眼见识过的话，是绝对想象不到前辈有多厉害的。",
 			typewriter = {
 				speed = 0.05,
@@ -160,13 +160,13 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			actor = 107230,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "更不要说她本身对于舰载机的操控能力绝对是我所见过————",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -191,14 +191,14 @@ return {
 			}
 		},
 		{
-			actor = 107230,
 			side = 2,
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 107230,
+			nameColor = "#a9f548",
 			say = "这些优点只占其中一样，都已经可以说是非常出色的航母了，但是前辈————",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -223,12 +223,12 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "一段时间之后",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -271,8 +271,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107230,
 			dir = 1,
+			actor = 107230,
 			say = "啊！抱歉...每次谈到萨拉托加前辈的时候都会不由自主的有些激动…",
 			typewriter = {
 				speed = 0.05,
@@ -287,8 +287,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102260,
 			dir = 1,
+			actor = 102260,
 			say = "没关系没关系，你对萨拉托加小姐的崇拜，我已经深深地感受到了哦！",
 			typewriter = {
 				speed = 0.05,
@@ -317,9 +317,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			actor = 107230,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "你们能理解的话真是太好了！",
 			typewriter = {
 				speed = 0.05,
@@ -331,8 +331,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -344,8 +344,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102230,
 			dir = 1,
+			actor = 102230,
 			say = "普林斯顿，感觉和蒙彼利埃有些像......",
 			typewriter = {
 				speed = 0.05,
@@ -360,8 +360,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107230,
 			dir = 1,
+			actor = 107230,
 			say = "和蒙彼利埃......么？",
 			typewriter = {
 				speed = 0.05,
@@ -376,8 +376,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102230,
 			dir = 1,
+			actor = 102230,
 			say = "在“非常崇拜某人”这一点上呢。嗯...？大姐头发来了通讯。",
 			typewriter = {
 				speed = 0.05,

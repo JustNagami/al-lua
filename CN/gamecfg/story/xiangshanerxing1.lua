@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackbg = true,
 			bgmDelay = 2,
@@ -69,10 +69,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这可是用尺子量过的哦！",
 			painting = {
 				alpha = 0.3,
@@ -96,12 +96,12 @@ return {
 			}
 		},
 		{
-			actor = 601050,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 601050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼哼，我撒丁帝国的待客之道可不能落下。",
 			painting = {
 				alpha = 0.3,
@@ -116,10 +116,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过，我们的工作还没有结束哦！",
 			painting = {
 				alpha = 0.3,
@@ -134,10 +134,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "会议结束后的晚宴，可是要在宴会厅里进行的~",
 			painting = {
 				alpha = 0.3,
@@ -149,12 +149,12 @@ return {
 			}
 		},
 		{
-			actor = 601050,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 601050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以宴会厅的布置也是关键事务呢。",
 			painting = {
 				alpha = 0.3,
@@ -169,10 +169,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……那里确实是重中之重，不能马虎。",
 			painting = {
 				alpha = 0.3,
@@ -184,12 +184,12 @@ return {
 			}
 		},
 		{
-			actor = 601040,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 601040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "特别是食材……因为形势比较紧迫，的里雅斯特甚至亲自带队去采购了呢。",
 			painting = {
 				alpha = 0.3,
@@ -204,10 +204,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "希望能买全吧……",
 			painting = {
 				alpha = 0.3,
@@ -261,10 +261,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "确实很奇怪，西北风，你懂得多，你知道是什么原因么？",
 			painting = {
 				alpha = 0.3,
@@ -279,10 +279,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔……外交上的考虑吧？我不是很明白这部分……",
 			painting = {
 				alpha = 0.3,
@@ -297,10 +297,10 @@ return {
 			portrait = 605010,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
+			actorName = "维托里奥·维内托",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "维托里奥·维内托",
+			hidePaintObj = true,
 			say = "呵呵，关于这件事，背后确实是有一些比较复杂的原因哦。",
 			painting = {
 				alpha = 0.3,
@@ -315,10 +315,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_blue",
-			portrait = 605010,
-			dir = 1,
-			actorName = "维托里奥·维内托",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 605010,
+			actorName = "维托里奥·维内托",
 			hidePaintObj = true,
 			say = "不过，鸢尾虽然提供了场地并承担了一半的费用，会议却由我们独家冠名。",
 			painting = {
@@ -334,10 +334,10 @@ return {
 			portrait = 605010,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
+			actorName = "维托里奥·维内托",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "维托里奥·维内托",
+			hidePaintObj = true,
 			say = "结果上来说，这个买卖也不算亏。",
 			painting = {
 				alpha = 0.3,
@@ -349,12 +349,12 @@ return {
 			}
 		},
 		{
-			actor = 601040,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 601040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "原来如此……",
 			painting = {
 				alpha = 0.3,
@@ -379,12 +379,12 @@ return {
 			}
 		},
 		{
-			actor = 605010,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 605010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "刚刚忙完日程安排，顺便来看一下你们的准备情况。",
 			painting = {
 				alpha = 0.3,
@@ -396,12 +396,12 @@ return {
 			}
 		},
 		{
-			actor = 605010,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 605010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，会场看起来干净又整齐，装饰的选择也很有我们撒丁的风尚，做得好。",
 			painting = {
 				alpha = 0.3,
@@ -413,8 +413,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -444,12 +444,12 @@ return {
 			}
 		},
 		{
-			actor = 605010,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 605010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "的里雅斯特不久之前已经发来了消息。在鸢尾的帮助下，采购进行的十分顺利。",
 			painting = {
 				alpha = 0.3,
@@ -461,12 +461,12 @@ return {
 			}
 		},
 		{
-			actor = 605010,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 605010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "看来明天的宴会不用担心了。",
 			painting = {
 				alpha = 0.3,
@@ -481,10 +481,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "会场准备也已经进入收尾阶段了哦。",
 			painting = {
 				alpha = 0.3,
@@ -496,12 +496,12 @@ return {
 			}
 		},
 		{
-			actor = 605010,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 605010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "相信明天一定能为各个阵营的来宾献上一场饱含撒丁帝国风尚的精彩晚宴的。",
 			painting = {
 				alpha = 0.3,
@@ -554,10 +554,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "开……开幕发言。",
 			painting = {
 				alpha = 0.3,
@@ -591,10 +591,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呃……关于这件事，现在……还有些没敲定的地方。",
 			painting = {
 				alpha = 0.3,
@@ -609,10 +609,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊哈哈，听起来有点堪忧呢……",
 			painting = {
 				alpha = 0.3,

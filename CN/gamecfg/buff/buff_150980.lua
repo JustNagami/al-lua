@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 150982
+				skill_id = 150982,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -45,12 +45,12 @@ return {
 	desc_get = "",
 	name = "危机等级上升！",
 	init_effect = "",
+	id = 150980,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150980,
+	color = "red",
 	icon = 150980,
 	last_effect = ""
 }

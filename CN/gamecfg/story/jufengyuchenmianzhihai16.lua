@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			bgName = "bg_jufengv2_2",
+			side = 2,
 			dir = 1,
 			actorScale = 1.3,
 			bgm = "theme-tempest-up",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -45,10 +45,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
+			side = 2,
 			say = "大厅之中，一个悄悄前进潜伏多时的身影飞扑了上来。",
 			typewriter = {
 				speed = 0.05,
@@ -113,11 +113,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "是啊，就是好累……",
@@ -142,11 +142,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你是没看到她刚才用出来那些稀奇古怪的手段……噗哈哈哈。",
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "魔导书·特米娜露",
+			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "旧世遗产",
 			hidePaintObj = true,
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "激动的维达竟突然小跑了起来，将特米娜露抱入了怀中。",
@@ -255,11 +255,11 @@ return {
 			}
 		},
 		{
-			actor = 9600020,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "云墙守卫",
 			dir = 1,
+			actor = 9600020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "…………",
@@ -284,8 +284,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "众人的目光集中到了一旁静静站立的幻想号的身上。",
@@ -323,8 +323,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "幻想号似乎对这个介绍很满意，微微昂起了头，触手也翘了起来。",
@@ -408,21 +408,21 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 1,
+			mode = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -452,8 +452,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -467,11 +467,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
-			bgName = "bg_jufengv2_2",
 			factiontag = "飓风船团",
 			dir = 1,
+			bgName = "bg_jufengv2_2",
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没想到，女神和青春之泉一样……都是一台旧纪元遗留的大机器……",
@@ -480,17 +480,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -513,11 +513,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你们女神教会早就知道这个秘密了吧！为什么不说出来嘛！",
@@ -653,11 +653,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "如果你是这么想的话，那倒是多虑了。",
@@ -696,11 +696,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没有哦，你的描述很客观。",
@@ -725,11 +725,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "如果你真心认为这台机器对我们来说是极其危险又有害的，我们还能完整看到它么？",
@@ -739,8 +739,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_2",
 			hidePaintObj = true,
 			say = "迎着我无奈的目光，皇家财富号俏皮地眨了眨眼。",
@@ -765,11 +765,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "对于女神主机是修是毁，大家来投票吧~",
@@ -839,11 +839,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我都行~",
@@ -898,11 +898,11 @@ return {
 			}
 		},
 		{
-			actor = 9600090,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "寻宝猎人",
 			dir = 1,
+			actor = 9600090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯，当然是要修啦。",
@@ -942,11 +942,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "看，冈依沙瓦号，我们之间不存在矛盾吧？",
@@ -986,8 +986,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "魔导书·特米娜露",
+			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "旧世遗产",
 			hidePaintObj = true,
@@ -999,8 +999,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "魔导书·特米娜露",
+			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "旧世遗产",
 			hidePaintObj = true,
@@ -1042,11 +1042,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呼……那我先去睡一觉，晚安。",
@@ -1071,11 +1071,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "寻宝猎人",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嘿嘿，幻想号小姐，幻想号小姐~？",
@@ -1085,11 +1085,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "深海魔物",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……嗯？",
@@ -1114,11 +1114,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "寻宝猎人",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "圣殿里有什么储藏室一类的么？有什么吃的喝的么？",
@@ -1143,11 +1143,11 @@ return {
 			}
 		},
 		{
-			actor = 9600080,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "深海魔物",
 			dir = 1,
+			actor = 9600080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "有，有很多，到处都是。",
@@ -1157,11 +1157,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "寻宝猎人",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哇……真是太好了！快带我去！带我去！",
@@ -1171,8 +1171,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1211,11 +1211,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_2",
 			factiontag = "寻宝猎人",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "啊哈哈，走吧走吧~！",
@@ -1225,8 +1225,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

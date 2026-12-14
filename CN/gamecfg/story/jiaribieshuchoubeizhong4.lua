@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"假日别墅筹备中\n\n<size=45>泳装与风云</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
-			say = "距离出发的日子又近了一天。",
 			bgm = "story-richang-1",
+			say = "距离出发的日子又近了一天。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "依靠港区优秀的后勤体系与{namecode:91:赤城}出色的讲价技巧，度假物资此时已经整整齐齐地堆放在码头进入装船流程了。",
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "众人的私人准备也进入了一个更加“私人”的阶段——",
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "于是，在众人纷纷离去后，我一个人坐在等候区开始思考起之后的计划来。",
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "不过就在这时，一只手从隔间里伸出来，悄悄地向我挥了挥。",
@@ -148,28 +148,28 @@ return {
 			}
 		},
 		{
-			actor = 702025,
-			side = 2,
 			bgName = "star_level_bg_166",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
+			actor = 702025,
+			nameColor = "#A9F548FF",
 			say = "来当我的专属时尚顾问吧~我这里是安全地带哦♪",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -182,8 +182,8 @@ return {
 			bgName = "star_level_bg_166",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "看到我进来后，水星纪念左右手各拿了一件衣服，得意地转了个圈。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -278,28 +278,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_597",
+			bgm = "story-richang-sooth",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "与此同时，港区周边的某个驻防小岛上——",
-			bgm = "story-richang-sooth",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

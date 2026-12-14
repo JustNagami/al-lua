@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024匹兹堡活动 冰冻打击支援检验",
 	time = 3,
-	color = "yellow",
+	name = "2024匹兹堡活动 冰冻打击支援检验",
+	init_effect = "",
+	id = 201019,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201019,
+	color = "yellow",
 	icon = 201019,
 	last_effect = "",
 	effect_list = {

@@ -1,18 +1,18 @@
 local var_0_0 = class("WorldMapFleet", import(".WorldBaseFleet"))
 
 var_0_0.Fields = {
-	lossFlag = "number",
-	column = "number",
-	catSalvageList = "table",
-	catSalvageStep = "number",
-	index = "number",
 	ammo = "number",
-	damageLevel = "number",
-	ammoMax = "number",
-	row = "number",
-	buffs = "table",
-	defeatEnemies = "number",
+	lossFlag = "number",
+	catSalvageList = "table",
 	skills = "table",
+	index = "number",
+	column = "number",
+	buffs = "table",
+	catSalvageStep = "number",
+	row = "number",
+	damageLevel = "number",
+	defeatEnemies = "number",
+	ammoMax = "number",
 	catSalvageFrom = "number",
 	carries = "table"
 }

@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_154",
+			bgm = "story-whiterichard-chasing",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "理查德的推测是正确的，巷子内的景色果然会发生变化。",
-			bgm = "story-whiterichard-chasing",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "有时是一块突然出现的广告牌，有时是一个被杂物封死的岔路口。",
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "我们遵循“同进异退”的原则不停前进着。",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "在这期间，情况也确实出现了新的变化——时钟开始了重新走动。",
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "其规律大概是，每次成功正确走完一轮，时间向前推进五分钟。",
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "此时此刻已经是0点55分了，小巷的尽头出现了一座封闭广场，而回头只有来时的一条路——距离离开只有一步之遥。",
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "不过在我们转身前，一个从广场雕像阴影中出现的身影叫住了我们。",
@@ -95,30 +95,30 @@ return {
 			}
 		},
 		{
-			actor = 107094,
-			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "真没想到有人能从那条巷子里走出来。",
 			bgm = "story-thinking-philosophy",
+			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "真没想到有人能从那条巷子里走出来。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -126,8 +126,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "昏暗的路灯下，少女的大衣和猎鹿帽格外引人注意。",
@@ -140,10 +140,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哇~老师你看，又一位名侦探出现了！",
 			typewriter = {
 				speed = 0.05,
@@ -154,10 +154,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "很高兴见到你侦探小姐~我是助手理查德，旁边的是名侦探老师哦！",
 			typewriter = {
 				speed = 0.05,
@@ -181,10 +181,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "又一位名侦探吗……看来这座城市的异常状况已经到了需要多位名侦探出场才能解决的程度了啊。",
 			typewriter = {
 				speed = 0.05,
@@ -195,10 +195,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸……我和老师只是来调查我的新歌母带失窃案的哦。",
 			typewriter = {
 				speed = 0.05,
@@ -209,10 +209,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "新歌母带失窃案……？这个案子我倒是第一次听说，需要帮助吗？",
 			typewriter = {
 				speed = 0.05,
@@ -223,10 +223,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔——不用啦~这件事的调查有我和名侦探老师就足够了。",
 			typewriter = {
 				speed = 0.05,
@@ -237,10 +237,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "也好。嗯……姑且问一句，你们知道该怎么回去吗？",
 			typewriter = {
 				speed = 0.05,
@@ -251,10 +251,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……不是掉头离开就好了么？",
 			typewriter = {
 				speed = 0.05,
@@ -265,10 +265,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那只是离开了小巷子，进入了夜晚的星光城区而已。",
 			typewriter = {
 				speed = 0.05,
@@ -279,10 +279,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这座城市在光鲜之下所隐藏的异常，可远不止这条走不出的小巷子。",
 			typewriter = {
 				speed = 0.05,
@@ -293,10 +293,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "很多人就是这样在一无所知中消失于夜色……然后在第二天太阳升起时，被所有人彻底遗忘。",
 			typewriter = {
 				speed = 0.05,
@@ -307,10 +307,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好……好可怕……",
 			typewriter = {
 				speed = 0.05,
@@ -321,10 +321,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我和老师都是刚来到星光城不久，完全不知道这里居然这么可怕！",
 			typewriter = {
 				speed = 0.05,
@@ -335,10 +335,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "还好遇到你了……你可真是个好侦探！",
 			typewriter = {
 				speed = 0.05,
@@ -349,10 +349,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呃……嗯，大概吧。",
 			typewriter = {
 				speed = 0.05,
@@ -376,10 +376,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们合作。你们分享遇到的异常事件给我，我带你们回安全屋过夜。",
 			typewriter = {
 				speed = 0.05,
@@ -390,10 +390,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不用担心遇不到其他异常事件，如果你真的是名侦探的话，一定会遇到的。",
 			typewriter = {
 				speed = 0.05,
@@ -417,10 +417,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸……明明我们只是想快点把母带数据盘找回来呀。",
 			typewriter = {
 				speed = 0.05,
@@ -444,10 +444,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这么说来，好像是有些眼熟……",
 			typewriter = {
 				speed = 0.05,
@@ -458,10 +458,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你是不是那个——",
 			typewriter = {
 				speed = 0.05,
@@ -472,10 +472,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不是不是！你肯定认错了！",
 			typewriter = {
 				speed = 0.05,
@@ -486,10 +486,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107094,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……那个大明星？",
 			typewriter = {
 				speed = 0.05,
@@ -500,10 +500,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呜，我真不该多问这句的……",
 			typewriter = {
 				speed = 0.05,
@@ -527,10 +527,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呜呜……也是呢。",
 			typewriter = {
 				speed = 0.05,
@@ -567,10 +567,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "还要在之后补上一份正式委托合约！",
 			typewriter = {
 				speed = 0.05,

@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
-			say = "复制体菈菈被彻底消灭后，它被击碎的核心处生成了大量能量石。",
 			bgm = "story-richang-8",
+			say = "复制体菈菈被彻底消灭后，它被击碎的核心处生成了大量能量石。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -61,10 +61,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tolove_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11100010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "加上最后的这一块……嗯！这些应该就够了！",
 			typewriter = {
 				speed = 0.05,
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "少女开心的将一路收获的能量石进行着用途划分。",
@@ -342,8 +342,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			hidePaintObj = true,
 			say = "超级游戏制作机吸收了菈菈手中最后一块能量石，散发出柔和的光芒。",
@@ -353,27 +353,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_tolove_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_tolove_1",
 			say = "接着，超级游戏制作机发出滋滋的电流音，冒出了一阵白烟。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -497,29 +497,29 @@ return {
 			}
 		},
 		{
-			actor = 202120,
-			side = 2,
 			bgName = "bg_tolove_1",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 202120,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "陛下，指挥官方面传来了讯息——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -608,8 +608,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tolove_1",
-			actor = 11100010,
 			dir = 1,
+			actor = 11100010,
 			nameColor = "#A9F548FF",
 			say = "太好了！好期待啊！",
 			typewriter = {
@@ -618,8 +618,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -695,10 +695,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tolove_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不光有鲷鱼烧，还有其它各色美食哦~",
 			typewriter = {
 				speed = 0.05,
@@ -745,9 +745,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
 			mode = 1,
 			spacing = 30,
+			asideType = 4,
 			bgName = "star_level_bg_589",
 			rectOffset = {
 				100,
@@ -756,17 +756,17 @@ return {
 				400
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

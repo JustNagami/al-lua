@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "JUFENGYUQINGCHUNZHIQUAN17",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "JUFENGYUQINGCHUNZHIQUAN17",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			stopbgm = true,
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "同那艘战舰游击十几分钟后，维达终于又冒了出来——",
 			bgm = "story-temepest-2",
+			say = "同那艘战舰游击十几分钟后，维达终于又冒了出来——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_4",
 			hidePaintObj = true,
 			say = "维达递过来了一个黑色的金属板。",
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_4",
 			hidePaintObj = true,
 			say = "看到了一个眼到不能再眼熟的科技造物。",
@@ -115,11 +115,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这就是之前那个糖果盒子里的东西？",
@@ -133,10 +133,10 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "荣誉领袖",
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "都说了不是糖果盒子啦！！",
@@ -146,8 +146,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -170,8 +170,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "魔导书·特米娜露",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "旧世遗产",
 			hidePaintObj = true,
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "魔导书·特米娜露",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "旧世遗产",
 			nameColor = "#A9F548FF",
@@ -249,8 +249,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_4",
 			hidePaintObj = true,
 			say = "——跟随着熟悉的指引，下意识地做出了这样的反应。",
@@ -260,8 +260,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "魔导书·特米娜露",
+			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "旧世遗产",
 			hidePaintObj = true,
@@ -273,21 +273,21 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			bgName = "bg_jufengv1_cg4",
+			mode = 1,
 			bgm = "battle-temepest-2",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -305,20 +305,20 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg4",
 			factiontag = "荣誉领袖",
-			nameColor = "#A9F548FF",
-			say = "好~接下来是表演时间~",
-			actor = 9600050,
-			actorName = "维达号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "维达号",
+			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "好~接下来是表演时间~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_cg4",
 			hidePaintObj = true,
 			say = "维达声音落下的同时，天空上传来了响亮的轰鸣声。",
@@ -328,8 +328,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_cg4",
 			hidePaintObj = true,
 			say = "比夜幕中的星辰还要耀眼的光点自天穹远方闪亮起来，朝着众人的方向极速飞来。",
@@ -339,8 +339,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_cg4",
 			hidePaintObj = true,
 			say = "尖锐的声爆伴随着那几道光点一路奔袭而来，只是眨眼的功夫，光点就扎进了那艘庞大的战舰中。",
@@ -350,9 +350,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv1_cg4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "轰——！",
 			typewriter = {
@@ -360,17 +360,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -383,28 +383,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv1_cg4",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -451,8 +451,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_cg4",
 			hidePaintObj = true,
 			say = "庞大的战舰翻躺过来，威力十足的沉重炮塔也旋即脱离了座圈，一个接一个滑进了水中。",
@@ -466,12 +466,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg4",
 			factiontag = "无敌桂冠",
-			nameColor = "#A9F548FF",
-			say = "目标……确认击沉。",
-			actor = 9600020,
-			actorName = "圣马丁号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "圣马丁号",
+			actor = 9600020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "目标……确认击沉。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -483,12 +483,12 @@ return {
 			bgName = "bg_jufengv1_cg4",
 			factiontag = "蓝洋新星",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "流、流星……？还是什么？！",
-			actor = 9600010,
-			actorName = "皇家财富号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "皇家财富号",
+			actor = 9600010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "流、流星……？还是什么？！",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -503,12 +503,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg4",
 			factiontag = "无敌桂冠",
-			nameColor = "#A9F548FF",
-			say = "居然一下就把那艘战舰砸沉了……真是可怕的力量。",
-			actor = 9600020,
-			actorName = "圣马丁号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "圣马丁号",
+			actor = 9600020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "居然一下就把那艘战舰砸沉了……真是可怕的力量。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -520,12 +520,12 @@ return {
 			bgName = "bg_jufengv1_cg4",
 			factiontag = "投资人",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "不愧是旧时代的遗产，威力不减当年啊。",
-			actor = 9600030,
-			actorName = "金鹿号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "金鹿号",
+			actor = 9600030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "不愧是旧时代的遗产，威力不减当年啊。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -540,12 +540,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg4",
 			factiontag = "荣誉领袖",
-			nameColor = "#A9F548FF",
-			say = "嘿嘿，很强吧！",
-			actor = 9600050,
-			actorName = "维达号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "维达号",
+			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "嘿嘿，很强吧！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -557,12 +557,12 @@ return {
 			bgName = "bg_jufengv1_cg4",
 			factiontag = "幽灵",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "维达小妹妹，好强好强！",
-			actor = 9600040,
-			actorName = "玛丽·西莱斯特号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "玛丽·西莱斯特号",
+			actor = 9600040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "维达小妹妹，好强好强！",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -577,12 +577,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg4",
 			factiontag = "荣誉领袖",
-			nameColor = "#A9F548FF",
-			say = "哇……！别再动我帽子啦！！",
-			actor = 9600050,
-			actorName = "维达号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "维达号",
+			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "哇……！别再动我帽子啦！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -593,12 +593,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg4",
 			factiontag = "荣誉领袖",
-			nameColor = "#A9F548FF",
-			say = "我、我要说正事哦！",
-			actor = 9600050,
-			actorName = "维达号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "维达号",
+			actor = 9600050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "我、我要说正事哦！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -607,9 +607,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "bg_jufengv1_4",
 			factiontag = "幽灵",
 			dir = 1,
+			bgName = "bg_jufengv1_4",
 			bgm = "story-temepest-1",
 			actor = 9600040,
 			nameColor = "#A9F548FF",
@@ -624,17 +624,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -642,8 +642,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_4",
 			hidePaintObj = true,
 			say = "正在把维达举高高的玛丽暂时停住了。",
@@ -949,11 +949,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "投资人",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官，你觉得呢？",
@@ -987,11 +987,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "bg_jufengv1_4",
 			factiontag = "幽灵",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "好欸——！",

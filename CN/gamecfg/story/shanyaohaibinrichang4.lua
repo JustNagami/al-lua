@@ -9,11 +9,11 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_515",
 			spine = true,
 			withoutActorName = true,
-			hideRecordIco = true,
+			bgName = "star_level_bg_515",
 			bgm = "doa-az-story-1",
+			hideRecordIco = true,
 			actor = 10600131,
 			nameColor = "#A9F548FF",
 			say = "午后的资料室安静得能听到铅笔划过纸面的沙沙声。筑紫正对着画板，眉头紧锁。",
@@ -22,9 +22,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -52,10 +52,10 @@ return {
 			bgName = "star_level_bg_515",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "卡住了？",
 			typewriter = {
 				speed = 0.05,
@@ -109,10 +109,10 @@ return {
 			bgName = "star_level_bg_515",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "是什么场景这么难？",
 			typewriter = {
 				speed = 0.05,
@@ -164,10 +164,10 @@ return {
 			bgName = "star_level_bg_515",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "心动的感觉啊……",
 			typewriter = {
 				speed = 0.05,
@@ -180,10 +180,10 @@ return {
 			bgName = "star_level_bg_515",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "既然是你画的角色，不如……试着把自己完全代入女主角看看？",
 			typewriter = {
 				speed = 0.05,
@@ -237,10 +237,10 @@ return {
 			bgName = "star_level_bg_515",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "嗯，站在她的立场，此刻最想对眼前的人说什么？",
 			typewriter = {
 				speed = 0.05,
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			say = "话音未落，她已转身夺路而逃，只留下晃动的门和散落一地的画稿。",
 			typewriter = {
@@ -495,8 +495,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			say = "我看着还在微微震颤的门板，又低头看了看脚边画稿上那羞涩的少女面容。",
 			typewriter = {
@@ -508,10 +508,10 @@ return {
 			portrait = "zhihuiguan",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
+			say = "……这是什么情况？",
 			side = 2,
 			actorName = "{playername}",
 			hideRecordIco = true,
-			say = "……这是什么情况？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

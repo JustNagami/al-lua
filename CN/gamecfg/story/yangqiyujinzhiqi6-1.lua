@@ -7,25 +7,25 @@ return {
 	},
 	scripts = {
 		{
-			soundeffect = "event:/battle/boom2",
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "轰——————！",
 			bgm = "battle-tulipa",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "轰——————！",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "海面之上，郁金王国舰队正在迎战。",
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "一发发饱含怒火的炮弹，点燃着一个个令人生厌的敌人。",
@@ -104,28 +104,28 @@ return {
 		{
 			portrait = 1101010,
 			side = 2,
-			bgName = "bg_yujin_cg1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_yujin_cg1",
 			actorName = "埃佛森",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……塞壬舰队正在燃烧。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -136,10 +136,10 @@ return {
 			portrait = 1101010,
 			side = 2,
 			bgName = "bg_yujin_cg1",
-			hidePaintObj = true,
+			actorName = "埃佛森",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "埃佛森",
+			hidePaintObj = true,
 			say = "王国海军舰队覆灭至今所有流的血……都在见证着此刻的火焰。",
 			typewriter = {
 				speed = 0.05,
@@ -150,10 +150,10 @@ return {
 			portrait = 1101010,
 			side = 2,
 			bgName = "bg_yujin_cg1",
-			hidePaintObj = true,
+			actorName = "埃佛森",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "埃佛森",
+			hidePaintObj = true,
 			say = "我们终于做到了……郁金王国，终于做到了……",
 			typewriter = {
 				speed = 0.05,
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "七省",
+			side = 2,
 			bgName = "bg_yujin_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "七省",
+			side = 2,
 			bgName = "bg_yujin_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -190,10 +190,10 @@ return {
 			portrait = 1101010,
 			side = 2,
 			bgName = "bg_yujin_cg1",
-			hidePaintObj = true,
+			actorName = "埃佛森",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "埃佛森",
+			hidePaintObj = true,
 			say = "你说得没错，七省姐……这一切才刚刚开始。",
 			typewriter = {
 				speed = 0.05,
@@ -204,10 +204,10 @@ return {
 			portrait = 1101010,
 			side = 2,
 			bgName = "bg_yujin_cg1",
-			hidePaintObj = true,
+			actorName = "埃佛森",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "埃佛森",
+			hidePaintObj = true,
 			say = "我们郁金王国的崭新未来……现在才刚刚开始。",
 			typewriter = {
 				speed = 0.05,
@@ -215,12 +215,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_yujin_cg1",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "七省",
+			side = 2,
 			bgName = "bg_yujin_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "七省",
+			side = 2,
 			bgName = "bg_yujin_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "七省",
+			side = 2,
 			bgName = "bg_yujin_cg1",
 			hidePaintObj = true,
 			dir = 1,

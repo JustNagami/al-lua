@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 0,
 			side = 2,
+			blackBg = true,
+			bgm = "story-startravel",
+			actor = 0,
 			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "居然……又来到了这里。",
-			blackBg = true,
-			bgm = "story-startravel",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "触碰到D小姐的手后，伴随着失重感，我再次来到了这片空间。",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "无垠、广袤、虚无，方位与时间似乎在此处失去了意义。",
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "不过这一次……我的意识仿佛被包裹在一股蓝色的清泉中。非但没有缓缓消逝，反而比以往更加敏锐。",
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "就是此时，我注意到，这片空间并非真的如我之前认为的一般孤寂。",
@@ -84,13 +84,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			side = 2,
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "前赴后继地迎向死亡……这就是你们的选择么。",
 			painting = {
@@ -106,11 +106,11 @@ return {
 			expression = 1,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "果然……我的答案是正确的。",
 			painting = {
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "耳边传来了一丝没有感情的声音，忽近忽远，若即若离。",
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "黑暗之中，有某个身影正在喃喃低语。",
@@ -148,11 +148,11 @@ return {
 			expression = 3,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "生命自虚无之中诞生，又伴随着死亡回归虚无。",
 			painting = {
@@ -168,11 +168,11 @@ return {
 			expression = 4,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "虚无，就是答案。",
 			painting = {
@@ -188,11 +188,11 @@ return {
 			expression = 1,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "与其在起点与终点之间苦苦挣扎。",
 			painting = {
@@ -205,13 +205,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			side = 2,
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "不如接受这个答案，接受「你们」的终结吧——",
 			painting = {
@@ -263,11 +263,11 @@ return {
 			expression = 3,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#C3ABFF",
 			dir = 1,
 			blackBg = true,
 			actor = 900430,
-			nameColor = "#C3ABFF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "噢，真的么？",
 			painting = {
@@ -283,11 +283,11 @@ return {
 			expression = 10,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#C3ABFF",
 			dir = 1,
 			blackBg = true,
 			actor = 900430,
-			nameColor = "#C3ABFF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "如果，死亡不意味着回归虚无呢？",
 			painting = {
@@ -315,11 +315,11 @@ return {
 			expression = 4,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "……？！",
 			painting = {
@@ -335,11 +335,11 @@ return {
 			expression = 1,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "……你，能听到我说话？",
 			painting = {
@@ -355,11 +355,11 @@ return {
 			expression = 4,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "……你，是谁？",
 			painting = {
@@ -390,17 +390,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -408,8 +408,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -421,11 +421,11 @@ return {
 			expression = 4,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "……助手？",
 			painting = {
@@ -440,11 +440,11 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			actor = 900430,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900430,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "对啊？助手！真是的，你怎么又乱跑过来了！真的会越——来越碎的！",
 			painting = {
 				alpha = 0.3,
@@ -456,8 +456,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -466,8 +466,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "D小姐向我的方向指了指，而直到此刻，声音的主人才似乎终于发现了我的存在。",
@@ -480,11 +480,11 @@ return {
 			expression = 4,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "……还有一个人？",
 			painting = {
@@ -514,11 +514,11 @@ return {
 			expression = 3,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "…………",
 			painting = {
@@ -534,11 +534,11 @@ return {
 			expression = 1,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "你们是什么人，为什么能来到这里？",
 			painting = {
@@ -565,11 +565,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 900430,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900430,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "喂！怎么闲聊起来了！你看看现在是适合闲聊的时候么！",
 			painting = {
 				alpha = 0.3,
@@ -581,8 +581,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -593,11 +593,11 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 900430,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900430,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "都说了，这里对你很危险啊！快跟我走了！",
 			painting = {
 				alpha = 0.3,
@@ -609,8 +609,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -621,11 +621,11 @@ return {
 		{
 			expression = 10,
 			side = 2,
-			actor = 900430,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900430,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "还有你……不知道叫什么名字的人，你要一起走么？！",
 			painting = {
 				alpha = 0.3,
@@ -637,13 +637,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			side = 2,
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "……一起走？",
 			painting = {
@@ -659,11 +659,11 @@ return {
 			expression = 2,
 			side = 2,
 			actorShadow = true,
-			actorName = "？？？",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			blackBg = true,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "不了……我不离开这里。",
 			painting = {
@@ -678,11 +678,11 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			actor = 900430,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900430,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "真是个怪人……这里黑漆漆的有什么好？那不管你了~略略略！",
 			painting = {
 				alpha = 0.3,
@@ -696,11 +696,11 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 900430,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 900430,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "助手，我们回辉光之城。这次一定要好好抓紧我，千万别再跑丢了哦！",
 			painting = {
 				alpha = 0.3,
@@ -712,8 +712,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

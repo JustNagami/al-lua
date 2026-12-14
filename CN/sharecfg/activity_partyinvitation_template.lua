@@ -16,11 +16,11 @@ pg.base.activity_partyinvitation_template = {}
 
 ;(function()
 	pg.base.activity_partyinvitation_template[1] = {
-		groupid = 10706,
-		ungift = "指挥官，今天的宴会真是热闹。\n好像很久没有和指挥官这样独处了呢。\n要送我礼物吗，会是什么呢，我很期待。",
 		skinId = 107065,
+		groupid = 10706,
 		getletter_story = "YUANWEIFANGXINMIMANSHI2",
 		getgift = "……好漂亮的胸针！这个形象是……雏鹰？\n比起原本凌厉勇猛的形象，这个胸针的造型，很柔和呢。\n谢谢你，指挥官。我会好好珍惜它的。",
+		ungift = "指挥官，今天的宴会真是热闹。\n好像很久没有和指挥官这样独处了呢。\n要送我礼物吗，会是什么呢，我很期待。",
 		getgift_story = "YUANWEIFANGXINMIMANSHI10",
 		getletter = "邀请函我收下了。\n我会按时赴约，事不宜迟，现在就开始准备吧。\n让我们在宴会上再会。",
 		id = 1,
@@ -53,11 +53,11 @@ pg.base.activity_partyinvitation_template = {}
 		}
 	}
 	pg.base.activity_partyinvitation_template[2] = {
-		groupid = 10709,
-		ungift = "指挥官，你怎么这么神神秘秘的，你的礼服怎么鼓起来了？\n里面该不会是……我一直想要的那个……\n开玩笑的啦，哪有这么巧的事~",
 		skinId = 107092,
+		groupid = 10709,
 		getletter_story = "YUANWEIFANGXINMIMANSHI3",
 		getgift = "啊！！！居然真的是我一直想要的机车模型！\n指挥官，你一定是超能力者吧！！\n谢谢你，我现在太开心了。我能现在就拆开礼物吗？",
+		ungift = "指挥官，你怎么这么神神秘秘的，你的礼服怎么鼓起来了？\n里面该不会是……我一直想要的那个……\n开玩笑的啦，哪有这么巧的事~",
 		getgift_story = "YUANWEIFANGXINMIMANSHI11",
 		getletter = "这是……邀请函？哦哦，是那个重要的日子啊！\n指挥官和大家都会去？\n太好了，我开始期待起来了。",
 		id = 2,
@@ -90,11 +90,11 @@ pg.base.activity_partyinvitation_template = {}
 		}
 	}
 	pg.base.activity_partyinvitation_template[3] = {
-		groupid = 30510,
-		ungift = "怎么了？指挥官？\n把我单独叫出来，是有什么事要找我吗？\n呵呵~在我面前你无需多虑~",
 		skinId = 305101,
+		groupid = 30510,
 		getletter_story = "YUANWEIFANGXINMIMANSHI4",
 		getgift = "好精致的机巧音乐盒，声音是那么动听悦耳。\n真是非常有品位的礼物啊。\n我就心怀感激的收下了，嗯~要怎么回报你才好呢？呵呵~",
+		ungift = "怎么了？指挥官？\n把我单独叫出来，是有什么事要找我吗？\n呵呵~在我面前你无需多虑~",
 		getgift_story = "YUANWEIFANGXINMIMANSHI12",
 		getletter = "此封邀请函，我郑重地收下了。\n稍后就去安排人员进行赴宴的准备。\n茶点已经送达了，还请你不要拘礼，一同享用吧。",
 		id = 3,
@@ -127,11 +127,11 @@ pg.base.activity_partyinvitation_template = {}
 		}
 	}
 	pg.base.activity_partyinvitation_template[4] = {
-		groupid = 90501,
-		ungift = "希望我们今天有招待好你。\n……嗯？送我的礼物？\n专门为我挑选的？是、是吗？",
 		skinId = 905011,
+		groupid = 90501,
 		getletter_story = "YUANWEIFANGXINMIMANSHI5",
 		getgift = "这是……指南针？让我想起了一些值得怀念的日子呢。\n我很喜欢这件礼物，谢……谢谢。\n我也得想办法回礼才是，唔……",
+		ungift = "希望我们今天有招待好你。\n……嗯？送我的礼物？\n专门为我挑选的？是、是吗？",
 		getgift_story = "YUANWEIFANGXINMIMANSHI13",
 		getletter = "邀请函我姑且收下了，然后就是出席宴会的准备啊……\n宴会的装扮啊……确实要好好思考一下。\n总之，我们宴会上再会吧，指挥官。",
 		id = 4,
@@ -164,11 +164,11 @@ pg.base.activity_partyinvitation_template = {}
 		}
 	}
 	pg.base.activity_partyinvitation_template[5] = {
-		groupid = 70201,
-		ungift = "今天真是愉快的一天啊~\n指挥官，您在翻找什么？\n送给我的礼物？是什么呢？我很期待！",
 		skinId = 702010,
+		groupid = 70201,
 		getletter_story = "YUANWEIFANGXINMIMANSHI6",
 		getgift = "啊，是小熊！这也太可爱了吧！\n谢谢您，我会好好珍惜它的。我可没喝醉哦！\n嘿嘿，小熊啊小熊，可爱的小熊~",
+		ungift = "今天真是愉快的一天啊~\n指挥官，您在翻找什么？\n送给我的礼物？是什么呢？我很期待！",
 		getgift_story = "YUANWEIFANGXINMIMANSHI14",
 		getletter = "噢，原来是宴会的邀请函啊，我收下了。\n指挥官当然也会出席的对吗？\n太好了，我已经开始期待指挥官的舞姿了。",
 		id = 5,
@@ -201,11 +201,11 @@ pg.base.activity_partyinvitation_template = {}
 		}
 	}
 	pg.base.activity_partyinvitation_template[6] = {
-		groupid = 20501,
-		ungift = "神神秘秘的，看来你是准备了什么礼物吧。\n当然很容易就看穿啦，每天想送本王礼物的人都排到十里开外了呢。\n不过，因为仆从的礼物，我会……多少更期待一些。",
 		skinId = 205011,
+		groupid = 20501,
 		getletter_story = "YUANWEIFANGXINMIMANSHI8",
 		getgift = "哇，水晶手杖，仆从送的……嘿嘿……\n虽然本王已经有很多根手杖了，多到需要一个专门的房间来陈列。\n不过仆从送的这根，就把它摆在最显眼的位置吧~",
+		ungift = "神神秘秘的，看来你是准备了什么礼物吧。\n当然很容易就看穿啦，每天想送本王礼物的人都排到十里开外了呢。\n不过，因为仆从的礼物，我会……多少更期待一些。",
 		getgift_story = "YUANWEIFANGXINMIMANSHI16",
 		getletter = "这件事，本王知道了。\n贝法，你去安排女仆队开始准备吧。\n啊！仆从，不要这么着急走，再……多待一会也不是不行……",
 		id = 6,
@@ -238,11 +238,11 @@ pg.base.activity_partyinvitation_template = {}
 		}
 	}
 	pg.base.activity_partyinvitation_template[7] = {
-		groupid = 40501,
-		ungift = "谢谢你的陪伴，让我能够享受今天的宴会。\n你还准备了礼物？这真是……\n给今天这个完美的一天画上句号了啊，呵呵。",
 		skinId = 405011,
+		groupid = 40501,
 		getletter_story = "YUANWEIFANGXINMIMANSHI7",
 		getgift = "是唱片啊，曲单上的曲子，是你专门挑选的吧？\n这些……都是我喜欢的曲子。\n谢谢你，以后我播放这张唱片的时候，都会想起你。",
+		ungift = "谢谢你的陪伴，让我能够享受今天的宴会。\n你还准备了礼物？这真是……\n给今天这个完美的一天画上句号了啊，呵呵。",
 		getgift_story = "YUANWEIFANGXINMIMANSHI15",
 		getletter = "邀请函我收下了，也要开始赴宴的准备了。\n最近要考虑的事情有点多，需要稍微理一下思路。\n指挥官，期待与你在宴会上再见。",
 		id = 7,

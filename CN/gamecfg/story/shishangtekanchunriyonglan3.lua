@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
 			side = 2,
-			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_150",
 			bgm = "story-richang-sooth",
+			hideRecordIco = true,
 			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "春意盎然的午后，我受邀前往埃佛森的房间。",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,14 +39,14 @@ return {
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "房门是虚掩的，在轻敲几声却没有得到反馈后，我带着一丝担忧推开了门。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -145,10 +145,10 @@ return {
 			bgName = "star_level_bg_150",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 1101011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "很像我们之间的相处模式。",
 			typewriter = {
 				speed = 0.05,
@@ -170,14 +170,14 @@ return {
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "埃佛森惊讶地回过头。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -306,28 +306,28 @@ return {
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "虽然表达方式格外直白，但她略显急促的呼吸和逐渐发烫的耳尖，却传递出不一样的讯息。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "于是，我顺势在她对面坐下，并对她伸出了手。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -338,10 +338,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 1101011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "埃佛森，能把手给我一会儿么？",
 			typewriter = {
 				speed = 0.05,
@@ -363,28 +363,28 @@ return {
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "虽然还保留着疑惑，她却顺从地将双手完全交给了我——那双因为害羞而不自觉轻颤的手。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "明显，埃佛森还没察觉到自己有多紧张，但我不能放任她以这个状态进行下去。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -395,10 +395,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 1101011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你呼吸过速了。",
 			typewriter = {
 				speed = 0.05,
@@ -410,10 +410,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 1101011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "还记得你刚才说的协同进化学说么？现在正是实践它的场合呢。",
 			typewriter = {
 				speed = 0.05,
@@ -425,10 +425,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 1101011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "来，握住我的手，跟随我的引导，慢慢深呼吸……对，就是这样。",
 			typewriter = {
 				speed = 0.05,
@@ -450,14 +450,14 @@ return {
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "我引导着埃佛森呼吸的节奏，直到她胸口起伏的幅度逐渐放缓。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -468,10 +468,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 1101011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "好些了么？",
 			typewriter = {
 				speed = 0.05,
@@ -508,9 +508,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_150",
 			hideRecordIco = true,
 			actor = 1101011,
 			nameColor = "#A9F548FF",
@@ -520,17 +520,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -538,14 +538,14 @@ return {
 			}
 		},
 		{
-			actor = 1101011,
 			side = 2,
 			bgName = "star_level_bg_150",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 1101011,
 			nameColor = "#A9F548FF",
 			say = "沐浴在金色阳光之下的她，似乎想用这样直接的行动诉说内心的情愫。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

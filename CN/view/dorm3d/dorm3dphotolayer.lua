@@ -9,9 +9,9 @@ local var_0_1 = {
 }
 
 var_0_0.PANEL = {
-	CAMERA = 2,
+	ACTION = 1,
 	LIGHTING = 3,
-	ACTION = 1
+	CAMERA = 2
 }
 
 function var_0_0.init(arg_2_0)

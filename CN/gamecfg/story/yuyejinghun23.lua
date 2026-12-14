@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN23",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN23",
 	fadein = 1.5,
 	scripts = {
 		{
 			portrait = 502070,
 			side = 2,
+			actorName = "文学少女KP",
 			bgName = "star_level_bg_156",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
 			bgm = "theme-highseasfleet-reborn",
-			actorName = "文学少女KP",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "虽然黑暗之中，你的观察力没能帮你辨认出从背后接近的人。",
 			typewriter = {
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -117,9 +117,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "有疑问找{namecode:428:欧根}",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "代理KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你想起来了正躺在口袋中的书房钥匙，虽然你心里很清楚，面前的房间并不是书房。",
 			typewriter = {
@@ -132,9 +132,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "有疑问找{namecode:428:欧根}",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "代理KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "但是万一呢？或许只要你坚定地认为它是书房，你就能用书房钥匙打开它。",
 			typewriter = {
@@ -147,9 +147,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "有疑问找{namecode:428:欧根}",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "代理KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "怀揣着这样的想法，你将书房钥匙伸入了锁孔，轻轻转动。",
 			typewriter = {
@@ -162,9 +162,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "有疑问找{namecode:428:欧根}",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "代理KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "很遗憾，你的精神败给了物理宇宙的法则，这个房间没有变成书房，你也没能用书房钥匙打开它。",
 			typewriter = {
@@ -190,9 +190,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "同时提供除虫服务",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
 			actorName = "皇家顾问KP",
+			optionFlag = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没错，你想起来了你有一把枪。",
 			typewriter = {
@@ -205,9 +205,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "同时提供除虫服务",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
 			actorName = "皇家顾问KP",
+			optionFlag = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "而且还是一把一支采用了红木握把并雕刻了精致花纹的柯尔特M1873单动式转轮手枪。",
 			typewriter = {
@@ -220,9 +220,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "同时提供除虫服务",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
 			actorName = "皇家顾问KP",
+			optionFlag = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这样一把优秀的手枪完全可以替你打开眼前的门锁，让你进入房间。",
 			typewriter = {
@@ -235,9 +235,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "同时提供除虫服务",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
 			actorName = "皇家顾问KP",
+			optionFlag = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "但与此同时，悦耳的枪声也会让古堡中的所有人知道你现在的位置，你确定要用这个方案么？",
 			typewriter = {
@@ -329,11 +329,11 @@ return {
 		{
 			portrait = 502070,
 			side = 2,
+			actorName = "文学少女KP",
 			bgName = "star_level_bg_156",
 			factiontag = "子曰：",
-			nameColor = "#FF9B93",
 			bgm = "story-oldcastle-carnival",
-			actorName = "文学少女KP",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "在确认将房门锁上后，你转过身来，开始观察起这个被你选为“避难所”的房间。",
 			typewriter = {
@@ -341,17 +341,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -560,9 +560,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "有疑问找{namecode:428:欧根}",
-			nameColor = "#FF9B93",
-			optionFlag = 1,
 			actorName = "代理KP",
+			optionFlag = 1,
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "（d100=91），失败。很遗憾，虽然你的意志想要抵抗，但是它太弱了。",
 			typewriter = {
@@ -575,9 +575,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "有疑问找{namecode:428:欧根}",
-			nameColor = "#FF9B93",
-			optionFlag = 2,
 			actorName = "代理KP",
+			optionFlag = 2,
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "出于某种，或许可以被定义为逆反心理的原因，你无视了自己的意志，选择了直接向恐惧屈服。",
 			typewriter = {
@@ -677,10 +677,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 9600021,
 			actorName = "古堡女管家",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "您在我家主人的房间里做什么呢，调查员？",
 			typewriter = {
 				speed = 0.05,
@@ -719,10 +719,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_156",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 9600021,
 			actorName = "古堡女管家",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "没有礼貌的客人可是不受欢迎的哟～",
 			typewriter = {
 				speed = 0.05,
@@ -757,8 +757,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -772,9 +772,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_159",
 			factiontag = "享受剧本吧",
-			nameColor = "#A9F548FF",
-			bgm = "theme-ijndailymeeting",
 			actorName = "一本正经的KP",
+			bgm = "theme-ijndailymeeting",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "管家之前就提醒过，在调查卧室一类的非公共区域前，一定要征得房间主人的同意后再进入。",
 			typewriter = {

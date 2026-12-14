@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			sequence = {
@@ -16,9 +16,9 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "theme-seaandsun-soft",
 			sequence = {
 				{
@@ -36,11 +36,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "话说……你从吃完饭之后就一直猫在这里。",
@@ -49,17 +49,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -111,8 +111,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "淅淅索索声中，我又写满了一张纸。",
@@ -122,11 +122,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "话说……指挥官啊，你来到这边以后，都没有好好休息过呢。",
@@ -224,8 +224,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "嘎吱——",
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "船舱的门打开，露出了大帽子的一角。",
@@ -304,11 +304,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "主要是特米娜露最近有些异常，经常不回应我……",
@@ -376,8 +376,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			recallOption = true,
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -413,10 +413,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（外观看上去没有任何损坏，闻上去也没有焦糊的味道。）",
 			typewriter = {
 				speed = 0.05,
@@ -427,10 +427,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "特米娜露，启动！",
 			typewriter = {
 				speed = 0.05,
@@ -438,8 +438,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -509,11 +509,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "寻宝猎人",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "要不要试试敲敲看？说不定一下就好了！",
@@ -523,8 +523,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "朴茨茅斯转了转手中的酒瓶。",
@@ -549,8 +549,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -559,11 +559,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "寻宝猎人",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哈哈哈，开玩笑的，你这小不点也太激动了！",
@@ -630,11 +630,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这样啊……",
@@ -644,8 +644,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "少女肉眼可见的失落了起来。",
@@ -699,8 +699,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "扑通——",
@@ -724,11 +724,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "欸？",
@@ -768,28 +768,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv2_cg3",
+			bgm = "main-seaandsun",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "扑通——",
-			bgm = "main-seaandsun",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -797,8 +797,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg3",
 			hidePaintObj = true,
 			say = "敲了敲桌面，桌子果然又抖动了几下。",
@@ -853,8 +853,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg4",
 			hidePaintObj = true,
 			say = "咔哒——",
@@ -863,17 +863,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -881,8 +881,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg4",
 			hidePaintObj = true,
 			say = "桌子下方的柜门打开。",
@@ -892,9 +892,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "船团新人",
 			dir = 1,
 			actor = 9600110,
@@ -907,9 +907,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "船团新人",
 			dir = 1,
 			actor = 9600110,
@@ -999,9 +999,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "船团新人",
 			dir = 1,
 			actor = 9600110,
@@ -1030,9 +1030,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "船团新人",
 			dir = 1,
 			actor = 9600110,
@@ -1077,9 +1077,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "船团新人",
 			dir = 1,
 			actor = 9600110,
@@ -1092,9 +1092,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "船团新人",
 			dir = 1,
 			actor = 9600110,
@@ -1137,9 +1137,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "船团新人",
 			dir = 1,
 			actor = 9600110,
@@ -1152,9 +1152,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "船团新人",
 			dir = 1,
 			actor = 9600110,
@@ -1247,9 +1247,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg4",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg4",
 			factiontag = "船团新人",
 			dir = 1,
 			actor = 9600110,
@@ -1342,9 +1342,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv2_cg5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "皇家财富号、朴茨茅斯冒险号和维达号先后离开了，不过海豚号依然在桌子洞里歪着脑袋想着什么。",
 			typewriter = {
@@ -1352,17 +1352,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1380,9 +1380,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg5",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg5",
 			factiontag = "船团新人",
 			dir = 1,
 			actor = 9600110,
@@ -1395,9 +1395,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg5",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg5",
 			factiontag = "船团新人",
 			dir = 1,
 			actor = 9600110,
@@ -1425,9 +1425,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg5",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg5",
 			factiontag = "船团新人",
 			dir = 1,
 			actor = 9600110,

@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
-			say = "战斗还在继续，港口周边的海域已被炮火和硝烟所笼罩。",
 			bgm = "story-richang-refreshing",
+			say = "战斗还在继续，港口周边的海域已被炮火和硝烟所笼罩。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -44,8 +44,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -93,8 +93,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "金色暗影抬起手，手指指向了敌方舰队中央。",
 			typewriter = {
@@ -103,8 +103,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "众人朝着金色暗影所指的方向看去，只见敌方舰队的中央，出现了一个熟悉的身影。",
 			typewriter = {
@@ -138,8 +138,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "在敌方舰队中央的少女，无论是样貌还是穿着，都与古手川唯一模一样。",
 			typewriter = {
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "复制体唯的舰装之上，散发着远超其他敌人的强大能量波动。",
 			typewriter = {
@@ -209,8 +209,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "古手川唯没有说话，只是默默握紧了手中的武器。",
 			typewriter = {
@@ -270,11 +270,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
-			say = "轰——————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "众人的炮火，如同狂风暴雨一般朝着复制体唯倾泻而去。",
 			typewriter = {
@@ -330,8 +330,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "然而，在复制体唯的舰装上，却浮现出一层能量护盾，将攻击全部抵挡了下来。",
 			typewriter = {
@@ -343,8 +343,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_539",
-			actor = 11100010,
 			dir = 1,
+			actor = 11100010,
 			nameColor = "#A9F548FF",
 			say = "怎，怎么会这样啦~！超级游戏制作机，这是作弊吧？",
 			typewriter = {
@@ -353,8 +353,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -363,8 +363,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "超级游戏制作机",
+			side = 2,
 			bgName = "star_level_bg_539",
 			nameColor = "#A9F548FF",
 			say = "警告：需要集中火力，突破敌人的防御。",

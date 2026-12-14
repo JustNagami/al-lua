@@ -7,13 +7,13 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
-			bgm = "battle-unknown-approaching",
-			say = "轰————！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "battle-unknown-approaching",
+			hidePaintObj = true,
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "噩梦剪影、无形之息、噩兆实体……各异的形态，相同的本质。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "漆黑的云海上，我们在黑色的浪潮中艰难开辟着道路。",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "显然，除了数量之外，它们毫无威胁。",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "但也是数量，让我们无比头疼。",
@@ -103,8 +103,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "一波接着一波……不论打散多少次，它们总能在看不见的角落中重新凝聚，继而卷土重来。",
@@ -114,9 +114,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			blackBg = true,
 			rectOffset = {
 				700,
@@ -131,17 +131,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -152,27 +152,27 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:294:云仙}阁下……这些就是「息」么，无穷无尽，我们根本消灭不完啊！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -196,10 +196,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不要想着如何将敌人清理干净，专注于开路，我们需要尽快返回天原之城。",
 			typewriter = {
 				speed = 0.05,
@@ -210,10 +210,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是！",
 			typewriter = {
 				speed = 0.05,
@@ -224,10 +224,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所有人小心，有个不一样的大家伙过来了。",
 			typewriter = {
 				speed = 0.05,
@@ -235,14 +235,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
-			say = "▂▃▆▂▃▆▇▂▃▇█▆▆▇▇▆▇",
 			fontsize = 60,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
+			say = "▂▃▆▂▃▆▇▂▃▇█▆▆▇▇▆▇",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -260,8 +260,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "chongying_u_boss02",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1
@@ -283,10 +283,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "漆黑的……龙？",
 			typewriter = {
 				speed = 0.05,
@@ -303,10 +303,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这么快就孕育出了此等邪物么……",
 			typewriter = {
 				speed = 0.05,
@@ -330,27 +330,27 @@ return {
 			portrait = 317020,
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "{namecode:303:伊404}",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:294:云仙}大人，{namecode:303:伊404}带领{namecode:306:水无濑}、{namecode:307:妙风}前来支援！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.25,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = true,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -361,10 +361,10 @@ return {
 			portrait = 317020,
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
+			actorName = "{namecode:303:伊404}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:303:伊404}",
+			hidePaintObj = true,
 			say = "您请带领{playername}阁下继续前往天原之城，这里就交给我们吧！",
 			typewriter = {
 				speed = 0.05,
@@ -375,10 +375,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "用汝之龙，将其绞杀。",
 			typewriter = {
 				speed = 0.05,
@@ -389,10 +389,10 @@ return {
 			portrait = 317020,
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
+			actorName = "{namecode:303:伊404}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:303:伊404}",
+			hidePaintObj = true,
 			say = "嗯，明白！",
 			typewriter = {
 				speed = 0.05,
@@ -403,10 +403,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_491",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么诸位，随我继续前进。",
 			typewriter = {
 				speed = 0.05,

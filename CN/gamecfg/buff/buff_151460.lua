@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 151460
+				skill_id = 151460,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -28,8 +28,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 151461
+				skill_id = 151461,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -56,12 +56,12 @@ return {
 	desc_get = "",
 	name = "时代新启",
 	init_effect = "",
+	id = 151460,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151460,
+	color = "red",
 	icon = 151460,
 	last_effect = ""
 }

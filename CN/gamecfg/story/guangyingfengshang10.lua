@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
-			say = "数日后——在建武的工作室里，她将精心制作的《光影风尚》递到我面前。",
 			bgm = "theme-richang-fashion",
+			say = "数日后——在建武的工作室里，她将精心制作的《光影风尚》递到我面前。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			say = "厚重的铜版纸上，完美地呈现出每个人的身姿。",
 			typewriter = {
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			say = "我一页页翻阅着，心中逐渐有了清晰的答案。",
 			typewriter = {
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			say = "窗外，夕阳为港区披上金色的薄纱。",
 			typewriter = {
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			say = "我的摄影之旅暂告段落，而建武针对服装设计的探索，还在继续——",
 			typewriter = {
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			say = "与此同时，在{namecode:98:明石}的仓库中——",
 			typewriter = {
@@ -160,17 +160,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -181,8 +181,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			actor = 312010,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
 			say = "不可能！绝对不可能喵！！！",
 			typewriter = {
@@ -199,8 +199,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			actor = 312010,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
 			say = "为什么会完全卖不出去喵？！",
 			typewriter = {
@@ -209,8 +209,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -235,8 +235,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_148",
-			actor = 312010,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
 			say = "甚至拍摄的人还是指挥官！！！！",
 			typewriter = {
@@ -266,8 +266,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			actor = 312010,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
 			say = "难道……难道港区的大家真的都不需要穿喵？！",
 			typewriter = {

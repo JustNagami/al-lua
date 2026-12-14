@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_583",
+			bgm = "theme-hospitalnight-mystic",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "虽然花费了不少时间……但最后，我终于从心满意足的冈依沙瓦口中套出了地下室入口的位置，于是再度召集众人。",
-			bgm = "theme-hospitalnight-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			say = "沿着老旧的隐藏楼梯一路向下，我们很快便抵达了白夜山庄最深处的地下区域。",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			say = "斑驳的灯光下，一扇厚重的门扉，正静静立在我们的面前。",
@@ -65,8 +65,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			say = "根据设计图上的标注，只要打开它，我们就能逃出这座病院。自由的曙光就在眼前……",
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			say = "熟悉的声音从阴影中缓缓响起，下一刻，华丽手握寒光闪闪的手术刀与剪刀，从黑暗中现出身形，拦在了我们与出口之间。",

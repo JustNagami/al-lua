@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = 1500
+				number = 1500,
+				attr = "dodgeRate"
 			}
 		},
 		{
@@ -23,8 +23,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "damageReduceFromAmmoType_3",
-				number = 0.1
+				number = 0.1,
+				attr = "damageReduceFromAmmoType_3"
 			}
 		}
 	},
@@ -36,8 +36,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1500
+					number = 1500,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -46,32 +46,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_3",
-					number = 0.1
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "dodgeRate",
-					number = 1660
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "damageReduceFromAmmoType_3",
-					number = 0.111
+					number = 0.1,
+					attr = "damageReduceFromAmmoType_3"
 				}
 			}
 		}
@@ -84,8 +60,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1820
+					number = 1660,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -94,8 +70,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_3",
-					number = 0.122
+					number = 0.111,
+					attr = "damageReduceFromAmmoType_3"
 				}
 			}
 		}
@@ -108,8 +84,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1980
+					number = 1820,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -118,8 +94,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_3",
-					number = 0.133
+					number = 0.122,
+					attr = "damageReduceFromAmmoType_3"
 				}
 			}
 		}
@@ -132,8 +108,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 2140
+					number = 1980,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -142,8 +118,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_3",
-					number = 0.144
+					number = 0.133,
+					attr = "damageReduceFromAmmoType_3"
 				}
 			}
 		}
@@ -156,8 +132,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 2300
+					number = 2140,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -166,8 +142,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_3",
-					number = 0.155
+					number = 0.144,
+					attr = "damageReduceFromAmmoType_3"
 				}
 			}
 		}
@@ -180,8 +156,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 2460
+					number = 2300,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -190,8 +166,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_3",
-					number = 0.166
+					number = 0.155,
+					attr = "damageReduceFromAmmoType_3"
 				}
 			}
 		}
@@ -204,8 +180,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 2640
+					number = 2460,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -214,8 +190,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_3",
-					number = 0.177
+					number = 0.166,
+					attr = "damageReduceFromAmmoType_3"
 				}
 			}
 		}
@@ -228,8 +204,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 2820
+					number = 2640,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -238,8 +214,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_3",
-					number = 0.188
+					number = 0.177,
+					attr = "damageReduceFromAmmoType_3"
 				}
 			}
 		}
@@ -252,8 +228,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 3000
+					number = 2820,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -262,15 +238,39 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_3",
-					number = 0.2
+					number = 0.188,
+					attr = "damageReduceFromAmmoType_3"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 3000,
+					attr = "dodgeRate"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 0.2,
+					attr = "damageReduceFromAmmoType_3"
+				}
+			}
+		}
+	},
 	name = "",
 	init_effect = "jinengchufablue",
+	time = 0,
 	picture = "",
 	desc = "机动提高，高爆减伤",
 	stack = 1,

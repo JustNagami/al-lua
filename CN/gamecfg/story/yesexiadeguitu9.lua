@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YESEXIADEGUITU9",
-	once = true,
 	fadeType = 1,
+	once = true,
+	id = "YESEXIADEGUITU9",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 205030,
 			nameColor = "#ffff4d",
 			side = 2,
-			bgm = "battle-boss-italy",
 			dir = 1,
 			say = "切，夜晚和驱逐舰队纠缠上果然没什么好事……",
+			bgm = "battle-boss-italy",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -26,8 +26,8 @@ return {
 			expression = 6,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 900236,
 			dir = 1,
+			actor = 900236,
 			say = "哼哼哼，鱼雷成功命中！皇家纳尔逊航速减半了~",
 			typewriter = {
 				speed = 0.05,
@@ -189,14 +189,14 @@ return {
 			}
 		},
 		{
-			actor = 900236,
 			side = 2,
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 900236,
+			nameColor = "#a9f548",
 			say = "嗯！终于要结束了啊，漫长的一夜~",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -224,8 +224,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 901020,
 			dir = 1,
+			actor = 901020,
 			say = "我们还没有进入土伦港，现在放心还太早了。",
 			typewriter = {
 				speed = 0.05,
@@ -240,8 +240,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 900236,
 			dir = 1,
+			actor = 900236,
 			say = "是是是，我知道啦~区区塔尔图，今天感觉怎么总是在被你说教啊！",
 			typewriter = {
 				speed = 0.05,
@@ -256,8 +256,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 901020,
 			dir = 1,
+			actor = 901020,
 			say = "往日恶作剧的回礼。",
 			typewriter = {
 				speed = 0.05,
@@ -271,9 +271,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			actor = 900236,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "喂喂喂，什么叫恶作剧的回礼啊！喂！好好听我说话啊！",
 			typewriter = {
 				speed = 0.05,
@@ -285,8 +285,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -298,8 +298,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 901020,
 			dir = 1,
+			actor = 901020,
 			say = "不要摇我，我在听…",
 			typewriter = {
 				speed = 0.05,
@@ -314,8 +314,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 904010,
 			dir = 1,
+			actor = 904010,
 			say = "呵呵，好了，让我们回家吧。",
 			typewriter = {
 				speed = 0.05,
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "…………………………………………",
 			typewriter = {
 				speed = 0.05,
@@ -340,8 +340,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "就这样，伴随着少女们的嬉戏声，夜色下的归途也进入了尾声……",
 			typewriter = {
 				speed = 0.05,
@@ -353,16 +353,16 @@ return {
 			}
 		},
 		{
-			actor = 900012,
 			stopbgm = true,
 			side = 2,
-			nameColor = "#ff5c5c",
 			dir = 1,
 			blackBg = true,
+			actor = 900012,
+			nameColor = "#ff5c5c",
 			say = "观测结束——呼呼…这也是一种'可能性'呢。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1

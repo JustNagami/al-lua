@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 151862,
-				target = "TargetSelf",
 				time = 5,
+				target = "TargetSelf",
 				rant = 10000
 			}
 		}
@@ -22,8 +22,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 151862,
-					target = "TargetSelf",
 					time = 5,
+					target = "TargetSelf",
 					rant = 5000
 				}
 			}
@@ -38,8 +38,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 151862,
-					target = "TargetSelf",
 					time = 5,
+					target = "TargetSelf",
 					rant = 5550
 				}
 			}
@@ -54,8 +54,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 151862,
-					target = "TargetSelf",
 					time = 5,
+					target = "TargetSelf",
 					rant = 6100
 				}
 			}
@@ -70,8 +70,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 151862,
-					target = "TargetSelf",
 					time = 5,
+					target = "TargetSelf",
 					rant = 6650
 				}
 			}
@@ -86,8 +86,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 151862,
-					target = "TargetSelf",
 					time = 5,
+					target = "TargetSelf",
 					rant = 7200
 				}
 			}
@@ -102,8 +102,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 151862,
-					target = "TargetSelf",
 					time = 5,
+					target = "TargetSelf",
 					rant = 7750
 				}
 			}
@@ -118,8 +118,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 151862,
-					target = "TargetSelf",
 					time = 5,
+					target = "TargetSelf",
 					rant = 8300
 				}
 			}
@@ -134,8 +134,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 151862,
-					target = "TargetSelf",
 					time = 5,
+					target = "TargetSelf",
 					rant = 8850
 				}
 			}
@@ -150,8 +150,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 151862,
-					target = "TargetSelf",
 					time = 5,
+					target = "TargetSelf",
 					rant = 9400
 				}
 			}
@@ -166,8 +166,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 151862,
-					target = "TargetSelf",
 					time = 5,
+					target = "TargetSelf",
 					rant = 10000
 				}
 			}
@@ -176,12 +176,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151861,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151861,
+	color = "red",
 	icon = 151860,
 	last_effect = ""
 }

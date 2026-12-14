@@ -1,8 +1,8 @@
 return {
-	id = "LUCK39906",
 	mode = 2,
-	fadein = 1.5,
 	once = true,
+	id = "LUCK39906",
+	fadein = 1.5,
 	scripts = {
 		{
 			actor = 399060,
@@ -23,8 +23,8 @@ return {
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 399060,
 			dir = 1,
+			actor = 399060,
 			say = "不过呢，我的力量增强之后，指挥官所需要献上的贡品也需要加倍哦。",
 			painting = {
 				alpha = 0.3,
@@ -39,8 +39,8 @@ return {
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 399060,
 			dir = 1,
+			actor = 399060,
 			say = "实现愿望当然是要付出代价的——这一点，指挥官应该很清楚的吧？",
 			painting = {
 				alpha = 0.3,
@@ -55,8 +55,8 @@ return {
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 399060,
 			dir = 1,
+			actor = 399060,
 			say = "也就是说……今后献给龙神大人的零食种类和数量都要越多、越好才行哦！",
 			painting = {
 				alpha = 0.3,

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"埋葬于彼岸之花\n\n<size=45>暗访八云山</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
-			say = "如同计划中一般，{namecode:74:长门}一行人在完成远航准备后如期启程。",
 			bgm = "story-richang-light",
+			say = "如同计划中一般，{namecode:74:长门}一行人在完成远航准备后如期启程。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "而就在{namecode:96:瑞鹤}进行探望的当日，{namecode:75:陆奥}的病情突然加重。",
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			hidePaintObj = true,
 			say = "{namecode:96:瑞鹤}不得已留下来照顾重病的{namecode:75:陆奥}，至于出发时间——只能延后了。",
@@ -48,27 +48,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_509",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_509",
 			say = "重樱本岛·某处街道",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -102,12 +102,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "此时可以说是最好的调查时机……我倒要看看你们到底在隐瞒什么事……！",
 			typewriter = {
 				speed = 0.05,
@@ -159,27 +159,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_520",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_520",
 			say = "重樱本岛·八云山",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "八云山原本是一处颇具人气的旅游胜地。",
@@ -198,8 +198,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "不过在被指定为“圣域”后，此处就被设下了严密的封锁，至今已有很多年了。",
@@ -209,8 +209,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "{namecode:84:武藏}和{namecode:82:三笠}的车队在经过层层哨卡后，消失在了崎岖的山路上。",
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			hidePaintObj = true,
 			say = "可是跟在远处的{namecode:96:瑞鹤}，就没办法继续前进了。",
@@ -365,29 +365,29 @@ return {
 			}
 		},
 		{
-			actor = 307060,
-			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘘——{namecode:88:瑞凤}，我是{namecode:96:瑞鹤}！{namecode:96:瑞鹤}！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -424,10 +424,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……你躲在灌木丛里做什么？",
 			typewriter = {
 				speed = 0.05,
@@ -435,12 +435,12 @@ return {
 			}
 		},
 		{
-			actor = 306040,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 306040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……难道灌木丛里有什么好玩的？！",
 			typewriter = {
 				speed = 0.05,
@@ -469,10 +469,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好玩的事？我要听我要听！",
 			typewriter = {
 				speed = 0.05,
@@ -498,29 +498,29 @@ return {
 			}
 		},
 		{
-			actor = 306040,
-			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 306040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸~我完全理解了。原来{namecode:96:瑞鹤}姐姐是想去八云山上玩啊~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -557,10 +557,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯——好像确实很有趣呢~",
 			typewriter = {
 				speed = 0.05,
@@ -607,12 +607,12 @@ return {
 			}
 		},
 		{
-			actor = 306040,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 306040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:96:瑞鹤}姐姐要是想上山的话，就躲在我的车上吧？我偷偷带你进去~没人会发现的！",
 			typewriter = {
 				speed = 0.05,
@@ -625,12 +625,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……就知道你有办法！多谢啦~！",
 			typewriter = {
 				speed = 0.05,
@@ -646,10 +646,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘿嘿，不客气~",
 			typewriter = {
 				speed = 0.05,
@@ -657,28 +657,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_531",
+			bgm = "map-longgong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "有了通行牌的帮助，接下来果然一路畅行无阻。",
-			bgm = "map-longgong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -686,8 +686,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_531",
 			hidePaintObj = true,
 			say = "{namecode:88:瑞凤}的车沿着山道缓缓向上。终于，在蜿蜒的山路趋于平缓后，一座威严又古朴的木质建筑出现在眼前。",
@@ -713,10 +713,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_531",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我去找{namecode:20:不知火}玩，你就在这里下车去调查吧。",
 			typewriter = {
 				speed = 0.05,
@@ -737,27 +737,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_191",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_191",
 			say = "顺着{namecode:88:瑞凤}指出来的路，{namecode:96:瑞鹤}很快在建筑群中锁定了议事厅的位置。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -843,12 +843,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……急死人了，细节完全听不清楚，好想偷偷溜到房间里面去啊……！",
 			typewriter = {
 				speed = 0.05,
@@ -861,29 +861,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？",
+			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			blackBg = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘿嘿，抓到一个偷听的人——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -891,8 +891,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "突然，{namecode:96:瑞鹤}的视线被遮挡，陷入了黑暗当中。",
@@ -902,8 +902,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？",
+			side = 2,
 			hidePainting = true,
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -915,12 +915,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 307060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "——{namecode:88:瑞凤}！！",
 			typewriter = {
 				speed = 0.05,
@@ -933,29 +933,29 @@ return {
 			}
 		},
 		{
-			actor = 306040,
-			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 306040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸嘿嘿，不愧是{namecode:96:瑞鹤}姐姐，一下子就猜到是我了~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -963,12 +963,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘘——嘘！你吓死我了！！",
 			typewriter = {
 				speed = 0.05,
@@ -984,10 +984,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘿嘿~没关系啦，刚才这点动静里面是听不到的。",
 			typewriter = {
 				speed = 0.05,
@@ -1047,28 +1047,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_532",
+			bgm = "story-richang-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一段时间后，{namecode:88:瑞凤}的车上——",
-			bgm = "story-richang-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1092,10 +1092,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_532",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过——“{namecode:151:出云}”在“八云山”上，倒也算是件很正常的事就是了~",
 			typewriter = {
 				speed = 0.05,
@@ -1158,10 +1158,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_532",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不然{namecode:84:武藏}大人和{namecode:82:三笠}大前辈专门跑来一趟是为了什么呢？",
 			typewriter = {
 				speed = 0.05,
@@ -1211,10 +1211,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_532",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘘——{namecode:96:瑞鹤}姐姐别出声，有另一支车队上山了！",
 			typewriter = {
 				speed = 0.05,
@@ -1222,8 +1222,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_532",
 			hidePaintObj = true,
 			say = "先闻其声，后见其人。不一会，果然又有一支车队缓缓驶上了山道。",
@@ -1233,8 +1233,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_532",
 			hidePaintObj = true,
 			say = "{namecode:88:瑞凤}前去打了招呼之后，将车靠边避让，让山下的车队先上了山。",
@@ -1244,8 +1244,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_532",
 			hidePaintObj = true,
 			say = "车队经过时，{namecode:96:瑞鹤}注意到队伍中悬挂着靛蓝色的旗帜。",
@@ -1284,10 +1284,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_532",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，没错，今天的八云山上真热闹啊~",
 			typewriter = {
 				speed = 0.05,
@@ -1334,23 +1334,23 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "theme-akagi-inside",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

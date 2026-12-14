@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "HAILUNNA1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "HAILUNNA1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"暴风雨与麦芽糖\n\n<size=45>一　蓝色麦芽糖</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "某日的清晨——",
 			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
+			say = "某日的清晨——",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -50,9 +50,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "一大早来到了指挥室，却在门口看到了一个熟悉的身影……",
 			typewriter = {
 				speed = 0.05,
@@ -83,8 +83,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 102050,
 			dir = 1,
+			actor = 102050,
 			nameColor = "#a9f548",
 			say = "因为不太确定是不是应该等您来了再进去，所以就在这里了……",
 			typewriter = {
@@ -97,9 +97,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "哦对……今天是海伦娜担任秘书舰的第一天。不过，她怀里抱着那本又厚又大的笔记究竟是……",
 			typewriter = {
 				speed = 0.05,
@@ -111,15 +111,15 @@ return {
 			}
 		},
 		{
-			actor = 102050,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 102050,
+			nameColor = "#a9f548",
 			say = "要做的是整理文件么？好的。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -144,9 +144,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "海伦娜把那本厚厚的笔记放到了桌上，然后翻开了其中一页。",
 			typewriter = {
 				speed = 0.05,
@@ -174,9 +174,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "笔记本上的字迹整齐又密集，还贴满了五颜六色的标签。",
 			typewriter = {
 				speed = 0.05,
@@ -191,8 +191,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 102050,
 			dir = 1,
+			actor = 102050,
 			nameColor = "#a9f548",
 			say = "……指挥官是在意这个笔记本么？",
 			typewriter = {
@@ -224,8 +224,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 102050,
 			dir = 1,
+			actor = 102050,
 			nameColor = "#a9f548",
 			say = "嗯...还是参照同伴们的经验会安全一点…",
 			typewriter = {
@@ -238,9 +238,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "好像有些谨慎过度了…？虽然确实很有海伦娜的感觉……",
 			typewriter = {
 				speed = 0.05,
@@ -252,11 +252,11 @@ return {
 			}
 		},
 		{
-			actor = 102050,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 102050,
+			nameColor = "#a9f548",
 			say = "……对了，指挥官。您想喝茶还是咖啡呢？",
 			typewriter = {
 				speed = 0.05,
@@ -277,8 +277,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 102050,
 			dir = 1,
+			actor = 102050,
 			nameColor = "#a9f548",
 			say = "诶？适中么……好的，我马上回来……",
 			typewriter = {
@@ -291,9 +291,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "海伦娜一瞬间露出了为难的表情。她翻了翻笔记本，然后有些焦急地走出了指挥室。",
 			typewriter = {
 				speed = 0.05,
@@ -305,13 +305,13 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
 			bgName = "bg_story_task",
+			side = 2,
+			dir = 1,
 			say = "等到海伦娜再回来的时候，她的手上多了一台不知从哪里拿来的电子天平。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -339,8 +339,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 102050,
 			dir = 1,
+			actor = 102050,
 			nameColor = "#a9f548",
 			say = "这样就能精确测量了……",
 			typewriter = {
@@ -372,8 +372,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 102050,
 			dir = 1,
+			actor = 102050,
 			nameColor = "#a9f548",
 			say = "指挥官，茶好了……",
 			typewriter = {
@@ -386,9 +386,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "嗯……确实是浓度适中的茶水。",
 			typewriter = {
 				speed = 0.05,
@@ -400,9 +400,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "忍不住想象了一下海伦娜做饭时的场景，该不会和化学实验现场一样吧……",
 			typewriter = {
 				speed = 0.05,
@@ -430,9 +430,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "嗯……无论是泡茶还是整理文件海伦娜都完成的非常出色，只不过……",
 			typewriter = {
 				speed = 0.05,
@@ -460,11 +460,11 @@ return {
 			}
 		},
 		{
-			actor = 102120,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 102120,
+			nameColor = "#a9f548",
 			say = "所以说……为什么我们要来送文件啊……！",
 			typewriter = {
 				speed = 0.05,
@@ -476,8 +476,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -486,9 +486,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "正在沉思时，火奴鲁鲁与圣路易斯来到了指挥室。",
 			typewriter = {
 				speed = 0.05,
@@ -535,8 +535,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 102050,
 			dir = 1,
+			actor = 102050,
 			nameColor = "#a9f548",
 			say = "我，我还要把借来的工具还回去……先走一步……",
 			typewriter = {
@@ -552,8 +552,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 102130,
 			dir = 1,
+			actor = 102130,
 			nameColor = "#a9f548",
 			say = "走掉了啊……",
 			typewriter = {
@@ -582,9 +582,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "细心是细心，只不过感觉稍微有些……",
 			typewriter = {
 				speed = 0.05,
@@ -612,9 +612,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "麦芽糖？",
 			typewriter = {
 				speed = 0.05,
@@ -629,8 +629,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 102130,
 			dir = 1,
+			actor = 102130,
 			nameColor = "#a9f548",
 			say = "没错，吃起来甜甜的，但又有些黏黏的麦芽糖。",
 			typewriter = {

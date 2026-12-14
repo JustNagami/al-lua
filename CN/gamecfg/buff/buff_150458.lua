@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatioByAir",
-				number = -0.15
+				number = -0.15,
+				attr = "injureRatioByAir"
 			}
 		}
 	},
@@ -22,14 +22,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 10,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 150458,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150458,
+	color = "red",
 	icon = 150450,
 	last_effect = ""
 }

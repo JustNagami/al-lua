@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"日不落的远征\n\n<size=45>光荣的一日</size>",
@@ -17,8 +17,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgmDelay = 2,
 			bgm = "theme-glorious-meta",
@@ -43,27 +43,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "华丽的城堡中，贵族少女在温暖的阳光中睁开了双眼。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -98,21 +98,21 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -143,10 +143,10 @@ return {
 			}
 		},
 		{
-			actor = 900487,
+			factiontag = "日不落帝国",
 			side = 2,
 			bgName = "star_level_bg_534",
-			factiontag = "日不落帝国",
+			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "……蒙主洪恩，太阳所照耀之地的女王。",
@@ -155,17 +155,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -282,21 +282,21 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -329,8 +329,8 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_600",
 			factiontag = "日不落帝国",
+			bgName = "star_level_bg_600",
 			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -340,17 +340,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -400,21 +400,21 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -445,10 +445,10 @@ return {
 			}
 		},
 		{
-			actor = 900487,
+			factiontag = "日不落帝国",
 			side = 2,
 			bgName = "star_level_bg_599",
-			factiontag = "日不落帝国",
+			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "呼……不知不觉已经处理了这么多。",
@@ -457,17 +457,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -531,21 +531,21 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -578,8 +578,8 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "bg_unnamearea_1",
 			factiontag = "日不落帝国",
+			bgName = "bg_unnamearea_1",
 			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -589,17 +589,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -649,21 +649,21 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -696,8 +696,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_600",
 			factiontag = "日不落帝国",
+			bgName = "star_level_bg_600",
 			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -707,17 +707,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -766,21 +766,21 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -813,8 +813,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "日不落帝国",
+			bgName = "star_level_bg_306",
 			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -824,17 +824,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -898,21 +898,21 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -943,29 +943,29 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			factiontag = "日不落帝国",
 			side = 2,
 			bgName = "star_level_bg_597",
-			factiontag = "日不落帝国",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1053,21 +1053,21 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1100,8 +1100,8 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_600",
 			factiontag = "日不落帝国",
+			bgName = "star_level_bg_600",
 			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -1111,17 +1111,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1171,21 +1171,21 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1216,10 +1216,10 @@ return {
 			}
 		},
 		{
-			actor = 900487,
+			factiontag = "日不落帝国",
 			side = 2,
 			bgName = "bg_story_task",
-			factiontag = "日不落帝国",
+			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "……“既然诸位都是守口如瓶，不愿说话，就请用一种无言的符号，表达你们的意见吧。”",
@@ -1228,17 +1228,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1327,21 +1327,21 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1372,27 +1372,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_598",
 			say = "华丽的城堡中，贵族少女在清冷的月光中闭上了双眼。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1400,8 +1400,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "光荣的一日结束了——",

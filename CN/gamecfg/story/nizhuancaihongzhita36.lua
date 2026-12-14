@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "NIZHUANCAIHONGZHITA36",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "NIZHUANCAIHONGZHITA36",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "PH港·指挥室",
 			side = 2,
 			bgName = "bg_luoxuan_1",
 			dir = 1,
 			bgmDelay = 1,
 			bgm = "story-richang",
+			say = "PH港·指挥室",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -35,10 +35,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_luoxuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 107030,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "这份、这份、还有这份……",
 			typewriter = {
 				speed = 0.05,
@@ -69,8 +69,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -98,9 +98,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_luoxuan_1",
+			dir = 1,
 			say = "通讯中的萨拉托加正一边抱怨着，一边在文件堆中翻找着。",
 			typewriter = {
 				speed = 0.05,
@@ -112,9 +112,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_luoxuan_1",
+			dir = 1,
 			say = "堆成小山一样的文件一副摇摇欲坠的样子，似乎随时都能把连续加班了几个昼夜的萨拉托加埋在下面。",
 			typewriter = {
 				speed = 0.05,
@@ -126,9 +126,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_luoxuan_1",
+			dir = 1,
 			say = "不过我这边的情况也好不多少就是了。",
 			typewriter = {
 				speed = 0.05,
@@ -140,9 +140,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_luoxuan_1",
+			dir = 1,
 			say = "铁血舰队在近期的神秘动作与南帕克菲克洋中突然出现的短暂异常气象……二者之间肯定有所关联。",
 			typewriter = {
 				speed = 0.05,
@@ -154,9 +154,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_luoxuan_1",
+			dir = 1,
 			say = "不过就算分析了手头获取的一切情报，整个事件还是充满谜团。",
 			typewriter = {
 				speed = 0.05,
@@ -244,9 +244,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_luoxuan_1",
+			dir = 1,
 			say = "和安塔迪卡科考站的通讯恢复了么？",
 			typewriter = {
 				speed = 0.05,
@@ -299,10 +299,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_luoxuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 107030,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "稍等哦指挥官，有指挥部发来的紧急联络——————",
 			typewriter = {
 				speed = 0.05,
@@ -333,8 +333,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -381,8 +381,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -419,10 +419,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_luoxuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 107030,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "从联络的内容上来看……指挥官，近期NY司令部可能需要你回来开个会了……",
 			typewriter = {
 				speed = 0.05,
@@ -434,8 +434,8 @@ return {
 			}
 		},
 		{
-			bgm = "bgm-cccp3",
 			mode = 1,
+			bgm = "bgm-cccp3",
 			sequence = {
 				{
 					"<size=51>「你好，同志。」</size>",

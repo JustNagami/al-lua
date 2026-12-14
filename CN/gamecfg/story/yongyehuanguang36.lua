@@ -1,9 +1,9 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YONGYEHUANGUANG36",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YONGYEHUANGUANG36",
 	fadein = 1.5,
 	scripts = {
 		{
@@ -54,8 +54,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_hms_9",
-			actor = 201330,
 			dir = 1,
+			actor = 201330,
 			nameColor = "#a9f548",
 			say = "是！这里是主力舰队-------",
 			typewriter = {
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_hms_9",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -87,8 +87,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_hms_9",
-			actor = 205090,
 			dir = 1,
+			actor = 205090,
 			nameColor = "#a9f548",
 			say = "终于通畅了......司令部也该考虑研发一些更抗干扰的通讯器了。",
 			typewriter = {
@@ -101,8 +101,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_hms_9",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -120,8 +120,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_hms_9",
-			actor = 205090,
 			dir = 1,
+			actor = 205090,
 			nameColor = "#a9f548",
 			say = "等等…终止一切任务？那支援舰队怎么办？！而且不是要接指挥官回来么？！",
 			typewriter = {
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_hms_9",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -153,8 +153,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_hms_9",
-			actor = 205100,
 			dir = 1,
+			actor = 205100,
 			nameColor = "#a9f548",
 			say = "简直一团糟…豪，把通讯器给我！",
 			typewriter = {
@@ -170,8 +170,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_hms_9",
-			actor = 205100,
 			dir = 1,
+			actor = 205100,
 			nameColor = "#a9f548",
 			say = "说话的是厌战吗？现在到底是什么情况，告诉我们斯卡帕湾到底出什么事了？",
 			typewriter = {
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_hms_9",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -200,8 +200,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_hms_9",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -219,8 +219,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_hms_9",
-			actor = 205100,
 			dir = 1,
+			actor = 205100,
 			nameColor = "#a9f548",
 			say = "什…么？！这是怎么回事！我都没听说过她有这个行程，铁血是怎么知道的？！",
 			typewriter = {
@@ -233,8 +233,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_hms_9",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -259,8 +259,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_hms_9",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -278,8 +278,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_hms_9",
-			actor = 205100,
 			dir = 1,
+			actor = 205100,
 			nameColor = "#a9f548",
 			say = "知道了，我们这就回去！",
 			typewriter = {
@@ -295,8 +295,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_hms_9",
-			actor = 205090,
 			dir = 1,
+			actor = 205090,
 			nameColor = "#a9f548",
 			say = "......原来这才是铁血主力舰队的真正目的么，真是被狠狠摆了一道啊…！",
 			typewriter = {
@@ -328,9 +328,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_hms_9",
-			actor = 205090,
 			dir = 1,
 			blackBg = true,
+			actor = 205090,
 			nameColor = "#a9f548",
 			say = "千万要平安无事啊，陛下…！",
 			typewriter = {

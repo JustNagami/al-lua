@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_303",
-			say = "穿过展馆迷宫般的走廊，一道微光闪过，似乎昭示着我进入了一处不寻常的场所。",
 			bgm = "story-egypt-mystic",
+			say = "穿过展馆迷宫般的走廊，一道微光闪过，似乎昭示着我进入了一处不寻常的场所。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_303",
 			say = "空气中弥漫着若有若无的香气，突如其来的呼唤声在耳边响起。",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_303",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_303",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -71,14 +71,14 @@ return {
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = "login",
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "循声望去，身着华丽服饰的拉斐尔出现在我面前，双眸中闪烁着审视的光芒。",
 			hideRecordIco = true,
+			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = "login",
+			say = "循声望去，身着华丽服饰的拉斐尔出现在我面前，双眸中闪烁着审视的光芒。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -88,10 +88,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "不速之客，是指我么？",
 			typewriter = {
@@ -100,14 +100,14 @@ return {
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "大约是看出了我的错愕，拉斐尔飞速地向我解释了起来。",
 			hideRecordIco = true,
+			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "大约是看出了我的错愕，拉斐尔飞速地向我解释了起来。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -130,10 +130,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "（沉浸式体验……在参观这次举办的尼罗河文化展的时候，确实是有这么个前缀来着。）",
 			typewriter = {
@@ -145,10 +145,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "（不过没想到是角色扮演的沉浸式……）",
 			typewriter = {
@@ -160,10 +160,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = "main1",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = "main1",
 			say = "嗯~？嗯嗯嗯~？",
 			typewriter = {
 				speed = 0.05,
@@ -174,10 +174,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "不速之客哟，在我这个守护者面前居然还敢走神么？",
 			typewriter = {
 				speed = 0.05,
@@ -201,10 +201,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "（这就直接开始了么……那我现在就配合一下吧。）",
 			typewriter = {
@@ -226,11 +226,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "守护者大人啊，我只是来参观的，一不小心误入了此处圣殿。",
 			typewriter = {
@@ -242,11 +242,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "看在我是无心之失的份上，请允许我离开吧。",
 			typewriter = {
@@ -255,13 +255,13 @@ return {
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = "headtouch",
 			dir = 1,
 			optionFlag = 1,
+			actor = 605081,
 			nameColor = "#A9F548FF",
+			live2d = "headtouch",
 			say = "哼哼~让你离开也不是不可以哦。",
 			typewriter = {
 				speed = 0.05,
@@ -287,11 +287,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "我只是顺着道路正常向前走而已，直接就进入了这里。",
 			typewriter = {
@@ -303,11 +303,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "这是否意味着是圣殿的动线设计本身就存在问题，才会导致有人误入呢？",
 			typewriter = {
@@ -349,10 +349,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "条件？",
 			typewriter = {
@@ -364,10 +364,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = "touch",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = "touch",
 			say = "非常简单，你只要把这壶中的“永恒之饮”喝完就可以走了~",
 			typewriter = {
 				speed = 0.05,
@@ -375,28 +375,28 @@ return {
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "拉斐尔说着，拿出了一个精致的酒壶。",
 			hideRecordIco = true,
+			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "拉斐尔说着，拿出了一个精致的酒壶。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "壶身上镌刻着暗金色的花纹，里面的琼浆似乎闪烁着微光。",
 			hideRecordIco = true,
+			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "壶身上镌刻着暗金色的花纹，里面的琼浆似乎闪烁着微光。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -416,28 +416,28 @@ return {
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "她为我变出了一个酒杯，然后开始向其中倾倒着。",
 			hideRecordIco = true,
+			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "她为我变出了一个酒杯，然后开始向其中倾倒着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "一杯又一杯，不论我饮下多少，那酒壶中的液体仍未减去分毫。",
 			hideRecordIco = true,
+			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "一杯又一杯，不论我饮下多少，那酒壶中的液体仍未减去分毫。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -447,10 +447,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "嗯？",
 			typewriter = {
@@ -462,10 +462,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = "main4",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = "main4",
 			say = "欸嘿嘿……现在才发现吗~？",
 			typewriter = {
 				speed = 0.05,
@@ -473,14 +473,14 @@ return {
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "看着我困扰的样子，拉斐尔动作优雅地舒展了一下身体，露出狡黠的笑容。",
 			hideRecordIco = true,
+			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "看着我困扰的样子，拉斐尔动作优雅地舒展了一下身体，露出狡黠的笑容。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -490,10 +490,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "这壶中的可是神明的恩赐呢~恩赐可是取之不尽的哦~☆",
 			typewriter = {
 				speed = 0.05,
@@ -517,10 +517,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_303",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "……原来如此，但我不怎么喜欢放弃。",
 			typewriter = {
@@ -529,28 +529,28 @@ return {
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "想要对抗眼前坏心眼的“神明”，我又接连饮下数杯。",
 			hideRecordIco = true,
+			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "想要对抗眼前坏心眼的“神明”，我又接连饮下数杯。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "但却像是在嘲笑我抵抗一样，壶中的液体依旧未见减少。",
 			hideRecordIco = true,
+			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "但却像是在嘲笑我抵抗一样，壶中的液体依旧未见减少。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -560,10 +560,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = "main3",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = "main3",
 			say = "哎呀哎呀……从未遇到你这么完美的素材，我怎么会轻易放你离开呢？",
 			typewriter = {
 				speed = 0.05,
@@ -574,10 +574,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "不过你不用担心哦~我不会把你变成雕像的。",
 			typewriter = {
 				speed = 0.05,
@@ -601,10 +601,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "我只会把你永远留在这里。",
 			typewriter = {
 				speed = 0.05,
@@ -612,14 +612,14 @@ return {
 			}
 		},
 		{
-			actor = 605081,
 			side = 2,
 			bgName = "star_level_bg_303",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "拉斐尔忽然压低了声音，一点点靠近我，嘴角挂着胜券在握的微笑。",
 			hideRecordIco = true,
+			actor = 605081,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "拉斐尔忽然压低了声音，一点点靠近我，嘴角挂着胜券在握的微笑。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

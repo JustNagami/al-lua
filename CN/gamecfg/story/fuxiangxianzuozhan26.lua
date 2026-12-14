@@ -1,21 +1,21 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "FUXIANGXIANZUOZHAN26",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "FUXIANGXIANZUOZHAN26",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "铁血浮岛要塞群·D12防御模块至D13防御模块之间",
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "battle-executor-type1",
+			say = "铁血浮岛要塞群·D12防御模块至D13防御模块之间",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -59,8 +59,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 406010,
 			dir = 1,
+			actor = 406010,
 			nameColor = "#a9f548",
 			say = "{namecode:471}，镜面海域正在解除，你之前做了什么？！！",
 			typewriter = {
@@ -76,8 +76,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 407030,
 			dir = 1,
+			actor = 407030,
 			nameColor = "#a9f548",
 			say = "哎？那个是中央模块控制的，我什么都没……是中央控制岛的镜面海域生成器出问题了么？！可是为什么在这种时候……",
 			typewriter = {
@@ -93,8 +93,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 406010,
 			dir = 1,
+			actor = 406010,
 			nameColor = "#a9f548",
 			say = "…侦察情报有变，区域内的“铁血”舰队和“重樱”舰队全部消失。",
 			typewriter = {
@@ -126,8 +126,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 407030,
 			dir = 1,
+			actor = 407030,
 			nameColor = "#a9f548",
 			say = "能够迷惑侦察机的幻影舰队应该是我们的技术……",
 			typewriter = {
@@ -143,8 +143,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 407030,
 			dir = 1,
+			actor = 407030,
 			nameColor = "#a9f548",
 			say = "由{namecode:427}携带装置伪造了铁血舰队与重樱舰队行动的假象……所以{namecode:427}是真的。",
 			typewriter = {
@@ -176,8 +176,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 406010,
 			dir = 1,
+			actor = 406010,
 			nameColor = "#a9f548",
 			say = "原来如此……这样就说得通了。很厉害啊{namecode:428}，居然能在这种局面下完成这样的协作……",
 			typewriter = {
@@ -225,8 +225,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 407030,
 			dir = 1,
+			actor = 407030,
 			nameColor = "#a9f548",
 			say = "而我们根本就没有收到这些消息，依然按照预定计划开始了进行训练。当然，侵入了我们系统的塞壬肯定很清楚这些计划。",
 			typewriter = {
@@ -258,8 +258,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 406010,
 			dir = 1,
+			actor = 406010,
 			nameColor = "#a9f548",
 			say = "恐怕已经尝试过了……我们的通讯系统应该只是被塞壬伪造成了消除故障的假象，其实一直在塞壬的控制之下。",
 			typewriter = {
@@ -275,8 +275,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 407030,
 			dir = 1,
+			actor = 407030,
 			nameColor = "#a9f548",
 			say = "所以意识到这些的{namecode:428}就将计就计伪装成异常的棋子诱导我们的行动，然后在最后攻击波抵达前暴露出塞壬主谋的真正位置……",
 			typewriter = {
@@ -292,8 +292,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 406010,
 			dir = 1,
+			actor = 406010,
 			nameColor = "#a9f548",
 			say = "{namecode:428}也真是厉害……我只是猜到今天肯定有塞壬在捣鬼，没想到居然会这么复杂……",
 			typewriter = {
@@ -309,8 +309,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 406010,
 			dir = 1,
+			actor = 406010,
 			nameColor = "#a9f548",
 			say = "不过等等……外部接入的通讯姑且不论，我们舰队之间的通讯一直都是正常的。",
 			typewriter = {
@@ -326,8 +326,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 406010,
 			dir = 1,
+			actor = 406010,
 			nameColor = "#a9f548",
 			say = "去追{namecode:428}的是{namecode:454}，然后就一直留在了那边……那她岂不是早就知道了？",
 			typewriter = {
@@ -343,8 +343,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 407030,
 			dir = 1,
+			actor = 407030,
 			nameColor = "#a9f548",
 			say = "呵呵…看来是呢………我们的打击区域也是{namecode:454}告诉{namecode:428}的吧。",
 			typewriter = {
@@ -376,8 +376,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 407030,
 			dir = 1,
+			actor = 407030,
 			nameColor = "#a9f548",
 			say = "如果情报通过被干扰的通讯器而被塞壬截获，这个谨慎的塞壬恐怕会立刻潜伏起来，那时候再找起来就麻烦了。",
 			typewriter = {
@@ -409,8 +409,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 406010,
 			dir = 1,
+			actor = 406010,
 			nameColor = "#a9f548",
 			say = "那这次{namecode:454}绝对算出色地完成了任务，之前汇报追击进度的时候我居然没能发现任何违和感……",
 			typewriter = {
@@ -426,8 +426,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 406010,
 			dir = 1,
+			actor = 406010,
 			nameColor = "#a9f548",
 			say = "等等……情况有变！构建者在暴露之后没有选择战斗，反而正在向要塞外部方向移动。塞壬正在逃跑……？",
 			typewriter = {
@@ -443,8 +443,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_fuxiangxian_3",
-			actor = 407030,
 			dir = 1,
+			actor = 407030,
 			nameColor = "#a9f548",
 			say = "保密等级最高的铁血基地出现了如此严重的入侵事件……如果再让入侵者毫发无损的离开，铁血将会颜面何存！",
 			typewriter = {
@@ -457,16 +457,16 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
-			bgName = "bg_fuxiangxian_4",
-			actorName = "{namecode:470}",
+			side = 2,
 			dir = 1,
-			say = "现在向海域中的所有铁血战士，以及作为盟友的重樱与撒丁帝国战士进行广播通告：",
+			bgName = "bg_fuxiangxian_4",
 			bgm = "bsm-9",
+			actorName = "{namecode:470}",
+			say = "现在向海域中的所有铁血战士，以及作为盟友的重樱与撒丁帝国战士进行广播通告：",
 			flashout = {
-				black = true,
 				dur = 0.25,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -491,8 +491,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:470}",
+			side = 2,
 			bgName = "bg_fuxiangxian_4",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -507,8 +507,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:470}",
+			side = 2,
 			bgName = "bg_fuxiangxian_4",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -523,8 +523,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:470}",
+			side = 2,
 			bgName = "bg_fuxiangxian_4",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -539,8 +539,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:470}",
+			side = 2,
 			bgName = "bg_fuxiangxian_4",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -555,12 +555,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:470}",
+			side = 2,
 			bgName = "bg_fuxiangxian_4",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			nameColor = "#a9f548",
 			say = "——————{namecode:470}通话结束。",
 			typewriter = {
 				speed = 0.05,

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_132",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "夕阳尚未完全落下，赛道、看台，还有悬挂在高处的灯带与旗帜，一同在晚霞中闪闪发亮。",
+			bgName = "star_level_bg_132",
 			bgm = "story-cardrive-stand",
+			say = "夕阳尚未完全落下，赛道、看台，还有悬挂在高处的灯带与旗帜，一同在晚霞中闪闪发亮。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_132",
 			hidePaintObj = true,
 			say = "受本宁顿邀请而来的我，发现“落日大道6小时耐力赛”的预热演出，显然已经开始了一段时间。",
@@ -53,10 +53,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Hi——指挥官！欢迎回到我的频道！",
 			typewriter = {
 				speed = 0.05,
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_132",
 			hidePaintObj = true,
 			say = "熟悉的开场白从身后传来，还没等我反应，她就一把拉住我的手，朝会场中央跑去。",
@@ -114,8 +114,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_132",
 			hidePaintObj = true,
 			say = "本宁顿举着相机，一边倒退着拍摄，一边熟练地拉着我穿过入口。",
@@ -127,12 +127,12 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "bg_binhaijisu_cg1",
-			actorName = "本宁顿",
 			dir = 1,
-			soundeffect = "event:/ui/kuaimen",
-			hideOther = true,
 			nameColor = "#A9F548FF",
+			bgName = "bg_binhaijisu_cg1",
+			soundeffect = "event:/ui/kuaimen",
+			actorName = "本宁顿",
+			hideOther = true,
 			hidePaintObj = true,
 			say = "活动特别企划——《夏日狂飙》先导篇，正式开拍！",
 			typewriter = {
@@ -140,17 +140,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -167,10 +167,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_binhaijisu_cg1",
-			actorName = "本宁顿",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			actorName = "本宁顿",
 			hidePaintObj = true,
 			say = "主角、场地、夕阳、海风……嗯，全部到位！",
 			typewriter = {
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "本宁顿",
+			side = 2,
 			bgName = "bg_binhaijisu_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_binhaijisu_cg1",
 			hidePaintObj = true,
 			say = "灯光随着音乐的节拍不断切换，台下的气氛早已被彻底点燃。",
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_binhaijisu_cg1",
 			hidePaintObj = true,
 			say = "聚光灯下，作为特邀主持嘉宾登台的维克斯堡注意到我的到来后，立刻用力地朝我挥了挥手中的旗帜。",
@@ -217,10 +217,10 @@ return {
 			portrait = 102360,
 			side = 2,
 			bgName = "bg_binhaijisu_cg1",
-			hidePaintObj = true,
+			actorName = "维克斯堡",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "维克斯堡",
+			hidePaintObj = true,
 			say = "爱心~闪耀~Lucky Power~♪",
 			typewriter = {
 				speed = 0.05,
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_binhaijisu_cg1",
 			hidePaintObj = true,
 			say = "伴随着轻快的鼓点与应援声，活跃的维克斯堡立刻让现场气氛热烈了起来。",
@@ -239,8 +239,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "本宁顿",
+			side = 2,
 			bgName = "bg_binhaijisu_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -255,10 +255,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_binhaijisu_cg1",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "本宁顿",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "海风、夕阳、音乐、欢呼……这才叫夏天嘛！",
 			typewriter = {
 				speed = 0.05,
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "本宁顿",
+			side = 2,
 			bgName = "bg_binhaijisu_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -295,10 +295,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_binhaijisu_cg1",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "本宁顿",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "在享受生活的同时记录生活，是我这个Vlogger的本能哦~",
 			typewriter = {
 				speed = 0.05,
@@ -308,28 +308,28 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_132",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大家晚上好——！欢迎来到“落日大道6小时耐力赛”预热之夜！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_132",
 			hidePaintObj = true,
 			say = "舞台灯光忽然由绚烂的暖色收束成一道笔直的白光，中央大屏也切换成了赛道俯瞰画面与赛事标识。",
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_132",
 			hidePaintObj = true,
 			say = "维克斯堡踩着轻快的步伐登上主持台，朝四周看台用力挥了挥手。",
@@ -362,10 +362,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "在正式介绍本次比赛的赛道之前，我有一个惊喜要告诉大家！",
 			typewriter = {
 				speed = 0.05,
@@ -376,10 +376,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "为了让更多人亲身体验耐力赛的魅力，今年赛事还特别增加了「公开体验车队」！",
 			typewriter = {
 				speed = 0.05,
@@ -416,10 +416,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "说不定——真的有人能从她们手中夺走冠军奖杯哦？",
 			typewriter = {
 				speed = 0.05,
@@ -430,10 +430,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以，如果有谁已经开始心跳加速、热血沸腾的话，现在就可以鼓起勇气行动啦~！",
 			typewriter = {
 				speed = 0.05,
@@ -444,10 +444,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好厉害~罗杰斯这么喜欢赛车，一定很想参加比赛吧？",
 			typewriter = {
 				speed = 0.05,
@@ -458,10 +458,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……哈？我、我只是陪姐姐你过来随便看看而已，别突然说这种话啊！",
 			typewriter = {
 				speed = 0.05,
@@ -469,8 +469,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_132",
 			hidePaintObj = true,
 			say = "和身边躁动的人群一样，本宁顿也瞬间兴奋了起来。",
@@ -483,10 +483,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "喂喂~指挥官，你听到了吗？这可是绝好的机会啊！",
 			typewriter = {
 				speed = 0.05,
@@ -497,10 +497,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你就不想上场感受一下吗？",
 			typewriter = {
 				speed = 0.05,
@@ -508,8 +508,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_132",
 			hidePaintObj = true,
 			say = "我还在犹豫，听到本宁顿这番话的哈里森和约翰·罗杰斯已经凑了过来。",
@@ -522,10 +522,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸，是指挥官？",
 			typewriter = {
 				speed = 0.05,
@@ -585,8 +585,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_132",
 			hidePaintObj = true,
 			say = "本宁顿显然也注意到了这一幕，立刻敏锐地把镜头凑到了我面前。",
@@ -599,10 +599,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我正好记得——指挥官你会开车吧？",
 			typewriter = {
 				speed = 0.05,
@@ -626,10 +626,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不冲突啦~难得遇到这么刺激的比赛，不亲自参与一下未免有些可惜哦！",
 			typewriter = {
 				speed = 0.05,
@@ -637,8 +637,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_132",
 			hidePaintObj = true,
 			say = "听到这里，约翰·罗杰斯像是终于下定了决心一般，快步走到了我的面前。",
@@ -651,10 +651,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，我、我先说明——",
 			typewriter = {
 				speed = 0.05,
@@ -665,10 +665,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我不是被现场气氛影响了，一时冲动才这么说。",
 			typewriter = {
 				speed = 0.05,
@@ -679,10 +679,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我是……认真思考过后，觉得这件事值得试试。",
 			typewriter = {
 				speed = 0.05,
@@ -693,10 +693,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘿嘿，我也会一起帮忙的哦~",
 			typewriter = {
 				speed = 0.05,
@@ -707,10 +707,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咳咳……总之，就是这样。",
 			typewriter = {
 				speed = 0.05,
@@ -721,10 +721,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你、你要是不愿意也没关系。我只是提议一下而已，也不是非要你——",
 			typewriter = {
 				speed = 0.05,
@@ -745,10 +745,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "听起来很有意思。",
 			typewriter = {
 				speed = 0.05,
@@ -759,10 +759,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "临时组队参赛么……",
 			typewriter = {
 				speed = 0.05,
@@ -786,10 +786,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……这就下决定了？！",
 			typewriter = {
 				speed = 0.05,
@@ -800,10 +800,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "太好了~！",
 			typewriter = {
 				speed = 0.05,
@@ -814,10 +814,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Nice——这才对嘛！夏日、赛道、临时参赛的挑战者，这种展开才够精彩！",
 			typewriter = {
 				speed = 0.05,
@@ -859,10 +859,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101580,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯嗯，这名字，还挺像样的。",
 			typewriter = {
 				speed = 0.05,
@@ -873,10 +873,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "名字很好听哦，指挥官~",
 			typewriter = {
 				speed = 0.05,
@@ -887,10 +887,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107201,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那就这么定了！{car2026}车队——诞生！我已经开始期待它出现在计分板上了！",
 			typewriter = {
 				speed = 0.05,

@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 106438,
 	picture = "",
 	desc = "",
 	stack = 2,
-	id = 106438,
+	color = "red",
 	icon = 106430,
 	last_effect = "",
 	effect_list = {
@@ -27,8 +27,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 8,
-				skill_id = 106439
+				skill_id = 106439,
+				time = 8
 			}
 		}
 	}

@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "HAIDAORICHANG15",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "HAIDAORICHANG15",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"海风与夏日的无人岛\n\n<size=45>落日烧烤会</size>",
@@ -17,16 +17,16 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_summerisland_map_2",
-			hidePaintObj = true,
-			say = "数日过去了，无人岛的开拓行动正在有条不紊地进行着——",
+			side = 2,
 			bgmDelay = 2,
 			bgm = "story-richang-3",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "数日过去了，无人岛的开拓行动正在有条不紊地进行着——",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_summerisland_map_2",
 			hidePaintObj = true,
 			say = "伴随着暮色的褪去，星辰渐渐在夜空中升起。",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_summerisland_map_2",
 			hidePaintObj = true,
 			say = "本日回到海岛据点时，发现那里已经搭起了一个巨大的铁质结构。",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_summerisland_map_2",
 			hidePaintObj = true,
 			say = "从外观上来看，那个巨大的结构，难道说是——",
@@ -80,12 +80,12 @@ return {
 			}
 		},
 		{
-			actor = 502030,
 			side = 2,
 			bgName = "bg_summerisland_map_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 502030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "烤炉！",
 			painting = {
 				alpha = 0.3,
@@ -97,8 +97,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -107,12 +107,12 @@ return {
 			}
 		},
 		{
-			actor = 502020,
 			side = 2,
 			bgName = "bg_summerisland_map_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 502020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "确实……从功能上来说，确实是烤炉没错……",
 			painting = {
 				alpha = 0.3,
@@ -124,12 +124,12 @@ return {
 			}
 		},
 		{
-			actor = 502020,
 			side = 2,
 			bgName = "bg_summerisland_map_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 502020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只是这个大小未免……",
 			painting = {
 				alpha = 0.3,
@@ -141,12 +141,12 @@ return {
 			}
 		},
 		{
-			actor = 401990,
 			side = 2,
 			bgName = "bg_summerisland_map_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 401990,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼哼~这是铁血工程队新搭建的“烤肉终结者MKIII”巨型烤炉！",
 			painting = {
 				alpha = 0.3,
@@ -158,8 +158,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -171,10 +171,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_summerisland_map_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401990,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "在传统的烤炉基础上对容量和通风都做了改进，不仅可以同时制作多种烧烤，还保留了原汁原味的烟熏风味~",
 			painting = {
 				alpha = 0.3,
@@ -186,12 +186,12 @@ return {
 			}
 		},
 		{
-			actor = 401990,
 			side = 2,
 			bgName = "bg_summerisland_map_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 401990,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今晚大家就聚在一起，享受烤肉宴会吧~！",
 			painting = {
 				alpha = 0.3,
@@ -206,10 +206,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_summerisland_map_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……这么大的烤炉，真的有足够的食材去填满么？",
 			painting = {
 				alpha = 0.3,
@@ -224,10 +224,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_summerisland_map_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "有，威严和战友今天一起抓了很多。",
 			painting = {
 				alpha = 0.3,
@@ -239,12 +239,12 @@ return {
 			}
 		},
 		{
-			actor = 301140,
 			side = 2,
 			bgName = "bg_summerisland_map_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301140,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嚯嚯嚯~吃烤肉咯，吃烤肉！",
 			painting = {
 				alpha = 0.3,
@@ -256,8 +256,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -266,12 +266,12 @@ return {
 			}
 		},
 		{
-			actor = 502010,
 			side = 2,
 			bgName = "bg_summerisland_map_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 502010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "做些烤海鲜和烤蔬菜也不错哦~",
 			painting = {
 				alpha = 0.3,
@@ -283,12 +283,12 @@ return {
 			}
 		},
 		{
-			actor = 101170,
 			side = 2,
 			bgName = "bg_summerisland_map_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101170,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "拉菲想试一下，烤鱼配烤胡萝卜串……",
 			painting = {
 				alpha = 0.3,
@@ -300,12 +300,12 @@ return {
 			}
 		},
 		{
-			actor = 301050,
 			side = 2,
 			bgName = "bg_summerisland_map_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "烤贝壳和烤海带也值得尝试一下！",
 			painting = {
 				alpha = 0.3,
@@ -317,12 +317,12 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "bg_summerisland_map_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "还有烤水果也可以试试！今天从林子里搜集到了不少野果呢！",
 			painting = {
 				alpha = 0.3,
@@ -334,12 +334,12 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "bg_summerisland_map_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "还收集到了不少椰子，不过椰子能用来烤么……？",
 			painting = {
 				alpha = 0.3,
@@ -354,10 +354,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_summerisland_map_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我觉得能！",
 			painting = {
 				alpha = 0.3,
@@ -369,8 +369,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -379,12 +379,12 @@ return {
 			}
 		},
 		{
-			actor = 401230,
 			side = 2,
 			bgName = "bg_summerisland_map_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 401230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我觉得……算了。{namecode:428}来搭把手，咱们去准备一个自助烤串区吧。",
 			painting = {
 				alpha = 0.3,
@@ -399,10 +399,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_summerisland_map_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没问题没问题~各位请稍后片刻，烤肉大会即将开场~",
 			painting = {
 				alpha = 0.3,
@@ -414,8 +414,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_summerisland_cg2",
 			mode = 1,
+			bgName = "bg_summerisland_cg2",
 			sequence = {
 				{
 					"",
@@ -423,17 +423,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -441,8 +441,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "大青花鱼",
+			side = 1,
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -458,8 +458,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "大青花鱼",
+			side = 1,
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -475,8 +475,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "大青花鱼",
+			side = 1,
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -487,8 +487,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "大青花鱼",
+			side = 1,
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -499,8 +499,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:95}",
+			side = 2,
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -511,8 +511,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:95}",
+			side = 2,
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -523,8 +523,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:96}",
+			side = 2,
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:95}",
+			side = 2,
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -552,8 +552,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			say = "——岛上，夜晚，联络据点。各阵营的大家聚集在一起，歆享着香气满溢的烤肉宴会。",
@@ -563,8 +563,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			say = "欢快的氛围包裹着这座大海中孤零零的小岛，把这里变成了夜海当中一处温暖的港湾。",
@@ -574,8 +574,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "{namecode:428}",
+			side = 1,
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -586,8 +586,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "{namecode:428}",
+			side = 1,
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -598,8 +598,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "{namecode:428}",
+			side = 1,
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -610,8 +610,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "{namecode:435}",
+			side = 1,
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -622,8 +622,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "{namecode:428}",
+			side = 1,
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -634,12 +634,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
-			say = "——拍下了一张欢乐时光的珍贵记录。",
 			soundeffect = "event:/ui/kuaimen",
+			say = "——拍下了一张欢乐时光的珍贵记录。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -668,8 +668,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "阿芙乐尔",
+			side = 2,
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -680,8 +680,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "阿芙乐尔",
+			side = 2,
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -692,8 +692,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "大青花鱼",
+			side = 1,
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -704,8 +704,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "大青花鱼",
+			side = 1,
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -721,8 +721,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "阿芙乐尔",
+			side = 2,
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -733,8 +733,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "阿芙乐尔",
+			side = 2,
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -745,8 +745,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			say = "致辞吗……那就——",
@@ -766,13 +766,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "众人",
+			side = 2,
 			bgName = "bg_summerisland_cg2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "干杯~！！！",
 			soundeffect = "event:/ui/pengbei2",
+			say = "干杯~！！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

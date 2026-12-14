@@ -16,8 +16,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "cri",
 				number = 1,
+				attr = "cri",
 				index = {
 					17160
 				}
@@ -52,8 +52,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 1,
+					attr = "cri",
 					index = {
 						17160
 					}
@@ -99,8 +99,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 1,
+					attr = "cri",
 					index = {
 						17160
 					}
@@ -126,45 +126,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 1,
-					index = {
-						17160
-					}
-				}
-			},
-			{
-				type = "BattleBuffCastSkill",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					target = "TargetSelf",
-					skill_id = 1017161
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffCastSkill",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					target = "TargetSelf",
-					skill_id = 17162
-				}
-			},
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate"
-				},
-				arg_list = {
 					attr = "cri",
-					number = 1,
 					index = {
 						17160
 					}
@@ -200,8 +163,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 1,
+					attr = "cri",
 					index = {
 						17160
 					}
@@ -237,8 +200,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 1,
+					attr = "cri",
 					index = {
 						17160
 					}
@@ -274,8 +237,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 1,
+					attr = "cri",
 					index = {
 						17160
 					}
@@ -311,8 +274,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 1,
+					attr = "cri",
 					index = {
 						17160
 					}
@@ -348,8 +311,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 1,
+					attr = "cri",
 					index = {
 						17160
 					}
@@ -385,8 +348,45 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
 					number = 1,
+					attr = "cri",
+					index = {
+						17160
+					}
+				}
+			},
+			{
+				type = "BattleBuffCastSkill",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					target = "TargetSelf",
+					skill_id = 1017161
+				}
+			}
+		}
+	},
+	{
+		effect_list = {
+			{
+				type = "BattleBuffCastSkill",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					target = "TargetSelf",
+					skill_id = 17162
+				}
+			},
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate"
+				},
+				arg_list = {
+					number = 1,
+					attr = "cri",
 					index = {
 						17160
 					}
@@ -407,12 +407,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 1017164,
 	time = 1,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1017164,
+	color = "red",
 	icon = 17160,
 	last_effect = ""
 }

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "story-temepest-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "飓风船团与寻宝猎人的联合舰队小心绕开风暴，向着维达的藏身处全速驶去。",
-			bgm = "story-temepest-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "一路之上无事发生。",
@@ -44,27 +44,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_504",
 			say = "新世界海域·维达藏身处周边海域",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "昔日平静的海域，如今被浓重的灰雾笼罩着。",
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "残破焦黑的木板漂浮在海面之上，零星的从视野近处一直延伸到远方。",
@@ -139,12 +139,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "砰————",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -190,8 +190,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "烟花升空，在空中炸出一片幽蓝。",
@@ -219,11 +219,11 @@ return {
 			eventDelay = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#FF9B93",
 			actorName = "幽灵舰队",
-			say = "轰————！",
+			nameColor = "#FF9B93",
 			soundeffect = "event:/battle/boom2",
+			hidePaintObj = true,
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -269,8 +269,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "fengfan_ghost_L",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.75
@@ -289,8 +289,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "升空的彩色信弹没有得到维达的回复，反而招来了埋伏在此的敌人。",
@@ -318,9 +318,9 @@ return {
 			eventDelay = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			shakeTime = 2,
 			nameColor = "#A9F548FF",
+			shakeTime = 2,
+			hidePaintObj = true,
 			say = "一艘又一艘幽灵船从水面下冲出，海水仿佛在此刻沸腾了起来。",
 			typewriter = {
 				speed = 0.05,
@@ -328,8 +328,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "fengfan_ghost_S",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -346,9 +346,9 @@ return {
 					}
 				},
 				{
-					delay = 0.3,
 					name = "fengfan_ghost_S",
 					time = 3,
+					delay = 0.3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -365,9 +365,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "fengfan_ghost_M",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -384,9 +384,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "fengfan_ghost_XL",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -403,9 +403,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "fengfan_ghost_L",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -469,11 +469,11 @@ return {
 			}
 		},
 		{
-			actor = 9600100,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "寻宝猎人",
 			dir = 1,
+			actor = 9600100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "真的么？！好啊好啊！",
@@ -513,12 +513,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

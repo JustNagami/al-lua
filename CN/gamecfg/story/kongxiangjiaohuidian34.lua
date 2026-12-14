@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "KONGXIANGJIAOHUIDIAN34",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "KONGXIANGJIAOHUIDIAN34",
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_zhuiluo_2",
-			stopbgm = true,
-			say = "？？？·？？？",
 			bgmDelay = 2,
 			bgm = "battle-torch-theme",
+			stopbgm = true,
+			say = "？？？·？？？",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			say = "深红色的海面上漂浮着燃烧的残骸。",
 			typewriter = {
@@ -38,8 +38,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			say = "{namecode:440}倒在水面上，静静看向远方的天空。",
 			typewriter = {
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			say = "她的舰装破损严重，但眼神中依然闪耀着光辉。",
 			typewriter = {
@@ -58,11 +58,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
-			say = "轰————————————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰————————————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			say = "企业打出的最后一击，宣告了仲裁者·赫米忒·IX的彻底落败。",
 			typewriter = {
@@ -118,11 +118,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "…………诱敌作战辛苦了。",
 			painting = {
@@ -137,9 +137,9 @@ return {
 		{
 			actor = 499020,
 			side = 2,
-			bgName = "bg_zhuiluo_2",
 			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "bg_zhuiluo_2",
 			say = "无妨。",
 			painting = {
 				alpha = 0.3,
@@ -260,9 +260,9 @@ return {
 		{
 			actor = 499020,
 			side = 2,
-			bgName = "bg_zhuiluo_2",
 			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "bg_zhuiluo_2",
 			say = "能达成这一点，凭借的是你们的实力、底蕴，还有……",
 			painting = {
 				alpha = 0.3,
@@ -277,8 +277,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			actor = 499020,
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			say = "……信任。",
 			painting = {
@@ -291,11 +291,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "……差不多了，让我们见见猎物吧。",
 			painting = {
@@ -308,11 +308,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
 			dir = 1,
+			bgName = "bg_zhuiluo_2",
+			actor = 900135,
 			actorName = "企业·META",
 			say = "我们又见面了，赫米忒。",
 			painting = {
@@ -324,17 +324,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -342,11 +342,11 @@ return {
 			}
 		},
 		{
-			actor = 900287,
 			nameColor = "#ff5c5c",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900287,
 			actorName = "仲裁者·赫米忒·IX",
 			say = "…………你们在盘算什么？",
 			painting = {
@@ -359,11 +359,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "盘算的话……比如，现在去激活你的一个备份，会发生什么事？",
 			painting = {
@@ -376,11 +376,11 @@ return {
 			}
 		},
 		{
-			actor = 900287,
 			nameColor = "#ff5c5c",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900287,
 			actorName = "仲裁者·赫米忒·IX",
 			say = "……这就是你的计划？",
 			painting = {
@@ -393,11 +393,11 @@ return {
 			}
 		},
 		{
-			actor = 900287,
 			nameColor = "#ff5c5c",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900287,
 			actorName = "仲裁者·赫米忒·IX",
 			say = "余烬还是跟以前一样，只行动不思考……",
 			painting = {
@@ -410,11 +410,11 @@ return {
 			}
 		},
 		{
-			actor = 900287,
 			nameColor = "#ff5c5c",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900287,
 			actorName = "仲裁者·赫米忒·IX",
 			say = "别白费心思了。",
 			painting = {
@@ -427,11 +427,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "我知道你在想什么。",
 			painting = {
@@ -444,11 +444,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "“没有零进行授权，这种事怎么可能”。",
 			painting = {
@@ -461,11 +461,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "如果我有一个「造物主」本人的紧急识别码呢？",
 			painting = {
@@ -478,11 +478,11 @@ return {
 			}
 		},
 		{
-			actor = 900287,
 			nameColor = "#ff5c5c",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900287,
 			actorName = "仲裁者·赫米忒·IX",
 			say = "……啊？造物主大人的……？这怎么可能？！",
 			painting = {
@@ -500,11 +500,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "……曾经有一次，安洁有拿给我炫耀过。",
 			painting = {
@@ -517,11 +517,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "我回忆起来了。",
 			painting = {
@@ -534,11 +534,11 @@ return {
 			}
 		},
 		{
-			actor = 900287,
 			nameColor = "#ff5c5c",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900287,
 			actorName = "仲裁者·赫米忒·IX",
 			say = "……………、、、、、",
 			painting = {
@@ -551,11 +551,11 @@ return {
 			}
 		},
 		{
-			actor = 900287,
 			nameColor = "#ff5c5c",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900287,
 			actorName = "仲裁者·赫米忒·IX",
 			say = "你在使用之后就会被立刻发现的。",
 			painting = {
@@ -568,11 +568,11 @@ return {
 			}
 		},
 		{
-			actor = 900287,
 			nameColor = "#ff5c5c",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900287,
 			actorName = "仲裁者·赫米忒·IX",
 			say = "况且，就算再激活一个赫米忒又能怎么样？",
 			painting = {
@@ -585,11 +585,11 @@ return {
 			}
 		},
 		{
-			actor = 900287,
 			nameColor = "#ff5c5c",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900287,
 			actorName = "仲裁者·赫米忒·IX",
 			say = "这种情况下，同步整合协议会自动执行。",
 			painting = {
@@ -602,11 +602,11 @@ return {
 			}
 		},
 		{
-			actor = 900287,
 			nameColor = "#ff5c5c",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900287,
 			actorName = "仲裁者·赫米忒·IX",
 			say = "你不过是在给自己增加敌人罢了。",
 			painting = {
@@ -619,11 +619,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "如果是在修改了主机中的数据后，再激活的呢？",
 			painting = {
@@ -636,11 +636,11 @@ return {
 			}
 		},
 		{
-			actor = 900287,
 			nameColor = "#ff5c5c",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900287,
 			actorName = "仲裁者·赫米忒·IX",
 			say = "什么？！你、到底想做什么……",
 			painting = {
@@ -664,11 +664,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "明明你已经猜到了。",
 			painting = {
@@ -687,11 +687,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "就算现在自爆也没用。",
 			painting = {
@@ -704,11 +704,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "这片空间的信号屏蔽是专门针对你准备的。",
 			painting = {
@@ -721,11 +721,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "你应该也发现了吧，你与主机的联系已经被彻底切断了。",
 			painting = {
@@ -738,11 +738,11 @@ return {
 			}
 		},
 		{
-			actor = 900287,
 			nameColor = "#ff5c5c",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900287,
 			actorName = "仲裁者·赫米忒·IX",
 			say = "……针对性的屏蔽？你从哪里得到的这种技术和设备？",
 			painting = {
@@ -755,11 +755,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "曾经，在那段时期。",
 			painting = {
@@ -772,11 +772,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "……作为配合安蒂克丝测试的一环。",
 			painting = {
@@ -789,11 +789,11 @@ return {
 			}
 		},
 		{
-			actor = 900287,
 			nameColor = "#ff5c5c",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900287,
 			actorName = "仲裁者·赫米忒·IX",
 			say = "……明明有这样的设备，你以前居然从来没有用过。",
 			painting = {
@@ -806,11 +806,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "我对安蒂克丝的设备没有兴趣。",
 			painting = {
@@ -823,11 +823,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "直到不久前，我的想法改变了。",
 			painting = {
@@ -840,11 +840,11 @@ return {
 			}
 		},
 		{
-			actor = 900287,
 			nameColor = "#ff5c5c",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900287,
 			actorName = "仲裁者·赫米忒·IX",
 			say = "……………、、、、、",
 			painting = {
@@ -857,11 +857,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "就是这样。",
 			painting = {
@@ -874,11 +874,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "很快，我就能追踪到你的主机坐标，你输了。",
 			painting = {
@@ -891,8 +891,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuiluo_2",
 			say = "（空气振动的声音——）",
 			typewriter = {
@@ -901,11 +901,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "……嗯？这个感觉是……",
 			painting = {
@@ -936,11 +936,11 @@ return {
 			}
 		},
 		{
-			actor = 900135,
 			nameColor = "#ffa500",
-			bgName = "bg_zhuiluo_2",
 			side = 2,
+			bgName = "bg_zhuiluo_2",
 			dir = 1,
+			actor = 900135,
 			actorName = "企业·META",
 			say = "什么？！",
 			painting = {
@@ -964,11 +964,11 @@ return {
 			}
 		},
 		{
-			actor = 900325,
 			nameColor = "#a020f0",
-			bgName = "star_level_bg_1104",
 			side = 2,
+			bgName = "star_level_bg_1104",
 			dir = 1,
+			actor = 900325,
 			actorName = "544845544F574552",
 			say = "53 74 61 72 74 75 70 62 61 63 6B 75 70 70 72 6F 74 6F 63 6F 6C 2E",
 			painting = {
@@ -994,11 +994,11 @@ return {
 			}
 		},
 		{
-			actor = 900325,
 			nameColor = "#a020f0",
-			bgName = "star_level_bg_1104",
 			side = 2,
+			bgName = "star_level_bg_1104",
 			dir = 1,
+			actor = 900325,
 			actorName = "544845544F574552",
 			say = "45 78 65 63 75 74 65 74 72 61 6E 73 70 6F 72 74 70 72 6F 74 6F 63 6F 6C 2E",
 			painting = {

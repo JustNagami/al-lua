@@ -1,16 +1,16 @@
 return {
-	id = "HUAPOHAIKONGZHIYI7",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "HUAPOHAIKONGZHIYI7",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 307050,
 			nameColor = "#ff5c5c",
 			side = 2,
-			stopbgm = true,
 			dir = 1,
+			stopbgm = true,
 			say = "{namecode:96}，{namecode:97}刚刚被一枚鱼雷命中，不过没受到太大损伤，很快就能继续战斗了。",
 			typewriter = {
 				speed = 0.05,
@@ -67,8 +67,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -92,15 +92,15 @@ return {
 			}
 		},
 		{
-			say = "塞潘岛西侧海域 普林斯顿舰队",
 			side = 2,
 			bgName = "bg_map_maliyana",
 			dir = 1,
 			bgmDelay = 1,
 			bgm = "level",
+			say = "塞潘岛西侧海域 普林斯顿舰队",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -128,8 +128,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_map_maliyana",
-			actor = 107230,
 			dir = 1,
+			actor = 107230,
 			nameColor = "#a9f548",
 			say = "伯明翰，刚才你说我和蒙彼利埃比较像是么...？",
 			typewriter = {
@@ -145,8 +145,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_map_maliyana",
-			actor = 102230,
 			dir = 1,
+			actor = 102230,
 			nameColor = "#a9f548",
 			say = "啊...！那个只是随口一说，你不用在意。",
 			typewriter = {
@@ -178,8 +178,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_map_maliyana",
-			actor = 107230,
 			dir = 1,
+			actor = 107230,
 			nameColor = "#a9f548",
 			say = "仔细想了想，我现在对克利夫兰级的各位都还不太了解呢，你能向我介绍一下么？",
 			typewriter = {
@@ -195,8 +195,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_map_maliyana",
-			actor = 102230,
 			dir = 1,
+			actor = 102230,
 			nameColor = "#a9f548",
 			say = "唔......全部介绍起来可是要稍微花一些时间哦？",
 			typewriter = {
@@ -212,8 +212,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_map_maliyana",
-			actor = 102230,
 			dir = 1,
+			actor = 102230,
 			nameColor = "#a9f548",
 			say = "首先是我们的大姐头，克利夫兰。永远被阳光和自信所包围着，见过她帅气身姿的人都会留下深刻的印象。",
 			typewriter = {
@@ -245,8 +245,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_map_maliyana",
-			actor = 102230,
 			dir = 1,
+			actor = 102230,
 			nameColor = "#a9f548",
 			say = "哈哈哈，对吧~然后是二姐哥伦比亚，她比起大姐来要更随性一些，而且总是泡泡糖不离身。",
 			typewriter = {
@@ -262,8 +262,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_map_maliyana",
-			actor = 102230,
 			dir = 1,
+			actor = 102230,
 			nameColor = "#a9f548",
 			say = "蒙彼利埃的话，你之前也见到过了。她非常崇拜大姐头，一直以大姐头为目标，追随着大姐头的脚步前行。",
 			typewriter = {
@@ -292,15 +292,15 @@ return {
 			}
 		},
 		{
-			actor = 107230,
 			side = 2,
 			bgName = "bg_map_maliyana",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 107230,
+			nameColor = "#a9f548",
 			say = "（蒙彼利埃是以克利夫兰为目标，追随着克利夫兰的脚步前行，我的话，就是萨拉托加前辈了吧...）",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -328,9 +328,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_map_maliyana",
-			actor = 107230,
 			dir = 1,
 			blackBg = true,
+			actor = 107230,
 			nameColor = "#a9f548",
 			say = "（呵呵，这么看来，应该真的和她很聊得来呢。）",
 			typewriter = {

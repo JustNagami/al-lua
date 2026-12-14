@@ -1,14 +1,14 @@
 return {
-	init_effect = "",
-	name = "2024天城航母活动 B3 赤城meta 自身无敌",
 	time = 0,
-	last_effect = "ATdun",
+	name = "2024天城航母活动 B3 赤城meta 自身无敌",
+	init_effect = "",
+	last_effect_cld_scale = true,
 	picture = "",
 	desc = "",
 	stack = 1,
 	id = 201085,
 	icon = 201085,
-	last_effect_cld_scale = true,
+	last_effect = "ATdun",
 	effect_list = {
 		{
 			type = "BattleBuffAddBuff",
@@ -62,8 +62,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201087,
-				target = "TargetSelf",
-				time = 0.2
+				time = 0.2,
+				target = "TargetSelf"
 			}
 		}
 	}

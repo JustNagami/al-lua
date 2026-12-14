@@ -1,19 +1,19 @@
 return {
-	id = "WORLD304C",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD304C",
 	fadein = 1.5,
 	scripts = {
 		{
 			paintingNoise = true,
 			side = 2,
+			voice = "event:/tb/32/tb-32",
+			dir = 1,
 			bgm = "xinnong-3",
 			actor = 900284,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "分析模块同步中：接收到一条发送人未知的通讯联络请求。",
-			voice = "event:/tb/32/tb-32",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -42,8 +42,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			say = "试图从通讯器里首先登场......这个套路，不会是那个奇怪的清除者吧.........难道是她的干扰设备升级了？",
 			typewriter = {
 				speed = 0.05,
@@ -58,8 +58,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107090,
 			dir = 1,
+			actor = 107090,
 			say = "清除者么......领航员小姐，直接拒绝掉这个不明通讯吧。",
 			typewriter = {
 				speed = 0.05,
@@ -73,11 +73,11 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
+			dir = 1,
+			voice = "event:/tb/12/tb-12",
 			actor = 900284,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "指令已确认：通讯联络请求已拒绝。",
-			voice = "event:/tb/12/tb-12",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -88,8 +88,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			nameColor = "#ff5c5c",
 			dir = 1,
 			say = "——滋——滋滋————",
@@ -106,8 +106,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			nameColor = "#ff5c5c",
-			actor = 900286,
 			dir = 1,
+			actor = 900286,
 			actorName = "？？？",
 			say = "拒绝......是无用的。",
 			typewriter = {
@@ -141,8 +141,8 @@ return {
 			expression = 1,
 			side = 2,
 			paintingNoise = false,
-			actor = 107090,
 			dir = 1,
+			actor = 107090,
 			nameColor = "#a9f548",
 			say = "仲裁机关...是什么？你是塞壬么？",
 			typewriter = {
@@ -176,8 +176,8 @@ return {
 			expression = 3,
 			side = 2,
 			paintingNoise = false,
-			actor = 107380,
 			dir = 1,
+			actor = 107380,
 			nameColor = "#a9f548",
 			say = "安蒂克丝？！这个名字司令部也有记录…你就是余烬之前提到的安蒂克丝？！",
 			typewriter = {
@@ -190,8 +190,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -203,8 +203,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			nameColor = "#ff5c5c",
-			actor = 900286,
 			dir = 1,
+			actor = 900286,
 			actorName = "？？？",
 			say = "........仲裁者·天帕岚斯·XIV，一定需要一个名字的话，就使用这个称呼吧。",
 			typewriter = {
@@ -220,8 +220,8 @@ return {
 			paintingNoise = false,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			say = "好长.......！天帕岚斯是吧.......就是你在一直干扰我们的电子设备么？",
 			typewriter = {
 				speed = 0.05,
@@ -236,8 +236,8 @@ return {
 			expression = 3,
 			side = 2,
 			paintingNoise = true,
-			actor = 900286,
 			dir = 1,
+			actor = 900286,
 			nameColor = "#ff5c5c",
 			say = "你们正在使用的领航员系统，很有趣，但是还不够......我已经厌倦了。",
 			typewriter = {
@@ -253,8 +253,8 @@ return {
 			expression = 2,
 			side = 2,
 			paintingNoise = true,
-			actor = 900286,
 			dir = 1,
+			actor = 900286,
 			nameColor = "#ff5c5c",
 			say = "立刻解除武装，并且投降，抵抗是无效的。",
 			typewriter = {
@@ -270,8 +270,8 @@ return {
 			expression = 2,
 			side = 2,
 			paintingNoise = false,
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			nameColor = "#a9f548",
 			say = "不过是个资料库里不存在的奇怪塞壬而已，还真是嚣张啊......",
 			typewriter = {
@@ -317,8 +317,8 @@ return {
 			expression = 3,
 			side = 2,
 			paintingNoise = true,
-			actor = 900286,
 			dir = 1,
+			actor = 900286,
 			nameColor = "#ff5c5c",
 			say = "提议被拒绝......那么，就采用武力手段吧。",
 			typewriter = {
@@ -334,8 +334,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actor = 900286,
 			dir = 1,
+			actor = 900286,
 			say = "在战争中，堂堂正正是不需要的..........",
 			typewriter = {
 				speed = 0.05,
@@ -350,8 +350,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 900284,
 			dir = 1,
+			actor = 900284,
 			say = "对方主动切断了连接，通讯已结束。",
 			typewriter = {
 				speed = 0.05,
@@ -366,8 +366,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107380,
 			dir = 1,
+			actor = 107380,
 			say = "仲裁机关与安蒂克丝......领航员小姐，能够和指挥部的数据库进行资料比对么。",
 			typewriter = {
 				speed = 0.05,
@@ -381,11 +381,11 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			actor = 900284,
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "指令已确认：系统当前正处于离线模式中，正在与本地数据库进行比对。",
 			voice = "event:/tb/12/tb-12",
+			actor = 900284,
+			nameColor = "#a9f548",
+			say = "指令已确认：系统当前正处于离线模式中，正在与本地数据库进行比对。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -398,11 +398,11 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			actor = 900284,
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "本地数据库中没有搜索到任何相关信息，正在尝试与主机进行同步————",
 			voice = "event:/tb/7/tb-7",
+			actor = 900284,
+			nameColor = "#a9f548",
+			say = "本地数据库中没有搜索到任何相关信息，正在尝试与主机进行同步————",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -415,11 +415,11 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			actor = 900284,
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "警告：与主机进行连接的请求已被驳回，本机依然处于强烈干扰环境中。",
 			voice = "event:/tb/45/tb-45",
+			actor = 900284,
+			nameColor = "#a9f548",
+			say = "警告：与主机进行连接的请求已被驳回，本机依然处于强烈干扰环境中。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -432,11 +432,11 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
+			dir = 1,
+			voice = "event:/tb/16/tb-16",
 			actor = 900284,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "警告：前方海域中检测到大量塞壬舰队信号。",
-			voice = "event:/tb/16/tb-16",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -450,8 +450,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			say = "又来......？这都第几次了啊......反正又是一群雷达上的假目标吧。",
 			typewriter = {
 				speed = 0.05,
@@ -493,8 +493,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -506,8 +506,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			say = "这倒是个全新发现...根据目前的研究，塞壬舰队能神出鬼没的原因大多都和它们隐藏在海域各处的镜面海域有关。",
 			typewriter = {
 				speed = 0.05,
@@ -522,8 +522,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			say = "像这样从非镜面海域中凭空出现......真亏它们能做出这么夸张的事啊。",
 			typewriter = {
 				speed = 0.05,
@@ -553,8 +553,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			say = "不行！我们的舰队之间的通讯也被干扰了，现在只能希望周边舰队能主动发现我们的情况了......",
 			typewriter = {
 				speed = 0.05,
@@ -569,8 +569,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107090,
 			dir = 1,
+			actor = 107090,
 			say = "或者由我们主动消灭干扰源......本来以为这次情况会有所好转呢。",
 			typewriter = {
 				speed = 0.05,
@@ -584,11 +584,11 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
+			dir = 1,
+			voice = "event:/tb/58/tb-58",
 			actor = 900284,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "非常抱歉......",
-			voice = "event:/tb/58/tb-58",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -602,8 +602,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107090,
 			dir = 1,
+			actor = 107090,
 			say = "这次不是你的错啦，是敌人变化了而已。没关系，我们在这种情况下战斗也不是第一次了。",
 			typewriter = {
 				speed = 0.05,

@@ -1,16 +1,16 @@
 return {
-	once = true,
-	mode = 2,
-	id = "FUYINGYINGHUA19",
 	continueBgm = true,
+	mode = 2,
 	fadeType = 1,
+	once = true,
+	id = "FUYINGYINGHUA19",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
-			side = 2,
-			bgm = "xinnong-2",
 			say = "两个娇小的身影，伴随着一连串爆炸声，游走在塞壬的大军之中",
+			side = 2,
+			dir = 1,
+			bgm = "xinnong-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -21,12 +21,12 @@ return {
 			}
 		},
 		{
-			actor = 305050,
 			nameColor = "#a9f548",
 			side = 2,
-			say = "{namecode:158}！！",
 			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			actor = 305050,
+			say = "{namecode:158}！！",
 			flashN = {
 				color = {
 					1,
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "——塞壬战舰的一轮齐射再一次在{namecode:158}身边形成了跨射",
 			typewriter = {
 				speed = 0.05,
@@ -142,10 +142,10 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
-			soundeffect = "event:/battle/boom2",
 			say = "爆风过后，露出的是{namecode:74}娇小身躯和庞大舰装的身影",
+			dir = 1,
+			soundeffect = "event:/battle/boom2",
 			flashN = {
 				color = {
 					1,
@@ -188,8 +188,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "{namecode:74}召唤出的舰装，将再次飞来的炮弹挡了下来",
 			typewriter = {
 				speed = 0.05,
@@ -223,8 +223,8 @@ return {
 			say = "笨蛋！木瓜脑袋！！！",
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -248,8 +248,8 @@ return {
 			say = "诶…诶？",
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 20,
@@ -273,8 +273,8 @@ return {
 			say = "吾可是{namecode:74}！重樱的战舰·{namecode:74}！",
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -321,8 +321,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "{namecode:74}合上双眼，抬起双手，在胸口祈祷着",
 			typewriter = {
 				speed = 0.05,
@@ -349,8 +349,8 @@ return {
 			}
 		},
 		{
-			soundeffect = "event:/battle/boom2",
 			say = "————",
+			soundeffect = "event:/battle/boom2",
 			flashN = {
 				color = {
 					1,
@@ -389,8 +389,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "{namecode:74}的炮管发射出的炮弹在空中幻化成光玉，向四散飞去，照亮了夜晚的天空",
 			typewriter = {
 				speed = 0.05,
@@ -402,8 +402,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "转瞬，光玉又在空中飞速向一处集中飞去，击破了包围网的一角",
 			typewriter = {
 				speed = 0.05,
@@ -445,8 +445,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "{namecode:74}伸出手，牵引着{namecode:158}受伤的身躯向突破口驶去——",
 			typewriter = {
 				speed = 0.05,
@@ -458,8 +458,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "…然而，增援的塞壬舰船很快又将炮口对准了两人",
 			typewriter = {
 				speed = 0.05,
@@ -474,23 +474,9 @@ return {
 			actor = 301490,
 			nameColor = "#a9f548",
 			side = 2,
-			soundeffect = "event:/battle/boom2",
 			dir = 1,
 			say = "不要管我了…{namecode:74}大人",
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			},
-			painting = {
-				alpha = 0.3,
-				time = 1
-			}
-		},
-		{
-			dir = 1,
-			side = 2,
 			soundeffect = "event:/battle/boom2",
-			say = "{namecode:74}没有理会{namecode:158}的话语，只是拼尽全力地，驱使着巨大的舰装，一边回避着塞壬的炮击，一边反击，在炮火中艰难地行进。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -501,8 +487,22 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			say = "{namecode:74}没有理会{namecode:158}的话语，只是拼尽全力地，驱使着巨大的舰装，一边回避着塞壬的炮击，一边反击，在炮火中艰难地行进。",
 			side = 2,
+			dir = 1,
+			soundeffect = "event:/battle/boom2",
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			},
+			painting = {
+				alpha = 0.3,
+				time = 1
+			}
+		},
+		{
+			side = 2,
+			dir = 1,
 			say = "然而不断逼近的塞壬舰队，在{namecode:74}抵达突破口前的一刻便再次将突破口填满",
 			typewriter = {
 				speed = 0.05,
@@ -529,8 +529,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "更大的危机，向二人逼近",
 			typewriter = {
 				speed = 0.05,
@@ -557,9 +557,9 @@ return {
 			}
 		},
 		{
+			say = "——",
 			soundeffect = "event:/battle/plane",
 			bgm = "story-7",
-			say = "——",
 			flashN = {
 				color = {
 					1,
@@ -598,10 +598,10 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
-			soundeffect = "event:/battle/boom2",
 			say = "随着一声声爆炸，突破口周围的塞壬应声化为了燃烧着的残骸——",
+			dir = 1,
+			soundeffect = "event:/battle/boom2",
 			flashN = {
 				color = {
 					1,
@@ -659,12 +659,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			nameColor = "#a9f548",
 			side = 2,
-			say = "——如果失去了你，{namecode:74}大人可是会很伤心哦~",
 			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			actor = 307060,
+			say = "——如果失去了你，{namecode:74}大人可是会很伤心哦~",
 			flashN = {
 				color = {
 					1,
@@ -707,8 +707,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "{namecode:96}的轰炸机精准地在敌人头顶投下爆弹，燃烧的火光再次映红了夜空",
 			typewriter = {
 				speed = 0.05,
@@ -720,14 +720,14 @@ return {
 			}
 		},
 		{
-			actor = 301490,
 			side = 2,
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 301490,
+			nameColor = "#a9f548",
 			say = "得救了…谢谢你，{namecode:96}大人——",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -752,8 +752,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = -1250,
+					type = "move",
 					delay = 1.5,
 					dur = 0.25,
 					x = 0
@@ -761,8 +761,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "{namecode:158}用尽力气向{namecode:96}道了谢，便瘫软了下去",
 			typewriter = {
 				speed = 0.05,
@@ -894,8 +894,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.3,
 					x = 20,
@@ -986,8 +986,8 @@ return {
 			say = "放心交给我吧，{namecode:74}大人！{namecode:82}大人在岛上等着您。",
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

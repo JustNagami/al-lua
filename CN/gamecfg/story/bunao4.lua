@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"无效节能\n\n<size=45>四 湖心午餐</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_181",
+			bgm = "story-richang-10",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "港区公园·人工湖边",
-			bgm = "story-richang-10",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,10 +46,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼……终于到了……",
 			typewriter = {
 				speed = 0.05,
@@ -60,10 +60,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "感觉腿好像已经不是自己的了……",
 			typewriter = {
 				speed = 0.05,
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "经历了一番曲折的骑行，我们终于抵达了游船码头。",
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "一艘小巧的游船已经停在那里，船上铺着柔软的垫子，看起来格外温馨。",
@@ -93,8 +93,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "餐桌上也已经摆好了精致的食物，果汁、三明治、沙拉，以及水果，是野餐的标准配置。",
@@ -120,10 +120,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且，游船是电动船哦，绝对省力。",
 			typewriter = {
 				speed = 0.05,
@@ -134,10 +134,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "希望接下来能一切顺利，我需要好好休息一下，嗯……",
 			typewriter = {
 				speed = 0.05,
@@ -148,10 +148,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，一起上船吧~",
 			typewriter = {
 				speed = 0.05,
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "我们登上小船，打开行驶开关，小船立刻缓缓向着湖中心驶去。",
@@ -170,8 +170,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "四周渐渐安静下来，湖水如镜，远处树木的倒影在水面上缓缓摇曳。",
@@ -184,10 +184,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这才是我想要的感觉，真好。",
 			typewriter = {
 				speed = 0.05,
@@ -211,10 +211,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，我们开动吧？",
 			typewriter = {
 				speed = 0.05,
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "不挠捏起小银叉，叉了一颗草莓递到我嘴边。",
@@ -249,10 +249,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "尝尝？",
 			typewriter = {
 				speed = 0.05,
@@ -276,10 +276,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好！任务完成，接下来换指挥官喂我吧？",
 			typewriter = {
 				speed = 0.05,
@@ -303,10 +303,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔，我只是……只是想和指挥官再亲密一些……没错，是这样的。",
 			typewriter = {
 				speed = 0.05,
@@ -314,8 +314,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "我无奈地拿起三明治，递到不挠嘴边，她心满意足地咬了一口。",
@@ -328,10 +328,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官真是无微不至呢~",
 			typewriter = {
 				speed = 0.05,
@@ -342,10 +342,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "先别拿走，我还想吃一口……",
 			typewriter = {
 				speed = 0.05,
@@ -353,8 +353,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "此时，小船忽然轻轻摇晃了一下，原本就倾向我的不挠，扎扎实实摔进了我怀里。",
@@ -367,10 +367,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊呀……",
 			typewriter = {
 				speed = 0.05,
@@ -394,10 +394,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咦……指挥官的怀里意外地舒服呢。",
 			typewriter = {
 				speed = 0.05,
@@ -408,10 +408,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "就保持这个姿势的话，吃饭更方便了……",
 			typewriter = {
 				speed = 0.05,
@@ -419,8 +419,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "不挠一边嘟囔着，一边拉过我的手，又咬了一口三明治。",
@@ -430,8 +430,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "她就这么赖在了我的怀里。",
@@ -444,10 +444,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官不吃吗？",
 			typewriter = {
 				speed = 0.05,
@@ -468,10 +468,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "得先喂饱某个人才行啊。",
 			typewriter = {
 				speed = 0.05,
@@ -512,10 +512,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "在等着不挠投喂。",
 			typewriter = {
 				speed = 0.05,

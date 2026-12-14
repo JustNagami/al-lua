@@ -1,12 +1,12 @@
 return {
-	time = 50,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 60741,
+	time = 50,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 60741,
+	color = "red",
 	icon = 60740,
 	last_effect = "",
 	blink = {
@@ -24,8 +24,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = 350
+				number = 350,
+				attr = "attackRating"
 			}
 		}
 	}

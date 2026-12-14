@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 900335,
 			side = 2,
 			bgName = "bg_zhuguang_3",
+			bgm = "theme-thedevilxv",
+			actor = 900335,
 			nameColor = "#FEF15E",
 			say = "百忙之中打扰一下，我好像突然一瞬间，想起来了很多事呢。",
-			bgm = "theme-thedevilxv",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -73,11 +73,11 @@ return {
 			}
 		},
 		{
-			actor = 107230,
 			side = 2,
 			bgName = "bg_zhuguang_3",
 			factiontag = "装备设计局",
 			dir = 1,
+			actor = 107230,
 			nameColor = "#A9F548FF",
 			say = "你……你不是模拟数据？！",
 			painting = {
@@ -195,11 +195,11 @@ return {
 			}
 		},
 		{
-			actor = 101510,
 			side = 2,
 			bgName = "bg_zhuguang_3",
 			factiontag = "装备设计局",
 			dir = 1,
+			actor = 101510,
 			nameColor = "#A9F548FF",
 			say = "难保……就不保，带你一起走……同归于尽……",
 			painting = {
@@ -223,8 +223,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -302,11 +302,11 @@ return {
 			}
 		},
 		{
-			actor = 107230,
 			side = 2,
 			bgName = "bg_zhuguang_3",
 			factiontag = "装备设计局",
 			dir = 1,
+			actor = 107230,
 			nameColor = "#A9F548FF",
 			say = "这个就……其实我也是第一天来星海，这些太专业的事我就不清楚了。",
 			painting = {
@@ -363,8 +363,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -552,11 +552,11 @@ return {
 			}
 		},
 		{
-			actor = 101510,
 			side = 2,
 			bgName = "bg_zhuguang_3",
 			factiontag = "装备设计局",
 			dir = 1,
+			actor = 101510,
 			nameColor = "#A9F548FF",
 			say = "有一个……区域坐标在闪光，要去么？",
 			painting = {
@@ -587,11 +587,11 @@ return {
 			}
 		},
 		{
-			actor = 101510,
 			side = 2,
 			bgName = "bg_zhuguang_3",
 			factiontag = "装备设计局",
 			dir = 1,
+			actor = 101510,
 			nameColor = "#A9F548FF",
 			say = "迪贝路……这次就放过你，普林斯顿……出发！",
 			painting = {

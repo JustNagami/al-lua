@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,22 +15,22 @@ return {
 			}
 		},
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "star_level_bg_150",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "原来我是因为最近不够幸福，才被拒绝的啊……",
 			bgm = "story-memory-grief",
+			actor = 201210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "原来我是因为最近不够幸福，才被拒绝的啊……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -38,11 +38,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
 			bgName = "star_level_bg_150",
 			factiontag = "前台接待员",
 			dir = 1,
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……新纪元都市NO.7成立的宗旨，就是为了给所有人带来更幸福的未来。",
@@ -52,11 +52,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
 			bgName = "star_level_bg_150",
 			factiontag = "前台接待员",
 			dir = 1,
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "因此我们的服务型岗位，也会越来越看重情绪输出质量。",
@@ -66,11 +66,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
 			bgName = "star_level_bg_150",
 			factiontag = "前台接待员",
 			dir = 1,
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我们不仅要完成工作，还要让别人感受到“你完成工作时是快乐的”。",
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "说完，亚利桑那毫无障碍地露出了一个熟练的职业微笑。",
@@ -91,11 +91,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
 			bgName = "star_level_bg_150",
 			factiontag = "前台接待员",
 			dir = 1,
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不过……这座城市里的人，大多幸福指数都不高。",
@@ -105,11 +105,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
 			bgName = "star_level_bg_150",
 			factiontag = "前台接待员",
 			dir = 1,
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这也是我说的，“怀揣热情与梦想总归是好事”的原因。",
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
 			bgName = "star_level_bg_150",
 			factiontag = "前台接待员",
 			dir = 1,
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "加油，希望我们还会再见。再见的时候你会比现在更开心，更幸福。",
@@ -146,28 +146,28 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
+			stopbgm = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "离开服务中心时，夜幕已悄然落下。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -175,8 +175,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "失落的标枪漫无目的地在街上走着，手里还攥着那份测评结果，纸边被她无意识地捏得有些起皱。",
@@ -212,8 +212,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "这一刻的忧郁，忧郁十足。满心愁绪的她并没有注意到，街上的人流不知何时变少了。",
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "直到……",
@@ -253,8 +253,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.5,
 					dur = 2,
 					x = 7500
@@ -288,8 +288,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			sayColor = "#ff5c5c",
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			sayColor = "#ff5c5c",
@@ -312,8 +312,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			sayColor = "#ff5c5c",
@@ -324,8 +324,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			sayColor = "#ff5c5c",
@@ -336,8 +336,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			sayColor = "#ff5c5c",
@@ -364,8 +364,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					number = 3
@@ -381,8 +381,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0.4,
 					dur = 0.1,
 					number = 3
@@ -398,8 +398,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0.8,
 					dur = 0.1,
 					number = 3

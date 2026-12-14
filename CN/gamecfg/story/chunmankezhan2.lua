@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_127",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "春满客栈的大堂内灯火通明，人声喧哗，每扇窗户都透出明亮而温暖的光。",
+			bgName = "star_level_bg_127",
 			bgm = "story-kezhan-china",
+			say = "春满客栈的大堂内灯火通明，人声喧哗，每扇窗户都透出明亮而温暖的光。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -67,8 +67,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_127",
 			hidePaintObj = true,
 			say = "怀里揣着火柴、心里装着包子的两姐妹，就这么鬼鬼祟祟地混过客栈前往来的人群，溜到了酒楼后方。",
@@ -169,27 +169,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_197",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_197",
 			say = "一阵轻微的响动后，两人先后翻进厨房，落地时发出“咚咚”两声闷响。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -226,10 +226,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我知道账本在哪里，要带你们去吗？",
 			typewriter = {
 				speed = 0.05,
@@ -237,12 +237,12 @@ return {
 			}
 		},
 		{
-			actor = 502029,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 502029,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那就有劳你——呜哇哇哇！",
 			typewriter = {
 				speed = 0.05,
@@ -250,8 +250,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -260,8 +260,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "一道手持短棍的身影正威风凛凛地站在门框前，眼神锐利地注视着两姐妹。",
@@ -274,10 +274,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我是客栈的护院——顽皮。",
 			typewriter = {
 				speed = 0.05,
@@ -288,10 +288,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你们俩，看着很面生啊，不是我们的人吧？",
 			typewriter = {
 				speed = 0.05,
@@ -328,10 +328,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "偷偷翻窗进后厨找账本——你们就是这么学习的嘛！",
 			typewriter = {
 				speed = 0.05,
@@ -342,10 +342,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "快说，你们到底是哪里派来的的！老师是谁！",
 			typewriter = {
 				speed = 0.05,
@@ -356,10 +356,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不老实交代的话……就跟我去见掌柜吧！这种行为必须——",
 			typewriter = {
 				speed = 0.05,
@@ -367,8 +367,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "眼看顽皮的说教即将结束，平海和宁海做出了害怕被叫家长的学生的标准反应——",
@@ -378,12 +378,12 @@ return {
 			}
 		},
 		{
-			actor = 502029,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 502029,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "平海，快跑！",
 			typewriter = {
 				speed = 0.05,
@@ -396,12 +396,12 @@ return {
 			}
 		},
 		{
-			actor = 502039,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 502039,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "姐姐，我掩护你！",
 			typewriter = {
 				speed = 0.05,
@@ -414,8 +414,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "两人转身就朝大堂方向冲去。",
@@ -428,10 +428,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我话还没说完呢——给我站住！",
 			typewriter = {
 				speed = 0.05,
@@ -439,8 +439,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -449,27 +449,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_197",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_197",
 			say = "客栈开业已经有些时日了，在莫斯科和镇海的带领下，一切逐渐步入正轨。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -477,8 +477,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "我和莫斯科一起整理完近期的营业数据，离开房间，准备下楼给店里帮帮忙。",
@@ -488,8 +488,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "就在这时——",
@@ -525,8 +525,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "咚……有什么从前面撞进了我怀里。",
@@ -536,8 +536,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "咚……又有什么从后面撞了上来。",
@@ -589,10 +589,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "掌柜，这两个人偷偷溜进来，被我撞见还想跑！",
 			typewriter = {
 				speed = 0.05,
@@ -655,10 +655,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "据我所知……“春满客栈”的前任掌柜，也是两个小姑娘。",
 			typewriter = {
 				speed = 0.05,
@@ -669,10 +669,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "她们因客栈经营不善，最终倒闭离开……",
 			typewriter = {
 				speed = 0.05,

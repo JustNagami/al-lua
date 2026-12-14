@@ -1,19 +1,19 @@
 return {
-	id = "WORLD504B",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD504B",
 	fadein = 1.5,
 	scripts = {
 		{
 			paintingNoise = true,
 			side = 2,
+			voice = "event:/tb/16/tb-16",
+			dir = 1,
 			bgm = "battle-boss-4",
 			actor = 900284,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "警告：指挥官，前方发现未知巨型设施，推测为塞壬的某种新型要塞火炮。",
-			voice = "event:/tb/16/tb-16",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "必须在出现实质损伤前将其解决掉，为此——",
 			typewriter = {
 				speed = 0.05,
@@ -85,8 +85,8 @@ return {
 			actor = 205050,
 			nameColor = "#a9f548",
 			side = 2,
-			paintingNoise = true,
 			dir = 1,
+			paintingNoise = true,
 			say = "向您致敬女王陛下，皇家火力打击群已就位。",
 			typewriter = {
 				speed = 0.05,
@@ -101,8 +101,8 @@ return {
 			expression = 1,
 			side = 2,
 			paintingNoise = true,
-			actor = 205050,
 			dir = 1,
+			actor = 205050,
 			nameColor = "#a9f548",
 			say = "指挥官，前方的巨型要塞炮请放心交由我们进行处理。",
 			typewriter = {
@@ -118,8 +118,8 @@ return {
 			actor = 205070,
 			nameColor = "#a9f548",
 			side = 2,
-			paintingNoise = true,
 			dir = 1,
+			paintingNoise = true,
 			say = "不论是何种防御设施，都将在吾等的齐射之下粉碎，来一次死亡与鲜血的华丽绽放吧。",
 			typewriter = {
 				speed = 0.05,
@@ -134,8 +134,8 @@ return {
 			actor = 205060,
 			nameColor = "#a9f548",
 			side = 2,
-			paintingNoise = true,
 			dir = 1,
+			paintingNoise = true,
 			say = "目标锁定完成。让塞壬切身感受一下KGV的力量，舰队齐射准备。",
 			typewriter = {
 				speed = 0.05,
@@ -149,11 +149,11 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
+			dir = 1,
+			soundeffect = "event:/battle/boom2",
 			actor = 205090,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "炮击准备完毕，开火————————！",
-			soundeffect = "event:/battle/boom2",
 			flashN = {
 				color = {
 					1,

@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "黑长门 樱花结界 月亏效果",
 	time = 0,
+	name = "黑长门 樱花结界 月亏效果",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -15,11 +15,11 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				k = 0.5,
 				attr = "cannonPower",
-				number = 6,
 				time = 3,
 				dotType = 10,
-				k = 0.5
+				number = 6
 			}
 		}
 	}

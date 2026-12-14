@@ -9,11 +9,11 @@ return {
 		{
 			expression = 9,
 			side = 2,
-			bgName = "star_level_bg_319",
 			spine = true,
 			withoutActorName = true,
-			hideRecordIco = true,
+			bgName = "star_level_bg_319",
 			bgm = "theme-richang-fashion",
+			hideRecordIco = true,
 			actor = 105202,
 			nameColor = "#A9F548FF",
 			say = "走进阿拉巴马的摄影棚，她正专注地调整着灯光角度，光在她周身流转，勾勒出朦胧而优美的轮廓。",
@@ -22,9 +22,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -93,10 +93,10 @@ return {
 			bgName = "star_level_bg_319",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105202,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "整体已经很不错了，右侧再补一点柔光就好。",
 			typewriter = {
 				speed = 0.05,
@@ -117,14 +117,14 @@ return {
 			}
 		},
 		{
-			actor = 105202,
 			side = 2,
 			bgName = "star_level_bg_319",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105202,
 			nameColor = "#A9F548FF",
 			say = "她认真地点了点头，随后手指轻轻勾住腰际的袜子边缘，自然地向下褪去——",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -135,10 +135,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_319",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105202,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "等等，阿拉巴马，怎么突然脱起袜子了？",
 			typewriter = {
 				speed = 0.05,
@@ -164,10 +164,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_319",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105202,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "先试拍一下吧。这款袜子说不定能起到引导视线走向的作用。",
 			typewriter = {
 				speed = 0.05,
@@ -189,14 +189,14 @@ return {
 			}
 		},
 		{
-			actor = 105202,
 			side = 2,
 			bgName = "star_level_bg_319",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105202,
 			nameColor = "#A9F548FF",
 			say = "阿拉巴马若有所思地点了点头。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -232,14 +232,14 @@ return {
 			}
 		},
 		{
-			actor = 105202,
 			side = 2,
 			bgName = "star_level_bg_319",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105202,
 			nameColor = "#A9F548FF",
 			say = "她稍稍侧身，让灯光临摹着布料上细腻的纹路。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -279,10 +279,10 @@ return {
 			bgName = "star_level_bg_319",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105202,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "这个距离已经很好了。",
 			typewriter = {
 				speed = 0.05,

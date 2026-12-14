@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_595",
-			say = "快速穿过岔路后，「佛拉克西纳斯AL」进入了一片广阔的空间。",
 			bgm = "battle-dos-onstage",
+			nameColor = "#A9F548FF",
+			say = "快速穿过岔路后，「佛拉克西纳斯AL」进入了一片广阔的空间。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -18,17 +18,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			say = "不同于此前复杂又闭仄的迷宫，这里更像一处为大规模舰队准备的战场。",
 			typewriter = {
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			say = "身着红黑色洋群的少女灵活的穿梭在塞壬军阵中，在掀起一阵阵爆炸的同时，还对着空中轻轻挥手……算是打了个招呼？",
 			typewriter = {

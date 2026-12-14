@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "伴随着一道微光亮起，星轨航标顺利重新启动。",
+			bgName = "star_level_bg_598",
 			bgm = "story-fogsea-light",
+			say = "伴随着一道微光亮起，星轨航标顺利重新启动。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -25,8 +25,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "下一刻，一束明亮的星光自海面升起，笔直地刺入天际，连四周的海雾都被照亮了一瞬。",
@@ -36,11 +36,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "王座城邦",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这就是被点亮的星轨航标……如同一颗落在水面上的星……",
@@ -50,11 +50,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "王座城邦",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "真美啊……我还是第一次亲眼看到呢。",
@@ -64,11 +64,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "是啊——漂亮！",
@@ -155,11 +155,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我们收到的指引，其实就是让我们前往观星台的指引！",
@@ -199,11 +199,11 @@ return {
 			}
 		},
 		{
-			actor = 9600180,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "云墙守卫",
 			dir = 1,
+			actor = 9600180,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "云墙守卫偶尔会去巡逻……所以我有印象。",
@@ -243,11 +243,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不过我个人猜测的话……或许是和这次星空倒转现象有关？",
@@ -362,11 +362,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这种错乱更多是字面意义上的，群星的排序被打乱了，与之对应的各片海域也随之被打乱了。",
@@ -376,11 +376,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在星空倒转现象发生时两块相邻的海域，在此前可能分属于天南海北。",
@@ -510,11 +510,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嘻——繁星城邦一定是发现了什么预兆，所以才急忙派遣使节团前往王座城邦的！",
@@ -557,27 +557,27 @@ return {
 			portrait = 9600120,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actorName = "？？？？？？",
-			say = "呵呵……繁星城邦和王座城邦么，果然是你们搞的鬼。",
 			bgm = "story-tempest-freedom",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "呵呵……繁星城邦和王座城邦么，果然是你们搞的鬼。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -585,8 +585,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "远处的黑暗角落中，突然传出了一个冰冷的声音。",
@@ -596,8 +596,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "旋即，一个戒备多时的身影如旋转的镰刀般冲了过去。",
@@ -622,28 +622,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_598",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "砰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.25,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = false,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -735,8 +735,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "安妮女王复仇号眯着眼，依次审视过在场的每一个人，似乎正在寻找薄弱的突破点。",
@@ -746,8 +746,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "她冷峻的眸子与我对视片刻，随即转开视线，盯住了雷伊尔·贝号。",
@@ -772,11 +772,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "自由城邦",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……就你了。",
@@ -801,12 +801,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_598",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "砰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -852,8 +852,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "又是一阵激烈的撞击声。终于，皇家财富号回过了神。",
@@ -923,11 +923,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "中间！",
@@ -952,11 +952,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "复仇女王船团的团长，自由城邦的领袖，安妮女王复仇号——",
@@ -996,11 +996,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你——出门带座舰了吗？",
@@ -1010,11 +1010,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "自由城邦",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "…………啊？",
@@ -1024,28 +1024,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_525",
+			bgm = "theme-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "最终，在皇家财富号的调停下，安妮女王复仇号和铁角号暂时停火休战了。",
-			bgm = "theme-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1053,8 +1053,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "而后，她听取了来自雷伊尔·贝号和塞利米耶号关于现状和本次异变的解释。",
@@ -1064,8 +1064,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "虽然她依然十分疑惑，为什么是王座城邦的召集令在前，繁星城邦的使节团在后——",
@@ -1075,8 +1075,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "——如果繁星城邦的使节团是去发出警告的，那王座城邦原本的召集令究竟是想做什么的这种小事。",
@@ -1086,8 +1086,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "但谁让只有皇家财富号带了座舰呢？",
@@ -1097,8 +1097,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "眼下所有人都是乘客，只有她是船长——也就是说，她最大。",
@@ -1123,11 +1123,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "自由城邦",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "怪不得自由群岛也受到了影响。",
@@ -1167,11 +1167,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哼哼~还不是有了基地之后就大意了~",

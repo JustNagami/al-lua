@@ -4,18 +4,18 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
-			say = "在舰载机的导航下，纵使混乱的空间也无法阻挡众人前进的脚步。",
 			bgm = "battle-starcity-rhythm",
+			say = "在舰载机的导航下，纵使混乱的空间也无法阻挡众人前进的脚步。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "很快，理应是P.M广场的区域到了。",
 			typewriter = {
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "本应是服装店所在的位置依然空缺着，店长自然不知所踪。",
 			typewriter = {
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "混乱的城市空间又一次开始了重组。",
 			typewriter = {
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "不知道是有意的设计还是纯粹随机的结果，一条通向星光塔的笔直航路出现了。",
 			typewriter = {
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "自然，无人回应。",
 			typewriter = {
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "唯有一双远方的视线，静静注视着这支大梦初醒的舰队，直至消失在航路的远方。",
 			typewriter = {

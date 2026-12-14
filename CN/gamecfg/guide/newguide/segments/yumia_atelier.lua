@@ -7,9 +7,9 @@ return {
 			style = {
 				text = "炼金工房内容已解锁",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
@@ -30,25 +30,25 @@ return {
 			style = {
 				text = "点击炼金工房",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/ALYCoreActivityUI(Clone)/adapt/tabs/2",
 				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/ALYCoreActivityUI(Clone)/adapt/tabs/2",
 				triggerType = {
 					2,
 					true
 				},
 				fingerPos = {
-					posX = 70,
+					rotateY = 0,
 					posY = -60,
 					rotateX = 0,
 					rotateZ = 0,
-					rotateY = 0
+					posX = 70
 				}
 			}
 		},
@@ -58,15 +58,15 @@ return {
 			style = {
 				text = "让我们来看看炼金工坊出现了哪些可以调和的配方",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/ALYCoreActivityUI(Clone)/page_list/ALYAtelierCompositePage(Clone)/bg/goBtn",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/ALYCoreActivityUI(Clone)/page_list/ALYAtelierCompositePage(Clone)/bg/goBtn"
 			}
 		},
 		{
@@ -75,9 +75,9 @@ return {
 			style = {
 				text = "点击配方可以查看调合所需要的素材内容",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -88,9 +88,9 @@ return {
 			style = {
 				text = "可以从采集地获得更多种类与数量的素材",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -101,9 +101,9 @@ return {
 			style = {
 				text = "别忘了有些关键素材需要通活动任务和据点建装获取哦",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}

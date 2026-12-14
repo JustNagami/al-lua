@@ -19,8 +19,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				skill_id = 112202,
 				time = 20,
+				skill_id = 112202,
 				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
@@ -38,8 +38,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				quota = 1,
 				skill_id = 112205,
+				quota = 1,
 				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
@@ -64,12 +64,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 112200,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 112200,
+	color = "yellow",
 	icon = 112190,
 	last_effect = ""
 }

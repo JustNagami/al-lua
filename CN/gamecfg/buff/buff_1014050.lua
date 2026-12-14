@@ -7,9 +7,9 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 2,
-				target = "TargetSelf",
 				skill_id = 1014051,
 				nationality = 6,
+				target = "TargetSelf",
 				check_target = {
 					"TargetAllHelp",
 					"TargetNationality"
@@ -22,10 +22,10 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				maxTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 1014052,
 				nationality = 6,
+				maxTargetNumber = 1,
+				target = "TargetSelf",
 				check_target = {
 					"TargetAllHelp",
 					"TargetNationality"
@@ -56,12 +56,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 1014050,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1014050,
+	color = "red",
 	icon = 14050,
 	last_effect = ""
 }

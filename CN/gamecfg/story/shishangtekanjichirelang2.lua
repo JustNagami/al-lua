@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
-			say = "赛车的轰鸣声逐渐平息，我推开车门，耳边回荡着欢呼声。",
 			bgm = "story-richang-5",
+			say = "赛车的轰鸣声逐渐平息，我推开车门，耳边回荡着欢呼声。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,14 +35,14 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "朝颁奖台的方向走去，最先看到的，是那个坐在阳光下的身影——",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -81,10 +81,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 799023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "当然。不止应援，你调校过的赛车也很关键，直道和过弯都很稳定。",
 			typewriter = {
 				speed = 0.05,
@@ -119,14 +119,14 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "她郑重地将奖杯递到我的手中，接着，转身从一旁取来早已准备好的香槟。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -165,10 +165,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 799023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "小心点，需要我帮忙么？",
 			typewriter = {
 				speed = 0.05,
@@ -190,28 +190,28 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "纳希莫夫自信地摇晃着瓶身，只听到“砰”的一声——",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "香槟瓶塞猛地弹起，抑制不住的泡沫如欢乐的温泉般喷射而出。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -232,14 +232,14 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "她轻呼一声，下意识舔了舔唇边沾上的甜香酒液，望向我的眼神逐渐变得迷离。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -291,10 +291,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 799023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "纳希莫夫？你还好么？",
 			typewriter = {
 				speed = 0.05,
@@ -302,28 +302,28 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "我仔细查看了她的情况，才意识到这句问话有些多余。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "她贴着我，无意识地用脸颊蹭着我的颈窝，尾巴般的线缆也悄然攀上了我的腿。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -357,14 +357,14 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "她迷茫地抬头，声音越来越低，但我们身上的线缆却越缠越紧。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -375,10 +375,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 799023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……这瓶酒是哪里来的？",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 799023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "今天真的辛苦你了。",
 			typewriter = {
 				speed = 0.05,
@@ -498,14 +498,14 @@ return {
 			}
 		},
 		{
-			actor = 799023,
 			side = 2,
 			bgName = "star_level_bg_186",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 799023,
 			nameColor = "#A9F548FF",
 			say = "在温暖的光晕中，纳希莫夫将线缆轻轻缠上了我的手指。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

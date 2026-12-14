@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "oxyMax",
-				number = 4
+				number = 4,
+				attr = "oxyMax"
 			}
 		}
 	},
@@ -26,8 +26,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "oxyMax",
-					number = 4
+					number = 4,
+					attr = "oxyMax"
 				}
 			}
 		}
@@ -40,8 +40,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "oxyMax",
-					number = 8
+					number = 8,
+					attr = "oxyMax"
 				}
 			}
 		}
@@ -54,8 +54,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "oxyMax",
-					number = 12
+					number = 12,
+					attr = "oxyMax"
 				}
 			}
 		}
@@ -68,8 +68,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "oxyMax",
-					number = 16
+					number = 16,
+					attr = "oxyMax"
 				}
 			}
 		}
@@ -82,8 +82,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "oxyMax",
-					number = 20
+					number = 20,
+					attr = "oxyMax"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "oxyMax",
-					number = 24
+					number = 24,
+					attr = "oxyMax"
 				}
 			}
 		}
@@ -110,8 +110,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "oxyMax",
-					number = 28
+					number = 28,
+					attr = "oxyMax"
 				}
 			}
 		}
@@ -124,8 +124,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "oxyMax",
-					number = 32
+					number = 32,
+					attr = "oxyMax"
 				}
 			}
 		}
@@ -138,8 +138,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "oxyMax",
-					number = 36
+					number = 36,
+					attr = "oxyMax"
 				}
 			}
 		}
@@ -152,20 +152,20 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "oxyMax",
-					number = 40
+					number = 40,
+					attr = "oxyMax"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "",
-	color = "",
+	id = 152381,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152381,
+	color = "",
 	icon = 152380,
 	last_effect = ""
 }

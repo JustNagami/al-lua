@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN24",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN24",
 	fadein = 1.5,
 	scripts = {
 		{
 			portrait = 502070,
 			side = 2,
+			actorName = "文学少女KP",
 			bgName = "star_level_bg_156",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
 			bgm = "theme-highseasfleet-reborn",
-			actorName = "文学少女KP",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "虽然黑暗之中，你的观察力没能帮你辨认出从背后接近的人。",
 			typewriter = {
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -81,9 +81,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "有疑问找{namecode:428:欧根}",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "代理KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你看着自己尚未回忆起的几个技能，一个想法从脑海中冒了出来——“难道说，我其实是潜伏大师？”",
 			typewriter = {
@@ -96,9 +96,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "有疑问找{namecode:428:欧根}",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "代理KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "可惜，你在等待了片刻后，什么事都没有发生。遁入黑暗的技能并不属于你。",
 			typewriter = {
@@ -242,9 +242,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "文学少女KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你怀着这样的想法，掏出枪，一个箭步主动冲到了光芒之中。",
 			typewriter = {
@@ -257,9 +257,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
 			actorName = "文学少女KP",
+			optionFlag = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "即便危机已迫在眉睫，你依然选择以不变应万变。",
 			typewriter = {
@@ -272,9 +272,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
 			actorName = "文学少女KP",
+			optionFlag = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "光芒越来越近，然后不出意外，你被发现了。",
 			typewriter = {
@@ -285,11 +285,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_156",
+			actor = 9600010,
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "……调查员，您这是在玩什么呢？",
 			typewriter = {
@@ -297,17 +297,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -315,11 +315,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			side = 2,
+			actor = 9600010,
 			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "二小姐担心您找不到书房的位置，所以让我带您前往。",
@@ -333,9 +333,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "不过我刚才担心短路的问题，回去拿了一盏灯，所以浪费了些时间。",
 			typewriter = {
@@ -344,11 +344,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			side = 2,
+			actor = 9600010,
 			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "现在看来，我的担心是对的。请随我来吧，书房就在前面不远的地方了。",
@@ -382,11 +382,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			side = 2,
+			actor = 9600010,
 			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "……请问我身上是沾到什么了吗？您似乎一直在盯着我看？",
@@ -400,9 +400,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "……嗯？我的态度有点变了？",
 			typewriter = {
@@ -415,9 +415,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "咳……我本以为您和之前来的那些人一样，不过是徒有虚名的骗子。",
 			typewriter = {
@@ -426,11 +426,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			side = 2,
+			actor = 9600010,
 			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "不过刚才……我从二小姐那边听说了一些事。",
@@ -444,9 +444,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "这并非是说我认可您了，但既然二小姐相信您，那么我便也相信您。",
 			typewriter = {
@@ -455,11 +455,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			side = 2,
+			actor = 9600010,
 			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "二小姐是那么聪明的人，我永远相信她的选择。请您……一定救救她们。",
@@ -483,13 +483,13 @@ return {
 			}
 		},
 		{
-			actorName = "古堡女仆长",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
 			optionFlag = 1,
 			actor = 9600010,
-			nameColor = "#A9F548FF",
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "那就拜托您了……",
 			typewriter = {
@@ -502,10 +502,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
+			nameColor = "#A9F548FF",
 			optionFlag = 3,
 			actor = 9600010,
-			nameColor = "#A9F548FF",
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "呵呵，差点忘了您是个生意人了。",
 			typewriter = {
@@ -514,13 +514,13 @@ return {
 			}
 		},
 		{
-			actorName = "古堡女仆长",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
 			optionFlag = 3,
 			actor = 9600010,
-			nameColor = "#A9F548FF",
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "请放心，既然是原本工作之外的内容，那自然会支付给您额外报酬的。",
 			typewriter = {
@@ -561,9 +561,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "不好……我们快走。这次应该是大小姐她们，如果遇上的话我们的麻烦就大了！",
 			typewriter = {
@@ -624,13 +624,13 @@ return {
 			}
 		},
 		{
-			actorName = "古堡女仆长",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
 			optionFlag = 1,
 			actor = 9600010,
-			nameColor = "#A9F548FF",
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "等等，调查员！再怎么说那也是大小姐，请您别开枪！",
 			typewriter = {
@@ -643,9 +643,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "文学少女KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你注意到，在女仆长诚恳的语气之下隐藏着一丝杀意。",
 			typewriter = {
@@ -791,11 +791,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			side = 2,
+			actor = 9600010,
 			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "就是现在，我们快走！",
@@ -819,8 +819,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			blackBg = true,
 			effects = {
 				{

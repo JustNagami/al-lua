@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,20 +32,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_177",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "加冕仪式结束后，{namecode:440:腓特烈大帝}按照惯例接受了朝见和祝福。",
+			bgName = "star_level_bg_177",
 			bgm = "battle-hrr",
+			say = "加冕仪式结束后，{namecode:440:腓特烈大帝}按照惯例接受了朝见和祝福。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -53,8 +53,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "不过在她主动拒绝进一步的庆祝仪式前，坏消息就提前来泼了冷水。",
@@ -64,11 +64,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "黑境在加冕仪式后开始了全线进攻，各处边境部队都有战斗报告传来。",
@@ -158,11 +158,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「皇帝」",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官，指挥官。",
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "{namecode:440:腓特烈大帝}的呼唤声打断了我的思路。",
@@ -183,11 +183,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「皇帝」",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这里有我在呢。",
@@ -212,11 +212,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「皇帝」",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "至于你，指挥官，你又是为什么被召唤至此的？",
@@ -256,11 +256,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「皇帝」",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这些才是你应该花费精力处理的事。",
@@ -273,9 +273,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -296,10 +296,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "现在最可疑的目标是那五座突然出现的通天高塔，我先从这个方向展开调查。",
 			typewriter = {
 				speed = 0.05,
@@ -353,11 +353,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「皇帝」",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "对了，{namecode:428:欧根}和马可波罗我要借用一下。",
@@ -380,11 +380,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「皇帝」",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没错。",
@@ -437,11 +437,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「皇帝」",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "调你去撒丁尼亚联盟的方向。",
@@ -511,11 +511,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「皇帝」",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "其余已部署军队不作变化，指挥权转移至你们四人之下，五条战线就这么分配吧。",
@@ -631,11 +631,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「皇帝」",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官，你呢，你先从哪里开始调查？",

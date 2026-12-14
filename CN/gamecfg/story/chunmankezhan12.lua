@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_128",
-			say = "这间平时用于存储物资的仓库，其真实用途并非仅此一条。",
 			bgm = "story-china",
+			say = "这间平时用于存储物资的仓库，其真实用途并非仅此一条。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,14 +27,14 @@ return {
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "这里，其实就是本次测试的心脏，也是博加特里的机房。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -54,14 +54,14 @@ return {
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "此时的她，正以一个极为松弛的姿态倚坐着，一动不动的身体轻轻靠在一处连接了大量电缆的中央服务器上。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -72,10 +72,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "是在进行服务器检修的时候睡着了么……",
 			typewriter = {
 				speed = 0.05,
@@ -96,56 +96,56 @@ return {
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "我的询问落进一片沉寂，只能听见风扇的嗡鸣在空旷的仓库中回响。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "我准备抱起博加特里，将她送回客栈休息。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "可就在触碰到她的瞬间——博加特里身体一软，轻轻向我倒来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "博加特里的头靠在我颈侧，温热的呼吸拂过皮肤，整个身体的重量毫无保留地交付过来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -216,10 +216,10 @@ return {
 			bgName = "star_level_bg_128",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "出什么事了么？",
 			typewriter = {
 				speed = 0.05,
@@ -311,42 +311,42 @@ return {
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "没有给我继续提问的机会，她更深地依偎进我怀里，仿佛在寻找一个安稳的支点。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "仓库再次恢复了寂静，唯一能感受到的，是她衣料下的柔软轮廓和愈发滚烫的体温。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "不知过了多久，也许只有几十秒，也许有几分钟……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -357,10 +357,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……博加特里？",
 			typewriter = {
 				speed = 0.05,
@@ -368,14 +368,14 @@ return {
 			}
 		},
 		{
-			actor = 702101,
 			side = 2,
 			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702101,
 			nameColor = "#A9F548FF",
 			say = "她没有回应，只有交织的呼吸与心跳声在耳边轻轻回响。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -1,8 +1,8 @@
 return {
-	id = 201082,
-	name = "2024天城航母活动 SP 九尾妖狐召唤自爆船",
 	cd = 0,
+	name = "2024天城航母活动 SP 九尾妖狐召唤自爆船",
 	painting = 0,
+	id = 201082,
 	effect_list = {
 		{
 			target_choise = "TargetNil",

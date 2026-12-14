@@ -14,8 +14,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 500
+				number = 500,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -36,8 +36,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 118071,
+				target = "TargetSelf",
 				countType = 118073
 			}
 		}
@@ -52,9 +52,9 @@ return {
 	{},
 	{},
 	{},
-	time = 0,
 	name = "属性变更",
 	init_effect = "",
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 3,

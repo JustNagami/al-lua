@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_171",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "一天，两天，三天……",
+			bgName = "star_level_bg_171",
 			bgm = "story-dailyfuture-soft",
+			say = "一天，两天，三天……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "在经历了数天碰壁后，标枪终于看到了找到工作的希望。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "她捏着宣传单停下脚步，轻声念出了上面的宣传语。",
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "她抬头看向面前那栋装修明亮、笑脸图标随处可见的服务中心，迟疑片刻后还是走了进去。",
@@ -95,11 +95,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
-			bgName = "star_level_bg_150",
 			factiontag = "前台接待员",
 			dir = 1,
+			bgName = "star_level_bg_150",
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我就说这个名字怎么有些耳熟，原来是你……",
@@ -108,17 +108,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -143,11 +143,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
 			bgName = "star_level_bg_150",
 			factiontag = "前台接待员",
 			dir = 1,
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……前辈？啊，工作资历方面倒确实是前辈呢……虽然干得不怎么样吧……",
@@ -157,11 +157,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
 			bgName = "star_level_bg_150",
 			factiontag = "前台接待员",
 			dir = 1,
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "咳咳，别说我的事了，你是来这里找工作的吧？先来把这个测试表填了哦。",
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_150",
 			hidePaintObj = true,
 			say = "标枪深吸一口气，郑重地接过测试表，开始认真地答题……",
@@ -273,11 +273,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
-			bgName = "star_level_bg_150",
 			factiontag = "前台接待员",
 			dir = 1,
+			bgName = "star_level_bg_150",
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "测试题的分析结果出来了。",
@@ -286,17 +286,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -304,9 +304,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_150",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_150",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -360,11 +360,11 @@ return {
 			}
 		},
 		{
-			actor = 105040,
 			side = 2,
 			bgName = "star_level_bg_150",
 			factiontag = "前台接待员",
 			dir = 1,
+			actor = 105040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "目前有一个儿童乐园的现场维护岗位比较适合你，要试试吗？",
@@ -389,9 +389,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_181",
 			factiontag = "儿童乐园负责人",
 			dir = 1,
+			bgName = "star_level_bg_181",
 			actor = 407041,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -401,17 +401,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

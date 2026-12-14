@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK1105",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK1105",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 10517,
-			say = "双人游戏手柄！Honey是在邀请我一起玩吗？",
 			voice = "event:/dorm/drom3d_Newjersey_other/drom3d_NewJersey_gift2_voice1",
+			actorName = 10517,
+			nameColor = "#FFFFFF",
+			say = "双人游戏手柄！Honey是在邀请我一起玩吗？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -47,10 +47,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFFFFF",
-			actorName = 10517,
-			say = "正好我最近练习了很多新招式~嘿嘿~要试试看吗？",
 			voice = "event:/dorm/drom3d_Newjersey_other/drom3d_NewJersey_gift2_voice2",
+			actorName = 10517,
+			nameColor = "#FFFFFF",
+			say = "正好我最近练习了很多新招式~嘿嘿~要试试看吗？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

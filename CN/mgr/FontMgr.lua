@@ -14,23 +14,23 @@ function var_0_1.Init(arg_1_0, arg_1_1)
 	local var_1_0 = {}
 
 	for iter_1_0, iter_1_1 in pairs({
-		impact = "impact",
+		weijichuanFont = "weijichuanFont",
 		remfont = "remfont",
-		lvnumber = "lvnumber",
+		chuanjiadanFont = "chuanjiadanFont",
 		heitibold = "ZhunYuan_Bold",
 		crifont = "crifont",
 		heiti = "zhunyuan",
 		explofont = "explofont",
-		bankgthd = "bankgthd",
+		impact = "impact",
 		countnumber = "countnumber",
 		weaponcountfont = "weaponcountfont",
 		missfont = "missfont",
 		treatfont = "treatfont",
 		MStiffHei = "MStiffHei",
-		chuanjiadanFont = "chuanjiadanFont",
+		lvnumber = "lvnumber",
 		number = "number",
 		sourcehanserifcn = "sourcehanserifcn-bold_0",
-		weijichuanFont = "weijichuanFont"
+		bankgthd = "bankgthd"
 	}) do
 		table.insert(var_1_0, function(arg_2_0)
 			AssetBundleHelper.StoreAssetBundle("font/" .. iter_1_1, arg_2_0)

@@ -8,20 +8,20 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 29342
+				skill_id = 29342,
+				target = "TargetSelf"
 			}
 		}
 	},
 	{},
-	init_effect = "",
-	name = "专属弹幕",
 	time = 0,
-	color = "red",
+	name = "专属弹幕",
+	init_effect = "",
+	id = 29342,
 	picture = "",
 	desc = "进入战斗后，触发专属弹幕-大青花鱼II",
 	stack = 1,
-	id = 29342,
+	color = "red",
 	icon = 29340,
 	last_effect = ""
 }

@@ -39,27 +39,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_zhuguang_4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_zhuguang_4",
 			say = "？？？·？？？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -67,8 +67,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_4",
 			hidePaintObj = true,
 			say = "视觉回归后，一个充斥着机械与残骸的世界出现在拉菲眼前。",
@@ -96,11 +96,11 @@ return {
 			}
 		},
 		{
-			actor = 101510,
 			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "装备设计局",
 			dir = 1,
+			actor = 101510,
 			nameColor = "#A9F548FF",
 			say = "普林斯顿，这是哪里？",
 			painting = {
@@ -149,8 +149,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_4",
 			hidePaintObj = true,
 			say = "拉菲的呼唤没有收到任何回应，如镜子般平静的海面，展露着无言的死寂。",
@@ -178,8 +178,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_zhuguang_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -210,11 +210,11 @@ return {
 			}
 		},
 		{
-			actor = 101510,
 			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "装备设计局",
 			dir = 1,
+			actor = 101510,
 			nameColor = "#A9F548FF",
 			say = "关岛……？",
 			painting = {
@@ -267,11 +267,11 @@ return {
 			}
 		},
 		{
-			actor = 101510,
 			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "装备设计局",
 			dir = 1,
+			actor = 101510,
 			nameColor = "#A9F548FF",
 			say = "北安普敦……中途离开了测试……没有跟拉菲一起来。",
 			painting = {
@@ -284,11 +284,11 @@ return {
 			}
 		},
 		{
-			actor = 101510,
 			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "装备设计局",
 			dir = 1,
+			actor = 101510,
 			nameColor = "#A9F548FF",
 			say = "普林斯顿……不久前还和拉菲一起躲避风暴。",
 			painting = {
@@ -340,9 +340,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "bg_zhuguang_4",
 			factiontag = "战术行动局",
 			dir = 1,
+			bgName = "bg_zhuguang_4",
 			paintingNoise = true,
 			actor = 118020,
 			nameColor = "#A9F548FF",
@@ -358,8 +358,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -388,11 +388,11 @@ return {
 			}
 		},
 		{
-			actor = 101510,
 			side = 2,
-			bgName = "bg_zhuguang_4",
 			factiontag = "装备设计局",
 			dir = 1,
+			bgName = "bg_zhuguang_4",
+			actor = 101510,
 			nameColor = "#A9F548FF",
 			say = "……就是这样，拉菲说完了。",
 			painting = {
@@ -404,17 +404,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -422,11 +422,11 @@ return {
 			}
 		},
 		{
-			actor = 103270,
 			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "装备设计局",
 			dir = 1,
+			actor = 103270,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "听上去……像是遭遇了灵异事件一样。",
@@ -537,12 +537,12 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "bg_zhuguang_4",
 			factiontag = "深海数据解析局",
 			dir = 1,
-			portrait = 104010,
-			actorName = "星座",
 			nameColor = "#A9F548FF",
+			portrait = 104010,
+			bgName = "bg_zhuguang_4",
+			actorName = "星座",
 			hidePaintObj = true,
 			say = "——哇啊啊啊啊！！！！",
 			painting = {
@@ -554,17 +554,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -686,11 +686,11 @@ return {
 			}
 		},
 		{
-			actor = 118020,
 			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "战术行动局",
 			dir = 1,
+			actor = 118020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这个嘛……说来话长！",
@@ -704,11 +704,11 @@ return {
 			}
 		},
 		{
-			actor = 101510,
 			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "装备设计局",
 			dir = 1,
+			actor = 101510,
 			nameColor = "#A9F548FF",
 			say = "意思是……拉菲，还要再说一遍么？",
 			painting = {
@@ -740,11 +740,11 @@ return {
 			}
 		},
 		{
-			actor = 104010,
 			side = 2,
-			bgName = "bg_zhuguang_4",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			bgName = "bg_zhuguang_4",
+			actor = 104010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "………没想到在我们进入现实透镜后发生了这么多事。",
@@ -757,17 +757,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -965,11 +965,11 @@ return {
 			}
 		},
 		{
-			actor = 118020,
 			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "战术行动局",
 			dir = 1,
+			actor = 118020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "事情已经发生了，再因此消沉也无济于事嘛。",
@@ -983,11 +983,11 @@ return {
 			}
 		},
 		{
-			actor = 118020,
 			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "战术行动局",
 			dir = 1,
+			actor = 118020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "况且我觉得，现在说不定还不算是最坏的结果哦。",
@@ -1001,11 +1001,11 @@ return {
 			}
 		},
 		{
-			actor = 118020,
 			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "战术行动局",
 			dir = 1,
+			actor = 118020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你想，这个异常数据块能躲过TB的第一轮检查，那就有可能躲过第二轮检查。",
@@ -1038,11 +1038,11 @@ return {
 			}
 		},
 		{
-			actor = 118020,
 			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "战术行动局",
 			dir = 1,
+			actor = 118020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这次还好把我们一起卷进来了，能相互搭把手。",
@@ -1056,11 +1056,11 @@ return {
 			}
 		},
 		{
-			actor = 118020,
 			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "战术行动局",
 			dir = 1,
+			actor = 118020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "假设要是检查的时候只有你一个人被卷进来，不是就更麻烦了？",
@@ -1112,11 +1112,11 @@ return {
 			}
 		},
 		{
-			actor = 118020,
 			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "战术行动局",
 			dir = 1,
+			actor = 118020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你还记得么，指挥官之前也遇到了类似的情况吧？然后指挥官是怎么做的？",
@@ -1282,11 +1282,11 @@ return {
 			}
 		},
 		{
-			actor = 101510,
 			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "装备设计局",
 			dir = 1,
+			actor = 101510,
 			nameColor = "#A9F548FF",
 			say = "普林斯顿……还在失踪中……",
 			painting = {
@@ -1299,11 +1299,11 @@ return {
 			}
 		},
 		{
-			actor = 104010,
 			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 104010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "唔……好！现在确实没有消沉的时间了！",
@@ -1374,11 +1374,11 @@ return {
 			}
 		},
 		{
-			actor = 118020,
 			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "战术行动局",
 			dir = 1,
+			actor = 118020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……话说回来，现在这种情况下……应该可以拍了吧？",
@@ -1392,11 +1392,11 @@ return {
 			}
 		},
 		{
-			actor = 104010,
 			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 104010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯，这种情况下的记录是十分必要的。",
@@ -1410,11 +1410,11 @@ return {
 			}
 		},
 		{
-			actor = 104010,
 			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 104010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你尽管拍，拍摄到的数据在事后将由深海数据解析局处理，保证原封不动拿给你。",
@@ -1428,11 +1428,11 @@ return {
 			}
 		},
 		{
-			actor = 118020,
 			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "战术行动局",
 			dir = 1,
+			actor = 118020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "好耶！！",
@@ -1465,11 +1465,11 @@ return {
 			}
 		},
 		{
-			actor = 104010,
 			side = 2,
 			bgName = "bg_zhuguang_4",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 104010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "唔嗯……首先应该调查一下周边环境。",

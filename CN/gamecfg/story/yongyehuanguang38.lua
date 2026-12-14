@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YONGYEHUANGUANG38",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YONGYEHUANGUANG38",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "皇家·斯卡帕湾锚地·某设施 稍早前",
 			side = 2,
 			bgName = "bg_story_nepu2",
 			dir = 1,
 			bgmDelay = 1,
 			bgm = "story-richang",
+			say = "皇家·斯卡帕湾锚地·某设施 稍早前",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -112,17 +112,17 @@ return {
 			}
 		},
 		{
-			actor = 202080,
 			side = 2,
-			bgName = "star_level_bg_115",
-			nameColor = "#a9f548",
 			dir = 1,
 			bgmDelay = 2,
-			say = "斯卡帕湾......是么？",
+			bgName = "star_level_bg_115",
 			bgm = "bsm-2",
+			actor = 202080,
+			nameColor = "#a9f548",
+			say = "斯卡帕湾......是么？",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -187,13 +187,13 @@ return {
 		{
 			actor = 205010,
 			side = 2,
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			nameColor = "#a9f548",
 			say = "“留存于水面下的往昔，浮现在假设中的虚妄”，啧，铁血已经成功了一半了么…",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -272,12 +272,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			stopbgm = true,
-			say = "轰---------！",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			soundeffect = "event:/battle/boom2",
+			say = "轰---------！",
 			flashN = {
 				color = {
 					1,
@@ -327,12 +327,12 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			actor = 202120,
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
-			say = "陛下，斯卡帕湾周边突然出现了大量铁血军舰，正在对锚地发动攻击！",
 			bgm = "bsm-3",
+			actor = 202120,
+			nameColor = "#a9f548",
+			say = "陛下，斯卡帕湾周边突然出现了大量铁血军舰，正在对锚地发动攻击！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -361,10 +361,10 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			actor = 202120,
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 202120,
+			nameColor = "#a9f548",
 			say = "看来…铁血不知道通过什么方式欺骗了我们的侦察机。陛下，请您尽快撤离。",
 			typewriter = {
 				speed = 0.05,
@@ -376,15 +376,15 @@ return {
 			}
 		},
 		{
-			actor = 403040,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			nameColor = "#ff5c5c",
 			dir = 1,
+			actor = 403040,
+			nameColor = "#ff5c5c",
 			say = "给我等一下！皇家的伊丽莎白女王，没想到能在这里遇到你啊，哈哈哈哈哈哈！",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -537,12 +537,12 @@ return {
 			}
 		},
 		{
-			actor = 202120,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 202120,
+			nameColor = "#a9f548",
 			say = "如您所愿，陛下。",
 			typewriter = {
 				speed = 0.05,
@@ -554,8 +554,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = -30,
+					type = "shake",
 					delay = 0.5,
 					dur = 0.2,
 					x = 0,

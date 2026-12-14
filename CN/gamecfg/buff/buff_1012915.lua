@@ -2,12 +2,12 @@ return {
 	desc_get = "",
 	name = "六驱精锐·{namecode:12} +",
 	init_effect = "",
+	id = 1012915,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 2,
-	id = 1012915,
+	color = "red",
 	icon = 12910,
 	last_effect = "",
 	effect_list = {
@@ -29,8 +29,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				countType = 1012910,
+				target = "TargetSelf",
 				skill_id_list = {
 					1012913,
 					1012916

@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "SHIYU1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "SHIYU1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"爱操心的她可不是闹着玩的\n\n<size=45>一 暴风雨后的第二天</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "——某天夜晚，港区遭到了可怕的风暴袭击。",
 			side = 2,
 			bgName = "star_level_bg_1100",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
+			say = "——某天夜晚，港区遭到了可怕的风暴袭击。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -50,9 +50,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_1100",
+			dir = 1,
 			say = "等风暴平息之后必须要开始进行清理工作了啊……一边这样想着，一边听着窗外的雨声睡了过去……",
 			typewriter = {
 				speed = 0.05,
@@ -64,13 +64,13 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
 			bgName = "bg_main_day",
+			side = 2,
+			dir = 1,
 			say = "翌日清晨，正当查看受损情况时——",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -95,9 +95,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "一个熟悉的身影从对面的楼房中走了出来。",
 			typewriter = {
 				speed = 0.05,
@@ -141,9 +141,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "确实看上去是这样……？没想到一边思考一边行走，在不知不觉中已经来到了重樱宿舍区……",
 			typewriter = {
 				speed = 0.05,
@@ -155,9 +155,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "令人惊讶的是，在经历了昨晚的风暴后，面前重樱宿舍楼居然没有丝毫受损，连玻璃窗都没有碎掉一面。",
 			typewriter = {
 				speed = 0.05,
@@ -185,9 +185,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "…幸运舰还有这种方面的功效么？说起来，{namecode:22}好像也住在这栋楼……",
 			typewriter = {
 				speed = 0.05,
@@ -199,11 +199,11 @@ return {
 			}
 		},
 		{
-			actor = 301150,
 			side = 2,
 			bgName = "bg_main_day",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 301150,
+			nameColor = "#a9f548",
 			say = "……喂！你正在想{namecode:22}吧！这栋宿舍完全是靠着{namecode:17}大人的加护才能平安无事的！",
 			typewriter = {
 				speed = 0.05,
@@ -215,8 +215,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -257,9 +257,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "看来{namecode:17}的心里燃起了奇怪的竞争欲，还是不要管了…",
 			typewriter = {
 				speed = 0.05,
@@ -287,9 +287,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "还不清楚。不过重樱神社的构造并不如宿舍楼这样结实……很可能出现受损情况。",
 			typewriter = {
 				speed = 0.05,
@@ -301,9 +301,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "而且神社周围有着繁茂的镇守森林，森林在风暴中受损的可能性也很高……还是去看一下比较好。",
 			typewriter = {
 				speed = 0.05,
@@ -315,11 +315,11 @@ return {
 			}
 		},
 		{
-			actor = 301150,
 			side = 2,
 			bgName = "bg_main_day",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 301150,
+			nameColor = "#a9f548",
 			say = "指挥官如果想一起来的话就快点做准备，时间不等人哦！",
 			typewriter = {
 				speed = 0.05,
@@ -331,8 +331,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

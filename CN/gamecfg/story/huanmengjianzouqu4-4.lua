@@ -6,12 +6,12 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_story_shengmixieer_1",
-			actorName = "{namecode:423}.改",
 			dir = 1,
+			nameColor = "#A9F548FF",
+			bgName = "bg_story_shengmixieer_1",
 			bgm = "battle-ironblood-brisk",
 			actor = 402039,
-			nameColor = "#A9F548FF",
+			actorName = "{namecode:423}.改",
 			hidePaintObj = true,
 			say = "诸位，就到此为止，不要再接近了。",
 			typewriter = {
@@ -19,17 +19,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,10 +40,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 904020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "居然是改造舰队……在演习名单里可不是这么写的。",
 			typewriter = {
 				speed = 0.05,
@@ -51,13 +51,13 @@ return {
 			}
 		},
 		{
-			actor = 402039,
 			nameColor = "#A9F548FF",
-			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "{namecode:423}.改",
 			side = 2,
+			bgName = "bg_story_shengmixieer_1",
+			dir = 1,
+			actor = 402039,
+			actorName = "{namecode:423}.改",
+			hidePaintObj = true,
 			say = "但是我们参加人员确实和名单完全一致，不是么？",
 			typewriter = {
 				speed = 0.05,
@@ -78,13 +78,13 @@ return {
 			}
 		},
 		{
-			actor = 401239,
 			nameColor = "#A9F548FF",
-			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "{namecode:408}.改",
 			side = 2,
+			bgName = "bg_story_shengmixieer_1",
+			dir = 1,
+			actor = 401239,
+			actorName = "{namecode:408}.改",
+			hidePaintObj = true,
 			say = "这是我们第一次以改造舰队的形式参加战斗，对于战斗情况我们也很期待。",
 			typewriter = {
 				speed = 0.05,
@@ -92,13 +92,13 @@ return {
 			}
 		},
 		{
-			actor = 401239,
 			nameColor = "#A9F548FF",
-			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "{namecode:408}.改",
 			side = 2,
+			bgName = "bg_story_shengmixieer_1",
+			dir = 1,
+			actor = 401239,
+			actorName = "{namecode:408}.改",
+			hidePaintObj = true,
 			say = "所以请各位不要保留实力，让我们全力一战吧！",
 			typewriter = {
 				speed = 0.05,
@@ -109,10 +109,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "正合我意——",
 			typewriter = {
 				speed = 0.05,

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_515",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "次日清晨，标枪醒得比闹钟还早。",
+			bgName = "star_level_bg_515",
 			bgm = "story-nonightcity",
+			say = "次日清晨，标枪醒得比闹钟还早。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			say = "因为她一翻身，膝盖就撞到了床边、桌角和行李箱之间那个极其讲究空间利用率的夹角——于是被物理唤醒。",
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_515",
 			hidePaintObj = true,
 			say = "她站在洗手池前对镜整理衣领，给自己打气。",
@@ -97,27 +97,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_169",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_169",
 			say = "写字楼的玻璃幕墙反射着冷漠的光。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -125,8 +125,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "标枪穿着精心准备的正装，背挺得笔直。亚尔薇特翻看着简历，嘴角挂着职业微笑。",
@@ -149,8 +149,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "正当标枪准备照着网上的面试攻略，背诵标准化自我介绍时，亚尔薇特打断了她。",
@@ -373,29 +373,29 @@ return {
 			}
 		},
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呜呜呜……完蛋了，这HR的反应怎么和模拟面试游戏里不一样啊！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -403,8 +403,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "标枪小声嘀咕着，一转头正好看见了从另一间会议室出来的{namecode:408:Z23}。",
@@ -505,8 +505,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "放松地享用了美味的午餐后，一轮接一轮的面试又开始了——",
@@ -516,29 +516,29 @@ return {
 			}
 		},
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "您好，我是刚毕业的应届生标枪，请问……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -546,11 +546,11 @@ return {
 			}
 		},
 		{
-			actor = 203011,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "面试官",
 			dir = 1,
+			actor = 203011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这个岗位确实写的是应届生优先，但需要三年以上的实操经验，你这边……",
@@ -560,8 +560,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "下一场面试……",
@@ -584,11 +584,11 @@ return {
 			}
 		},
 		{
-			actor = 205074,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "面试官",
 			dir = 1,
+			actor = 205074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不错，但我们希望你具备独立负责完整项目的能力。",
@@ -598,8 +598,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "下一场面试…………",
@@ -622,11 +622,11 @@ return {
 			}
 		},
 		{
-			actor = 106014,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "面试官",
 			dir = 1,
+			actor = 106014,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "虽然是助理岗，但未来可能要带小组，所以要有项目管理经验哦~",
@@ -636,8 +636,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "下一场面试………………",
@@ -660,11 +660,11 @@ return {
 			}
 		},
 		{
-			actor = 702012,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "面试官",
 			dir = 1,
+			actor = 702012,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你在学校的社团经历……嗯，很有活力，但和我们智能商务生态协同岗位关联不大。",
@@ -674,29 +674,29 @@ return {
 			}
 		},
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "为什么……为什么一个都过不了啊啊啊！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -803,27 +803,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_523",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_523",
 			say = "傍晚，标枪坐在便利店门口的台阶上，吃着刚买的半价饭团。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -831,8 +831,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_523",
 			hidePaintObj = true,
 			say = "那张被优化的简历将她的积蓄花得所剩无几，上面的华丽辞藻连她自己都读不懂。",

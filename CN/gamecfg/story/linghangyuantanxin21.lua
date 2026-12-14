@@ -7,12 +7,12 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_project_tb_room1",
-			tbActor = true,
-			actorName = "领航员-TB",
-			bgm = "story-richang-flexible",
-			actor = 1002,
 			nameColor = "#A9F548FF",
+			bgName = "bg_project_tb_room1",
+			bgm = "story-richang-flexible",
+			tbActor = true,
+			actor = 1002,
+			actorName = "领航员-TB",
 			hidePaintObj = true,
 			say = "窗外的云……",
 			typewriter = {
@@ -20,17 +20,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -38,8 +38,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_room1",
 			hidePaintObj = true,
 			say = "TB的手指向窗外的云朵。",
@@ -52,10 +52,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_project_tb_room1",
-			actorName = "领航员-TB",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 1002,
-			nameColor = "#A9F548FF",
+			actorName = "领航员-TB",
 			hidePaintObj = true,
 			say = "五角星、小鱼、小马……",
 			typewriter = {
@@ -67,10 +67,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_project_tb_room1",
-			actorName = "领航员-TB",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 1002,
-			nameColor = "#A9F548FF",
+			actorName = "领航员-TB",
 			hidePaintObj = true,
 			say = "航母……战列舰……",
 			typewriter = {
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_room1",
 			hidePaintObj = true,
 			say = "顺着TB指出的方向看去——",
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_room1",
 			hidePaintObj = true,
 			say = "还真的有！这个小镇……{namecode:98}到底是以什么基准来建造的啊？",

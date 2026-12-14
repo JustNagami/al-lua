@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "SHISHANGTEKANSAICHE2",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "SHISHANGTEKANSAICHE2",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"港区时尚特刊：Race Begins！\n\n<size=45>迅疾的蓝星</size>",
@@ -17,14 +17,14 @@ return {
 			}
 		},
 		{
-			live2d = "login",
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
 			dir = 1,
 			bgm = "story-richang-6",
 			actor = 103165,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "login",
 			say = "……以上就是我们所有参赛选手！",
 			painting = {
 				alpha = 0.3,
@@ -36,11 +36,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "不知道今天她们会为这个赛场带来怎样的精彩与刺激呢？",
@@ -54,11 +54,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "现在我宣布——比赛正式开始！！！",
@@ -72,11 +72,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			live2d = true,
 			withoutActorName = true,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "五彩缤纷的礼花漫天飘扬，台上的少女用力一挥手中的旗帜，瞬间点燃了赛场。",
@@ -86,28 +86,28 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
+			side = 2,
+			actor = 0,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "辛苦了，巴尔的摩。来喝点水、擦擦汗吧。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -115,11 +115,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			live2d = "main2",
 			say = "呼~谢啦，指挥官。快渴死我了~",
@@ -145,11 +145,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "哈哈~还好还好。指挥官觉得我刚才的开场词说得怎么样？",
@@ -175,11 +175,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			live2d = "main3",
 			say = "嘿嘿~偷偷告诉你，其实我开场前练习了好久哦~",
@@ -193,11 +193,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "看来努力还是能得到回报的。",
@@ -211,11 +211,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			live2d = true,
 			withoutActorName = true,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "因为疲惫，巴尔的摩坐在轮胎上的身体微微后倾。",
@@ -225,11 +225,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			live2d = true,
 			withoutActorName = true,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "用手擦下额头的汗水后，重重叹了口气。",
@@ -239,11 +239,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			live2d = "mission",
 			say = "毕竟是我自己提出要来帮忙的嘛，既然做了就要尽到全力不留遗憾才行！",
@@ -257,11 +257,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "……话说，从刚才开始指挥官就一直没有好好看着我的眼睛说话呢？",
@@ -275,11 +275,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "我身上是有什么不对劲的地方吗？",
@@ -328,11 +328,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "啊~莫非是在意这身打扮？",
@@ -346,11 +346,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			live2d = "main1",
 			say = "这身衣服可是我托人特意改过的呢~",
@@ -364,11 +364,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "原本的衣服绷太紧了，要做大幅度动作的话实在活动不开。",
@@ -382,11 +382,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "现在嘛，虽然露出度高了一些。",
@@ -400,11 +400,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "不过————",
@@ -418,11 +418,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			live2d = true,
 			withoutActorName = true,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "艳阳下，一身蔚蓝的少女扛着黑白的旗帜原地转了一圈，大方地展示着自己的新衣服。",
@@ -432,11 +432,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			live2d = "main3",
 			say = "我自己倒还是挺满意的，难道指挥官觉得不合身吗？",
@@ -456,11 +456,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "嗯~？呵呵~",
@@ -474,11 +474,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			live2d = true,
 			withoutActorName = true,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "巴尔的摩突然凑到眼前——",
@@ -488,11 +488,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			live2d = "touch",
 			say = "虽然已经让场子“燃起来”了，不过不知道有没有让指挥官的心·燃·起·来·呢~？",
@@ -506,11 +506,11 @@ return {
 			}
 		},
 		{
-			actor = 103165,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103165,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "比赛后需要我单独为你应援吗？指挥官~",

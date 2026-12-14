@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026伯利欣根活动 审判号支援",
 	init_effect = "",
+	name = "2026伯利欣根活动 审判号支援",
+	time = 0,
 	stack = 1,
 	id = 201754,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = 500
+				number = 500,
+				attr = "attackRating"
 			}
 		},
 		{
@@ -24,8 +24,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "criDamage",
-				number = 0.05
+				number = 0.05,
+				attr = "criDamage"
 			}
 		}
 	}

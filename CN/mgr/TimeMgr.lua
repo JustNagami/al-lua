@@ -145,13 +145,13 @@ function var_0_1._SetServerTime_(arg_18_0, arg_18_1, arg_18_2, arg_18_3)
 	arg_18_0._serverUnitydelta = arg_18_1 - arg_18_3
 	arg_18_0._sAnchorTime = arg_18_2 - (SERVER_DAYLIGHT_SAVEING_TIME and 3600 or 0)
 	arg_18_0._AnchorDelta = arg_18_2 - os.time({
-		year = 2020,
-		month = 11,
 		hour = 0,
+		month = 11,
+		year = 2020,
 		min = 0,
 		sec = 0,
-		day = 23,
-		isdst = false
+		isdst = false,
+		day = 23
 	})
 end
 

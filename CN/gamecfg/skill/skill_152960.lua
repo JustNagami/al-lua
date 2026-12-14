@@ -1,10 +1,10 @@
 return {
 	uiEffect = "",
-	painting = 1,
-	cd = 0,
-	picture = "0",
-	id = 152960,
 	castCV = "skill",
+	cd = 0,
+	painting = 1,
+	id = 152960,
+	picture = "0",
 	desc = "",
 	effect_list = {}
 }

@@ -34,9 +34,9 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				skill_id = 152460,
 				minWeaponNumber = 1,
 				check_weapon = true,
+				skill_id = 152460,
 				index = {
 					1
 				},
@@ -51,8 +51,8 @@ return {
 				"onTakeDamage"
 			},
 			arg_list = {
-				maxHPRatio = 0.2,
-				countType = 152460
+				countType = 152460,
+				maxHPRatio = 0.2
 			}
 		},
 		{
@@ -62,8 +62,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 152461,
+				target = "TargetSelf",
 				countType = 152460
 			}
 		}
@@ -81,12 +81,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 152460,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152460,
+	color = "blue",
 	icon = 152460,
 	last_effect = ""
 }

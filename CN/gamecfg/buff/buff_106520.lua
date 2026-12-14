@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 30,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 106520,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 106520,
+	color = "red",
 	icon = 106520,
 	last_effect = "",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = 1000
+				number = 1000,
+				attr = "attackRating"
 			}
 		},
 		{

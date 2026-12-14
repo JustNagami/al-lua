@@ -1,7 +1,7 @@
 return {
-	time = 3,
-	name = "2025风帆三期 T6/SP BOSS召唤自爆 初始位置随机",
 	init_effect = "",
+	name = "2025风帆三期 T6/SP BOSS召唤自爆 初始位置随机",
+	time = 3,
 	stack = 1,
 	id = 201555,
 	picture = "",

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_670",
+			bgm = "theme-hospitalnight-mystic",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在普利茅斯的帮助下，我顺利离开了病房。",
-			bgm = "theme-hospitalnight-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "天色已晚，走廊里一片漆黑，只有几间病房里透出微弱光亮。",
@@ -67,11 +67,11 @@ return {
 			}
 		},
 		{
-			actor = 299052,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "护士长",
 			dir = 1,
+			actor = 299052,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "是的，她们也在华丽院长的“手术”名单上哦。",
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "普利茅斯用万能钥匙打开了所有病房的门锁，紧接着，急促的脚步声从我们面前的病房里传来——",
@@ -120,8 +120,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					number = 3
@@ -137,8 +137,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 1.5,
 					dur = 0.1,
 					number = 3
@@ -154,8 +154,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 3,
 					dur = 0.1,
 					number = 3
@@ -163,12 +163,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_670",
+			soundeffect = "event:/ui/tiji",
 			hidePaintObj = true,
 			say = "砰——！",
-			soundeffect = "event:/ui/tiji",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -214,8 +214,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "门一开，身着病号服的圣塔菲就径直冲了出来，一头撞进我怀里。",
@@ -241,10 +241,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等等……你怎么和那个可怕的护士长在一起？！难道说，指挥官已经被她们改造成仆人了？！",
 			typewriter = {
 				speed = 0.05,
@@ -296,10 +296,10 @@ return {
 			portrait = 401110,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
+			actorName = "{namecode:496:Z11}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:496:Z11}",
+			hidePaintObj = true,
 			say = "那个，发生什么事了？",
 			typewriter = {
 				speed = 0.05,
@@ -312,8 +312,8 @@ return {
 			bgName = "star_level_bg_670",
 			factiontag = "普通的病人",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "萨里",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "需要帮忙吗？",
 			typewriter = {
@@ -322,8 +322,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "另外两间病房的病人听见动静后，也小心翼翼地探出头来。",
@@ -333,27 +333,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_309",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_309",
 			say = "我们几人聚在病房里，简单交换了一下情报。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -364,10 +364,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:559:莫里茨亲王}跟我说，她知道一个藏着超劲爆消息的地方~所以我就同意参加测试了喵哈哈~",
 			typewriter = {
 				speed = 0.05,
@@ -378,10 +378,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但是她没告诉我，这里这么恐怖啊……！",
 			typewriter = {
 				speed = 0.05,
@@ -392,10 +392,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我只是偶然碰到{namecode:559:莫里茨亲王}在到处找人帮忙……",
 			typewriter = {
 				speed = 0.05,
@@ -406,10 +406,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "她拜托我的时候，我、我实在不好意思拒绝……然后被套上眼罩，送到这里来了……",
 			typewriter = {
 				speed = 0.05,
@@ -460,27 +460,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_309",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_309",
 			say = "数小时后——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -506,10 +506,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（哈欠——）咦……？现在几点了……？",
 			typewriter = {
 				speed = 0.05,
@@ -520,10 +520,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Zzz……",
 			typewriter = {
 				speed = 0.05,
@@ -574,10 +574,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_309",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸、欸欸？！还是不了吧……？",
 			typewriter = {
 				speed = 0.05,
@@ -611,10 +611,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_309",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actorName = "众人",
 			say = "出发！",
 			typewriter = {
@@ -631,28 +631,28 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_670",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官……你有没有感觉，气氛突然变得阴森起来了……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -673,10 +673,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这条走廊，怎么这么长啊……走了这么久都看不到头……",
 			typewriter = {
 				speed = 0.05,
@@ -684,8 +684,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "害怕的圣塔菲和{namecode:496:Z11}一左一右抱住了我的手臂，普利茅斯也毫不相让地从后面抱住了我的脖子……",
@@ -695,8 +695,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "就这么紧紧凑在一起，缓缓前进着。",
@@ -709,10 +709,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "前面的房间是……盥洗室？",
 			typewriter = {
 				speed = 0.05,
@@ -738,10 +738,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "难道说……我们被困在这里了……！",
 			typewriter = {
 				speed = 0.05,
@@ -824,8 +824,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "萨里话音刚落，午夜的钟声缓缓响起，沉闷地回荡在空荡荡的病院深处。",
@@ -866,10 +866,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指、指挥官说得对……！只要不开水龙头就行~这么一想好像也没有那么可怕呢~",
 			typewriter = {
 				speed = 0.05,
@@ -877,8 +877,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "（哗啦——哗啦！）",
@@ -888,8 +888,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "震耳欲聋的水流声充满了整个盥洗室，水龙头不知道什么时候打开了……而萨里正站在水龙头前认真地洗脸。",
@@ -902,10 +902,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哇！！！你在干什么啊——！不是说好了不能开水龙头的吗？！",
 			typewriter = {
 				speed = 0.05,
@@ -929,8 +929,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 2500,
+					type = "move",
 					delay = 1,
 					dur = 1,
 					x = 0
@@ -938,8 +938,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "瘦长鬼影",
 			dir = 1,
@@ -952,8 +952,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "话音未落，窗外的半空中，一道瘦高的巨大黑影凭空出现，掠过的巨爪将萨里整个人拽出了窗户。",
@@ -966,10 +966,10 @@ return {
 			portrait = 102341,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
+			actorName = "圣塔菲",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "圣塔菲",
+			hidePaintObj = true,
 			say = "哇啊啊——！萨里——！",
 			typewriter = {
 				speed = 0.05,
@@ -980,10 +980,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "窗外有怪物啊——！快跑！",
 			typewriter = {
 				speed = 0.05,
@@ -991,8 +991,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.5,
 					dur = 1,
 					x = 2500
@@ -1000,8 +1000,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "还未反应过来，我就被同伴们拖着往未知的前方冲去。",
@@ -1013,28 +1013,28 @@ return {
 		{
 			expression = 10,
 			side = 2,
-			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_670",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指、指挥官……我真的跑不动了……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1060,10 +1060,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呜呜……萨里已经被抓走了，再这样下去，我们也要一起完蛋了啦……",
 			typewriter = {
 				speed = 0.05,
@@ -1097,8 +1097,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "听到我的话，众人慢慢停下了脚步，开始仔细观察身后的“怪物”。",
@@ -1108,8 +1108,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "只见那瘦高的身影此时正摇摇晃晃地迈着吃力的小碎步，慢吞吞向我们这边挪动。",
@@ -1134,8 +1134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "怪物的身体晃动的幅度越来越大，几乎要完全失去平衡——",
@@ -1145,12 +1145,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_670",
+			soundeffect = "event:/ui/baozha1",
 			hidePaintObj = true,
 			say = "轰——！",
-			soundeffect = "event:/ui/baozha1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1196,14 +1196,14 @@ return {
 			}
 		},
 		{
-			actor = 501020,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_670",
 			factiontag = "瘦长鬼影？",
 			dir = 1,
-			actorName = "抚顺&飞云&伏波",
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			actor = 501020,
+			actorName = "抚顺&飞云&伏波",
 			hidePaintObj = true,
 			say = "哎呀……！",
 			typewriter = {
@@ -1240,8 +1240,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "“瘦长鬼影”轰然倒地，三个熟悉的小小身影手忙脚乱地钻了出来。",
@@ -1309,8 +1309,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 1.2,
 					dur = 1,
 					x = -2500
@@ -1318,8 +1318,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "三个人拖着“怪物”的外皮，一溜烟消失在了走廊尽头的黑暗中。",

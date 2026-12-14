@@ -6,9 +6,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_178",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_178",
 			bgm = "story-richang-westdaily",
 			actor = 102331,
 			nameColor = "#A9F548FF",
@@ -19,17 +19,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "牛舍中，法戈正在清理地上打翻的牛奶。",
@@ -60,11 +60,11 @@ return {
 			}
 		},
 		{
-			actor = 102331,
 			side = 2,
 			bgName = "star_level_bg_178",
 			spine = true,
 			dir = 1,
+			actor = 102331,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官……？",
@@ -215,11 +215,11 @@ return {
 			}
 		},
 		{
-			actor = 102331,
 			side = 2,
 			bgName = "star_level_bg_178",
 			spine = true,
 			dir = 1,
+			actor = 102331,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "如果可以的话，希望指挥官帮我一起清理打翻的牛奶。",
@@ -241,8 +241,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "拿来了抹布，蹲下身去与法戈一起擦拭地上打翻的牛奶。",
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "少女露出了淡淡的笑容，在阳光下越发柔软温暖。",
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "但很快，难得的笑容就消失不见了。",
@@ -415,27 +415,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_178",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_178",
 			say = "取来了干净的毛巾，为法戈仔细擦拭沾在身上的牛奶。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -473,8 +473,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			hidePaintObj = true,
 			say = "仅有两人的空间中，少女一反常态地红了双颊。",

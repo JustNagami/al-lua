@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_197",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "晌午时间，大堂内桌桌满客，谈笑声、碗碟轻碰声交织成一片暖洋洋的喧闹。",
+			bgName = "star_level_bg_197",
 			bgm = "story-kezhan-china",
+			say = "晌午时间，大堂内桌桌满客，谈笑声、碗碟轻碰声交织成一片暖洋洋的喧闹。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "柜台旁，宁海与平海正一边核对着流水，一边望着眼前的景象出神。",
@@ -42,10 +42,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502027,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "曾经的“倒霉客栈”……还真是大变样了啊。",
 			typewriter = {
 				speed = 0.05,
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "正将奇尔沙治迎进店的我，恰好听到了两人的对话。",
@@ -106,10 +106,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502037,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "说来话长——",
 			typewriter = {
 				speed = 0.05,
@@ -120,10 +120,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502027,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "故事还得从我们呱呱落地开始……",
 			typewriter = {
 				speed = 0.05,
@@ -147,19 +147,19 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "奇尔沙治，帮我检查一下后台记录文本。",
 			fontsize = 24,
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "奇尔沙治，帮我检查一下后台记录文本。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "奇尔沙治点了点头，然后抬起手指在空中虚划，像是在查看什么。",
@@ -169,42 +169,42 @@ return {
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
+			fontsize = 24,
+			actor = 199042,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "正在分析游戏后台事件日志……",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
+			fontsize = 24,
+			actor = 199042,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "日志分析完成。客栈系统启动后，各运行模块均无异常反馈。",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 199042,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "但若对比深层历史数据……可以发现一段被标记为“全选忽略忽略”的异常状态记录。",
 			fontsize = 24,
+			actor = 199042,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "但若对比深层历史数据……可以发现一段被标记为“全选忽略忽略”的异常状态记录。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -214,10 +214,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502027,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "——呼，就这样，我们终于摆脱了破产掌柜的身份，正式加入了这家前途无量的新客栈~",
 			typewriter = {
 				speed = 0.05,
@@ -241,10 +241,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502037,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们已经说完啦——",
 			typewriter = {
 				speed = 0.05,
@@ -278,15 +278,15 @@ return {
 			}
 		},
 		{
-			actor = 502037,
+			say = "哇，掌柜的最好了——！！",
 			side = 0,
 			bgName = "star_level_bg_197",
-			actorName = "平海&宁海",
-			dir = 1,
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			actor = 502037,
+			actorName = "平海&宁海",
 			hidePaintObj = true,
-			say = "哇，掌柜的最好了——！！",
 			actorPosition = {
 				x = 100,
 				y = 0
@@ -310,8 +310,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "目送平海和宁海离开后，我看向身旁的奇尔沙治。",
@@ -334,9 +334,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_197",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "仓库内，桌椅摆放整齐，倒像间整洁的客房。",
 			typewriter = {
@@ -344,17 +344,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -366,8 +366,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
 			hidePaintObj = true,
 			say = "最里面的角落，一个身影静静坐在和环境有些格格不入的线路和机箱中间。",
@@ -393,10 +393,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702101,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "正确。若客栈资金长期处于最低点，将触发“经营无望”状态，所有交互接口锁死。",
 			typewriter = {
 				speed = 0.05,
@@ -407,10 +407,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702101,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "平海和宁海之所以破产，很可能与此有关。",
 			typewriter = {
 				speed = 0.05,
@@ -434,10 +434,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "接下来该怎么处理？",
 			typewriter = {
 				speed = 0.05,
@@ -448,10 +448,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702101,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我可以现在开始着手进行修复，请各位稍等片刻……好，解决了。",
 			typewriter = {
 				speed = 0.05,
@@ -475,10 +475,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_197",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702101,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "实际上，比我理想的处理速度慢了0.1秒。",
 			typewriter = {
 				speed = 0.05,

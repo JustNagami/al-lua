@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025风帆三期EX 莱姆号 我方禁疗",
 	init_effect = "",
+	name = "2025风帆三期EX 莱姆号 我方禁疗",
+	time = 0,
 	stack = 1,
 	id = 201534,
 	picture = "",
@@ -13,8 +13,8 @@ return {
 				"onTakeHealing"
 			},
 			arg_list = {
-				corruptRate = 1,
-				damageRate = 0
+				damageRate = 0,
+				corruptRate = 1
 			}
 		}
 	}

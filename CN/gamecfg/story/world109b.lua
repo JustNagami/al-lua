@@ -1,19 +1,19 @@
 return {
-	id = "WORLD109B",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD109B",
 	fadein = 1.5,
 	scripts = {
 		{
 			paintingNoise = true,
 			side = 2,
+			voice = "event:/tb/31/tb-31",
+			dir = 1,
 			bgm = "level02",
 			actor = 900284,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "分析模块同步中：确认整片海域的敌人已经肃清完毕，可以进行下一步部署了，指挥官。",
-			voice = "event:/tb/31/tb-31",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -27,8 +27,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 103160,
 			dir = 1,
+			actor = 103160,
 			say = "接下来就是在这里等待前哨基地运输舰队的抵达，和之后的前哨站部署了吧。",
 			typewriter = {
 				speed = 0.05,
@@ -43,8 +43,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107070,
 			dir = 1,
+			actor = 107070,
 			say = "这次作战用的前哨站究竟是个什么样的东西啊，我虽然翻了不少资料，但是总感觉不太能理解...哎嘿~",
 			typewriter = {
 				speed = 0.05,
@@ -103,9 +103,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 107070,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "居然这么厉害的么......我已经期待起来了！",
 			typewriter = {
 				speed = 0.05,
@@ -117,8 +117,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "经过长时间的战斗，舰队急需补给维修。能在前线拥有这样功能齐全的前哨站对接下来战斗的意义不言而喻。",
 			typewriter = {
 				speed = 0.05,
@@ -140,8 +140,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "等到各处战区的前哨站都建立完毕之后，下一步就是发动最后的总攻了么...其他舰队也能一切顺利就好了。",
 			typewriter = {
 				speed = 0.05,
@@ -153,8 +153,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "一路作战下来你也辛苦了哦，领航员小姐。",
 			typewriter = {
 				speed = 0.05,
@@ -168,11 +168,11 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
+			dir = 1,
+			voice = "event:/tb/52/tb-52",
 			actor = 900284,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "......能辅助您进行作战是我的荣幸，指挥官。",
-			voice = "event:/tb/52/tb-52",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "嗯...？刚刚领航员小姐的口气，是不是有点动摇？",
 			typewriter = {
 				speed = 0.05,

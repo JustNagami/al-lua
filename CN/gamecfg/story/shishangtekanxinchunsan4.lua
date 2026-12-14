@@ -7,11 +7,11 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_146",
+			side = 2,
 			withoutActorName = true,
 			bgm = "story-chunjie2025-1",
+			hideRecordIco = true,
 			actor = 503011,
 			nameColor = "#A9F548FF",
 			live2d = true,
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,14 +39,14 @@ return {
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "建武注意到我的到来，转过身来，脸上带着淡淡的微笑。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "建武注意到我的到来，转过身来，脸上带着淡淡的微笑。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -56,10 +56,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = "login",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = "login",
 			say = "这么早就过来了？看来你对我的设计还挺迫不及待的。",
 			typewriter = {
 				speed = 0.05,
@@ -70,10 +70,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "看你的表情……哼，算你还有点眼光，能看出我这次设计礼服的价值。",
 			typewriter = {
 				speed = 0.05,
@@ -84,10 +84,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_146",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "确实很惊艳。",
 			typewriter = {
@@ -99,10 +99,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_146",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "你的设计还是一如既往地出色。",
 			typewriter = {
@@ -111,14 +111,14 @@ return {
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = "main1",
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "听到赞美，建武只是嘴角不易察觉地稍微上扬，依旧专注地调整着礼服的细节。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = "main1",
+			say = "听到赞美，建武只是嘴角不易察觉地稍微上扬，依旧专注地调整着礼服的细节。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -128,10 +128,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "还有些时间，等我调整完，我们就出发……",
 			typewriter = {
 				speed = 0.05,
@@ -139,68 +139,68 @@ return {
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503011,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "她拢起胸前的旗袍后微微托起，似乎是为了更好地观察礼服的线条和贴合度。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503011,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "随着她的动作，礼服的布料更加紧贴着身体曲线，勾勒出优美的轮廓。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503011,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "接着她微微侧过身，从镜子中仔细端详着，不时调整扣子与肩带的位置。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "突然间，她像是想到了什么抬头看向我。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "突然间，她像是想到了什么抬头看向我。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = "main2",
 			dir = 1,
+			actor = 503011,
 			nameColor = "#A9F548FF",
+			live2d = "main2",
 			say = "反正你现在也没什么事……别杵在那里了，过来帮帮我。",
 			typewriter = {
 				speed = 0.05,
@@ -221,11 +221,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_146",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 503011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "我去帮你泡茶吧。",
 			typewriter = {
@@ -252,11 +252,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_146",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 503011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "需要我帮你调整礼服吗？",
 			typewriter = {
@@ -295,14 +295,14 @@ return {
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "我为建武端来一杯茶，她优雅地品了一口。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "我为建武端来一杯茶，她优雅地品了一口。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -322,14 +322,14 @@ return {
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "建武像是变魔术般拿出了数瓶香水，示意我帮忙挑选。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "建武像是变魔术般拿出了数瓶香水，示意我帮忙挑选。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -339,10 +339,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_146",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "嗯……这瓶的香气我印象很深刻，应该最适合今晚的场合。",
 			typewriter = {
@@ -354,10 +354,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "品味倒是不错，这瓶也很适合我今晚的装扮，那就用这个吧。",
 			typewriter = {
 				speed = 0.05,
@@ -365,14 +365,14 @@ return {
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "建武欣然接受了我的建议，随后她的目光落在了我的身上。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "建武欣然接受了我的建议，随后她的目光落在了我的身上。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -392,42 +392,42 @@ return {
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503011,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "建武拿出一个精致的首饰盒，打开后里面琳琅满目的饰品让我一时难以选择。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503011,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "我下意识看向建武寻求建议，目光不经意间扫过她身上的装饰。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "建武顺着我的目光看了看自己的胸针，露出了然的神色。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "建武顺着我的目光看了看自己的胸针，露出了然的神色。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -437,10 +437,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "嗯？喜欢我身上这个是吗？",
 			typewriter = {
 				speed = 0.05,
@@ -451,10 +451,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "选得不错，我还有剩余的材料，就给你做一个同款的胸针吧。",
 			typewriter = {
 				speed = 0.05,
@@ -462,28 +462,28 @@ return {
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "说着建武拿出裁缝工具，熟练地裁剪着材料，纤细的手指灵巧地穿梭于各种工具之间。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "说着建武拿出裁缝工具，熟练地裁剪着材料，纤细的手指灵巧地穿梭于各种工具之间。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "不一会儿，一枚与她胸前相呼应的精美胸针就完成了。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "不一会儿，一枚与她胸前相呼应的精美胸针就完成了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -493,10 +493,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_146",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "你还真是注重每一个细节。",
 			typewriter = {
@@ -508,10 +508,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "这是当然，毕竟这次是与你同行。",
 			typewriter = {
 				speed = 0.05,
@@ -522,10 +522,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "所以服饰设计上也要考虑适配你的气质风格，比起“吸睛”，“般配”更加重要。",
 			typewriter = {
 				speed = 0.05,
@@ -533,14 +533,14 @@ return {
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "帮我也进行了一番整理后，建武满意地看看我，又看看镜中的自己，露出欣慰的微笑。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "帮我也进行了一番整理后，建武满意地看看我，又看看镜中的自己，露出欣慰的微笑。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -550,10 +550,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = "mission",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = "mission",
 			say = "时间差不多了，我们出发吧。",
 			typewriter = {
 				speed = 0.05,
@@ -564,10 +564,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "可别错过晚宴的开场。",
 			typewriter = {
 				speed = 0.05,
@@ -575,36 +575,36 @@ return {
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503011,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "建武点点头，和我并肩走出房间，向着宴会厅缓步而去。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 503011,
 			side = 2,
 			bgName = "star_level_bg_146",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "身边飘来的淡淡香水味，为这个美好的夜晚又增色许多。",
 			hideRecordIco = true,
+			actor = 503011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "身边飘来的淡淡香水味，为这个美好的夜晚又增色许多。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
 			say = "晚宴结束后，我和建武回到了房间。",
 			typewriter = {
@@ -612,17 +612,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -630,14 +630,14 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "建武扶着门框，缓缓抬起腿准备脱下高跟鞋，脸上带着一丝疲惫。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -671,14 +671,14 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "正当我思考这个提议时，建武突然帮我解开了礼服。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -698,14 +698,14 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "建武凑近我的身体，轻嗅了一下。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -726,14 +726,14 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "建武轻笑着，手指在我的衣领处流连。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -757,10 +757,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "也许二者都有……",
 			typewriter = {
 				speed = 0.05,
@@ -782,14 +782,14 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "建武的声音虽然依旧带着疲惫，但却明显多了一丝撒娇般的语气。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -810,14 +810,14 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "下意识地伸手去碰她的鞋子，建武愣了一下。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -855,10 +855,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "啊，我理解错了。",
 			typewriter = {
 				speed = 0.05,
@@ -880,11 +880,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 503012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "我来扶着你吧。",
 			typewriter = {
 				speed = 0.05,
@@ -941,11 +941,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 503012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "不过，我直接帮你脱掉也没关系吧。",
 			typewriter = {
 				speed = 0.05,
@@ -968,12 +968,12 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "呵呵……这话说得也是，随你开心吧。",
 			typewriter = {
@@ -1028,10 +1028,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 503012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "当然可以，我很乐意帮忙。",
 			typewriter = {
 				speed = 0.05,
@@ -1039,28 +1039,28 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "我点点头，准备帮建武按摩一下脚掌。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "她保持着手伏在门框上的姿势，表情看起来也放松了下来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1094,28 +1094,28 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "我小心地捏住袜子边缘，缓缓向下褪去。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "丝质袜子在灯光下泛着柔和的光泽，随着我的动作，建武的脚踝显得越发纤细优雅。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1164,14 +1164,14 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "不过……还是不小心踩到了她礼服的裙摆。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1191,14 +1191,14 @@ return {
 			}
 		},
 		{
-			actor = 503012,
 			side = 2,
 			bgName = "star_level_bg_146",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 503012,
 			nameColor = "#A9F548FF",
 			say = "建武的话戛然而止，她露出一个意味深长的微笑。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

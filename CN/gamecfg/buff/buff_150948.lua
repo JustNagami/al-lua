@@ -76,12 +76,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
-	time = 10,
-	color = "yellow",
+	id = 150948,
 	picture = "",
 	desc = "黑颜料",
+	time = 10,
 	stack = 3,
-	id = 150948,
+	color = "yellow",
 	icon = 150940,
 	last_effect = "lafeier_tiaosepan_04"
 }

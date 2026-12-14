@@ -1,7 +1,7 @@
 return {
-	time = 3,
-	name = "常用设置 潜艇BOSS在道中结束后上浮",
 	init_effect = "",
+	name = "常用设置 潜艇BOSS在道中结束后上浮",
+	time = 3,
 	stack = 1,
 	id = 201802,
 	picture = "",
@@ -15,8 +15,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201803,
-				maxTargetNumber = 1,
 				target = "TargetSelf",
+				maxTargetNumber = 1,
 				check_target = {
 					"TargetAllHelp"
 				}

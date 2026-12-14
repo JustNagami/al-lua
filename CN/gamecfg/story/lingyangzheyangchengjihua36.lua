@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room3",
+			bgm = "qe-ova-4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "成为爆破大师的娜比娅，总算找到了最适合自己的舞台。",
-			bgm = "qe-ova-4",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room3",
 			hidePaintObj = true,
 			say = "每一次精确的爆破作业，都让她愈发热爱这份充满刺激的工作。",
@@ -47,27 +47,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_oceana_cg27",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_oceana_cg27",
 			say = "废弃建筑在爆破声中轰然倒塌。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg27",
 			hidePaintObj = true,
 			say = "橙红色的火光冲天而起，照亮了整片荒野。",
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg27",
 			hidePaintObj = true,
 			say = "娜比娅踏着轻快的步伐向前走去，脸上挂着张扬的笑容。",
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "娜比娅",
+			side = 2,
 			bgName = "bg_project_oceana_cg27",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "娜比娅",
+			side = 2,
 			bgName = "bg_project_oceana_cg27",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "娜比娅",
+			side = 2,
 			bgName = "bg_project_oceana_cg27",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg27",
 			hidePaintObj = true,
 			say = "身后的火光映衬着她格外闪亮的双眸。",
@@ -157,8 +157,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "娜比娅",
+			side = 2,
 			bgName = "bg_project_oceana_cg27",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

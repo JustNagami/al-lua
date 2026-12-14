@@ -8,28 +8,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room2",
+			bgm = "qe-ova-4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "自从那天在街机厅的偶遇后，已经又过了一段时间。",
-			bgm = "qe-ova-4",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room2",
 			hidePaintObj = true,
 			say = "虽然约定好了要多花时间在一起，但今天难得有空，她却只是待在房间里发呆。",
@@ -90,10 +90,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_project_oceana_room2",
-			actorName = "娜比娅",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2201,
-			nameColor = "#A9F548FF",
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "啊？为什么突然说这个？",
 			typewriter = {
@@ -131,10 +131,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_project_oceana_room2",
-			actorName = "娜比娅",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2201,
-			nameColor = "#A9F548FF",
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "哈？{tb}这是在小看我吗？",
 			typewriter = {
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room2",
 			hidePaintObj = true,
 			say = "她双手叉腰，一脸不服气。",
@@ -157,10 +157,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_project_oceana_room2",
-			actorName = "娜比娅",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2201,
-			nameColor = "#A9F548FF",
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "明明自己都不怎么灵活，还来指点别人！而且游泳哪有跳舞机好玩嘛！",
 			typewriter = {
@@ -198,10 +198,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_project_oceana_room2",
-			actorName = "娜比娅",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2201,
-			nameColor = "#A9F548FF",
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "什么嘛，才一个礼拜？起码也得半个月吧！",
 			typewriter = {
@@ -223,41 +223,41 @@ return {
 			}
 		},
 		{
-			actor = 2201,
 			nameColor = "#A9F548FF",
-			bgName = "bg_project_oceana_room2",
-			hidePaintObj = true,
-			actorName = "娜比娅",
 			side = 2,
-			say = "那还不简单！你就等着输吧！",
+			bgName = "bg_project_oceana_room2",
 			tbActor = true,
+			actor = 2201,
+			actorName = "娜比娅",
+			hidePaintObj = true,
+			say = "那还不简单！你就等着输吧！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_133",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_133",
 			say = "之后和娜比娅来到了泳池游泳",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -265,8 +265,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_133",
 			hidePaintObj = true,
 			say = "虽然娜比娅的泳姿很是标准，动作也很流畅，但最终还是输给了我这个成年人的体格优势。",
@@ -276,27 +276,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_oceana_cg8",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_oceana_cg8",
 			say = "刚爬上岸边，娜比娅就跪趴在在那里，水珠顺着她的手臂和衣物不住滑落。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -304,8 +304,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg8",
 			hidePaintObj = true,
 			say = "虽然很是狼狈，但娜比娅还是得意洋洋地抬起头，一副胜券在握的模样。",
@@ -315,8 +315,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "娜比娅",
+			side = 2,
 			bgName = "bg_project_oceana_cg8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -340,8 +340,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "娜比娅",
+			side = 2,
 			bgName = "bg_project_oceana_cg8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -352,8 +352,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg8",
 			hidePaintObj = true,
 			say = "她挑衅般地扬起了下巴，满脸都写着“果然如我所料”。",
@@ -376,8 +376,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "娜比娅",
+			side = 2,
 			bgName = "bg_project_oceana_cg8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -388,8 +388,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg8",
 			hidePaintObj = true,
 			say = "她的嚣张气焰立刻消失得无影无踪，换上了可怜巴巴的表情。",
@@ -399,27 +399,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_607",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_607",
 			say = "那之后，换好了干净衣物，和娜比娅在街机厅玩了一整个下午。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

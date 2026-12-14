@@ -28,8 +28,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 1010800,
+				target = "TargetSelf",
 				check_target = {
 					"TargetAllHelp",
 					"TargetShipTag"
@@ -70,14 +70,14 @@ return {
 	{
 		desc = "五航战"
 	},
-	init_effect = "",
-	name = "五航战",
 	time = 0,
-	color = "yellow",
+	name = "五航战",
+	init_effect = "",
+	id = 1010800,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1010800,
+	color = "yellow",
 	icon = 10800,
 	last_effect = ""
 }

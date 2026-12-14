@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRateExtra",
-				number = 0.1
+				number = 0.1,
+				attr = "dodgeRateExtra"
 			}
 		}
 	},
@@ -28,8 +28,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.1
+					number = 0.1,
+					attr = "dodgeRateExtra"
 				}
 			}
 		}
@@ -43,8 +43,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.111
+					number = 0.111,
+					attr = "dodgeRateExtra"
 				}
 			}
 		}
@@ -58,8 +58,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.122
+					number = 0.122,
+					attr = "dodgeRateExtra"
 				}
 			}
 		}
@@ -73,8 +73,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.133
+					number = 0.133,
+					attr = "dodgeRateExtra"
 				}
 			}
 		}
@@ -88,8 +88,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.144
+					number = 0.144,
+					attr = "dodgeRateExtra"
 				}
 			}
 		}
@@ -103,8 +103,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.155
+					number = 0.155,
+					attr = "dodgeRateExtra"
 				}
 			}
 		}
@@ -118,8 +118,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.166
+					number = 0.166,
+					attr = "dodgeRateExtra"
 				}
 			}
 		}
@@ -133,8 +133,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.177
+					number = 0.177,
+					attr = "dodgeRateExtra"
 				}
 			}
 		}
@@ -148,8 +148,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.188
+					number = 0.188,
+					attr = "dodgeRateExtra"
 				}
 			}
 		}
@@ -163,20 +163,20 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.2
+					number = 0.2,
+					attr = "dodgeRateExtra"
 				}
 			}
 		}
 	},
-	time = 10,
 	name = "闪避率提升",
 	init_effect = "jinengchufared",
-	color = "yellow",
+	id = 152124,
+	time = 10,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152124,
+	color = "yellow",
 	icon = 152120,
 	last_effect = ""
 }

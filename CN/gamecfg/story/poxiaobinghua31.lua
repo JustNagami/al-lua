@@ -1,23 +1,23 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "POXIAOBINGHUA31",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "POXIAOBINGHUA31",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 1,
 			side = 2,
-			actor = 900136,
-			nameColor = "#ff5c5c",
 			dir = 1,
 			blackBg = true,
-			say = "结论呢？",
 			bgm = "bsm-2",
+			actor = 900136,
+			nameColor = "#ff5c5c",
+			say = "结论呢？",
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -83,10 +83,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 900136,
-			nameColor = "#ff5c5c",
 			dir = 1,
 			blackBg = true,
+			actor = 900136,
+			nameColor = "#ff5c5c",
 			say = "或许不是主动的转移，而是被动的交汇……",
 			typewriter = {
 				speed = 0.05,
@@ -116,10 +116,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 900136,
-			nameColor = "#ff5c5c",
 			dir = 1,
 			blackBg = true,
+			actor = 900136,
+			nameColor = "#ff5c5c",
 			say = "我明白。",
 			typewriter = {
 				speed = 0.05,
@@ -165,10 +165,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 900136,
-			nameColor = "#ff5c5c",
 			dir = 1,
 			blackBg = true,
+			actor = 900136,
+			nameColor = "#ff5c5c",
 			say = "就这样继续隐秘观察。不要干涉实验机关的行动，也不要被发现。关键点G那边，我派遣了其他仲裁机关进行处理。",
 			typewriter = {
 				speed = 0.05,
@@ -182,10 +182,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 900136,
-			nameColor = "#ff5c5c",
 			dir = 1,
 			blackBg = true,
+			actor = 900136,
+			nameColor = "#ff5c5c",
 			say = "这里是一处需要被格外精密的对待的场所，有很多自然演算系统都无法确定其影响的变量正在汇聚其中……",
 			typewriter = {
 				speed = 0.05,
@@ -199,10 +199,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 900136,
-			nameColor = "#ff5c5c",
 			dir = 1,
 			blackBg = true,
+			actor = 900136,
+			nameColor = "#ff5c5c",
 			say = "…………………………",
 			typewriter = {
 				speed = 0.05,

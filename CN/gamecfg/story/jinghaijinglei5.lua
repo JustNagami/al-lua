@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "JINGHAIJINGLEI5",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "JINGHAIJINGLEI5",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"静海惊雷\n\n<size=45>五　如鱼得水</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			nameColor = "#a020f0",
 			side = 2,
 			bgName = "bg_port_chuanwu2",
+			bgm = "main-arbitrationsystem-theme",
+			nameColor = "#a020f0",
 			hidePaintObj = true,
 			say = "？？？·？？？",
-			bgm = "main-arbitrationsystem-theme",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_port_chuanwu2",
 			hidePaintObj = true,
 			say = "在这座所处方位不明的设施中，两个身影正在昏暗的灯光下交流着。",
@@ -57,12 +57,12 @@ return {
 			}
 		},
 		{
-			actor = 305120,
 			side = 2,
 			bgName = "bg_port_chuanwu2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 305120,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "量产型的生产我已经见过无数次了。",
 			painting = {
 				alpha = 0.3,
@@ -77,10 +77,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chuanwu2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过……以高阶塞壬数据为蓝本制造的量产型，我还是第一次见……",
 			painting = {
 				alpha = 0.3,
@@ -95,10 +95,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chuanwu2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我一直以为这种事只有在它们自己的特殊工厂里才能做到呢。",
 			painting = {
 				alpha = 0.3,
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
 			nameColor = "#a020f0",
+			actorName = "？？？",
 			bgName = "bg_port_chuanwu2",
 			hidePaintObj = true,
 			side = 2,
@@ -125,10 +125,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chuanwu2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这样的强度……还叫简易版本么？",
 			painting = {
 				alpha = 0.3,
@@ -140,8 +140,8 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
 			nameColor = "#a020f0",
+			actorName = "？？？",
 			bgName = "bg_port_chuanwu2",
 			hidePaintObj = true,
 			side = 2,
@@ -152,8 +152,8 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
 			nameColor = "#a020f0",
+			actorName = "？？？",
 			bgName = "bg_port_chuanwu2",
 			hidePaintObj = true,
 			side = 2,
@@ -167,10 +167,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chuanwu2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我还没有天真到那种程度。只是感慨一下罢了……靠我们自己肯定做不到这种事。",
 			painting = {
 				alpha = 0.3,
@@ -185,10 +185,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chuanwu2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过说真的，你还是去好好休息一下吧……你的身体状态，怎么看都不太妙。",
 			painting = {
 				alpha = 0.3,
@@ -200,8 +200,8 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
 			nameColor = "#a020f0",
+			actorName = "？？？",
 			bgName = "bg_port_chuanwu2",
 			hidePaintObj = true,
 			side = 2,
@@ -212,8 +212,8 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
 			nameColor = "#a020f0",
+			actorName = "？？？",
 			bgName = "bg_port_chuanwu2",
 			hidePaintObj = true,
 			side = 2,
@@ -224,12 +224,12 @@ return {
 			}
 		},
 		{
-			actor = 305120,
 			side = 2,
 			bgName = "bg_port_chuanwu2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 305120,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯。测试者、净化者、清除者、构建者……每一个都可以说“栩栩如生”。",
 			painting = {
 				alpha = 0.3,
@@ -244,10 +244,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chuanwu2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只不过我有一个问题。",
 			painting = {
 				alpha = 0.3,
@@ -259,8 +259,8 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
 			nameColor = "#a020f0",
+			actorName = "？？？",
 			bgName = "bg_port_chuanwu2",
 			hidePaintObj = true,
 			side = 2,
@@ -271,12 +271,12 @@ return {
 			}
 		},
 		{
-			actor = 305120,
 			side = 2,
 			bgName = "bg_port_chuanwu2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 305120,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……没错，真是什么都瞒不过你。",
 			painting = {
 				alpha = 0.3,
@@ -288,8 +288,8 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
 			nameColor = "#a020f0",
+			actorName = "？？？",
 			bgName = "bg_port_chuanwu2",
 			hidePaintObj = true,
 			side = 2,
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
 			nameColor = "#a020f0",
+			actorName = "？？？",
 			bgName = "bg_port_chuanwu2",
 			hidePaintObj = true,
 			side = 2,
@@ -312,8 +312,8 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
 			nameColor = "#a020f0",
+			actorName = "？？？",
 			bgName = "bg_port_chuanwu2",
 			hidePaintObj = true,
 			side = 2,
@@ -324,8 +324,8 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
 			nameColor = "#a020f0",
+			actorName = "？？？",
 			bgName = "bg_port_chuanwu2",
 			hidePaintObj = true,
 			side = 2,
@@ -339,10 +339,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chuanwu2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "原来如此，可是这样一来……数量上就少了一个。",
 			painting = {
 				alpha = 0.3,
@@ -354,8 +354,8 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
 			nameColor = "#a020f0",
+			actorName = "？？？",
 			bgName = "bg_port_chuanwu2",
 			hidePaintObj = true,
 			side = 2,
@@ -366,8 +366,8 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
 			nameColor = "#a020f0",
+			actorName = "？？？",
 			bgName = "bg_port_chuanwu2",
 			hidePaintObj = true,
 			side = 2,
@@ -378,8 +378,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_port_chuanwu2",
 			hidePaintObj = true,
 			say = "空气中的光影重新组合，在{namecode:80}面前形成了一个她从未见过的塞壬人型。",
@@ -392,10 +392,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chuanwu2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这个是……？",
 			painting = {
 				alpha = 0.3,
@@ -407,8 +407,8 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
 			nameColor = "#a020f0",
+			actorName = "？？？",
 			bgName = "bg_port_chuanwu2",
 			hidePaintObj = true,
 			side = 2,
@@ -419,8 +419,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#a020f0",
 			actorName = "？？？",
+			nameColor = "#a020f0",
 			bgName = "bg_port_chuanwu2",
 			hidePaintObj = true,
 			side = 2,

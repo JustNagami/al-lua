@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "theme-commander-ally",
+			soundeffect = "event:/ui/dalei",
 			side = 2,
 			bgName = "bg_xingguangcheng_3",
+			bgm = "theme-commander-ally",
 			nameColor = "#A9F548FF",
 			shakeTime = 2,
 			say = "轰隆隆隆————",
-			soundeffect = "event:/ui/dalei",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -25,8 +25,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "在纯白、巨人与雷霆的压迫下，我终于等到了想要的时机。",
 			typewriter = {
@@ -35,28 +35,28 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			side = 2,
 			bgName = "bg_xingguangcheng_3",
-			nameColor = "#BDBDBD",
+			side = 2,
 			dir = 1,
+			actor = 900322,
+			nameColor = "#BDBDBD",
 			say = "哎呀……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.25,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = false,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "理查德的笑脸近在咫尺。",
 			typewriter = {
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "我借助D小姐的帮助瞬间夺走了理查德手中的母带数据盘，而后消失在列车的车厢入口。",
 			typewriter = {
@@ -260,12 +260,12 @@ return {
 			}
 		},
 		{
-			actor = 900322,
 			side = 2,
 			bgName = "bg_xingguangcheng_3",
-			nameColor = "#BDBDBD",
 			dir = 1,
 			actorScale = 0.6,
+			actor = 900322,
+			nameColor = "#BDBDBD",
 			say = "抓住破绽咯~",
 			typewriter = {
 				speed = 0.05,
@@ -279,8 +279,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					number = 3
@@ -296,8 +296,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0.4,
 					dur = 0.1,
 					number = 3
@@ -313,8 +313,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0.8,
 					dur = 0.1,
 					number = 3
@@ -322,9 +322,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
+			side = 2,
 			say = "黑色风暴陡然凝实，如同压缩的长枪向列车袭来。",
 			typewriter = {
 				speed = 0.05,
@@ -341,8 +341,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_xingguangcheng_3",
-			actor = 900352,
 			dir = 1,
+			actor = 900352,
 			nameColor = "#FFC960",
 			say = "所有人准备——我们撤！",
 			typewriter = {
@@ -370,8 +370,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "女王之光号列车在金光中离开了，将理查德与她充满恶意的陷阱抛在身后。",
 			typewriter = {
@@ -379,17 +379,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -397,8 +397,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "车窗外的空间转瞬间变为无垠的虚无，列车，以及车上的所有人——终于安全了。",
 			typewriter = {

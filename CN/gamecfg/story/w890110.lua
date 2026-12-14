@@ -1,12 +1,12 @@
 return {
-	id = "W890110",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W890110",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "完成实验场内的目标可以收获各类资源奖励，是否前往塞壬实验场？",
 			typewriter = {
 				speed = 0.05,

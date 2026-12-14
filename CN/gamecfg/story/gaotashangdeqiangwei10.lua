@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "story-royalnavy-serious",
 			sequence = {
@@ -20,27 +20,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_gaotaqiangwei_cg3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_gaotaqiangwei_cg3",
 			say = "为了最快速抵达目的地，伊丽莎白·META选择用女王之光号列车直接开过去。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			say = "狮虽然也让太阳船升空跟随，不过却只留下了克利奥佩特拉看船，自己则带着其他人一同登上了列车。",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			say = "光荣·META作为导航员同行，被伊丽莎白·META请入了车头。其余人员，则被安排在了四号车厢中休息。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -86,10 +86,10 @@ return {
 			portrait = 201380,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
-			hidePaintObj = true,
+			actorName = "特拉法尔加",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "特拉法尔加",
+			hidePaintObj = true,
 			say = "将移动式空间拓展技术用在了车厢居住区里，还真是奢侈……",
 			typewriter = {
 				speed = 0.05,
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -149,8 +149,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -162,8 +162,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -175,8 +175,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -191,10 +191,10 @@ return {
 			portrait = 202360,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
-			hidePaintObj = true,
+			actorName = "特立尼达",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "特立尼达",
+			hidePaintObj = true,
 			say = "您的名字，我只在历史书上看到过……",
 			typewriter = {
 				speed = 0.05,
@@ -205,10 +205,10 @@ return {
 			portrait = 201390,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
-			hidePaintObj = true,
+			actorName = "勇气",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "勇气",
+			hidePaintObj = true,
 			say = "嗯……还是没有配图的那种。",
 			typewriter = {
 				speed = 0.05,
@@ -216,8 +216,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -268,8 +268,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -281,8 +281,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -294,8 +294,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -307,8 +307,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -333,8 +333,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -346,8 +346,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -372,8 +372,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -385,8 +385,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -411,8 +411,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -424,8 +424,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -437,8 +437,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -450,8 +450,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -463,8 +463,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -476,8 +476,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -489,8 +489,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -502,8 +502,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -515,8 +515,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -528,8 +528,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -541,8 +541,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -554,8 +554,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -567,8 +567,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -580,8 +580,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -593,8 +593,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -606,8 +606,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -622,10 +622,10 @@ return {
 			portrait = 205130,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
-			hidePaintObj = true,
+			actorName = "前卫",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "前卫",
+			hidePaintObj = true,
 			say = "听到平行世界自己的消息……这种感觉真奇妙。",
 			typewriter = {
 				speed = 0.05,
@@ -633,8 +633,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -646,8 +646,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -659,8 +659,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -672,8 +672,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -685,8 +685,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -698,8 +698,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -711,8 +711,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -724,8 +724,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -737,8 +737,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -750,8 +750,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -763,8 +763,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -776,8 +776,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -789,8 +789,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -802,8 +802,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -815,8 +815,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -828,8 +828,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "贝尔法斯特",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -841,8 +841,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "贝尔法斯特",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -854,8 +854,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -867,8 +867,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -880,8 +880,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -893,8 +893,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -906,8 +906,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -919,8 +919,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -932,8 +932,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -945,8 +945,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -958,8 +958,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -971,8 +971,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -1023,8 +1023,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狮",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -1036,8 +1036,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -1049,8 +1049,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,
@@ -1062,8 +1062,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg3",
 			hidePaintObj = true,
 			dir = 1,

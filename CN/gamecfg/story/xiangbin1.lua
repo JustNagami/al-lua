@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_519",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "港区·图书馆",
+			bgName = "star_level_bg_519",
 			bgm = "story-richang-10",
+			say = "港区·图书馆",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,28 +44,28 @@ return {
 			}
 		},
 		{
-			actor = 899020,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "书架深处，我看见一个熟悉的身影安静地坐在角落。",
 			hideRecordIco = true,
+			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "书架深处，我看见一个熟悉的身影安静地坐在角落。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 899020,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "她独自翻阅着手中的诗集，神情专注，指尖轻轻摩挲着书页，连我走近都未曾察觉。",
 			hideRecordIco = true,
+			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "她独自翻阅着手中的诗集，神情专注，指尖轻轻摩挲着书页，连我走近都未曾察觉。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -116,10 +116,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官……你来了。",
 			typewriter = {
 				speed = 0.05,
@@ -130,10 +130,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我正想着，若此刻你经过，便想请你为香槟解答一句诗。",
 			typewriter = {
 				speed = 0.05,
@@ -170,10 +170,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官……月影这般虚无之物，真的无法真正存在么？",
 			typewriter = {
 				speed = 0.05,
@@ -194,10 +194,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "月光是真实的，倒影只是它落在水面上的另一种样子",
 			typewriter = {
 				speed = 0.05,
@@ -208,10 +208,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如果“存在”意味着能被感知，那被我们的看见本身就是它存在的证明。",
 			typewriter = {
 				speed = 0.05,
@@ -248,10 +248,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官看待事物的方式，总是这样直接，却也……令人安心。",
 			typewriter = {
 				speed = 0.05,
@@ -331,10 +331,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "或许，我并非在倒影中迷失方向。",
 			typewriter = {
 				speed = 0.05,
@@ -345,10 +345,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只是……想与能够给予我温暖之人，一同确认它的形状。",
 			typewriter = {
 				speed = 0.05,
@@ -374,10 +374,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，可愿暂时放下事务，与香槟共读这些纸页间的絮语？",
 			typewriter = {
 				speed = 0.05,
@@ -416,10 +416,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，谢谢你陪我读这些……看似虚无的句子。",
 			typewriter = {
 				speed = 0.05,
@@ -443,10 +443,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以，香槟还有一个请求。",
 			typewriter = {
 				speed = 0.05,
@@ -457,10 +457,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "请把今日接下来的时光，也暂时借给我。",
 			typewriter = {
 				speed = 0.05,
@@ -471,10 +471,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "读完诗中的倒影后，我想带你去看真正的光……去一个与“创造”有关的地方。",
 			typewriter = {
 				speed = 0.05,
@@ -495,14 +495,14 @@ return {
 			}
 		},
 		{
-			actor = 899020,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "她将诗集合上，又拾起窗台边刚刚飘落的一片叶子，轻轻夹入书页之中。",
 			hideRecordIco = true,
+			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "她将诗集合上，又拾起窗台边刚刚飘落的一片叶子，轻轻夹入书页之中。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -512,10 +512,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_519",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么，便让这片叶子作为书签。等我们回来，再从这里继续。",
 			typewriter = {
 				speed = 0.05,

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -20,9 +20,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_308",
 			factiontag = "导演&编剧&制作人",
 			dir = 1,
+			bgName = "star_level_bg_308",
 			bgm = "story-hospital-light",
 			actor = 403170,
 			nameColor = "#A9F548FF",
@@ -33,9 +33,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -119,10 +119,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯嗯，我印象最深的就是鲨鱼突然冲出来的时候！真的把我吓了一大跳！",
 			typewriter = {
 				speed = 0.05,
@@ -133,10 +133,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错，后面僵尸和宇宙人的追逐战也完全超出了预料……",
 			typewriter = {
 				speed = 0.05,
@@ -234,11 +234,11 @@ return {
 			}
 		},
 		{
-			actor = 403170,
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "导演&编剧&制作人",
 			dir = 1,
+			actor = 403170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我有灵感了……！这些要素，我要全部加到续作《白夜邮轮》里！",
@@ -276,11 +276,11 @@ return {
 			}
 		},
 		{
-			actor = 102330,
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "技术总监",
 			dir = 1,
+			actor = 102330,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没错，因为指挥官你主演的付费纪录片《怪谈纪实：逃离白夜山庄！》在港区预售的时候就已经爆火，我们赚得盆满钵满。",
@@ -305,11 +305,11 @@ return {
 			}
 		},
 		{
-			actor = 403170,
 			side = 2,
 			bgName = "star_level_bg_308",
 			factiontag = "导演&编剧&制作人",
 			dir = 1,
+			actor = 403170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "剧本也已经写好了哦~",
@@ -349,12 +349,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

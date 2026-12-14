@@ -9,10 +9,10 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillFire",
-			casterAniEffect = "",
-			target_choise = "TargetNil",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillFire",
+			target_choise = "TargetNil",
 			arg_list = {
 				weapon_id = 31103,
 				emitter = "BattleBulletEmitter"
@@ -22,10 +22,10 @@ return {
 	{
 		effect_list = {
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 31103,
 					emitter = "BattleBulletEmitter"
@@ -36,8 +36,8 @@ return {
 	uiEffect = "",
 	name = "白鹰敌人技能弹幕III",
 	cd = 0,
-	painting = 1,
-	id = 31103,
 	picture = "0",
-	desc = "白鹰敌人技能弹幕III"
+	desc = "白鹰敌人技能弹幕III",
+	painting = 1,
+	id = 31103
 }

@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-80,
 				20,
@@ -62,8 +62,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16821001,
-							moveCast = true,
 							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								10,
 								0,
@@ -76,8 +76,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16821103,
-							moveCast = true,
 							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								0,
 								0,
@@ -90,8 +90,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16821001,
-							moveCast = true,
 							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								10,
 								0,
@@ -117,8 +117,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16821003,
-							moveCast = true,
 							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								0,
 								0,
@@ -131,8 +131,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16821001,
-							moveCast = true,
 							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								10,
 								0,
@@ -145,8 +145,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16821001,
-							moveCast = true,
 							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								10,
 								0,
@@ -159,8 +159,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16821003,
-							moveCast = true,
 							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								0,
 								0,
@@ -186,8 +186,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16821001,
-							moveCast = true,
 							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								10,
 								0,
@@ -200,8 +200,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16821003,
-							moveCast = true,
 							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								0,
 								0,
@@ -214,8 +214,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16821003,
-							moveCast = true,
 							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								0,
 								0,
@@ -228,8 +228,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16821001,
-							moveCast = true,
 							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								10,
 								0,

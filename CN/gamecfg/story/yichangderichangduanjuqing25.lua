@@ -29,12 +29,12 @@ return {
 			}
 		},
 		{
-			actor = 205162,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 205162,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "指挥官，你刚才……看到什么了吗？",
 			typewriter = {
 				speed = 0.05,
@@ -54,11 +54,11 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 1,
 			actor = 205162,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "真会说话~",
 			typewriter = {
@@ -69,11 +69,11 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 1,
 			actor = 205162,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "既然你都这么说了——那到我靠近你的时候，可不许躲开哦？",
 			typewriter = {
@@ -82,13 +82,13 @@ return {
 			}
 		},
 		{
-			actor = 205162,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 205162,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "是吗？",
 			typewriter = {
 				speed = 0.05,
@@ -96,13 +96,13 @@ return {
 			}
 		},
 		{
-			actor = 205162,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 205162,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "呵呵……那就好。",
 			typewriter = {
 				speed = 0.05,

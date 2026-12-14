@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DTOUCH14029",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DTOUCH14029",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 49905,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_aegir_ik_gfit1_tone3/drom3d_aegir_ik_gfit1_tone3",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "把手伸出来……我想干什么？你先把手伸出来如何？",
-			voice = "event:/dorm/drom3d_aegir_ik_gfit1_tone3/drom3d_aegir_ik_gfit1_tone3",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

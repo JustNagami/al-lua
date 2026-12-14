@@ -6,11 +6,11 @@ return {
 				"onWeaponSteday"
 			},
 			arg_list = {
-				skill_id = 1013910,
+				target = "TargetSelf",
 				initialCD = true,
 				time = 7,
 				rant = 5000,
-				target = "TargetSelf",
+				skill_id = 1013910,
 				index = {
 					1
 				}
@@ -25,11 +25,11 @@ return {
 					"onWeaponSteday"
 				},
 				arg_list = {
-					skill_id = 1013910,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 7,
 					rant = 5000,
-					target = "TargetSelf",
+					skill_id = 1013910,
 					index = {
 						1
 					}
@@ -45,11 +45,11 @@ return {
 					"onWeaponSteday"
 				},
 				arg_list = {
-					skill_id = 1013910,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 7,
 					rant = 5330,
-					target = "TargetSelf",
+					skill_id = 1013910,
 					index = {
 						1
 					}
@@ -65,11 +65,11 @@ return {
 					"onWeaponSteday"
 				},
 				arg_list = {
-					skill_id = 1013910,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 7,
 					rant = 5660,
-					target = "TargetSelf",
+					skill_id = 1013910,
 					index = {
 						1
 					}
@@ -85,11 +85,11 @@ return {
 					"onWeaponSteday"
 				},
 				arg_list = {
-					skill_id = 1013910,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 7,
 					rant = 5990,
-					target = "TargetSelf",
+					skill_id = 1013910,
 					index = {
 						1
 					}
@@ -105,11 +105,11 @@ return {
 					"onWeaponSteday"
 				},
 				arg_list = {
-					skill_id = 1013910,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 7,
 					rant = 6320,
-					target = "TargetSelf",
+					skill_id = 1013910,
 					index = {
 						1
 					}
@@ -125,11 +125,11 @@ return {
 					"onWeaponSteday"
 				},
 				arg_list = {
-					skill_id = 1013910,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 7,
 					rant = 6650,
-					target = "TargetSelf",
+					skill_id = 1013910,
 					index = {
 						1
 					}
@@ -145,11 +145,11 @@ return {
 					"onWeaponSteday"
 				},
 				arg_list = {
-					skill_id = 1013910,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 7,
 					rant = 6980,
-					target = "TargetSelf",
+					skill_id = 1013910,
 					index = {
 						1
 					}
@@ -165,11 +165,11 @@ return {
 					"onWeaponSteday"
 				},
 				arg_list = {
-					skill_id = 1013910,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 7,
 					rant = 7310,
-					target = "TargetSelf",
+					skill_id = 1013910,
 					index = {
 						1
 					}
@@ -185,11 +185,11 @@ return {
 					"onWeaponSteday"
 				},
 				arg_list = {
-					skill_id = 1013910,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 7,
 					rant = 7640,
-					target = "TargetSelf",
+					skill_id = 1013910,
 					index = {
 						1
 					}
@@ -205,11 +205,11 @@ return {
 					"onWeaponSteday"
 				},
 				arg_list = {
-					skill_id = 1013910,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 7,
 					rant = 8000,
-					target = "TargetSelf",
+					skill_id = 1013910,
 					index = {
 						1
 					}
@@ -220,12 +220,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 1013911,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1013911,
+	color = "red",
 	icon = 13910,
 	last_effect = ""
 }

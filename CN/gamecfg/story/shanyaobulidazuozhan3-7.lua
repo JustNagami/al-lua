@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "theme-vanguard",
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "轰————！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "theme-vanguard",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -69,9 +69,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "demon★king",
-			actorName = "恐怖大魔王？",
-			actor = 900233,
 			nameColor = "#FF9B93",
+			actor = 900233,
+			actorName = "恐怖大魔王？",
 			hidePaintObj = true,
 			say = "啊……终于可以离开这个莫名其妙的片场了。",
 			typewriter = {
@@ -84,10 +84,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "demon★king",
-			actorName = "恐怖大魔王？",
+			nameColor = "#FF9B93",
 			soundeffect = "event:/battle/boom2",
 			actor = 900233,
-			nameColor = "#FF9B93",
+			actorName = "恐怖大魔王？",
 			hidePaintObj = true,
 			say = "全军听令——随我——一同自爆！",
 			typewriter = {
@@ -135,14 +135,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -164,9 +164,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_596",
 			factiontag = "little★knight",
 			dir = 1,
+			bgName = "star_level_bg_596",
 			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -176,9 +176,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -191,8 +191,8 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_596",
 			mode = 1,
+			bgName = "star_level_bg_596",
 			sequence = {
 				{
 					"",
@@ -200,17 +200,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -256,11 +256,11 @@ return {
 			}
 		},
 		{
-			actor = 100011,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "golden★purin",
 			dir = 1,
+			actor = 100011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "万能魔方……你一届又一届的出现，蛊惑着一群又一群强者……你才是搅乱世界和平的罪魁祸首purin！",
@@ -275,11 +275,11 @@ return {
 			}
 		},
 		{
-			actor = 100002,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "magic★buli",
 			dir = 1,
+			actor = 100002,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "为了爱与和平与友谊与正义与胜利与未来，我们不需要向你许愿，而是要消灭你buli！",
@@ -294,11 +294,11 @@ return {
 			}
 		},
 		{
-			actor = 100011,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "golden★purin",
 			dir = 1,
+			actor = 100011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "小小骑士，与我们一起吧purin~！",
@@ -308,11 +308,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……好，我们一起！",
@@ -322,11 +322,11 @@ return {
 			}
 		},
 		{
-			actor = 100002,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "magic★buli",
 			dir = 1,
+			actor = 100002,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "以布里三姐妹之名——消灭你buli！",
@@ -341,8 +341,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			asideType = 1,
+			mode = 1,
 			bgm = "login",
 			flashout = {
 				dur = 1,
@@ -352,8 +352,8 @@ return {
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -387,8 +387,8 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			sequence = {
 				{
 					"「特别说明」",

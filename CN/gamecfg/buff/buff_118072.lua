@@ -19,11 +19,11 @@ return {
 				"onBeHit"
 			},
 			arg_list = {
-				skill_id = 118073,
+				target = "TargetSelf",
 				initialCD = true,
 				time = 10,
 				rant = 1500,
-				target = "TargetSelf"
+				skill_id = 118073
 			}
 		}
 	},
@@ -48,11 +48,11 @@ return {
 					"onBeHit"
 				},
 				arg_list = {
-					skill_id = 118073,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 10,
 					rant = 1500,
-					target = "TargetSelf"
+					skill_id = 118073
 				}
 			}
 		}
@@ -78,11 +78,11 @@ return {
 					"onBeHit"
 				},
 				arg_list = {
-					skill_id = 118073,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 10,
 					rant = 1660,
-					target = "TargetSelf"
+					skill_id = 118073
 				}
 			}
 		}
@@ -108,11 +108,11 @@ return {
 					"onBeHit"
 				},
 				arg_list = {
-					skill_id = 118073,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 10,
 					rant = 1820,
-					target = "TargetSelf"
+					skill_id = 118073
 				}
 			}
 		}
@@ -138,11 +138,11 @@ return {
 					"onBeHit"
 				},
 				arg_list = {
-					skill_id = 118073,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 10,
 					rant = 1980,
-					target = "TargetSelf"
+					skill_id = 118073
 				}
 			}
 		}
@@ -168,11 +168,11 @@ return {
 					"onBeHit"
 				},
 				arg_list = {
-					skill_id = 118073,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 10,
 					rant = 2140,
-					target = "TargetSelf"
+					skill_id = 118073
 				}
 			}
 		}
@@ -198,11 +198,11 @@ return {
 					"onBeHit"
 				},
 				arg_list = {
-					skill_id = 118073,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 10,
 					rant = 2300,
-					target = "TargetSelf"
+					skill_id = 118073
 				}
 			}
 		}
@@ -228,11 +228,11 @@ return {
 					"onBeHit"
 				},
 				arg_list = {
-					skill_id = 118073,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 10,
 					rant = 2460,
-					target = "TargetSelf"
+					skill_id = 118073
 				}
 			}
 		}
@@ -258,11 +258,11 @@ return {
 					"onBeHit"
 				},
 				arg_list = {
-					skill_id = 118073,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 10,
 					rant = 2640,
-					target = "TargetSelf"
+					skill_id = 118073
 				}
 			}
 		}
@@ -288,11 +288,11 @@ return {
 					"onBeHit"
 				},
 				arg_list = {
-					skill_id = 118073,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 10,
 					rant = 2820,
-					target = "TargetSelf"
+					skill_id = 118073
 				}
 			}
 		}
@@ -318,18 +318,18 @@ return {
 					"onBeHit"
 				},
 				arg_list = {
-					skill_id = 118073,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 10,
 					rant = 3000,
-					target = "TargetSelf"
+					skill_id = 118073
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "命中特效",
 	stack = 1,

@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "story-commander-up",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -35,8 +35,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			paintingNoise = true,
 			dir = 1,
+			paintingNoise = true,
 			actor = 102160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -46,9 +46,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -136,27 +136,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_tianqiong_cg7",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_tianqiong_cg7",
 			say = "至此，本次防御战的各方力量均已到齐了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -164,8 +164,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			say = "包括以大黄蜂·META、杜威·META、克利夫兰·META、威廉·D·波特为代表的本地理事会第7特遣舰队。",
@@ -175,8 +175,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			say = "战争协议-堡垒、普林斯顿·META、「银狐」女士带领的正牌理事会第5特遣舰队。",
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			say = "企业·META、{namecode:66:高雄}·META、{namecode:440:腓特烈大帝}带领的余烬舰队。",
@@ -197,8 +197,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			say = "约克城·META、孟菲斯·META带领的构建之庭舰队。",
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			say = "伊丽莎白·META带领的其个人所属的皇家META舰队。",
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			say = "由我所带领的实验场β舰队，以及神秘来援的马可波罗。",
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			say = "由于各舰队仓促合作，以及不同META舰在能力和作战习惯上的巨大差异，我没有选择重新编制舰队。",
@@ -241,8 +241,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			say = "而是将整个阿拉斯加湾划分为数十处作战海域，各舰可以以自己习惯的方式组队在海域中巡逻歼敌。",
@@ -252,8 +252,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			say = "我则与「银狐」女士带领预备舰队停留在库克湾居中协调。",
@@ -263,8 +263,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克拉伦斯·K·布朗森",
+			side = 2,
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			dir = 1,
@@ -276,8 +276,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "战争协议-堡垒",
+			side = 2,
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			dir = 1,
@@ -289,8 +289,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "战争协议-堡垒",
+			side = 2,
 			bgName = "bg_tianqiong_cg7",
 			hidePaintObj = true,
 			dir = 1,
@@ -305,11 +305,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_cg7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "指挥官，我们虽然有局部兵力优势，但是不要掉以轻心，尤其不要忽略水面下的部分。",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "指挥官，我们虽然有局部兵力优势，但是不要掉以轻心，尤其不要忽略水面下的部分。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -319,11 +319,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_cg7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "务必全歼敌人，不能有一丝一毫的漏网之鱼。",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "务必全歼敌人，不能有一丝一毫的漏网之鱼。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -346,9 +346,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_tianqiong_cg7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "——各舰注意，准备战斗！",
 			typewriter = {
 				speed = 0.05,

@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
+			bgm = "story-fogsea-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在海中星空突然失去吸引力后，我回到了船舱内，在脑海中仔细分析起此前看到的每一个细节。",
-			bgm = "story-fogsea-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "一个声音突兀地从身后响起——是不知何时进入房间的塞利米耶号。",
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "塞利米耶号径直走了过来，坐在桌子对面，同时拿出了一个很有占卜师氛围的水晶球。",
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "长长的刘海遮住了她的眼睛，不过兴奋的声音直白地宣告着，她很确信我从星空的倒影中看到了什么，而且她很好奇。",
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "不得不说，进入营业模式的塞利米耶号还是挺像一回事的。",
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "如果能忽略掉她在坐下时因为撞到桌角而时不时咧那么一下嘴的话。",
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "思索再三后，我决定省略掉那些不易放出的情报，只将那个神秘身影的警告传达出来。",
@@ -295,8 +295,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "塞利米耶号神色严肃地凝视起水晶球。",
@@ -306,27 +306,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv2_cg2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv2_cg2",
 			say = "片刻后——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -447,30 +447,30 @@ return {
 			}
 		},
 		{
-			bgm = "theme-fogsea",
 			side = 2,
 			bgName = "bg_jufengv2_cg2",
-			hidePaintObj = true,
-			shakeTime = 2,
-			nameColor = "#A9F548FF",
-			say = "滴————",
 			soundeffect = "event:/ui/noice",
+			bgm = "theme-fogsea",
+			nameColor = "#A9F548FF",
+			shakeTime = 2,
+			hidePaintObj = true,
+			say = "滴————",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.25,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = false,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -478,8 +478,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg2",
 			hidePaintObj = true,
 			say = "突然传来的刺耳声波让我有些头晕地扶住桌面，也让即将起身的塞利米耶号重新坐了下来。",

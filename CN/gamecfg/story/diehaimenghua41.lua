@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DIEHAIMENGHUA41",
-	once = true,
 	fadeType = 1,
+	once = true,
+	id = "DIEHAIMENGHUA41",
 	fadein = 1.5,
 	scripts = {
 		{
-			bgmDelay = 1,
-			side = 2,
-			say = "重樱本岛·某处",
-			dir = 1,
 			blackBg = true,
+			side = 2,
+			dir = 1,
+			bgmDelay = 1,
 			bgm = "bsm-2",
+			say = "重樱本岛·某处",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -51,9 +51,9 @@ return {
 			paintingNoise = true,
 			side = 2,
 			nameColor = "#ff5c5c",
-			actor = 900232,
 			dir = 1,
 			blackBg = true,
+			actor = 900232,
 			actorName = "观察者",
 			say = "怎么大清早就把人家喊过来，我可是很忙的哟。",
 			typewriter = {
@@ -85,9 +85,9 @@ return {
 			paintingNoise = true,
 			side = 2,
 			nameColor = "#ff5c5c",
-			actor = 900232,
 			dir = 1,
 			blackBg = true,
+			actor = 900232,
 			actorName = "观察者",
 			say = "呵呵呵，现在铁血送来了你想要的东西，{namecode:182}也提前苏醒了，我可一点都没骗你哦~",
 			typewriter = {
@@ -103,9 +103,9 @@ return {
 			paintingNoise = true,
 			side = 2,
 			nameColor = "#ff5c5c",
-			actor = 900232,
 			dir = 1,
 			blackBg = true,
+			actor = 900232,
 			actorName = "观察者",
 			say = "至于海若与{namecode:182}的关系，你之前也没有主动问我嘛。",
 			typewriter = {
@@ -137,9 +137,9 @@ return {
 			paintingNoise = true,
 			side = 2,
 			nameColor = "#ff5c5c",
-			actor = 900232,
 			dir = 1,
 			blackBg = true,
+			actor = 900232,
 			actorName = "观察者",
 			say = "留后手的潜台词就是对我的计划表示不信任呢，真是太令人伤心了。",
 			typewriter = {
@@ -203,9 +203,9 @@ return {
 			paintingNoise = true,
 			side = 2,
 			nameColor = "#ff5c5c",
-			actor = 900232,
 			dir = 1,
 			blackBg = true,
+			actor = 900232,
 			actorName = "观察者",
 			say = "虽然你对{namecode:182}没报什么期待，我们可是特别期待了很多哦。",
 			typewriter = {
@@ -221,9 +221,9 @@ return {
 			paintingNoise = true,
 			side = 2,
 			nameColor = "#ff5c5c",
-			actor = 900232,
 			dir = 1,
 			blackBg = true,
+			actor = 900232,
 			actorName = "观察者",
 			say = "这次的袭击嘛，反正也没造成实际损失，你就当成一次「故障」好了。就算精密的机器，运行久了出现一些小故障也是可以被原谅的吧。",
 			typewriter = {
@@ -239,9 +239,9 @@ return {
 			paintingNoise = true,
 			side = 2,
 			nameColor = "#ff5c5c",
-			actor = 900232,
 			dir = 1,
 			blackBg = true,
+			actor = 900232,
 			actorName = "观察者",
 			say = "嗯？突然有有趣的联络接进来了。我还有事，今天就不奉陪了哦，再会~",
 			typewriter = {
@@ -254,11 +254,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
-			nameColor = "#ff5c5c",
 			dir = 1,
 			blackBg = true,
+			actor = 307010,
+			nameColor = "#ff5c5c",
 			say = "不要把重樱的领海当成自己的后花园啊，可恶的塞壬……！",
 			dialogShake = {
 				speed = 0.09,

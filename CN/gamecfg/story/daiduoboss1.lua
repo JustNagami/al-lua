@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DAIDUOBOSS1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DAIDUOBOSS1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"战斗！皇家女仆队2nd\n\n<size=45>一　第二次作战开始</size>",
@@ -19,13 +19,13 @@ return {
 		{
 			actor = 205010,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_107",
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "贝法，听好了！这次的任务，只许成功不许失败！",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -89,14 +89,14 @@ return {
 			}
 		},
 		{
-			actor = 202120,
 			side = 2,
-			bgName = "bg_story_nepu2",
-			nameColor = "#a9f548",
 			dir = 1,
 			bgmDelay = 0.5,
-			say = "陛下是这么说的…",
+			bgName = "bg_story_nepu2",
 			bgm = "level02",
+			actor = 202120,
+			nameColor = "#a9f548",
+			say = "陛下是这么说的…",
 			flashout = {
 				dur = 0.25,
 				alpha = {
@@ -179,8 +179,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			actor = 202210,
 			dir = 1,
+			actor = 202210,
 			nameColor = "#a9f548",
 			say = "没事没事，也不是第一次进行这种任务了，放轻松点上就好了~",
 			typewriter = {
@@ -196,8 +196,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			actor = 202100,
 			dir = 1,
+			actor = 202100,
 			nameColor = "#a9f548",
 			say = "话虽如此，毕竟是陛下的指示，还是得尽全力才行啊",
 			typewriter = {
@@ -228,14 +228,14 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			bgName = "bg_story_nepu2",
 			actor = 202040,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "没想到刚来港区就要以这样的方式面对指挥官……",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -263,8 +263,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			actor = 202040,
 			dir = 1,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "黛朵，是不是要像这孩子一样被无情抛弃了……",
 			typewriter = {
@@ -280,8 +280,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			actor = 202100,
 			dir = 1,
+			actor = 202100,
 			nameColor = "#a9f548",
 			say = "放心吧，其实这是陛下对女仆队的指示",
 			typewriter = {
@@ -313,8 +313,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			actor = 202040,
 			dir = 1,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "就是说…作为女仆队的后援，在联合演习上扮演主人的对手…吗？",
 			typewriter = {
@@ -346,8 +346,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			actor = 202040,
 			dir = 1,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "更重要的…这是黛朵证明自己是“无论何种情况下都能满足主人任何要求”的好机会…！",
 			typewriter = {
@@ -360,11 +360,11 @@ return {
 			}
 		},
 		{
-			actor = 202040,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 202040,
+			nameColor = "#a9f548",
 			say = "明白了…！为了陛下，为了主人！黛朵一定会全力以赴的…！",
 			typewriter = {
 				speed = 0.05,
@@ -376,8 +376,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -386,15 +386,15 @@ return {
 			}
 		},
 		{
-			actor = 202260,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 202260,
+			nameColor = "#a9f548",
 			say = "姐姐…简直是魔鬼",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -483,8 +483,8 @@ return {
 			}
 		},
 		{
-			bgm = "battle-boss-5",
 			mode = 1,
+			bgm = "battle-boss-5",
 			effects = {
 				{
 					active = true,
@@ -492,8 +492,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1

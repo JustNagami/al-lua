@@ -10,8 +10,8 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_166",
 			dir = 1,
+			bgName = "star_level_bg_166",
 			bgm = "qe-ova-3",
 			actor = 202200,
 			nameColor = "#A9F548FF",
@@ -22,17 +22,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,10 +43,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "艾普洛小姐，请这边坐吧。",
 			typewriter = {
 				speed = 0.05,
@@ -57,10 +57,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我烤了可丽饼，您想要品尝一下吗？",
 			typewriter = {
 				speed = 0.05,
@@ -84,10 +84,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好的。如果您有任何需求，请尽管提出来。",
 			typewriter = {
 				speed = 0.05,
@@ -98,10 +98,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我会为您准备妥帖。",
 			typewriter = {
 				speed = 0.05,
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "安顿好艾普洛后，天狼星继续对着镜子抚平围裙上的褶皱。",
@@ -136,10 +136,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "作为主人的女仆，保持完美仪态是基本的职责。",
 			typewriter = {
 				speed = 0.05,
@@ -169,10 +169,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是的，我骄傲的主人。",
 			typewriter = {
 				speed = 0.05,
@@ -183,10 +183,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我在确认每一个细节都完美无瑕。",
 			typewriter = {
 				speed = 0.05,
@@ -194,12 +194,12 @@ return {
 			}
 		},
 		{
-			actor = 202200,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202200,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "毕竟这是身为您的女仆的荣耀……您觉得这样的坚持值得吗？",
 			typewriter = {
 				speed = 0.05,
@@ -220,10 +220,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这份坚持很了不起。",
 			typewriter = {
 				speed = 0.05,
@@ -234,10 +234,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你总是这么认真啊。",
 			typewriter = {
 				speed = 0.05,
@@ -248,10 +248,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "能得到您的认可，就是我最大的幸福。",
 			typewriter = {
 				speed = 0.05,
@@ -262,10 +262,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这份肯定，比任何赞美都更让我感到喜悦。",
 			typewriter = {
 				speed = 0.05,
@@ -273,8 +273,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "天狼星的眼中闪烁着忠诚的光芒。",
@@ -287,10 +287,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "艾普洛",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "即使不说话……只是默默坚守职责也能传递心意……",
 			typewriter = {
 				speed = 0.05,
@@ -301,10 +301,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "艾普洛",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "原来不需要刻意改变性格，用行动来表达也是被认可的……",
 			typewriter = {
 				speed = 0.05,
@@ -341,10 +341,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只要主人需要，我随时都在这里等候差遣。",
 			typewriter = {
 				speed = 0.05,
@@ -368,10 +368,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "愿您今日也沐浴在荣耀之中，我骄傲的主人。",
 			typewriter = {
 				speed = 0.05,
@@ -379,8 +379,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "天狼星保持着完美的礼仪，目送我和艾普洛离开。",

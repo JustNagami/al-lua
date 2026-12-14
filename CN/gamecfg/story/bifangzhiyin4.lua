@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_589",
+			bgm = "theme-starsea-core",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "广袤与无垠，这是此处空间留下的唯一印象。",
-			bgm = "theme-starsea-core",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "没有天空，没有陆地，亦无大海。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "不似现实，亦非梦境。",
@@ -71,10 +71,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 9705050,
 			actorName = "？？？",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "……这里如此寂寥，又如此喧嚣。",
 			typewriter = {
 				speed = 0.05,
@@ -98,10 +98,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 9705050,
 			actorName = "？？？",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "或许是……又或许不是……",
 			typewriter = {
 				speed = 0.05,
@@ -125,10 +125,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 9705050,
 			actorName = "？？？",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "「我」诞生于虚无，将带来虚无，也终将归于虚无。",
 			typewriter = {
 				speed = 0.05,
@@ -139,10 +139,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			nameColor = "#BDBDBD",
 			actor = 9705050,
 			actorName = "？？？",
-			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "远方的旅人们，「我」邀请你们见证。",
 			typewriter = {
 				speed = 0.05,
@@ -163,28 +163,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "battle-arbitrator-type1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "？？？·？？？",
-			bgm = "battle-arbitrator-type1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -325,28 +325,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_zhuiluo_2",
+			bgm = "battle-ashes-theme",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "与此同时，余烬临时据点。",
-			bgm = "battle-ashes-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -414,10 +414,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhuiluo_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9706020,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "本来以为得拖到{namecode:433}和{namecode:441:腓特烈}那边完成新基地的建设，我们才能摆脱它们呢。",
 			painting = {
 				alpha = 0.3,

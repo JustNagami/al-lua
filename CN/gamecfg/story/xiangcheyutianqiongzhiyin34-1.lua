@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_596",
-			nameColor = "#A9F548FF",
 			dir = 1,
-			say = "嗯……",
 			bgm = "theme-frederick",
+			actor = 699010,
+			nameColor = "#A9F548FF",
+			say = "嗯……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -132,8 +132,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 699010,
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			say = "咳……哼！听说了就听说了！",
 			typewriter = {
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "伴随着空间的抖动，一个巨大的银白色虚影和无数狰狞的无人机在马可波罗的身后缓缓出现了。",
 			typewriter = {
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "不知为何，马可波罗从{namecode:440:腓特烈大帝}平静的身影中感受到一股恐怖的压力。",
 			typewriter = {
@@ -218,8 +218,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "——仿佛稍有不慎，就要万劫不复一般。",
 			typewriter = {
@@ -256,8 +256,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 699010,
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			say = "啊哈哈哈哈哈~！",
 			typewriter = {

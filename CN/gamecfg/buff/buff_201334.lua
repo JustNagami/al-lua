@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025医院活动 探索计数 BOSS方面触发",
 	init_effect = "",
+	name = "2025医院活动 探索计数 BOSS方面触发",
+	time = 0,
 	stack = 1,
 	id = 201334,
 	picture = "",

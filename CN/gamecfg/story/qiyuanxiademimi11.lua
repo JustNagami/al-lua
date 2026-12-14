@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_500",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "奇渊第一平台·未知古代遗迹",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,10 +52,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "还好指挥官顺利找到了破解机关的办法，可是没等我们高兴，意外就发生了……",
 			typewriter = {
 				speed = 0.05,
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			hidePaintObj = true,
 			say = "循着大胆所指的方向看去，一支样式极其精致的金色箭矢静静插在地面上。",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			hidePaintObj = true,
 			say = "箭矢散发出幽幽冷光，还雕刻有精致的鸟兽花纹。",
@@ -127,9 +127,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（这支箭既然与我身上的秘密有关，或许是需要我来做些什么？）",
 			typewriter = {
 				speed = 0.05,
@@ -150,10 +150,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "马塞纳，交给你了。",
 			typewriter = {
 				speed = 0.05,
@@ -208,11 +208,11 @@ return {
 		{
 			portrait = "story_tablet",
 			side = 2,
-			bgName = "star_level_bg_500",
-			actorName = "魔法圣典",
-			optionFlag = 1,
-			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			optionFlag = 1,
+			bgName = "star_level_bg_500",
+			hideRecordIco = true,
+			actorName = "魔法圣典",
 			hidePaintObj = true,
 			say = "【获得物品】古精灵之箭x1",
 			typewriter = {
@@ -220,17 +220,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -256,10 +256,10 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_500",
-			actorName = "魔法圣典",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
-			nameColor = "#A9F548FF",
+			actorName = "魔法圣典",
 			hidePaintObj = true,
 			say = "【物品】古精灵之箭，古代精灵工匠所制造的箭矢，拥有击破一切黑暗之物的力量。",
 			typewriter = {
@@ -271,10 +271,10 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_500",
-			actorName = "魔法圣典",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
-			nameColor = "#A9F548FF",
+			actorName = "魔法圣典",
 			hidePaintObj = true,
 			say = "当前其正处于休眠之中，唤醒咒语为：「长久的休眠将治愈伤痕，只为这次能够战胜灾厄」",
 			typewriter = {
@@ -286,10 +286,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「长久的休眠将治愈伤痕，只为这次能够战胜灾厄」",
 			typewriter = {
 				speed = 0.05,
@@ -299,11 +299,11 @@ return {
 		{
 			portrait = "story_tablet",
 			side = 2,
-			bgName = "star_level_bg_500",
-			actorName = "魔法圣典",
-			optionFlag = 2,
-			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			optionFlag = 2,
+			bgName = "star_level_bg_500",
+			hideRecordIco = true,
+			actorName = "魔法圣典",
 			hidePaintObj = true,
 			say = "【获得物品】古精灵之箭x1",
 			typewriter = {
@@ -311,17 +311,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -332,10 +332,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（不错，有攻略书就是方便。）",
 			typewriter = {
 				speed = 0.05,

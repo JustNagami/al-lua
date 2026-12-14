@@ -19,21 +19,21 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 30501,
+				target = "TargetSelf",
 				countType = 30500
 			}
 		}
 	},
 	{},
-	init_effect = "",
-	name = "专属弹幕",
 	time = 0,
-	color = "red",
+	name = "专属弹幕",
+	init_effect = "",
+	id = 30501,
 	picture = "",
 	desc = "主炮每进行15次攻击，触发专属弹幕-迪米特里·顿斯科伊I",
 	stack = 1,
-	id = 30501,
+	color = "red",
 	icon = 30500,
 	last_effect = ""
 }

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task_2",
+			bgm = "story-richang-12",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "港区·指挥室",
-			bgm = "story-richang-12",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -61,10 +61,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，请看宣传片喵~！",
 			typewriter = {
 				speed = 0.05,
@@ -72,22 +72,22 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 1,
+			mode = 1,
+			blackBg = true,
 			bgm = "story-richang-10",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -139,28 +139,28 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
+			side = 2,
+			actor = 0,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -171,10 +171,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……喵？资、资源好像放错了喵？！",
 			typewriter = {
 				speed = 0.05,
@@ -182,28 +182,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_529",
+			bgm = "story-richang-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "【画面切换到都市实景】【插入一阵强劲的音乐】",
-			bgm = "story-richang-11",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -211,8 +211,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_529",
 			hidePaintObj = true,
 			say = "【画面再次切换，接入演员宣传】",
@@ -224,28 +224,28 @@ return {
 		{
 			portrait = 799010,
 			side = 2,
-			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "bg_blackfriday_cg2",
 			actorName = "契卡洛夫",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊……稍微有点喝多了头有点晕……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -256,10 +256,10 @@ return {
 			portrait = 799010,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "契卡洛夫",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "契卡洛夫",
+			hidePaintObj = true,
 			say = "还好之后可以后期配音，现在把口型和节奏对上就好……",
 			typewriter = {
 				speed = 0.05,
@@ -309,10 +309,10 @@ return {
 			portrait = 799010,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "契卡洛夫",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "契卡洛夫",
+			hidePaintObj = true,
 			say = "都是{namecode:98:明石}今年准备的促销商品哦，别的不说，酒水部分是真的很实惠……值得一试哟~",
 			typewriter = {
 				speed = 0.05,
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_blackfriday_cg2",
 			hidePaintObj = true,
 			say = "【高级轿车即将驶过，镜头聚焦过去】",
@@ -334,10 +334,10 @@ return {
 			portrait = 105174,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "{namecode:199:新泽西}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:199:新泽西}",
+			hidePaintObj = true,
 			say = "哇哦~Honey快看，我正在马路上飙车哦！",
 			typewriter = {
 				speed = 0.05,
@@ -348,10 +348,10 @@ return {
 			portrait = 105174,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "{namecode:199:新泽西}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:199:新泽西}",
+			hidePaintObj = true,
 			say = "整片街区都因为拍摄封锁了，现在可以自由自在享受疾驰的快乐哦？！",
 			typewriter = {
 				speed = 0.05,
@@ -362,10 +362,10 @@ return {
 			portrait = 904021,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "斯特拉斯堡",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "斯特拉斯堡",
+			hidePaintObj = true,
 			say = "咳，{namecode:199:新泽西}小姐……说词。",
 			typewriter = {
 				speed = 0.05,
@@ -376,10 +376,10 @@ return {
 			portrait = 105174,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "{namecode:199:新泽西}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:199:新泽西}",
+			hidePaintObj = true,
 			say = "哦对……Honey，Honey！今年{namecode:98:明石}小姐的促销也是实惠满满哦！",
 			typewriter = {
 				speed = 0.05,
@@ -390,10 +390,10 @@ return {
 			portrait = 105174,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "{namecode:199:新泽西}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:199:新泽西}",
+			hidePaintObj = true,
 			say = "之后我们一起去看看吧~！",
 			typewriter = {
 				speed = 0.05,
@@ -404,10 +404,10 @@ return {
 			portrait = 904021,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "斯特拉斯堡",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "斯特拉斯堡",
+			hidePaintObj = true,
 			say = "……台词里好像不是这么写的，你是真心觉得{namecode:98:明石}促销实惠的？",
 			typewriter = {
 				speed = 0.05,
@@ -418,10 +418,10 @@ return {
 			portrait = 105174,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "{namecode:199:新泽西}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:199:新泽西}",
+			hidePaintObj = true,
 			say = "嗯？难道不是吗？！",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			portrait = 105174,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "{namecode:199:新泽西}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:199:新泽西}",
+			hidePaintObj = true,
 			say = "她甚至有每日免费礼物派送欸！",
 			typewriter = {
 				speed = 0.05,
@@ -446,10 +446,10 @@ return {
 			portrait = 904021,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "斯特拉斯堡",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "斯特拉斯堡",
+			hidePaintObj = true,
 			say = "这一点倒确实……一个好传统得到了延续……",
 			typewriter = {
 				speed = 0.05,
@@ -460,10 +460,10 @@ return {
 			portrait = 312010,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "{namecode:98:明石}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:98:明石}",
+			hidePaintObj = true,
 			say = "当然喵！",
 			typewriter = {
 				speed = 0.05,
@@ -474,10 +474,10 @@ return {
 			portrait = 312010,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "{namecode:98:明石}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:98:明石}",
+			hidePaintObj = true,
 			say = "今年也是一场省掉其他一切环节，从根本上实实在在地让利喵！",
 			typewriter = {
 				speed = 0.05,
@@ -488,10 +488,10 @@ return {
 			portrait = 312010,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "{namecode:98:明石}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:98:明石}",
+			hidePaintObj = true,
 			say = "限定换装返场、促销期间的超值限定礼包，{namecode:98:明石}也全都准备好了喵！",
 			typewriter = {
 				speed = 0.05,
@@ -502,10 +502,10 @@ return {
 			portrait = 312010,
 			side = 2,
 			bgName = "bg_blackfriday_cg2",
-			hidePaintObj = true,
+			actorName = "{namecode:98:明石}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:98:明石}",
+			hidePaintObj = true,
 			say = "那么，让我们相约在促销之日喵~！",
 			typewriter = {
 				speed = 0.05,
@@ -513,8 +513,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_blackfriday_cg2",
 			hidePaintObj = true,
 			say = "【镜头切换到明亮的天空，收尾结束】",
@@ -524,29 +524,29 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "…………",
+			side = 2,
 			bgm = "story-richang-9",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "…………",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -554,12 +554,12 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "………………",
 			typewriter = {
 				speed = 0.05,
@@ -580,10 +580,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:98:明石}去更换宣传片资源了喵——！",
 			typewriter = {
 				speed = 0.05,
@@ -604,8 +604,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "在留下了一摞促销传单后，一道绿色闪电如去年一般急速离开了指挥室。",

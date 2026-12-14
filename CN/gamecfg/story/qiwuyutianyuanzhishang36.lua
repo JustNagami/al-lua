@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "theme-akagi-inside",
 			sequence = {
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_492",
 			hidePaintObj = true,
 			say = "告别了{namecode:83:大和}后，我收到了{namecode:91:赤城}发来的消息，邀我临行前一叙。",
@@ -37,17 +37,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -58,10 +58,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如何，此次天域天原之行？",
 			typewriter = {
 				speed = 0.05,
@@ -111,10 +111,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "她们摔的跟头太少了，论经验谁能有我丰富呢？",
 			typewriter = {
 				speed = 0.05,
@@ -151,10 +151,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如今我身处天域天原中，也算与其休戚与共了。",
 			typewriter = {
 				speed = 0.05,
@@ -165,10 +165,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我可不想哪天在睡梦里死得不明不白……",
 			typewriter = {
 				speed = 0.05,
@@ -179,10 +179,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "对了，这次不算哦。",
 			typewriter = {
 				speed = 0.05,
@@ -200,13 +200,13 @@ return {
 			}
 		},
 		{
-			actor = 307014,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 307014,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵~没什么。",
 			typewriter = {
 				speed = 0.05,
@@ -259,13 +259,13 @@ return {
 			}
 		},
 		{
-			actor = 307014,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 307014,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不错~",
 			typewriter = {
 				speed = 0.05,
@@ -321,10 +321,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好，我很期待。",
 			typewriter = {
 				speed = 0.05,
@@ -389,10 +389,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，你猜~",
 			typewriter = {
 				speed = 0.05,

@@ -8,30 +8,30 @@ return {
 	},
 	scripts = {
 		{
-			actor = 701120,
-			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "哈！被你们看到本涂鸦艺术大师的创作过程了！",
 			bgm = "qe-ova-1",
+			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "哈！被你们看到本涂鸦艺术大师的创作过程了！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -55,10 +55,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这可是要让这个无聊的小镇焕然一新的艺术作品！",
 			typewriter = {
 				speed = 0.05,
@@ -69,10 +69,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怎么样？是不是很有叛逆精神？嘿嘿~",
 			typewriter = {
 				speed = 0.05,
@@ -83,10 +83,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "娜比娅",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "画得还真是独特呢♪",
 			typewriter = {
 				speed = 0.05,
@@ -97,10 +97,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "什么啊，你那语气是在小看我吗？！",
 			typewriter = {
 				speed = 0.05,
@@ -121,10 +121,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这样到处涂鸦，不太好吧？",
 			typewriter = {
 				speed = 0.05,
@@ -165,10 +165,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_704",
-			actorName = "娜比娅",
+			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = -2,
-			nameColor = "#A9F548FF",
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "欸~原来还可以这样恶作剧啊，真是学到了呢。{tb}要小心咯♪",
 			typewriter = {
@@ -207,8 +207,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -222,10 +222,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这些画得不错！而且构图也很独特！",
 			typewriter = {
 				speed = 0.05,
@@ -266,10 +266,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_704",
-			actorName = "娜比娅",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = -2,
-			nameColor = "#A9F548FF",
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "哼哼~明明很想被夸奖的样子嘛。{tb}，你说是不是？",
 			typewriter = {
@@ -293,8 +293,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			say = "笑着摇了摇头，抬手摸了摸两位少女的发顶。",
@@ -320,10 +320,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_704",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好耶！",
 			typewriter = {
 				speed = 0.05,
@@ -331,8 +331,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			say = "之后和凶猛度过了一起肆意挥洒创意的时光。",
@@ -342,8 +342,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_704",
 			hidePaintObj = true,
 			say = "离开时，娜比娅似乎受到了新的启发。",

@@ -1,20 +1,20 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "WORLD402B",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "WORLD402B",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 307010,
-			side = 2,
 			bgName = "bg_port_dakaer",
-			nameColor = "#a9f548",
+			side = 2,
 			dir = 1,
 			bgmDelay = 1,
-			say = "在这里转了这么久，铁血舰队也没有一点要来汇合的迹象。这究竟是怎么回事，{namecode:441}叫我们来的时候说的可是联合行动哟？",
 			bgm = "bsm-7",
+			actor = 307010,
+			nameColor = "#a9f548",
+			say = "在这里转了这么久，铁血舰队也没有一点要来汇合的迹象。这究竟是怎么回事，{namecode:441}叫我们来的时候说的可是联合行动哟？",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -85,8 +85,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			actor = 401020,
 			dir = 1,
+			actor = 401020,
 			nameColor = "#a9f548",
 			say = "如果{namecode:428}在的话倒是也许能问出点什么来...",
 			typewriter = {
@@ -147,11 +147,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 307010,
+			nameColor = "#a9f548",
 			say = "算了！作战行动依靠重樱本身的舰队足够了，既然你们不配合我的行动，我也对你们的行动没兴趣。",
 			typewriter = {
 				speed = 0.05,
@@ -163,8 +163,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -192,8 +192,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			actor = 401020,
 			dir = 1,
+			actor = 401020,
 			nameColor = "#a9f548",
 			say = "大家同为赤色中轴的盟友，这些小事当然没问题。不过真的要这么着急的走么？原本明日还有预定一些浏览行程之类的...",
 			typewriter = {
@@ -225,8 +225,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			actor = 401020,
 			dir = 1,
+			actor = 401020,
 			nameColor = "#a9f548",
 			say = "这样啊...NA海域的情况复杂多变，我们又一直处于皇家的长期封锁中，因此无法为你们提供有效的情报支援。",
 			typewriter = {
@@ -258,8 +258,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			actor = 401020,
 			dir = 1,
+			actor = 401020,
 			nameColor = "#a9f548",
 			say = "对了，说到联络......在稍后补给的时候，请一起收下为你们准备的铁血最新型通讯设备。",
 			typewriter = {
@@ -323,8 +323,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			actor = 401020,
 			dir = 1,
+			actor = 401020,
 			nameColor = "#a9f548",
 			say = "当然没问题，这些就是专门为你们准备的礼物。",
 			typewriter = {
@@ -356,9 +356,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_dakaer",
-			actor = 401020,
 			dir = 1,
 			blackBg = true,
+			actor = 401020,
 			nameColor = "#a9f548",
 			say = "补给维修区域在这个方向，各位请跟我来。",
 			typewriter = {

@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_172",
-			say = "黑石砌就的温泉蒸腾着白雾，几片淡粉的樱花漂浮其上。",
 			bgm = "bar-soft",
+			say = "黑石砌就的温泉蒸腾着白雾，几片淡粉的樱花漂浮其上。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,14 +35,14 @@ return {
 			}
 		},
 		{
-			actor = 332210,
 			side = 2,
 			bgName = "star_level_bg_172",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 332210,
 			nameColor = "#A9F548FF",
 			say = "{namecode:50:能代}支起身子离开池子，上岸后半倚在热石上向我轻轻招手。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

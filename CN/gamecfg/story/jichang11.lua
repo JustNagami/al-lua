@@ -1,15 +1,15 @@
 return {
-	id = "JICHANG11",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "JICHANG11",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
-			side = 2,
-			bgm = "idol-inorinouta-inst",
 			say = "大会海域",
+			side = 2,
+			dir = 1,
+			bgm = "idol-inorinouta-inst",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,9 +22,9 @@ return {
 		{
 			actor = 103250,
 			nameColor = "#a9f548",
-			side = 2,
 			hidePaintObj = true,
 			dir = 1,
+			side = 2,
 			say = "好，到目前为止都很顺利。",
 			typewriter = {
 				speed = 0.05,
@@ -39,8 +39,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202280,
 			dir = 1,
+			actor = 202280,
 			say = "成功地把之前课程上的内容都顺利记下来了…！",
 			typewriter = {
 				speed = 0.05,
@@ -55,8 +55,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202280,
 			dir = 1,
+			actor = 202280,
 			say = "（如果我们能一直走到最后的话，黛朵就能够帮到主人了…！）",
 			typewriter = {
 				speed = 0.05,
@@ -71,8 +71,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 108050,
 			dir = 1,
+			actor = 108050,
 			say = "下一个要遭遇的对手，应该就是劲敌了吧？",
 			typewriter = {
 				speed = 0.05,
@@ -87,8 +87,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 207110,
 			dir = 1,
+			actor = 207110,
 			say = "为什么这么说…？",
 			typewriter = {
 				speed = 0.05,
@@ -148,8 +148,8 @@ return {
 			expression = 6,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 901120,
 			dir = 1,
+			actor = 901120,
 			say = "……………………",
 			typewriter = {
 				speed = 0.05,
@@ -179,8 +179,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 701050,
 			dir = 1,
+			actor = 701050,
 			say = "（大青花鱼说她是个强劲的对手，但说不定我们能够轻松拿下胜利？）",
 			typewriter = {
 				speed = 0.05,
@@ -192,9 +192,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
 			bgName = "bg_jichang_4",
+			side = 2,
+			dir = 1,
 			say = "――！",
 			flashout = {
 				dur = 1,
@@ -221,8 +221,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "恶毒（μ兵装）",
+			side = 2,
 			bgName = "bg_jichang_4",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -237,8 +237,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "恶毒（μ兵装）",
+			side = 2,
 			bgName = "bg_jichang_4",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -253,8 +253,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "恶毒（μ兵装）",
+			side = 2,
 			bgName = "bg_jichang_4",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -269,8 +269,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "――！",
 			flashout = {
 				dur = 1,
@@ -300,8 +300,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 207110,
 			dir = 1,
+			actor = 207110,
 			say = "多么灿烂的光芒啊……",
 			typewriter = {
 				speed = 0.05,
@@ -315,10 +315,10 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 103250,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103250,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "大家，一定要当心，今天的恶毒和以往不同…！",
 			typewriter = {
 				speed = 0.05,
@@ -333,8 +333,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202280,
 			dir = 1,
+			actor = 202280,
 			say = "好的…！",
 			typewriter = {
 				speed = 0.05,

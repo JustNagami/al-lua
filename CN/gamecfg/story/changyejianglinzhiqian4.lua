@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "CHANGYEJIANGLINZHIQIAN4",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "CHANGYEJIANGLINZHIQIAN4",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -31,26 +31,26 @@ return {
 			}
 		},
 		{
-			bgm = "story-roma-outside",
+			hidePaintEquip = true,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			bgmDelay = 1,
+			bgm = "story-roma-outside",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "休息室中，福熙正拿着拖布来回奔波着。",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
-			say = "坐在窗边的霞飞则捧着手中的书籍，似乎对周围的忙碌视若无睹。",
 			hidePaintEquip = true,
+			say = "坐在窗边的霞飞则捧着手中的书籍，似乎对周围的忙碌视若无睹。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -133,14 +133,14 @@ return {
 			}
 		},
 		{
-			actor = 907010,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "我觉得这里已经挺干净的了。",
 			hidePaintEquip = true,
+			actor = 907010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "我觉得这里已经挺干净的了。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -170,14 +170,14 @@ return {
 			}
 		},
 		{
-			actor = 903010,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "……用不上是指？你难道收到了什么审判庭的内部消息么？",
 			hidePaintEquip = true,
+			actor = 903010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "……用不上是指？你难道收到了什么审判庭的内部消息么？",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -188,14 +188,14 @@ return {
 			}
 		},
 		{
-			actor = 907010,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "那倒没有。不过有些事散发出的气息不太对。",
 			hidePaintEquip = true,
+			actor = 907010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "那倒没有。不过有些事散发出的气息不太对。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -225,14 +225,14 @@ return {
 			}
 		},
 		{
-			actor = 903010,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 903010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我记得是……正在撒丁帝国境内观光旅游。",
-			hidePaintEquip = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -243,14 +243,14 @@ return {
 			}
 		},
 		{
+			side = 2,
+			bgName = "star_level_bg_502",
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 903010,
-			side = 2,
-			bgName = "star_level_bg_502",
-			hidePaintObj = true,
-			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "预定在闭幕式前一天，也就是后天抵达会场。",
-			hidePaintEquip = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -261,14 +261,14 @@ return {
 			}
 		},
 		{
-			actor = 907010,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "嗯，但凯尔圣什么时候来呢？",
 			hidePaintEquip = true,
+			actor = 907010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "嗯，但凯尔圣什么时候来呢？",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -355,14 +355,14 @@ return {
 			}
 		},
 		{
-			actor = 907010,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "凯尔圣是克莱蒙梭大人的贴身情报官，从不会单独行动。",
 			hidePaintEquip = true,
+			actor = 907010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "凯尔圣是克莱蒙梭大人的贴身情报官，从不会单独行动。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -373,14 +373,14 @@ return {
 			}
 		},
 		{
-			actor = 907010,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "除非……",
 			hidePaintEquip = true,
+			actor = 907010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "除非……",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -410,14 +410,14 @@ return {
 			}
 		},
 		{
-			actor = 907010,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "上次她单独行动，是在几年前的土伦。",
 			hidePaintEquip = true,
+			actor = 907010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "上次她单独行动，是在几年前的土伦。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -447,14 +447,14 @@ return {
 			}
 		},
 		{
-			actor = 907010,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "然后，{namecode:523}女士这几天也被克莱蒙梭大人调回到土伦了吧。",
 			hidePaintEquip = true,
+			actor = 907010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "然后，{namecode:523}女士这几天也被克莱蒙梭大人调回到土伦了吧。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -468,11 +468,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 903010,
-			say = "确实有种不同寻常的气息呢……那我们要怎么做？",
 			hidePaintEquip = true,
+			actor = 903010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "确实有种不同寻常的气息呢……那我们要怎么做？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -498,14 +498,14 @@ return {
 			}
 		},
 		{
-			actor = 907010,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "然后——",
 			hidePaintEquip = true,
+			actor = 907010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "然后——",
 			painting = {
 				alpha = 0.3,
 				time = 1

@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_131",
-			say = "不夜城·街区33治安局",
 			bgm = "story-antarctica-serious",
+			say = "不夜城·街区33治安局",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_131",
 			say = "事件发生35分钟后——",
 			typewriter = {
@@ -25,11 +25,11 @@ return {
 			}
 		},
 		{
-			actor = 703012,
 			side = 2,
 			bgName = "star_level_bg_131",
 			factiontag = "治安局局长",
 			dir = 1,
+			actor = 703012,
 			nameColor = "#FF9B93",
 			say = "喂？这里是第三十三街区治安局。",
 			painting = {
@@ -60,11 +60,11 @@ return {
 			}
 		},
 		{
-			actor = 703012,
 			side = 2,
 			bgName = "star_level_bg_131",
 			factiontag = "治安局局长",
 			dir = 1,
+			actor = 703012,
 			nameColor = "#FF9B93",
 			say = "也就是说，有嫌犯从下水道逃脱，正在本街区行动。",
 			painting = {
@@ -149,11 +149,11 @@ return {
 			}
 		},
 		{
-			actor = 702042,
 			side = 2,
 			bgName = "star_level_bg_131",
 			factiontag = "治安者巡警",
 			dir = 1,
+			actor = 702042,
 			nameColor = "#FF9B93",
 			live2d = true,
 			say = "明白，包在我身上——",
@@ -167,8 +167,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			say = "三分钟后·街区33高速公路入口处——",
 			typewriter = {
@@ -176,17 +176,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -194,11 +194,11 @@ return {
 			}
 		},
 		{
-			actor = 702042,
 			side = 2,
 			bgName = "star_level_bg_154",
 			factiontag = "治安者巡警",
 			dir = 1,
+			actor = 702042,
 			nameColor = "#FF9B93",
 			live2d = "home",
 			say = "塔林局长，目标区域……空无一物。",
@@ -249,11 +249,11 @@ return {
 			}
 		},
 		{
-			actor = 702042,
 			side = 2,
 			bgName = "star_level_bg_154",
 			factiontag = "治安者巡警",
 			dir = 1,
+			actor = 702042,
 			nameColor = "#FF9B93",
 			live2d = true,
 			say = "我会试着继续搜寻，但如果嫌犯已经逃向别的街区——",
@@ -305,8 +305,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			say = "基洛夫猛地踩下刹车，摩擦声中，摩托车做出了一个漂亮的甩尾，稳稳地停了下来。",
 			typewriter = {
@@ -357,11 +357,11 @@ return {
 			}
 		},
 		{
-			actor = 702042,
 			side = 2,
 			bgName = "star_level_bg_154",
 			factiontag = "治安者巡警",
 			dir = 1,
+			actor = 702042,
 			nameColor = "#FF9B93",
 			live2d = true,
 			say = "……你是谁？",
@@ -528,11 +528,11 @@ return {
 			}
 		},
 		{
-			actor = 702042,
 			side = 2,
 			bgName = "star_level_bg_154",
 			factiontag = "治安者巡警",
 			dir = 1,
+			actor = 702042,
 			nameColor = "#FF9B93",
 			live2d = true,
 			say = "诡辩。至少在我的眼里，你正在阻止我们追捕一个危险的嫌犯。",
@@ -783,11 +783,11 @@ return {
 			}
 		},
 		{
-			actor = 702042,
 			side = 2,
 			bgName = "star_level_bg_154",
 			factiontag = "治安者巡警",
 			dir = 1,
+			actor = 702042,
 			nameColor = "#FF9B93",
 			live2d = "main2",
 			say = "……局长？",

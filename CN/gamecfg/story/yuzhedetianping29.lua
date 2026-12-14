@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUZHEDETIANPING29",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUZHEDETIANPING29",
 	fadein = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -32,13 +32,13 @@ return {
 			}
 		},
 		{
-			soundeffect = "event:/battle/boom2",
 			side = 2,
 			bgName = "bg_underheaven_8",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "轰————————！",
 			bgm = "theme-thehierophantV",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "轰————————！",
 			flashN = {
 				color = {
 					1,
@@ -87,10 +87,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "目标歼灭完成。",
 			painting = {
 				alpha = 0.3,
@@ -105,10 +105,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等待下一项命令。",
 			painting = {
 				alpha = 0.3,
@@ -173,26 +173,26 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_underheaven_8",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 900354,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "数据都收集了么？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -203,10 +203,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_underheaven_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 718010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，全部记录完毕。",
 			painting = {
 				alpha = 0.3,
@@ -218,12 +218,12 @@ return {
 			}
 		},
 		{
-			actor = 718010,
 			side = 2,
 			bgName = "bg_underheaven_8",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 718010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这些数据肯定能够对我们的后续研究产生巨大帮助。",
 			painting = {
 				alpha = 0.3,
@@ -238,10 +238,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_underheaven_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 718010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "让香槟打前锋也着实让我们这一路的推进轻松了不少，堪称一举两得。",
 			painting = {
 				alpha = 0.3,
@@ -253,12 +253,12 @@ return {
 			}
 		},
 		{
-			actor = 718010,
 			side = 2,
 			bgName = "bg_underheaven_8",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 718010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过……唉，转眼间世界就变成了这副鬼样子了。",
 			painting = {
 				alpha = 0.3,
@@ -273,10 +273,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_underheaven_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 718010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如此众多的节点所引发的如此庞大的异像……这项工程绝非一朝一夕能够准备完毕的。",
 			painting = {
 				alpha = 0.3,
@@ -288,12 +288,12 @@ return {
 			}
 		},
 		{
-			actor = 718010,
 			side = 2,
 			bgName = "bg_underheaven_8",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 718010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而我居然没有事先收到任何情报……看来这些年随着欧罗巴局势的缓和，我们的情报部门也懈怠了不少。",
 			painting = {
 				alpha = 0.3,
@@ -305,12 +305,12 @@ return {
 			}
 		},
 		{
-			actor = 718010,
 			side = 2,
 			bgName = "bg_underheaven_8",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 718010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "回头得好好整顿一下才是了。",
 			painting = {
 				alpha = 0.3,
@@ -376,10 +376,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_underheaven_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 718010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那个女人，是指马可波罗么？",
 			painting = {
 				alpha = 0.3,
@@ -406,10 +406,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_underheaven_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 718010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "维希教廷的克莱蒙梭……我虽然没有跟她直接交流过，不过倒是跟她手下的审判庭打过不少交道。",
 			painting = {
 				alpha = 0.3,
@@ -421,12 +421,12 @@ return {
 			}
 		},
 		{
-			actor = 718010,
 			side = 2,
 			bgName = "bg_underheaven_8",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 718010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "确实是一个不好对付的人。",
 			painting = {
 				alpha = 0.3,

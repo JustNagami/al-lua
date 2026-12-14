@@ -1,20 +1,20 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "POXIAOBINGHUA7",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "POXIAOBINGHUA7",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 703010,
 			dir = 1,
+			bgm = "bgm-cccp2",
+			actor = 703010,
 			nameColor = "#a9f548",
 			say = "这样一来就全部解决了。正式向您问候，指挥官。我是“密室”驻防舰队旗舰、北方联合重巡洋舰塔林。",
-			bgm = "bgm-cccp2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -25,8 +25,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -54,8 +54,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702060,
 			dir = 1,
+			actor = 702060,
 			nameColor = "#a9f548",
 			say = "Здравствуйте(您好)、终于正式见面了指挥官同志~呼呼，比刚才在通讯器里看得清楚多了！",
 			typewriter = {
@@ -71,8 +71,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 703010,
 			dir = 1,
+			actor = 703010,
 			nameColor = "#a9f548",
 			say = "这位同样是驻防舰队的成员，驱逐舰洪亮。",
 			typewriter = {
@@ -88,8 +88,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 701080,
 			dir = 1,
+			actor = 701080,
 			nameColor = "#a9f548",
 			say = "嘿嘿，指挥官同志你好！我是北方联合的驱逐舰洪亮，希望能在本次行动中为您带来帮助！",
 			typewriter = {
@@ -102,8 +102,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -131,8 +131,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 703010,
 			dir = 1,
+			actor = 703010,
 			nameColor = "#a9f548",
 			say = "指挥官，虽然是第一次合作，不过你的指挥能力我认可了。",
 			typewriter = {
@@ -145,9 +145,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
+			dir = 1,
 			say = "多谢夸奖。",
 			typewriter = {
 				speed = 0.05,
@@ -175,9 +175,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
+			dir = 1,
 			say = "（从塔林这里感受到一股强烈的压迫感，不愧是曾经有过铁血生活经历的舰队旗舰……）",
 			typewriter = {
 				speed = 0.05,
@@ -189,9 +189,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
+			dir = 1,
 			say = "不过“密室”无恙……是指“密室”就在周边区域的意思么？",
 			typewriter = {
 				speed = 0.05,
@@ -206,8 +206,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 705040,
 			dir = 1,
+			actor = 705040,
 			nameColor = "#a9f548",
 			say = "没错，指挥官同志，欢迎来到处于北方联合严密看管下的“密室”所在区域~！",
 			typewriter = {
@@ -220,9 +220,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
+			dir = 1,
 			say = "……从漂浮的冰山与凌冽的寒风来看，这里依然位于极地海域中的某处。",
 			typewriter = {
 				speed = 0.05,
@@ -234,9 +234,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
+			dir = 1,
 			say = "除此之外……周边倒是有不少在此前战斗中被摧毁的塞壬残骸，以及正在清理战场的北方联合后勤部队。",
 			typewriter = {
 				speed = 0.05,
@@ -248,9 +248,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
+			dir = 1,
 			say = "再向远方看，就是被彻底冰封的海面与一望无际的雪白，没有任何平台、设施与人造物的痕迹。",
 			typewriter = {
 				speed = 0.05,
@@ -262,9 +262,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
+			dir = 1,
 			say = "这里就像在极地之中随处可见的任何一处海域一样。",
 			typewriter = {
 				speed = 0.05,
@@ -279,8 +279,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 703010,
 			dir = 1,
+			actor = 703010,
 			nameColor = "#a9f548",
 			say = "指挥官看上去充满疑惑啊，你们居然什么都没说么？",
 			typewriter = {
@@ -312,8 +312,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 703010,
 			dir = 1,
+			actor = 703010,
 			nameColor = "#a9f548",
 			say = "战斗结束后就发出联络了，算时间……应该快到了。",
 			typewriter = {
@@ -326,9 +326,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
+			dir = 1,
 			say = "有什么快到了么……？",
 			typewriter = {
 				speed = 0.05,
@@ -356,9 +356,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
+			dir = 1,
 			say = "冰面之下…………嗯？",
 			typewriter = {
 				speed = 0.05,
@@ -370,11 +370,11 @@ return {
 			}
 		},
 		{
-			say = "砰————————————",
 			side = 2,
 			bgName = "bg_story_bsmlevel",
 			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			say = "砰————————————",
 			flashN = {
 				color = {
 					1,
@@ -422,9 +422,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
+			dir = 1,
 			say = "不远处传来了巨大的撞击声，有某种巨大的物体正在下方猛烈撞击着冰面……！",
 			typewriter = {
 				speed = 0.05,
@@ -436,11 +436,11 @@ return {
 			}
 		},
 		{
-			say = "砰————————————！",
 			side = 2,
 			bgName = "bg_story_bsmlevel",
 			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			say = "砰————————————！",
 			flashN = {
 				color = {
 					1,

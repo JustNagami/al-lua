@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
+			bgm = "theme-brokenworld-sad",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不知何时，我回到了满月之蕾下方。",
-			bgm = "theme-brokenworld-sad",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_1",
 			hidePaintObj = true,
 			say = "D小姐依然骑着她的小鲸鱼，构建者依然在安放高性能炸药，此前在黑色空间中所经历的一切就像不曾发生过一样。",
@@ -248,10 +248,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			portrait = 900430,
-			dir = 1,
-			actorName = "D小姐",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 900430,
+			actorName = "D小姐",
 			hidePaintObj = true,
 			say = "呜啊啊啊啊！助手、伊丽莎白，花蕾开始震动了！",
 			typewriter = {
@@ -263,9 +263,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "？！",
 			typewriter = {
 				speed = 0.05,
@@ -278,8 +278,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_1",
 			hidePaintObj = true,
 			say = "果然，满月之蕾上的萼片开始逐渐舒展，远方的天外之兽群也躁动起来。",
@@ -330,12 +330,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
+			bgm = "theme-glorious-meta",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一段时间后——",
-			bgm = "theme-glorious-meta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -345,17 +345,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -363,8 +363,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "行动的第一步十分顺利，依靠伊丽莎白·META提供的高性能炸药，两处满月之蕾被成功摧毁了。",
@@ -374,8 +374,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "而后，所有人都赶在花蕾彻底绽放前平安回到了蔷薇塔内。",
@@ -385,8 +385,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "此刻，环绕着皇家三岛的无数满月之蕾均已褪去花萼，绽放出一条条通向其他世界的通道。",
@@ -396,8 +396,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "天外之兽群亦如潮水般前赴后继的冲击着花蕾，留下层层堆叠的尸体，一切都如伊丽莎白·META所见的景象相同。",
@@ -407,8 +407,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "我也向众人表达了需要摧毁所有花蕾，避免任何一个相连实验场被毁灭的想法。",
@@ -418,8 +418,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "自然，她们也得知了仲裁者·提尔瑞特·VII将会带领安蒂克丝军团前来支援的情报。",
@@ -432,10 +432,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……摧毁所有的花蕾，避免任何一个世界被毁灭么。",
 			typewriter = {
 				speed = 0.05,
@@ -446,10 +446,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……真是个有野心的目标。",
 			typewriter = {
 				speed = 0.05,
@@ -460,10 +460,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201380,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "喂……你不会心动了吧？",
 			typewriter = {
 				speed = 0.05,
@@ -474,10 +474,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "还在犹豫。",
 			typewriter = {
 				speed = 0.05,
@@ -488,10 +488,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{playername}阁下，如你所见，目标虽然宏大，可是你给出的情报远不足以说服所有人。",
 			typewriter = {
 				speed = 0.05,
@@ -502,10 +502,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我有两个疑问需要解答。",
 			typewriter = {
 				speed = 0.05,
@@ -529,10 +529,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "从你刚刚的介绍里，我已经了解了塞壬与安蒂克丝，以及仲裁机关与实验机关的关系。",
 			typewriter = {
 				speed = 0.05,
@@ -543,10 +543,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "第一个问题，提尔瑞特过来要花多久？能在拟态物出现前及时赶到么？",
 			typewriter = {
 				speed = 0.05,
@@ -557,10 +557,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "第二个问题，提尔瑞特真的可靠么？她会不会带领安蒂克丝军团将我们一同消灭掉？",
 			typewriter = {
 				speed = 0.05,
@@ -623,10 +623,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "推测……猜测……认为……",
 			typewriter = {
 				speed = 0.05,
@@ -637,10 +637,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这可是生死攸关的问题，阁下的回答说服力也太弱了些……",
 			typewriter = {
 				speed = 0.05,
@@ -651,10 +651,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但是这种气魄我不讨厌。这确实是一场豪赌……",
 			typewriter = {
 				speed = 0.05,
@@ -665,10 +665,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如果能取胜，我将参与拯救数百个世界，还有机会和仲裁机关搭上线……",
 			typewriter = {
 				speed = 0.05,
@@ -679,10 +679,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如果失败……呵，{playername}阁下，胜利的成果我想要，失败的后果我不想担。",
 			typewriter = {
 				speed = 0.05,
@@ -693,10 +693,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如果实在事不可为，我会带领我的人撤离的，到时候可别说我不仗义啊。",
 			typewriter = {
 				speed = 0.05,
@@ -733,10 +733,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "很好~那就来讨论具体方案吧。",
 			typewriter = {
 				speed = 0.05,
@@ -747,10 +747,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们胜利的唯一希望是，提尔瑞特带领安蒂克丝军团及时抵达，消灭掉所有拟态物。",
 			typewriter = {
 				speed = 0.05,
@@ -761,10 +761,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可是提尔瑞特到达的时间我们无法控制，拟态物在天外之兽的尸体堆积到一定程度后就会诞生，这件事我们也无法控制。",
 			typewriter = {
 				speed = 0.05,
@@ -775,10 +775,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那我们能为取胜做些什么呢？",
 			typewriter = {
 				speed = 0.05,
@@ -828,10 +828,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "如果是这样的话，就让它们来进攻蔷薇塔吧。",
 			typewriter = {
 				speed = 0.05,
@@ -855,10 +855,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "所有进入皇家领土的入侵者都是试图摧毁皇家的敌人。",
 			typewriter = {
 				speed = 0.05,
@@ -869,10 +869,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "而所有试图摧毁皇家的敌人，都必须要先摧毁蔷薇塔。",
 			typewriter = {
 				speed = 0.05,
@@ -924,10 +924,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "而我们可以凭借此诱饵，在周边各个战区内分散歼敌。",
 			typewriter = {
 				speed = 0.05,
@@ -977,10 +977,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "那么，我去调整蔷薇塔的运行模式，预计需要三个小时左右。",
 			typewriter = {
 				speed = 0.05,
@@ -991,10 +991,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "这是无尽战斗到来前最后的休息时间，我觉得大家不要那么紧绷，去休息一下会比较好哦~",
 			typewriter = {
 				speed = 0.05,

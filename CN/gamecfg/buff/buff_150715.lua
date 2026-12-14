@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "召唤物飞剑龙持续时间",
 	time = 12,
-	color = "yellow",
+	name = "召唤物飞剑龙持续时间",
+	init_effect = "",
+	id = 150715,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150715,
+	color = "yellow",
 	icon = 150715,
 	last_effect = "",
 	effect_list = {

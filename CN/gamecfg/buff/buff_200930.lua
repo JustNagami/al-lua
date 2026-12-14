@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024阿尔萨斯活动 辉光之城-绽放",
 	time = 0,
-	color = "yellow",
+	name = "2024阿尔萨斯活动 辉光之城-绽放",
+	init_effect = "",
+	id = 200930,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 200930,
+	color = "yellow",
 	icon = 200930,
 	last_effect = "",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 200931,
-				target = "TargetSelf",
-				killer = "self"
+				killer = "self",
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -28,8 +28,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 200932,
-				target = "TargetPlayerFlagShip",
-				killer = "self"
+				killer = "self",
+				target = "TargetPlayerFlagShip"
 			}
 		}
 	}

@@ -1,21 +1,21 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "FUXIANGXIANZUOZHAN1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "FUXIANGXIANZUOZHAN1",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "某日·塔兰托港",
 			side = 2,
 			bgName = "bg_port_talantuo",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-italy",
+			say = "某日·塔兰托港",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -43,8 +43,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_port_talantuo",
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			nameColor = "#a9f548",
 			say = "原来如此……阁下此次前来是专程向我们发出前往帕克菲克洋铁血基地的“邀请”么？",
 			typewriter = {
@@ -76,8 +76,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_port_talantuo",
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			nameColor = "#a9f548",
 			say = "……你们确定要在这种时候展开远洋航行么？",
 			typewriter = {
@@ -109,8 +109,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_talantuo",
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			nameColor = "#a9f548",
 			say = "说到往帕克菲克洋的铁血基地……那里不是在很久之前就在塞壬的进攻下尽数失守了么？",
 			typewriter = {
@@ -158,8 +158,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_talantuo",
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			nameColor = "#a9f548",
 			say = "不过很遗憾，如今陆间海的局势风云变幻，我与维内托实在是无法在这种时候离开。",
 			typewriter = {
@@ -191,8 +191,8 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_port_talantuo",
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			nameColor = "#a9f548",
 			say = "当然！这绝对不是撒丁帝国要拒绝此番好意邀请的意思。",
 			typewriter = {
@@ -240,8 +240,8 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_port_talantuo",
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			nameColor = "#a9f548",
 			say = "放心，所选之人是维内托的贴身护卫，阁下对我与维内托的信任可以等同于对她的信任。",
 			typewriter = {
@@ -270,15 +270,15 @@ return {
 			}
 		},
 		{
-			actor = 601020,
 			side = 2,
 			bgName = "bg_guild_red",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 601020,
+			nameColor = "#a9f548",
 			say = "打扰了！",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -303,8 +303,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -316,8 +316,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_red",
-			actor = 601020,
 			dir = 1,
+			actor = 601020,
 			nameColor = "#a9f548",
 			say = "利托里奥大人，请问您有何吩咐？",
 			typewriter = {
@@ -333,8 +333,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_guild_red",
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			nameColor = "#a9f548",
 			say = "龙骑兵，仔细听好，接下来有一件非常重要的机密任务要交给你——",
 			typewriter = {
@@ -347,8 +347,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			sequence = {
 				{
 					"<size=51>坐标设定：█°█′S  ███°██′E</size>",
@@ -385,8 +385,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			blackBg = true,
 			effects = {
 				{

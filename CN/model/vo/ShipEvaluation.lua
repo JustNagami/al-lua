@@ -9,8 +9,8 @@ function var_0_0.Ctor(arg_1_0, arg_1_1)
 
 	for iter_1_0, iter_1_1 in ipairs(arg_1_1.discuss_list) do
 		table.insert(arg_1_0.evas, {
-			hot = false,
 			izan = false,
+			hot = false,
 			id = iter_1_1.id,
 			good_count = iter_1_1.good_count,
 			bad_count = iter_1_1.bad_count,

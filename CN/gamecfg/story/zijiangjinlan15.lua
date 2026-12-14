@@ -1,21 +1,21 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "ZIJIANGJINLAN15",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "ZIJIANGJINLAN15",
 	fadein = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_wuzang_bg9",
+			nameColor = "#A9F548FF",
+			bgm = "battle-againstfate",
 			stopbgm = true,
 			say = "大棋盘·{namecode:91}控制区 第四回合 稍早之前——",
-			bgm = "battle-againstfate",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -52,11 +52,11 @@ return {
 			}
 		},
 		{
-			actor = 305020,
 			side = 2,
 			bgName = "bg_wuzang_bg9",
-			nameColor = "#A9F548FF",
 			dir = 1,
+			actor = 305020,
+			nameColor = "#A9F548FF",
 			say = "呜啊……又一支量产型舰队被消灭了，再这么下去就需要让侍从来吃反击伤害了啊……",
 			painting = {
 				alpha = 0.3,
@@ -68,8 +68,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -126,8 +126,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuzang_bg9",
 			say = "{namecode:79}抬起头望向远方，{namecode:91}正静静地站立在远方不久前还属于构建者的位置上。",
 			typewriter = {
@@ -136,9 +136,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_wuzang_bg9",
+			nameColor = "#A9F548FF",
 			say = "她的身边是尚未消散的彼岸花花瓣，四周是未燃尽的火焰，而不久前还在耀武扬威的构建者已经消失了。",
 			effects = {
 				{
@@ -187,8 +187,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_wuzang_bg9",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			say = "沉闷无趣，所以我才来这里透透气。",
 			painting = {
@@ -204,8 +204,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg9",
-			actor = 306070,
 			dir = 1,
+			actor = 306070,
 			nameColor = "#A9F548FF",
 			say = "{namecode:91}前辈，请问刚刚究竟发生了什么事……？",
 			painting = {
@@ -237,8 +237,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_wuzang_bg9",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			say = "不过对于非常规方式出现的杀伤，抵抗能力就很弱，比如基于我的入场所带来的特殊伤害。",
 			painting = {
@@ -302,8 +302,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_wuzang_bg9",
-			actor = 306070,
 			dir = 1,
+			actor = 306070,
 			nameColor = "#A9F548FF",
 			say = "原来如此……不愧是{namecode:91}前辈，对战场上的每一个细节都牢记在心！",
 			painting = {
@@ -319,8 +319,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_wuzang_bg9",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			say = "我对这次棋局也是认真的哦。",
 			painting = {
@@ -400,8 +400,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg9",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			say = "至于你，后面还有更重要的地方需要你去呢。",
 			painting = {
@@ -433,8 +433,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_wuzang_bg9",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			say = "呵呵，热身到这里差不多就该结束了。",
 			painting = {
@@ -450,8 +450,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_wuzang_bg9",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			say = "大前辈趁着我们打据点的时候，偷偷封锁了我们的边界，现在是时候去给她造成点困扰了。",
 			painting = {
@@ -480,13 +480,13 @@ return {
 			}
 		},
 		{
-			actor = 302130,
 			nameColor = "#A9F548FF",
+			side = 0,
 			bgName = "bg_wuzang_bg9",
-			hidePaintObj = true,
+			actor = 302130,
 			hideOther = true,
 			actorName = "{namecode:39}&{namecode:5}",
-			side = 0,
+			hidePaintObj = true,
 			say = "了解。\n遵命……{namecode:91}大人！",
 			subActors = {
 				{
@@ -538,8 +538,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_wuzang_bg9",
-			actor = 306070,
 			dir = 1,
+			actor = 306070,
 			nameColor = "#A9F548FF",
 			say = "说不定正因为{namecode:79}有这些设定，{namecode:91}前辈才会把你派去危险的地方哟？",
 			painting = {
@@ -571,8 +571,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_wuzang_bg9",
-			actor = 306070,
 			dir = 1,
+			actor = 306070,
 			nameColor = "#A9F548FF",
 			say = "呵呵，从某种意义上来说，{namecode:79}和{namecode:91}前辈的相性也非常好呢~",
 			painting = {
@@ -588,8 +588,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_wuzang_bg9",
-			actor = 306070,
 			dir = 1,
+			actor = 306070,
 			nameColor = "#A9F548FF",
 			say = "{namecode:91}前辈，切断大前辈与中心据点的作战也让我与{namecode:79}同去吧，不知道在那边会遇到什么危险，两个人也可以相互照料一下。",
 			painting = {
@@ -621,8 +621,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_wuzang_bg9",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			say = "不过你的提案也有道理，两个人要是都进去大前辈想要接触中心据点就没戏了。没问题，{namecode:179}你也去吧。",
 			painting = {
@@ -638,8 +638,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_wuzang_bg9",
-			actor = 306070,
 			dir = 1,
+			actor = 306070,
 			nameColor = "#A9F548FF",
 			say = "遵命，{namecode:91}前辈。",
 			painting = {

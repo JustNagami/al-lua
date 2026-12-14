@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_595",
+			side = 2,
+			bgm = "battle-thechariotvii",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "此起彼伏的爆炸声中，仿佛更加凝实的红黑色的巨兽对陷入其中的猎物发出了怒涛般的攻击。",
-			bgm = "battle-thechariotvii",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -29,9 +29,9 @@ return {
 			},
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = true
 				}
 			},
 			typewriter = {
@@ -69,32 +69,32 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_598",
-			factiontag = "撒丁教国",
 			dir = 1,
+			factiontag = "撒丁教国",
 			actor = 699010,
+			bgName = "star_level_bg_598",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "终于，反攻之时已到——",
 			effects = {
 				{
-					active = false,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = false
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

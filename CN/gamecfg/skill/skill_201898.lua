@@ -100,8 +100,8 @@ return {
 			}
 		}
 	},
-	id = 201898,
-	name = "2026年信标BOSS 萨拉托加meta 弹条与舰载机",
 	cd = 0,
-	painting = "salatuojia_alter"
+	name = "2026年信标BOSS 萨拉托加meta 弹条与舰载机",
+	painting = "salatuojia_alter",
+	id = 201898
 }

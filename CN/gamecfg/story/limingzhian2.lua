@@ -1,20 +1,20 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "LIMINGZHIAN2",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "LIMINGZHIAN2",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "铁血控制区·某处镜面海域内 ",
 			side = 2,
 			bgName = "bg_tiexuejingmian",
 			dir = 1,
 			bgm = "story-6",
+			say = "铁血控制区·某处镜面海域内 ",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -42,8 +42,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "位置丝毫不差，防御设施也很弱，没想到我们在铁血里还有这么厉害的情报员啊~",
 			typewriter = {
@@ -75,8 +75,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "没有没有！只是稍微有点时光穿越感，想到了点以前的事有些感慨而已。",
 			typewriter = {
@@ -108,8 +108,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "是啊~铁血从最开始就一直都是……该怎么说好呢。",
 			typewriter = {
@@ -157,8 +157,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "各大阵营的主要损失都源于塞壬的初期突袭，只有铁血是在初期几乎无损的情况下贸然对不知底细的塞壬发动进攻结果弄得损失惨重的……",
 			typewriter = {
@@ -174,8 +174,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "然后各大阵营一起成立碧蓝航线，度过了一段一同战斗的时光。",
 			typewriter = {
@@ -191,8 +191,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "之后铁血又离了碧蓝航线成立了赤色中轴，几年后与我们开战。",
 			typewriter = {
@@ -208,8 +208,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "再之后最近由于NA海域的共同威胁与我们停战。",
 			typewriter = {
@@ -225,8 +225,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "现在我们又因为其他原因偷偷在停火协议期间发起进攻行动……",
 			typewriter = {
@@ -274,8 +274,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "你就没有这种感觉么？",
 			typewriter = {
@@ -291,8 +291,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "现在经历过并肩战斗时光的人越来越少了，有些老朋友退役，有些就根本没有得到「舰船化」的机会……",
 			typewriter = {
@@ -308,8 +308,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "再之后来的人从最初认知上见到的就是一个分裂的碧蓝航线。",
 			typewriter = {
@@ -325,8 +325,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "真是完·全被塞壬耍得团团转……你说我们真的有重新联合的机会么？",
 			typewriter = {
@@ -390,8 +390,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "感觉你暗有所指——",
 			typewriter = {
@@ -455,8 +455,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "怎么啦，有所发现么？",
 			typewriter = {
@@ -485,9 +485,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
+			dir = 1,
 			say = "在海域中心设施中的巨大的龙门吊下，一艘老旧的破冰船静静地躺在船坞中。",
 			typewriter = {
 				speed = 0.05,
@@ -502,8 +502,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "……？！！这艘是米高扬号破冰船？！",
 			typewriter = {
@@ -519,8 +519,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "它不是早就在任务中失踪了么，怎么会在这里？！",
 			typewriter = {
@@ -568,8 +568,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "唔……船身看起来完好无损，没有经过激烈战斗的感觉。",
 			typewriter = {
@@ -585,8 +585,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "在无抵抗的情况下被铁血……不对，被塞壬运送过来的？！",
 			typewriter = {
@@ -602,8 +602,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "没想到几年过去了，居然能在这里看到那场“失败行动”留下的痕迹……",
 			typewriter = {
@@ -635,8 +635,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "……现在在这里么？",
 			typewriter = {
@@ -684,8 +684,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "那是自然的！一定要调查出那次行动中究竟发生了什么事！",
 			typewriter = {
@@ -701,9 +701,9 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tiexuejingmian",
-			actor = 702029,
 			dir = 1,
 			blackBg = true,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "走吧，我们返航！",
 			typewriter = {

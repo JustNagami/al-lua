@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"真实与伪饰的她\n\n<size=45>一 意外的约会申请</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "港区·指挥室",
+			bgName = "bg_story_task_2",
 			bgm = "story-richang-1",
+			say = "港区·指挥室",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "午后的阳光透过玻璃窗，在办公桌上铺开一片慵懒的金色。",
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "我正准备打开下一份待批阅的文件，轻缓的敲门声便响了起来。",
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "德文郡端着银质托盘走进来，新烤甜甜圈的暖甜香气随着她的步伐在空气中飘散。",
@@ -97,10 +97,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "您已经持续工作很久了。作为您的贴身女仆，我认为适时的休息和补充能量是保持高效必不可少的一环。",
 			typewriter = {
 				speed = 0.05,
@@ -111,10 +111,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这些甜甜圈是我调整了七次配方后的成品，您愿意……担任它的第一位品鉴师吗？",
 			typewriter = {
 				speed = 0.05,
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "德文郡将托盘轻轻放在桌上，里面叠放着几块淋着琥珀色糖浆的甜甜圈。",
@@ -149,10 +149,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "另外，请您审阅这份……《指挥官专属身心放松特别企划书》。",
 			typewriter = {
 				speed = 0.05,
@@ -160,8 +160,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "她从女仆裙的口袋中取出一张申请书放在我面前。",
@@ -187,10 +187,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "通俗地说，是约会申请。指挥官，您已经连续工作一个月了。",
 			typewriter = {
 				speed = 0.05,
@@ -201,10 +201,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我认为，一位优秀的贴身女仆不仅应该管理您的日常生活，更应负责规划您的幸福体验。",
 			typewriter = {
 				speed = 0.05,
@@ -215,10 +215,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "为此，我设计了一场包含多重情境体验的特别行程。",
 			typewriter = {
 				speed = 0.05,
@@ -226,8 +226,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "她的语气礼貌而专业，但眼眸里闪烁着些许不同寻常的光彩。",
@@ -240,10 +240,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当然，如果您明日已有其他安排……",
 			typewriter = {
 				speed = 0.05,
@@ -264,10 +264,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "听起来很有趣，我很期待你的安排。",
 			typewriter = {
 				speed = 0.05,
@@ -293,10 +293,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "其他事情可以稍后处理，我也很好奇你会准备怎样的行程。",
 			typewriter = {
 				speed = 0.05,
@@ -322,10 +322,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么，您明天的时间就交由我全权打理了，我会妥善协调所有事务的。",
 			typewriter = {
 				speed = 0.05,
@@ -333,8 +333,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "她微微弯腰行礼，嘴角勾起一个标准的、却又带着些许深意的微笑。",
@@ -347,10 +347,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "请您暂且忘掉工作，准备享受一场……专为您上演的“剧目”吧。",
 			typewriter = {
 				speed = 0.05,
@@ -361,26 +361,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "按照约定，就是今天了……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -388,8 +388,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "指挥室内空无一人，唯有办公桌中央静置着一封金色的信件。",
@@ -412,8 +412,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "我拆开信封，里面是一张标注了三个地点的港区地图。",
@@ -436,8 +436,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "我正准备按照地图上的内容前往第一个地点，突然一张卡片从信封里掉了出来。",
@@ -447,9 +447,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_story_task_2",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_story_task_2",
 			spacing = 30,
 			rectMargin = {
 				100,

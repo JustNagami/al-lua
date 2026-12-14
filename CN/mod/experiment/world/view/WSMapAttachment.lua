@@ -3,13 +3,13 @@ local var_0_0 = class("WSMapAttachment", import(".WSMapTransform"))
 var_0_0.Fields = {
 	cell = "table",
 	lurkTimer = "table",
+	isInit = "boolean",
 	map = "table",
-	isFighting = "boolean",
 	attachment = "table",
 	twTimer = "userdata",
-	twBreathId = "number",
+	isFighting = "boolean",
 	spineChar = "table",
-	isInit = "boolean"
+	twBreathId = "number"
 }
 var_0_0.Listeners = {
 	onUpdate = "Update"

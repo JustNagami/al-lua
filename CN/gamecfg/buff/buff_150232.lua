@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_1_T_1",
-				number = 0.1
+				number = 0.1,
+				attr = "DMG_FROM_TAG_1_T_1"
 			}
 		},
 		{
@@ -18,8 +18,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_1_T_20",
-				number = 0.1
+				number = 0.1,
+				attr = "DMG_FROM_TAG_1_T_20"
 			}
 		},
 		{
@@ -29,8 +29,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_1_T_21",
-				number = 0.1
+				number = 0.1,
+				attr = "DMG_FROM_TAG_1_T_21"
 			}
 		}
 	},
@@ -43,8 +43,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_1",
-					number = 0.1
+					number = 0.1,
+					attr = "DMG_FROM_TAG_1_T_1"
 				}
 			},
 			{
@@ -54,8 +54,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_20",
-					number = 0.1
+					number = 0.1,
+					attr = "DMG_FROM_TAG_1_T_20"
 				}
 			},
 			{
@@ -65,45 +65,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_21",
-					number = 0.1
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_1",
-					number = 0.111
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_20",
-					number = 0.111
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_21",
-					number = 0.111
+					number = 0.1,
+					attr = "DMG_FROM_TAG_1_T_21"
 				}
 			}
 		}
@@ -117,8 +80,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_1",
-					number = 0.122
+					number = 0.111,
+					attr = "DMG_FROM_TAG_1_T_1"
 				}
 			},
 			{
@@ -128,8 +91,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_20",
-					number = 0.122
+					number = 0.111,
+					attr = "DMG_FROM_TAG_1_T_20"
 				}
 			},
 			{
@@ -139,8 +102,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_21",
-					number = 0.122
+					number = 0.111,
+					attr = "DMG_FROM_TAG_1_T_21"
 				}
 			}
 		}
@@ -154,8 +117,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_1",
-					number = 0.133
+					number = 0.122,
+					attr = "DMG_FROM_TAG_1_T_1"
 				}
 			},
 			{
@@ -165,8 +128,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_20",
-					number = 0.133
+					number = 0.122,
+					attr = "DMG_FROM_TAG_1_T_20"
 				}
 			},
 			{
@@ -176,8 +139,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_21",
-					number = 0.133
+					number = 0.122,
+					attr = "DMG_FROM_TAG_1_T_21"
 				}
 			}
 		}
@@ -191,8 +154,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_1",
-					number = 0.144
+					number = 0.133,
+					attr = "DMG_FROM_TAG_1_T_1"
 				}
 			},
 			{
@@ -202,8 +165,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_20",
-					number = 0.144
+					number = 0.133,
+					attr = "DMG_FROM_TAG_1_T_20"
 				}
 			},
 			{
@@ -213,8 +176,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_21",
-					number = 0.144
+					number = 0.133,
+					attr = "DMG_FROM_TAG_1_T_21"
 				}
 			}
 		}
@@ -228,8 +191,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_1",
-					number = 0.155
+					number = 0.144,
+					attr = "DMG_FROM_TAG_1_T_1"
 				}
 			},
 			{
@@ -239,8 +202,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_20",
-					number = 0.155
+					number = 0.144,
+					attr = "DMG_FROM_TAG_1_T_20"
 				}
 			},
 			{
@@ -250,8 +213,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_21",
-					number = 0.155
+					number = 0.144,
+					attr = "DMG_FROM_TAG_1_T_21"
 				}
 			}
 		}
@@ -265,8 +228,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_1",
-					number = 0.166
+					number = 0.155,
+					attr = "DMG_FROM_TAG_1_T_1"
 				}
 			},
 			{
@@ -276,8 +239,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_20",
-					number = 0.166
+					number = 0.155,
+					attr = "DMG_FROM_TAG_1_T_20"
 				}
 			},
 			{
@@ -287,8 +250,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_21",
-					number = 0.166
+					number = 0.155,
+					attr = "DMG_FROM_TAG_1_T_21"
 				}
 			}
 		}
@@ -302,8 +265,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_1",
-					number = 0.177
+					number = 0.166,
+					attr = "DMG_FROM_TAG_1_T_1"
 				}
 			},
 			{
@@ -313,8 +276,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_20",
-					number = 0.177
+					number = 0.166,
+					attr = "DMG_FROM_TAG_1_T_20"
 				}
 			},
 			{
@@ -324,8 +287,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_21",
-					number = 0.177
+					number = 0.166,
+					attr = "DMG_FROM_TAG_1_T_21"
 				}
 			}
 		}
@@ -339,8 +302,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_1",
-					number = 0.188
+					number = 0.177,
+					attr = "DMG_FROM_TAG_1_T_1"
 				}
 			},
 			{
@@ -350,8 +313,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_20",
-					number = 0.188
+					number = 0.177,
+					attr = "DMG_FROM_TAG_1_T_20"
 				}
 			},
 			{
@@ -361,8 +324,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_21",
-					number = 0.188
+					number = 0.177,
+					attr = "DMG_FROM_TAG_1_T_21"
 				}
 			}
 		}
@@ -376,8 +339,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_1",
-					number = 0.2
+					number = 0.188,
+					attr = "DMG_FROM_TAG_1_T_1"
 				}
 			},
 			{
@@ -387,8 +350,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_20",
-					number = 0.2
+					number = 0.188,
+					attr = "DMG_FROM_TAG_1_T_20"
 				}
 			},
 			{
@@ -398,15 +361,52 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_21",
-					number = 0.2
+					number = 0.188,
+					attr = "DMG_FROM_TAG_1_T_21"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 0.2,
+					attr = "DMG_FROM_TAG_1_T_1"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 0.2,
+					attr = "DMG_FROM_TAG_1_T_20"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 0.2,
+					attr = "DMG_FROM_TAG_1_T_21"
+				}
+			}
+		}
+	},
 	time = 5,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

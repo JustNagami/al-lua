@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_605",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "午休铃刚响过不久，在教室众人视线包围中的玛丽亚忽然消失了。",
+			NextIcon = 1,
 			bgm = "story-richang-afterschool",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "午休铃刚响过不久，在教室众人视线包围中的玛丽亚忽然消失了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -26,8 +26,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_605",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -41,10 +41,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_605",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "转校生同学……？你为什么会来这里……",
 			typewriter = {
@@ -53,8 +53,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_605",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -68,10 +68,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_605",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我想找地方吃午饭，打扰到你了么？",
 			typewriter = {
 				speed = 0.05,
@@ -82,10 +82,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_605",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "没有……我们可以一起吃……",
 			typewriter = {
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_605",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_605",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -118,13 +118,13 @@ return {
 			}
 		},
 		{
-			actor = 705110,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_605",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_605",
+			dir = 1,
+			actor = 705110,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "……那是你带的午餐？",
 			typewriter = {
 				speed = 0.05,
@@ -135,10 +135,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_605",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，就是些普通的家常菜。",
 			typewriter = {
 				speed = 0.05,
@@ -149,10 +149,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_605",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "普通……吗。",
 			typewriter = {
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_605",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -176,10 +176,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_605",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "你的便当闻起来，和我平常吃的不太一样。",
 			typewriter = {
@@ -191,10 +191,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_605",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "要尝尝看么？",
 			typewriter = {
 				speed = 0.05,
@@ -202,8 +202,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_605",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -217,10 +217,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_605",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "因为担心有毒，我之前从来没吃过皇宫外的料理……",
 			typewriter = {
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_605",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -244,10 +244,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_605",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "唔……调味并不复杂，但比我想的还好吃。",
 			typewriter = {
@@ -256,13 +256,13 @@ return {
 			}
 		},
 		{
-			actor = 705110,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_605",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_605",
+			dir = 1,
+			actor = 705110,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "很新鲜的感觉……和我见过的那些宴席料理都不一样。",
 			typewriter = {
 				speed = 0.05,
@@ -273,10 +273,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_605",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "喜欢么？",
 			typewriter = {
 				speed = 0.05,
@@ -284,13 +284,13 @@ return {
 			}
 		},
 		{
-			actor = 705110,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_605",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_605",
+			dir = 1,
+			actor = 705110,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "……嗯。",
 			typewriter = {
 				speed = 0.05,
@@ -298,8 +298,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_605",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -310,13 +310,13 @@ return {
 			}
 		},
 		{
-			actor = 705110,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_605",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_605",
+			dir = 1,
+			actor = 705110,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "既然如此，交换。",
 			typewriter = {
 				speed = 0.05,
@@ -327,10 +327,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_605",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "这次是我特许的，别人可没有这种资格……",
 			typewriter = {
@@ -339,8 +339,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_605",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -351,8 +351,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_605",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -366,10 +366,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_605",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "好吃……你之后还能带便当上来吃吗，我可以继续和你交换！",
 			typewriter = {
@@ -378,8 +378,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_605",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -393,10 +393,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_605",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "咳咳……只是因为，只有你的便当我可以放心大胆地吃下……",
 			typewriter = {
@@ -408,10 +408,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_605",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 705110,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "而且有你在这里交换便当的话，午餐时间也没那么难熬了……",
 			typewriter = {

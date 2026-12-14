@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO3005",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO3005",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 19903,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_Anchorage_other/drom3d_Anchorage_hello5",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "太好了！{dorm3d}……来和安克雷奇……一起玩了！今天，安克雷奇，又能和{dorm3d}……一起！嘿嘿，要玩什么呢……",
-			voice = "event:/dorm/drom3d_Anchorage_other/drom3d_Anchorage_hello5",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

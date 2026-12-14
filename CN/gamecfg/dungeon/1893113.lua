@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-75,
 				20,
@@ -226,17 +226,17 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 1.5,
+									switchType = 1,
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 1.5,
 									setAI = 20006
 								},
 								{
+									switchType = 1,
 									switchParam = 7,
 									switchTo = 2,
 									index = 1,
-									switchType = 1,
 									setAI = 70252,
 									addBuff = {
 										201292
@@ -247,10 +247,10 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 2,
 									switchTo = 3,
 									index = 2,
-									switchParam = 2,
+									switchType = 1,
 									setAI = 70284,
 									addWeapon = {},
 									removeWeapon = {
@@ -259,10 +259,10 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 9,
 									switchTo = 4,
 									index = 3,
-									switchParam = 9,
+									switchType = 1,
 									setAI = 70285,
 									addWeapon = {
 										3243105,
@@ -270,9 +270,9 @@ return {
 									}
 								},
 								{
-									index = 4,
-									switchParam = 1,
 									switchTo = 5,
+									switchParam = 1,
+									index = 4,
 									switchType = 1,
 									addBuff = {
 										201292
@@ -283,10 +283,10 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 18,
 									switchTo = 6,
 									index = 5,
-									switchParam = 18,
+									switchType = 1,
 									setAI = 75025,
 									addWeapon = {
 										3243107,
@@ -295,10 +295,10 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 1.5,
 									switchTo = 1,
 									index = 6,
-									switchParam = 1.5,
+									switchType = 1,
 									setAI = 70188,
 									removeWeapon = {
 										3243107,
@@ -361,11 +361,11 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 180,
+									switchType = 1,
 									dive = "STATE_RAID",
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 180,
 									setAI = 20009
 								}
 							}

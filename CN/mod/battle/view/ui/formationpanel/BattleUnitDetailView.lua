@@ -28,9 +28,9 @@ var_0_6.PrimalAttr = {
 	"velocity"
 }
 var_0_6.BaseEnhancement = {
-	damageRatioByCannon = "damage/damageRatioByCannon",
-	injureRatioByBulletTorpedo = "injure/injureRatioByBulletTorpedo",
 	damageRatioByBulletTorpedo = "damage/damageRatioByBulletTorpedo",
+	injureRatioByBulletTorpedo = "injure/injureRatioByBulletTorpedo",
+	damageRatioByCannon = "damage/damageRatioByCannon",
 	injureRatioByCannon = "injure/injureRatioByCannon",
 	damageRatioBullet = "damage/damageRatioBullet",
 	injureRatio = "injure/injureRatio",

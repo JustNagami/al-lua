@@ -9,9 +9,9 @@ return {
 			bgName = "star_level_bg_504",
 			factiontag = "？？？",
 			dir = 1,
-			actorName = "？？？",
 			bgm = "story-temepest-2",
 			nameColor = "#FF9B93",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "嘶——吼————",
 			typewriter = {
@@ -19,17 +19,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "fengfan_haigu_boss01",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.75
@@ -72,12 +72,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -168,28 +168,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "story-tempest-marching",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "众人满舵鼓帆，终于成功摆脱了追击。",
-			bgm = "story-tempest-marching",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -197,8 +197,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "不过在形势安全后，船团依然在这片海域徘徊着。",
@@ -253,11 +253,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "说不定她是偷偷逃跑的呢……",
@@ -327,11 +327,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "只是敌人那么强，我们总得先商量个办法！",
@@ -341,8 +341,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "在“伟大的皇家财富”号上的舰长们争论不休时，海域中的局势却陡然发生了变化。",
@@ -352,28 +352,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_jufengv2_cg1",
+			side = 2,
+			bgm = "theme-ganjisawai",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "轰隆——轰隆——",
-			bgm = "theme-ganjisawai",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -381,8 +381,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg1",
 			hidePaintObj = true,
 			say = "震耳欲聋的炮轰声划破巨浪，一艘巨大而华丽的战舰自海雾之中冲出。",
@@ -392,8 +392,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg1",
 			hidePaintObj = true,
 			say = "数百门火炮怒吼着，喷涂出滚滚硝烟和炽热的铁弹。",
@@ -403,8 +403,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg1",
 			hidePaintObj = true,
 			say = "在绝对火力的压制下，在其身后追击而来的幽灵舰队与骸骨兽军团顷刻间灰飞烟灭。",
@@ -574,8 +574,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg1",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -603,8 +603,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg1",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -615,8 +615,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg1",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -677,9 +677,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg1",
 			factiontag = "浮动宝库",
 			dir = 1,
 			actor = 9600070,
@@ -693,9 +693,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg1",
 			factiontag = "浮动宝库",
 			dir = 1,
 			actor = 9600070,
@@ -709,27 +709,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_504",
 			say = "扑通——扑通——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -737,8 +737,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "两个小小的身影被抛入了空中。",
@@ -748,11 +748,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哇——！！",
@@ -762,13 +762,13 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "？？？",
 			dir = 1,
 			actor = 9600110,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "唔哇——！好高——！",
 			typewriter = {
@@ -777,8 +777,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "维达以一条完美的抛物线轨迹“扑通”一下撞在甲板上。",
@@ -788,8 +788,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "另一个小身影则稳稳当当地落在了我的身边。",
@@ -799,13 +799,13 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "？？？",
 			dir = 1,
 			actor = 9600110,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "嘿嘿~海豚号，完美落地！",
 			typewriter = {
@@ -844,11 +844,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没事，敌人发动袭击后不久，我就被那个女人给救了……",
@@ -888,11 +888,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呃……特米娜露的话……",
@@ -1105,8 +1105,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "大船开始转向，准备离开这片海域。",
@@ -1174,8 +1174,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "巨舰掉头，很快便消失在海雾之中。",
@@ -1185,11 +1185,11 @@ return {
 			}
 		},
 		{
-			actor = 9600020,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "云墙守卫",
 			dir = 1,
+			actor = 9600020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……怎么女神教会的人也是这样，一个两个脑子里都是寻宝。",
@@ -1271,11 +1271,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "如果要追上去的话，现在可得立刻加速了哦！",
@@ -1401,11 +1401,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "好，那我们就调整航线前往青春之泉的遗迹吧。",
@@ -1445,8 +1445,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1470,8 +1470,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

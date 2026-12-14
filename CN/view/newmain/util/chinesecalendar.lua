@@ -247,9 +247,9 @@ end
 
 function var_0_0.CalDate(arg_2_0, arg_2_1, arg_2_2)
 	local var_2_0 = {
-		day = 0,
-		month = 0,
 		leap = false,
+		month = 0,
+		day = 0,
 		year = arg_2_0
 	}
 

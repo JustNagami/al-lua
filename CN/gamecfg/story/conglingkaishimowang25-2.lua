@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			bgName = "bg_mmorpg_cg3",
+			mode = 1,
 			bgm = "theme-shallowoftheworld",
 			sequence = {
 				{
@@ -14,17 +14,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "巨炎龙",
+			side = 2,
 			bgName = "bg_mmorpg_cg3",
 			nameColor = "#FF9B93",
 			say = "吼————————！",
@@ -75,8 +75,8 @@ return {
 			bgName = "bg_mmorpg_cg3",
 			factiontag = "传说级格斗家",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "{namecode:6:绫波}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "好硬的盔甲……跃动飞踢二连击——！",
 			painting = {
@@ -89,8 +89,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_mmorpg_cg3",
 			factiontag = "传说级魔法师",
 			dir = 1,
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_mmorpg_cg3",
 			factiontag = "传说级战士",
 			dir = 1,
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "巨炎龙",
+			side = 2,
 			bgName = "bg_mmorpg_cg3",
 			nameColor = "#FF9B93",
 			say = "吼————————！",
@@ -168,8 +168,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_mmorpg_cg3",
 			factiontag = "传说级战士",
 			dir = 1,
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_mmorpg_cg3",
 			factiontag = "传说级勇者",
 			dir = 1,
@@ -204,8 +204,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_mmorpg_cg3",
 			factiontag = "勇者",
 			dir = 1,
@@ -227,8 +227,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_mmorpg_cg3",
 			factiontag = "药剂师",
 			dir = 1,
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_mmorpg_cg3",
 			factiontag = "药剂师",
 			dir = 1,
@@ -268,8 +268,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_mmorpg_cg3",
 			say = "战场的后方，我在通过属性面板监控着战况。",
 			typewriter = {
@@ -277,17 +277,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -295,8 +295,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_mmorpg_cg3",
 			say = "小队当前的战斗力完全有能力消灭巨炎龙。",
 			typewriter = {
@@ -305,8 +305,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_mmorpg_cg3",
 			say = "但这头狡猾的巨龙总会利用下级魔物干扰战场，制造间隙对自己进行回复。",
 			typewriter = {
@@ -315,8 +315,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_mmorpg_cg3",
 			say = "战斗陷入了僵局。",
 			typewriter = {
@@ -325,8 +325,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "圣女贞德",
+			side = 2,
 			bgName = "bg_mmorpg_cg3",
 			factiontag = "神圣教会圣女",
 			dir = 1,
@@ -354,8 +354,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "圣女贞德",
+			side = 2,
 			bgName = "bg_mmorpg_cg3",
 			factiontag = "神圣教会圣女",
 			dir = 1,
@@ -425,8 +425,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "圣女贞德",
+			side = 2,
 			bgName = "bg_mmorpg_cg3",
 			factiontag = "神圣教会圣女",
 			dir = 1,
@@ -484,8 +484,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "巨炎龙",
+			side = 2,
 			bgName = "bg_mmorpg_cg3",
 			nameColor = "#FF9B93",
 			say = "吼————————？！！",
@@ -522,8 +522,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_mmorpg_cg3",
 			say = "突如其来的爆炸物之雨，显然不在巨炎龙的预料之内。",
 			typewriter = {
@@ -531,17 +531,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -549,8 +549,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_mmorpg_cg3",
 			say = "它慌乱的进行着躲避，错过了自我回复的机会。",
 			typewriter = {
@@ -559,8 +559,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_mmorpg_cg3",
 			say = "很可惜，战场的平衡一旦被打破，优势的一方就会如洪水一般将另一方吞噬。",
 			typewriter = {
@@ -569,8 +569,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_mmorpg_cg3",
 			say = "又过了几个回合，巨炎龙就彻底倒下了。",
 			typewriter = {
@@ -581,9 +581,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_176",
 			factiontag = "传说级战士",
 			dir = 1,
+			bgName = "star_level_bg_176",
 			bgm = "ryza-az-theme",
 			actor = 431232,
 			nameColor = "#A9F548FF",
@@ -598,17 +598,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -659,11 +659,11 @@ return {
 			}
 		},
 		{
-			actor = 131171,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "传说级魔法师",
 			dir = 1,
+			actor = 131171,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "拉菲记得……以前也有人问过这个问题。",
@@ -715,11 +715,11 @@ return {
 			}
 		},
 		{
-			actor = 201217,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "传说级勇者",
 			dir = 1,
+			actor = 201217,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "就像今天一样与诸位并肩战斗一样。",
@@ -794,9 +794,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_176",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			bgName = "star_level_bg_176",
 			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "永别了，传说中的英雄们……",
@@ -809,17 +809,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -839,11 +839,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "等等，指挥官，你忘了一件重要的事情啊！",
@@ -869,11 +869,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "是啊！现在哪里是休息的时候，我们还有一整座巨龙的宝库要搜刮呢！",

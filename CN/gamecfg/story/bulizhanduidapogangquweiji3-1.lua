@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "story-battle-16bit-sfc",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在输入了密码后，位于阿卡西塔的地下区域的蜂巢基地为布里三姐妹敞开了大门。",
-			bgm = "story-battle-16bit-sfc",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "顺着地图一路前进，三姐妹很快来到了一处被标注为“餐厅”的区域——",
@@ -44,29 +44,29 @@ return {
 			}
 		},
 		{
-			actor = 100020,
-			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 100020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "姐姐们，我们是不是走错了burin？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -87,12 +87,12 @@ return {
 			}
 		},
 		{
-			actor = 100000,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100000,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔，确实怎么看都不像餐厅呢……buli！姐姐妹妹快看我从箱子里发现了什么buli！",
 			typewriter = {
 				speed = 0.05,
@@ -100,8 +100,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -188,12 +188,12 @@ return {
 			}
 		},
 		{
-			actor = 100010,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "燃烧吧，我的黄金（Golden）之魂purin！",
 			typewriter = {
 				speed = 0.05,
@@ -201,8 +201,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -213,8 +213,8 @@ return {
 		{
 			expression = 0,
 			side = 2,
-			bgName = "star_level_bg_148",
 			dir = 1,
+			bgName = "star_level_bg_148",
 			bgm = "login-2022401us",
 			actor = 100011,
 			nameColor = "#A9F548FF",
@@ -225,17 +225,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -243,13 +243,13 @@ return {
 			}
 		},
 		{
-			actor = 100020,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_148",
-			actorName = "泛用型布里&特装型布里MKIII",
-			dir = 1,
 			hideOther = true,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			actor = 100020,
+			actorName = "泛用型布里&特装型布里MKIII",
 			hidePaintObj = true,
 			say = "姐姐buli！\n姐姐burin！",
 			typewriter = {
@@ -271,10 +271,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 100011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这里就交给我purin！",
 			typewriter = {
 				speed = 0.05,
@@ -285,10 +285,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 100011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你们快走，不要停下来啊purin！",
 			typewriter = {
 				speed = 0.05,
@@ -296,8 +296,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -306,8 +306,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "于是，布里三姐妹战队的大姐试作型布里MKII留在了此处，却为姐妹们开辟了继续前进的道路——",

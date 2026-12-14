@@ -1,15 +1,15 @@
 return {
-	id = "WORLD205A",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD205A",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
-			side = 2,
-			bgm = "story-french1",
 			say = "NA海域核心区域外围·第二处前进基地作业海域",
+			side = 2,
+			dir = 1,
+			bgm = "story-french1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -20,12 +20,12 @@ return {
 			}
 		},
 		{
-			actor = 202110,
 			side = 2,
-			nameColor = "#a9f548",
-			say = "大家注意，就是这里了！只要在向前接近一点点，你们看————",
 			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			actor = 202110,
+			nameColor = "#a9f548",
+			say = "大家注意，就是这里了！只要在向前接近一点点，你们看————",
 			flashN = {
 				color = {
 					1,
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "爱丁堡突然向着前方看起来毫无异状的海面上空开了一炮。",
 			typewriter = {
 				speed = 0.05,
@@ -101,12 +101,12 @@ return {
 			}
 		},
 		{
-			actor = 202110,
 			side = 2,
-			nameColor = "#a9f548",
-			say = "还不只这样哦，我用相同的角度在相同的位置再开一炮，大家看————",
 			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			actor = 202110,
+			nameColor = "#a9f548",
+			say = "还不只这样哦，我用相同的角度在相同的位置再开一炮，大家看————",
 			flashN = {
 				color = {
 					1,
@@ -216,9 +216,9 @@ return {
 		{
 			expression = 14,
 			side = 2,
+			dir = 1,
 			actor = 203040,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "所以这次真的不是我想摸鱼哦！出现这种异常状况，浮船坞的很多机能都无法正常运作了，搭建工作根本无法顺利展开。",
 			typewriter = {
 				speed = 0.05,
@@ -230,8 +230,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -273,8 +273,8 @@ return {
 			expression = 9,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 203040,
 			dir = 1,
+			actor = 203040,
 			say = "这么说...果然......不再进去一次不行么...？",
 			typewriter = {
 				speed = 0.05,

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_181",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "休息日的午后，我来到游乐园，打算久违地放松一下身心。",
+			bgName = "star_level_bg_181",
 			bgm = "story-richang-1",
+			say = "休息日的午后，我来到游乐园，打算久违地放松一下身心。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "就在这时，一栋此前从未见过的建筑吸引了我的注意。",
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "建筑入口处，一块破烂的木牌上歪歪扭扭地写着这样几个字：",
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "“白夜山庄——划时代的恐怖怪谈之地！超刺激！超可怕！”",
@@ -101,10 +101,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一直以来，人们都没能真正理解怪谈的可怕之处……但现在，一切都不一样了！",
 			typewriter = {
 				speed = 0.05,
@@ -115,10 +115,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我运用超大场地，超多预算，再加上我无与伦比的怪谈天赋——",
 			typewriter = {
 				speed = 0.05,
@@ -142,10 +142,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "现在正在绝赞测试中哦~！",
 			typewriter = {
 				speed = 0.05,
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "{namecode:559:莫里茨亲王}天花乱坠的夸张描述，确实让我对这个“逃生游戏”有了兴趣。",
@@ -206,10 +206,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官的眼神我看懂了哦~现在请跟我来吧~",
 			typewriter = {
 				speed = 0.05,
@@ -230,28 +230,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_670",
+			bgm = "theme-hospitalnight-mystic",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "{namecode:559:莫里茨亲王}牵起我的手，拉着我走进建筑内部。从内部装饰来看，这里似乎是一间小诊所的接待处。",
-			bgm = "theme-hospitalnight-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -259,8 +259,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			hidePaintObj = true,
 			say = "昏暗的灯光中，她将一张病床推到了我的身边。",
@@ -273,10 +273,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官准备好了的话，就请戴上眼罩，躺上来吧~",
 			typewriter = {
 				speed = 0.05,
@@ -287,10 +287,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_670",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "接下来，我将带你前往传说中的——白夜山庄病院……",
 			typewriter = {
 				speed = 0.05,
@@ -311,19 +311,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "在一片漆黑中，我失去了对所在位置的判断力，就这样不知道过了多久……",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			blackBg = true,
 			bgm = "theme-hospitalnight-mystic",
+			blackBg = true,
+			say = "在一片漆黑中，我失去了对所在位置的判断力，就这样不知道过了多久……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -331,8 +331,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "伴随着一阵嘎吱作响的开门声，两道高跟鞋踩在地面上的清脆脚步声，一前一后地朝我逼近。",
@@ -342,8 +342,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？？",
+			side = 2,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
@@ -354,8 +354,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_baiye_cg1",
 			mode = 1,
+			bgName = "bg_baiye_cg1",
 			sequence = {
 				{
 					"",
@@ -363,9 +363,9 @@ return {
 				}
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -373,8 +373,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_baiye_cg1",
 			hidePaintObj = true,
 			say = "眼罩被摘了下来，在用几秒钟适应了眼前的景象之后，我终于看清了……",
@@ -384,8 +384,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "华丽",
+			side = 2,
 			bgName = "bg_baiye_cg1",
 			factiontag = "院长",
 			dir = 1,
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "普利茅斯",
+			side = 2,
 			bgName = "bg_baiye_cg1",
 			factiontag = "护士长",
 			dir = 1,
@@ -412,8 +412,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "华丽",
+			side = 2,
 			bgName = "bg_baiye_cg1",
 			factiontag = "院长",
 			dir = 1,
@@ -426,8 +426,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "华丽",
+			side = 2,
 			bgName = "bg_baiye_cg1",
 			factiontag = "院长",
 			dir = 1,
@@ -440,27 +440,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_baiye_cg2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_baiye_cg2",
 			say = "华丽动作利落地拉上了我们之间的床帘，帘后传来一阵窸窸窣窣的轻响，没过多久，床帘便再次被拉开。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -468,8 +468,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "普利茅斯",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "护士长",
 			dir = 1,
@@ -495,8 +495,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "华丽",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "院长",
 			dir = 1,
@@ -509,8 +509,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "华丽",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "院长",
 			dir = 1,
@@ -523,8 +523,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "华丽",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "院长",
 			dir = 1,
@@ -537,8 +537,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "普利茅斯",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "护士长",
 			dir = 1,
@@ -551,8 +551,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "普利茅斯",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "护士长",
 			dir = 1,
@@ -565,8 +565,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "华丽",
+			side = 2,
 			bgName = "bg_baiye_cg2",
 			factiontag = "院长",
 			dir = 1,
@@ -579,8 +579,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

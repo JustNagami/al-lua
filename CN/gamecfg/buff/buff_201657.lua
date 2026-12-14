@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025列克星敦II活动 SP 与变形BOSS生命共享",
 	init_effect = "",
+	name = "2025列克星敦II活动 SP 与变形BOSS生命共享",
+	time = 0,
 	stack = 1,
 	id = 201657,
 	picture = "",
@@ -30,8 +30,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 1
+				number = 1,
+				attr = "injureRatio"
 			}
 		},
 		{

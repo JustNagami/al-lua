@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN12",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN12",
 	fadein = 1.5,
 	scripts = {
 		{
 			portrait = 107090,
 			side = 2,
+			actorName = "一本正经的后辈KP",
 			bgName = "star_level_bg_156",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
 			bgm = "theme-highseasfleet-reborn",
-			actorName = "一本正经的后辈KP",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "虽然管家表面上答应得很干脆，但是你对于她是否真的会配合这一点保持怀疑。",
 			typewriter = {
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -257,9 +257,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "有疑问找{namecode:428:欧根}",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "代理KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你没听错，魅惑术。",
 			typewriter = {
@@ -272,9 +272,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "有疑问找{namecode:428:欧根}",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
 			actorName = "代理KP",
+			optionFlag = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "魅惑术哦。",
 			typewriter = {
@@ -287,9 +287,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "有疑问找{namecode:428:欧根}",
-			nameColor = "#A9F548FF",
-			optionFlag = 3,
 			actorName = "代理KP",
+			optionFlag = 3,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "让我做她的代理，自己跑去机关室玩的那个人。",
 			typewriter = {
@@ -352,11 +352,11 @@ return {
 			}
 		},
 		{
-			actor = 9600021,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "管家的工作是管家",
-			side = 2,
+			actor = 9600021,
 			actorName = "古堡女管家",
 			hidePaintObj = true,
 			say = "在餐厅那里有城堡的简易地图，有需要的话您可以自取。",
@@ -370,9 +370,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "管家的工作是管家",
-			actorName = "古堡女管家",
-			actor = 9600021,
 			nameColor = "#A9F548FF",
+			actor = 9600021,
+			actorName = "古堡女管家",
 			hidePaintObj = true,
 			say = "餐厅的位置在走廊的另一边，原本可以从中庭直接穿过去，不过现在中庭正在翻修，得绕一下。",
 			typewriter = {
@@ -399,9 +399,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "管家的工作是管家",
-			actorName = "古堡女管家",
-			actor = 9600021,
 			nameColor = "#A9F548FF",
+			actor = 9600021,
+			actorName = "古堡女管家",
 			hidePaintObj = true,
 			say = "您很在意这枚袖扣么？",
 			typewriter = {
@@ -422,11 +422,11 @@ return {
 			}
 		},
 		{
-			actor = 9600021,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "管家的工作是管家",
-			side = 2,
+			actor = 9600021,
 			actorName = "古堡女管家",
 			hidePaintObj = true,
 			say = "谢谢。这是大小姐送我礼物……",
@@ -480,9 +480,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "管家的工作是管家",
-			actorName = "古堡女管家",
-			actor = 9600021,
 			nameColor = "#A9F548FF",
+			actor = 9600021,
+			actorName = "古堡女管家",
 			hidePaintObj = true,
 			say = "我还是得再提醒您一下，城堡内部很大，晚上行动的话会有迷路风险，还请小心。",
 			typewriter = {
@@ -495,9 +495,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "管家的工作是管家",
-			actorName = "古堡女管家",
-			actor = 9600021,
 			nameColor = "#A9F548FF",
+			actor = 9600021,
+			actorName = "古堡女管家",
 			hidePaintObj = true,
 			say = "同时，请原谅我再强调一下，卧室一类的非公共区域，请务必在征得房间主人的同意后才能进入。",
 			typewriter = {
@@ -506,11 +506,11 @@ return {
 			}
 		},
 		{
-			actor = 9600021,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "管家的工作是管家",
-			side = 2,
+			actor = 9600021,
 			actorName = "古堡女管家",
 			hidePaintObj = true,
 			say = "那么，大小姐还在等我，您请自便。",
@@ -534,8 +534,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			blackBg = true,
 			effects = {
 				{

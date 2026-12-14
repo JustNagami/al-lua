@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_main_night",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "穿过仓库破洞后，咸涩的海风迎面吹来。远处，废弃灯塔的轮廓终于隐约显现。",
+			bgName = "bg_main_night",
 			bgm = "story-richang-3",
+			say = "穿过仓库破洞后，咸涩的海风迎面吹来。远处，废弃灯塔的轮廓终于隐约显现。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			say = "我伸手拉住了正准备往前冲的她。在通往灯塔的小径上，几束晃动的灯光正在缓缓接近。",
@@ -84,10 +84,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸？那个灯光……难道是有人在附近进行夜间训练吗？！",
 			typewriter = {
 				speed = 0.05,
@@ -98,10 +98,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "糟了糟了！要是被她们发现，明天我绝对会成为港区头条八卦的女主角！",
 			typewriter = {
 				speed = 0.05,
@@ -112,10 +112,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且标题八成会是什么……震惊！某舰船深夜挟持指挥官野外探险，背后真相竟然是——",
 			typewriter = {
 				speed = 0.05,
@@ -126,10 +126,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呜哇，绝对不行！",
 			typewriter = {
 				speed = 0.05,
@@ -150,10 +150,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们退回仓库里躲躲？",
 			typewriter = {
 				speed = 0.05,
@@ -179,10 +179,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们趴在沙滩上装石头？",
 			typewriter = {
 				speed = 0.05,
@@ -208,10 +208,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "对了……这边！指挥官，我们快躲到那块大礁石后面！",
 			typewriter = {
 				speed = 0.05,
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			say = "圣塔菲慌慌张张地拉着我的手，朝沙滩边缘那片巨大的礁石群跑去。",
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			say = "我们贴着海岸上的礁石，屏住呼吸，灯光险些扫到我们。",
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			say = "借着朦胧的月光，圣塔菲忽然打量起了周围的礁石。",
@@ -333,10 +333,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这简直就是天然的绝佳掩体啊！",
 			typewriter = {
 				speed = 0.05,
@@ -412,10 +412,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，只要我们沿着这个弧度一点点挪过去，就能一直躲在死角里！",
 			typewriter = {
 				speed = 0.05,
@@ -439,10 +439,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "喵哈哈~看我的潜行大作战吧！",
 			typewriter = {
 				speed = 0.05,
@@ -450,8 +450,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			say = "圣塔菲得意地拽着我的衣角，借着礁石的掩护，像只横着挪动的小螃蟹一样，带着我小心前进。",
@@ -461,8 +461,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			say = "不久后，终于安全抵达了灯塔下方。",
@@ -514,10 +514,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_main_night",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那是当然~！只要有我在，什么困难都——哇啊——！！！",
 			typewriter = {
 				speed = 0.05,
@@ -525,8 +525,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			shakeTime = 3,
@@ -550,8 +550,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			say = "我下意识伸手去拉她，却反而被她下坠的力道带偏了重心。",
@@ -561,8 +561,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_main_night",
 			hidePaintObj = true,
 			shakeTime = 3,

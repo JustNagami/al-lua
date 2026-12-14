@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "BIHAIGUANGLIN6",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "BIHAIGUANGLIN6",
 	fadein = 1.5,
 	scripts = {
 		{
-			nameColor = "#a9f548",
 			side = 2,
 			bgName = "bg_daofeng_2",
-			say = "龙宫城·外环区",
 			dir = 1,
 			bgmDelay = 1,
 			bgm = "map-longgong",
+			nameColor = "#a9f548",
+			say = "龙宫城·外环区",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -36,10 +36,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 301470,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "那个……我们会不会走得有点远了？",
 			typewriter = {
 				speed = 0.05,
@@ -54,10 +54,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 301480,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "没事没事，反正这里一个人都没有。不信你看啊~",
 			typewriter = {
 				speed = 0.05,
@@ -69,8 +69,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -82,10 +82,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 301480,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "喂————！！！！",
 			typewriter = {
 				speed = 0.05,
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_daofeng_2",
 			dir = 1,
 			say = "{namecode:207}突然朝着远方大喊了一声——",
@@ -120,10 +120,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 301470,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "{namecode:207}！那、那么大声会惊动到别人的…！",
 			typewriter = {
 				speed = 0.05,
@@ -135,8 +135,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -145,8 +145,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_daofeng_2",
 			dir = 1,
 			say = "……除了{namecode:207}的声音在城内回荡外，什么事都没有发生。",
@@ -163,10 +163,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 301480,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "你看，除了我们之外就没别人了吧~这里是不是已经被废弃掉了啊……",
 			typewriter = {
 				speed = 0.05,
@@ -178,8 +178,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_daofeng_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -197,8 +197,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			actor = 303060,
 			dir = 1,
+			actor = 303060,
 			nameColor = "#a9f548",
 			say = "这里是{namecode:62}，我已带领增援舰队抵达龙宫城入口处，请报告你们目前所处位置。",
 			typewriter = {
@@ -214,10 +214,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 301290,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "哎？！{namecode:62}阁下，{namecode:206}小姐还有{namecode:175}阁下都来了？！可我们之前并没有呼叫支援啊。",
 			typewriter = {
 				speed = 0.05,
@@ -268,10 +268,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 301290,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "哎？！要摧毁这么漂亮的龙宫城么？！",
 			typewriter = {
 				speed = 0.05,
@@ -286,8 +286,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			actor = 305140,
 			dir = 1,
+			actor = 305140,
 			nameColor = "#a9f548",
 			say = "（塞壬的机关哎！不摧毁你还想怎么样啊！）",
 			typewriter = {
@@ -357,10 +357,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 301290,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "非常抱歉！我们只是想在龙宫城外围侦察一下的！",
 			typewriter = {
 				speed = 0.05,
@@ -372,8 +372,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -385,10 +385,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 301290,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "没想到前进了这么久依然没有进入中层区域，这座龙宫城也大的太离谱了！",
 			typewriter = {
 				speed = 0.05,
@@ -421,8 +421,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			actor = 303060,
 			dir = 1,
+			actor = 303060,
 			nameColor = "#a9f548",
 			say = "是啊，要想彻底摧毁这座海上浮城的话，单凭随意攻击肯定是不行的。",
 			typewriter = {
@@ -474,8 +474,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			actor = 303060,
 			dir = 1,
+			actor = 303060,
 			nameColor = "#a9f548",
 			say = "嗯……情报是最重要的。我们现在进城跟你们汇合，首先对这座龙宫城来次彻底的侦察吧。",
 			typewriter = {
@@ -506,13 +506,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_daofeng_2",
-			stopbgm = true,
 			dir = 1,
-			say = "轰隆隆隆————",
 			soundeffect = "event:/battle/boom2",
+			stopbgm = true,
+			say = "轰隆隆隆————",
 			dialogShake = {
 				speed = 0.09,
 				x = 10,
@@ -528,12 +528,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_daofeng_2",
-			bgm = "battle-longgong",
-			dir = 1,
 			say = "就在通讯进行时，整座龙宫城突然毫无征兆的剧烈震动起来。",
+			dir = 1,
+			bgm = "battle-longgong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -547,10 +547,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 301290,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "呜哇！海底地震！？",
 			typewriter = {
 				speed = 0.05,
@@ -562,8 +562,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -593,8 +593,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			actor = 307120,
 			dir = 1,
+			actor = 307120,
 			nameColor = "#a9f548",
 			say = "哎？！下、下沉？！要是沉到水下的话岂不是很糟糕？！",
 			typewriter = {
@@ -610,10 +610,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 301290,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "可是这个距离，就算以{namecode:18}的速度也……",
 			typewriter = {
 				speed = 0.05,
@@ -646,8 +646,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			actor = 307120,
 			dir = 1,
+			actor = 307120,
 			nameColor = "#a9f548",
 			say = "结界……？！啊，我发现了！整座龙宫城好像有结界保护着，城内的水位并没有上升哎~",
 			typewriter = {
@@ -663,8 +663,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			actor = 307120,
 			dir = 1,
+			actor = 307120,
 			nameColor = "#a9f548",
 			say = "这么说反而是你们现在外面的情况更不妙吧！要是被漩涡卷进去就全完了！",
 			typewriter = {
@@ -680,8 +680,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			actor = 303060,
 			dir = 1,
+			actor = 303060,
 			nameColor = "#a9f548",
 			say = "没办法了……大家全速前进，驶入龙宫城的结界中避难！",
 			typewriter = {

@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 903030,
-			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "没想到这场战斗会变得如此焦灼……量产型全军覆没，我们所有人也都挂了彩。",
 			bgm = "battle-ironblood-brisk",
+			actor = 903030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "没想到这场战斗会变得如此焦灼……量产型全军覆没，我们所有人也都挂了彩。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -38,10 +38,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 903030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如果算积分的话……唉，是铁血小胜啊。",
 			typewriter = {
 				speed = 0.05,
@@ -101,8 +101,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_shengmixieer_1",
 			hidePaintObj = true,
 			say = "铁血舰队重整队形后，离开了这片水域。",
@@ -115,10 +115,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 903030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼……接下来是由我们作为进攻方的最后一场战斗。",
 			typewriter = {
 				speed = 0.05,
@@ -155,10 +155,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_shengmixieer_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "况且这轮之后，我们还会作为防守方再战两场呢。",
 			typewriter = {
 				speed = 0.05,

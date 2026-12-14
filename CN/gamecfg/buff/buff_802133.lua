@@ -7,9 +7,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				do_when_hit = "intercept",
 				effect = "shield02",
 				count = 3,
+				do_when_hit = "intercept",
 				bulletType = 1,
 				cld_list = {
 					{
@@ -39,9 +39,9 @@ return {
 				"onShieldBroken"
 			},
 			arg_list = {
-				target = "TargetSelf",
+				skill_id = 802131,
 				shieldBuffID = 802133,
-				skill_id = 802131
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -64,9 +64,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield02",
 					count = 3,
+					do_when_hit = "intercept",
 					bulletType = 1,
 					cld_list = {
 						{
@@ -96,9 +96,9 @@ return {
 					"onShieldBroken"
 				},
 				arg_list = {
-					target = "TargetSelf",
+					skill_id = 802131,
 					shieldBuffID = 802133,
-					skill_id = 802131
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -122,9 +122,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield02",
 					count = 3,
+					do_when_hit = "intercept",
 					bulletType = 1,
 					cld_list = {
 						{
@@ -154,9 +154,9 @@ return {
 					"onShieldBroken"
 				},
 				arg_list = {
-					target = "TargetSelf",
+					skill_id = 802131,
 					shieldBuffID = 802133,
-					skill_id = 802131
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -180,9 +180,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield02",
 					count = 4,
+					do_when_hit = "intercept",
 					bulletType = 1,
 					cld_list = {
 						{
@@ -212,9 +212,9 @@ return {
 					"onShieldBroken"
 				},
 				arg_list = {
-					target = "TargetSelf",
+					skill_id = 802131,
 					shieldBuffID = 802133,
-					skill_id = 802131
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -238,9 +238,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield02",
 					count = 4,
+					do_when_hit = "intercept",
 					bulletType = 1,
 					cld_list = {
 						{
@@ -270,9 +270,9 @@ return {
 					"onShieldBroken"
 				},
 				arg_list = {
-					target = "TargetSelf",
+					skill_id = 802131,
 					shieldBuffID = 802133,
-					skill_id = 802131
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -296,9 +296,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield02",
 					count = 5,
+					do_when_hit = "intercept",
 					bulletType = 1,
 					cld_list = {
 						{
@@ -328,9 +328,9 @@ return {
 					"onShieldBroken"
 				},
 				arg_list = {
-					target = "TargetSelf",
+					skill_id = 802131,
 					shieldBuffID = 802133,
-					skill_id = 802131
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -354,9 +354,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield02",
 					count = 5,
+					do_when_hit = "intercept",
 					bulletType = 1,
 					cld_list = {
 						{
@@ -386,9 +386,9 @@ return {
 					"onShieldBroken"
 				},
 				arg_list = {
-					target = "TargetSelf",
+					skill_id = 802131,
 					shieldBuffID = 802133,
-					skill_id = 802131
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -412,9 +412,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield02",
 					count = 6,
+					do_when_hit = "intercept",
 					bulletType = 1,
 					cld_list = {
 						{
@@ -444,9 +444,9 @@ return {
 					"onShieldBroken"
 				},
 				arg_list = {
-					target = "TargetSelf",
+					skill_id = 802131,
 					shieldBuffID = 802133,
-					skill_id = 802131
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -470,9 +470,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield02",
 					count = 6,
+					do_when_hit = "intercept",
 					bulletType = 1,
 					cld_list = {
 						{
@@ -502,9 +502,9 @@ return {
 					"onShieldBroken"
 				},
 				arg_list = {
-					target = "TargetSelf",
+					skill_id = 802131,
 					shieldBuffID = 802133,
-					skill_id = 802131
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -528,9 +528,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield02",
 					count = 7,
+					do_when_hit = "intercept",
 					bulletType = 1,
 					cld_list = {
 						{
@@ -560,9 +560,9 @@ return {
 					"onShieldBroken"
 				},
 				arg_list = {
-					target = "TargetSelf",
+					skill_id = 802131,
 					shieldBuffID = 802133,
-					skill_id = 802131
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -586,9 +586,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
-					do_when_hit = "intercept",
 					effect = "shield02",
 					count = 8,
+					do_when_hit = "intercept",
 					bulletType = 1,
 					cld_list = {
 						{
@@ -618,9 +618,9 @@ return {
 					"onShieldBroken"
 				},
 				arg_list = {
-					target = "TargetSelf",
+					skill_id = 802131,
 					shieldBuffID = 802133,
-					skill_id = 802131
+					target = "TargetSelf"
 				}
 			},
 			{
@@ -635,14 +635,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 8,
-	color = "blue",
+	name = "",
+	init_effect = "",
+	id = 802133,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 802133,
+	color = "blue",
 	icon = 802130,
 	last_effect = ""
 }

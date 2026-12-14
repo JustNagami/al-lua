@@ -162,9 +162,9 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "阿罗芒什小锤",
 	time = 3,
+	name = "阿罗芒什小锤",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 2,

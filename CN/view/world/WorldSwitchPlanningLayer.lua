@@ -5,10 +5,10 @@ var_0_0.MODE_SAFE = 1
 var_0_0.MODE_TREASURE = 2
 var_0_0.modeToggleDic = {
 	[0] = {
-		base = true,
+		boss = true,
 		wait_2 = true,
 		wait = true,
-		boss = true,
+		base = true,
 		consume = true
 	},
 	{
@@ -19,10 +19,10 @@ var_0_0.modeToggleDic = {
 		consume = true
 	},
 	{
-		wait = true,
-		boss = true,
 		treasure = true,
-		consume = true
+		consume = true,
+		wait = true,
+		boss = true
 	}
 }
 

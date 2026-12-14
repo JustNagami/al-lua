@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_1_Zara",
-				number = 0.05
+				number = 0.05,
+				attr = "DMG_FROM_TAG_1_Zara"
 			}
 		}
 	},
@@ -21,8 +21,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_Zara",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_1_Zara"
 				}
 			}
 		}
@@ -36,8 +36,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_Zara",
-					number = 0.059
+					number = 0.059,
+					attr = "DMG_FROM_TAG_1_Zara"
 				}
 			}
 		}
@@ -51,8 +51,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_Zara",
-					number = 0.068
+					number = 0.068,
+					attr = "DMG_FROM_TAG_1_Zara"
 				}
 			}
 		}
@@ -66,8 +66,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_Zara",
-					number = 0.08
+					number = 0.08,
+					attr = "DMG_FROM_TAG_1_Zara"
 				}
 			}
 		}
@@ -81,8 +81,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_Zara",
-					number = 0.089
+					number = 0.089,
+					attr = "DMG_FROM_TAG_1_Zara"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_Zara",
-					number = 0.098
+					number = 0.098,
+					attr = "DMG_FROM_TAG_1_Zara"
 				}
 			}
 		}
@@ -111,8 +111,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_Zara",
-					number = 0.11
+					number = 0.11,
+					attr = "DMG_FROM_TAG_1_Zara"
 				}
 			}
 		}
@@ -126,8 +126,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_Zara",
-					number = 0.122
+					number = 0.122,
+					attr = "DMG_FROM_TAG_1_Zara"
 				}
 			}
 		}
@@ -141,8 +141,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_Zara",
-					number = 0.134
+					number = 0.134,
+					attr = "DMG_FROM_TAG_1_Zara"
 				}
 			}
 		}
@@ -156,15 +156,15 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_Zara",
-					number = 0.15
+					number = 0.15,
+					attr = "DMG_FROM_TAG_1_Zara"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "扎拉弹药特性技能",
 	time = 10,
+	name = "扎拉弹药特性技能",
+	init_effect = "",
 	picture = "",
 	desc = "受扎拉TAG炮击伤害上升",
 	stack = 1,

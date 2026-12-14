@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK2104",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK2104",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 79902,
-			say = "欸？本能训练器？原来是这个名字吗……",
 			voice = "event:/dorm/drom3d_nakhimov_gift1_voice1/drom3d_nakhimov_gift1_voice1",
+			actorName = 79902,
+			nameColor = "#FFFFFF",
+			say = "欸？本能训练器？原来是这个名字吗……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -47,10 +47,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFFFFF",
-			actorName = 79902,
-			say = "可以快点试试吗？左右左右……目光不由自主……",
 			voice = "event:/dorm/drom3d_nakhimov_gift1_voice2/drom3d_nakhimov_gift1_voice2",
+			actorName = 79902,
+			nameColor = "#FFFFFF",
+			say = "可以快点试试吗？左右左右……目光不由自主……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

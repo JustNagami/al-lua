@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "XUEFENG4",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "XUEFENG4",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"叫我{namecode:22}大人！\n\n<size=45>四　{namecode:22}粉丝团？</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
+			say = "你知道吗？蹭蹭{namecode:22}的尾巴据说就能提升运气呢！",
 			side = 0,
 			bgName = "bg_story_school",
-			withoutPainting = true,
+			nameColor = "#a9f548",
 			dir = 1,
 			bgm = "story-1",
 			actor = 0,
-			nameColor = "#a9f548",
-			say = "你知道吗？蹭蹭{namecode:22}的尾巴据说就能提升运气呢！",
+			actorName = "？？？",
+			withoutPainting = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -36,14 +36,14 @@ return {
 			}
 		},
 		{
-			actor = 0,
+			withoutPainting = true,
 			side = 1,
 			bgName = "bg_story_school",
 			nameColor = "#a9f548",
 			dir = 1,
+			actor = 0,
 			actorName = "？？？",
 			say = "好棒！不愧是幸运舰！我下次也去拜托{namecode:22}试试…",
-			withoutPainting = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -54,9 +54,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "……",
 			typewriter = {
 				speed = 0.05,
@@ -64,16 +64,16 @@ return {
 			}
 		},
 		{
-			actor = 301160,
 			side = 2,
 			bgName = "bg_story_school",
-			actorName = "{namecode:22}",
 			dir = 1,
+			actorName = "{namecode:22}",
+			actor = 301160,
 			nameColor = "#a9f548",
 			say = "哼，本大人在港区可是超人气的！",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -98,11 +98,11 @@ return {
 			}
 		},
 		{
-			actor = 301160,
 			nameColor = "#a9f548",
-			bgName = "bg_story_school",
 			side = 2,
+			bgName = "bg_story_school",
 			dir = 1,
+			actor = 301160,
 			actorName = "{namecode:22}",
 			say = "指挥官只要你对{namecode:22}摇摇尾巴，{namecode:22}的尾巴也会给你摸两下的哟――嗯！？",
 			typewriter = {
@@ -115,9 +115,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 0,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "哒哒哒（脚步声）――",
 			typewriter = {
 				speed = 0.05,
@@ -141,12 +141,12 @@ return {
 			}
 		},
 		{
-			actor = 102060,
+			say = "谢谢反击！有了{namecode:22}酱，这回一定要让姐姐力更强大——",
 			side = 1,
 			bgName = "bg_story_school",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "谢谢反击！有了{namecode:22}酱，这回一定要让姐姐力更强大——",
+			actor = 102060,
+			nameColor = "#a9f548",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -177,11 +177,11 @@ return {
 			}
 		},
 		{
-			actor = 301330,
 			nameColor = "#a9f548",
-			bgName = "bg_story_school",
 			side = 1,
+			bgName = "bg_story_school",
 			dir = 1,
+			actor = 301330,
 			actorName = "{namecode:34}",
 			say = "{namecode:34}…也想要运气……",
 			typewriter = {
@@ -226,11 +226,11 @@ return {
 			}
 		},
 		{
-			actor = 205060,
 			side = 0,
 			bgName = "bg_story_school",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 205060,
+			nameColor = "#a9f548",
 			say = "好啦好啦，大家排队",
 			typewriter = {
 				speed = 0.05,
@@ -248,11 +248,11 @@ return {
 			}
 		},
 		{
-			actor = 301160,
 			nameColor = "#a9f548",
-			bgName = "bg_story_school",
 			side = 2,
+			bgName = "bg_story_school",
 			dir = 1,
+			actor = 301160,
 			actorName = "{namecode:22}",
 			say = "哼！不、不过是蹭蹭尾巴毛罢了，本大人就满足你们——！",
 			typewriter = {
@@ -265,9 +265,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 0,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "……",
 			typewriter = {
 				speed = 0.05,
@@ -275,16 +275,16 @@ return {
 			}
 		},
 		{
-			actor = 305010,
 			side = 2,
 			bgName = "bg_story_school",
-			actorName = "{namecode:78}",
 			dir = 1,
+			actorName = "{namecode:78}",
+			actor = 305010,
 			nameColor = "#a9f548",
 			say = "{namecode:22}酱果然是超人气呢……不过那样也很辛苦吧……",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -309,13 +309,13 @@ return {
 			}
 		},
 		{
-			actor = 305020,
+			say = "殿下知道吗？{namecode:22}酱她只要拜托一下什么都会做哦？",
 			side = 1,
 			bgName = "bg_story_school",
 			nameColor = "#a9f548",
 			dir = 1,
+			actor = 305020,
 			actorName = "{namecode:79}",
-			say = "殿下知道吗？{namecode:22}酱她只要拜托一下什么都会做哦？",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -336,12 +336,12 @@ return {
 			}
 		},
 		{
-			actor = 305020,
 			nameColor = "#a9f548",
-			bgName = "bg_story_school",
 			side = 1,
+			bgName = "bg_story_school",
 			dir = 1,
 			blackBg = true,
+			actor = 305020,
 			actorName = "{namecode:79}",
 			say = "好、好像是呢……啊哈哈哈……",
 			typewriter = {

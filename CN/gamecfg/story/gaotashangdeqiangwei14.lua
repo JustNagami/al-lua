@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_538",
+			bgm = "story-antix-past",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "光芒消散后，映入眼帘的是一片陌生的荒芜。",
-			bgm = "story-antix-past",
 			location = {
 				"？？？·？？？",
 				3
@@ -19,17 +19,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "原本巨大的蓝黑色鲸鱼变为了黄黑色，大小也缩小成了两米左右，悬浮在地面数公分之上，如同一个可爱的游乐园儿童骑乘设施。",
@@ -51,10 +51,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哇哦，助手助手你快看！我可以骑上去哦！",
 			typewriter = {
 				speed = 0.05,
@@ -65,10 +65,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我还可以骑着它飞来飞去哦~！",
 			typewriter = {
 				speed = 0.05,
@@ -79,10 +79,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "跟屁虫也不见了——好像这次郊游也不错嘛！",
 			typewriter = {
 				speed = 0.05,
@@ -93,10 +93,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "芜湖——骑鲸鱼飞咯~！",
 			typewriter = {
 				speed = 0.05,
@@ -104,8 +104,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -114,8 +114,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "D小姐非常开心地玩了起来，俨然已经将这场突发危机定义为了“郊游”。",
@@ -125,8 +125,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "另一边，构建者则——",
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "说话并没有影响构建者继续手头的工作。",
@@ -303,8 +303,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "无数微型机器人从它的舰装中飞出，一些升入高空、一些钻入地下，还有一些向着大海的方向飞去。",
@@ -405,12 +405,12 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们可以去那里建立一支量产型护卫舰队，然后固守待援。",
 			typewriter = {
 				speed = 0.05,
@@ -428,13 +428,13 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 900230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "还好。",
 			typewriter = {
 				speed = 0.05,
@@ -442,13 +442,13 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 900230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当然，这本就是我们诞生的理由。",
 			typewriter = {
 				speed = 0.05,
@@ -472,10 +472,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大鲸鱼——！",
 			typewriter = {
 				speed = 0.05,
@@ -486,10 +486,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "坐我的大鲸鱼，坐我的大鲸鱼！",
 			typewriter = {
 				speed = 0.05,
@@ -510,8 +510,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "构建者无言，只是改变了部分舰装结构，让其看上去变成了某种大型悬浮装甲车。",
@@ -537,10 +537,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哇哦，虽然不如我的鲸鱼，但你这个也很酷！",
 			typewriter = {
 				speed = 0.05,
@@ -558,13 +558,13 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 900230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "明智的选择，走了——",
 			typewriter = {
 				speed = 0.05,

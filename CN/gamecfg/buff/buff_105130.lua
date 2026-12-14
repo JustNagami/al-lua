@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 8,
-				skill_id = 105133
+				skill_id = 105133,
+				time = 8
 			}
 		}
 	},
@@ -22,14 +22,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "MP清零的「EXPLOSION」",
 	time = 0,
-	color = "yellow",
+	name = "MP清零的「EXPLOSION」",
+	init_effect = "",
+	id = 105130,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 105130,
+	color = "yellow",
 	icon = 105130,
 	last_effect = ""
 }

@@ -1,7 +1,7 @@
 return {
-	time = 8,
-	name = "2026年信标BOSS 萨拉托加meta 目标锁定",
 	init_effect = "",
+	name = "2026年信标BOSS 萨拉托加meta 目标锁定",
+	time = 8,
 	stack = 1,
 	id = 201894,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 1
+				number = 1,
+				attr = "injureRatio"
 			}
 		}
 	}

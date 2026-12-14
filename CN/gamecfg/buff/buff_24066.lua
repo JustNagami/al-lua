@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = 800
+				number = 800,
+				attr = "attackRating"
 			}
 		}
 	},
@@ -32,12 +32,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 24066,
 	time = 8,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 24066,
+	color = "red",
 	icon = 17470,
 	last_effect = ""
 }

@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "中飞联动一我方移速",
 	time = 0,
+	name = "中飞联动一我方移速",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -26,8 +26,8 @@ return {
 			},
 			arg_list = {
 				group = 19000,
-				attr = "DMG_TAG_EHC_N_99",
-				number = 0.8
+				number = 0.8,
+				attr = "DMG_TAG_EHC_N_99"
 			}
 		}
 	}

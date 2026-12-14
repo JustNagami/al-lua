@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN4",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN4",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -22,9 +22,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
-			bgm = "theme-highseasfleet-reborn",
 			actorName = "一本正经的后辈KP",
+			bgm = "theme-highseasfleet-reborn",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一阵“吱呀”的开门声后，调查员发现有人推开房门走了进来。",
 			typewriter = {
@@ -37,9 +37,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "咦？调查员？您怎么会在佣人休息室里？",
 			typewriter = {
@@ -48,11 +48,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			side = 2,
+			actor = 9600010,
 			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "噢~我明白了，您已经开始进行调查了啊，真不愧是业内一流的调查员呢。",
@@ -66,9 +66,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "欸？只是迷路走错房间了？",
 			typewriter = {
@@ -81,9 +81,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "唔，城堡内的通道错综复杂，如果不是常年生活在这里的话确实容易迷路。",
 			typewriter = {
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_156",
 			hidePaintObj = true,
 			say = "对讲机里再次传来了布里斯托尔的声音。",
@@ -143,11 +143,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			side = 2,
+			actor = 9600010,
 			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "嗯……调查员，您为什么总是盯着我看？",
@@ -273,9 +273,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "调查员？您身体不舒服吗？我带您去接待室休息吧？",
 			typewriter = {

@@ -5,28 +5,28 @@ return {
 	id = "LINGYANGZHEYANGCHENGJIHUA21",
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_706",
+			bgm = "qe-ova-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不知不觉间，娜比娅已经到了该升学的阶段。",
-			bgm = "qe-ova-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -34,8 +34,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "看着她一天天长大，我不禁开始思考，自己是否尽到了引导她成长的责任。",
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "今天是学期的最后一天，放学时间早就过了，娜比娅却迟迟没有回来。",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "然而等我去到街机厅的时候，并没有找到娜比娅的身影。",
@@ -93,27 +93,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_oceana_cg14",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_oceana_cg14",
 			say = "夕阳的余晖透过窗户洒在教室里。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg14",
 			hidePaintObj = true,
 			say = "娜比娅正坐在座位上，咬着笔尖，望着窗外发呆。",
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg14",
 			hidePaintObj = true,
 			say = "她面前的笔记本上的内容被她自己涂成一团，但依稀可以辨认出“未来规划”几个字。",
@@ -156,8 +156,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "娜比娅",
+			side = 2,
 			bgName = "bg_project_oceana_cg14",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -171,26 +171,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "已经很晚了，看你没回家，我就来找你了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -214,10 +214,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_147",
-			actorName = "娜比娅",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2101,
-			nameColor = "#A9F548FF",
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "才不是。",
 			typewriter = {
@@ -229,10 +229,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_147",
-			actorName = "娜比娅",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2101,
-			nameColor = "#A9F548FF",
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "只是在想课上的内容，就是什么未来啊、理想啊之类的……",
 			typewriter = {
@@ -241,8 +241,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "她无意识地用手指轻轻敲打着桌面，声音渐渐低了下来。",
@@ -255,10 +255,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_147",
-			actorName = "娜比娅",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2101,
-			nameColor = "#A9F548FF",
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "……我不知道。",
 			typewriter = {
@@ -293,8 +293,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "我轻轻拍了拍她的肩膀。",
@@ -346,10 +346,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_147",
-			actorName = "娜比娅",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2101,
-			nameColor = "#A9F548FF",
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "……真的吗？",
 			typewriter = {
@@ -371,8 +371,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "娜比娅点了点头，然后露出了一丝笑容。",
@@ -385,10 +385,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_147",
-			actorName = "娜比娅",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 2101,
-			nameColor = "#A9F548FF",
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "那，我们先回去吃饭吧，我饿了！",
 			typewriter = {
@@ -397,8 +397,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "着她松了一口气收拾书包的样子，我不禁也笑了起来。",
@@ -408,8 +408,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "无论未来如何，我都会一直守护在她身边，直到她找到自己的答案。",

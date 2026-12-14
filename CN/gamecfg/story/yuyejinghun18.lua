@@ -1,35 +1,35 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN18",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN18",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 0,
-			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "二小姐与收藏室……？",
+			side = 2,
 			bgm = "qe-ova-15",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "二小姐与收藏室……？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -75,9 +75,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "有疑问找{namecode:428:欧根}",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "代理KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没错，你有枪，然后呢？你要用枪去威胁古堡中柔弱可怜的少女们么？",
 			typewriter = {
@@ -101,9 +101,9 @@ return {
 		{
 			portrait = 107090,
 			side = 2,
+			actorName = "一本正经的后辈KP",
 			bgName = "star_level_bg_600",
 			factiontag = "真相只有一个",
-			actorName = "一本正经的后辈KP",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "只经过了片刻等待，从墙外传来的声音就彻底消失了。",
@@ -112,17 +112,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -170,11 +170,11 @@ return {
 		{
 			portrait = 107090,
 			side = 2,
-			nameColor = "#A9F548FF",
-			factiontag = "真相只有一个",
-			blackBg = true,
-			bgm = "stopbgm",
 			actorName = "一本正经的后辈KP",
+			blackBg = true,
+			factiontag = "真相只有一个",
+			bgm = "stopbgm",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "城堡的楼梯很长，你总觉得自己走了很久很久……",
 			typewriter = {
@@ -182,17 +182,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -202,11 +202,11 @@ return {
 		{
 			portrait = 107090,
 			side = 2,
+			actorName = "一本正经的后辈KP",
 			bgName = "star_level_bg_156",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
 			bgm = "theme-highseasfleet-reborn",
-			actorName = "一本正经的后辈KP",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "终于，你顺利到达了二楼，没有任何人发现你的踪迹。",
 			typewriter = {
@@ -214,17 +214,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -354,8 +354,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			blackBg = true,
 			effects = {
 				{

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"夏日重建！海岛别墅度假计划！\n\n<size=45>重建！享乐即正义</size>",
@@ -14,14 +14,14 @@ return {
 			}
 		},
 		{
-			actor = 801031,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "是凉凉的水花欸，好舒服~",
 			bgm = "story-villaisland-light",
+			actor = 801031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "是凉凉的水花欸，好舒服~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -31,10 +31,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "倔强，一起来喷泉玩吧！",
 			typewriter = {
 				speed = 0.05,
@@ -45,10 +45,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好啊。不过你可要小心了，我很擅长水之“魔法”哦……呵呵，开玩笑的。",
 			typewriter = {
 				speed = 0.05,
@@ -59,10 +59,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "听说这里的巧克力喷泉修好了，让我舔舔♪——什么嘛，这不就是普通的喷泉吗？",
 			typewriter = {
 				speed = 0.05,
@@ -73,10 +73,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸……亏我还特地带了饼干想要邀请指挥官一起享用呢……",
 			typewriter = {
 				speed = 0.05,
@@ -87,10 +87,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼哈哈，这个想法不错啊！下次我也对指挥官试试吧！",
 			typewriter = {
 				speed = 0.05,
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "和我一起恰巧路过的孟菲斯慌慌张张地跑了过去，试图阻止那几个准备动手实践“玩笑”的家伙。",
@@ -148,27 +148,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_613",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_613",
 			say = "循着熟悉的交谈声，来到了室内娱乐区的桌游室。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_613",
 			hidePaintObj = true,
 			say = "意料之外地在游戏桌前，看到了正在埋头苦苦思索着什么的抚顺。",
@@ -291,8 +291,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_613",
 			hidePaintObj = true,
 			say = "露出灿烂笑容的抚顺，继续埋头奋笔疾书了起来……",
@@ -302,8 +302,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_613",
 			hidePaintObj = true,
 			say = "余光里瞥见她正在写的东西，标题似乎是“人生飞行棋”。",
@@ -326,27 +326,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_520",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_520",
 			say = "逛了一圈后重新回到了别墅的大门前，正好碰到挎着野餐篮准备出门的标枪和阿蒂利奥·雷戈洛。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -370,10 +370,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，阿蒂利奥要和标枪一起去城堡外面的森林里冒险了哦！",
 			typewriter = {
 				speed = 0.05,
@@ -456,14 +456,14 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "阿蒂利奥的意思是，我们请了富兰克林当向导，绝对不会出问题的！",
 			fontsize = 24,
+			actor = 201210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "阿蒂利奥的意思是，我们请了富兰克林当向导，绝对不会出问题的！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -486,10 +486,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "冒险者小姐正在进行非常重要的准备工作，可能要带我们一起去解决盗猎的坏蛋之类的……",
 			typewriter = {
 				speed = 0.05,
@@ -497,14 +497,14 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "富兰克林在收拾露营用具，我们约好了晚点直接在烧烤区碰头~",
 			fontsize = 24,
+			actor = 201210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "富兰克林在收拾露营用具，我们约好了晚点直接在烧烤区碰头~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -521,13 +521,13 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "star_level_bg_520",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘿嘿，能帮上指挥官真是太好啦！",
 			typewriter = {
 				speed = 0.05,
@@ -563,27 +563,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_539",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_539",
 			say = "跟着阿蒂利奥和标枪一起离开别墅时，孟菲斯也顺利救下了刚修好的喷泉。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -594,10 +594,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼，总算阻止了她们的改造计划……",
 			typewriter = {
 				speed = 0.05,
@@ -608,10 +608,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "久等啦，指挥官，让我们继续被打断的工作汇报吧。",
 			typewriter = {
 				speed = 0.05,
@@ -635,10 +635,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那是当然~那我就直接从下一步规划讲起了哦。",
 			typewriter = {
 				speed = 0.05,
@@ -675,10 +675,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过，这点难度对我们来说还算不上什么，让我们过去一起评估下受损情况吧~",
 			typewriter = {
 				speed = 0.05,

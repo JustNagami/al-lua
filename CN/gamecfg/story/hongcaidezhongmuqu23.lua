@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "HONGCAIDEZHONGMUQU23",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "HONGCAIDEZHONGMUQU23",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "NA海域·斯卡帕湾近海",
 			side = 2,
 			bgName = "bg_endingsong_4",
 			dir = 1,
 			bgmDelay = 1,
 			bgm = "theme-highseasfleet",
+			say = "NA海域·斯卡帕湾近海",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -32,12 +32,12 @@ return {
 			}
 		},
 		{
-			actor = 107060,
 			side = 2,
 			bgName = "bg_endingsong_4",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107060,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "指挥官，在斯卡帕湾外发现了铁血总旗舰{namecode:440}的踪迹。",
 			typewriter = {
 				speed = 0.05,
@@ -52,10 +52,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_endingsong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 107060,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "其正与重樱舰队以及一支未知铁血舰队一同向着您所在的方向缓慢前进。",
 			typewriter = {
 				speed = 0.05,
@@ -67,9 +67,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_4",
+			dir = 1,
 			say = "达喀尔港的重樱舰队果然还是加入战斗了啊……",
 			typewriter = {
 				speed = 0.05,
@@ -81,9 +81,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_4",
+			dir = 1,
 			say = "不过突然出现的未知舰队……？难道这就是{namecode:440}拖延时间的原因么。",
 			typewriter = {
 				speed = 0.05,
@@ -98,10 +98,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_endingsong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 705050,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "指挥官同志…………即将…………抵达…………",
 			typewriter = {
 				speed = 0.05,
@@ -113,9 +113,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_4",
+			dir = 1,
 			say = "嗯…………？通讯出现干扰了？",
 			typewriter = {
 				speed = 0.05,
@@ -127,9 +127,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_4",
+			dir = 1,
 			say = "埃尔德里奇，有什么异常情况么？",
 			typewriter = {
 				speed = 0.05,
@@ -141,12 +141,12 @@ return {
 			}
 		},
 		{
-			actor = 101260,
 			side = 2,
 			bgName = "bg_endingsong_4",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101260,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "……通讯系统，无异常。指挥官，我们没有被干扰。",
 			typewriter = {
 				speed = 0.05,
@@ -158,9 +158,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_4",
+			dir = 1,
 			say = "也就是出问题的是北方联合舰队那边……",
 			typewriter = {
 				speed = 0.05,
@@ -191,8 +191,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -201,9 +201,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_4",
+			dir = 1,
 			say = "塞壬……？NA海域的塞壬不是随着核心区的攻陷已经基本被清理干净了么？",
 			typewriter = {
 				speed = 0.05,
@@ -218,10 +218,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_endingsong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102160,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "我也不知道这些塞壬是从哪里冒出来的……",
 			typewriter = {
 				speed = 0.05,
@@ -255,10 +255,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_endingsong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102160,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "北方联合舰队最先被波及的，详细情况正在评估中！",
 			typewriter = {
 				speed = 0.05,
@@ -346,9 +346,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_4",
+			dir = 1,
 			say = "不用着急，优先保护好自己。周边护卫舰队优先保证航空编队的安全！",
 			typewriter = {
 				speed = 0.05,
@@ -363,10 +363,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_endingsong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 105130,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "命令收到，现在开始调整航线。",
 			typewriter = {
 				speed = 0.05,
@@ -381,10 +381,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_endingsong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 103160,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "可恶……指挥官，我们无法及时赶到航空舰队的位置。突然出现的大量塞壬人型精英阻断了我们的航线！",
 			typewriter = {
 				speed = 0.05,
@@ -396,9 +396,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_4",
+			dir = 1,
 			say = "各舰队推进速度放缓，不要优先向着斯卡帕湾前进了。",
 			typewriter = {
 				speed = 0.05,
@@ -410,9 +410,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_4",
+			dir = 1,
 			say = "航线受阻的舰队就近与身边的友军汇合，优先清理身边的敌人与镜面海域，自主决定行动目标。",
 			typewriter = {
 				speed = 0.05,
@@ -427,10 +427,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_endingsong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102160,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "到底是怎么回事……如此多的镜面海域肯定是早就设置好的……",
 			typewriter = {
 				speed = 0.05,
@@ -476,9 +476,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_4",
+			dir = 1,
 			say = "如果有可用舰队的话也让她们立刻出动。",
 			typewriter = {
 				speed = 0.05,
@@ -490,9 +490,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_4",
+			dir = 1,
 			say = "相信皇家为了护卫本土安全，肯定在附近多少留了一些舰队的。",
 			typewriter = {
 				speed = 0.05,
@@ -523,9 +523,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_4",
+			dir = 1,
 			say = "佐治亚，你那里情况怎么样？",
 			typewriter = {
 				speed = 0.05,
@@ -540,10 +540,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_endingsong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 199020,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "指挥官，我正在观察战场。",
 			typewriter = {
 				speed = 0.05,
@@ -593,9 +593,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_4",
+			dir = 1,
 			say = "明白了，我这就让航空力量展开重点搜索。",
 			typewriter = {
 				speed = 0.05,
@@ -607,9 +607,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_4",
+			dir = 1,
 			say = "企业，萨拉托加，能收到么？",
 			typewriter = {
 				speed = 0.05,
@@ -621,12 +621,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_endingsong_4",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "通讯器",
+			hidePaintObj = true,
 			say = "………………",
 			typewriter = {
 				speed = 0.05,
@@ -638,9 +638,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_4",
+			dir = 1,
 			say = "已经因为海雾阻断失去联系了么……",
 			typewriter = {
 				speed = 0.05,
@@ -655,10 +655,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_endingsong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 105170,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "白鹰海军最大最强的Black Dragon，{namecode:199}登场！",
 			typewriter = {
 				speed = 0.05,
@@ -689,9 +689,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_4",
+			dir = 1,
 			say = "{namecode:199}，来得正好！你那边情况怎么样？",
 			typewriter = {
 				speed = 0.05,
@@ -706,10 +706,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_endingsong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 105170,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "虽然有一半舰队暂时因为镜面海域失联，不过我带着另一半赶过来了哦！",
 			typewriter = {
 				speed = 0.05,
@@ -724,10 +724,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_endingsong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 107090,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "指挥官，对于构建者的侦察就交给我们吧，我们一定会在最短时间内把它找出来的！",
 			typewriter = {
 				speed = 0.05,
@@ -739,9 +739,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_4",
+			dir = 1,
 			say = "帮大忙了。",
 			typewriter = {
 				speed = 0.05,
@@ -775,10 +775,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_endingsong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 105170,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "我注意到了哦，塞壬只盯着我们发动攻击。撤离的铁血舰队就被它们直接放过去了。",
 			typewriter = {
 				speed = 0.05,
@@ -841,10 +841,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_endingsong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 107110,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "指挥官，我们发现构建者的位置了！",
 			typewriter = {
 				speed = 0.05,
@@ -897,10 +897,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_endingsong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 105170,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "{namecode:199}舰队，全速出击~！",
 			typewriter = {
 				speed = 0.05,
@@ -912,9 +912,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_4",
+			dir = 1,
 			say = "……………………",
 			typewriter = {
 				speed = 0.05,
@@ -926,9 +926,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_4",
+			dir = 1,
 			say = "塞壬也许会干涉本次作战，这种事态已经事先已经想到了。",
 			typewriter = {
 				speed = 0.05,
@@ -940,9 +940,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_endingsong_4",
+			dir = 1,
 			say = "所以才从本土带来了大量舰队，并从星海中带来了佐治亚与埃尔德里奇……",
 			typewriter = {
 				speed = 0.05,

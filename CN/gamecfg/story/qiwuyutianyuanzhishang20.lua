@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "airRaidAlarm",
 			sequence = {
@@ -23,28 +23,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_xiangting_2",
+			bgm = "story-worldα-brokenlight",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我带领着海伦娜穿行在炮火纷飞的长岛防线中。",
-			bgm = "story-worldα-brokenlight",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "多亏那些令人看不清细节但能直接展示事物属性的薄雾，我能直观地看到哪块区域是安全的，哪块区域是危险的。",
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "所以，我们一路上畅行无阻。",
@@ -74,9 +74,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_583",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我和海伦娜进入地下隧道。",
 			typewriter = {
@@ -88,17 +88,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			say = "和之前一样，我能在每个岔道口看出它是否“通向指挥中心”，也可以在每一道大门上看到“可通行”三个字。",
@@ -117,8 +117,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			say = "于是，我们依然畅行无阻。",
@@ -128,9 +128,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_494",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "终于，我们进入地堡，来到了指挥中心的大门口。",
 			typewriter = {
@@ -148,17 +148,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -166,8 +166,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_494",
 			hidePaintObj = true,
 			say = "我深吸一口气，缓缓推开大门。",
@@ -177,30 +177,30 @@ return {
 			}
 		},
 		{
-			actor = 900332,
-			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "啊……？",
 			bgm = "story-worldα-grief",
+			actor = 900332,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "啊……？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "不知为何，大厅之中没有薄雾，一切都是如此的清晰。",
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "安洁站在巨大的控制台前，错愕地看了过来。",
@@ -360,8 +360,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "这次的安洁，好厉害。",
@@ -371,8 +371,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "不但转瞬间就理解了现状，甚至已经触及到了本质的问题。",
@@ -420,8 +420,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			dir = 1,
@@ -471,8 +471,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "我将进入天域天原之后发生的事简略向安洁做了说明。",
@@ -482,8 +482,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "虽然我没有交代前因后果，但是很显然，她听懂了。",
@@ -558,13 +558,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "系统提示音",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "WARNING—WARNING——敌人正在进攻外环防线，37号、38号、39号哨站已经失去联系。",
 			soundeffect = "event:/ui/didi",
+			say = "WARNING—WARNING——敌人正在进攻外环防线，37号、38号、39号哨站已经失去联系。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -766,8 +766,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "安洁突然停住了，她眨了眨眼，似乎在思考着什么。",
@@ -920,13 +920,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "系统提示音",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "WARNING—WARNING——敌人已入侵至中环防线，147、148、149号哨站已经失去联系。",
 			soundeffect = "event:/ui/didi",
+			say = "WARNING—WARNING——敌人已入侵至中环防线，147、148、149号哨站已经失去联系。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

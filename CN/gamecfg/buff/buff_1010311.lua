@@ -6,9 +6,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 1010312,
 				target = "TargetSelf",
-				time = 35,
-				skill_id = 1010312
+				time = 35
 			}
 		}
 	},
@@ -20,9 +20,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 1010312,
 					target = "TargetSelf",
-					time = 35,
-					skill_id = 1010312
+					time = 35
 				}
 			}
 		}
@@ -35,9 +35,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 1010312,
 					target = "TargetSelf",
-					time = 33,
-					skill_id = 1010312
+					time = 33
 				}
 			}
 		}
@@ -50,9 +50,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 1010312,
 					target = "TargetSelf",
-					time = 31,
-					skill_id = 1010312
+					time = 31
 				}
 			}
 		}
@@ -65,9 +65,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 1010312,
 					target = "TargetSelf",
-					time = 29,
-					skill_id = 1010312
+					time = 29
 				}
 			}
 		}
@@ -80,9 +80,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 1010312,
 					target = "TargetSelf",
-					time = 27,
-					skill_id = 1010312
+					time = 27
 				}
 			}
 		}
@@ -95,9 +95,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 1010312,
 					target = "TargetSelf",
-					time = 25,
-					skill_id = 1010312
+					time = 25
 				}
 			}
 		}
@@ -110,9 +110,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 1010312,
 					target = "TargetSelf",
-					time = 23,
-					skill_id = 1010312
+					time = 23
 				}
 			}
 		}
@@ -125,9 +125,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 1010312,
 					target = "TargetSelf",
-					time = 21,
-					skill_id = 1010312
+					time = 21
 				}
 			}
 		}
@@ -140,9 +140,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 1010312,
 					target = "TargetSelf",
-					time = 18,
-					skill_id = 1010312
+					time = 18
 				}
 			}
 		}
@@ -155,21 +155,21 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 1010312,
 					target = "TargetSelf",
-					time = 15,
-					skill_id = 1010312
+					time = 15
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 1010311,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1010311,
+	color = "yellow",
 	icon = 10310,
 	last_effect = ""
 }

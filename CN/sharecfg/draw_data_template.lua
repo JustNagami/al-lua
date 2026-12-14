@@ -11,9 +11,9 @@ pg.base.draw_data_template = {}
 
 ;(function()
 	pg.base.draw_data_template[1] = {
-		id = 1,
 		name = "钻石建造",
 		type = 1,
+		id = 1,
 		use_gem_1 = {
 			10,
 			100,
@@ -29,9 +29,9 @@ pg.base.draw_data_template = {}
 		}
 	}
 	pg.base.draw_data_template[2] = {
-		id = 2,
 		name = "钻石建造-活动",
 		type = 2,
+		id = 2,
 		use_gem_1 = {
 			10,
 			100,

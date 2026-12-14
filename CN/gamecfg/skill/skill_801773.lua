@@ -2,10 +2,10 @@ return {
 	uiEffect = "",
 	name = "",
 	cd = 0,
-	painting = 0,
-	id = 801773,
 	picture = "0",
 	desc = "",
+	painting = 0,
+	id = 801773,
 	aniEffect = {
 		effect = "jineng",
 		offset = {
@@ -16,10 +16,10 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillInstantCoolDown",
-			casterAniEffect = "",
-			target_choise = "TargetNil",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillInstantCoolDown",
+			target_choise = "TargetNil",
 			arg_list = {
 				weaponType = "AirAssist"
 			}

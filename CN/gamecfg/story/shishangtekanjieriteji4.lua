@@ -9,9 +9,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
+			bgName = "bg_story_task",
 			bgm = "bar-soft",
 			actor = 207054,
 			nameColor = "#A9F548FF",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -115,12 +115,12 @@ return {
 			}
 		},
 		{
-			actor = 207054,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
 			optionFlag = 1,
+			actor = 207054,
 			nameColor = "#A9F548FF",
 			say = "摇了摇头，走进房间后将门关上，然后朝可畏走去。",
 			typewriter = {
@@ -148,11 +148,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "剪刀给我，我来帮你。你这样万一伤到了自己怎么办？",
 			typewriter = {
 				speed = 0.05,
@@ -194,11 +194,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（想来可畏也不想让我看见这么失态的一面，那就听她的，先离开吧。）",
 			typewriter = {
 				speed = 0.05,
@@ -206,12 +206,12 @@ return {
 			}
 		},
 		{
-			actor = 207054,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
 			optionFlag = 2,
+			actor = 207054,
 			nameColor = "#A9F548FF",
 			say = "依照可畏的话，退出房间，就在准备把门关上时——",
 			typewriter = {
@@ -220,12 +220,12 @@ return {
 			}
 		},
 		{
-			actor = 207054,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 207054,
 			nameColor = "#A9F548FF",
 			say = "……指、指挥官？！你怎么真的走了！",
 			typewriter = {
@@ -249,12 +249,12 @@ return {
 			}
 		},
 		{
-			actor = 207054,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
 			optionFlag = 2,
+			actor = 207054,
 			nameColor = "#A9F548FF",
 			say = "摇了摇头，走进房间后将门关上，然后朝可畏走去。",
 			typewriter = {
@@ -263,12 +263,12 @@ return {
 			}
 		},
 		{
-			actor = 207054,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 207054,
 			nameColor = "#A9F548FF",
 			say = "哼……哼！这还差不多！快帮我解开啦！那样的话，我就考虑原谅你！",
 			typewriter = {
@@ -307,10 +307,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "稍微放松一点？尽量让缠着你的彩带跟你有点空隙，我怕剪刀划伤你。",
 			typewriter = {
 				speed = 0.05,
@@ -376,10 +376,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "好。",
 			typewriter = {
 				speed = 0.05,
@@ -417,10 +417,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你别乱动，我现在剪。",
 			typewriter = {
 				speed = 0.05,
@@ -460,10 +460,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "嗯？",
 			typewriter = {
 				speed = 0.05,
@@ -489,10 +489,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "好吧……话说回来，你怎么把自己弄成刚刚那样的？",
 			typewriter = {
 				speed = 0.05,
@@ -570,11 +570,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "放心吧，我不会说出去的。",
 			typewriter = {
 				speed = 0.05,
@@ -601,11 +601,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 207054,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "不过……也很难忘记就是了。",
 			typewriter = {
 				speed = 0.05,
@@ -643,12 +643,12 @@ return {
 			}
 		},
 		{
-			actor = 207054,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
 			optionFlag = 2,
+			actor = 207054,
 			nameColor = "#A9F548FF",
 			say = "听到我的打趣后，少女的脸颊上立刻有红晕蔓延。",
 			typewriter = {

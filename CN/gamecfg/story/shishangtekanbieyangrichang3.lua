@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"港区时尚特刊：别样的日常\n\n<size=45>海浪之下的意外</size>",
@@ -17,28 +17,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_539",
+			bgm = "story-richang-5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "晴空之下，我与{namecode:70:金刚}正抱着冲浪板泡在水里，等待着合适的海浪。",
-			bgm = "story-richang-5",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -65,13 +65,13 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
 			hideRecordIco = true,
 			actor = 304014,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "首先是划水，要趴在冲浪板上，重心稳定在冲浪板中心，然后用腹部的力量支撑起上半身。",
 			typewriter = {
@@ -99,13 +99,13 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
 			hideRecordIco = true,
 			actor = 304014,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯……有什么动作要点么？",
 			typewriter = {
@@ -152,13 +152,13 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
 			hideRecordIco = true,
 			actor = 304014,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "感觉让身体保持平稳会是个难点。",
 			typewriter = {
@@ -224,13 +224,13 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
 			hideRecordIco = true,
 			actor = 304014,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "原来如此。动作要领是优雅、标准、流畅……",
 			typewriter = {
@@ -354,9 +354,9 @@ return {
 		},
 		{
 			side = 2,
-			bgName = "star_level_bg_539",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_539",
 			hideRecordIco = true,
 			actor = 304014,
 			nameColor = "#A9F548FF",
@@ -367,17 +367,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -494,9 +494,9 @@ return {
 		},
 		{
 			side = 2,
-			bgName = "star_level_bg_539",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_539",
 			hideRecordIco = true,
 			actor = 304014,
 			nameColor = "#A9F548FF",
@@ -507,17 +507,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -544,11 +544,11 @@ return {
 			}
 		},
 		{
-			actor = 304014,
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
 			dir = 1,
+			actor = 304014,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "真是片刻都不能大意啊……",
@@ -596,13 +596,13 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
 			hideRecordIco = true,
 			actor = 304014,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（……糟糕，{namecode:70:金刚}的冲浪裤被固定器拽开了。）",
 			typewriter = {
@@ -679,8 +679,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -689,11 +689,11 @@ return {
 			}
 		},
 		{
-			actor = 304014,
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
 			dir = 1,
+			actor = 304014,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指、指挥官！请不要看呜呜……",
@@ -707,8 +707,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -718,9 +718,9 @@ return {
 		},
 		{
 			side = 2,
-			bgName = "star_level_bg_539",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_539",
 			hideRecordIco = true,
 			actor = 304014,
 			nameColor = "#A9F548FF",
@@ -731,17 +731,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -768,11 +768,11 @@ return {
 			}
 		},
 		{
-			actor = 304014,
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
 			dir = 1,
+			actor = 304014,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "完、完全没料到会露出这么不优雅的一面……",
@@ -805,11 +805,11 @@ return {
 			}
 		},
 		{
-			actor = 304014,
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
 			dir = 1,
+			actor = 304014,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "作为回报……",

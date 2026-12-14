@@ -6,10 +6,10 @@ var_0_0.MODE_STORY = 1
 var_0_0.MODE_BATTLE = 2
 var_0_0.NAME2INDEX = {
 	xifangjudian = 1,
-	mowangcheng = 4,
+	dongfangjudian = 3,
 	julongchaoxue = 5,
 	zhongbujudian = 2,
-	dongfangjudian = 3
+	mowangcheng = 4
 }
 var_0_0.TYPE2NAME = {
 	[BossSingleEnemyData.TYPE.EAST] = "xifangjudian",

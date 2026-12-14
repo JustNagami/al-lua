@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"港区时尚特刊：别样的日常\n\n<size=45>闪耀达阵！</size>",
@@ -17,28 +17,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_112",
+			bgm = "story-richang-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "中场休息的哨声响起，我看准时机，迅速来到刚刚成功得分的运动少女身旁。",
-			bgm = "story-richang-11",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -77,13 +77,13 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_112",
 			spine = true,
 			hideRecordIco = true,
 			actor = 403036,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "辛苦了，来讨论一下下半场的战术安排吧。",
 			typewriter = {
@@ -179,13 +179,13 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			side = 2,
 			bgName = "star_level_bg_112",
 			spine = true,
 			hideRecordIco = true,
 			actor = 403036,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "更直接的帮助？",
 			typewriter = {
@@ -435,9 +435,9 @@ return {
 		},
 		{
 			side = 2,
-			bgName = "star_level_bg_112",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_112",
 			hideRecordIco = true,
 			actor = 403036,
 			nameColor = "#A9F548FF",
@@ -448,17 +448,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -519,11 +519,11 @@ return {
 			}
 		},
 		{
-			actor = 403036,
 			side = 2,
 			bgName = "star_level_bg_112",
 			spine = true,
 			dir = 1,
+			actor = 403036,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你也渴了么？",
@@ -686,9 +686,9 @@ return {
 		},
 		{
 			side = 2,
-			bgName = "star_level_bg_112",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_112",
 			hideRecordIco = true,
 			actor = 403036,
 			nameColor = "#A9F548FF",
@@ -699,17 +699,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -736,11 +736,11 @@ return {
 			}
 		},
 		{
-			actor = 403036,
 			side = 2,
 			bgName = "star_level_bg_112",
 			spine = true,
 			dir = 1,
+			actor = 403036,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯？呵呵，教练已经是一脸期待下半场的表情了呢。",

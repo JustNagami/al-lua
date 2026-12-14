@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"真实与伪饰的她\n\n<size=45>二 糖霜密语</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
-			say = "港区·商业街",
 			bgm = "story-richang-8",
+			say = "港区·商业街",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "一小时后，我如约来到地图上标记的第一处地点。甜品店门口的招牌已被临时更换，写着“特邀品鉴会·一日限定”。",
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "推开店门，店内安静得出奇，唯有长桌尽头，一个戴着白色烘焙帽的身影正背对着门，对着一盘甜甜圈低语。",
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			dir = 1,
@@ -73,10 +73,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这一款的糖霜用了三层渐染——柠檬白巧克力打底，柑橘利口酒透明层，最后是金粉与蜂蜡的混合喷涂。",
 			typewriter = {
 				speed = 0.05,
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "似乎察觉到了我的到来，那人影话音稍顿，随即转过身——是德文郡。",
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "看她转身后故意端起一副专业又陌生的表情，我忍住笑意。",
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "她用银质夹子小心夹起一只洒满红色糖霜的甜甜圈，放在小碟中递给我。",
@@ -160,8 +160,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "我接过甜甜圈，轻轻咬下一口——酥脆的糖霜碎裂的瞬间，温润的焦糖内馅流淌出来，香气浓郁却毫不甜腻。",
@@ -199,8 +199,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "品鉴师的嘴角微微上扬，显然对这个回答很满意。",
@@ -296,10 +296,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大概是因为，我身边有一位很了解甜甜圈的人吧。",
 			typewriter = {
 				speed = 0.05,
@@ -326,10 +326,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "因为身边的人喜欢，我为此特意学习过。",
 			typewriter = {
 				speed = 0.05,
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "她不再掩饰眼中的笑意，那笑容里带着一丝如愿以偿的满足。",
@@ -439,8 +439,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "她转身走向后厨，步伐轻快。只在柜台上留下一张小小的卡片，上面画着一个简易的舞台。",

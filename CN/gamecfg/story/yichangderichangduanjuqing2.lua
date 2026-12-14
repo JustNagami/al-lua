@@ -17,12 +17,12 @@ return {
 			}
 		},
 		{
-			actor = 202381,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202381,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "那从遥远天外，缓缓流淌而来的悦耳旋律？",
 			typewriter = {
 				speed = 0.05,
@@ -42,11 +42,11 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 1,
 			actor = 202381,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "果然，你也能听到群星的共鸣呢~",
 			typewriter = {
@@ -55,13 +55,13 @@ return {
 			}
 		},
 		{
-			actor = 202381,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 202381,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "暂时听不见也没关系。",
 			typewriter = {
 				speed = 0.05,
@@ -69,13 +69,13 @@ return {
 			}
 		},
 		{
-			actor = 202381,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 202381,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "等时机合适了，我会亲自带你去天外，好好听一听那动人的乐章的。",
 			typewriter = {
 				speed = 0.05,

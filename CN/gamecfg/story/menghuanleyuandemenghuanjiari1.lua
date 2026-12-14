@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"梦幻乐园的梦幻假日\n\n<size=45>梦境的入口</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task_3",
+			bgm = "story-richang-7",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "港区·指挥室",
-			bgm = "story-richang-7",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "桌上满堆着游乐园的扩建方案，纸张在灯影下泛出微微的荧白。",
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "揉了揉酸涩的双眼，继续翻阅着剩余的纸质文件。",
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "就在此时，无端嗅到了一股若有若无的花香。",
@@ -100,8 +100,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "抬头四顾，却找不到花香的来源。",
@@ -111,8 +111,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			say = "但在不知不觉间，眼皮却变得愈发沉重。",
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -144,8 +144,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_3",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -168,28 +168,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_181",
+			bgm = "story-fantasyland-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "映入眼帘的是童话故事中才会存在的尖顶城堡。",
-			bgm = "story-fantasyland-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -197,8 +197,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "阳光自尖顶处洒下，让整座乐园闪耀出梦幻般的光芒。",
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "轻快又欢乐的音乐萦绕在耳畔，就连空气中也弥漫着甜甜的、属于棉花糖的香味。",
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "正当陷入困惑之际，一个熟悉的声音从身后传来。",
@@ -257,10 +257,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欢迎来到这座梦中的游乐园，主上。",
 			typewriter = {
 				speed = 0.05,
@@ -280,8 +280,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "少女的身影翩然而至，随即冲我露出了一个温柔又不失狡黠的笑容。",
@@ -330,10 +330,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵……主上，此处虽然是梦境，但{namecode:161:天城}并非你梦中的{namecode:161:天城}哦？",
 			typewriter = {
 				speed = 0.05,
@@ -344,10 +344,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而这座游乐园，也不单单只是主上梦中的游乐园呢。",
 			typewriter = {
 				speed = 0.05,
@@ -355,8 +355,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "似是看出了我心中所想，{namecode:161:天城}带着几分笑意再度开口。",
@@ -381,10 +381,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这里虽是梦境，但亦是大家心中对游乐园的美好期望。",
 			typewriter = {
 				speed = 0.05,
@@ -395,10 +395,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:161:天城}见主上近日为游乐园扩建一事劳心劳神，便构建了这个梦境。",
 			typewriter = {
 				speed = 0.05,
@@ -421,10 +421,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "单凭{namecode:161:天城}一人当然无法做到，但{namecode:294:云仙}大人与{namecode:182:信浓}在听过{namecode:161:天城}的想法后，皆为{namecode:161:天城}助力。",
 			typewriter = {
 				speed = 0.05,
@@ -435,10 +435,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且还有……呵呵……主上可听过“梦是内心意识的延续”这一说法？",
 			typewriter = {
 				speed = 0.05,
@@ -446,8 +446,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "见我点了点头后，{namecode:161:天城}又继续娓娓道来。",
@@ -460,10 +460,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大家写在纸上的扩建方案可能经过理性的处理，但内心的想法却最为简单纯粹，所以……",
 			typewriter = {
 				speed = 0.05,
@@ -498,10 +498,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不愧是主上。",
 			typewriter = {
 				speed = 0.05,
@@ -512,10 +512,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且，每个人其实都自然而然成为了这游乐园中的一份子呢。",
 			typewriter = {
 				speed = 0.05,
@@ -538,10 +538,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不错。",
 			typewriter = {
 				speed = 0.05,
@@ -576,10 +576,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "主上无须担心。一来，这梦境不会产生任何负担。",
 			typewriter = {
 				speed = 0.05,
@@ -590,10 +590,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "二来……睡醒之后，除了你我，其他人会慢慢遗忘梦境中所发生的一切。",
 			typewriter = {
 				speed = 0.05,
@@ -604,10 +604,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以对于她们而言，主上到时候扩建出来的游乐园，依然是彻头彻尾的惊喜哦。",
 			typewriter = {
 				speed = 0.05,
@@ -630,10 +630,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，{namecode:161:天城}原想随侍在主上身侧……不过还是让主上先自己探索一番比较好？",
 			typewriter = {
 				speed = 0.05,
@@ -644,10 +644,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "就把这作为难得的休假，尽情地游玩吧。",
 			typewriter = {
 				speed = 0.05,
@@ -658,10 +658,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "之后主上可以来城堡找我，到那时再一起……",
 			typewriter = {
 				speed = 0.05,
@@ -669,8 +669,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "{namecode:161:天城}说着，身形隐没于不知从何而起的花瓣之中，消弭无踪。",
@@ -692,8 +692,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "伸手想要挽留{namecode:161:天城}，却只从中抓住了一片红色的花瓣。",
@@ -703,8 +703,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "而少女温柔的笑声随即回荡在半空之中。",
@@ -717,10 +717,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_181",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "祝您玩得开心，主上。期待在城堡与您重逢。",
 			typewriter = {
 				speed = 0.05,
@@ -728,8 +728,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_181",
 			hidePaintObj = true,
 			say = "笑声消散之后，独自站在原地看着眼前五彩缤纷的游乐园入口。",
@@ -751,21 +751,21 @@ return {
 			}
 		},
 		{
-			blackbg = true,
 			stopbgm = true,
+			blackbg = true,
 			mode = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

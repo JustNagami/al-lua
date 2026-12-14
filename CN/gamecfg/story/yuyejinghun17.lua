@@ -1,35 +1,35 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN17",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN17",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 0,
-			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "二小姐与收藏室……？",
+			side = 2,
 			bgm = "qe-ova-15",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "二小姐与收藏室……？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -75,9 +75,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "有疑问找{namecode:428:欧根}",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "代理KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没错，你有枪。但是你想通过将人引开的方式消除目击者，而不是通过字面意义上消除目击者的方式消除目击者。",
 			typewriter = {
@@ -90,9 +90,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "有疑问找{namecode:428:欧根}",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "代理KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "因此，仅仅有枪还不够，你还需要某些能够吸引注意力的其它道具。",
 			typewriter = {
@@ -192,10 +192,10 @@ return {
 			portrait = 401020,
 			side = 2,
 			bgName = "star_level_bg_600",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			optionFlag = 3,
 			actorName = "代理KP",
+			optionFlag = 3,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "某个可爱又迷人的反派角色。",
 			typewriter = {
 				speed = 0.05,
@@ -342,28 +342,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_156",
+			bgm = "theme-highseasfleet-reborn",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一段时间后————",
-			bgm = "theme-highseasfleet-reborn",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -683,9 +683,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			soundeffect = "event:/battle/boom2",
 			actorName = "文学少女KP",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Boom！震耳欲聋的爆炸声响彻城堡，可怜的城堡仿佛一只在地震中瑟瑟发抖的小猫。",
 			typewriter = {
@@ -777,11 +777,11 @@ return {
 		{
 			portrait = 502070,
 			side = 2,
-			nameColor = "#FF9B93",
-			factiontag = "子曰：",
-			blackBg = true,
-			bgm = "story-oldcastle-carnival",
 			actorName = "文学少女KP",
+			blackBg = true,
+			factiontag = "子曰：",
+			bgm = "story-oldcastle-carnival",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "现在，为各位播报新闻一则。",
 			typewriter = {
@@ -789,17 +789,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -811,8 +811,8 @@ return {
 			side = 2,
 			actorName = "文学少女KP",
 			factiontag = "子曰：",
-			nameColor = "#FF9B93",
 			blackBg = true,
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "本日凌晨1时，位于阿卡姆北郊外的莱顿古堡内发生了一起爆炸事故。",
 			typewriter = {
@@ -825,8 +825,8 @@ return {
 			side = 2,
 			actorName = "文学少女KP",
 			factiontag = "子曰：",
-			nameColor = "#FF9B93",
 			blackBg = true,
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "警方与救援人员已在第一时间赶往现场，目前已经发现死者6名。",
 			typewriter = {
@@ -839,8 +839,8 @@ return {
 			side = 2,
 			actorName = "文学少女KP",
 			factiontag = "子曰：",
-			nameColor = "#FF9B93",
 			blackBg = true,
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "其中包括了布莱克勋爵的两名女儿，以及城堡内的管家、女仆和厨师三人。",
 			typewriter = {
@@ -853,8 +853,8 @@ return {
 			side = 2,
 			actorName = "文学少女KP",
 			factiontag = "子曰：",
-			nameColor = "#FF9B93",
 			blackBg = true,
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "同时警方在坍塌处发现了人造爆炸物的痕迹，这或许是城堡发生爆炸事故的主要原因。",
 			typewriter = {
@@ -867,8 +867,8 @@ return {
 			side = 2,
 			actorName = "文学少女KP",
 			factiontag = "子曰：",
-			nameColor = "#FF9B93",
 			blackBg = true,
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "而另一名死者身份未知，警方表示，这位身份不明的死者很有可能就是造成这起悲剧的真凶——",
 			typewriter = {
@@ -877,8 +877,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -893,8 +893,8 @@ return {
 			bgName = "star_level_bg_159",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "…………没想到这样都能触发死亡结局。",
 			bgm = "theme-ijndailymeeting",
+			say = "…………没想到这样都能触发死亡结局。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "theme-lion",
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "轰——————！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "theme-lion",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "终于，在压制性力量的围攻下，狂躁的战场重新归于沉寂，战斗结束了。",
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "基于辉翼太阳船上搭载的某个设备，此时此刻的狮以巨大化投影的方式矗立在半空中，如同一位威风凛凛的金色巨人。",
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "而不远处，带领量产型舰队的贵族少女优雅地行了个礼。",
@@ -134,10 +134,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "皇家所属，日不落帝国本土舰队旗舰，光荣，欢迎诸位盟友的到来。",
 			typewriter = {
 				speed = 0.05,
@@ -148,10 +148,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "相信诸位一路之上一定波折重重，也有许多问题亟待解答。",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "不如先跟我返回安全的地方，然后我们再详谈吧？",
 			typewriter = {
 				speed = 0.05,
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "狮和伊丽莎白分别表示了认可。而后，一辆列车与一艘飞空战舰，在日不落帝国海军舰载机群的引导下，向着LD港方向驶去了。",

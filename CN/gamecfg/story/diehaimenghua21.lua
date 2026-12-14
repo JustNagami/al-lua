@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DIEHAIMENGHUA21",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DIEHAIMENGHUA21",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			stopbgm = true,
-			actorName = "{namecode:182}",
 			dir = 1,
 			blackBg = true,
+			actorName = "{namecode:182}",
 			say = "又是硝烟的味道…这里是……海上。",
 			flashin = {
 				delay = 1,
@@ -33,14 +33,14 @@ return {
 			}
 		},
 		{
-			actor = 307080,
-			side = 2,
 			bgName = "bg_xinnong_cg3",
-			nameColor = "#a9f548",
+			side = 2,
 			dir = 1,
 			bgmDelay = 1,
-			say = "身旁的是{namecode:22}、{namecode:128}和{namecode:143}……妾身正在前往吴港的路上…",
 			bgm = "xinnong-3",
+			actor = 307080,
+			nameColor = "#a9f548",
+			say = "身旁的是{namecode:22}、{namecode:128}和{namecode:143}……妾身正在前往吴港的路上…",
 			flashout = {
 				dur = 1,
 				alpha = {
@@ -85,8 +85,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xinnong_cg3",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "嗯？不对，同{namecode:80}从天岩岛上起航才是妾身的首次航行！",
 			dialogShake = {
@@ -107,8 +107,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_xinnong_cg3",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "可是为什么…情报如同流水一般汇入脑海之中…",
 			typewriter = {
@@ -124,9 +124,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xinnong_cg3",
-			actor = 307080,
 			dir = 1,
 			blackBg = true,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "这些绝不是妾身的回忆，但是……为什么会如此鲜明…",
 			typewriter = {

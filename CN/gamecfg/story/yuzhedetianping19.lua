@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUZHEDETIANPING19",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUZHEDETIANPING19",
 	fadein = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -51,12 +51,12 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好奇怪啊，维希教廷……不是已经加入马可波罗一方了么？",
 			painting = {
 				alpha = 0.3,
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			say = "维希教廷在事件发生后的行动，确实值得揣摩。",
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			say = "一方面，她们的舰队离开了会场，并且派出了量产型舰队加入了针对会场的进攻。",
@@ -90,8 +90,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			say = "但是另一方面，自始至终没有任何舰船加入其中，维希教廷馆的极光之壁也依然没有解除。",
@@ -101,8 +101,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			say = "或许维希教廷的情况和撒丁帝国相同，或者更加复杂……",
@@ -115,10 +115,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，我们应该怎么办？放任不管，还是进行救援？",
 			painting = {
 				alpha = 0.3,
@@ -136,12 +136,12 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔……我觉得如果有可能的话，还是应该救一下。",
 			painting = {
 				alpha = 0.3,
@@ -156,10 +156,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "刚才您的分析不错，就现状而言，维希教廷并没有彻底站在我们的对立面上。",
 			painting = {
 				alpha = 0.3,
@@ -171,12 +171,12 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而此刻，又在与我们共同的敌人交战。",
 			painting = {
 				alpha = 0.3,
@@ -188,12 +188,12 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不管是其内部出现了分歧，还是克莱蒙梭在两头下注。",
 			painting = {
 				alpha = 0.3,
@@ -208,10 +208,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "至少……我觉得可以争取一下。",
 			painting = {
 				alpha = 0.3,
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			say = "嗯，我也是这么想的。",
@@ -234,8 +234,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			say = "帮我接通厌战，皇家的直布罗陀舰队此时正在西陆间海，应该能执行救援任务。",
@@ -248,10 +248,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "遵命！",
 			painting = {
 				alpha = 0.3,

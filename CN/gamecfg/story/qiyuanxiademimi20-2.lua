@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_556",
-			say = "激战在黎明降临后步入尾声。怪物如潮水般退去，留下一地狼藉。",
 			bgm = "battle-tulipa",
+			say = "激战在黎明降临后步入尾声。怪物如潮水般退去，留下一地狼藉。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -85,28 +85,28 @@ return {
 			}
 		},
 		{
-			actor = 403041,
-			side = 2,
 			bgName = "star_level_bg_556",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
+			actor = 403041,
+			nameColor = "#A9F548FF",
 			say = "……咦？城墙和其它损毁的建筑，突然开始自我修复了？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -193,10 +193,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_556",
+			say = "【提示】选择将真相告诉骑士团，或者继续隐瞒下去，此举将开启不同的任务分支。",
 			side = 2,
 			actorName = "魔法圣典",
 			hideRecordIco = true,
-			say = "【提示】选择将真相告诉骑士团，或者继续隐瞒下去，此举将开启不同的任务分支。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -1,15 +1,15 @@
 return {
-	id = "SHENGYONGQU23",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "SHENGYONGQU23",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
-			side = 2,
-			bgm = "level-french2",
 			say = "维希圣堂近海·极光之壁中",
+			side = 2,
+			dir = 1,
+			bgm = "level-french2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -53,8 +53,8 @@ return {
 			expression = 6,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 807010,
 			dir = 1,
+			actor = 807010,
 			say = "现在这批维希量产型是不是比之前的那些更坚固了？防空火力也凶猛了很多。",
 			typewriter = {
 				speed = 0.05,
@@ -84,8 +84,8 @@ return {
 			expression = 8,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 807010,
 			dir = 1,
+			actor = 807010,
 			say = "我可什么都不知道哦，黎塞留从来都没有正面回答过我关于圣堂的疑问。",
 			typewriter = {
 				speed = 0.05,
@@ -115,8 +115,8 @@ return {
 			expression = 1,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			say = "如果对圣堂好奇的话，随我亲自去圣堂里逛逛怎么样？",
 			typewriter = {
 				speed = 0.05,
@@ -130,9 +130,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			actor = 807010,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "拉.加利索尼埃？！！",
 			typewriter = {
 				speed = 0.05,
@@ -144,8 +144,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -157,8 +157,8 @@ return {
 			expression = 2,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			say = "哟，两位女士，能在这里见到你们真是巧啊。",
 			typewriter = {
 				speed = 0.05,
@@ -170,8 +170,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "在航空舰队刚刚经过的不远处，原本被认为无法通行的光之壁在发出一阵耀眼的光芒后完全消失了。",
 			typewriter = {
 				speed = 0.05,
@@ -185,9 +185,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			actor = 807010,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "开玩笑吧……这么复杂的结构…居然是可控的？！",
 			typewriter = {
 				speed = 0.05,
@@ -199,8 +199,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -227,8 +227,8 @@ return {
 			expression = 2,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			say = "完全正确，很聪明嘛，皇家的光辉小姐。极光之壁是用来阻碍行动你们的东西，怎么会挡住我嘛~",
 			typewriter = {
 				speed = 0.05,
@@ -258,8 +258,8 @@ return {
 			expression = 2,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			say = "嘿嘿，现在你们的护航舰队都不在，舰载机也都飞去了前线-----",
 			typewriter = {
 				speed = 0.05,
@@ -273,9 +273,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			actor = 902010,
 			nameColor = "#ff5c5c",
-			dir = 1,
 			say = "接下来就陪我好好玩一下近距离的炮击战吧！",
 			typewriter = {
 				speed = 0.05,
@@ -287,8 +287,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0.2,
 					dur = 0.2,
 					x = 0,

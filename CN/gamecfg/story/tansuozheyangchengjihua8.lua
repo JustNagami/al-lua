@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_explorer_room1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "艾普洛总是很听话——按时起床、认真完成作业、安静看书。",
+			bgName = "bg_project_explorer_room1",
 			bgm = "qe-ova-13",
+			say = "艾普洛总是很听话——按时起床、认真完成作业、安静看书。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room1",
 			hidePaintObj = true,
 			say = "她几乎从不让人操心，可有时，这样过分体贴的性格反而让人隐隐有些担心。",
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room1",
 			hidePaintObj = true,
 			say = "于是，我开始时常带她去家附近的小公园走走。",
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room1",
 			hidePaintObj = true,
 			say = "那里有绿茵、有小花，还有一架小小的秋千——不知何时，秋千就成了艾普洛最钟爱的玩具。",
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg39",
 			mode = 1,
+			bgName = "bg_project_explorer_cg39",
 			sequence = {
 				{
 					"",
@@ -70,17 +70,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -88,8 +88,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg39",
 			hidePaintObj = true,
 			say = "漫天霞光将云朵染成暖色，秋千缓缓荡起，载着余晖与她轻轻摇曳的影子。",
@@ -99,8 +99,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg39",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg39",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg39",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg39",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -199,8 +199,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg39",
 			hidePaintObj = true,
 			say = "秋千缓缓停下。她双脚触地，转过头来看我，眼里从疑惑转为明亮的期待。",
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg39",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -222,8 +222,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg39",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -234,8 +234,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg39",
 			hidePaintObj = true,
 			say = "艾普洛站起身，轻轻牵住我的手。",
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg39",
 			hidePaintObj = true,
 			say = "暮色温柔地合拢，将那架小小的秋千、她轻握的手指，以及我们即将一同前往的远方，都染成了宁静的暖色。",

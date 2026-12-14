@@ -7,11 +7,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			actor = 11400020,
 			dir = 1,
+			bgm = "danmachi-az-story",
+			actor = 11400020,
 			nameColor = "#A9F548FF",
 			say = "出口就在前面。看这个情形，前方大概率有“楼层主”……",
-			bgm = "danmachi-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -23,17 +23,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_650",
 			nameColor = "#FF9B93",
 			dir = 1,
@@ -91,8 +91,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "zibao6",
+					time = 1000,
 					spine = {
 						action = "move",
 						scale = 3
@@ -148,27 +148,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_650",
-			say = "轰————！",
+			nameColor = "#A9F548FF",
 			soundeffect = "event:/battle/boom2",
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -215,8 +215,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			say = "剧烈的爆炸声中，疑似楼层主的怪物炸为了碎片。",
 			typewriter = {
@@ -277,14 +277,14 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "向着下一层前进了，然后呢，然后呢！",
 			bgm = "danmachi-az-story",
+			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "向着下一层前进了，然后呢，然后呢！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -296,17 +296,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -330,10 +330,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊……？就这么简单就从虚像塔中出来了？",
 			typewriter = {
 				speed = 0.05,
@@ -344,10 +344,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯嗯，就是这么简单就从这个塔里出来了哦~",
 			typewriter = {
 				speed = 0.05,
@@ -358,10 +358,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这就是我们在塔里发生的所有事了。",
 			typewriter = {
 				speed = 0.05,
@@ -372,10 +372,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11400020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "回想起来倒还是一次不错的冒险……",
 			typewriter = {
 				speed = 0.05,
@@ -448,8 +448,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

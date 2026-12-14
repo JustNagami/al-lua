@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "进水",
 	time = 6.1,
+	name = "进水",
+	init_effect = "",
 	picture = "",
 	desc = "小锤进水持续伤害",
 	stack = 1,
@@ -15,11 +15,11 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				k = 0.25,
 				attr = "airPower",
-				number = 10,
 				time = 3,
 				dotType = 2,
-				k = 0.25
+				number = 10
 			}
 		},
 		{

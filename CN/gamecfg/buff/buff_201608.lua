@@ -1,7 +1,7 @@
 return {
-	time = 29.5,
-	name = "2025约战联动 角色支援 夜刀神十香",
 	init_effect = "",
+	name = "2025约战联动 角色支援 夜刀神十香",
+	time = 29.5,
 	stack = 1,
 	id = 201608,
 	picture = "",
@@ -14,9 +14,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				do_when_hit = "intercept",
 				effect = "shield02",
 				count = 8,
+				do_when_hit = "intercept",
 				bulletType = 1,
 				cld_list = {
 					{

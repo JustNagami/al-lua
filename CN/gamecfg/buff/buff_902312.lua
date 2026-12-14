@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 10,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 902312,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 902312,
+	color = "red",
 	icon = 10310,
 	last_effect = "",
 	effect_list = {
@@ -16,8 +16,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "criDamage",
 				number = 9999.3,
+				attr = "criDamage",
 				index = {
 					1
 				}

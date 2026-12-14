@@ -43,9 +43,9 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 1,
-				hpLowerBound = 0.4,
+				hpSigned = 0,
 				skill_id = 16050,
-				hpSigned = 0
+				hpLowerBound = 0.4
 			}
 		},
 		{
@@ -74,12 +74,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 16050,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 16050,
+	color = "red",
 	icon = 16050,
 	last_effect = ""
 }

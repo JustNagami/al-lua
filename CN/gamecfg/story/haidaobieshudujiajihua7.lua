@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"夏日重建！海岛别墅度假计划！\n\n<size=45>重建！点亮奇迹之光</size>",
@@ -14,14 +14,14 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "嗅嗅~阴暗潮湿的气息还未散去……",
 			bgm = "story-villaisland-light",
+			actor = 501020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "嗅嗅~阴暗潮湿的气息还未散去……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -31,10 +31,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "吸吸~谜团还在飞舞的尘埃中静候光临……",
 			typewriter = {
 				speed = 0.05,
@@ -45,10 +45,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……这……这是……",
 			typewriter = {
 				speed = 0.05,
@@ -59,10 +59,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "窸窣的耳语从黑暗最稠密处渗出，如冰冷的蛛丝，将我的意识与那段被遗忘的悲惨过往紧密关联……",
 			typewriter = {
 				speed = 0.05,
@@ -73,10 +73,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "虽然我从未直面任何可见的恐怖，但这不详的奥秘已经深深吸引了我——",
 			typewriter = {
 				speed = 0.05,
@@ -87,10 +87,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "接下来应该发生的是……",
 			typewriter = {
 				speed = 0.05,
@@ -114,10 +114,10 @@ return {
 			expression = 15,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大冒险·诅咒之光与看不见的幽灵！",
 			typewriter = {
 				speed = 0.05,
@@ -128,10 +128,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大冒险·地下室里的无名失踪者……等一下，为什么你们起的名字都这么酷啊？！",
 			typewriter = {
 				speed = 0.05,
@@ -142,10 +142,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……那个，我的提灯刚刚是不是闪烁了一下？它是在回应我吗？这是开启秘闻的信号吗？",
 			typewriter = {
 				speed = 0.05,
@@ -195,10 +195,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好啦，灯塔区的重建工作终于顺利结束，指挥官也辛苦了呢。",
 			typewriter = {
 				speed = 0.05,
@@ -232,8 +232,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_2",
 			hidePaintObj = true,
 			say = "晨曦将海面染作温暖的蜜柑色，为修复一新的灯塔披上了如香槟般流淌的绸带。",
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_2",
 			hidePaintObj = true,
 			say = "在大家的指引下，我走向系在航标灯启动器前的彩带。",
@@ -280,8 +280,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_2",
 			hidePaintObj = true,
 			say = "{namecode:74:长门}递来的剪刀握把处，系着用特殊的编法织成的水引结。",
@@ -294,10 +294,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "请收下这份祝贺和祝福。",
 			typewriter = {
 				speed = 0.05,
@@ -308,9 +308,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "谢谢。",
 			typewriter = {
 				speed = 0.05,
@@ -328,8 +328,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_2",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -340,13 +340,13 @@ return {
 			}
 		},
 		{
-			actor = 405010,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 405010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "喔，真是干脆的一剪刀呢。",
 			typewriter = {
 				speed = 0.05,
@@ -354,13 +354,13 @@ return {
 			}
 		},
 		{
-			actor = 605010,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 605010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "还以为会有些客套的答谢发言环节之类的……",
 			typewriter = {
 				speed = 0.05,
@@ -368,13 +368,13 @@ return {
 			}
 		},
 		{
-			actor = 107060,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 107060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这也很有指挥官的风格啊。",
 			typewriter = {
 				speed = 0.05,
@@ -382,8 +382,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_2",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -397,10 +397,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这些天，大家都辛苦了。",
 			typewriter = {
 				speed = 0.05,
@@ -411,10 +411,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "说实话，开启这场度假计划的初期，我也没有料到后续会发生这样重大的转变。",
 			typewriter = {
 				speed = 0.05,
@@ -425,10 +425,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "也是你们的陪伴，让所有的事情变得有趣了起来。",
 			typewriter = {
 				speed = 0.05,
@@ -439,10 +439,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我想说的就是这些。",
 			typewriter = {
 				speed = 0.05,
@@ -450,8 +450,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_2",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -465,10 +465,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "往后——就是属于我们的假期。",
 			typewriter = {
 				speed = 0.05,
@@ -492,10 +492,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "灯塔区的重建工作——应该说，整个海岛别墅的重建工作，就此圆满落幕了！",
 			typewriter = {
 				speed = 0.05,
@@ -506,10 +506,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_villaisland_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "接下来，就请大家尽情享受美好的海岛别墅度假时光吧——！",
 			typewriter = {
 				speed = 0.05,

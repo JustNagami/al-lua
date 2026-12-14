@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
+			bgm = "story-battle-16bit-sfc",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "终于，布里三姐妹战队的最后一人特装型布里MKII抵达了此行的目的地——超级AI-TC的机房。",
-			bgm = "story-battle-16bit-sfc",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -62,10 +62,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900480,
 			actorName = "超级AI-TC",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "警告，检测到机房遭受入侵。",
 			typewriter = {
 				speed = 0.05,
@@ -76,10 +76,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900480,
 			actorName = "超级AI-TC",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "你是谁，来我的机房做什么？",
 			typewriter = {
 				speed = 0.05,
@@ -100,12 +100,12 @@ return {
 			}
 		},
 		{
-			actor = 100020,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "拜托了「通天之匣」！修正超级AT-TC，让她恢复正常吧burin！",
 			typewriter = {
 				speed = 0.05,
@@ -113,8 +113,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

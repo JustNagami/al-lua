@@ -1,17 +1,17 @@
 return {
-	id = "YONGYEHUANGUANG33",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "YONGYEHUANGUANG33",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 900219,
 			nameColor = "#ff5c5c",
 			side = 2,
-			bgm = "xinnong-2",
 			dir = 1,
 			say = "嚯~终于到了啊。能一路突破III型舰队来到这里，还是要稍微称赞你们一下。",
+			bgm = "xinnong-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -40,8 +40,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205090,
 			dir = 1,
+			actor = 205090,
 			say = "哼，也没有你说的这么夸张嘛。是不是你在艰难突围的时候大半舰队都被北方联合和指挥官报销了？",
 			typewriter = {
 				speed = 0.05,
@@ -71,8 +71,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 201330,
 			dir = 1,
+			actor = 201330,
 			say = "感觉…只是在嘴硬呢。",
 			typewriter = {
 				speed = 0.05,
@@ -99,8 +99,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -139,8 +139,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -152,8 +152,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205100,
 			dir = 1,
+			actor = 205100,
 			say = "每天报告那么多，哪会每份都看那么细…爱丁堡，报告上指挥官怎么说的？",
 			typewriter = {
 				speed = 0.05,
@@ -228,8 +228,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 201330,
 			dir = 1,
+			actor = 201330,
 			say = "我来补充~“#特别注意#舰装上的巨口虽然看起来压迫力十足，但是直到本次作战最结束清除者被击破为止，巨口都一次都没有被使用过。”",
 			typewriter = {
 				speed = 0.05,
@@ -244,8 +244,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 201330,
 			dir = 1,
+			actor = 201330,
 			say = "“P.S.虽然考虑到为了保留实力而故意没有使用主武器的可能性，不过联想到清除者的性格，也存在只是单纯为了吓人而安装上的装饰品而已......”",
 			typewriter = {
 				speed = 0.05,
@@ -260,8 +260,8 @@ return {
 			expression = 5,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 201330,
 			dir = 1,
+			actor = 201330,
 			say = "以上~",
 			typewriter = {
 				speed = 0.05,
@@ -290,8 +290,8 @@ return {
 		{
 			actor = 900219,
 			side = 2,
-			nameColor = "#ff5c5c",
 			dir = 1,
+			nameColor = "#ff5c5c",
 			say = "开什么玩笑啊！！！！！！！！！！！！！！！！！",
 			dialogShake = {
 				speed = 0.09,
@@ -329,8 +329,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -354,10 +354,10 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
-			say = "轰——！",
+			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			say = "轰——！",
 			effects = {
 				{
 					active = false,

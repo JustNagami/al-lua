@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
-			say = "叩叩叩——",
 			bgm = "story-villaisland-night",
+			say = "叩叩叩——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			say = "依照可畏的短信，我敲响了刚结束拍摄活动的摄影棚的门。",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "可畏",
+			side = 2,
 			bgName = "star_level_bg_570",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -57,30 +57,30 @@ return {
 			}
 		},
 		{
-			actor = 207055,
-			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "home",
+			side = 2,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "走进摄影棚的瞬间，我便因眼前的画面而愣在原地。",
 			hideRecordIco = true,
+			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "home",
+			say = "走进摄影棚的瞬间，我便因眼前的画面而愣在原地。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -88,28 +88,28 @@ return {
 			}
 		},
 		{
-			actor = 207055,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "此时的可畏正端坐于画框当中，诱人的锁骨上系着一个巨大的蓝色颈带。",
 			hideRecordIco = true,
+			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "此时的可畏正端坐于画框当中，诱人的锁骨上系着一个巨大的蓝色颈带。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 207055,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "瀑布般的长发在聚光灯的映照下，宛如瑰丽的珐琅。",
 			hideRecordIco = true,
+			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "瀑布般的长发在聚光灯的映照下，宛如瑰丽的珐琅。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -119,10 +119,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_116",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207055,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "（绝美的艺术表达……但是这样的表情，像是有点……不堪重负？）",
 			typewriter = {
@@ -149,10 +149,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "main2",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "main2",
 			say = "啊，指挥官，你总算是来——",
 			typewriter = {
 				speed = 0.05,
@@ -178,10 +178,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "mission",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "mission",
 			say = "哼……哼！有点太慢了！",
 			typewriter = {
 				speed = 0.05,
@@ -192,10 +192,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "作为我的指挥官，必须要时刻注意到我的状态，随时能够支援！",
 			typewriter = {
 				speed = 0.05,
@@ -236,10 +236,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "那、那个……带、带子……",
 			typewriter = {
 				speed = 0.05,
@@ -251,10 +251,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_116",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207055,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "……怎么了？",
 			typewriter = {
@@ -266,10 +266,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "带子啦！我是说我衣服的带子开了啦！",
 			typewriter = {
 				speed = 0.05,
@@ -280,10 +280,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "touch2",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "touch2",
 			say = "现在乱动的话……衣服会……会彻底掉下来。",
 			typewriter = {
 				speed = 0.05,
@@ -294,10 +294,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "画框也很麻烦……必须要扶住才行。",
 			typewriter = {
 				speed = 0.05,
@@ -308,10 +308,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "别、别这样看着我啦！就算是皇家的淑女，也会有这种进退两难的事情嘛！",
 			typewriter = {
 				speed = 0.05,
@@ -352,10 +352,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "你专心一点……",
 			typewriter = {
 				speed = 0.05,
@@ -407,11 +407,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_116",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 207055,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "我只是觉得这个系带稍微有点长，要多打一个结。",
 			typewriter = {
@@ -468,10 +468,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "谢、谢谢……",
 			typewriter = {
 				speed = 0.05,
@@ -482,10 +482,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "headtouch",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "headtouch",
 			say = "……说、说起来！指挥官，你应该看到照片了吧，觉得我的表现怎么样？",
 			typewriter = {
 				speed = 0.05,
@@ -527,10 +527,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_116",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 207055,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "嗯，表现得很不错，就是有点紧张。",
 			typewriter = {
@@ -542,10 +542,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "main3",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "main3",
 			say = "……唔唔！你就不能说多点好听的话吗！明明可畏都已经——",
 			typewriter = {
 				speed = 0.05,
@@ -586,10 +586,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "——指、指挥官！你这是——",
 			typewriter = {
 				speed = 0.05,
@@ -615,10 +615,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "糟、糟糕指挥官……系带，好像又松开了……",
 			typewriter = {
 				speed = 0.05,
@@ -629,10 +629,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = "mission_complete",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = "mission_complete",
 			say = "……看来，你要在我身边多待一些时间……直到、直到你学会怎么把这些带子系牢为止……",
 			typewriter = {
 				speed = 0.05,
@@ -643,10 +643,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_116",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207055,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "……可以吗，指挥官哥哥？",
 			typewriter = {
 				speed = 0.05,

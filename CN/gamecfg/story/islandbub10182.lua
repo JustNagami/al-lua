@@ -10,9 +10,9 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
+			hideType = 2,
 			say = "钓鱼！可要稳稳当当的才好！",
-			characterId = 101800,
-			hideType = 2
+			characterId = 101800
 		}
 	}
 }

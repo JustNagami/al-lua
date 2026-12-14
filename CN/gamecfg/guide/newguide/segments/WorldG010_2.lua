@@ -9,8 +9,8 @@ return {
 			style = {
 				text = "点击一片地图外海域，就可以打开世界地图面板，查看对应地图位置",
 				mode = 2,
-				posY = 0,
 				dir = -1,
+				posY = 0,
 				posX = 100
 			},
 			showSign = {
@@ -65,8 +65,8 @@ return {
 			style = {
 				text = "点击地图外任意区域，关闭地图",
 				mode = 2,
-				posY = 0,
 				dir = -1,
+				posY = 0,
 				posX = 100
 			},
 			showSign = {

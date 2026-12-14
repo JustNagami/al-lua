@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,16 +15,16 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			mode = 1,
 			bgName = "star_level_bg_593",
 			spacing = 30,
-			asideType = 4,
 			bgm = "story-whiterichard-chasing",
+			actor = 900322,
+			mode = 1,
+			asideType = 4,
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -177,28 +177,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_538",
+			bgm = "theme-brokenworld-sad",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "死寂的世界中，出现了一瞬微不可察的波动。",
-			bgm = "theme-brokenworld-sad",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -226,11 +226,11 @@ return {
 			expression = 1,
 			side = 1,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900479,
 			say = "这就是老师曾经战斗过的实验场啊~",
+			dir = 1,
+			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -244,10 +244,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯——什么活物都没留下，打得真是惨烈呢。",
 			typewriter = {
 				speed = 0.05,
@@ -255,13 +255,13 @@ return {
 			}
 		},
 		{
-			actor = 900322,
+			say = "安蒂克丝的主力军团做的么……当时肯定有不少大场面看呢，可惜了。",
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
-			say = "安蒂克丝的主力军团做的么……当时肯定有不少大场面看呢，可惜了。",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -275,10 +275,10 @@ return {
 			expression = 1,
 			side = 1,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可惜了——安蒂克丝废弃了这里，却没好好做善后处理呢。",
 			typewriter = {
 				speed = 0.05,
@@ -289,10 +289,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "就算是冰冷的坟墓，只要深挖一下，也能找到不少被埋葬的故事哦。",
 			typewriter = {
 				speed = 0.05,
@@ -300,13 +300,13 @@ return {
 			}
 		},
 		{
-			actor = 900322,
+			say = "真是可惜了~可又有谁能想到观察者系统的数据库会对外泄露呢~",
 			side = 1,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
-			say = "真是可惜了~可又有谁能想到观察者系统的数据库会对外泄露呢~",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -320,10 +320,10 @@ return {
 			expression = 1,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我已经找到有趣的东西了。",
 			typewriter = {
 				speed = 0.05,
@@ -347,10 +347,10 @@ return {
 			expression = 2,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "三——二——一——",
 			typewriter = {
 				speed = 0.05,
@@ -375,17 +375,17 @@ return {
 			bgName = "star_level_bg_538",
 			bgm = "story-thinking-philosophy",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -413,8 +413,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "一阵黑色气旋扫过，卷起细小的微粒开始拼合。",
@@ -432,8 +432,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "眨眼间，海面上便铺满了断肢与残骸。",
@@ -451,12 +451,12 @@ return {
 			}
 		},
 		{
-			actor = 900322,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "白色的肢体~",
 			typewriter = {
 				speed = 0.05,
@@ -473,11 +473,11 @@ return {
 			expression = 1,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900479,
 			say = "经过改造的拟态物~",
+			dir = 1,
+			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -504,10 +504,10 @@ return {
 			expression = 6,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怎么看都不像老师做的吧……",
 			typewriter = {
 				speed = 0.05,
@@ -528,13 +528,13 @@ return {
 			}
 		},
 		{
-			actor = 900322,
+			say = "能让实验场变得好玩又耐玩的有趣小道具呢~",
 			side = 1,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
-			say = "能让实验场变得好玩又耐玩的有趣小道具呢~",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -561,11 +561,11 @@ return {
 			expression = 2,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900479,
 			say = "我也有了~倒数三下一起变出来？",
+			dir = 1,
+			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -592,10 +592,10 @@ return {
 			expression = 2,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actor = 900479,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "嘿————",
 			typewriter = {
 				speed = 0.05,
@@ -603,20 +603,20 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_538",
 			mode = 1,
+			bgName = "star_level_bg_538",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -630,8 +630,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "unknownV_BHR_zhongxun",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -656,8 +656,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "又一阵黑色气旋扫过，断肢与残骸重新变为细小微粒，而后再次开始拼合。",
@@ -667,8 +667,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "unknownV_BHR_zhongxun",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -687,8 +687,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "不过多时，一种融合了安蒂克丝执行者系列的新型拟态物诞生了。",
@@ -698,8 +698,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "unknownV_BHR_zhongxun",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -718,14 +718,14 @@ return {
 			}
 		},
 		{
-			actor = 900322,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
-			say = "新玩具做好咯~",
 			bgm = "theme-richard-white",
+			actor = 900322,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
+			say = "新玩具做好咯~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -741,11 +741,11 @@ return {
 			expression = 5,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 900479,
 			say = "哎呀，还真是可爱呢~",
+			dir = 1,
+			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -772,10 +772,10 @@ return {
 			expression = 5,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以——像这种事也能轻松做到了哦~",
 			typewriter = {
 				speed = 0.05,
@@ -786,10 +786,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好想看看笨蛋玲现在的表情，是不是已经气得呜呜呜大哭一场了呢~",
 			typewriter = {
 				speed = 0.05,
@@ -797,13 +797,13 @@ return {
 			}
 		},
 		{
-			actor = 900322,
+			say = "嘻嘻~名字就叫——R型拟态物好了。",
 			side = 1,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
-			say = "嘻嘻~名字就叫——R型拟态物好了。",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -817,10 +817,10 @@ return {
 			expression = 1,
 			side = 0,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "R型拟态物~",
 			typewriter = {
 				speed = 0.05,
@@ -867,28 +867,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
+			bgm = "theme-glorious-meta",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "黑色风暴吞噬了天空与大海，往昔之景悄然浮现。",
-			bgm = "theme-glorious-meta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -915,13 +915,13 @@ return {
 			}
 		},
 		{
-			actor = 900322,
+			say = "被摧毁的时间有先后，手段也有不同……嗯——",
 			side = 0,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900322,
 			nameColor = "#BDBDBD",
-			say = "被摧毁的时间有先后，手段也有不同……嗯——",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -945,13 +945,13 @@ return {
 			}
 		},
 		{
-			actor = 900479,
+			say = "不是被安蒂克丝的军团摧毁的……难道是被老师特别关照过的地方？",
 			side = 1,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900479,
 			nameColor = "#A9F548FF",
-			say = "不是被安蒂克丝的军团摧毁的……难道是被老师特别关照过的地方？",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0

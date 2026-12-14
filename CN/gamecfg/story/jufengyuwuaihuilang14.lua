@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_528",
+			bgm = "story-fogsea-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "利用前一处星轨航标的定位，塞利米耶号很快找到了第二处航标的位置。",
-			bgm = "story-fogsea-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "和之前一样，此处信标也仅仅是看上去损毁严重。",
@@ -40,11 +40,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "王座城邦",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "实际损坏程度比之前还要轻呢~",
@@ -54,11 +54,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "王座城邦",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我们的修复速度是不是也能加快了？",
@@ -68,11 +68,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯……理论上，是的。",
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "依旧是在雷伊尔·贝号的协助下，塞利米耶号开始了第二处星轨航标的修复工作。",
@@ -93,8 +93,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "修复期间，我查看了此处航标设施中的记录。",
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "大厅中的立体投影清晰记录下一个狰狞的海怪蛇头，印证了我此前的猜想。",
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "不过除此之外，我并没有利用塞壬的权限认证获取到更多信息。",
@@ -140,28 +140,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_598",
+			bgm = "theme-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一段并不比上一次更短的时间后，明亮的星光刺入天际，第二处星轨航标也顺利启动了。",
-			bgm = "theme-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -289,11 +289,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那边已经完全将注意力放到我们身上了吧，毕竟这么久过去了都没有第二道防线被攻破的消息传来……",
@@ -318,8 +318,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "多数时间都保持着沉默的铁角号也出声赞成了休息计划。",
@@ -329,8 +329,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "事情就这样定了下来，所有人一同回到了下锚停泊的伟大的皇家财富号上。",
@@ -340,28 +340,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_525",
+			bgm = "danmachi-az-story",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "宴会厅中，皇家财富号站在大厅最显眼的位置，用力鼓了鼓掌。",
-			bgm = "danmachi-az-story",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -388,11 +388,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "现在是我们第一次全员聚餐，我作为船长——",
@@ -402,11 +402,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "自由城邦",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "皇家财富船长，在开始长篇大论之前，我有问题。",
@@ -416,8 +416,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "安妮女王复仇号斜眼看着空荡荡的宴会长桌。",
@@ -448,8 +448,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "虽然知道皇家财富号在船上存放了充足的补给。但是不知为何——",
@@ -563,11 +563,11 @@ return {
 			}
 		},
 		{
-			actor = 9600180,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "云墙守卫",
 			dir = 1,
+			actor = 9600180,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我带了补给，足够所有人吃几顿了。",
@@ -577,8 +577,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_wuaihuilang_cg1",
 			mode = 1,
+			bgName = "bg_wuaihuilang_cg1",
 			sequence = {
 				{
 					"",
@@ -586,17 +586,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -604,8 +604,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "铁角号面无表情地拿出一些暗红色的干面包，还有一些凝固后切割好的白块与黑块。",
@@ -620,8 +620,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "自由城邦",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "安妮女王复仇号",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这些是……吃的？",
 			typewriter = {
@@ -630,8 +630,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "铁角号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "云墙守卫",
 			dir = 1,
@@ -644,8 +644,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "铁角号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "云墙守卫",
 			dir = 1,
@@ -663,8 +663,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "自由城邦",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "安妮女王复仇号",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……还有谁带吃的了吗？",
 			typewriter = {
@@ -673,8 +673,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "塞利米耶号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "繁星城邦",
 			dir = 1,
@@ -687,8 +687,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "塞利米耶号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "繁星城邦",
 			dir = 1,
@@ -701,8 +701,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "塞利米耶号从舰装的随身仓库中拿出了一袋面包与一袋香肠。",
@@ -712,8 +712,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "只可惜，大片的灰色霉菌令人望而却步。",
@@ -723,8 +723,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "塞利米耶号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "繁星城邦",
 			dir = 1,
@@ -742,8 +742,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "自由城邦",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "安妮女王复仇号",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……还有谁带吃的了吗？",
 			typewriter = {
@@ -752,8 +752,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "铁角号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "云墙守卫",
 			dir = 1,
@@ -771,8 +771,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "自由城邦",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "安妮女王复仇号",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呵……我不吃了，你们吃吧。",
 			typewriter = {
@@ -781,8 +781,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "安妮女王复仇号起身想要离开，然后被皇家财富号塞了一大杯红葡萄酒。",
@@ -792,8 +792,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "紧接着，一杯接着一杯，一盘接着一盘。",
@@ -803,8 +803,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "很快，皇家财富号就用变魔术般的手法用美食堆满了整个宴会桌。",
@@ -819,8 +819,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "飓风船团",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "皇家财富号",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "所以说，先听我说完嘛~",
 			typewriter = {
@@ -834,8 +834,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "飓风船团",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "皇家财富号",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "各位作为乘客，我作为船长，当然是要好好招待一下的！",
 			typewriter = {
@@ -849,8 +849,8 @@ return {
 			bgName = "bg_wuaihuilang_cg1",
 			factiontag = "飓风船团",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "皇家财富号",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "怎么样，我练这一手已经练了好久了！很帅吧~",
 			typewriter = {
@@ -859,8 +859,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "皇家财富号叉着腰，表情像是在说——“夸我”。",
@@ -870,8 +870,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg1",
 			hidePaintObj = true,
 			say = "而后她得意地环视了所有人，表情又像在说——“现在知道座舰的重要性了吧”。",
@@ -895,27 +895,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_194",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_194",
 			say = "酒足饭饱之后，紧绷了许久的队伍总算真正放松了下来。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -923,8 +923,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_194",
 			hidePaintObj = true,
 			say = "众人各自寻找空房间休息，我也在酒精的余韵中，沉沉闭上了眼睛。",

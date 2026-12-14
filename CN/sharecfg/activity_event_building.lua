@@ -45,8 +45,8 @@ pg.base.activity_event_building = {}
 
 ;(function()
 	pg.base.activity_event_building[1] = {
-		id = 1,
 		name = "啾啾咖啡 ",
+		id = 1,
 		desc = "港区CAFF，出售：皇家咖啡、北方联合面包、撒丁披萨。 ",
 		buff = {
 			13,
@@ -71,8 +71,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[2] = {
-		id = 2,
 		name = "啾啾小笼 ",
+		id = 2,
 		desc = "热气腾腾的小笼包，正宗东煌风味，客官不来一笼么？ ",
 		buff = {
 			16,
@@ -97,8 +97,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[3] = {
-		id = 3,
 		name = "啾啾汉堡 ",
+		id = 3,
 		desc = "快乐三件套：汉堡、可乐与薯条。",
 		buff = {
 			19,
@@ -123,8 +123,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[4] = {
-		id = 4,
 		name = "啾啾和菓子 ",
+		id = 4,
 		desc = "重樱风味的传统和菓子店，三周年限定纪念款绝赞售卖中。 ",
 		buff = {
 			22,
@@ -149,8 +149,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[5] = {
-		id = 5,
 		name = "啾啾书店",
+		id = 5,
 		desc = "漫画、小说、工具书...考试辅导材料限时半价中。",
 		buff = {
 			13,
@@ -175,8 +175,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[6] = {
-		id = 6,
 		name = "啾啾游戏店",
+		id = 6,
 		desc = "本店不但出售最新款游戏，更出售比游戏更刺激的......最新款主机！",
 		buff = {
 			16,
@@ -201,8 +201,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[7] = {
-		id = 7,
 		name = "啾啾模型店",
+		id = 7,
 		desc = "下一次扭蛋一定会是想要的那个！",
 		buff = {
 			19,
@@ -227,8 +227,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[8] = {
-		id = 8,
 		name = "啾啾咖啡",
+		id = 8,
 		desc = "辛劳之余，要来一杯可口的JUJU咖啡么？",
 		buff = {
 			22,
@@ -253,8 +253,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[9] = {
-		id = 9,
 		name = "旋转木啾",
+		id = 9,
 		desc = "当达到最高速时，或许真的能飞起来哦？",
 		buff = {
 			13,
@@ -279,8 +279,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[10] = {
-		id = 10,
 		name = "云霄飞啾",
+		id = 10,
 		desc = "速度、激情与一飞冲天的感觉！",
 		buff = {
 			16,
@@ -305,8 +305,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[11] = {
-		id = 11,
 		name = "跳楼啾",
+		id = 11,
 		desc = "尽情享受下坠的快乐吧！",
 		buff = {
 			19,
@@ -331,8 +331,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[12] = {
-		id = 12,
 		name = "啾啾海盗船",
+		id = 12,
 		desc = "喜欢乘风破浪的感觉么？",
 		buff = {
 			22,
@@ -357,8 +357,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[13] = {
-		id = 13,
 		name = "啾啾冲浪",
+		id = 13,
 		desc = "与海浪一同起舞吧！",
 		buff = {
 			13,
@@ -383,8 +383,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[14] = {
-		id = 14,
 		name = "啾啾跳水",
+		id = 14,
 		desc = "水花越小，分数越高哦！",
 		buff = {
 			16,
@@ -409,8 +409,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[15] = {
-		id = 15,
 		name = "滑滑世界",
+		id = 15,
 		desc = "紧张刺激的水滑梯之旅！",
 		buff = {
 			19,
@@ -435,8 +435,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[16] = {
-		id = 16,
 		name = "啾啾瀑布",
+		id = 16,
 		desc = "尽情感受水流的冲击！",
 		buff = {
 			22,
@@ -461,8 +461,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[17] = {
-		id = 17,
 		name = "皇家午茶",
+		id = 17,
 		desc = "茶AND咖啡店！，其名为皇家午茶<Queen's Tea>！就通过这个本王亲自监督设计的皇家午茶企划，来一转颓势吧！哼哼！",
 		buff = {
 			49,
@@ -503,8 +503,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[18] = {
-		id = 18,
 		name = "莱茵咖啡馆",
+		id = 18,
 		desc = "在传统咖啡的基础上，开发新的饮品和食物，以创新性作为卖点…——嗯，不失为一个好主意…",
 		buff = {
 			54,
@@ -545,8 +545,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[19] = {
-		id = 19,
 		name = "主教学楼",
+		id = 19,
 		desc = "好好学习，天天向上。",
 		buff = {
 			13,
@@ -571,8 +571,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[20] = {
-		id = 20,
 		name = "占卜屋",
+		id = 20,
 		desc = "想要了解今日运势么？",
 		buff = {
 			16,
@@ -597,8 +597,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[21] = {
-		id = 21,
 		name = "演唱台",
+		id = 21,
 		desc = "空闲时间任何人都能上台！",
 		buff = {
 			19,
@@ -623,8 +623,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[22] = {
-		id = 22,
 		name = "校园商街",
+		id = 22,
 		desc = "请尽情挑选——",
 		buff = {
 			22,
@@ -649,8 +649,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[23] = {
-		id = 23,
 		name = "生活区",
+		id = 23,
 		desc = "国服六周年后山建筑",
 		buff = {
 			126,
@@ -683,8 +683,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[24] = {
-		id = 24,
 		name = "海岛制作台",
+		id = 24,
 		desc = "国服六周年后山建筑",
 		buff = {
 			130,
@@ -717,8 +717,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[25] = {
-		id = 25,
 		name = "啾啾探险队",
+		id = 25,
 		desc = "国服六周年后山建筑",
 		buff = {
 			134,
@@ -751,8 +751,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[26] = {
-		id = 26,
 		name = "用餐区",
+		id = 26,
 		desc = "国服六周年后山建筑",
 		buff = {
 			138,
@@ -785,8 +785,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[27] = {
-		id = 27,
 		name = "海岛据点",
+		id = 27,
 		desc = "国服六周年后山据点",
 		buff = {
 			110,
@@ -814,8 +814,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[31] = {
-		id = 31,
 		name = "白鹰科技模块",
+		id = 31,
 		buff = {
 			300300,
 			300301,
@@ -852,8 +852,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[32] = {
-		id = 32,
 		name = "皇家科技模块",
+		id = 32,
 		buff = {
 			300300,
 			300304,
@@ -890,8 +890,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[33] = {
-		id = 33,
 		name = "鸢尾科技模块",
+		id = 33,
 		buff = {
 			300300,
 			300307,
@@ -928,8 +928,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[34] = {
-		id = 34,
 		name = "铁血科技模块",
+		id = 34,
 		buff = {
 			300300,
 			300310,
@@ -966,8 +966,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[35] = {
-		id = 35,
 		name = "东煌科技模块",
+		id = 35,
 		buff = {
 			300300,
 			300313,
@@ -1004,8 +1004,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[36] = {
-		id = 36,
 		name = "撒丁科技模块",
+		id = 36,
 		buff = {
 			300300,
 			300316,
@@ -1042,8 +1042,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[37] = {
-		id = 37,
 		name = "郁金科技模块",
+		id = 37,
 		buff = {
 			300300,
 			300319,
@@ -1080,8 +1080,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[38] = {
-		id = 38,
 		name = "北联科技模块",
+		id = 38,
 		buff = {
 			300300,
 			300322,
@@ -1118,8 +1118,8 @@ pg.base.activity_event_building = {}
 		}
 	}
 	pg.base.activity_event_building[39] = {
-		id = 39,
 		name = "重樱科技模块",
+		id = 39,
 		buff = {
 			300300,
 			300325,

@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 6.1,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -15,11 +15,11 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				k = 0,
 				attr = "cannonPower",
-				number = 100,
 				time = 1,
 				dotType = 10,
-				k = 0
+				number = 100
 			}
 		},
 		{

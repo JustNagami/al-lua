@@ -3,8 +3,8 @@ local var_0_0 = class("IslandCommodity", import("model.vo.BaseVO"))
 var_0_0.TAG = {
 	HOT = 4,
 	NEW = 3,
-	NONE = 1,
-	TIME = 2
+	TIME = 2,
+	NONE = 1
 }
 
 local var_0_1 = pg.pay_data_display

@@ -232,9 +232,9 @@ function var_0_0.confirm(arg_17_0, arg_17_1)
 		end
 
 		local var_17_16 = {
-			isMonthCard = false,
-			isChargeType = false,
 			isLocalPrice = false,
+			isChargeType = false,
+			isMonthCard = false,
 			commodity = arg_17_1,
 			icon = var_17_14.icon,
 			name = var_17_14.name,

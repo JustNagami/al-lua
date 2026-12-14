@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -25,28 +25,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_590",
-			actor = 9705040,
 			dir = 1,
+			bgName = "star_level_bg_590",
+			bgm = "theme-shallowoftheworld",
+			actor = 9705040,
 			nameColor = "#BDBDBD",
 			say = "咳……咳咳咳……",
-			bgm = "theme-shallowoftheworld",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -62,8 +62,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_590",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#BDBDBD",
 			say = "咳咳咳……咳咳咳……",
 			typewriter = {
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_590",
 			say = "鲜血染红了装饰精美的车座，继而缓缓渗入华丽的地毯中。",
 			typewriter = {
@@ -140,8 +140,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_590",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#BDBDBD",
 			say = "咳……咳咳咳……",
 			typewriter = {
@@ -245,27 +245,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_593",
-			say = "？？？·？？？",
 			bgm = "story-darkplan",
+			say = "？？？·？？？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

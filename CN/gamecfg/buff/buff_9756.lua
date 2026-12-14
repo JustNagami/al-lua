@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "16-3击破路基2",
 	time = 0,
-	color = "yellow",
+	name = "16-3击破路基2",
+	init_effect = "",
+	id = 9756,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 9756,
+	color = "yellow",
 	icon = 9756,
 	last_effect = "",
 	effect_list = {

@@ -7,13 +7,13 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_704",
-			actorName = "威廉·D·波特",
 			dir = 1,
-			say = "指挥官，不好了……出事啦！救——命——啊——！",
 			bgm = "story-richang-7",
+			actorName = "威廉·D·波特",
+			say = "指挥官，不好了……出事啦！救——命——啊——！",
 			effects = {
 				{
 					active = true,
@@ -28,9 +28,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_704",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_704",
 			actor = 101101,
 			nameColor = "#A9F548FF",
 			say = "……喂？喂喂~指挥官能听到我说话吗——！",
@@ -45,17 +45,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -212,10 +212,10 @@ return {
 			bgName = "star_level_bg_704",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 101101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你没受伤就好，剩下的事交给我来处理吧。",
 			typewriter = {
 				speed = 0.05,
@@ -452,11 +452,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_704",
 			spine = true,
-			hideRecordIco = true,
-			nameColor = "#A9F548FF",
-			soundeffect = "event:/ui/didi",
-			actor = 101101,
 			actorName = "电话",
+			soundeffect = "event:/ui/didi",
+			hideRecordIco = true,
+			actor = 101101,
+			nameColor = "#A9F548FF",
 			say = "哈……哈啊……",
 			typewriter = {
 				speed = 0.05,

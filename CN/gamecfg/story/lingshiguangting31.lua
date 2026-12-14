@@ -1,19 +1,19 @@
 return {
-	id = "LINGSHIGUANGTING31",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "LINGSHIGUANGTING31",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 205010,
-			side = 2,
 			bgName = "bg_camelot_9",
-			nameColor = "#a9f548",
+			side = 2,
 			dir = 1,
 			bgmDelay = 1,
-			say = "刚刚带着舰队过去的是净化者？",
 			bgm = "battle-boss-camelot",
+			actor = 205010,
+			nameColor = "#a9f548",
+			say = "刚刚带着舰队过去的是净化者？",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -36,8 +36,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_9",
-			actor = 205130,
 			dir = 1,
+			actor = 205130,
 			nameColor = "#a9f548",
 			say = "是的，陛下。",
 			typewriter = {
@@ -69,8 +69,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_9",
-			actor = 205130,
 			dir = 1,
+			actor = 205130,
 			nameColor = "#a9f548",
 			say = "她说要去迎击那些突然出现的敌人，还说要我们先走，塞壬将对我们停火。",
 			typewriter = {
@@ -86,8 +86,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_camelot_9",
-			actor = 205130,
 			dir = 1,
+			actor = 205130,
 			nameColor = "#a9f548",
 			say = "然后还提到了一下BUG什么的。",
 			typewriter = {
@@ -164,15 +164,15 @@ return {
 			}
 		},
 		{
-			actor = 207120,
 			side = 2,
 			bgName = "bg_camelot_9",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 207120,
+			nameColor = "#a9f548",
 			say = "陛下，黑色风暴开始……分裂了？海面上生成了无数小龙卷，我们的航线被挡住了！",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -216,8 +216,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_9",
-			actor = 205130,
 			dir = 1,
+			actor = 205130,
 			nameColor = "#a9f548",
 			say = "陛下，这里交给我来殿后。距离卡美洛之庭不远了，请您尽快撤离。",
 			typewriter = {
@@ -281,8 +281,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_9",
-			actor = 205130,
 			dir = 1,
+			actor = 205130,
 			nameColor = "#a9f548",
 			say = "为陛下牺牲也是骑士应该做的！",
 			typewriter = {
@@ -295,8 +295,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -433,10 +433,10 @@ return {
 			}
 		},
 		{
-			hideOther = true,
 			nameColor = "#a9f548",
-			bgName = "bg_camelot_9",
 			side = 0,
+			bgName = "bg_camelot_9",
+			hideOther = true,
 			dir = 1,
 			actor = 299010,
 			actorName = "海王星&君主&柴郡",
@@ -497,12 +497,12 @@ return {
 			}
 		},
 		{
-			actor = 299010,
 			side = 2,
 			bgName = "bg_camelot_9",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 299010,
+			nameColor = "#a9f548",
 			say = "这是皇家计划舰的第一次合作任务，让我们一同优雅的完成吧~",
 			typewriter = {
 				speed = 0.05,

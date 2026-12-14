@@ -17,12 +17,12 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 201191,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "很危险……要是泡得太久，或者一时头晕，很容易发生意外。",
 			typewriter = {
 				speed = 0.05,
@@ -42,11 +42,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 1,
 			actor = 201191,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "的确，如果有我在指挥官身边贴身保护的话，就算泡澡也是安全的。",
 			typewriter = {
@@ -57,11 +57,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 1,
 			actor = 201191,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "我来陪你一起泡。",
 			typewriter = {
@@ -70,13 +70,13 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 201191,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "淋浴……也不能放松警惕。",
 			typewriter = {
 				speed = 0.05,
@@ -84,13 +84,13 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 201191,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "万一没有站稳，滑倒的话，同样很危险。",
 			typewriter = {
 				speed = 0.05,
@@ -98,13 +98,13 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 201191,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "保险起见，让我在浴室门外待命吧。",
 			typewriter = {
 				speed = 0.05,

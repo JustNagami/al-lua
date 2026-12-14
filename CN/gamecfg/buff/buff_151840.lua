@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				quota = 5,
-				target = "TargetSelf",
 				killer = "self",
+				target = "TargetSelf",
 				skill_id = 151841
 			}
 		},
@@ -19,8 +19,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 3,
 				skill_id = 151842,
+				time = 3,
 				target = "TargetSelf"
 			}
 		},
@@ -31,8 +31,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 151842,
-				time = 3,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				time = 3
 			}
 		}
 	},
@@ -49,12 +49,12 @@ return {
 	desc_get = "",
 	name = "克劳伦斯·K·布朗森1技能",
 	init_effect = "",
+	id = 151840,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151840,
+	color = "red",
 	icon = 151840,
 	last_effect = ""
 }

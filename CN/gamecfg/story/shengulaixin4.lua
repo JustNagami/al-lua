@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
-			say = "深夜，病房角落的帘子后方传来了异响。我小心靠近，谨慎地拨开帘子后——",
 			bgm = "theme-room-rosy",
+			say = "深夜，病房角落的帘子后方传来了异响。我小心靠近，谨慎地拨开帘子后——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,14 +49,14 @@ return {
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "不知为何等候在此的护士华盛顿，见到我的出现后，眼中闪过了毫不掩饰的期待。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -80,10 +80,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105132,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……临床练习？",
 			typewriter = {
 				speed = 0.05,
@@ -105,14 +105,14 @@ return {
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "不等我回复，我便被华盛顿一把拽上了床，毫无防备地与她拉近了距离。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -147,28 +147,28 @@ return {
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "华盛顿一边说，一边拿起听诊头朝我递来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "不料导音插管却勾住了她的衣服——",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -189,28 +189,28 @@ return {
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "毫无准备的华盛顿因为突如其来的紧绷感，发出一声轻呼。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "随着动作的拉扯，紧身的衣物在她身上留下浅浅的痕迹。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -227,12 +227,12 @@ return {
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "没、没事，只是没做好准备被吓了一跳而已！",
 			typewriter = {
@@ -286,14 +286,14 @@ return {
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "羞赧的淡红色逐渐爬上了她白皙的肌肤。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -306,14 +306,14 @@ return {
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "我靠过去，伸手拿过她手中的听诊头。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -348,28 +348,28 @@ return {
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "华盛顿松开了自己的手，将主导权交给我。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "很快，我就帮她把纠缠在衣服上的导音插管取出来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -380,10 +380,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 105132,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "好了。",
 			typewriter = {
 				speed = 0.05,
@@ -405,14 +405,14 @@ return {
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "少女红着脸，有些别扭地低声道了谢，很快她又拧起眉毛，提高了音量。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -446,14 +446,14 @@ return {
 			}
 		},
 		{
-			actor = 105132,
 			side = 2,
 			bgName = "star_level_bg_309",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 105132,
 			nameColor = "#A9F548FF",
 			say = "华盛顿凑近过来，身体力行地将我按倒在床上。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO14008",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO14008",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 49905,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_aegir_hello8/drom3d_aegir_hello8",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "用这么温柔的方式打招呼，是想让我也温柔地对待你吗？看透你了，呵呵~",
-			voice = "event:/dorm/drom3d_aegir_hello8/drom3d_aegir_hello8",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

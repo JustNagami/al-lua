@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "theme-shallowoftheworld",
+			soundeffect = "event:/ui/dalei",
 			side = 2,
 			bgName = "star_level_bg_589",
+			bgm = "theme-shallowoftheworld",
 			nameColor = "#A9F548FF",
 			shakeTime = 2,
 			say = "轰隆隆隆————",
-			soundeffect = "event:/ui/dalei",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -34,8 +34,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 900352,
 			dir = 1,
+			actor = 900352,
 			nameColor = "#FFC960",
 			say = "——「Dieu et mon droit」",
 			typewriter = {
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "裹挟着金色流光的女王之光号列车如同流星般划过天空，在纯白与漆黑之间隔出了一条纤细但鲜明的分界线。",
 			typewriter = {
@@ -100,8 +100,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 900352,
 			dir = 1,
+			actor = 900352,
 			nameColor = "#FFC960",
 			say = "——「Honi soit qui mal y pense」",
 			typewriter = {
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "金光自列车车身各处向外四散，将沿途驱散的黑暗转变为一个个猩红色的盔甲巨人。",
 			typewriter = {
@@ -126,8 +126,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 2.8,
 					name = "youlin_ylsb",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -144,8 +144,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "youlin_ylsb",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -162,8 +162,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "youlin_ylsb",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -180,8 +180,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "youlin_ylsb",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -198,8 +198,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "youlin_ylsb",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1

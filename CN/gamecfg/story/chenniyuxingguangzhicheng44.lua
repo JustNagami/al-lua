@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "battle-starcity-rhythm",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,19 +28,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_543",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_543",
 			say = "某处大概可以称之为避难处的空间中——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -64,10 +64,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_543",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 101560,
 			actorName = "柯莱特？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "真是个可怕的地方……还有，可怕的人。",
 			typewriter = {
 				speed = 0.05,
@@ -182,10 +182,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_543",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 101491,
 			actorName = "布里斯托尔？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们的神秘外援哦。",
 			typewriter = {
 				speed = 0.05,
@@ -222,10 +222,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_543",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 101491,
 			actorName = "布里斯托尔？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这次不用潜伏……嗯，我找到了些重要线索要跟进。",
 			typewriter = {
 				speed = 0.05,
@@ -249,10 +249,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_543",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 101560,
 			actorName = "柯莱特？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……怎么可能？",
 			typewriter = {
 				speed = 0.05,
@@ -263,10 +263,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_543",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 101560,
 			actorName = "柯莱特？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "她不是被奈落撕碎了么……就在我们面前……",
 			typewriter = {
 				speed = 0.05,

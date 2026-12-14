@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN19",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN19",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -22,9 +22,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
-			bgm = "theme-highseasfleet-reborn",
 			actorName = "一本正经的后辈KP",
+			bgm = "theme-highseasfleet-reborn",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "经过短暂的休息后，你恢复了体力，可以继续向前探索了。",
 			typewriter = {
@@ -59,9 +59,9 @@ return {
 		{
 			portrait = 107090,
 			side = 2,
+			actorName = "一本正经的后辈KP",
 			bgName = "star_level_bg_156",
 			factiontag = "真相只有一个",
-			actorName = "一本正经的后辈KP",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你蹑手蹑脚地在两个房间之间徘徊，虽然走廊的灯光昏暗，但是经过多次观察和对比……",
@@ -70,17 +70,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -186,9 +186,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "文学少女KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你扣下把手，期望着眼前的门会打开，但结局令人失望——门上锁了。",
 			typewriter = {
@@ -214,9 +214,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "文学少女KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（d100=89）……判定失败。你试着用自己娴熟的开锁技能去打开它，但是很可惜你失败了。",
 			typewriter = {
@@ -377,11 +377,11 @@ return {
 		{
 			portrait = 107090,
 			side = 2,
+			actorName = "一本正经的后辈KP",
 			bgName = "star_level_bg_146",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
 			bgm = "story-richang-10",
-			actorName = "一本正经的后辈KP",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在你进入房间后，二小姐飞快地将门关闭并反锁。",
 			typewriter = {
@@ -389,17 +389,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -957,8 +957,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -981,11 +981,11 @@ return {
 			}
 		},
 		{
-			actor = 9600051,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_146",
 			factiontag = "可乐！薯片！游戏！",
-			side = 2,
+			actor = 9600051,
 			actorName = "古堡二小姐",
 			say = "我就不信了……就算只有一个人，我也一定能通关的！",
 			typewriter = {

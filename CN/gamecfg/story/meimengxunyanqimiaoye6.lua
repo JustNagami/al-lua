@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,12 +18,12 @@ return {
 			}
 		},
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_665",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "theme-magicalnight-mystic",
+			hideRecordIco = true,
 			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "众多色彩绚丽的画作装点着这处空间，每一幅都仿佛在诉说着不同的故事。",
@@ -32,9 +32,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -46,14 +46,14 @@ return {
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "在这些令人惊叹的作品中，最引人注目的就是那幅位于场地中央、栩栩如生的少女画像。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -75,12 +75,12 @@ return {
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "画家",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "唔~我这幅画作，应该没有让你失望吧？怎么样，喜欢吗？",
 			typewriter = {
@@ -94,10 +94,10 @@ return {
 			bgName = "star_level_bg_665",
 			spine = true,
 			factiontag = "？？？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605082,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……很美。",
 			typewriter = {
 				speed = 0.05,
@@ -156,10 +156,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "？？？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605082,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……我？",
 			typewriter = {
 				speed = 0.05,
@@ -182,28 +182,28 @@ return {
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "她来到我的面前，手指轻抚过我的脸，留下了一道浓烈的色彩。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "指尖触感温热，带着颜料未干的湿润，缓缓滑向我的脖颈。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -306,10 +306,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "？？？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605082,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "这些颜色……我好像在哪里见过……",
 			typewriter = {
 				speed = 0.05,
@@ -407,12 +407,12 @@ return {
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "画家",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "正是因为有了你赋予的生命，我们才能再度与你重逢。",
 			typewriter = {
@@ -421,26 +421,26 @@ return {
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "她握住我的手，缓缓按在自己的心口。油彩下的肌肤滚烫，心跳一下一下，清晰地传进我的掌心。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "画家",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "感觉到了吗？这都是因为你才有的心跳哦~♪",
 			typewriter = {
@@ -494,12 +494,12 @@ return {
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "画家",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "不过呢……我更希望团长去外面的世界看看，体验更多有趣的事情~",
 			typewriter = {
@@ -508,12 +508,12 @@ return {
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "画家",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "毕竟，画里的风景再美，也比不上亲手触碰的真实嘛☆",
 			typewriter = {
@@ -522,26 +522,26 @@ return {
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "她的手指在我的胸口画下最后一个图案——那是一颗心。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "画家",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "所以——去吧！还有好多伙伴在等着你呢！",
 			typewriter = {
@@ -550,12 +550,12 @@ return {
 			}
 		},
 		{
-			actor = 605082,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "画家",
+			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			say = "不管团长选哪条路，我们都会陪着你的~我们永远属于您，亲爱的团长☆",
 			typewriter = {

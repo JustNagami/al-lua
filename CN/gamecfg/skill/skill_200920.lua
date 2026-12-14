@@ -9,16 +9,16 @@ return {
 					delay = 0.1,
 					effect = "udf_shanshuo",
 					casterRelativeCorrdinate = {
-						hrz = 0,
-						vrt = 0
+						vrt = 0,
+						hrz = 0
 					}
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 3156001,
 					emitter = "BattleBulletEmitter"
@@ -38,10 +38,10 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 300,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 300,
 								setAI = 70149
 							}
 						}
@@ -62,10 +62,10 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 300,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 300,
 								setAI = 70150
 							}
 						}
@@ -83,16 +83,16 @@ return {
 					delay = 0.1,
 					effect = "udf_shanshuo",
 					casterRelativeCorrdinate = {
-						hrz = 0,
-						vrt = 0
+						vrt = 0,
+						hrz = 0
 					}
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 3156002,
 					emitter = "BattleBulletEmitter"
@@ -112,10 +112,10 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 300,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 300,
 								setAI = 70149
 							}
 						}
@@ -136,10 +136,10 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 300,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 300,
 								setAI = 70150
 							}
 						}
@@ -157,16 +157,16 @@ return {
 					delay = 0.1,
 					effect = "udf_shanshuo",
 					casterRelativeCorrdinate = {
-						hrz = 0,
-						vrt = 0
+						vrt = 0,
+						hrz = 0
 					}
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 3156003,
 					emitter = "BattleBulletEmitter"
@@ -186,10 +186,10 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 300,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 300,
 								setAI = 70149
 							}
 						}
@@ -210,10 +210,10 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 300,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 300,
 								setAI = 70150
 							}
 						}
@@ -231,16 +231,16 @@ return {
 					delay = 0.1,
 					effect = "udf_shanshuo",
 					casterRelativeCorrdinate = {
-						hrz = 0,
-						vrt = 0
+						vrt = 0,
+						hrz = 0
 					}
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 3156004,
 					emitter = "BattleBulletEmitter"
@@ -260,10 +260,10 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 300,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 300,
 								setAI = 70149
 							}
 						}
@@ -284,10 +284,10 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 300,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 300,
 								setAI = 70150
 							}
 						}
@@ -305,16 +305,16 @@ return {
 					delay = 0.1,
 					effect = "udf_shanshuo",
 					casterRelativeCorrdinate = {
-						hrz = 0,
-						vrt = 0
+						vrt = 0,
+						hrz = 0
 					}
 				}
 			},
 			{
-				type = "BattleSkillFire",
-				casterAniEffect = "",
-				target_choise = "TargetNil",
 				targetAniEffect = "",
+				casterAniEffect = "",
+				type = "BattleSkillFire",
+				target_choise = "TargetNil",
 				arg_list = {
 					weapon_id = 3156005,
 					emitter = "BattleBulletEmitter"
@@ -334,10 +334,10 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 300,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 300,
 								setAI = 70149
 							}
 						}
@@ -358,10 +358,10 @@ return {
 						},
 						phase = {
 							{
-								switchParam = 300,
+								switchType = 1,
 								switchTo = 1,
 								index = 0,
-								switchType = 1,
+								switchParam = 300,
 								setAI = 70150
 							}
 						}
@@ -373,9 +373,9 @@ return {
 	uiEffect = "",
 	name = "2024阿尔萨斯活动 死神之桥 攻击",
 	cd = 0,
-	painting = 0,
-	id = 200920,
 	picture = "0",
 	aniEffect = "",
-	desc = ""
+	desc = "",
+	painting = 0,
+	id = 200920
 }

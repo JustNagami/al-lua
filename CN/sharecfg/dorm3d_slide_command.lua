@@ -171,12 +171,12 @@ pg.base.dorm3d_slide_command = {}
 	}
 	pg.base.dorm3d_slide_command[12] = {
 		wet = "",
-		fade_in_time = 0.4,
 		time = 0.33,
 		type = 6,
 		id = 12,
 		anim = "swim_slide_inwater_02_rush",
 		target = "Point7",
+		fade_in_time = 0.4,
 		effect = {
 			0.15,
 			"vfx_down_nd"
@@ -184,12 +184,12 @@ pg.base.dorm3d_slide_command = {}
 	}
 	pg.base.dorm3d_slide_command[13] = {
 		wet = "",
-		fade_in_time = 0.5,
 		time = 0,
 		type = 5,
 		id = 13,
 		anim = "swim_slide_inwater_02_stand",
 		target = "",
+		fade_in_time = 0.5,
 		effect = {
 			0.1,
 			"vfx_up_nd"
@@ -347,12 +347,12 @@ pg.base.dorm3d_slide_command = {}
 	}
 	pg.base.dorm3d_slide_command[32] = {
 		wet = "",
-		fade_in_time = 0.5,
 		time = 1.2,
 		type = 6,
 		id = 32,
 		anim = "swim_slide_inwater_01_rush",
 		target = "Point7_TLX",
+		fade_in_time = 0.5,
 		effect = {
 			0.4,
 			"vfx_down_tlx"
@@ -360,12 +360,12 @@ pg.base.dorm3d_slide_command = {}
 	}
 	pg.base.dorm3d_slide_command[33] = {
 		wet = "",
-		fade_in_time = 0,
 		time = 0,
 		type = 5,
 		id = 33,
 		anim = "swim_slide_inwater_01_stand",
 		target = "",
+		fade_in_time = 0,
 		effect = {
 			0.1,
 			"vfx_up_tlx"
@@ -523,12 +523,12 @@ pg.base.dorm3d_slide_command = {}
 	}
 	pg.base.dorm3d_slide_command[52] = {
 		wet = "",
-		fade_in_time = 0.5,
 		time = 0.6,
 		type = 6,
 		id = 52,
 		anim = "swim_slide_inwater_01_rush",
 		target = "Point7_AB",
+		fade_in_time = 0.5,
 		effect = {
 			0.45,
 			"vfx_down_ab"
@@ -536,12 +536,12 @@ pg.base.dorm3d_slide_command = {}
 	}
 	pg.base.dorm3d_slide_command[53] = {
 		wet = "",
-		fade_in_time = 0.5,
 		time = 0,
 		type = 5,
 		id = 53,
 		anim = "swim_slide_inwater_01_stand",
 		target = "",
+		fade_in_time = 0.5,
 		effect = {
 			0.1,
 			"vfx_up_ab"

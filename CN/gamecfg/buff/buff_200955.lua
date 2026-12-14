@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024威奇塔meta 锁链定身+易伤",
 	time = 0.2,
+	name = "2024威奇塔meta 锁链定身+易伤",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 2,
@@ -16,8 +16,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.2
+				number = 0.2,
+				attr = "injureRatio"
 			}
 		},
 		{

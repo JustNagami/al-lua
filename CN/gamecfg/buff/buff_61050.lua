@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 61050,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 61050,
+	color = "red",
 	icon = 61050,
 	last_effect = "",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRateExtra",
-				number = -0.01
+				number = -0.01,
+				attr = "dodgeRateExtra"
 			}
 		},
 		{
@@ -28,8 +28,8 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 0.8,
-				target = "TargetSelf",
 				skill_id = 61050,
+				target = "TargetSelf",
 				quota = 1
 			}
 		},

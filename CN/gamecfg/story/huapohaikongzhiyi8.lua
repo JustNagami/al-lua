@@ -1,17 +1,17 @@
 return {
-	id = "HUAPOHAIKONGZHIYI8",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "HUAPOHAIKONGZHIYI8",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 107230,
 			nameColor = "#a9f548",
 			side = 2,
-			bgm = "level",
 			dir = 1,
 			say = "发现一批正在向我们接近的重樱机群，规模比之前的袭击更大。",
+			bgm = "level",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -40,8 +40,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107230,
 			dir = 1,
+			actor = 107230,
 			say = "也许在现在的对手眼里，落单的我们相比主力舰队在作为目标上有着更高的吸引力吧。",
 			typewriter = {
 				speed = 0.05,
@@ -71,8 +71,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102230,
 			dir = 1,
+			actor = 102230,
 			say = "虽然战场上的经验不多，但判断却十分准确呢",
 			typewriter = {
 				speed = 0.05,
@@ -87,8 +87,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107230,
 			dir = 1,
+			actor = 107230,
 			say = "洞悉了敌人的心态，她们的意图和行动就能自然地推理出来——这也是我从萨拉托加前辈那里学到的。",
 			typewriter = {
 				speed = 0.05,
@@ -118,8 +118,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107230,
 			dir = 1,
+			actor = 107230,
 			say = "立刻向企业求援。企业和埃塞克斯们现在应该会非常乐意出动航空队帮我们解决问题。",
 			typewriter = {
 				speed = 0.05,
@@ -134,8 +134,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107230,
 			dir = 1,
+			actor = 107230,
 			say = "在援军到来之前大家坚持住。我现在开始进行迎击准备。里诺，伯明翰，援护就拜托了！",
 			typewriter = {
 				speed = 0.05,
@@ -147,11 +147,11 @@ return {
 			}
 		},
 		{
-			actor = 102260,
 			nameColor = "#a9f548",
 			side = 0,
-			hideOther = true,
+			actor = 102260,
 			dir = 1,
+			hideOther = true,
 			actorName = "里诺&伯明翰",
 			say = "交给我吧！\n明白。",
 			subActors = {

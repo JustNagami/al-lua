@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 902361,
 	picture = "",
 	desc = "航速提高10%",
 	stack = 1,
-	id = 902361,
+	color = "yellow",
 	icon = 902360,
 	last_effect = "",
 	effect_list = {
@@ -26,8 +26,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_SlowerThanFormidable",
-				number = 0.1
+				number = 0.1,
+				attr = "DMG_TAG_EHC_SlowerThanFormidable"
 			}
 		}
 	}

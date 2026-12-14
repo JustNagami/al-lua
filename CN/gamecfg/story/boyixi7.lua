@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "BOYIXI7",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "BOYIXI7",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"香醇的提拉米苏\n\n<size=45>七  黑糖味的喜悦</size>",
@@ -17,16 +17,16 @@ return {
 			}
 		},
 		{
-			say = "晚餐时间，按照与{namecode:197}的约定来到了白鹰宿舍的小餐吧内。",
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
+			hidePaintObj = true,
+			say = "晚餐时间，按照与{namecode:197}的约定来到了白鹰宿舍的小餐吧内。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -66,12 +66,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:197}",
+			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "指、指挥官……",
 			typewriter = {
 				speed = 0.05,
@@ -116,10 +116,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102291,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "呼……呼……（深呼吸、深呼吸）",
 			typewriter = {
 				speed = 0.05,
@@ -134,10 +134,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102291,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "按照指挥官的要求，{namecode:197}摘下面具了……",
 			typewriter = {
 				speed = 0.05,
@@ -152,15 +152,15 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102291,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "指挥官……要、要喝点什么吗……",
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -207,12 +207,12 @@ return {
 			}
 		},
 		{
-			actor = 102291,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102291,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "我和路易斯打了个赌……根据赌约，如果指挥官这周内希望我摘下面具的话，我就要穿上这身衣服和指挥官约会……",
 			typewriter = {
 				speed = 0.05,
@@ -227,10 +227,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102291,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "如果没有的话……路易斯就要告诉我怎样给指挥官挑礼物……",
 			typewriter = {
 				speed = 0.05,
@@ -260,10 +260,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102291,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "指、指挥官…一直这样盯着我的话…我会不知道应该说什么的…",
 			typewriter = {
 				speed = 0.05,
@@ -293,10 +293,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102291,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "呼…深呼吸……感觉稍微好一点了…",
 			typewriter = {
 				speed = 0.05,
@@ -308,17 +308,17 @@ return {
 			}
 		},
 		{
-			actor = 102291,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102291,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "指、指挥官，担任秘书舰以来一直承蒙关照了……",
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -335,12 +335,12 @@ return {
 			}
 		},
 		{
-			actor = 102291,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102291,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "能待在指挥官的身边，{namecode:197}感觉很幸福…虽然之前因为各种原因也给你添了不少麻烦……",
 			typewriter = {
 				speed = 0.05,
@@ -355,10 +355,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102291,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "即便如此……如果指挥官依然愿意接纳{namecode:197}的话……{namecode:197}一定会努力在更多的地方上帮到你的……",
 			typewriter = {
 				speed = 0.05,
@@ -388,10 +388,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_145",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102291,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "对了…现在还是晚餐时间……",
 			typewriter = {
 				speed = 0.05,

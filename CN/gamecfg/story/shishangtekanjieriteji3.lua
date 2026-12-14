@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
-			say = "叩叩叩——",
 			bgm = "bar-soft",
+			say = "叩叩叩——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "敲响了{namecode:541:杜伊斯堡}所在的休息室的门。",
 			typewriter = {
@@ -50,10 +50,10 @@ return {
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
+			withoutPainting = true,
+			actor = 402111,
+			nameColor = "#A9F548FF",
 			say = "指挥官？明明还没有到约定的时间……啊~就这么心急想要见到我么？哼哼~",
-			actor = 402111,
-			nameColor = "#A9F548FF",
-			withoutPainting = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -65,10 +65,10 @@ return {
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
+			withoutPainting = true,
+			actor = 402111,
+			nameColor = "#A9F548FF",
 			say = "……",
-			actor = 402111,
-			nameColor = "#A9F548FF",
-			withoutPainting = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -80,10 +80,10 @@ return {
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
-			say = "等、等等……这、这是……？！",
+			withoutPainting = true,
 			actor = 402111,
 			nameColor = "#A9F548FF",
-			withoutPainting = true,
+			say = "等、等等……这、这是……？！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -94,10 +94,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "嗯……？",
 			typewriter = {
 				speed = 0.05,
@@ -120,9 +120,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_136",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_136",
 			actor = 402111,
 			nameColor = "#A9F548FF",
 			say = "指、指挥官，您怎么就进来了？",
@@ -131,17 +131,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -166,10 +166,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你没事吧？发生了什么？",
 			typewriter = {
 				speed = 0.05,
@@ -207,10 +207,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（既然她不想直说……算了，暂且不问吧。）",
 			typewriter = {
 				speed = 0.05,
@@ -250,10 +250,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "虽说答应陪你特训，但我其实还是不知道具体要陪你特训什么内容。",
 			typewriter = {
 				speed = 0.05,
@@ -307,10 +307,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "原来是这样，那就开始吧。",
 			typewriter = {
 				speed = 0.05,
@@ -403,10 +403,10 @@ return {
 			bgName = "star_level_bg_136",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（衣服？不过仔细一看的话，{namecode:541:杜伊斯堡}的这身衣服确实不像店中的制服……）",
 			typewriter = {
 				speed = 0.05,
@@ -418,10 +418,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（难道说……）",
 			typewriter = {
 				speed = 0.05,
@@ -439,10 +439,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "{namecode:541:杜伊斯堡}，你穿的不是店里的制服吧……？是穿错了么？",
 			typewriter = {
 				speed = 0.05,
@@ -561,11 +561,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "这身衣服明明很适合你，不用那么紧张。",
 			typewriter = {
 				speed = 0.05,
@@ -577,11 +577,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "穿成这样的{namecode:541:杜伊斯堡}很好看。",
 			typewriter = {
 				speed = 0.05,
@@ -593,11 +593,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "这件衣服穿在你身上非常好看。",
 			typewriter = {
 				speed = 0.05,
@@ -624,11 +624,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "真的。",
 			typewriter = {
 				speed = 0.05,
@@ -640,10 +640,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_136",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "如果还是很在意的话……我们可以先暂停特训，我陪你去把衣服换回来。",
 			typewriter = {
 				speed = 0.05,

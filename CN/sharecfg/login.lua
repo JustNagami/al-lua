@@ -107,11 +107,11 @@ pg.base.login = {}
 
 ;(function()
 	pg.base.login[1] = {
-		id = 1,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 1,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -143,11 +143,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[2] = {
-		id = 2,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 2,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -179,11 +179,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[3] = {
-		id = 3,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 3,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -215,11 +215,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[4] = {
-		id = 4,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 4,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -251,11 +251,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[5] = {
-		id = 5,
-		login_static = "login_0921",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 5,
+		login_static = "login_0921",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -287,11 +287,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[7] = {
-		id = 7,
-		login_static = "login_newyear",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 7,
+		login_static = "login_newyear",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -323,11 +323,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[8] = {
-		id = 8,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 8,
+		login_static = "login",
 		login_cri = "loginbg",
 		bgm = "main-chunjie3",
 		date = {
@@ -359,11 +359,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[9] = {
-		id = 9,
-		login_static = "login_0214",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 9,
+		login_static = "login_0214",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -395,11 +395,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[10] = {
-		id = 10,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 10,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -431,11 +431,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[11] = {
-		id = 11,
-		login_static = "",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 11,
+		login_static = "",
 		login_cri = "loginbg_0401",
 		bgm = "login_0401",
 		date = {
@@ -467,11 +467,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[13] = {
-		id = 13,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 13,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -503,11 +503,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[14] = {
-		id = 14,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 14,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -539,11 +539,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[15] = {
-		id = 15,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 15,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -575,11 +575,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[16] = {
-		id = 16,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 16,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -611,11 +611,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[19] = {
-		id = 19,
-		login_static = "login_ryza",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 19,
+		login_static = "login_ryza",
 		login_cri = "",
 		bgm = "ryza-1",
 		date = {
@@ -647,11 +647,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[20] = {
-		id = 20,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 20,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -683,9 +683,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[21] = {
-		id = 21,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 21,
 		login_static = "login",
 		login_cri = "",
 		bgm = "",
@@ -745,9 +745,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[22] = {
-		id = 22,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 22,
 		login_static = "login",
 		login_cri = "",
 		bgm = "",
@@ -807,9 +807,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[23] = {
-		id = 23,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 23,
 		login_static = "login",
 		login_cri = "loginbg_0223",
 		bgm = "",
@@ -869,29 +869,29 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[24] = {
-		id = 24,
-		login_static = "login",
-		effective_channel = 0,
-		date = "stop",
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		date = "stop",
+		id = 24,
+		login_static = "login",
 		login_cri = "loginbg_230401",
 		bgm = "login-2022401jp"
 	}
 	pg.base.login[27] = {
-		id = 27,
-		login_static = "login",
-		effective_channel = 0,
-		date = "stop",
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		date = "stop",
+		id = 27,
+		login_static = "login",
 		login_cri = "",
 		bgm = "doa_guanqia"
 	}
 	pg.base.login[28] = {
-		id = 28,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 28,
 		login_static = "login",
 		login_cri = "",
 		bgm = "story-musicanniversary-gorgeous",
@@ -951,11 +951,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[29] = {
-		id = 29,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 29,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -987,11 +987,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[30] = {
-		id = 30,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 30,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -1023,9 +1023,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[31] = {
-		id = 31,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 31,
 		login_static = "login_0817_2",
 		login_cri = "loginbg",
 		bgm = "story-musicanniversary-gorgeous",
@@ -1085,21 +1085,21 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[32] = {
-		id = 32,
-		login_static = "login_0817_1",
-		effective_channel = 0,
-		date = "stop",
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		date = "stop",
+		id = 32,
+		login_static = "login_0817_1",
 		login_cri = "",
 		bgm = ""
 	}
 	pg.base.login[33] = {
-		id = 33,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 33,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -1131,19 +1131,19 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[34] = {
-		id = 34,
-		login_static = "login",
-		effective_channel = 0,
-		date = "stop",
 		op_play = 1,
 		op_time = "",
+		effective_channel = 0,
+		date = "stop",
+		id = 34,
+		login_static = "login",
 		login_cri = "",
 		bgm = ""
 	}
 	pg.base.login[35] = {
-		id = 35,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 35,
 		login_static = "login_0921",
 		login_cri = "",
 		bgm = "",
@@ -1203,9 +1203,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[36] = {
-		id = 36,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 36,
 		login_static = "login",
 		login_cri = "",
 		bgm = "",
@@ -1265,9 +1265,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[37] = {
-		id = 37,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 37,
 		login_static = "login_0929",
 		login_cri = "",
 		bgm = "",
@@ -1327,10 +1327,10 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[38] = {
-		id = 38,
+		op_play = 1,
 		effective_channel = 0,
 		date = "stop",
-		op_play = 1,
+		id = 38,
 		login_static = "login",
 		login_cri = "",
 		bgm = "",
@@ -1363,11 +1363,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[39] = {
-		id = 39,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 39,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -1399,9 +1399,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[40] = {
-		id = 40,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 40,
 		login_static = "login",
 		login_cri = "",
 		bgm = "theme-SeaAndSun-image",
@@ -1461,9 +1461,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[41] = {
-		id = 41,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 41,
 		login_static = "login_1031",
 		login_cri = "",
 		bgm = "story-oldcastle-carnival",
@@ -1523,9 +1523,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[42] = {
-		id = 42,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 42,
 		login_static = "login",
 		login_cri = "",
 		bgm = "theme-SeaAndSun-image",
@@ -1585,11 +1585,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[43] = {
-		id = 43,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 43,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -1621,31 +1621,31 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[44] = {
-		id = 44,
-		login_static = "login",
-		effective_channel = 0,
-		date = "stop",
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		date = "stop",
+		id = 44,
+		login_static = "login",
 		login_cri = "",
 		bgm = ""
 	}
 	pg.base.login[45] = {
-		id = 45,
-		login_static = "login",
-		effective_channel = 0,
-		date = "stop",
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		date = "stop",
+		id = 45,
+		login_static = "login",
 		login_cri = "",
 		bgm = ""
 	}
 	pg.base.login[46] = {
-		id = 46,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 46,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -1677,11 +1677,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[47] = {
-		id = 47,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 47,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -1713,11 +1713,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[48] = {
-		id = 48,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 48,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -1749,11 +1749,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[49] = {
-		id = 49,
-		login_static = "login_0401",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 49,
+		login_static = "login_0401",
 		login_cri = "",
 		bgm = "votefes-start",
 		date = {
@@ -1785,11 +1785,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[52] = {
-		id = 52,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 52,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -1821,11 +1821,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[53] = {
-		id = 53,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 53,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -1857,11 +1857,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[54] = {
-		id = 54,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 54,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -1893,11 +1893,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[55] = {
-		id = 55,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 55,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -1929,11 +1929,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[56] = {
-		id = 56,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 56,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -1965,9 +1965,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[57] = {
-		id = 57,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 57,
 		login_static = "login",
 		login_cri = "",
 		bgm = "",
@@ -2027,11 +2027,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[59] = {
-		id = 59,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 59,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -2063,11 +2063,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[60] = {
-		id = 60,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 60,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -2099,11 +2099,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[61] = {
-		id = 61,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 61,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -2135,11 +2135,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[62] = {
-		id = 62,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 62,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -2171,9 +2171,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[63] = {
-		id = 63,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 63,
 		login_static = "login_0227",
 		login_cri = "",
 		bgm = "",
@@ -2233,11 +2233,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[64] = {
-		id = 64,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 64,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -2269,11 +2269,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[65] = {
-		id = 65,
-		login_static = "login_0401",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 65,
+		login_static = "login_0401",
 		login_cri = "",
 		bgm = "story-richang-light",
 		date = {
@@ -2305,21 +2305,21 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[66] = {
-		id = 66,
-		login_static = "login",
-		effective_channel = 0,
-		date = "stop",
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		date = "stop",
+		id = 66,
+		login_static = "login",
 		login_cri = "",
 		bgm = ""
 	}
 	pg.base.login[67] = {
-		id = 67,
-		login_static = "login_0424",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 67,
+		login_static = "login_0424",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -2351,11 +2351,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[68] = {
-		id = 68,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 68,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -2387,21 +2387,21 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[69] = {
-		id = 69,
-		login_static = "login",
-		effective_channel = 0,
-		date = "stop",
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		date = "stop",
+		id = 69,
+		login_static = "login",
 		login_cri = "",
 		bgm = ""
 	}
 	pg.base.login[70] = {
-		id = 70,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 70,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -2433,51 +2433,51 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[71] = {
-		id = 71,
-		login_static = "login",
-		effective_channel = 0,
-		date = "stop",
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		date = "stop",
+		id = 71,
+		login_static = "login",
 		login_cri = "",
 		bgm = ""
 	}
 	pg.base.login[72] = {
-		id = 72,
-		login_static = "login",
-		effective_channel = 0,
-		date = "stop",
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		date = "stop",
+		id = 72,
+		login_static = "login",
 		login_cri = "",
 		bgm = ""
 	}
 	pg.base.login[73] = {
-		id = 73,
-		login_static = "login",
-		effective_channel = 0,
-		date = "stop",
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		date = "stop",
+		id = 73,
+		login_static = "login",
 		login_cri = "",
 		bgm = ""
 	}
 	pg.base.login[74] = {
-		id = 74,
-		login_static = "login",
-		effective_channel = 0,
-		date = "stop",
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		date = "stop",
+		id = 74,
+		login_static = "login",
 		login_cri = "",
 		bgm = ""
 	}
 	pg.base.login[75] = {
-		id = 75,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 75,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -2509,11 +2509,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[76] = {
-		id = 76,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 76,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -2545,11 +2545,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[77] = {
-		id = 77,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 77,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -2581,41 +2581,41 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[78] = {
-		id = 78,
-		login_static = "login",
-		effective_channel = 0,
-		date = "stop",
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		date = "stop",
+		id = 78,
+		login_static = "login",
 		login_cri = "",
 		bgm = ""
 	}
 	pg.base.login[79] = {
-		id = 79,
-		login_static = "login",
-		effective_channel = 0,
-		date = "stop",
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		date = "stop",
+		id = 79,
+		login_static = "login",
 		login_cri = "",
 		bgm = ""
 	}
 	pg.base.login[80] = {
-		id = 80,
-		login_static = "login_0101",
-		effective_channel = 0,
-		date = "stop",
 		op_play = 1,
 		op_time = "",
+		effective_channel = 0,
+		date = "stop",
+		id = 80,
+		login_static = "login_0101",
 		login_cri = "",
 		bgm = ""
 	}
 	pg.base.login[81] = {
-		id = 81,
-		login_static = "login",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 81,
+		login_static = "login",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -2647,9 +2647,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[82] = {
-		id = 82,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 82,
 		login_static = "login",
 		login_cri = "",
 		bgm = "",
@@ -2709,11 +2709,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[83] = {
-		id = 83,
-		login_static = "login_qiye",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 83,
+		login_static = "login_qiye",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -2745,9 +2745,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[84] = {
-		id = 84,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 84,
 		login_static = "login",
 		login_cri = "",
 		bgm = "",
@@ -2807,11 +2807,11 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[85] = {
-		id = 85,
-		login_static = "login_qiye",
-		effective_channel = 0,
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		id = 85,
+		login_static = "login_qiye",
 		login_cri = "",
 		bgm = "",
 		date = {
@@ -2843,19 +2843,19 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[86] = {
-		id = 86,
-		login_static = "login",
-		effective_channel = 0,
-		date = "stop",
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		date = "stop",
+		id = 86,
+		login_static = "login",
 		login_cri = "",
 		bgm = ""
 	}
 	pg.base.login[87] = {
-		id = 87,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 87,
 		login_static = "login",
 		login_cri = "",
 		bgm = "",
@@ -2915,9 +2915,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[88] = {
-		id = 88,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 88,
 		login_static = "login_0401",
 		login_cri = "",
 		bgm = "login_us_0401",
@@ -2977,9 +2977,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[89] = {
-		id = 89,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 89,
 		login_static = "login",
 		login_cri = "",
 		bgm = "",
@@ -3039,9 +3039,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[90] = {
-		id = 90,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 90,
 		login_static = "login_doa",
 		login_cri = "",
 		bgm = "doa_story3",
@@ -3101,19 +3101,19 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[91] = {
-		id = 91,
-		login_static = "login",
-		effective_channel = 0,
-		date = "stop",
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		date = "stop",
+		id = 91,
+		login_static = "login",
 		login_cri = "",
 		bgm = ""
 	}
 	pg.base.login[92] = {
-		id = 92,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 92,
 		login_static = "login",
 		login_cri = "",
 		bgm = "",
@@ -3173,9 +3173,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[93] = {
-		id = 93,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 93,
 		login_static = "login",
 		login_cri = "",
 		bgm = "",
@@ -3235,9 +3235,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[94] = {
-		id = 94,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 94,
 		login_static = "login",
 		login_cri = "",
 		bgm = "",
@@ -3297,19 +3297,19 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[95] = {
-		id = 95,
-		login_static = "login",
-		effective_channel = 0,
-		date = "stop",
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		date = "stop",
+		id = 95,
+		login_static = "login",
 		login_cri = "",
 		bgm = ""
 	}
 	pg.base.login[96] = {
-		id = 96,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 96,
 		login_static = "login_0813",
 		login_cri = "",
 		bgm = "",
@@ -3369,9 +3369,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[97] = {
-		id = 97,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 97,
 		login_static = "login_0820",
 		login_cri = "",
 		bgm = "",
@@ -3431,19 +3431,19 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[98] = {
-		id = 98,
-		login_static = "login",
-		effective_channel = 0,
-		date = "stop",
 		op_play = 0,
 		op_time = "",
+		effective_channel = 0,
+		date = "stop",
+		id = 98,
+		login_static = "login",
 		login_cri = "",
 		bgm = ""
 	}
 	pg.base.login[103] = {
-		id = 103,
-		effective_channel = 0,
 		op_play = 0,
+		effective_channel = 0,
+		id = 103,
 		login_static = "login_qiye",
 		login_cri = "",
 		bgm = "",
@@ -3503,9 +3503,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[99] = {
-		id = 99,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 99,
 		login_static = "login",
 		login_cri = "",
 		bgm = "",
@@ -3565,9 +3565,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[104] = {
-		id = 104,
-		effective_channel = 0,
 		op_play = 0,
+		effective_channel = 0,
+		id = 104,
 		login_static = "login_qiye",
 		login_cri = "",
 		bgm = "",
@@ -3627,9 +3627,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[100] = {
-		id = 100,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 100,
 		login_static = "login",
 		login_cri = "",
 		bgm = "",
@@ -3689,9 +3689,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[101] = {
-		id = 101,
-		effective_channel = 0,
 		op_play = 0,
+		effective_channel = 0,
+		id = 101,
 		login_static = "login_260924",
 		login_cri = "",
 		bgm = "",
@@ -3751,9 +3751,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[102] = {
-		id = 102,
-		effective_channel = 0,
 		op_play = 0,
+		effective_channel = 0,
+		id = 102,
 		login_static = "login_qiye",
 		login_cri = "",
 		bgm = "",
@@ -3813,9 +3813,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[105] = {
-		id = 105,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 105,
 		login_static = "login",
 		login_cri = "",
 		bgm = "",
@@ -3875,9 +3875,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[106] = {
-		id = 106,
-		effective_channel = 0,
 		op_play = 1,
+		effective_channel = 0,
+		id = 106,
 		login_static = "login",
 		login_cri = "",
 		bgm = "",
@@ -3937,9 +3937,9 @@ pg.base.login = {}
 		}
 	}
 	pg.base.login[25091] = {
-		id = 25091,
-		effective_channel = 25,
 		op_play = 1,
+		effective_channel = 25,
+		id = 25091,
 		login_static = "login_qiye",
 		login_cri = "",
 		bgm = "",

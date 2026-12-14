@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
-			say = "我们跟随吸血鬼猎人谢菲尔德的脚步，在枯木和残垣中穿行着。",
 			bgm = "battle-highseasfleet-reborn",
+			say = "我们跟随吸血鬼猎人谢菲尔德的脚步，在枯木和残垣中穿行着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -146,11 +146,11 @@ return {
 			}
 		},
 		{
-			actor = 202084,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 202084,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "然后稀里糊涂丢掉了性命……",
@@ -220,11 +220,11 @@ return {
 			}
 		},
 		{
-			actor = 202084,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 202084,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这是我在你们身上看到的潜力，也是我选择帮你们的原因。",
@@ -257,8 +257,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			say = "顺着谢菲尔德的目光，我们只看到了一片残垣。",
 			typewriter = {
@@ -317,8 +317,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			say = "用视线继续探索着遗迹，目光不自觉地被更远方一处高大的城墙所吸引。",
 			typewriter = {
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			say = "城墙的大部分已经垮塌，但依然有一些部分屹立着，高傲的指向天空。",
 			typewriter = {
@@ -386,11 +386,11 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 404031,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "谢菲，你又带落难的冒险者过来了？",
@@ -404,11 +404,11 @@ return {
 			}
 		},
 		{
-			actor = 202084,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 202084,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……多嘴。",
@@ -441,27 +441,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_163",
-			say = "我们穿过废墟之下被魔法保护的地道入口，进入了吸血鬼猎人们的基地。",
 			bgm = "theme-clemenceau",
+			say = "我们穿过废墟之下被魔法保护的地道入口，进入了吸血鬼猎人们的基地。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -469,8 +469,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_163",
 			say = "原本以为这会是一处狭窄潮湿的地下空间，不过里面却意外的宽阔舒适。",
 			typewriter = {
@@ -498,12 +498,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_163",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "其实从刚才起我就很好奇，听你们的说法，难道你们已经很老了么？",
 			painting = {
 				alpha = 0.3,
@@ -534,11 +534,11 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 404031,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哈哈哈，要么是你们没做好功课就随便跑了出来，要么就是王国境内关于我们的情报确实很少。",
@@ -589,11 +589,11 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 404031,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "是啊……已经是几百年前的事了。",
@@ -626,11 +626,11 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 404031,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在那遥远的过去，吸血鬼和人类是和平相处的。",
@@ -701,11 +701,11 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 404031,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "又伴随着岁月的流逝，只在地图上留下了旧都遗迹之名。",
@@ -738,11 +738,11 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 404031,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那一日之前，我们有着不同的身份，市民、城市卫队、女仆、商贩、工匠……",
@@ -775,11 +775,11 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 404031,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我们发誓与吸血鬼战斗到底，直到任何一方彻底灭亡。",
@@ -811,11 +811,11 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "在王都转移的大混乱中，这部分历史已经全部遗失了……",
 			painting = {
@@ -846,11 +846,11 @@ return {
 			}
 		},
 		{
-			actor = 202084,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 202084,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呵，魔王要是真有这个能力，还会被你们的守望长城挡在外面么？",
@@ -900,11 +900,11 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 404031,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "是的，正常人类不应该能活这么久。",
@@ -937,11 +937,11 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 404031,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我们正是因为受到了神明的加护，才得以从那场浩劫中幸免，并存活至今。",
@@ -974,11 +974,11 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 404031,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在混乱发生之初成就为刀下亡魂是除此之外最好的结果。",
@@ -1011,11 +1011,11 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 404031,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "有了这份投名状，那些叛徒吸血鬼开开心心加入了魔王的阵营，如今早就是魔王的得力干将了。",
@@ -1089,11 +1089,11 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 404031,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……你该不会是听了故事，想去那里一探究竟了吧？",
@@ -1126,11 +1126,11 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 404031,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那里自沦陷之日起，就成了不死生物的大本营，就连我们也不会轻易靠近。",
@@ -1192,11 +1192,11 @@ return {
 			}
 		},
 		{
-			actor = 202084,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 202084,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……有道理。你的运气这么好，或许真的能有所发现。",
@@ -1229,11 +1229,11 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_163",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 404031,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "今天不早了，你们先好好休息。明日一早，我们一同去旧都遗迹寻宝！",

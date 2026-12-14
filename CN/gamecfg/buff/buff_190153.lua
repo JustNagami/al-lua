@@ -2,12 +2,12 @@ return {
 	desc_get = "",
 	name = "内置CD+最大触发次数处理",
 	init_effect = "",
+	id = 190153,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 5,
-	id = 190153,
+	color = "red",
 	icon = 190153,
 	last_effect = "",
 	effect_list = {
@@ -53,8 +53,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 190154,
+				target = "TargetSelf",
 				countType = 190153
 			}
 		}

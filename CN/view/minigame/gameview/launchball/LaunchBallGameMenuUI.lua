@@ -2,36 +2,36 @@ local var_0_0 = class("LaunchBallGameMenuUI")
 
 var_0_0.player_item = {
 	{
-		skill_1_desc = "launch_ball_hatsuduki_skill_1_desc",
-		name = "Hatsuduki",
-		skill_1 = "launch_ball_hatsuduki_skill_1",
-		skill_2 = "launch_ball_hatsuduki_skill_2",
 		id = 1,
-		skill_2_desc = "launch_ball_hatsuduki_skill_2_desc"
+		name = "Hatsuduki",
+		skill_1_desc = "launch_ball_hatsuduki_skill_1_desc",
+		skill_2_desc = "launch_ball_hatsuduki_skill_2_desc",
+		skill_1 = "launch_ball_hatsuduki_skill_1",
+		skill_2 = "launch_ball_hatsuduki_skill_2"
 	},
 	{
-		skill_1_desc = "launch_ball_shinano_skill_1_desc",
-		name = "Shinano",
-		skill_1 = "launch_ball_shinano_skill_1",
-		skill_2 = "launch_ball_shinano_skill_2",
 		id = 2,
-		skill_2_desc = "launch_ball_shinano_skill_2_desc"
+		name = "Shinano",
+		skill_1_desc = "launch_ball_shinano_skill_1_desc",
+		skill_2_desc = "launch_ball_shinano_skill_2_desc",
+		skill_1 = "launch_ball_shinano_skill_1",
+		skill_2 = "launch_ball_shinano_skill_2"
 	},
 	{
-		skill_1_desc = "launch_ball_yura_skill_1_desc",
-		name = "Yura",
-		skill_1 = "launch_ball_yura_skill_1",
-		skill_2 = "launch_ball_yura_skill_2",
 		id = 3,
-		skill_2_desc = "launch_ball_yura_skill_2_desc"
+		name = "Yura",
+		skill_1_desc = "launch_ball_yura_skill_1_desc",
+		skill_2_desc = "launch_ball_yura_skill_2_desc",
+		skill_1 = "launch_ball_yura_skill_1",
+		skill_2 = "launch_ball_yura_skill_2"
 	},
 	{
-		skill_1_desc = "launch_ball_shimakaze_skill_1_desc",
-		name = "Shimakaze",
-		skill_1 = "launch_ball_shimakaze_skill_1",
-		skill_2 = "launch_ball_shimakaze_skill_2",
 		id = 4,
-		skill_2_desc = "launch_ball_shimakaze_skill_2_desc"
+		name = "Shimakaze",
+		skill_1_desc = "launch_ball_shimakaze_skill_1_desc",
+		skill_2_desc = "launch_ball_shimakaze_skill_2_desc",
+		skill_1 = "launch_ball_shimakaze_skill_1",
+		skill_2 = "launch_ball_shimakaze_skill_2"
 	}
 }
 var_0_0.skill_detail_desc = "launch_ball_skill_desc"

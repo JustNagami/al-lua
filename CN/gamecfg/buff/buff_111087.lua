@@ -23,12 +23,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 111087,
 	time = 2.5,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 111087,
+	color = "red",
 	icon = 111070,
 	last_effect = "mengmeng_plant"
 }

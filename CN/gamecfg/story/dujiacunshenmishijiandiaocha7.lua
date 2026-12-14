@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DUJIACUNSHENMISHIJIANDIAOCHA7",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DUJIACUNSHENMISHIJIANDIAOCHA7",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"度假村神秘事件调查\n\n<size=45>舰队集结！</size>",
@@ -17,14 +17,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "鸦天狗",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "自称小生的老者",
+			bgm = "map-longgong",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "中场休息时间~",
-			bgm = "map-longgong",
 			icon = {
 				scale = 8,
 				image = "Props/story_yatiangou",
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "鸦天狗",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "自称小生的老者",
 			nameColor = "#A9F548FF",
@@ -60,13 +60,13 @@ return {
 			}
 		},
 		{
-			actor = 301810,
+			actorName = "{namecode:180}&{namecode:189}",
 			side = 0,
 			bgName = "bg_village_in",
-			nameColor = "#A9F548FF",
-			dir = 1,
 			hideOther = true,
-			actorName = "{namecode:180}&{namecode:189}",
+			dir = 1,
+			actor = 301810,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "非常满意！\n太吓人了！",
 			subActors = {
@@ -84,13 +84,13 @@ return {
 			}
 		},
 		{
-			actor = 101490,
+			actorName = "布里斯托尔&抚顺",
 			side = 0,
 			bgName = "bg_village_in",
-			nameColor = "#A9F548FF",
-			dir = 1,
 			hideOther = true,
-			actorName = "布里斯托尔&抚顺",
+			dir = 1,
+			actor = 101490,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "还想再来！\n再来一次吧！",
 			subActors = {
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "鸦天狗",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "自称小生的老者",
 			nameColor = "#A9F548FF",
@@ -148,8 +148,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "鸦天狗",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "自称小生的老者",
 			nameColor = "#A9F548FF",
@@ -169,12 +169,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_village_in",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -220,11 +220,11 @@ return {
 			}
 		},
 		{
-			actor = 301810,
 			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "和噗噗在一起",
 			dir = 1,
+			actor = 301810,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……在摇。",
@@ -238,12 +238,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_village_in",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -289,11 +289,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "寻找本日的刺激",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哇啊啊啊！！地震了么！",
@@ -307,8 +307,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					x = 0,
@@ -317,8 +317,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "灯笼鬼",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "在温泉开party！",
 			nameColor = "#A9F548FF",
@@ -338,8 +338,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "灯笼鬼",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "在温泉开party！",
 			nameColor = "#A9F548FF",
@@ -416,8 +416,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					x = 0,
@@ -426,11 +426,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "寻找本日的刺激",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "糟、糟糕！得尽快让外面停止攻击才行！",
@@ -501,28 +501,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_village_out",
+			bgm = "nagato-map",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "此时的鸟居外——",
-			bgm = "nagato-map",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -580,11 +580,11 @@ return {
 			}
 		},
 		{
-			actor = 305050,
 			side = 2,
 			bgName = "bg_village_out",
 			factiontag = "神子休假中",
 			dir = 1,
+			actor = 305050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "再给吾十分钟。",
@@ -617,11 +617,11 @@ return {
 			}
 		},
 		{
-			actor = 305020,
 			side = 2,
 			bgName = "bg_village_out",
 			factiontag = "不畏厄运",
 			dir = 1,
+			actor = 305020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "交给我吧，{namecode:74}大人！",
@@ -654,8 +654,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_village_out",
 			hidePaintObj = true,
 			say = "此刻，{namecode:74}、{namecode:79}与{namecode:84}正在鸟居前进攻着结界，而在她们身后，则是集结了各阵营整装待发的舰队成员。",
@@ -677,8 +677,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "众人",
+			side = 2,
 			bgName = "bg_village_out",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -689,8 +689,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "bg_village_out",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -701,8 +701,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_village_out",
 			hidePaintObj = true,
 			say = "被包围的鸟居里突然传来了熟悉的声音。{namecode:18}像是凭空出现一样，从鸟居后方急急忙忙冲了出来。",
@@ -712,8 +712,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_village_out",
 			hidePaintObj = true,
 			say = "紧接着是{namecode:295}，还有之前不见了踪影的{namecode:189}、布里斯托尔……调查小队的四人全都冒了出来。",
@@ -723,11 +723,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_village_out",
 			factiontag = "寻找本日的刺激",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哇……这么大阵仗么？",
@@ -741,11 +741,11 @@ return {
 			}
 		},
 		{
-			actor = 301890,
 			side = 2,
 			bgName = "bg_village_out",
 			factiontag = "独占欲强的小恶魔",
 			dir = 1,
+			actor = 301890,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "所以我之前就说……先通知指挥官再进去……",
@@ -778,28 +778,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_village_out",
+			bgm = "cw-level",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在{namecode:18}手忙脚乱地解释下，事情似乎正变得愈发复杂……",
-			bgm = "cw-level",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -807,8 +807,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_village_out",
 			hidePaintObj = true,
 			say = "还好随后{namecode:182}也从结界中出现，亲自解释了事情的来龙去脉，误会终于得到了澄清。",
@@ -818,11 +818,11 @@ return {
 			}
 		},
 		{
-			actor = 307080,
 			side = 2,
 			bgName = "bg_village_out",
 			factiontag = "蝶海梦花",
 			dir = 1,
+			actor = 307080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "十分抱歉，指挥官。妾身原本只想顺势而为，为诸位带来一场难忘的夏日体验。",
@@ -898,11 +898,11 @@ return {
 			}
 		},
 		{
-			actor = 702040,
 			side = 2,
 			bgName = "bg_village_out",
 			factiontag = "政委度假中",
 			dir = 1,
+			actor = 702040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "而且，确实是一段很难忘的体验。",
@@ -935,11 +935,11 @@ return {
 			}
 		},
 		{
-			actor = 702040,
 			side = 2,
 			bgName = "bg_village_out",
 			factiontag = "政委度假中",
 			dir = 1,
+			actor = 702040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯……它们的存在形式真令人在意啊。",
@@ -953,11 +953,11 @@ return {
 			}
 		},
 		{
-			actor = 107030,
 			side = 2,
 			bgName = "bg_village_out",
 			factiontag = "偶像度假中",
 			dir = 1,
+			actor = 107030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "{namecode:182}{namecode:182}，你刚才说只要进入鸟居，就能看到妖怪剧团了对吧！",
@@ -971,11 +971,11 @@ return {
 			}
 		},
 		{
-			actor = 307080,
 			side = 2,
 			bgName = "bg_village_out",
 			factiontag = "蝶海梦花",
 			dir = 1,
+			actor = 307080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯，没错。目前它们还不能在结界外自由行动。",

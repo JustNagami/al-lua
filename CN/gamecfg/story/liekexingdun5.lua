@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "LIEKEXINGDUN5",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "LIEKEXINGDUN5",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"献给碧海之歌\n\n<size=45>五　大家的想法</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_story_task",
-			say = "吃完晚餐后，在列克星敦的请求下帮她整理Live用的训练室。",
+			side = 2,
 			bgmDelay = 2,
 			bgm = "story-richang-1",
+			nameColor = "#A9F548FF",
+			say = "吃完晚餐后，在列克星敦的请求下帮她整理Live用的训练室。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -48,9 +48,9 @@ return {
 		{
 			actor = 107020,
 			side = 2,
-			bgName = "bg_story_task",
 			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "bg_story_task",
 			say = "好了，就是这里。",
 			painting = {
 				alpha = 0.3,
@@ -64,9 +64,9 @@ return {
 		{
 			actor = 107020,
 			side = 2,
-			bgName = "bg_story_task",
 			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "bg_story_task",
 			say = "有指挥官帮忙的话，应该很快就能把训练室整理好了。",
 			painting = {
 				alpha = 0.3,
@@ -78,8 +78,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "列克星敦推开了门，然而——",
 			typewriter = {
@@ -88,11 +88,11 @@ return {
 			}
 		},
 		{
-			actor = 107020,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#A9F548FF",
 			dir = 1,
+			actor = 107020,
+			nameColor = "#A9F548FF",
 			say = "欸？！已经被收拾好了……",
 			painting = {
 				alpha = 0.3,
@@ -104,8 +104,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -116,9 +116,9 @@ return {
 		{
 			actor = 107020,
 			side = 2,
-			bgName = "bg_story_task",
 			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "bg_story_task",
 			say = "到底是什么时候……明明说过我来整理就好了的……",
 			painting = {
 				alpha = 0.3,
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "训练室中的一切都被收拾的井井有条，就连地面都被擦得光洁如新，正倒映着皎洁的初升月色。",
 			typewriter = {
@@ -140,8 +140,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "……………………",
 			typewriter = {
@@ -158,9 +158,9 @@ return {
 		{
 			actor = 107020,
 			side = 2,
-			bgName = "bg_story_task",
 			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "bg_story_task",
 			say = "唔，有些时间了吧，感觉连亲自登台都快成回忆了……",
 			painting = {
 				alpha = 0.3,
@@ -174,9 +174,9 @@ return {
 		{
 			actor = 107020,
 			side = 2,
-			bgName = "bg_story_task",
 			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "bg_story_task",
 			say = "我做一些后台的工作就好了，我多做一些，大家就能轻松一些。",
 			painting = {
 				alpha = 0.3,
@@ -190,9 +190,9 @@ return {
 		{
 			actor = 107020,
 			side = 2,
-			bgName = "bg_story_task",
 			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "bg_story_task",
 			say = "毕竟我要求大家准备更加复杂精彩的节目，剩下的杂务自然应该我来处理。",
 			painting = {
 				alpha = 0.3,
@@ -206,9 +206,9 @@ return {
 		{
 			actor = 107020,
 			side = 2,
-			bgName = "bg_story_task",
 			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "bg_story_task",
 			say = "不过大家看起来不太赞同我的观点……",
 			painting = {
 				alpha = 0.3,
@@ -220,11 +220,11 @@ return {
 			}
 		},
 		{
-			actor = 107020,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#A9F548FF",
 			dir = 1,
+			actor = 107020,
+			nameColor = "#A9F548FF",
 			say = "咦……？那是——",
 			painting = {
 				alpha = 0.3,
@@ -236,8 +236,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "属于列克星敦的置物架上正放着一个小盒，似乎是专门留给列克星敦的。",
 			typewriter = {
@@ -256,8 +256,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "打开盒子的一瞬间，快节奏的音乐突然响了起来——",
 			typewriter = {
@@ -269,10 +269,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大-惊-喜！怎么样，吓了一跳吧？",
 			painting = {
 				alpha = 0.3,
@@ -284,8 +284,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -303,8 +303,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			paintingNoise = true,
 			dir = 1,
+			paintingNoise = true,
 			actor = 207110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -328,10 +328,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 403070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哈？我、我为什么要说这个……好吧好吧！咳，听好，你只管休息，剩下的事情交给我们。",
 			painting = {
 				alpha = 0.3,
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "看起来是将有声贺卡改造成了礼物盒的样子。",
 			typewriter = {
@@ -408,8 +408,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "盒子的最底部，是两张Live的门票。",
 			typewriter = {
@@ -420,9 +420,9 @@ return {
 		{
 			actor = 107020,
 			side = 2,
-			bgName = "bg_story_task",
 			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "bg_story_task",
 			say = "……………………",
 			painting = {
 				alpha = 0.3,
@@ -436,9 +436,9 @@ return {
 		{
 			actor = 107020,
 			side = 2,
-			bgName = "bg_story_task",
 			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "bg_story_task",
 			say = "唔，原来大家是这么想的……",
 			painting = {
 				alpha = 0.3,
@@ -450,8 +450,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "总感觉，列克星敦的烦恼又更上一层楼了。",
 			typewriter = {

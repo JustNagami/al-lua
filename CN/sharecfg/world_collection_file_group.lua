@@ -39,8 +39,8 @@ pg.base.world_collection_file_group = {}
 
 ;(function()
 	pg.base.world_collection_file_group[110] = {
-		name = "陨石事件",
 		id_2 = "011",
+		name = "陨石事件",
 		name_abbreviate = "1",
 		type = 2,
 		id = 110,
@@ -54,8 +54,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[210] = {
-		name = "能源革命",
 		id_2 = "021",
+		name = "能源革命",
 		name_abbreviate = "2",
 		type = 1,
 		id = 210,
@@ -69,8 +69,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[310] = {
-		name = "科技与生活",
 		id_2 = "031",
+		name = "科技与生活",
 		name_abbreviate = "3",
 		type = 1,
 		id = 310,
@@ -84,8 +84,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[320] = {
-		name = "生活的变革",
 		id_2 = "032",
+		name = "生活的变革",
 		name_abbreviate = "4",
 		type = 1,
 		id = 320,
@@ -99,8 +99,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[330] = {
-		name = "魔方军用化",
 		id_2 = "033",
+		name = "魔方军用化",
 		name_abbreviate = "5",
 		type = 5,
 		id = 330,
@@ -114,8 +114,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[410] = {
-		name = "魔方军用化II",
 		id_2 = "041",
+		name = "魔方军用化II",
 		name_abbreviate = "6",
 		type = 5,
 		id = 410,
@@ -129,8 +129,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[510] = {
-		name = "「微光」计划",
 		id_2 = "051",
+		name = "「微光」计划",
 		name_abbreviate = "7",
 		type = 3,
 		id = 510,
@@ -144,8 +144,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[610] = {
-		name = "魔方的奥秘",
 		id_2 = "061",
+		name = "魔方的奥秘",
 		name_abbreviate = "8",
 		type = 3,
 		id = 610,
@@ -159,8 +159,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[710] = {
-		name = "代号：CodeG",
 		id_2 = "071",
+		name = "代号：CodeG",
 		name_abbreviate = "9",
 		type = 3,
 		id = 710,
@@ -174,8 +174,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[810] = {
-		name = "军备竞赛",
 		id_2 = "081",
+		name = "军备竞赛",
 		name_abbreviate = "10",
 		type = 2,
 		id = 810,
@@ -189,8 +189,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[910] = {
-		name = "机密记录I",
 		id_2 = "091",
+		name = "机密记录I",
 		name_abbreviate = "11",
 		type = 5,
 		id = 910,
@@ -204,8 +204,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1010] = {
-		name = "冷战升级",
 		id_2 = "101",
+		name = "冷战升级",
 		name_abbreviate = "12",
 		type = 2,
 		id = 1010,
@@ -219,8 +219,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1110] = {
-		name = "大学时代",
 		id_2 = "111",
+		name = "大学时代",
 		name_abbreviate = "15",
 		type = 4,
 		id = 1110,
@@ -236,8 +236,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1130] = {
-		name = "再次交汇的红线",
 		id_2 = "113",
+		name = "再次交汇的红线",
 		name_abbreviate = "21",
 		type = 4,
 		id = 1130,
@@ -251,8 +251,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1150] = {
-		name = "现在与未来",
 		id_2 = "115",
+		name = "现在与未来",
 		name_abbreviate = "16",
 		type = 4,
 		id = 1150,
@@ -266,8 +266,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1160] = {
-		name = "技术竞争",
 		id_2 = "116",
+		name = "技术竞争",
 		name_abbreviate = "24",
 		type = 1,
 		id = 1160,
@@ -284,8 +284,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1310] = {
-		name = "异常冲击事件I",
 		id_2 = "131",
+		name = "异常冲击事件I",
 		name_abbreviate = "17",
 		type = 1,
 		id = 1310,
@@ -299,8 +299,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1320] = {
-		name = "异常冲击事件II",
 		id_2 = "132",
+		name = "异常冲击事件II",
 		name_abbreviate = "18",
 		type = 3,
 		id = 1320,
@@ -314,8 +314,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1330] = {
-		name = "危机四伏",
 		id_2 = "133",
+		name = "危机四伏",
 		name_abbreviate = "22",
 		type = 2,
 		id = 1330,
@@ -329,8 +329,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1410] = {
-		name = "理查德事件I",
 		id_2 = "141",
+		name = "理查德事件I",
 		name_abbreviate = "13",
 		type = 1,
 		id = 1410,
@@ -344,8 +344,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1420] = {
-		name = "理查德事件II",
 		id_2 = "142",
+		name = "理查德事件II",
 		name_abbreviate = "14",
 		type = 1,
 		id = 1420,
@@ -359,8 +359,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1430] = {
-		name = "理查德事件III",
 		id_2 = "143",
+		name = "理查德事件III",
 		name_abbreviate = "19",
 		type = 1,
 		id = 1430,
@@ -374,8 +374,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1440] = {
-		name = "理查德事件IV",
 		id_2 = "144",
+		name = "理查德事件IV",
 		name_abbreviate = "20",
 		type = 3,
 		id = 1440,
@@ -394,8 +394,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1460] = {
-		name = "理查德档案I",
 		id_2 = "146",
+		name = "理查德档案I",
 		name_abbreviate = "23",
 		type = 3,
 		id = 1460,
@@ -412,8 +412,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1500] = {
-		name = "舰船处置",
 		id_2 = "150",
+		name = "舰船处置",
 		name_abbreviate = "25",
 		type = 4,
 		id = 1500,
@@ -422,8 +422,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1510] = {
-		name = "局势恶化",
 		id_2 = "151",
+		name = "局势恶化",
 		name_abbreviate = "26",
 		type = 1,
 		id = 1510,
@@ -433,8 +433,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1800] = {
-		name = "第二次对峙",
 		id_2 = "180",
+		name = "第二次对峙",
 		name_abbreviate = "27",
 		type = 3,
 		id = 1800,
@@ -443,8 +443,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[1900] = {
-		name = "重叠未来I",
 		id_2 = "190",
+		name = "重叠未来I",
 		name_abbreviate = "28",
 		type = 5,
 		id = 1900,
@@ -458,8 +458,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[5000] = {
-		name = "理事会之星I",
 		id_2 = "500",
+		name = "理事会之星I",
 		name_abbreviate = "29",
 		type = 3,
 		id = 5000,
@@ -473,8 +473,8 @@ pg.base.world_collection_file_group = {}
 		}
 	}
 	pg.base.world_collection_file_group[5010] = {
-		name = "理事会之星II",
 		id_2 = "501",
+		name = "理事会之星II",
 		name_abbreviate = "30",
 		type = 3,
 		id = 5010,

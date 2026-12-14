@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 19973,
 	picture = "",
 	desc = "岸基空袭用航空数值",
 	stack = 1,
-	id = 19973,
+	color = "red",
 	icon = 19970,
 	last_effect = "",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "airPower",
-				number = 400
+				number = 400,
+				attr = "airPower"
 			}
 		}
 	}

@@ -46,8 +46,8 @@ pg.base.island_chara_skill = {}
 
 ;(function()
 	pg.base.island_chara_skill[1000] = {
-		id = 1000,
 		name = "制造技艺",
+		id = 1000,
 		icon = "chara_all_skill_14",
 		desc = "在基地工厂使用手工制作设备时，工作速度提高$1%",
 		desc_add = {
@@ -174,8 +174,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1001] = {
-		id = 1001,
 		name = "餐品销售",
+		id = 1001,
 		icon = "chara_all_skill_13",
 		desc = "委派为乌鱼烤肉、啾啾简餐的店员时，餐品销售额增加$1%",
 		desc_add = {
@@ -302,8 +302,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1002] = {
-		id = 1002,
 		name = "饮品销售",
+		id = 1002,
 		icon = "chara_all_skill_4",
 		desc = "委派为啾咖啡、白熊饮品的店员时，店铺每个餐品格的容量+1，餐品销售额增加$1%",
 		desc_add = {
@@ -440,8 +440,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1003] = {
-		id = 1003,
 		name = "育果技艺",
+		id = 1003,
 		icon = "chara_all_skill_10",
 		desc = "在坠香果园工作时，工作速度提高$1%",
 		desc_add = {
@@ -568,8 +568,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1004] = {
-		id = 1004,
 		name = "伐木技艺",
+		id = 1004,
 		icon = "chara_all_skill_2",
 		desc = "在翠土林场工作时，工作速度提高$1%",
 		desc_add = {
@@ -696,8 +696,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1005] = {
-		id = 1005,
 		name = "畜牧技艺",
+		id = 1005,
 		icon = "chara_all_skill_6",
 		desc = "在悠然牧场工作时，工作速度提高$1%",
 		desc_add = {
@@ -824,8 +824,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1006] = {
-		id = 1006,
 		name = "烹饪技艺",
+		id = 1006,
 		icon = "chara_all_skill_7",
 		desc = "在有鱼餐馆工作时，工作速度提高$1%",
 		desc_add = {
@@ -952,8 +952,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1007] = {
-		id = 1007,
 		name = "研发技艺",
+		id = 1007,
 		icon = "chara_all_skill_3",
 		desc = "研究岛屿科技时，工作速度提高$1%",
 		desc_add = {
@@ -1080,8 +1080,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1008] = {
-		id = 1008,
 		name = "采矿技艺",
+		id = 1008,
 		icon = "chara_all_skill_1",
 		desc = "在沉石矿山工作时，工作速度提高$1%",
 		desc_add = {
@@ -1208,8 +1208,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1009] = {
-		id = 1009,
 		name = "耕作技艺",
+		id = 1009,
 		icon = "chara_all_skill_5",
 		desc = "在丰壤农田工作时，工作速度提高$1%",
 		desc_add = {
@@ -1336,8 +1336,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1010] = {
-		id = 1010,
 		name = "高效回复",
+		id = 1010,
 		icon = "chara_all_skill_8",
 		desc = "体力恢复速度提高$1%",
 		desc_add = {
@@ -1464,8 +1464,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1011] = {
-		id = 1011,
 		name = "培育技艺",
+		id = 1011,
 		icon = "chara_all_skill_9",
 		desc = "在青芽苗圃工作时，工作速度提高$1%",
 		desc_add = {
@@ -1592,8 +1592,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1012] = {
-		id = 1012,
 		name = "餐馆专销",
+		id = 1012,
 		icon = "chara_all_skill_7",
 		desc = "委派为有鱼餐馆的店员时，店铺每个餐品格的容量+1，餐品销售额增加$1%",
 		desc_add = {
@@ -1730,8 +1730,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1013] = {
-		id = 1013,
 		name = "修枝技艺",
+		id = 1013,
 		icon = "chara_all_skill_10",
 		desc = "在坠香果园工作时，每次收获有$1%概率获得额外产出",
 		desc_add = {
@@ -1858,8 +1858,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1014] = {
-		id = 1014,
 		name = "高效研发",
+		id = 1014,
 		icon = "chara_all_skill_3",
 		desc = "研究岛屿科技时，体力消耗减少$1%",
 		desc_add = {
@@ -1986,8 +1986,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1015] = {
-		id = 1015,
 		name = "加工技艺",
+		id = 1015,
 		icon = "chara_all_skill_15",
 		desc = "在基地工厂使用工业生产设备工作时，每次生产有$1%概率获得额外产出",
 		desc_add = {
@@ -2114,8 +2114,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1016] = {
-		id = 1016,
 		name = "收割技艺",
+		id = 1016,
 		icon = "chara_all_skill_5",
 		desc = "在丰壤农田工作时，每次收获有$1%概率获得额外产出",
 		desc_add = {
@@ -2242,8 +2242,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1017] = {
-		id = 1017,
 		name = "放牧技艺",
+		id = 1017,
 		icon = "chara_all_skill_6",
 		desc = "在悠然牧场工作时，体力消耗减少$1%",
 		desc_add = {
@@ -2370,8 +2370,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1018] = {
-		id = 1018,
 		name = "简餐专销",
+		id = 1018,
 		icon = "chara_all_skill_12",
 		desc = "委派为啾啾简餐的店员时，店铺每个餐品格的容量+1，餐品营业利润增加$1%",
 		desc_add = {
@@ -2508,8 +2508,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1019] = {
-		id = 1019,
 		name = "调制技艺",
+		id = 1019,
 		icon = "chara_all_skill_4",
 		desc = "在啾咖啡工作时，每次生产有$1%概率获得额外产出",
 		desc_add = {
@@ -2636,8 +2636,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1020] = {
-		id = 1020,
 		name = "采集技艺",
+		id = 1020,
 		icon = "chara_all_skill_2",
 		desc = "在翠土林场、沉石矿山工作时，工作速度提高$1%",
 		desc_add = {
@@ -2764,8 +2764,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1021] = {
-		id = 1021,
 		name = "加速回复",
+		id = 1021,
 		icon = "chara_all_skill_8",
 		desc = "体力恢复速度提高$1%",
 		desc_add = {
@@ -2892,8 +2892,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1022] = {
-		id = 1022,
 		name = "农作技艺",
+		id = 1022,
 		icon = "chara_all_skill_5",
 		desc = "在丰壤农田、坠香果园、青芽苗圃工作时，工作速度提高$1%",
 		desc_add = {
@@ -3020,8 +3020,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1023] = {
-		id = 1023,
 		name = "全力专注",
+		id = 1023,
 		icon = "chara_all_skill_8",
 		desc = "体力恢复速度减少$1%，工作速度提高$2%",
 		desc_add = {
@@ -3190,8 +3190,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1024] = {
-		id = 1024,
 		name = "采收技艺",
+		id = 1024,
 		icon = "chara_all_skill_9",
 		desc = "在青芽苗圃工作时，每次收获有$1%概率获得额外产出",
 		desc_add = {
@@ -3318,8 +3318,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1025] = {
-		id = 1025,
 		name = "爆破技艺",
+		id = 1025,
 		icon = "chara_all_skill_1",
 		desc = "在沉石矿山工作时，每次生产有$1%概率获得额外产出",
 		desc_add = {
@@ -3446,8 +3446,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1026] = {
-		id = 1026,
 		name = "烧烤精通",
+		id = 1026,
 		icon = "chara_all_skill_13",
 		desc = "委派为乌鱼烤肉的店员时，店铺每个餐品格的容量+1，餐品营业利润增加$1%",
 		desc_add = {
@@ -3584,8 +3584,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1027] = {
-		id = 1027,
 		name = "木工技艺",
+		id = 1027,
 		icon = "chara_all_skill_16",
 		desc = "在基地工厂使用木料加工设备工作时，工作速度提高$1%",
 		desc_add = {
@@ -3712,8 +3712,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1028] = {
-		id = 1028,
 		name = "手工技艺",
+		id = 1028,
 		icon = "chara_all_skill_14",
 		desc = "在基地工厂使用手工制作设备工作时，每次生产有$1%概率获得额外产出",
 		desc_add = {
@@ -3840,8 +3840,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1029] = {
-		id = 1029,
 		name = "元气满满",
+		id = 1029,
 		icon = "chara_all_skill_8",
 		desc = "在翠土林场工作时，工作速度提高$1%；当体力低于70时，与莫加多尔打招呼可恢复$2体力，每日限1次",
 		desc_add = {
@@ -4010,8 +4010,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1030] = {
-		id = 1030,
 		name = "店务精通",
+		id = 1030,
 		icon = "chara_all_skill_12",
 		desc = "在任意店铺工作时，体力消耗减少$1%；委派为任意店铺的店员时，当前店铺每个餐品格的容量+1",
 		desc_add = {
@@ -4148,8 +4148,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1031] = {
-		id = 1031,
 		name = "幸运问候",
+		id = 1031,
 		icon = "chara_all_skill_18",
 		desc = "与皇家财富号打招呼时，可获得一次随机奖励（$1），每日限1次",
 		desc_add = {
@@ -4276,8 +4276,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1032] = {
-		id = 1032,
 		name = "调饮精通",
+		id = 1032,
 		icon = "chara_all_skill_4",
 		desc = "在啾咖啡工作时，每次生产有$1%概率获得额外产出，餐品营业利润增加$2%",
 		desc_add = {
@@ -4446,8 +4446,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1033] = {
-		id = 1033,
 		name = "幸运问候",
+		id = 1033,
 		icon = "chara_all_skill_18",
 		desc = "与火力打招呼时，可获得一次随机奖励（$1），每日限1次",
 		desc_add = {
@@ -4574,8 +4574,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1034] = {
-		id = 1034,
 		name = "渔获技艺",
+		id = 1034,
 		icon = "chara_all_skill_19",
 		desc = "在啾啾渔场工作时，工作速度提高$1%",
 		desc_add = {
@@ -4702,8 +4702,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[1035] = {
-		id = 1035,
 		name = "木工技艺",
+		id = 1035,
 		icon = "chara_all_skill_16",
 		desc = "在基地工厂使用木料加工设备工作时，每次生产有$1%概率获得额外产出",
 		desc_add = {
@@ -4830,8 +4830,8 @@ pg.base.island_chara_skill = {}
 		}
 	}
 	pg.base.island_chara_skill[99999] = {
-		id = 99999,
 		name = "无限活力",
+		id = 99999,
 		icon = "chara_all_skill_8",
 		desc = "工作啾们拥有无限体力，且可同时委派至不同岗位，无数量限制",
 		desc_add = {},

@@ -29,14 +29,14 @@ return {
 	{},
 	{},
 	{},
-	time = 3,
 	name = "灭火",
 	init_effect = "",
-	color = "blue",
+	id = 153090,
+	time = 3,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 153090,
+	color = "blue",
 	icon = 153090,
 	last_effect = ""
 }

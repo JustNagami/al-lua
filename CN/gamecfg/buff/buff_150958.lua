@@ -72,8 +72,8 @@ return {
 			arg_list = {
 				minTargetNumber = 1,
 				buff_id = 150956,
-				target = "TargetSelf",
 				countType = 150958,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetNationality"
@@ -97,12 +97,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
-	time = 10,
-	color = "yellow",
+	id = 150958,
 	picture = "",
 	desc = "",
+	time = 10,
 	stack = 3,
-	id = 150958,
+	color = "yellow",
 	icon = 150950,
 	last_effect = "lafeier_tiaosepan_01"
 }

@@ -4,19 +4,19 @@ local var_0_2 = class("IslandDelegationFishUnit", import(".IslandSceneUnit"))
 local var_0_3 = LayerMask.NameToLayer("IgnoreIslandCharacter")
 local var_0_4 = bit.bnot(bit.lshift(1, var_0_3))
 local var_0_5 = {
-	baseSpeed = 2,
-	turnDetectionThreshold = 0.4,
+	changeTargetInterval = 4,
+	noiseAmplitude = 0.8,
 	noiseScale = 0.5,
 	avoidBoost = 1.5,
 	avoidTurnAngle = 45,
-	noiseAmplitude = 0.8,
+	baseSpeed = 2,
 	speedChangeRate = 0.5,
-	minSpeedFactor = 0.5,
+	turnDetectionThreshold = 0.4,
 	turnSpeed = 2,
 	maxSpeedFactor = 2,
 	turnSlowdownFactor = 0.6,
 	avoidBoostDuration = 1,
-	changeTargetInterval = 4,
+	minSpeedFactor = 0.5,
 	avoidDistance = 2
 }
 

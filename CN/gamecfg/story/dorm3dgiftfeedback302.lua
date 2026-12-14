@@ -1,18 +1,18 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK302",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK302",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			actorName = 19903,
 			nameColor = "#FFFFFF",
+			actorName = 19903,
 			say = "嘿嘿……礼物！老师……知道安克雷奇……会开心！",
 			typewriter = {
 				speed = 0.05,

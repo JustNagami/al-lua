@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "story-ironblood-strong",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,27 +37,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_chuansong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_chuansong",
 			say = "此刻，采集机器人们正在斯贝尔腾岛上热火朝天地工作着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -143,28 +143,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_134",
+			bgm = "story-antix-past",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "浩瀚的汪洋中，忽如鳞光一闪，情报如同鱼群般蓬勃而现。",
-			bgm = "story-antix-past",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -245,26 +245,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（记忆片段又出现了么……来得正好。）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -324,28 +324,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_chuansong",
+			bgm = "battle-ironblood-defence",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "片刻后，我找到了正在巡视采集进度的{namecode:542:弗里茨·鲁梅}。",
-			bgm = "battle-ironblood-defence",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -356,10 +356,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{playername}阁下，怎么一脸凝重的表情，出什么事了么？",
 			typewriter = {
 				speed = 0.05,
@@ -376,10 +376,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……心智魔方么？呵呵，好久没听到过这个词了。",
 			typewriter = {
 				speed = 0.05,
@@ -390,10 +390,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错，我们确实是从心智魔方中诞生的。",
 			typewriter = {
 				speed = 0.05,
@@ -404,10 +404,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过心智魔方的开采技术随着塞壬的覆灭而一同消失了，这么多年以来……各大阵营的库存也早就用尽了。",
 			typewriter = {
 				speed = 0.05,
@@ -444,10 +444,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错，这是一种埋藏在深海海床之下的特殊矿物，不过探测方式只有塞壬才知道。",
 			typewriter = {
 				speed = 0.05,
@@ -458,10 +458,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当然了，就算我们现在还有探测技术，应该也连一座开采设施也造不出来了。",
 			typewriter = {
 				speed = 0.05,
@@ -469,8 +469,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_chuansong",
 			hidePaintObj = true,
 			say = "说到此处，{namecode:542:弗里茨·鲁梅}不禁苦笑了一声。",
@@ -509,9 +509,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（算了，现在不是纠结这些事的时候。）",
 			typewriter = {
 				speed = 0.05,
@@ -528,10 +528,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……{namecode:426:希佩尔}？",
 			typewriter = {
 				speed = 0.05,
@@ -568,10 +568,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，确实很复杂。",
 			typewriter = {
 				speed = 0.05,
@@ -582,10 +582,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "严格来说，她现在还在铁血公国的通缉名单上……不过我们铁血抵抗军也不会真的去执行就是了。",
 			typewriter = {
 				speed = 0.05,
@@ -609,10 +609,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "正确的命令，正确的指挥……没什么阴谋和斗争。",
 			typewriter = {
 				speed = 0.05,
@@ -623,10 +623,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那场战役……就是单纯的失败了而已。",
 			typewriter = {
 				speed = 0.05,
@@ -663,10 +663,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "算是吧……不过都是很久之前的事情了。",
 			typewriter = {
 				speed = 0.05,
@@ -703,10 +703,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "虽然她没露面承认……不过我们都清楚是她。",
 			typewriter = {
 				speed = 0.05,
@@ -717,10 +717,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这些事{namecode:541:杜伊斯堡}更清楚，我叫她来详细说一下吧。",
 			typewriter = {
 				speed = 0.05,
@@ -744,10 +744,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……？时间紧迫？",
 			typewriter = {
 				speed = 0.05,
@@ -755,8 +755,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_chuansong",
 			hidePaintObj = true,
 			say = "前一刻还沉浸在追忆中的{namecode:542:弗里茨·鲁梅}一瞬间变得警觉起来。",
@@ -769,10 +769,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等等，你说时间紧迫？什么的时间紧迫？",
 			typewriter = {
 				speed = 0.05,
@@ -822,10 +822,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "领袖级的天外之兽么？如果真的存在，倒确实会是一个巨大的威胁。",
 			typewriter = {
 				speed = 0.05,
@@ -849,10 +849,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且我也没收到过任何预警，你为什么会有这种感觉？",
 			typewriter = {
 				speed = 0.05,
@@ -873,10 +873,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一路上我的指挥风格你也应该了解了，总是喜欢有备无患。",
 			typewriter = {
 				speed = 0.05,
@@ -887,10 +887,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不管怎么说，在舰队主力离开之后，基地防御空虚的事都是事实。",
 			typewriter = {
 				speed = 0.05,
@@ -901,10 +901,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这几天永恒之星修复完成的事闹得沸沸扬扬，我担心防御部队反而会因此心生麻痹，进而出现低级失误，影响大局。",
 			typewriter = {
 				speed = 0.05,
@@ -930,10 +930,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如果你相信我作为天外来客的身份，或者相信我作为指挥官的直觉的话——信我一次。",
 			typewriter = {
 				speed = 0.05,
@@ -959,10 +959,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "绝对确定。",
 			typewriter = {
 				speed = 0.05,
@@ -988,10 +988,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我立刻去通知基地。",
 			typewriter = {
 				speed = 0.05,
@@ -999,28 +999,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_chuansong",
+			bgm = "story-ironblood-strong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "大约一小时后，通讯器如预料般响了起来。",
-			bgm = "story-ironblood-strong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1031,11 +1031,11 @@ return {
 			portrait = "tongxunqi",
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
-			actorName = "通讯器",
 			nameColor = "#A9F548FF",
-			say = "滴——",
 			soundeffect = "event:/ui/didi",
+			actorName = "通讯器",
+			hidePaintObj = true,
+			say = "滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1075,10 +1075,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "鲁梅女士，天外之兽突然对基地发动了大规模袭击。",
 			typewriter = {
 				speed = 0.05,
@@ -1089,10 +1089,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "幸好基地已经进入了最高警戒模式，我们做好了充足准备！",
 			typewriter = {
 				speed = 0.05,
@@ -1116,10 +1116,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "鲁梅女士，你真是神机妙算呢！",
 			typewriter = {
 				speed = 0.05,
@@ -1130,10 +1130,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……神机妙算的不是我，是指挥官{playername}阁下。",
 			typewriter = {
 				speed = 0.05,
@@ -1144,10 +1144,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你们坚定死守，等待我们回援后，再里应外合歼灭来袭之敌！",
 			typewriter = {
 				speed = 0.05,
@@ -1158,10 +1158,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "遵命！",
 			typewriter = {
 				speed = 0.05,
@@ -1169,8 +1169,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_chuansong",
 			hidePaintObj = true,
 			say = "挂断通讯器后，{namecode:542:弗里茨·鲁梅}向我投来了一个怪异的眼神。",
@@ -1183,10 +1183,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "敌人果然趁机对基地发动了袭击。{playername}阁下，接下来你觉得我们应当如何应对？",
 			typewriter = {
 				speed = 0.05,
@@ -1290,10 +1290,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们不能等到采集完全结束，时间太长了。",
 			typewriter = {
 				speed = 0.05,
@@ -1330,10 +1330,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:541:杜伊斯堡}，当采集进度达到34%的时候结束采集任务，回收矿物和采集机器人。",
 			typewriter = {
 				speed = 0.05,
@@ -1385,10 +1385,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:540:Z52}，你去规划。",
 			typewriter = {
 				speed = 0.05,
@@ -1399,10 +1399,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "交给我吧~",
 			typewriter = {
 				speed = 0.05,
@@ -1426,10 +1426,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……很遗憾，我们是周边唯一一支武装力量了。",
 			typewriter = {
 				speed = 0.05,
@@ -1466,10 +1466,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这个或许有些困难……不过你说得对，多一份力量多一份保障，我们试试看吧。",
 			typewriter = {
 				speed = 0.05,

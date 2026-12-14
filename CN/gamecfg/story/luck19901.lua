@@ -1,9 +1,9 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "LUCK19901",
-	once = true,
 	fadeType = 1,
+	once = true,
+	id = "LUCK19901",
 	fadein = 1.5,
 	scripts = {
 		{
@@ -25,8 +25,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 199010,
 			dir = 1,
+			actor = 199010,
 			say = "哈哈，我现在迫不及待地想要把大家聚集起来开个大型派对呢！",
 			typewriter = {
 				speed = 0.05,
@@ -41,8 +41,8 @@ return {
 			expression = 5,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 199010,
 			dir = 1,
+			actor = 199010,
 			say = "不过，总觉得还有一些缺憾……嗯……就是说，我感觉我应该还能变得更强一点？",
 			typewriter = {
 				speed = 0.05,
@@ -57,8 +57,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 199010,
 			dir = 1,
+			actor = 199010,
 			say = "哎呀，不管了，大型派对就等到那个时候好了，今天先开个小派对吧！",
 			typewriter = {
 				speed = 0.05,

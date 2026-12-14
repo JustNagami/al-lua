@@ -8,20 +8,20 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 23322
+				skill_id = 23322,
+				target = "TargetSelf"
 			}
 		}
 	},
 	{},
-	init_effect = "",
-	name = "全弹发射",
 	time = 0,
-	color = "red",
+	name = "全弹发射",
+	init_effect = "",
+	id = 23322,
 	picture = "",
 	desc = "进入战斗后，触发全弹发射-Type IXB型II",
 	stack = 1,
-	id = 23322,
+	color = "red",
 	icon = 20300,
 	last_effect = ""
 }

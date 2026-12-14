@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025信标BOSS 约克城meta 基础减伤",
 	init_effect = "",
+	name = "2025信标BOSS 约克城meta 基础减伤",
+	time = 0,
 	stack = 1,
 	id = 201638,
 	picture = "",

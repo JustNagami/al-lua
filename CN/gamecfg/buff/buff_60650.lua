@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "联合演习纪念币",
 	time = 0,
-	color = "red",
+	name = "联合演习纪念币",
+	init_effect = "",
+	id = 60650,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 60650,
+	color = "red",
 	icon = 60650,
 	last_effect = "",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				group = 60650,
-				attr = "DMG_FROM_TAG_1_N_6",
-				number = -0.03
+				number = -0.03,
+				attr = "DMG_FROM_TAG_1_N_6"
 			}
 		},
 		{
@@ -28,8 +28,8 @@ return {
 			},
 			arg_list = {
 				group = 60650,
-				attr = "DMG_FROM_TAG_1_N_8",
-				number = -0.03
+				number = -0.03,
+				attr = "DMG_FROM_TAG_1_N_8"
 			}
 		},
 		{
@@ -39,8 +39,8 @@ return {
 			},
 			arg_list = {
 				group = 60650,
-				attr = "DMG_FROM_TAG_1_N_9",
-				number = -0.03
+				number = -0.03,
+				attr = "DMG_FROM_TAG_1_N_9"
 			}
 		}
 	}

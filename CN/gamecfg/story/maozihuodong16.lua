@@ -1,19 +1,19 @@
 return {
-	id = "MAOZIHUODONG16",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "MAOZIHUODONG16",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 5,
 			side = 2,
+			soundeffect = "event:/battle/boom2",
+			dir = 1,
 			bgm = "bgm-cccp",
 			actor = 705050,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "炮击开始！一口气压制对方！",
-			soundeffect = "event:/battle/boom2",
 			flashN = {
 				color = {
 					1,
@@ -64,8 +64,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 702030,
 			dir = 1,
+			actor = 702030,
 			say = "呼呼~差不多就是这样吧~",
 			typewriter = {
 				speed = 0.05,
@@ -80,8 +80,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 705010,
 			dir = 1,
+			actor = 705010,
 			say = "啊哈哈哈哈！让我看看你们的全力吧！！",
 			typewriter = {
 				speed = 0.05,
@@ -96,8 +96,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 701040,
 			dir = 1,
+			actor = 701040,
 			say = "Ура! 尝尝塔什干的厉害了吧！",
 			typewriter = {
 				speed = 0.05,
@@ -112,8 +112,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 701020,
 			dir = 1,
+			actor = 701020,
 			say = "尽情发挥吧，кролик…！",
 			typewriter = {
 				speed = 0.05,
@@ -128,8 +128,8 @@ return {
 			expression = 7,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 701030,
 			dir = 1,
+			actor = 701030,
 			say = "对付新型塞壬，当然要采用新型战法，感觉灵感涌上来了~看招！",
 			typewriter = {
 				speed = 0.05,
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "这就是…北方联合…",
 			typewriter = {
 				speed = 0.05,
@@ -217,8 +217,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 705050,
 			dir = 1,
+			actor = 705050,
 			say = "这只由我率领，现在在您面前的舰队，则是北方联合最精锐的舰队，极地舰队的一部分。",
 			typewriter = {
 				speed = 0.05,
@@ -263,8 +263,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 705050,
 			dir = 1,
+			actor = 705050,
 			say = "恰巴耶夫，是一位温柔的同志，不过…最好别轻易招惹她",
 			typewriter = {
 				speed = 0.05,
@@ -279,8 +279,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 702030,
 			dir = 1,
+			actor = 702030,
 			say = "让我们好好相处吧，指挥官~",
 			typewriter = {
 				speed = 0.05,
@@ -295,8 +295,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 705050,
 			dir = 1,
+			actor = 705050,
 			say = "甘古特，是一名时刻充满激情的战士",
 			typewriter = {
 				speed = 0.05,
@@ -311,8 +311,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 705010,
 			dir = 1,
+			actor = 705010,
 			say = "啊哈哈哈哈！一起奋斗吧，指挥官同志！",
 			typewriter = {
 				speed = 0.05,
@@ -342,8 +342,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 701040,
 			dir = 1,
+			actor = 701040,
 			say = "塔什干会看着你的，让塔什干见识下你的能力吧，同志酱。",
 			typewriter = {
 				speed = 0.05,
@@ -355,8 +355,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "同志…酱？",
 			typewriter = {
 				speed = 0.05,
@@ -371,8 +371,8 @@ return {
 			expression = 7,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 702030,
 			dir = 1,
+			actor = 702030,
 			say = "呼呼，看来塔什干对指挥官很感兴趣呢~",
 			typewriter = {
 				speed = 0.05,
@@ -387,8 +387,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 705050,
 			dir = 1,
+			actor = 705050,
 			say = "威严，小看了她的话，当心被她心爱的武器кроли убийца招呼。",
 			typewriter = {
 				speed = 0.05,
@@ -400,8 +400,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "кроли убийца……？",
 			typewriter = {
 				speed = 0.05,
@@ -416,8 +416,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 701020,
 			dir = 1,
+			actor = 701020,
 			say = "……（点头）手里这个，是我的кролик(兔子)。可爱的убийца(杀手)。",
 			typewriter = {
 				speed = 0.05,
@@ -432,8 +432,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 705050,
 			dir = 1,
+			actor = 705050,
 			say = "最后是明斯克，经常为大家带来灵光一现想法的同志。",
 			typewriter = {
 				speed = 0.05,
@@ -448,8 +448,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 701030,
 			dir = 1,
+			actor = 701030,
 			say = "欸嘿嘿，请多指教啦，指挥官同志！",
 			typewriter = {
 				speed = 0.05,
@@ -464,8 +464,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 705050,
 			dir = 1,
+			actor = 705050,
 			say = "至于阿芙乐尔和水星纪念，我想指挥官同志应该已经比较熟悉了吧。",
 			typewriter = {
 				speed = 0.05,
@@ -477,8 +477,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "(北方联合的精锐舰队…）",
 			typewriter = {
 				speed = 0.05,
@@ -490,8 +490,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "(长久以来依靠阿芙乐尔建立起的印象，要在今天大幅度更新了…）",
 			typewriter = {
 				speed = 0.05,
@@ -503,8 +503,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "(而且那身舰装——）",
 			typewriter = {
 				speed = 0.05,
@@ -518,9 +518,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 705050,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "根据司令部的命令，联合作战的舰队应该由指挥官同志进行统一指挥，现在请您接手指挥权吧。",
 			typewriter = {
 				speed = 0.05,
@@ -541,8 +541,8 @@ return {
 			expression = 5,
 			side = 2,
 			actor = 705050,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "没错，指挥官同志。战斗尚未结束，尽情挥舞北方联合的利刃，粉碎我们共同的敌人吧！",
 			effects = {
 				{

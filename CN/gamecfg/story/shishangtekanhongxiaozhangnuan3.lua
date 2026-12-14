@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
+			bgm = "story-china",
 			side = 2,
 			bgName = "star_level_bg_144",
 			spine = true,
 			withoutActorName = true,
-			bgm = "story-china",
+			hideRecordIco = true,
 			actor = 502121,
 			nameColor = "#A9F548FF",
 			say = "夜风徐徐，一缕异香循着澄澈的月光钻入梦中，将我从沉眠中唤醒。",
@@ -22,14 +22,14 @@ return {
 			}
 		},
 		{
-			actor = 502121,
 			side = 2,
 			bgName = "star_level_bg_144",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 502121,
 			nameColor = "#A9F548FF",
 			say = "回过神时，才意识到自己还在海筹身边，而她正伏案调配着什么。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -451,9 +451,9 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_144",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_144",
 			actor = 502121,
 			nameColor = "#A9F548FF",
 			say = "顺从我的动作指挥官……你嗅到了吗？这令人迷醉的“至味”……",
@@ -462,17 +462,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

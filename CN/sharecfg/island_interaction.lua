@@ -1053,70 +1053,70 @@ pg.base.island_interaction = {}
 ;(function()
 	pg.base.island_interaction[101] = {
 		text = "与{namecode:98:明石}交谈",
-		id = 101,
+		groupId = 1,
 		only_self = 0,
 		type = 1,
-		groupId = 1,
+		id = 101,
 		icon = 1,
 		param = "island_1",
 		show_condition = {}
 	}
 	pg.base.island_interaction[102] = {
 		text = "询问岛屿详情",
-		id = 102,
+		groupId = 1,
 		only_self = 0,
 		type = 2,
-		groupId = 1,
+		id = 102,
 		icon = 1,
 		param = "island_3",
 		show_condition = {}
 	}
 	pg.base.island_interaction[103] = {
 		text = "{namecode:98:明石}躲避游戏",
-		id = 103,
+		groupId = 1,
 		only_self = 0,
 		type = 7,
-		groupId = 1,
+		id = 103,
 		icon = 1,
 		param = "10090001",
 		show_condition = {}
 	}
 	pg.base.island_interaction[201] = {
 		text = "坐下",
-		id = 201,
+		groupId = 2,
 		only_self = 0,
 		type = 3,
-		groupId = 2,
+		id = 201,
 		icon = 1,
 		param = "sit_1__s2",
 		show_condition = {}
 	}
 	pg.base.island_interaction[301] = {
 		text = "与芒交谈",
-		id = 301,
+		groupId = 3,
 		only_self = 0,
 		type = 0,
-		groupId = 3,
+		id = 301,
 		icon = 1,
 		param = "island_2",
 		show_condition = {}
 	}
 	pg.base.island_interaction[401] = {
 		text = "互动",
-		id = 401,
+		groupId = 4,
 		only_self = 1,
 		type = 4,
-		groupId = 4,
+		id = 401,
 		icon = 5,
 		param = "1",
 		show_condition = {}
 	}
 	pg.base.island_interaction[402] = {
 		text = "与角色互动",
-		id = 402,
+		groupId = 4,
 		only_self = 1,
 		type = 25,
-		groupId = 4,
+		id = 402,
 		icon = 5,
 		param = "",
 		show_condition = {
@@ -1128,40 +1128,40 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[501] = {
 		text = "停止",
-		id = 501,
+		groupId = 5,
 		only_self = 1,
 		type = 5,
-		groupId = 5,
+		id = 501,
 		icon = 5,
 		param = "",
 		show_condition = {}
 	}
 	pg.base.island_interaction[701] = {
 		text = "前往繁荫农圃",
-		id = 701,
+		groupId = 7,
 		only_self = 0,
 		type = 7,
-		groupId = 7,
+		id = 701,
 		icon = 5,
 		param = "10050001",
 		show_condition = {}
 	}
 	pg.base.island_interaction[801] = {
 		text = "交谈",
-		id = 801,
+		groupId = 8,
 		only_self = 0,
 		type = 1,
-		groupId = 8,
+		id = 801,
 		icon = 1,
 		param = "ISLANDTALK10061",
 		show_condition = {}
 	}
 	pg.base.island_interaction[803] = {
 		text = "乔安，这些够了吗？",
-		id = 803,
+		groupId = 8,
 		only_self = 0,
 		type = 12,
-		groupId = 8,
+		id = 803,
 		icon = 7,
 		param = "10001030",
 		show_condition = {
@@ -1173,10 +1173,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[804] = {
 		text = "管理矿场",
-		id = 804,
+		groupId = 8,
 		only_self = 0,
 		type = 6,
-		groupId = 8,
+		id = 804,
 		icon = 15,
 		param = {
 			"IslandRoleDelegationPage",
@@ -1191,10 +1191,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[805] = {
 		text = "乔安？",
-		id = 805,
+		groupId = 8,
 		only_self = 0,
 		type = 1,
-		groupId = 8,
+		id = 805,
 		icon = 9,
 		param = "ISLANDSIDE00106",
 		show_condition = {
@@ -1206,10 +1206,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[806] = {
 		text = "乔安——",
-		id = 806,
+		groupId = 8,
 		only_self = 0,
 		type = 1,
-		groupId = 8,
+		id = 806,
 		icon = 9,
 		param = "ISLANDSIDE00109",
 		show_condition = {
@@ -1221,10 +1221,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[807] = {
 		text = "乔安——！",
-		id = 807,
+		groupId = 8,
 		only_self = 0,
 		type = 12,
-		groupId = 8,
+		id = 807,
 		icon = 9,
 		param = "20003002",
 		show_condition = {
@@ -1236,10 +1236,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[808] = {
 		text = "乔安，我找到了！",
-		id = 808,
+		groupId = 8,
 		only_self = 0,
 		type = 12,
-		groupId = 8,
+		id = 808,
 		icon = 9,
 		param = "20003003",
 		show_condition = {
@@ -1251,10 +1251,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[809] = {
 		text = "呼……",
-		id = 809,
+		groupId = 8,
 		only_self = 0,
 		type = 12,
-		groupId = 8,
+		id = 809,
 		icon = 9,
 		param = "20001008",
 		show_condition = {
@@ -1266,10 +1266,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[814] = {
 		text = "乔安，你要的东西……",
-		id = 814,
+		groupId = 8,
 		only_self = 0,
 		type = 1,
-		groupId = 8,
+		id = 814,
 		icon = 10,
 		param = "ISLANDDAILYTASK2",
 		show_condition = {
@@ -1282,10 +1282,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[815] = {
 		text = "乔安，你要的东西……",
-		id = 815,
+		groupId = 8,
 		only_self = 0,
 		type = 1,
-		groupId = 8,
+		id = 815,
 		icon = 10,
 		param = "ISLANDDAILYTASK2",
 		show_condition = {
@@ -1298,10 +1298,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[816] = {
 		text = "乔安，你要的东西……",
-		id = 816,
+		groupId = 8,
 		only_self = 0,
 		type = 1,
-		groupId = 8,
+		id = 816,
 		icon = 10,
 		param = "ISLANDDAILYTASK2",
 		show_condition = {
@@ -1314,30 +1314,30 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[901] = {
 		text = "邀请跟随",
-		id = 901,
+		groupId = 9,
 		only_self = 1,
 		type = 23,
-		groupId = 9,
+		id = 901,
 		icon = 8,
 		param = "",
 		show_condition = {}
 	}
 	pg.base.island_interaction[1001] = {
 		text = "传送点",
-		id = 1001,
+		groupId = 10,
 		only_self = 0,
 		type = 7,
-		groupId = 10,
+		id = 1001,
 		icon = 5,
 		param = "10040001",
 		show_condition = {}
 	}
 	pg.base.island_interaction[1101] = {
 		text = "进入啾咖啡",
-		id = 1101,
+		groupId = 11,
 		only_self = 0,
 		type = 7,
-		groupId = 11,
+		id = 1101,
 		icon = 5,
 		param = "10090001",
 		show_condition = {
@@ -1349,10 +1349,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1102] = {
 		text = "进入啾咖啡",
-		id = 1102,
+		groupId = 11,
 		only_self = 0,
 		type = 21,
-		groupId = 11,
+		id = 1102,
 		icon = 5,
 		param = "ISLANDPERFORMANCE6",
 		show_condition = {
@@ -1364,10 +1364,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1103] = {
 		text = "进入啾咖啡",
-		id = 1103,
+		groupId = 11,
 		only_self = 0,
 		type = 21,
-		groupId = 11,
+		id = 1103,
 		icon = 5,
 		param = "ISLANDPERFORMANCE6",
 		show_condition = {
@@ -1379,10 +1379,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1104] = {
 		text = "前往基地",
-		id = 1104,
+		groupId = 11,
 		only_self = 0,
 		type = 7,
-		groupId = 11,
+		id = 1104,
 		icon = 5,
 		param = "10070001",
 		show_condition = {
@@ -1394,20 +1394,20 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1201] = {
 		text = "交谈",
-		id = 1201,
+		groupId = 12,
 		only_self = 0,
 		type = 1,
-		groupId = 12,
+		id = 1201,
 		icon = 1,
 		param = "ISLANDTALK10121",
 		show_condition = {}
 	}
 	pg.base.island_interaction[1202] = {
 		text = "你好，布莱梅。",
-		id = 1202,
+		groupId = 12,
 		only_self = 0,
 		type = 1,
-		groupId = 12,
+		id = 1202,
 		icon = 7,
 		param = "ISLAND1001030_1",
 		show_condition = {
@@ -1419,10 +1419,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1203] = {
 		text = "布莱梅！",
-		id = 1203,
+		groupId = 12,
 		only_self = 0,
 		type = 12,
-		groupId = 12,
+		id = 1203,
 		icon = 7,
 		param = "10002170",
 		show_condition = {
@@ -1434,10 +1434,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1204] = {
 		text = "耐心等待",
-		id = 1204,
+		groupId = 12,
 		only_self = 0,
 		type = 12,
-		groupId = 12,
+		id = 1204,
 		icon = 7,
 		param = "10002200",
 		show_condition = {
@@ -1449,10 +1449,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1205] = {
 		text = "制作商品",
-		id = 1205,
+		groupId = 12,
 		only_self = 0,
 		type = 6,
-		groupId = 12,
+		id = 1205,
 		icon = 16,
 		param = {
 			"IslandMallDelegationPage",
@@ -1467,10 +1467,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1206] = {
 		text = "经营管理",
-		id = 1206,
+		groupId = 12,
 		only_self = 0,
 		type = 6,
-		groupId = 12,
+		id = 1206,
 		icon = 16,
 		param = {
 			"IslandRestaurantPage",
@@ -1485,10 +1485,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1207] = {
 		text = "布莱梅！",
-		id = 1207,
+		groupId = 12,
 		only_self = 0,
 		type = 1,
-		groupId = 12,
+		id = 1207,
 		icon = 9,
 		param = "ISLANDSIDE00204",
 		show_condition = {
@@ -1500,10 +1500,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1208] = {
 		text = "布莱梅，不好了",
-		id = 1208,
+		groupId = 12,
 		only_self = 0,
 		type = 1,
-		groupId = 12,
+		id = 1208,
 		icon = 9,
 		param = "ISLANDSIDE00302",
 		show_condition = {
@@ -1515,10 +1515,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1209] = {
 		text = "布莱梅，打扰了",
-		id = 1209,
+		groupId = 12,
 		only_self = 0,
 		type = 1,
-		groupId = 12,
+		id = 1209,
 		icon = 9,
 		param = "ISLANDSIDE00402",
 		show_condition = {
@@ -1530,10 +1530,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1210] = {
 		text = "呼……布莱梅！",
-		id = 1210,
+		groupId = 12,
 		only_self = 0,
 		type = 12,
-		groupId = 12,
+		id = 1210,
 		icon = 9,
 		param = "20004002",
 		show_condition = {
@@ -1545,10 +1545,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1211] = {
 		text = "布莱梅……",
-		id = 1211,
+		groupId = 12,
 		only_self = 0,
 		type = 11,
-		groupId = 12,
+		id = 1211,
 		icon = 9,
 		param = "20005001",
 		show_condition = {
@@ -1560,10 +1560,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1212] = {
 		text = "布莱梅，事情是这样的……",
-		id = 1212,
+		groupId = 12,
 		only_self = 0,
 		type = 1,
-		groupId = 12,
+		id = 1212,
 		icon = 9,
 		param = "ISLANDSIDE00708",
 		show_condition = {
@@ -1575,10 +1575,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1213] = {
 		text = "布莱梅，给你配方——",
-		id = 1213,
+		groupId = 12,
 		only_self = 0,
 		type = 12,
-		groupId = 12,
+		id = 1213,
 		icon = 9,
 		param = "20007005",
 		show_condition = {
@@ -1590,10 +1590,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1214] = {
 		text = "布莱梅，我回来啦！",
-		id = 1214,
+		groupId = 12,
 		only_self = 0,
 		type = 1,
-		groupId = 12,
+		id = 1214,
 		icon = 9,
 		param = "ISLANDSIDE00714",
 		show_condition = {
@@ -1605,10 +1605,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1215] = {
 		text = "布莱梅，看我带来了什么？",
-		id = 1215,
+		groupId = 12,
 		only_self = 0,
 		type = 1,
-		groupId = 12,
+		id = 1215,
 		icon = 10,
 		param = "ISLANDDAILYTASK6",
 		show_condition = {
@@ -1621,10 +1621,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1216] = {
 		text = "布莱梅，看我带来了什么？",
-		id = 1216,
+		groupId = 12,
 		only_self = 0,
 		type = 1,
-		groupId = 12,
+		id = 1216,
 		icon = 10,
 		param = "ISLANDDAILYTASK6",
 		show_condition = {
@@ -1637,10 +1637,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1217] = {
 		text = "布莱梅！",
-		id = 1217,
+		groupId = 12,
 		only_self = 0,
 		type = 1,
-		groupId = 12,
+		id = 1217,
 		icon = 9,
 		param = "ISLANDSIDE01005",
 		show_condition = {
@@ -1652,10 +1652,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1218] = {
 		text = "我回来了",
-		id = 1218,
+		groupId = 12,
 		only_self = 0,
 		type = 1,
-		groupId = 12,
+		id = 1218,
 		icon = 9,
 		param = "ISLANDSIDE01007",
 		show_condition = {
@@ -1667,10 +1667,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1219] = {
 		text = "找到胡萝卜了！",
-		id = 1219,
+		groupId = 12,
 		only_self = 0,
 		type = 12,
-		groupId = 12,
+		id = 1219,
 		icon = 9,
 		param = "20010005",
 		show_condition = {
@@ -1682,10 +1682,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1220] = {
 		text = "怎么办呢……",
-		id = 1220,
+		groupId = 12,
 		only_self = 0,
 		type = 12,
-		groupId = 12,
+		id = 1220,
 		icon = 9,
 		param = "20010006",
 		show_condition = {
@@ -1697,10 +1697,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1221] = {
 		text = "布莱梅，我想问问……",
-		id = 1221,
+		groupId = 12,
 		only_self = 0,
 		type = 1,
-		groupId = 12,
+		id = 1221,
 		icon = 7,
 		param = "ISLAND1001030_4",
 		show_condition = {
@@ -1712,10 +1712,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1222] = {
 		text = "新鲜的鸡蛋带回来了。",
-		id = 1222,
+		groupId = 12,
 		only_self = 0,
 		type = 12,
-		groupId = 12,
+		id = 1222,
 		icon = 9,
 		param = "20010007",
 		show_condition = {
@@ -1727,10 +1727,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1223] = {
 		text = "成功了！",
-		id = 1223,
+		groupId = 12,
 		only_self = 0,
 		type = 12,
-		groupId = 12,
+		id = 1223,
 		icon = 9,
 		param = "20010008",
 		show_condition = {
@@ -1742,10 +1742,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1224] = {
 		text = "布莱梅！",
-		id = 1224,
+		groupId = 12,
 		only_self = 0,
 		type = 1,
-		groupId = 12,
+		id = 1224,
 		icon = 9,
 		param = "ISLANDSIDE01102",
 		show_condition = {
@@ -1757,10 +1757,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1225] = {
 		text = "布莱梅，这是你要的柑橘！",
-		id = 1225,
+		groupId = 12,
 		only_self = 0,
 		type = 1,
-		groupId = 12,
+		id = 1225,
 		icon = 9,
 		param = "ISLANDSIDE01208",
 		show_condition = {
@@ -1772,60 +1772,60 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1301] = {
 		text = "休息",
-		id = 1301,
+		groupId = 13,
 		only_self = 1,
 		type = 9,
-		groupId = 13,
+		id = 1301,
 		icon = 1,
 		param = "",
 		show_condition = {}
 	}
 	pg.base.island_interaction[1401] = {
 		text = "取消",
-		id = 1401,
+		groupId = 14,
 		only_self = 1,
 		type = 10,
-		groupId = 14,
+		id = 1401,
 		icon = 1,
 		param = "",
 		show_condition = {}
 	}
 	pg.base.island_interaction[1501] = {
 		text = "开门",
-		id = 1501,
+		groupId = 15,
 		only_self = 1,
 		type = 9,
-		groupId = 15,
+		id = 1501,
 		icon = 1,
 		param = "1",
 		show_condition = {}
 	}
 	pg.base.island_interaction[1601] = {
 		text = "关门",
-		id = 1601,
+		groupId = 16,
 		only_self = 1,
 		type = 9,
-		groupId = 16,
+		id = 1601,
 		icon = 1,
 		param = "2",
 		show_condition = {}
 	}
 	pg.base.island_interaction[1701] = {
 		text = "交谈",
-		id = 1701,
+		groupId = 17,
 		only_self = 0,
 		type = 1,
-		groupId = 17,
+		id = 1701,
 		icon = 1,
 		param = "ISLANDTALK10071",
 		show_condition = {}
 	}
 	pg.base.island_interaction[1702] = {
 		text = "嗨~奥布莱恩。",
-		id = 1702,
+		groupId = 17,
 		only_self = 0,
 		type = 1,
-		groupId = 17,
+		id = 1702,
 		icon = 7,
 		param = "ISLAND1001003",
 		show_condition = {
@@ -1837,10 +1837,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1703] = {
 		text = "奥布莱恩……",
-		id = 1703,
+		groupId = 17,
 		only_self = 0,
 		type = 12,
-		groupId = 17,
+		id = 1703,
 		icon = 7,
 		param = "10001040",
 		show_condition = {
@@ -1852,10 +1852,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1704] = {
 		text = "伐木管理",
-		id = 1704,
+		groupId = 17,
 		only_self = 0,
 		type = 6,
-		groupId = 17,
+		id = 1704,
 		icon = 15,
 		param = {
 			"IslandRoleDelegationPage",
@@ -1870,10 +1870,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1705] = {
 		text = "奥布莱恩？",
-		id = 1705,
+		groupId = 17,
 		only_self = 0,
 		type = 11,
-		groupId = 17,
+		id = 1705,
 		icon = 9,
 		param = "20001001",
 		show_condition = {
@@ -1885,10 +1885,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1706] = {
 		text = "奥布莱恩……",
-		id = 1706,
+		groupId = 17,
 		only_self = 0,
 		type = 12,
-		groupId = 17,
+		id = 1706,
 		icon = 9,
 		param = "20001001",
 		show_condition = {
@@ -1900,10 +1900,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1707] = {
 		text = "奥布莱恩，你要的木材！",
-		id = 1707,
+		groupId = 17,
 		only_self = 0,
 		type = 1,
-		groupId = 17,
+		id = 1707,
 		icon = 9,
 		param = "ISLANDSIDE00105",
 		show_condition = {
@@ -1915,10 +1915,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1708] = {
 		text = "奥布莱恩——",
-		id = 1708,
+		groupId = 17,
 		only_self = 0,
 		type = 1,
-		groupId = 17,
+		id = 1708,
 		icon = 9,
 		param = "ISLANDSIDE00107",
 		show_condition = {
@@ -1930,10 +1930,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1709] = {
 		text = "奥布莱恩……",
-		id = 1709,
+		groupId = 17,
 		only_self = 0,
 		type = 12,
-		groupId = 17,
+		id = 1709,
 		icon = 9,
 		param = "20001006",
 		show_condition = {
@@ -1945,10 +1945,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1710] = {
 		text = "奥布莱恩！",
-		id = 1710,
+		groupId = 17,
 		only_self = 0,
 		type = 12,
-		groupId = 17,
+		id = 1710,
 		icon = 9,
 		param = "20002005",
 		show_condition = {
@@ -1960,10 +1960,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1711] = {
 		text = "奥布莱恩，委托……",
-		id = 1711,
+		groupId = 17,
 		only_self = 0,
 		type = 1,
-		groupId = 17,
+		id = 1711,
 		icon = 9,
 		param = "ISLANDSIDE00903",
 		show_condition = {
@@ -1975,10 +1975,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1714] = {
 		text = "给，你的物资——",
-		id = 1714,
+		groupId = 17,
 		only_self = 0,
 		type = 1,
-		groupId = 17,
+		id = 1714,
 		icon = 10,
 		param = "ISLANDDAILYTASK1",
 		show_condition = {
@@ -1991,10 +1991,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1715] = {
 		text = "商区外送——",
-		id = 1715,
+		groupId = 17,
 		only_self = 0,
 		type = 1,
-		groupId = 17,
+		id = 1715,
 		icon = 10,
 		param = "ISLANDDAILYTASK1",
 		show_condition = {
@@ -2007,10 +2007,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1716] = {
 		text = "商区外送——",
-		id = 1716,
+		groupId = 17,
 		only_self = 0,
 		type = 1,
-		groupId = 17,
+		id = 1716,
 		icon = 10,
 		param = "ISLANDDAILYTASK1",
 		show_condition = {
@@ -2023,10 +2023,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1717] = {
 		text = "商区外送——",
-		id = 1717,
+		groupId = 17,
 		only_self = 0,
 		type = 1,
-		groupId = 17,
+		id = 1717,
 		icon = 10,
 		param = "ISLANDDAILYTASK1",
 		show_condition = {
@@ -2039,10 +2039,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1718] = {
 		text = "奥布莱恩，露西的修枝剪坏了",
-		id = 1718,
+		groupId = 17,
 		only_self = 0,
 		type = 12,
-		groupId = 17,
+		id = 1718,
 		icon = 9,
 		param = "20012002",
 		show_condition = {
@@ -2054,10 +2054,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1801] = {
 		text = "看来这里就是车站了……",
-		id = 1801,
+		groupId = 18,
 		only_self = 0,
 		type = 21,
-		groupId = 18,
+		id = 1801,
 		icon = 7,
 		param = "ISLANDPERFORMANCE3",
 		show_condition = {
@@ -2069,20 +2069,20 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1901] = {
 		text = "交谈",
-		id = 1901,
+		groupId = 19,
 		only_self = 0,
 		type = 1,
-		groupId = 19,
+		id = 1901,
 		icon = 1,
 		param = "ISLANDTALK10021",
 		show_condition = {}
 	}
 	pg.base.island_interaction[1902] = {
 		text = "好繁忙的码头……",
-		id = 1902,
+		groupId = 19,
 		only_self = 0,
 		type = 1,
-		groupId = 19,
+		id = 1902,
 		icon = 7,
 		param = "ISLAND1001011",
 		show_condition = {
@@ -2094,10 +2094,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1903] = {
 		text = "帕特莉看起来很忙碌",
-		id = 1903,
+		groupId = 19,
 		only_self = 0,
 		type = 1,
-		groupId = 19,
+		id = 1903,
 		icon = 7,
 		param = "ISLAND1001022",
 		show_condition = {
@@ -2109,10 +2109,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1904] = {
 		text = "帕特莉~",
-		id = 1904,
+		groupId = 19,
 		only_self = 0,
 		type = 1,
-		groupId = 19,
+		id = 1904,
 		icon = 7,
 		param = "ISLAND1001035",
 		show_condition = {
@@ -2124,10 +2124,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1905] = {
 		text = "岛屿订单",
-		id = 1905,
+		groupId = 19,
 		only_self = 0,
 		type = 6,
-		groupId = 19,
+		id = 1905,
 		icon = 15,
 		param = {
 			"IslandOrderPage"
@@ -2141,10 +2141,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1906] = {
 		text = "帕特莉……",
-		id = 1906,
+		groupId = 19,
 		only_self = 0,
 		type = 11,
-		groupId = 19,
+		id = 1906,
 		icon = 9,
 		param = "20002001",
 		show_condition = {
@@ -2156,10 +2156,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1907] = {
 		text = "帕特莉……",
-		id = 1907,
+		groupId = 19,
 		only_self = 0,
 		type = 12,
-		groupId = 19,
+		id = 1907,
 		icon = 9,
 		param = "20002003",
 		show_condition = {
@@ -2171,10 +2171,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1908] = {
 		text = "搞定了！",
-		id = 1908,
+		groupId = 19,
 		only_self = 0,
 		type = 12,
-		groupId = 19,
+		id = 1908,
 		icon = 9,
 		param = "20002004",
 		show_condition = {
@@ -2186,10 +2186,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1909] = {
 		text = "帕特莉……",
-		id = 1909,
+		groupId = 19,
 		only_self = 0,
 		type = 1,
-		groupId = 19,
+		id = 1909,
 		icon = 9,
 		param = "ISLANDSIDE00208",
 		show_condition = {
@@ -2201,10 +2201,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1910] = {
 		text = "帕特莉，你在记什么呢？",
-		id = 1910,
+		groupId = 19,
 		only_self = 0,
 		type = 11,
-		groupId = 19,
+		id = 1910,
 		icon = 9,
 		param = "20008001",
 		show_condition = {
@@ -2216,10 +2216,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1911] = {
 		text = "帕特莉，订单完成了！",
-		id = 1911,
+		groupId = 19,
 		only_self = 0,
 		type = 1,
-		groupId = 19,
+		id = 1911,
 		icon = 9,
 		param = "ISLANDSIDE00805",
 		show_condition = {
@@ -2231,10 +2231,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1912] = {
 		text = "帕特莉看起来很忙……",
-		id = 1912,
+		groupId = 19,
 		only_self = 0,
 		type = 11,
-		groupId = 19,
+		id = 1912,
 		icon = 9,
 		param = "20010001",
 		show_condition = {
@@ -2246,10 +2246,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1923] = {
 		text = "帕特莉……",
-		id = 1923,
+		groupId = 19,
 		only_self = 0,
 		type = 12,
-		groupId = 19,
+		id = 1923,
 		icon = 9,
 		param = "20010002",
 		show_condition = {
@@ -2261,10 +2261,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1913] = {
 		text = "帕特莉……",
-		id = 1913,
+		groupId = 19,
 		only_self = 0,
 		type = 1,
-		groupId = 19,
+		id = 1913,
 		icon = 9,
 		param = "ISLANDSIDE01013",
 		show_condition = {
@@ -2276,10 +2276,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1914] = {
 		text = "帕特莉——",
-		id = 1914,
+		groupId = 19,
 		only_self = 0,
 		type = 1,
-		groupId = 19,
+		id = 1914,
 		icon = 10,
 		param = "ISLANDDAILYTASK15",
 		show_condition = {
@@ -2291,10 +2291,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1915] = {
 		text = "帕特莉——",
-		id = 1915,
+		groupId = 19,
 		only_self = 0,
 		type = 1,
-		groupId = 19,
+		id = 1915,
 		icon = 10,
 		param = "ISLANDDAILYTASK15",
 		show_condition = {
@@ -2306,10 +2306,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1916] = {
 		text = "帕特莉——",
-		id = 1916,
+		groupId = 19,
 		only_self = 0,
 		type = 1,
-		groupId = 19,
+		id = 1916,
 		icon = 10,
 		param = "ISLANDDAILYTASK15",
 		show_condition = {
@@ -2321,10 +2321,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1917] = {
 		text = "帕特莉——",
-		id = 1917,
+		groupId = 19,
 		only_self = 0,
 		type = 1,
-		groupId = 19,
+		id = 1917,
 		icon = 10,
 		param = "ISLANDDAILYTASK15",
 		show_condition = {
@@ -2336,10 +2336,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1918] = {
 		text = "商区外送——",
-		id = 1918,
+		groupId = 19,
 		only_self = 0,
 		type = 1,
-		groupId = 19,
+		id = 1918,
 		icon = 10,
 		param = "ISLANDDAILYTASK7",
 		show_condition = {
@@ -2351,10 +2351,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1919] = {
 		text = "帕特莉——",
-		id = 1919,
+		groupId = 19,
 		only_self = 0,
 		type = 1,
-		groupId = 19,
+		id = 1919,
 		icon = 10,
 		param = "ISLANDDAILYTASK15",
 		show_condition = {
@@ -2366,10 +2366,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1920] = {
 		text = "露西让我来确认一下订单",
-		id = 1920,
+		groupId = 19,
 		only_self = 0,
 		type = 1,
-		groupId = 19,
+		id = 1920,
 		icon = 9,
 		param = "ISLANDSIDE01210",
 		show_condition = {
@@ -2381,10 +2381,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1921] = {
 		text = "帕特莉——",
-		id = 1921,
+		groupId = 19,
 		only_self = 0,
 		type = 1,
-		groupId = 19,
+		id = 1921,
 		icon = 9,
 		param = "ISLANDSIDE01304",
 		show_condition = {
@@ -2396,10 +2396,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[1922] = {
 		text = "我带包裹来了",
-		id = 1922,
+		groupId = 19,
 		only_self = 0,
 		type = 1,
-		groupId = 19,
+		id = 1922,
 		icon = 9,
 		param = "ISLANDSIDE01309",
 		show_condition = {
@@ -2411,20 +2411,20 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[2001] = {
 		text = "打开门",
-		id = 2001,
+		groupId = 20,
 		only_self = 0,
 		type = 0,
-		groupId = 20,
+		id = 2001,
 		icon = 1,
 		param = "",
 		show_condition = {}
 	}
 	pg.base.island_interaction[2101] = {
 		text = "抓住你啦！",
-		id = 2101,
+		groupId = 21,
 		only_self = 0,
 		type = 3,
-		groupId = 21,
+		id = 2101,
 		icon = 7,
 		param = {
 			0,
@@ -2439,10 +2439,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[2102] = {
 		text = "把手放上去……",
-		id = 2102,
+		groupId = 211,
 		only_self = 0,
 		type = 21,
-		groupId = 211,
+		id = 2102,
 		icon = 7,
 		param = "ISLANDPERFORMANCE_PATH_3",
 		show_condition = {
@@ -2454,10 +2454,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[2103] = {
 		text = "这个就是……？",
-		id = 2103,
+		groupId = 21,
 		only_self = 0,
 		type = 12,
-		groupId = 21,
+		id = 2103,
 		icon = 7,
 		param = "10001141",
 		show_condition = {
@@ -2469,10 +2469,10 @@ pg.base.island_interaction = {}
 	}
 	pg.base.island_interaction[2104] = {
 		text = "{namecode:98:明石}……",
-		id = 2104,
+		groupId = 21,
 		only_self = 0,
 		type = 1,
-		groupId = 21,
+		id = 2104,
 		icon = 7,
 		param = "ISLAND1001044",
 		show_condition = {
@@ -2486,10 +2486,10 @@ end)()
 ;(function()
 	pg.base.island_interaction[2105] = {
 		text = "{namecode:98:明石}",
-		id = 2105,
+		groupId = 21,
 		only_self = 0,
 		type = 12,
-		groupId = 21,
+		id = 2105,
 		icon = 7,
 		param = "10004020",
 		show_condition = {
@@ -2501,10 +2501,10 @@ end)()
 	}
 	pg.base.island_interaction[2201] = {
 		text = "这下好了吧？",
-		id = 2201,
+		groupId = 22,
 		only_self = 0,
 		type = 21,
-		groupId = 22,
+		id = 2201,
 		icon = 7,
 		param = "ISLANDPERFORMANCE4",
 		show_condition = {
@@ -2516,10 +2516,10 @@ end)()
 	}
 	pg.base.island_interaction[2202] = {
 		text = "看来这里就是车站了……",
-		id = 2202,
+		groupId = 22,
 		only_self = 0,
 		type = 21,
-		groupId = 22,
+		id = 2202,
 		icon = 7,
 		param = "ISLANDPERFORMANCE3",
 		show_condition = {
@@ -2531,20 +2531,20 @@ end)()
 	}
 	pg.base.island_interaction[2301] = {
 		text = "交谈",
-		id = 2301,
+		groupId = 23,
 		only_self = 0,
 		type = 1,
-		groupId = 23,
+		id = 2301,
 		icon = 1,
 		param = "ISLANDTALK10031",
 		show_condition = {}
 	}
 	pg.base.island_interaction[2302] = {
 		text = "斯蒂芬妮~",
-		id = 2302,
+		groupId = 23,
 		only_self = 0,
 		type = 1,
-		groupId = 23,
+		id = 2302,
 		icon = 7,
 		param = "ISLAND1001023",
 		show_condition = {
@@ -2556,10 +2556,10 @@ end)()
 	}
 	pg.base.island_interaction[2303] = {
 		text = "斯蒂芬妮，你还好吧？",
-		id = 2303,
+		groupId = 23,
 		only_self = 0,
 		type = 12,
-		groupId = 23,
+		id = 2303,
 		icon = 7,
 		param = "10002050",
 		show_condition = {
@@ -2571,10 +2571,10 @@ end)()
 	}
 	pg.base.island_interaction[2304] = {
 		text = "货运委托",
-		id = 2304,
+		groupId = 23,
 		only_self = 0,
 		type = 6,
-		groupId = 23,
+		id = 2304,
 		icon = 15,
 		param = {
 			"IslandShipOrderPage"
@@ -2588,10 +2588,10 @@ end)()
 	}
 	pg.base.island_interaction[2305] = {
 		text = "斯蒂芬妮——",
-		id = 2305,
+		groupId = 23,
 		only_self = 0,
 		type = 1,
-		groupId = 23,
+		id = 2305,
 		icon = 9,
 		param = "ISLANDSIDE00203",
 		show_condition = {
@@ -2603,10 +2603,10 @@ end)()
 	}
 	pg.base.island_interaction[2306] = {
 		text = "斯蒂芬妮，听说……",
-		id = 2306,
+		groupId = 23,
 		only_self = 0,
 		type = 1,
-		groupId = 23,
+		id = 2306,
 		icon = 9,
 		param = "ISLANDSIDE00802",
 		show_condition = {
@@ -2618,10 +2618,10 @@ end)()
 	}
 	pg.base.island_interaction[2307] = {
 		text = "斯蒂芬妮，木材取来了！",
-		id = 2307,
+		groupId = 23,
 		only_self = 0,
 		type = 12,
-		groupId = 23,
+		id = 2307,
 		icon = 9,
 		param = "20008002",
 		show_condition = {
@@ -2633,10 +2633,10 @@ end)()
 	}
 	pg.base.island_interaction[2308] = {
 		text = "斯蒂芬妮，煤炭取来了！",
-		id = 2308,
+		groupId = 23,
 		only_self = 0,
 		type = 12,
-		groupId = 23,
+		id = 2308,
 		icon = 9,
 		param = "20008003",
 		show_condition = {
@@ -2648,10 +2648,10 @@ end)()
 	}
 	pg.base.island_interaction[2309] = {
 		text = "斯蒂芬妮，听说你找我？",
-		id = 2309,
+		groupId = 23,
 		only_self = 0,
 		type = 11,
-		groupId = 23,
+		id = 2309,
 		icon = 9,
 		param = "20009001",
 		show_condition = {
@@ -2663,10 +2663,10 @@ end)()
 	}
 	pg.base.island_interaction[2310] = {
 		text = "斯蒂芬妮，委托完成了",
-		id = 2310,
+		groupId = 23,
 		only_self = 0,
 		type = 1,
-		groupId = 23,
+		id = 2310,
 		icon = 9,
 		param = "ISLANDSIDE00905",
 		show_condition = {
@@ -2678,10 +2678,10 @@ end)()
 	}
 	pg.base.island_interaction[2311] = {
 		text = "斯蒂芬妮……",
-		id = 2311,
+		groupId = 23,
 		only_self = 0,
 		type = 1,
-		groupId = 23,
+		id = 2311,
 		icon = 9,
 		param = "ISLANDSIDE01003",
 		show_condition = {
@@ -2693,10 +2693,10 @@ end)()
 	}
 	pg.base.island_interaction[2312] = {
 		text = "关于肥料……",
-		id = 2312,
+		groupId = 23,
 		only_self = 0,
 		type = 1,
-		groupId = 23,
+		id = 2312,
 		icon = 9,
 		param = "ISLANDSIDE01302",
 		show_condition = {
@@ -2708,10 +2708,10 @@ end)()
 	}
 	pg.base.island_interaction[2313] = {
 		text = "看我给你带了什么？",
-		id = 2313,
+		groupId = 23,
 		only_self = 0,
 		type = 12,
-		groupId = 23,
+		id = 2313,
 		icon = 7,
 		param = "10002180",
 		show_condition = {
@@ -2723,10 +2723,10 @@ end)()
 	}
 	pg.base.island_interaction[2401] = {
 		text = "前往集会岛",
-		id = 2401,
+		groupId = 24,
 		only_self = 0,
 		type = 7,
-		groupId = 24,
+		id = 2401,
 		icon = 5,
 		param = "10030001",
 		show_condition = {
@@ -2738,10 +2738,10 @@ end)()
 	}
 	pg.base.island_interaction[2402] = {
 		text = "前往集会岛",
-		id = 2402,
+		groupId = 24,
 		only_self = 0,
 		type = 21,
-		groupId = 24,
+		id = 2402,
 		icon = 5,
 		param = "ISLANDPERFORMANCE11",
 		show_condition = {
@@ -2753,10 +2753,10 @@ end)()
 	}
 	pg.base.island_interaction[2501] = {
 		text = "交谈",
-		id = 2501,
+		groupId = 25,
 		only_self = 0,
 		type = 1,
-		groupId = 25,
+		id = 2501,
 		icon = 1,
 		param = "ISLANDTALK10131",
 		show_condition = {
@@ -2768,10 +2768,10 @@ end)()
 	}
 	pg.base.island_interaction[2502] = {
 		text = "玛丽……你怎么在这里……",
-		id = 2502,
+		groupId = 25,
 		only_self = 0,
 		type = 21,
-		groupId = 25,
+		id = 2502,
 		icon = 7,
 		param = "ISLANDPERFORMANCE10",
 		show_condition = {
@@ -2783,10 +2783,10 @@ end)()
 	}
 	pg.base.island_interaction[2503] = {
 		text = "这就是宝藏？",
-		id = 2503,
+		groupId = 25,
 		only_self = 0,
 		type = 12,
-		groupId = 25,
+		id = 2503,
 		icon = 7,
 		param = "10002280",
 		show_condition = {
@@ -2798,10 +2798,10 @@ end)()
 	}
 	pg.base.island_interaction[2504] = {
 		text = "玛丽，我拿到了。",
-		id = 2504,
+		groupId = 25,
 		only_self = 0,
 		type = 12,
-		groupId = 25,
+		id = 2504,
 		icon = 7,
 		param = "10002290",
 		show_condition = {
@@ -2813,10 +2813,10 @@ end)()
 	}
 	pg.base.island_interaction[2505] = {
 		text = "战术推演",
-		id = 2505,
+		groupId = 25,
 		only_self = 0,
 		type = 6,
-		groupId = 25,
+		id = 2505,
 		icon = 1,
 		param = {
 			"IslandSeasonPage",
@@ -2833,10 +2833,10 @@ end)()
 	}
 	pg.base.island_interaction[2601] = {
 		text = "前往港口",
-		id = 2601,
+		groupId = 26,
 		only_self = 0,
 		type = 21,
-		groupId = 26,
+		id = 2601,
 		icon = 5,
 		param = "",
 		show_condition = {
@@ -2848,10 +2848,10 @@ end)()
 	}
 	pg.base.island_interaction[2602] = {
 		text = "前往港口",
-		id = 2602,
+		groupId = 26,
 		only_self = 0,
 		type = 24,
-		groupId = 26,
+		id = 2602,
 		icon = 5,
 		param = "10020021",
 		show_condition = {
@@ -2863,10 +2863,10 @@ end)()
 	}
 	pg.base.island_interaction[2603] = {
 		text = "乘坐飞行器",
-		id = 2603,
+		groupId = 26,
 		only_self = 0,
 		type = 1,
-		groupId = 26,
+		id = 2603,
 		icon = 5,
 		param = "ISLAND1001034_5",
 		show_condition = {
@@ -2878,20 +2878,20 @@ end)()
 	}
 	pg.base.island_interaction[2701] = {
 		text = "交谈",
-		id = 2701,
+		groupId = 27,
 		only_self = 0,
 		type = 1,
-		groupId = 27,
+		id = 2701,
 		icon = 1,
 		param = "ISLANDTALK10101",
 		show_condition = {}
 	}
 	pg.base.island_interaction[2702] = {
 		text = "莉莎——",
-		id = 2702,
+		groupId = 27,
 		only_self = 0,
 		type = 1,
-		groupId = 27,
+		id = 2702,
 		icon = 7,
 		param = "ISLAND1001033",
 		show_condition = {
@@ -2903,10 +2903,10 @@ end)()
 	}
 	pg.base.island_interaction[2703] = {
 		text = "莉莎——",
-		id = 2703,
+		groupId = 27,
 		only_self = 0,
 		type = 12,
-		groupId = 27,
+		id = 2703,
 		icon = 7,
 		param = "10002320",
 		show_condition = {
@@ -2918,10 +2918,10 @@ end)()
 	}
 	pg.base.island_interaction[2704] = {
 		text = "集会岛建造",
-		id = 2704,
+		groupId = 27,
 		only_self = 0,
 		type = 18,
-		groupId = 27,
+		id = 2704,
 		icon = 4,
 		param = "",
 		show_condition = {
@@ -2933,30 +2933,30 @@ end)()
 	}
 	pg.base.island_interaction[2705] = {
 		text = "集会岛扩建",
-		id = 2705,
+		groupId = 9999,
 		only_self = 0,
 		type = 19,
-		groupId = 9999,
+		id = 2705,
 		icon = 2,
 		param = "",
 		show_condition = {}
 	}
 	pg.base.island_interaction[2706] = {
 		text = "岛屿主题更换",
-		id = 2706,
+		groupId = 9999,
 		only_self = 0,
 		type = 20,
-		groupId = 9999,
+		id = 2706,
 		icon = 3,
 		param = "",
 		show_condition = {}
 	}
 	pg.base.island_interaction[2707] = {
 		text = "给，你的物资——",
-		id = 2707,
+		groupId = 27,
 		only_self = 0,
 		type = 1,
-		groupId = 27,
+		id = 2707,
 		icon = 10,
 		param = "ISLANDDAILYTASK9",
 		show_condition = {
@@ -2969,10 +2969,10 @@ end)()
 	}
 	pg.base.island_interaction[2708] = {
 		text = "给，你的物资——",
-		id = 2708,
+		groupId = 27,
 		only_self = 0,
 		type = 1,
-		groupId = 27,
+		id = 2708,
 		icon = 10,
 		param = "ISLANDDAILYTASK9",
 		show_condition = {
@@ -2985,10 +2985,10 @@ end)()
 	}
 	pg.base.island_interaction[2709] = {
 		text = "商区外送——",
-		id = 2709,
+		groupId = 27,
 		only_self = 0,
 		type = 1,
-		groupId = 27,
+		id = 2709,
 		icon = 10,
 		param = "ISLANDDAILYTASK9",
 		show_condition = {
@@ -3001,10 +3001,10 @@ end)()
 	}
 	pg.base.island_interaction[2710] = {
 		text = "商区外送——",
-		id = 2710,
+		groupId = 27,
 		only_self = 0,
 		type = 1,
-		groupId = 27,
+		id = 2710,
 		icon = 10,
 		param = "ISLANDDAILYTASK9",
 		show_condition = {
@@ -3017,10 +3017,10 @@ end)()
 	}
 	pg.base.island_interaction[2711] = {
 		text = "商区外送——",
-		id = 2711,
+		groupId = 27,
 		only_self = 0,
 		type = 1,
-		groupId = 27,
+		id = 2711,
 		icon = 10,
 		param = "ISLANDDAILYTASK9",
 		show_condition = {
@@ -3033,10 +3033,10 @@ end)()
 	}
 	pg.base.island_interaction[2712] = {
 		text = "商区外送——",
-		id = 2712,
+		groupId = 27,
 		only_self = 0,
 		type = 1,
-		groupId = 27,
+		id = 2712,
 		icon = 10,
 		param = "ISLANDDAILYTASK9",
 		show_condition = {
@@ -3049,10 +3049,10 @@ end)()
 	}
 	pg.base.island_interaction[2713] = {
 		text = "这样就建好了？",
-		id = 2713,
+		groupId = 27,
 		only_self = 0,
 		type = 12,
-		groupId = 27,
+		id = 2713,
 		icon = 7,
 		param = "10002310",
 		show_condition = {
@@ -3064,10 +3064,10 @@ end)()
 	}
 	pg.base.island_interaction[2714] = {
 		text = "莉莎！",
-		id = 2714,
+		groupId = 27,
 		only_self = 0,
 		type = 12,
-		groupId = 27,
+		id = 2714,
 		icon = 7,
 		param = "10002330",
 		show_condition = {
@@ -3079,10 +3079,10 @@ end)()
 	}
 	pg.base.island_interaction[2715] = {
 		text = "莉莎——",
-		id = 2715,
+		groupId = 27,
 		only_self = 0,
 		type = 12,
-		groupId = 27,
+		id = 2715,
 		icon = 7,
 		param = "10002340",
 		show_condition = {
@@ -3094,20 +3094,20 @@ end)()
 	}
 	pg.base.island_interaction[2801] = {
 		text = "交谈",
-		id = 2801,
+		groupId = 28,
 		only_self = 0,
 		type = 1,
-		groupId = 28,
+		id = 2801,
 		icon = 1,
 		param = "ISLANDTALK10011",
 		show_condition = {}
 	}
 	pg.base.island_interaction[2802] = {
 		text = "查看磨坊",
-		id = 2802,
+		groupId = 28,
 		only_self = 0,
 		type = 6,
-		groupId = 28,
+		id = 2802,
 		icon = 15,
 		param = {
 			"IslandShopPage",
@@ -3131,10 +3131,10 @@ end)()
 	}
 	pg.base.island_interaction[2803] = {
 		text = "奥林匹克，快醒醒！",
-		id = 2803,
+		groupId = 28,
 		only_self = 0,
 		type = 1,
-		groupId = 28,
+		id = 2803,
 		icon = 7,
 		param = "ISLAND1001028_1",
 		show_condition = {
@@ -3146,10 +3146,10 @@ end)()
 	}
 	pg.base.island_interaction[2804] = {
 		text = "奥林匹克，醒醒……",
-		id = 2804,
+		groupId = 28,
 		only_self = 0,
 		type = 1,
-		groupId = 28,
+		id = 2804,
 		icon = 10,
 		param = "ISLANDDAILYTASK11",
 		show_condition = {
@@ -3162,10 +3162,10 @@ end)()
 	}
 	pg.base.island_interaction[2805] = {
 		text = "奥林匹克……",
-		id = 2805,
+		groupId = 28,
 		only_self = 0,
 		type = 1,
-		groupId = 28,
+		id = 2805,
 		icon = 9,
 		param = "ISLANDSIDE01002",
 		show_condition = {
@@ -3177,10 +3177,10 @@ end)()
 	}
 	pg.base.island_interaction[2806] = {
 		text = "需要打起精神的人……",
-		id = 2806,
+		groupId = 28,
 		only_self = 0,
 		type = 1,
-		groupId = 28,
+		id = 2806,
 		icon = 9,
 		param = "ISLANDSIDE01010",
 		show_condition = {
@@ -3192,10 +3192,10 @@ end)()
 	}
 	pg.base.island_interaction[2807] = {
 		text = "奥林匹克，快醒醒。",
-		id = 2807,
+		groupId = 28,
 		only_self = 0,
 		type = 1,
-		groupId = 28,
+		id = 2807,
 		icon = 9,
 		param = "ISLANDSIDE00508",
 		show_condition = {
@@ -3207,20 +3207,20 @@ end)()
 	}
 	pg.base.island_interaction[2901] = {
 		text = "交谈",
-		id = 2901,
+		groupId = 29,
 		only_self = 0,
 		type = 1,
-		groupId = 29,
+		id = 2901,
 		icon = 1,
 		param = "ISLANDTALK10051",
 		show_condition = {}
 	}
 	pg.base.island_interaction[2902] = {
 		text = "梅莉？",
-		id = 2902,
+		groupId = 29,
 		only_self = 0,
 		type = 1,
-		groupId = 29,
+		id = 2902,
 		icon = 7,
 		param = "ISLAND1001027",
 		show_condition = {
@@ -3232,10 +3232,10 @@ end)()
 	}
 	pg.base.island_interaction[2903] = {
 		text = "梅莉！",
-		id = 2903,
+		groupId = 29,
 		only_self = 0,
 		type = 12,
-		groupId = 29,
+		id = 2903,
 		icon = 7,
 		param = "10002100",
 		show_condition = {
@@ -3247,10 +3247,10 @@ end)()
 	}
 	pg.base.island_interaction[2904] = {
 		text = "梅莉，我回来啦~",
-		id = 2904,
+		groupId = 29,
 		only_self = 0,
 		type = 12,
-		groupId = 29,
+		id = 2904,
 		icon = 7,
 		param = "10002120",
 		show_condition = {
@@ -3262,10 +3262,10 @@ end)()
 	}
 	pg.base.island_interaction[2905] = {
 		text = "管理牧场",
-		id = 2905,
+		groupId = 29,
 		only_self = 0,
 		type = 6,
-		groupId = 29,
+		id = 2905,
 		icon = 15,
 		param = {
 			"IslandRoleDelegationPage",
@@ -3280,10 +3280,10 @@ end)()
 	}
 	pg.base.island_interaction[2906] = {
 		text = "梅莉，你好……",
-		id = 2906,
+		groupId = 29,
 		only_self = 0,
 		type = 1,
-		groupId = 29,
+		id = 2906,
 		icon = 10,
 		param = "ISLANDDAILYTASK5",
 		show_condition = {
@@ -3296,10 +3296,10 @@ end)()
 	}
 	pg.base.island_interaction[2907] = {
 		text = "梅莉……",
-		id = 2907,
+		groupId = 29,
 		only_self = 0,
 		type = 1,
-		groupId = 29,
+		id = 2907,
 		icon = 9,
 		param = "ISLANDSIDE00505",
 		show_condition = {
@@ -3311,10 +3311,10 @@ end)()
 	}
 	pg.base.island_interaction[2908] = {
 		text = "梅莉，查清楚了。",
-		id = 2908,
+		groupId = 29,
 		only_self = 0,
 		type = 12,
-		groupId = 29,
+		id = 2908,
 		icon = 9,
 		param = "20005005",
 		show_condition = {
@@ -3326,10 +3326,10 @@ end)()
 	}
 	pg.base.island_interaction[2909] = {
 		text = "梅莉，发生什么事了？",
-		id = 2909,
+		groupId = 29,
 		only_self = 0,
 		type = 11,
-		groupId = 29,
+		id = 2909,
 		icon = 9,
 		param = "20006001",
 		show_condition = {
@@ -3341,10 +3341,10 @@ end)()
 	}
 	pg.base.island_interaction[2910] = {
 		text = "这是……鸡蛋？",
-		id = 2910,
+		groupId = 29,
 		only_self = 0,
 		type = 21,
-		groupId = 29,
+		id = 2910,
 		icon = 7,
 		param = "ISLANDPERFORMANCE_PATH_7",
 		show_condition = {
@@ -3356,10 +3356,10 @@ end)()
 	}
 	pg.base.island_interaction[2911] = {
 		text = "梅莉——",
-		id = 2911,
+		groupId = 29,
 		only_self = 0,
 		type = 12,
-		groupId = 29,
+		id = 2911,
 		icon = 9,
 		param = "20006004",
 		show_condition = {
@@ -3371,10 +3371,10 @@ end)()
 	}
 	pg.base.island_interaction[2912] = {
 		text = "梅莉！",
-		id = 2912,
+		groupId = 29,
 		only_self = 0,
 		type = 1,
-		groupId = 29,
+		id = 2912,
 		icon = 9,
 		param = "ISLANDSIDE00610",
 		show_condition = {
@@ -3386,10 +3386,10 @@ end)()
 	}
 	pg.base.island_interaction[2913] = {
 		text = "修补围栏",
-		id = 2913,
+		groupId = 29,
 		only_self = 0,
 		type = 12,
-		groupId = 29,
+		id = 2913,
 		icon = 9,
 		param = "20006009",
 		show_condition = {
@@ -3401,10 +3401,10 @@ end)()
 	}
 	pg.base.island_interaction[2914] = {
 		text = "梅莉……",
-		id = 2914,
+		groupId = 29,
 		only_self = 0,
 		type = 12,
-		groupId = 29,
+		id = 2914,
 		icon = 9,
 		param = "20010003",
 		show_condition = {
@@ -3416,20 +3416,20 @@ end)()
 	}
 	pg.base.island_interaction[3001] = {
 		text = "交谈",
-		id = 3001,
+		groupId = 30,
 		only_self = 0,
 		type = 1,
-		groupId = 30,
+		id = 3001,
 		icon = 1,
 		param = "ISLANDTALK10041",
 		show_condition = {}
 	}
 	pg.base.island_interaction[3003] = {
 		text = "我播种好了！",
-		id = 3003,
+		groupId = 30,
 		only_self = 0,
 		type = 12,
-		groupId = 30,
+		id = 3003,
 		icon = 7,
 		param = "10002081",
 		show_condition = {
@@ -3441,10 +3441,10 @@ end)()
 	}
 	pg.base.island_interaction[3004] = {
 		text = "梅莉……你跑得太快了。",
-		id = 3004,
+		groupId = 30,
 		only_self = 0,
 		type = 21,
-		groupId = 30,
+		id = 3004,
 		icon = 7,
 		param = "ISLANDPERFORMANCE_PATH_8",
 		show_condition = {
@@ -3456,10 +3456,10 @@ end)()
 	}
 	pg.base.island_interaction[3005] = {
 		text = "管理农田",
-		id = 3005,
+		groupId = 30,
 		only_self = 0,
 		type = 6,
-		groupId = 30,
+		id = 3005,
 		icon = 15,
 		param = {
 			"IslandRoleDelegationPage",
@@ -3474,10 +3474,10 @@ end)()
 	}
 	pg.base.island_interaction[3006] = {
 		text = "商区外送——",
-		id = 3006,
+		groupId = 30,
 		only_self = 0,
 		type = 1,
-		groupId = 30,
+		id = 3006,
 		icon = 10,
 		param = "ISLANDDAILYTASK4",
 		show_condition = {
@@ -3490,10 +3490,10 @@ end)()
 	}
 	pg.base.island_interaction[3007] = {
 		text = "你好啊，赫莫！",
-		id = 3007,
+		groupId = 30,
 		only_self = 0,
 		type = 1,
-		groupId = 30,
+		id = 3007,
 		icon = 9,
 		param = "ISLANDSIDE00502",
 		show_condition = {
@@ -3505,10 +3505,10 @@ end)()
 	}
 	pg.base.island_interaction[3008] = {
 		text = "赫莫，你听我说……",
-		id = 3008,
+		groupId = 30,
 		only_self = 0,
 		type = 1,
-		groupId = 30,
+		id = 3008,
 		icon = 9,
 		param = "ISLANDSIDE00504",
 		show_condition = {
@@ -3520,10 +3520,10 @@ end)()
 	}
 	pg.base.island_interaction[3009] = {
 		text = "赫莫，打扰一下",
-		id = 3009,
+		groupId = 30,
 		only_self = 0,
 		type = 1,
-		groupId = 30,
+		id = 3009,
 		icon = 9,
 		param = "ISLANDSIDE00607",
 		show_condition = {
@@ -3535,10 +3535,10 @@ end)()
 	}
 	pg.base.island_interaction[3010] = {
 		text = "胡萝卜……",
-		id = 3010,
+		groupId = 30,
 		only_self = 0,
 		type = 1,
-		groupId = 30,
+		id = 3010,
 		icon = 9,
 		param = "ISLANDSIDE01008",
 		show_condition = {
@@ -3550,10 +3550,10 @@ end)()
 	}
 	pg.base.island_interaction[3011] = {
 		text = "赫莫！",
-		id = 3011,
+		groupId = 30,
 		only_self = 0,
 		type = 1,
-		groupId = 30,
+		id = 3011,
 		icon = 9,
 		param = "ISLANDSIDE01202",
 		show_condition = {
@@ -3565,10 +3565,10 @@ end)()
 	}
 	pg.base.island_interaction[3012] = {
 		text = "查看种子商店",
-		id = 3012,
+		groupId = 30,
 		only_self = 0,
 		type = 6,
-		groupId = 30,
+		id = 3012,
 		icon = 15,
 		param = {
 			"IslandShopPage",
@@ -3592,10 +3592,10 @@ end)()
 	}
 	pg.base.island_interaction[3101] = {
 		text = "前往繁荫农圃",
-		id = 3101,
+		groupId = 31,
 		only_self = 0,
 		type = 7,
-		groupId = 31,
+		id = 3101,
 		icon = 5,
 		param = "10050001",
 		show_condition = {
@@ -3607,10 +3607,10 @@ end)()
 	}
 	pg.base.island_interaction[3201] = {
 		text = "前往港口",
-		id = 3201,
+		groupId = 32,
 		only_self = 0,
 		type = 24,
-		groupId = 32,
+		id = 3201,
 		icon = 5,
 		param = "10020001",
 		show_condition = {
@@ -3622,10 +3622,10 @@ end)()
 	}
 	pg.base.island_interaction[3202] = {
 		text = "前往栖风原野",
-		id = 3202,
+		groupId = 32,
 		only_self = 0,
 		type = 24,
-		groupId = 32,
+		id = 3202,
 		icon = 5,
 		param = "10040024",
 		show_condition = {
@@ -3637,10 +3637,10 @@ end)()
 	}
 	pg.base.island_interaction[3203] = {
 		text = "前往繁荫农圃",
-		id = 3203,
+		groupId = 32,
 		only_self = 0,
 		type = 24,
-		groupId = 32,
+		id = 3203,
 		icon = 5,
 		param = "10050001",
 		show_condition = {
@@ -3652,10 +3652,10 @@ end)()
 	}
 	pg.base.island_interaction[3301] = {
 		text = "使用岛屿权限认证函",
-		id = 3301,
+		groupId = 33,
 		only_self = 0,
 		type = 6,
-		groupId = 33,
+		id = 3301,
 		icon = 18,
 		param = {
 			"IslandInvitePage"
@@ -3669,10 +3669,10 @@ end)()
 	}
 	pg.base.island_interaction[3401] = {
 		text = "科技研发",
-		id = 3401,
+		groupId = 34,
 		only_self = 0,
 		type = 6,
-		groupId = 34,
+		id = 3401,
 		icon = 11,
 		param = {
 			"IslandTechnologyPage"
@@ -3686,10 +3686,10 @@ end)()
 	}
 	pg.base.island_interaction[3402] = {
 		text = "嗯，这机器怎么卡住了？",
-		id = 3402,
+		groupId = 34,
 		only_self = 0,
 		type = 11,
-		groupId = 34,
+		id = 3402,
 		icon = 9,
 		param = "20003001",
 		show_condition = {
@@ -3701,20 +3701,20 @@ end)()
 	}
 	pg.base.island_interaction[3501] = {
 		text = "前往啾咖啡",
-		id = 3501,
+		groupId = 35,
 		only_self = 0,
 		type = 7,
-		groupId = 35,
+		id = 3501,
 		icon = 5,
 		param = "10090012",
 		show_condition = {}
 	}
 	pg.base.island_interaction[3601] = {
 		text = "观察",
-		id = 3601,
+		groupId = 36,
 		only_self = 0,
 		type = 21,
-		groupId = 36,
+		id = 3601,
 		icon = 7,
 		param = "ISLANDPERFORMANCE8",
 		show_condition = {
@@ -3726,10 +3726,10 @@ end)()
 	}
 	pg.base.island_interaction[3602] = {
 		text = "前往基地",
-		id = 3602,
+		groupId = 36,
 		only_self = 0,
 		type = 7,
-		groupId = 36,
+		id = 3602,
 		icon = 5,
 		param = "10070001",
 		show_condition = {
@@ -3741,20 +3741,20 @@ end)()
 	}
 	pg.base.island_interaction[3701] = {
 		text = "前往港口",
-		id = 3701,
+		groupId = 37,
 		only_self = 0,
 		type = 24,
-		groupId = 37,
+		id = 3701,
 		icon = 5,
 		param = "10020011",
 		show_condition = {}
 	}
 	pg.base.island_interaction[3801] = {
 		text = "前往港口",
-		id = 3801,
+		groupId = 38,
 		only_self = 0,
 		type = 24,
-		groupId = 38,
+		id = 3801,
 		icon = 5,
 		param = "10020001",
 		show_condition = {
@@ -3766,10 +3766,10 @@ end)()
 	}
 	pg.base.island_interaction[3802] = {
 		text = "前往晨露农场",
-		id = 3802,
+		groupId = 38,
 		only_self = 0,
 		type = 24,
-		groupId = 38,
+		id = 3802,
 		icon = 5,
 		param = "10010064",
 		show_condition = {
@@ -3781,10 +3781,10 @@ end)()
 	}
 	pg.base.island_interaction[3803] = {
 		text = "前往繁荫农圃",
-		id = 3803,
+		groupId = 38,
 		only_self = 0,
 		type = 24,
-		groupId = 38,
+		id = 3803,
 		icon = 5,
 		param = "10050001",
 		show_condition = {
@@ -3796,10 +3796,10 @@ end)()
 	}
 	pg.base.island_interaction[3902] = {
 		text = "{namecode:98:明石}，你点的欧姆蛋",
-		id = 3902,
+		groupId = 39,
 		only_self = 0,
 		type = 1,
-		groupId = 39,
+		id = 3902,
 		icon = 7,
 		param = "ISLAND1001031_1",
 		show_condition = {
@@ -3811,10 +3811,10 @@ end)()
 	}
 	pg.base.island_interaction[3903] = {
 		text = "{namecode:98:明石}，你找我有事？",
-		id = 3903,
+		groupId = 39,
 		only_self = 0,
 		type = 1,
-		groupId = 39,
+		id = 3903,
 		icon = 7,
 		param = "ISLAND1001031_2",
 		show_condition = {
@@ -3826,10 +3826,10 @@ end)()
 	}
 	pg.base.island_interaction[3904] = {
 		text = "{namecode:98:明石}——",
-		id = 3904,
+		groupId = 39,
 		only_self = 0,
 		type = 1,
-		groupId = 39,
+		id = 3904,
 		icon = 7,
 		param = "ISLAND1001031_6",
 		show_condition = {
@@ -3841,10 +3841,10 @@ end)()
 	}
 	pg.base.island_interaction[3905] = {
 		text = "{namecode:98:明石}！",
-		id = 3905,
+		groupId = 39,
 		only_self = 0,
 		type = 12,
-		groupId = 39,
+		id = 3905,
 		icon = 9,
 		param = "10019999",
 		show_condition = {
@@ -3856,10 +3856,10 @@ end)()
 	}
 	pg.base.island_interaction[4001] = {
 		text = "日常补给",
-		id = 4001,
+		groupId = 40,
 		only_self = 0,
 		type = 13,
-		groupId = 40,
+		id = 4001,
 		icon = 6,
 		param = "",
 		show_condition = {
@@ -3875,10 +3875,10 @@ end)()
 	}
 	pg.base.island_interaction[4002] = {
 		text = "下次补给时间",
-		id = 4002,
+		groupId = 40,
 		only_self = 0,
 		type = 15,
-		groupId = 40,
+		id = 4002,
 		icon = 6,
 		param = "",
 		show_condition = {
@@ -3890,10 +3890,10 @@ end)()
 	}
 	pg.base.island_interaction[4101] = {
 		text = "接收补给",
-		id = 4101,
+		groupId = 41,
 		only_self = 1,
 		type = 14,
-		groupId = 41,
+		id = 4101,
 		icon = 6,
 		param = "",
 		show_condition = {
@@ -3905,10 +3905,10 @@ end)()
 	}
 	pg.base.island_interaction[4102] = {
 		text = "分享剩余补给",
-		id = 4102,
+		groupId = 41,
 		only_self = 0,
 		type = 6,
-		groupId = 41,
+		id = 4102,
 		icon = 6,
 		param = {
 			"IslandSignInInvitationPage"
@@ -3926,10 +3926,10 @@ end)()
 	}
 	pg.base.island_interaction[4201] = {
 		text = "抓到你了",
-		id = 4201,
+		groupId = 42,
 		only_self = 0,
 		type = 1,
-		groupId = 42,
+		id = 4201,
 		icon = 7,
 		param = "ISLAND1001027_1",
 		show_condition = {
@@ -3941,10 +3941,10 @@ end)()
 	}
 	pg.base.island_interaction[4301] = {
 		text = "前往栖风原野",
-		id = 4301,
+		groupId = 43,
 		only_self = 0,
 		type = 24,
-		groupId = 43,
+		id = 4301,
 		icon = 5,
 		param = "10040024",
 		show_condition = {
@@ -3956,10 +3956,10 @@ end)()
 	}
 	pg.base.island_interaction[4302] = {
 		text = "前往晨露农场",
-		id = 4302,
+		groupId = 43,
 		only_self = 0,
 		type = 24,
-		groupId = 43,
+		id = 4302,
 		icon = 5,
 		param = "10010064",
 		show_condition = {
@@ -3971,10 +3971,10 @@ end)()
 	}
 	pg.base.island_interaction[4303] = {
 		text = "前往港口商区",
-		id = 4303,
+		groupId = 43,
 		only_self = 0,
 		type = 24,
-		groupId = 43,
+		id = 4303,
 		icon = 5,
 		param = "10060001",
 		show_condition = {
@@ -3986,10 +3986,10 @@ end)()
 	}
 	pg.base.island_interaction[4401] = {
 		text = "欢迎来到岛屿开发区！",
-		id = 4401,
+		groupId = 44,
 		only_self = 0,
 		type = 1,
-		groupId = 44,
+		id = 4401,
 		icon = 7,
 		param = "ISLAND1001021",
 		show_condition = {
@@ -4003,20 +4003,20 @@ end)()
 ;(function()
 	pg.base.island_interaction[4501] = {
 		text = "交谈",
-		id = 4501,
+		groupId = 45,
 		only_self = 0,
 		type = 1,
-		groupId = 45,
+		id = 4501,
 		icon = 1,
 		param = "ISLANDTALK10081",
 		show_condition = {}
 	}
 	pg.base.island_interaction[4502] = {
 		text = "阿莫玛…",
-		id = 4502,
+		groupId = 45,
 		only_self = 0,
 		type = 1,
-		groupId = 45,
+		id = 4502,
 		icon = 7,
 		param = "ISLAND1001036",
 		show_condition = {
@@ -4028,10 +4028,10 @@ end)()
 	}
 	pg.base.island_interaction[4503] = {
 		text = "阿莫玛——",
-		id = 4503,
+		groupId = 45,
 		only_self = 0,
 		type = 12,
-		groupId = 45,
+		id = 4503,
 		icon = 7,
 		param = "10003030",
 		show_condition = {
@@ -4043,10 +4043,10 @@ end)()
 	}
 	pg.base.island_interaction[4504] = {
 		text = "阿莫玛，快看！",
-		id = 4504,
+		groupId = 45,
 		only_self = 0,
 		type = 12,
-		groupId = 45,
+		id = 4504,
 		icon = 7,
 		param = "10003040",
 		show_condition = {
@@ -4058,10 +4058,10 @@ end)()
 	}
 	pg.base.island_interaction[4506] = {
 		text = "商区管理 ",
-		id = 4506,
+		groupId = 45,
 		only_self = 0,
 		type = 22,
-		groupId = 45,
+		id = 4506,
 		icon = 16,
 		param = "46",
 		show_condition = {
@@ -4073,10 +4073,10 @@ end)()
 	}
 	pg.base.island_interaction[4507] = {
 		text = "经营管理",
-		id = 4507,
+		groupId = 45,
 		only_self = 0,
 		type = 22,
-		groupId = 45,
+		id = 4507,
 		icon = 16,
 		param = "63",
 		show_condition = {
@@ -4088,10 +4088,10 @@ end)()
 	}
 	pg.base.island_interaction[4508] = {
 		text = "阿莫玛，你在想什么？",
-		id = 4508,
+		groupId = 45,
 		only_self = 0,
 		type = 11,
-		groupId = 45,
+		id = 4508,
 		icon = 9,
 		param = "20004001",
 		show_condition = {
@@ -4103,10 +4103,10 @@ end)()
 	}
 	pg.base.island_interaction[4509] = {
 		text = "给，你的物资——",
-		id = 4509,
+		groupId = 45,
 		only_self = 0,
 		type = 1,
-		groupId = 45,
+		id = 4509,
 		icon = 10,
 		param = "ISLANDDAILYTASK10",
 		show_condition = {
@@ -4119,10 +4119,10 @@ end)()
 	}
 	pg.base.island_interaction[4510] = {
 		text = "给，你的物资——",
-		id = 4510,
+		groupId = 45,
 		only_self = 0,
 		type = 1,
-		groupId = 45,
+		id = 4510,
 		icon = 10,
 		param = "ISLANDDAILYTASK10",
 		show_condition = {
@@ -4135,10 +4135,10 @@ end)()
 	}
 	pg.base.island_interaction[4511] = {
 		text = "阿莫玛——",
-		id = 4511,
+		groupId = 45,
 		only_self = 0,
 		type = 1,
-		groupId = 45,
+		id = 4511,
 		icon = 10,
 		param = "ISLANDDAILYTASK16",
 		show_condition = {
@@ -4150,10 +4150,10 @@ end)()
 	}
 	pg.base.island_interaction[4512] = {
 		text = "阿莫玛——",
-		id = 4512,
+		groupId = 45,
 		only_self = 0,
 		type = 1,
-		groupId = 45,
+		id = 4512,
 		icon = 10,
 		param = "ISLANDDAILYTASK16",
 		show_condition = {
@@ -4165,10 +4165,10 @@ end)()
 	}
 	pg.base.island_interaction[4513] = {
 		text = "阿莫玛——",
-		id = 4513,
+		groupId = 45,
 		only_self = 0,
 		type = 1,
-		groupId = 45,
+		id = 4513,
 		icon = 10,
 		param = "ISLANDDAILYTASK16",
 		show_condition = {
@@ -4180,10 +4180,10 @@ end)()
 	}
 	pg.base.island_interaction[4514] = {
 		text = "阿莫玛——",
-		id = 4514,
+		groupId = 45,
 		only_self = 0,
 		type = 1,
-		groupId = 45,
+		id = 4514,
 		icon = 10,
 		param = "ISLANDDAILYTASK16",
 		show_condition = {
@@ -4195,10 +4195,10 @@ end)()
 	}
 	pg.base.island_interaction[4515] = {
 		text = "阿莫玛……",
-		id = 4515,
+		groupId = 45,
 		only_self = 0,
 		type = 1,
-		groupId = 45,
+		id = 4515,
 		icon = 9,
 		param = "ISLANDSIDE00404",
 		show_condition = {
@@ -4210,10 +4210,10 @@ end)()
 	}
 	pg.base.island_interaction[4516] = {
 		text = "阿莫玛——",
-		id = 4516,
+		groupId = 45,
 		only_self = 0,
 		type = 1,
-		groupId = 45,
+		id = 4516,
 		icon = 9,
 		param = "ISLANDSIDE00712",
 		show_condition = {
@@ -4225,10 +4225,10 @@ end)()
 	}
 	pg.base.island_interaction[4517] = {
 		text = "阿莫玛，你在想什么？",
-		id = 4517,
+		groupId = 45,
 		only_self = 0,
 		type = 11,
-		groupId = 45,
+		id = 4517,
 		icon = 9,
 		param = "20011001",
 		show_condition = {
@@ -4240,10 +4240,10 @@ end)()
 	}
 	pg.base.island_interaction[4518] = {
 		text = "阿莫玛！",
-		id = 4518,
+		groupId = 45,
 		only_self = 0,
 		type = 1,
-		groupId = 45,
+		id = 4518,
 		icon = 9,
 		param = "ISLANDSIDE01104",
 		show_condition = {
@@ -4255,10 +4255,10 @@ end)()
 	}
 	pg.base.island_interaction[4519] = {
 		text = "阿莫玛！",
-		id = 4519,
+		groupId = 45,
 		only_self = 0,
 		type = 12,
-		groupId = 45,
+		id = 4519,
 		icon = 9,
 		param = "20011004",
 		show_condition = {
@@ -4270,10 +4270,10 @@ end)()
 	}
 	pg.base.island_interaction[4520] = {
 		text = "阿莫玛，看！",
-		id = 4520,
+		groupId = 45,
 		only_self = 0,
 		type = 12,
-		groupId = 45,
+		id = 4520,
 		icon = 9,
 		param = "20011005",
 		show_condition = {
@@ -4285,10 +4285,10 @@ end)()
 	}
 	pg.base.island_interaction[4521] = {
 		text = "阿莫玛——",
-		id = 4521,
+		groupId = 45,
 		only_self = 0,
 		type = 12,
-		groupId = 45,
+		id = 4521,
 		icon = 9,
 		param = "20018001",
 		show_condition = {
@@ -4300,10 +4300,10 @@ end)()
 	}
 	pg.base.island_interaction[4601] = {
 		text = "有鱼餐馆",
-		id = 4601,
+		groupId = 46,
 		only_self = 0,
 		type = 6,
-		groupId = 46,
+		id = 4601,
 		icon = 16,
 		param = {
 			"IslandMallDelegationPage",
@@ -4318,10 +4318,10 @@ end)()
 	}
 	pg.base.island_interaction[4602] = {
 		text = "白熊饮品",
-		id = 4602,
+		groupId = 46,
 		only_self = 0,
 		type = 6,
-		groupId = 46,
+		id = 4602,
 		icon = 16,
 		param = {
 			"IslandMallDelegationPage",
@@ -4336,10 +4336,10 @@ end)()
 	}
 	pg.base.island_interaction[4603] = {
 		text = "啾啾简餐",
-		id = 4603,
+		groupId = 46,
 		only_self = 0,
 		type = 6,
-		groupId = 46,
+		id = 4603,
 		icon = 16,
 		param = {
 			"IslandMallDelegationPage",
@@ -4354,10 +4354,10 @@ end)()
 	}
 	pg.base.island_interaction[4604] = {
 		text = "乌鱼烤肉",
-		id = 4604,
+		groupId = 46,
 		only_self = 0,
 		type = 6,
-		groupId = 46,
+		id = 4604,
 		icon = 16,
 		param = {
 			"IslandMallDelegationPage",
@@ -4372,20 +4372,20 @@ end)()
 	}
 	pg.base.island_interaction[4605] = {
 		text = "返回",
-		id = 4605,
+		groupId = 46,
 		only_self = 0,
 		type = 22,
-		groupId = 46,
+		id = 4605,
 		icon = 17,
 		param = "45",
 		show_condition = {}
 	}
 	pg.base.island_interaction[4701] = {
 		text = "{namecode:98:明石}——",
-		id = 4701,
+		groupId = 47,
 		only_self = 0,
 		type = 12,
-		groupId = 47,
+		id = 4701,
 		icon = 7,
 		param = "10001170",
 		show_condition = {
@@ -4397,10 +4397,10 @@ end)()
 	}
 	pg.base.island_interaction[4702] = {
 		text = "这是我的……飞行器？",
-		id = 4702,
+		groupId = 47,
 		only_self = 0,
 		type = 1,
-		groupId = 47,
+		id = 4702,
 		icon = 7,
 		param = "ISLAND1001031_7",
 		show_condition = {
@@ -4412,10 +4412,10 @@ end)()
 	}
 	pg.base.island_interaction[4801] = {
 		text = "检查木头堆",
-		id = 4801,
+		groupId = 48,
 		only_self = 0,
 		type = 1,
-		groupId = 48,
+		id = 4801,
 		icon = 9,
 		param = "ISLANDSIDE00102",
 		show_condition = {
@@ -4427,10 +4427,10 @@ end)()
 	}
 	pg.base.island_interaction[4901] = {
 		text = "寻找乔安订购的零件",
-		id = 4901,
+		groupId = 49,
 		only_self = 0,
 		type = 3,
-		groupId = 49,
+		id = 4901,
 		icon = 9,
 		param = {
 			0,
@@ -4445,10 +4445,10 @@ end)()
 	}
 	pg.base.island_interaction[5001] = {
 		text = "重启服务器",
-		id = 5001,
+		groupId = 50,
 		only_self = 0,
 		type = 1,
-		groupId = 50,
+		id = 5001,
 		icon = 9,
 		param = "ISLANDSIDE00305",
 		show_condition = {
@@ -4460,10 +4460,10 @@ end)()
 	}
 	pg.base.island_interaction[5101] = {
 		text = "查看资金余额",
-		id = 5101,
+		groupId = 51,
 		only_self = 0,
 		type = 12,
-		groupId = 51,
+		id = 5101,
 		icon = 9,
 		param = "20014003",
 		show_condition = {
@@ -4475,10 +4475,10 @@ end)()
 	}
 	pg.base.island_interaction[5201] = {
 		text = "开始挖掘",
-		id = 5201,
+		groupId = 52,
 		only_self = 0,
 		type = 1,
-		groupId = 52,
+		id = 5201,
 		icon = 9,
 		param = "ISLANDSIDE01403",
 		show_condition = {
@@ -4490,20 +4490,20 @@ end)()
 	}
 	pg.base.island_interaction[5300] = {
 		text = "交谈",
-		id = 5300,
+		groupId = 53,
 		only_self = 0,
 		type = 1,
-		groupId = 53,
+		id = 5300,
 		icon = 1,
 		param = "ISLANDTALK10111",
 		show_condition = {}
 	}
 	pg.base.island_interaction[5301] = {
 		text = "管理果园",
-		id = 5301,
+		groupId = 53,
 		only_self = 0,
 		type = 6,
-		groupId = 53,
+		id = 5301,
 		icon = 15,
 		param = {
 			"IslandRoleDelegationPage",
@@ -4518,10 +4518,10 @@ end)()
 	}
 	pg.base.island_interaction[5302] = {
 		text = "给，你的物资——",
-		id = 5302,
+		groupId = 53,
 		only_self = 0,
 		type = 1,
-		groupId = 53,
+		id = 5302,
 		icon = 10,
 		param = "ISLANDDAILYTASK12",
 		show_condition = {
@@ -4534,10 +4534,10 @@ end)()
 	}
 	pg.base.island_interaction[5303] = {
 		text = "商区外送——",
-		id = 5303,
+		groupId = 53,
 		only_self = 0,
 		type = 1,
-		groupId = 53,
+		id = 5303,
 		icon = 10,
 		param = "ISLANDDAILYTASK12",
 		show_condition = {
@@ -4550,10 +4550,10 @@ end)()
 	}
 	pg.base.island_interaction[5304] = {
 		text = "商区外送——",
-		id = 5304,
+		groupId = 53,
 		only_self = 0,
 		type = 1,
-		groupId = 53,
+		id = 5304,
 		icon = 10,
 		param = "ISLANDDAILYTASK12",
 		show_condition = {
@@ -4566,10 +4566,10 @@ end)()
 	}
 	pg.base.island_interaction[5305] = {
 		text = "这样就能收获苹果了吧 ",
-		id = 5305,
+		groupId = 53,
 		only_self = 0,
 		type = 12,
-		groupId = 53,
+		id = 5305,
 		icon = 7,
 		param = "10003080",
 		show_condition = {
@@ -4581,10 +4581,10 @@ end)()
 	}
 	pg.base.island_interaction[5306] = {
 		text = "露西，我把修枝剪带过来了",
-		id = 5306,
+		groupId = 53,
 		only_self = 0,
 		type = 1,
-		groupId = 53,
+		id = 5306,
 		icon = 9,
 		param = "ISLANDSIDE01203",
 		show_condition = {
@@ -4596,10 +4596,10 @@ end)()
 	}
 	pg.base.island_interaction[5307] = {
 		text = "奥布莱恩说你很久没换农具了",
-		id = 5307,
+		groupId = 53,
 		only_self = 0,
 		type = 1,
-		groupId = 53,
+		id = 5307,
 		icon = 9,
 		param = "ISLANDSIDE01205",
 		show_condition = {
@@ -4611,10 +4611,10 @@ end)()
 	}
 	pg.base.island_interaction[5308] = {
 		text = "露西，肥料都撒好了",
-		id = 5308,
+		groupId = 53,
 		only_self = 0,
 		type = 12,
-		groupId = 53,
+		id = 5308,
 		icon = 9,
 		param = "20012004",
 		show_condition = {
@@ -4626,10 +4626,10 @@ end)()
 	}
 	pg.base.island_interaction[5309] = {
 		text = "柑橘摘回来了",
-		id = 5309,
+		groupId = 53,
 		only_self = 0,
 		type = 12,
-		groupId = 53,
+		id = 5309,
 		icon = 9,
 		param = "20012005",
 		show_condition = {
@@ -4641,10 +4641,10 @@ end)()
 	}
 	pg.base.island_interaction[5310] = {
 		text = "这是布莱梅送来的柑橘咖啡",
-		id = 5310,
+		groupId = 53,
 		only_self = 0,
 		type = 1,
-		groupId = 53,
+		id = 5310,
 		icon = 9,
 		param = "ISLANDSIDE01209",
 		show_condition = {
@@ -4656,10 +4656,10 @@ end)()
 	}
 	pg.base.island_interaction[5311] = {
 		text = "你的防虫剂到了，露西",
-		id = 5311,
+		groupId = 53,
 		only_self = 0,
 		type = 1,
-		groupId = 53,
+		id = 5311,
 		icon = 9,
 		param = "ISLANDSIDE01211",
 		show_condition = {
@@ -4671,10 +4671,10 @@ end)()
 	}
 	pg.base.island_interaction[5312] = {
 		text = "露西……",
-		id = 5312,
+		groupId = 53,
 		only_self = 0,
 		type = 12,
-		groupId = 53,
+		id = 5312,
 		icon = 9,
 		param = "20012010",
 		show_condition = {
@@ -4686,10 +4686,10 @@ end)()
 	}
 	pg.base.island_interaction[5313] = {
 		text = "发生什么事了？",
-		id = 5313,
+		groupId = 53,
 		only_self = 0,
 		type = 11,
-		groupId = 53,
+		id = 5313,
 		icon = 9,
 		param = "20012001",
 		show_condition = {
@@ -4701,10 +4701,10 @@ end)()
 	}
 	pg.base.island_interaction[5314] = {
 		text = "查看种子商店",
-		id = 5314,
+		groupId = 53,
 		only_self = 0,
 		type = 6,
-		groupId = 53,
+		id = 5314,
 		icon = 15,
 		param = {
 			"IslandShopPage",
@@ -4728,10 +4728,10 @@ end)()
 	}
 	pg.base.island_interaction[5401] = {
 		text = "萝莎？",
-		id = 5401,
+		groupId = 54,
 		only_self = 0,
 		type = 1,
-		groupId = 54,
+		id = 5401,
 		icon = 7,
 		param = "ISLAND1001034_4",
 		show_condition = {
@@ -4743,10 +4743,10 @@ end)()
 	}
 	pg.base.island_interaction[5501] = {
 		text = "嗨~奥布莱恩。",
-		id = 5501,
+		groupId = 55,
 		only_self = 0,
 		type = 1,
-		groupId = 55,
+		id = 5501,
 		icon = 7,
 		param = "ISLAND1001003",
 		show_condition = {
@@ -4758,10 +4758,10 @@ end)()
 	}
 	pg.base.island_interaction[5502] = {
 		text = "奥布莱恩……",
-		id = 5502,
+		groupId = 55,
 		only_self = 0,
 		type = 12,
-		groupId = 55,
+		id = 5502,
 		icon = 7,
 		param = "10001040",
 		show_condition = {
@@ -4773,10 +4773,10 @@ end)()
 	}
 	pg.base.island_interaction[5601] = {
 		text = "赫莫？",
-		id = 5601,
+		groupId = 56,
 		only_self = 0,
 		type = 21,
-		groupId = 56,
+		id = 5601,
 		icon = 7,
 		param = "ISLANDPERFORMANCE_PATH_6",
 		show_condition = {
@@ -4788,20 +4788,20 @@ end)()
 	}
 	pg.base.island_interaction[5700] = {
 		text = "交谈",
-		id = 5700,
+		groupId = 57,
 		only_self = 0,
 		type = 1,
-		groupId = 57,
+		id = 5700,
 		icon = 1,
 		param = "ISLANDTALK10141",
 		show_condition = {}
 	}
 	pg.base.island_interaction[5701] = {
 		text = "露西？",
-		id = 5701,
+		groupId = 57,
 		only_self = 0,
 		type = 1,
-		groupId = 57,
+		id = 5701,
 		icon = 7,
 		param = "ISLAND1001037",
 		show_condition = {
@@ -4813,10 +4813,10 @@ end)()
 	}
 	pg.base.island_interaction[5702] = {
 		text = "管理苗圃",
-		id = 5702,
+		groupId = 57,
 		only_self = 0,
 		type = 6,
-		groupId = 57,
+		id = 5702,
 		icon = 15,
 		param = {
 			"IslandRoleDelegationPage",
@@ -4831,10 +4831,10 @@ end)()
 	}
 	pg.base.island_interaction[5703] = {
 		text = "给，你的物资——",
-		id = 5703,
+		groupId = 57,
 		only_self = 0,
 		type = 1,
-		groupId = 57,
+		id = 5703,
 		icon = 10,
 		param = "ISLANDDAILYTASK13",
 		show_condition = {
@@ -4847,10 +4847,10 @@ end)()
 	}
 	pg.base.island_interaction[5704] = {
 		text = "给，你的物资——",
-		id = 5704,
+		groupId = 57,
 		only_self = 0,
 		type = 1,
-		groupId = 57,
+		id = 5704,
 		icon = 10,
 		param = "ISLANDDAILYTASK13",
 		show_condition = {
@@ -4863,10 +4863,10 @@ end)()
 	}
 	pg.base.island_interaction[5705] = {
 		text = "商区外送——",
-		id = 5705,
+		groupId = 57,
 		only_self = 0,
 		type = 1,
-		groupId = 57,
+		id = 5705,
 		icon = 10,
 		param = "ISLANDDAILYTASK13",
 		show_condition = {
@@ -4879,10 +4879,10 @@ end)()
 	}
 	pg.base.island_interaction[5706] = {
 		text = "拉科尼娅？",
-		id = 5706,
+		groupId = 57,
 		only_self = 0,
 		type = 12,
-		groupId = 57,
+		id = 5706,
 		icon = 7,
 		param = "10003060",
 		show_condition = {
@@ -4894,10 +4894,10 @@ end)()
 	}
 	pg.base.island_interaction[5707] = {
 		text = "拉科尼娅—— ",
-		id = 5707,
+		groupId = 57,
 		only_self = 0,
 		type = 12,
-		groupId = 57,
+		id = 5707,
 		icon = 7,
 		param = "10003070",
 		show_condition = {
@@ -4909,10 +4909,10 @@ end)()
 	}
 	pg.base.island_interaction[5708] = {
 		text = "拉科尼娅。",
-		id = 5708,
+		groupId = 57,
 		only_self = 0,
 		type = 12,
-		groupId = 57,
+		id = 5708,
 		icon = 7,
 		param = "10003091",
 		show_condition = {
@@ -4924,10 +4924,10 @@ end)()
 	}
 	pg.base.island_interaction[5709] = {
 		text = "拉科尼娅—— ",
-		id = 5709,
+		groupId = 57,
 		only_self = 0,
 		type = 12,
-		groupId = 57,
+		id = 5709,
 		icon = 7,
 		param = "10003100",
 		show_condition = {
@@ -4939,10 +4939,10 @@ end)()
 	}
 	pg.base.island_interaction[5710] = {
 		text = "发生什么事了？",
-		id = 5710,
+		groupId = 57,
 		only_self = 0,
 		type = 11,
-		groupId = 57,
+		id = 5710,
 		icon = 9,
 		param = "20013001",
 		show_condition = {
@@ -4954,10 +4954,10 @@ end)()
 	}
 	pg.base.island_interaction[5711] = {
 		text = "拉科尼娅……",
-		id = 5711,
+		groupId = 57,
 		only_self = 0,
 		type = 1,
-		groupId = 57,
+		id = 5711,
 		icon = 9,
 		param = "ISLANDSIDE01303",
 		show_condition = {
@@ -4969,10 +4969,10 @@ end)()
 	}
 	pg.base.island_interaction[5712] = {
 		text = "找到肥料了",
-		id = 5712,
+		groupId = 57,
 		only_self = 0,
 		type = 1,
-		groupId = 57,
+		id = 5712,
 		icon = 9,
 		param = "ISLANDSIDE01306",
 		show_condition = {
@@ -4984,10 +4984,10 @@ end)()
 	}
 	pg.base.island_interaction[5713] = {
 		text = "全都种好了",
-		id = 5713,
+		groupId = 57,
 		only_self = 0,
 		type = 12,
-		groupId = 57,
+		id = 5713,
 		icon = 9,
 		param = "20013006",
 		show_condition = {
@@ -4999,10 +4999,10 @@ end)()
 	}
 	pg.base.island_interaction[5714] = {
 		text = "薰衣草收获完成了",
-		id = 5714,
+		groupId = 57,
 		only_self = 0,
 		type = 12,
-		groupId = 57,
+		id = 5714,
 		icon = 9,
 		param = "20013007",
 		show_condition = {
@@ -5014,10 +5014,10 @@ end)()
 	}
 	pg.base.island_interaction[5715] = {
 		text = "查看种子商店",
-		id = 5715,
+		groupId = 57,
 		only_self = 0,
 		type = 6,
-		groupId = 57,
+		id = 5715,
 		icon = 15,
 		param = {
 			"IslandShopPage",
@@ -5041,20 +5041,20 @@ end)()
 	}
 	pg.base.island_interaction[5800] = {
 		text = "交谈",
-		id = 5800,
+		groupId = 58,
 		only_self = 0,
 		type = 1,
-		groupId = 58,
+		id = 5800,
 		icon = 1,
 		param = "ISLANDTALK10161",
 		show_condition = {}
 	}
 	pg.base.island_interaction[5801] = {
 		text = "开发季",
-		id = 5801,
+		groupId = 58,
 		only_self = 0,
 		type = 6,
-		groupId = 58,
+		id = 5801,
 		icon = 5,
 		param = {
 			"IslandSeasonPage",
@@ -5069,10 +5069,10 @@ end)()
 	}
 	pg.base.island_interaction[5802] = {
 		text = "佩芮……",
-		id = 5802,
+		groupId = 58,
 		only_self = 0,
 		type = 11,
-		groupId = 58,
+		id = 5802,
 		icon = 9,
 		param = "20015001",
 		show_condition = {
@@ -5084,10 +5084,10 @@ end)()
 	}
 	pg.base.island_interaction[5803] = {
 		text = "佩芮!",
-		id = 5803,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5803,
 		icon = 9,
 		param = "20015002",
 		show_condition = {
@@ -5099,10 +5099,10 @@ end)()
 	}
 	pg.base.island_interaction[5804] = {
 		text = "秋季特产采集（1/7）",
-		id = 5804,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5804,
 		icon = 12,
 		param = "50001001",
 		show_condition = {
@@ -5114,10 +5114,10 @@ end)()
 	}
 	pg.base.island_interaction[5805] = {
 		text = "秋季特产采集（2/7）",
-		id = 5805,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5805,
 		icon = 12,
 		param = "50001002",
 		show_condition = {
@@ -5133,10 +5133,10 @@ end)()
 	}
 	pg.base.island_interaction[5806] = {
 		text = "秋季特产采集（3/7）",
-		id = 5806,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5806,
 		icon = 12,
 		param = "50001003",
 		show_condition = {
@@ -5152,10 +5152,10 @@ end)()
 	}
 	pg.base.island_interaction[5807] = {
 		text = "秋季特产采集（4/7）",
-		id = 5807,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5807,
 		icon = 12,
 		param = "50001004",
 		show_condition = {
@@ -5171,10 +5171,10 @@ end)()
 	}
 	pg.base.island_interaction[5808] = {
 		text = "秋季特产采集（5/7）",
-		id = 5808,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5808,
 		icon = 12,
 		param = "50001005",
 		show_condition = {
@@ -5190,10 +5190,10 @@ end)()
 	}
 	pg.base.island_interaction[5809] = {
 		text = "秋季特产采集（6/7）",
-		id = 5809,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5809,
 		icon = 12,
 		param = "50001006",
 		show_condition = {
@@ -5209,10 +5209,10 @@ end)()
 	}
 	pg.base.island_interaction[5810] = {
 		text = "秋季特产采集（7/7）",
-		id = 5810,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5810,
 		icon = 12,
 		param = "50001007",
 		show_condition = {
@@ -5228,10 +5228,10 @@ end)()
 	}
 	pg.base.island_interaction[5811] = {
 		text = "秋季特产制作（1/7）",
-		id = 5811,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5811,
 		icon = 12,
 		param = "50002001",
 		show_condition = {
@@ -5243,10 +5243,10 @@ end)()
 	}
 	pg.base.island_interaction[5812] = {
 		text = "秋季特产制作（2/7）",
-		id = 5812,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5812,
 		icon = 12,
 		param = "50002002",
 		show_condition = {
@@ -5262,10 +5262,10 @@ end)()
 	}
 	pg.base.island_interaction[5813] = {
 		text = "秋季特产制作（3/7）",
-		id = 5813,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5813,
 		icon = 12,
 		param = "50002003",
 		show_condition = {
@@ -5281,10 +5281,10 @@ end)()
 	}
 	pg.base.island_interaction[5814] = {
 		text = "秋季特产制作（4/7）",
-		id = 5814,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5814,
 		icon = 12,
 		param = "50002004",
 		show_condition = {
@@ -5300,10 +5300,10 @@ end)()
 	}
 	pg.base.island_interaction[5815] = {
 		text = "秋季特产制作（5/7）",
-		id = 5815,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5815,
 		icon = 12,
 		param = "50002005",
 		show_condition = {
@@ -5319,10 +5319,10 @@ end)()
 	}
 	pg.base.island_interaction[5816] = {
 		text = "秋季特产制作（6/7）",
-		id = 5816,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5816,
 		icon = 12,
 		param = "50002006",
 		show_condition = {
@@ -5338,10 +5338,10 @@ end)()
 	}
 	pg.base.island_interaction[5817] = {
 		text = "秋季特产制作（7/7）",
-		id = 5817,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5817,
 		icon = 12,
 		param = "50002007",
 		show_condition = {
@@ -5357,10 +5357,10 @@ end)()
 	}
 	pg.base.island_interaction[5818] = {
 		text = "秋季特产订单（1/4）",
-		id = 5818,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5818,
 		icon = 12,
 		param = "50003001",
 		show_condition = {
@@ -5372,10 +5372,10 @@ end)()
 	}
 	pg.base.island_interaction[5819] = {
 		text = "秋季特产订单（2/4）",
-		id = 5819,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5819,
 		icon = 12,
 		param = "50003002",
 		show_condition = {
@@ -5391,10 +5391,10 @@ end)()
 	}
 	pg.base.island_interaction[5820] = {
 		text = "秋季特产订单（3/4）",
-		id = 5820,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5820,
 		icon = 12,
 		param = "50003003",
 		show_condition = {
@@ -5410,10 +5410,10 @@ end)()
 	}
 	pg.base.island_interaction[5821] = {
 		text = "秋季特产订单（4/4）",
-		id = 5821,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5821,
 		icon = 12,
 		param = "50003004",
 		show_condition = {
@@ -5429,10 +5429,10 @@ end)()
 	}
 	pg.base.island_interaction[5822] = {
 		text = "菜？佩芮？……你？！",
-		id = 5822,
+		groupId = 58,
 		only_self = 0,
 		type = 1,
-		groupId = 58,
+		id = 5822,
 		icon = 9,
 		param = "ISLANDSIDE01603",
 		show_condition = {
@@ -5444,10 +5444,10 @@ end)()
 	}
 	pg.base.island_interaction[5823] = {
 		text = "珍珠采购",
-		id = 5823,
+		groupId = 58,
 		only_self = 1,
 		type = 6,
-		groupId = 58,
+		id = 5823,
 		icon = 15,
 		param = {
 			"IslandTradePage",
@@ -5462,10 +5462,10 @@ end)()
 	}
 	pg.base.island_interaction[5824] = {
 		text = "佩芮——",
-		id = 5824,
+		groupId = 58,
 		only_self = 0,
 		type = 1,
-		groupId = 58,
+		id = 5824,
 		icon = 9,
 		param = "ISLANDSIDE01607",
 		show_condition = {
@@ -5477,10 +5477,10 @@ end)()
 	}
 	pg.base.island_interaction[5825] = {
 		text = "佩芮——",
-		id = 5825,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5825,
 		icon = 9,
 		param = "20017002",
 		show_condition = {
@@ -5492,10 +5492,10 @@ end)()
 	}
 	pg.base.island_interaction[5826] = {
 		text = "新季度的开发… ",
-		id = 5826,
+		groupId = 58,
 		only_self = 0,
 		type = 1,
-		groupId = 58,
+		id = 5826,
 		icon = 9,
 		param = "ISLANDSIDE01606",
 		show_condition = {
@@ -5507,10 +5507,10 @@ end)()
 	}
 	pg.base.island_interaction[5827] = {
 		text = "春季特产采集（1/7）",
-		id = 5827,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5827,
 		icon = 12,
 		param = "50001008",
 		show_condition = {
@@ -5522,10 +5522,10 @@ end)()
 	}
 	pg.base.island_interaction[5828] = {
 		text = "春季特产采集（2/7）",
-		id = 5828,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5828,
 		icon = 12,
 		param = "50001009",
 		show_condition = {
@@ -5541,10 +5541,10 @@ end)()
 	}
 	pg.base.island_interaction[5829] = {
 		text = "春季特产采集（3/7）",
-		id = 5829,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5829,
 		icon = 12,
 		param = "50001010",
 		show_condition = {
@@ -5560,10 +5560,10 @@ end)()
 	}
 	pg.base.island_interaction[5830] = {
 		text = "春季特产采集（4/7）",
-		id = 5830,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5830,
 		icon = 12,
 		param = "50001011",
 		show_condition = {
@@ -5579,10 +5579,10 @@ end)()
 	}
 	pg.base.island_interaction[5831] = {
 		text = "春季特产采集（5/7）",
-		id = 5831,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5831,
 		icon = 12,
 		param = "50001012",
 		show_condition = {
@@ -5598,10 +5598,10 @@ end)()
 	}
 	pg.base.island_interaction[5832] = {
 		text = "春季特产采集（6/7）",
-		id = 5832,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5832,
 		icon = 12,
 		param = "50001013",
 		show_condition = {
@@ -5619,10 +5619,10 @@ end)()
 ;(function()
 	pg.base.island_interaction[5833] = {
 		text = "春季特产采集（7/7）",
-		id = 5833,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5833,
 		icon = 12,
 		param = "50001014",
 		show_condition = {
@@ -5638,10 +5638,10 @@ end)()
 	}
 	pg.base.island_interaction[5834] = {
 		text = "春季特产制作（1/7）",
-		id = 5834,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5834,
 		icon = 12,
 		param = "50002008",
 		show_condition = {
@@ -5653,10 +5653,10 @@ end)()
 	}
 	pg.base.island_interaction[5835] = {
 		text = "春季特产制作（2/7）",
-		id = 5835,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5835,
 		icon = 12,
 		param = "50002009",
 		show_condition = {
@@ -5672,10 +5672,10 @@ end)()
 	}
 	pg.base.island_interaction[5836] = {
 		text = "春季特产制作（3/7）",
-		id = 5836,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5836,
 		icon = 12,
 		param = "50002010",
 		show_condition = {
@@ -5691,10 +5691,10 @@ end)()
 	}
 	pg.base.island_interaction[5837] = {
 		text = "春季特产制作（4/7）",
-		id = 5837,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5837,
 		icon = 12,
 		param = "50002011",
 		show_condition = {
@@ -5710,10 +5710,10 @@ end)()
 	}
 	pg.base.island_interaction[5838] = {
 		text = "春季特产制作（5/7）",
-		id = 5838,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5838,
 		icon = 12,
 		param = "50002012",
 		show_condition = {
@@ -5729,10 +5729,10 @@ end)()
 	}
 	pg.base.island_interaction[5839] = {
 		text = "春季特产制作（6/7）",
-		id = 5839,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5839,
 		icon = 12,
 		param = "50002013",
 		show_condition = {
@@ -5748,10 +5748,10 @@ end)()
 	}
 	pg.base.island_interaction[5840] = {
 		text = "春季特产制作（7/7）",
-		id = 5840,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5840,
 		icon = 12,
 		param = "50002014",
 		show_condition = {
@@ -5767,10 +5767,10 @@ end)()
 	}
 	pg.base.island_interaction[5841] = {
 		text = "春季特产订单（1/4）",
-		id = 5841,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5841,
 		icon = 12,
 		param = "50003005",
 		show_condition = {
@@ -5782,10 +5782,10 @@ end)()
 	}
 	pg.base.island_interaction[5842] = {
 		text = "春季特产订单（2/4）",
-		id = 5842,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5842,
 		icon = 12,
 		param = "50003006",
 		show_condition = {
@@ -5801,10 +5801,10 @@ end)()
 	}
 	pg.base.island_interaction[5843] = {
 		text = "春季特产订单（3/4）",
-		id = 5843,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5843,
 		icon = 12,
 		param = "50003007",
 		show_condition = {
@@ -5820,10 +5820,10 @@ end)()
 	}
 	pg.base.island_interaction[5844] = {
 		text = "春季特产订单（4/4）",
-		id = 5844,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5844,
 		icon = 12,
 		param = "50003008",
 		show_condition = {
@@ -5839,10 +5839,10 @@ end)()
 	}
 	pg.base.island_interaction[5845] = {
 		text = "佩芮？",
-		id = 5845,
+		groupId = 58,
 		only_self = 0,
 		type = 1,
-		groupId = 58,
+		id = 5845,
 		icon = 9,
 		param = "ISLANDSIDE01609",
 		show_condition = {
@@ -5854,10 +5854,10 @@ end)()
 	}
 	pg.base.island_interaction[5846] = {
 		text = "夏季特产采集（1/7）",
-		id = 5846,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5846,
 		icon = 12,
 		param = "50001015",
 		show_condition = {
@@ -5869,10 +5869,10 @@ end)()
 	}
 	pg.base.island_interaction[5847] = {
 		text = "夏季特产采集（2/7）",
-		id = 5847,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5847,
 		icon = 12,
 		param = "50001016",
 		show_condition = {
@@ -5888,10 +5888,10 @@ end)()
 	}
 	pg.base.island_interaction[5848] = {
 		text = "夏季特产采集（3/7）",
-		id = 5848,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5848,
 		icon = 12,
 		param = "50001017",
 		show_condition = {
@@ -5907,10 +5907,10 @@ end)()
 	}
 	pg.base.island_interaction[5849] = {
 		text = "夏季特产采集（4/7）",
-		id = 5849,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5849,
 		icon = 12,
 		param = "50001018",
 		show_condition = {
@@ -5926,10 +5926,10 @@ end)()
 	}
 	pg.base.island_interaction[5850] = {
 		text = "夏季特产采集（5/7）",
-		id = 5850,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5850,
 		icon = 12,
 		param = "50001019",
 		show_condition = {
@@ -5945,10 +5945,10 @@ end)()
 	}
 	pg.base.island_interaction[5851] = {
 		text = "夏季特产采集（6/7）",
-		id = 5851,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5851,
 		icon = 12,
 		param = "50001020",
 		show_condition = {
@@ -5964,10 +5964,10 @@ end)()
 	}
 	pg.base.island_interaction[5852] = {
 		text = "夏季特产采集（7/7）",
-		id = 5852,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5852,
 		icon = 12,
 		param = "50001021",
 		show_condition = {
@@ -5983,10 +5983,10 @@ end)()
 	}
 	pg.base.island_interaction[5853] = {
 		text = "夏季特产制作（1/7）",
-		id = 5853,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5853,
 		icon = 12,
 		param = "50002015",
 		show_condition = {
@@ -5998,10 +5998,10 @@ end)()
 	}
 	pg.base.island_interaction[5854] = {
 		text = "夏季特产制作（2/7）",
-		id = 5854,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5854,
 		icon = 12,
 		param = "50002016",
 		show_condition = {
@@ -6017,10 +6017,10 @@ end)()
 	}
 	pg.base.island_interaction[5855] = {
 		text = "夏季特产制作（3/7）",
-		id = 5855,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5855,
 		icon = 12,
 		param = "50002017",
 		show_condition = {
@@ -6036,10 +6036,10 @@ end)()
 	}
 	pg.base.island_interaction[5856] = {
 		text = "夏季特产制作（4/7）",
-		id = 5856,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5856,
 		icon = 12,
 		param = "50002018",
 		show_condition = {
@@ -6055,10 +6055,10 @@ end)()
 	}
 	pg.base.island_interaction[5857] = {
 		text = "夏季特产制作（5/7）",
-		id = 5857,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5857,
 		icon = 12,
 		param = "50002019",
 		show_condition = {
@@ -6074,10 +6074,10 @@ end)()
 	}
 	pg.base.island_interaction[5858] = {
 		text = "夏季特产制作（6/7）",
-		id = 5858,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5858,
 		icon = 12,
 		param = "50002020",
 		show_condition = {
@@ -6093,10 +6093,10 @@ end)()
 	}
 	pg.base.island_interaction[5859] = {
 		text = "夏季特产制作（7/7）",
-		id = 5859,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5859,
 		icon = 12,
 		param = "50002021",
 		show_condition = {
@@ -6112,10 +6112,10 @@ end)()
 	}
 	pg.base.island_interaction[5860] = {
 		text = "夏季特产订单（1/4）",
-		id = 5860,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5860,
 		icon = 12,
 		param = "50003009",
 		show_condition = {
@@ -6127,10 +6127,10 @@ end)()
 	}
 	pg.base.island_interaction[5861] = {
 		text = "夏季特产订单（2/4）",
-		id = 5861,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5861,
 		icon = 12,
 		param = "50003010",
 		show_condition = {
@@ -6146,10 +6146,10 @@ end)()
 	}
 	pg.base.island_interaction[5862] = {
 		text = "夏季特产订单（3/4）",
-		id = 5862,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5862,
 		icon = 12,
 		param = "50003011",
 		show_condition = {
@@ -6165,10 +6165,10 @@ end)()
 	}
 	pg.base.island_interaction[5863] = {
 		text = "夏季特产订单（4/4）",
-		id = 5863,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5863,
 		icon = 12,
 		param = "50003012",
 		show_condition = {
@@ -6184,10 +6184,10 @@ end)()
 	}
 	pg.base.island_interaction[5864] = {
 		text = "秋季特产采集（1/7）",
-		id = 5864,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5864,
 		icon = 12,
 		param = "50001022",
 		show_condition = {
@@ -6199,10 +6199,10 @@ end)()
 	}
 	pg.base.island_interaction[5865] = {
 		text = "秋季特产采集（2/7）",
-		id = 5865,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5865,
 		icon = 12,
 		param = "50001023",
 		show_condition = {
@@ -6218,10 +6218,10 @@ end)()
 	}
 	pg.base.island_interaction[5866] = {
 		text = "秋季特产采集（3/7）",
-		id = 5866,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5866,
 		icon = 12,
 		param = "50001024",
 		show_condition = {
@@ -6237,10 +6237,10 @@ end)()
 	}
 	pg.base.island_interaction[5867] = {
 		text = "秋季特产采集（4/7）",
-		id = 5867,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5867,
 		icon = 12,
 		param = "50001025",
 		show_condition = {
@@ -6256,10 +6256,10 @@ end)()
 	}
 	pg.base.island_interaction[5868] = {
 		text = "秋季特产采集（5/7）",
-		id = 5868,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5868,
 		icon = 12,
 		param = "50001026",
 		show_condition = {
@@ -6275,10 +6275,10 @@ end)()
 	}
 	pg.base.island_interaction[5869] = {
 		text = "秋季特产采集（6/7）",
-		id = 5869,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5869,
 		icon = 12,
 		param = "50001027",
 		show_condition = {
@@ -6294,10 +6294,10 @@ end)()
 	}
 	pg.base.island_interaction[5870] = {
 		text = "秋季特产采集（7/7）",
-		id = 5870,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5870,
 		icon = 12,
 		param = "50001028",
 		show_condition = {
@@ -6313,10 +6313,10 @@ end)()
 	}
 	pg.base.island_interaction[5871] = {
 		text = "秋季特产制作（1/7）",
-		id = 5871,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5871,
 		icon = 12,
 		param = "50002022",
 		show_condition = {
@@ -6328,10 +6328,10 @@ end)()
 	}
 	pg.base.island_interaction[5872] = {
 		text = "秋季特产制作（2/7）",
-		id = 5872,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5872,
 		icon = 12,
 		param = "50002023",
 		show_condition = {
@@ -6347,10 +6347,10 @@ end)()
 	}
 	pg.base.island_interaction[5873] = {
 		text = "秋季特产制作（3/7）",
-		id = 5873,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5873,
 		icon = 12,
 		param = "50002024",
 		show_condition = {
@@ -6366,10 +6366,10 @@ end)()
 	}
 	pg.base.island_interaction[5874] = {
 		text = "秋季特产制作（4/7）",
-		id = 5874,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5874,
 		icon = 12,
 		param = "50002025",
 		show_condition = {
@@ -6385,10 +6385,10 @@ end)()
 	}
 	pg.base.island_interaction[5875] = {
 		text = "秋季特产制作（5/7）",
-		id = 5875,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5875,
 		icon = 12,
 		param = "50002026",
 		show_condition = {
@@ -6404,10 +6404,10 @@ end)()
 	}
 	pg.base.island_interaction[5876] = {
 		text = "秋季特产制作（6/7）",
-		id = 5876,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5876,
 		icon = 12,
 		param = "50002027",
 		show_condition = {
@@ -6423,10 +6423,10 @@ end)()
 	}
 	pg.base.island_interaction[5877] = {
 		text = "秋季特产制作（7/7）",
-		id = 5877,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5877,
 		icon = 12,
 		param = "50002028",
 		show_condition = {
@@ -6442,10 +6442,10 @@ end)()
 	}
 	pg.base.island_interaction[5878] = {
 		text = "秋季特产订单（1/4）",
-		id = 5878,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5878,
 		icon = 12,
 		param = "50003013",
 		show_condition = {
@@ -6457,10 +6457,10 @@ end)()
 	}
 	pg.base.island_interaction[5879] = {
 		text = "秋季特产订单（2/4）",
-		id = 5879,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5879,
 		icon = 12,
 		param = "50003014",
 		show_condition = {
@@ -6476,10 +6476,10 @@ end)()
 	}
 	pg.base.island_interaction[5880] = {
 		text = "秋季特产订单（3/4）",
-		id = 5880,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5880,
 		icon = 12,
 		param = "50003015",
 		show_condition = {
@@ -6495,10 +6495,10 @@ end)()
 	}
 	pg.base.island_interaction[5881] = {
 		text = "秋季特产订单（4/4）",
-		id = 5881,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5881,
 		icon = 12,
 		param = "50003016",
 		show_condition = {
@@ -6514,10 +6514,10 @@ end)()
 	}
 	pg.base.island_interaction[5882] = {
 		text = "佩芮？",
-		id = 5882,
+		groupId = 58,
 		only_self = 0,
 		type = 1,
-		groupId = 58,
+		id = 5882,
 		icon = 9,
 		param = "ISLANDSIDE01610",
 		show_condition = {
@@ -6529,10 +6529,10 @@ end)()
 	}
 	pg.base.island_interaction[5883] = {
 		text = "冬季特产采集（1/7）",
-		id = 5883,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5883,
 		icon = 12,
 		param = "50001029",
 		show_condition = {
@@ -6544,10 +6544,10 @@ end)()
 	}
 	pg.base.island_interaction[5884] = {
 		text = "冬季特产采集（2/7）",
-		id = 5884,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5884,
 		icon = 12,
 		param = "50001030",
 		show_condition = {
@@ -6563,10 +6563,10 @@ end)()
 	}
 	pg.base.island_interaction[5885] = {
 		text = "冬季特产采集（3/7）",
-		id = 5885,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5885,
 		icon = 12,
 		param = "50001031",
 		show_condition = {
@@ -6582,10 +6582,10 @@ end)()
 	}
 	pg.base.island_interaction[5886] = {
 		text = "冬季特产采集（4/7）",
-		id = 5886,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5886,
 		icon = 12,
 		param = "50001032",
 		show_condition = {
@@ -6601,10 +6601,10 @@ end)()
 	}
 	pg.base.island_interaction[5887] = {
 		text = "冬季特产采集（5/7）",
-		id = 5887,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5887,
 		icon = 12,
 		param = "50001033",
 		show_condition = {
@@ -6620,10 +6620,10 @@ end)()
 	}
 	pg.base.island_interaction[5888] = {
 		text = "冬季特产采集（6/7）",
-		id = 5888,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5888,
 		icon = 12,
 		param = "50001034",
 		show_condition = {
@@ -6639,10 +6639,10 @@ end)()
 	}
 	pg.base.island_interaction[5889] = {
 		text = "冬季特产采集（7/7）",
-		id = 5889,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5889,
 		icon = 12,
 		param = "50001035",
 		show_condition = {
@@ -6658,10 +6658,10 @@ end)()
 	}
 	pg.base.island_interaction[5890] = {
 		text = "冬季特产制作（1/7）",
-		id = 5890,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5890,
 		icon = 12,
 		param = "50002029",
 		show_condition = {
@@ -6673,10 +6673,10 @@ end)()
 	}
 	pg.base.island_interaction[5891] = {
 		text = "冬季特产制作（2/7）",
-		id = 5891,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5891,
 		icon = 12,
 		param = "50002030",
 		show_condition = {
@@ -6692,10 +6692,10 @@ end)()
 	}
 	pg.base.island_interaction[5892] = {
 		text = "冬季特产制作（3/7）",
-		id = 5892,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5892,
 		icon = 12,
 		param = "50002031",
 		show_condition = {
@@ -6711,10 +6711,10 @@ end)()
 	}
 	pg.base.island_interaction[5893] = {
 		text = "冬季特产制作（4/7）",
-		id = 5893,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5893,
 		icon = 12,
 		param = "50002032",
 		show_condition = {
@@ -6730,10 +6730,10 @@ end)()
 	}
 	pg.base.island_interaction[5894] = {
 		text = "冬季特产制作（5/7）",
-		id = 5894,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5894,
 		icon = 12,
 		param = "50002033",
 		show_condition = {
@@ -6749,10 +6749,10 @@ end)()
 	}
 	pg.base.island_interaction[5895] = {
 		text = "冬季特产制作（6/7）",
-		id = 5895,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5895,
 		icon = 12,
 		param = "50002034",
 		show_condition = {
@@ -6768,10 +6768,10 @@ end)()
 	}
 	pg.base.island_interaction[5896] = {
 		text = "冬季特产制作（7/7）",
-		id = 5896,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5896,
 		icon = 12,
 		param = "50002035",
 		show_condition = {
@@ -6787,10 +6787,10 @@ end)()
 	}
 	pg.base.island_interaction[5897] = {
 		text = "冬季特产订单（1/4）",
-		id = 5897,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5897,
 		icon = 12,
 		param = "50003017",
 		show_condition = {
@@ -6802,10 +6802,10 @@ end)()
 	}
 	pg.base.island_interaction[5898] = {
 		text = "冬季特产订单（2/4）",
-		id = 5898,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5898,
 		icon = 12,
 		param = "50003018",
 		show_condition = {
@@ -6821,10 +6821,10 @@ end)()
 	}
 	pg.base.island_interaction[5899] = {
 		text = "冬季特产订单（3/4）",
-		id = 5899,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5899,
 		icon = 12,
 		param = "50003019",
 		show_condition = {
@@ -6840,10 +6840,10 @@ end)()
 	}
 	pg.base.island_interaction[5900] = {
 		text = "冬季特产订单（4/4）",
-		id = 5900,
+		groupId = 58,
 		only_self = 0,
 		type = 12,
-		groupId = 58,
+		id = 5900,
 		icon = 12,
 		param = "50003020",
 		show_condition = {
@@ -6859,10 +6859,10 @@ end)()
 	}
 	pg.base.island_interaction[58000] = {
 		text = "佩芮？",
-		id = 58000,
+		groupId = 58,
 		only_self = 0,
 		type = 1,
-		groupId = 58,
+		id = 58000,
 		icon = 9,
 		param = "ISLANDSIDE01611",
 		show_condition = {
@@ -6874,10 +6874,10 @@ end)()
 	}
 	pg.base.island_interaction[5901] = {
 		text = "你又有什么鬼点子？",
-		id = 5901,
+		groupId = 59,
 		only_self = 0,
 		type = 1,
-		groupId = 59,
+		id = 5901,
 		icon = 7,
 		param = "ISLAND1001044",
 		show_condition = {
@@ -6889,10 +6889,10 @@ end)()
 	}
 	pg.base.island_interaction[5902] = {
 		text = "这些够了吧？",
-		id = 5902,
+		groupId = 59,
 		only_self = 0,
 		type = 7,
-		groupId = 59,
+		id = 5902,
 		icon = 7,
 		param = "10004020",
 		show_condition = {
@@ -6904,20 +6904,20 @@ end)()
 	}
 	pg.base.island_interaction[6001] = {
 		text = "交谈",
-		id = 6001,
+		groupId = 60,
 		only_self = 0,
 		type = 1,
-		groupId = 60,
+		id = 6001,
 		icon = 1,
 		param = "ISLANDTALK10091",
 		show_condition = {}
 	}
 	pg.base.island_interaction[6002] = {
 		text = "管理工厂",
-		id = 6002,
+		groupId = 60,
 		only_self = 0,
 		type = 22,
-		groupId = 60,
+		id = 6002,
 		icon = 1,
 		param = "61",
 		show_condition = {
@@ -6929,10 +6929,10 @@ end)()
 	}
 	pg.base.island_interaction[6101] = {
 		text = "木料加工设备",
-		id = 6101,
+		groupId = 61,
 		only_self = 0,
 		type = 6,
-		groupId = 61,
+		id = 6101,
 		icon = 15,
 		param = {
 			"IslandRoleDelegationPage",
@@ -6947,10 +6947,10 @@ end)()
 	}
 	pg.base.island_interaction[6102] = {
 		text = "工业生产设备",
-		id = 6102,
+		groupId = 61,
 		only_self = 0,
 		type = 6,
-		groupId = 61,
+		id = 6102,
 		icon = 15,
 		param = {
 			"IslandRoleDelegationPage",
@@ -6965,10 +6965,10 @@ end)()
 	}
 	pg.base.island_interaction[6103] = {
 		text = "电子加工设备",
-		id = 6103,
+		groupId = 61,
 		only_self = 0,
 		type = 6,
-		groupId = 61,
+		id = 6103,
 		icon = 15,
 		param = {
 			"IslandRoleDelegationPage",
@@ -6983,10 +6983,10 @@ end)()
 	}
 	pg.base.island_interaction[6104] = {
 		text = "手工制作设备",
-		id = 6104,
+		groupId = 61,
 		only_self = 0,
 		type = 6,
-		groupId = 61,
+		id = 6104,
 		icon = 15,
 		param = {
 			"IslandRoleDelegationPage",
@@ -7001,10 +7001,10 @@ end)()
 	}
 	pg.base.island_interaction[6105] = {
 		text = "返回",
-		id = 6105,
+		groupId = 61,
 		only_self = 0,
 		type = 22,
-		groupId = 61,
+		id = 6105,
 		icon = 17,
 		param = "60",
 		show_condition = {
@@ -7016,10 +7016,10 @@ end)()
 	}
 	pg.base.island_interaction[6201] = {
 		text = "抚摸",
-		id = 6201,
+		groupId = 62,
 		only_self = 0,
 		type = 3,
-		groupId = 62,
+		id = 6201,
 		icon = 1,
 		param = {
 			0,
@@ -7029,10 +7029,10 @@ end)()
 	}
 	pg.base.island_interaction[6301] = {
 		text = "有鱼餐馆",
-		id = 6301,
+		groupId = 63,
 		only_self = 0,
 		type = 6,
-		groupId = 63,
+		id = 6301,
 		icon = 16,
 		param = {
 			"IslandRestaurantPage",
@@ -7047,10 +7047,10 @@ end)()
 	}
 	pg.base.island_interaction[6302] = {
 		text = "白熊饮品",
-		id = 6302,
+		groupId = 63,
 		only_self = 0,
 		type = 6,
-		groupId = 63,
+		id = 6302,
 		icon = 16,
 		param = {
 			"IslandRestaurantPage",
@@ -7065,10 +7065,10 @@ end)()
 	}
 	pg.base.island_interaction[6303] = {
 		text = "啾啾简餐",
-		id = 6303,
+		groupId = 63,
 		only_self = 0,
 		type = 6,
-		groupId = 63,
+		id = 6303,
 		icon = 16,
 		param = {
 			"IslandRestaurantPage",
@@ -7083,10 +7083,10 @@ end)()
 	}
 	pg.base.island_interaction[6304] = {
 		text = "乌鱼烤肉",
-		id = 6304,
+		groupId = 63,
 		only_self = 0,
 		type = 6,
-		groupId = 63,
+		id = 6304,
 		icon = 16,
 		param = {
 			"IslandRestaurantPage",
@@ -7101,20 +7101,20 @@ end)()
 	}
 	pg.base.island_interaction[6305] = {
 		text = "返回",
-		id = 6305,
+		groupId = 63,
 		only_self = 0,
 		type = 22,
-		groupId = 63,
+		id = 6305,
 		icon = 17,
 		param = "45",
 		show_condition = {}
 	}
 	pg.base.island_interaction[6401] = {
 		text = "收集蜂巢",
-		id = 6401,
+		groupId = 64,
 		only_self = 0,
 		type = 1,
-		groupId = 64,
+		id = 6401,
 		icon = 7,
 		param = "ISLAND1001037_1",
 		show_condition = {
@@ -7126,10 +7126,10 @@ end)()
 	}
 	pg.base.island_interaction[6501] = {
 		text = "那声音是……",
-		id = 6501,
+		groupId = 65,
 		only_self = 0,
 		type = 1,
-		groupId = 65,
+		id = 6501,
 		icon = 9,
 		param = "ISLANDSIDE00510",
 		show_condition = {
@@ -7141,10 +7141,10 @@ end)()
 	}
 	pg.base.island_interaction[6601] = {
 		text = "就是这里了？",
-		id = 6601,
+		groupId = 66,
 		only_self = 0,
 		type = 1,
-		groupId = 66,
+		id = 6601,
 		icon = 9,
 		param = "ISLANDSIDE00602",
 		show_condition = {
@@ -7156,10 +7156,10 @@ end)()
 	}
 	pg.base.island_interaction[6602] = {
 		text = "观察痕迹",
-		id = 6602,
+		groupId = 66,
 		only_self = 0,
 		type = 1,
-		groupId = 66,
+		id = 6602,
 		icon = 9,
 		param = "ISLANDSIDE00603",
 		show_condition = {
@@ -7171,10 +7171,10 @@ end)()
 	}
 	pg.base.island_interaction[6603] = {
 		text = "抓住咩咩羊",
-		id = 6603,
+		groupId = 66,
 		only_self = 0,
 		type = 1,
-		groupId = 66,
+		id = 6603,
 		icon = 9,
 		param = "ISLANDSIDE00605",
 		show_condition = {
@@ -7186,10 +7186,10 @@ end)()
 	}
 	pg.base.island_interaction[6701] = {
 		text = "牵羊",
-		id = 6701,
+		groupId = 67,
 		only_self = 0,
 		type = 3,
-		groupId = 67,
+		id = 6701,
 		icon = 9,
 		param = {
 			0,
@@ -7204,10 +7204,10 @@ end)()
 	}
 	pg.base.island_interaction[6801] = {
 		text = "牵羊",
-		id = 6801,
+		groupId = 68,
 		only_self = 0,
 		type = 3,
-		groupId = 68,
+		id = 6801,
 		icon = 9,
 		param = {
 			0,
@@ -7222,10 +7222,10 @@ end)()
 	}
 	pg.base.island_interaction[6901] = {
 		text = "牵羊",
-		id = 6901,
+		groupId = 69,
 		only_self = 0,
 		type = 3,
-		groupId = 69,
+		id = 6901,
 		icon = 9,
 		param = {
 			0,
@@ -7240,10 +7240,10 @@ end)()
 	}
 	pg.base.island_interaction[7001] = {
 		text = "拆除蜂巢",
-		id = 7001,
+		groupId = 70,
 		only_self = 0,
 		type = 3,
-		groupId = 70,
+		id = 7001,
 		icon = 9,
 		param = {
 			0,
@@ -7258,10 +7258,10 @@ end)()
 	}
 	pg.base.island_interaction[7002] = {
 		text = "拆除蜂巢",
-		id = 7002,
+		groupId = 70,
 		only_self = 0,
 		type = 3,
-		groupId = 70,
+		id = 7002,
 		icon = 9,
 		param = {
 			0,
@@ -7276,10 +7276,10 @@ end)()
 	}
 	pg.base.island_interaction[7003] = {
 		text = "拆除蜂巢",
-		id = 7003,
+		groupId = 70,
 		only_self = 0,
 		type = 3,
-		groupId = 70,
+		id = 7003,
 		icon = 9,
 		param = {
 			0,
@@ -7294,10 +7294,10 @@ end)()
 	}
 	pg.base.island_interaction[7004] = {
 		text = "这里面……好像有什么声音？",
-		id = 7004,
+		groupId = 70,
 		only_self = 0,
 		type = 11,
-		groupId = 70,
+		id = 7004,
 		icon = 9,
 		param = "20007001",
 		show_condition = {
@@ -7309,10 +7309,10 @@ end)()
 	}
 	pg.base.island_interaction[7005] = {
 		text = "你好？",
-		id = 7005,
+		groupId = 70,
 		only_self = 0,
 		type = 11,
-		groupId = 70,
+		id = 7005,
 		icon = 9,
 		param = "20007002",
 		show_condition = {
@@ -7324,10 +7324,10 @@ end)()
 	}
 	pg.base.island_interaction[7006] = {
 		text = "是哪里还有声音？",
-		id = 7006,
+		groupId = 70,
 		only_self = 0,
 		type = 11,
-		groupId = 70,
+		id = 7006,
 		icon = 9,
 		param = "20007003",
 		show_condition = {
@@ -7339,10 +7339,10 @@ end)()
 	}
 	pg.base.island_interaction[7007] = {
 		text = "是你在叫我？",
-		id = 7007,
+		groupId = 70,
 		only_self = 0,
 		type = 11,
-		groupId = 70,
+		id = 7007,
 		icon = 9,
 		param = "20007004",
 		show_condition = {
@@ -7354,10 +7354,10 @@ end)()
 	}
 	pg.base.island_interaction[7008] = {
 		text = "现在怎么样？",
-		id = 7008,
+		groupId = 70,
 		only_self = 0,
 		type = 12,
-		groupId = 70,
+		id = 7008,
 		icon = 9,
 		param = "20007001",
 		show_condition = {
@@ -7371,10 +7371,10 @@ end)()
 ;(function()
 	pg.base.island_interaction[7009] = {
 		text = "现在应该没有声音了吧？",
-		id = 7009,
+		groupId = 70,
 		only_self = 0,
 		type = 12,
-		groupId = 70,
+		id = 7009,
 		icon = 9,
 		param = "20007002",
 		show_condition = {
@@ -7386,10 +7386,10 @@ end)()
 	}
 	pg.base.island_interaction[7010] = {
 		text = "现在岛上的蜂巢都没了……",
-		id = 7010,
+		groupId = 70,
 		only_self = 0,
 		type = 12,
-		groupId = 70,
+		id = 7010,
 		icon = 9,
 		param = "20007003",
 		show_condition = {
@@ -7401,10 +7401,10 @@ end)()
 	}
 	pg.base.island_interaction[7011] = {
 		text = "寻找蜂蜜水配方",
-		id = 7011,
+		groupId = 70,
 		only_self = 0,
 		type = 1,
-		groupId = 70,
+		id = 7011,
 		icon = 9,
 		param = "ISLANDSIDE00709",
 		show_condition = {
@@ -7416,10 +7416,10 @@ end)()
 	}
 	pg.base.island_interaction[7012] = {
 		text = "寻找迷迭香",
-		id = 7012,
+		groupId = 70,
 		only_self = 0,
 		type = 3,
-		groupId = 70,
+		id = 7012,
 		icon = 9,
 		param = {
 			0,
@@ -7434,10 +7434,10 @@ end)()
 	}
 	pg.base.island_interaction[7013] = {
 		text = "我带来了独特的蜂蜜水！",
-		id = 7013,
+		groupId = 70,
 		only_self = 0,
 		type = 1,
-		groupId = 70,
+		id = 7013,
 		icon = 9,
 		param = "ISLANDSIDE00715",
 		show_condition = {
@@ -7449,10 +7449,10 @@ end)()
 	}
 	pg.base.island_interaction[7101] = {
 		text = "{namecode:98:明石}，你要的东西运到了",
-		id = 7101,
+		groupId = 71,
 		only_self = 0,
 		type = 1,
-		groupId = 71,
+		id = 7101,
 		icon = 9,
 		param = "ISLANDSIDE00904",
 		show_condition = {
@@ -7464,10 +7464,10 @@ end)()
 	}
 	pg.base.island_interaction[7201] = {
 		text = "施肥",
-		id = 7201,
+		groupId = 72,
 		only_self = 0,
 		type = 3,
-		groupId = 72,
+		id = 7201,
 		icon = 9,
 		param = {
 			0,
@@ -7482,10 +7482,10 @@ end)()
 	}
 	pg.base.island_interaction[7202] = {
 		text = "添加土壤防虫剂",
-		id = 7202,
+		groupId = 72,
 		only_self = 0,
 		type = 3,
-		groupId = 72,
+		id = 7202,
 		icon = 9,
 		param = {
 			0,
@@ -7500,10 +7500,10 @@ end)()
 	}
 	pg.base.island_interaction[7301] = {
 		text = "寻找肥料",
-		id = 7301,
+		groupId = 73,
 		only_self = 0,
 		type = 1,
-		groupId = 73,
+		id = 7301,
 		icon = 9,
 		param = "ISLANDSIDE01305",
 		show_condition = {
@@ -7515,10 +7515,10 @@ end)()
 	}
 	pg.base.island_interaction[7401] = {
 		text = "这里……",
-		id = 7401,
+		groupId = 74,
 		only_self = 0,
 		type = 1,
-		groupId = 74,
+		id = 7401,
 		icon = 9,
 		param = "ISLANDSIDE00202",
 		show_condition = {
@@ -7530,10 +7530,10 @@ end)()
 	}
 	pg.base.island_interaction[7501] = {
 		text = "调查木材",
-		id = 7501,
+		groupId = 75,
 		only_self = 0,
 		type = 1,
-		groupId = 75,
+		id = 7501,
 		icon = 9,
 		param = "ISLANDSIDE00506",
 		show_condition = {
@@ -7545,20 +7545,20 @@ end)()
 	}
 	pg.base.island_interaction[7601] = {
 		text = "前往港口",
-		id = 7601,
+		groupId = 76,
 		only_self = 0,
 		type = 24,
-		groupId = 76,
+		id = 7601,
 		icon = 5,
 		param = "10020001",
 		show_condition = {}
 	}
 	pg.base.island_interaction[7701] = {
 		text = "前往栖风原野",
-		id = 7701,
+		groupId = 77,
 		only_self = 0,
 		type = 24,
-		groupId = 77,
+		id = 7701,
 		icon = 5,
 		param = "10040024",
 		show_condition = {
@@ -7570,10 +7570,10 @@ end)()
 	}
 	pg.base.island_interaction[7702] = {
 		text = "前往晨露农场",
-		id = 7702,
+		groupId = 77,
 		only_self = 0,
 		type = 24,
-		groupId = 77,
+		id = 7702,
 		icon = 5,
 		param = "10010064",
 		show_condition = {
@@ -7585,10 +7585,10 @@ end)()
 	}
 	pg.base.island_interaction[7801] = {
 		text = "交谈",
-		id = 7801,
+		groupId = 78,
 		only_self = 0,
 		type = 1,
-		groupId = 78,
+		id = 7801,
 		icon = 1,
 		param = "ISLANDTALK10131_1",
 		show_condition = {
@@ -7600,10 +7600,10 @@ end)()
 	}
 	pg.base.island_interaction[7802] = {
 		text = "玛丽……你怎么在这里……",
-		id = 7802,
+		groupId = 78,
 		only_self = 0,
 		type = 21,
-		groupId = 78,
+		id = 7802,
 		icon = 7,
 		param = "ISLANDPERFORMANCE10",
 		show_condition = {
@@ -7615,10 +7615,10 @@ end)()
 	}
 	pg.base.island_interaction[7803] = {
 		text = "这就是宝藏？",
-		id = 7803,
+		groupId = 78,
 		only_self = 0,
 		type = 12,
-		groupId = 78,
+		id = 7803,
 		icon = 7,
 		param = "10002280",
 		show_condition = {
@@ -7630,10 +7630,10 @@ end)()
 	}
 	pg.base.island_interaction[7804] = {
 		text = "玛丽，我拿到了。",
-		id = 7804,
+		groupId = 78,
 		only_self = 0,
 		type = 12,
-		groupId = 78,
+		id = 7804,
 		icon = 7,
 		param = "10002290",
 		show_condition = {
@@ -7645,10 +7645,10 @@ end)()
 	}
 	pg.base.island_interaction[7901] = {
 		text = "交谈",
-		id = 7901,
+		groupId = 79,
 		only_self = 0,
 		type = 1,
-		groupId = 79,
+		id = 7901,
 		icon = 1,
 		param = "ISLANDTALK10131_2",
 		show_condition = {
@@ -7660,10 +7660,10 @@ end)()
 	}
 	pg.base.island_interaction[7902] = {
 		text = "玛丽……你怎么在这里……",
-		id = 7902,
+		groupId = 79,
 		only_self = 0,
 		type = 21,
-		groupId = 79,
+		id = 7902,
 		icon = 7,
 		param = "ISLANDPERFORMANCE10",
 		show_condition = {
@@ -7675,10 +7675,10 @@ end)()
 	}
 	pg.base.island_interaction[7903] = {
 		text = "这就是宝藏？",
-		id = 7903,
+		groupId = 79,
 		only_self = 0,
 		type = 12,
-		groupId = 79,
+		id = 7903,
 		icon = 7,
 		param = "10002280",
 		show_condition = {
@@ -7690,10 +7690,10 @@ end)()
 	}
 	pg.base.island_interaction[7904] = {
 		text = "玛丽，我拿到了。",
-		id = 7904,
+		groupId = 79,
 		only_self = 0,
 		type = 12,
-		groupId = 79,
+		id = 7904,
 		icon = 7,
 		param = "10002290",
 		show_condition = {
@@ -7705,20 +7705,20 @@ end)()
 	}
 	pg.base.island_interaction[8001] = {
 		text = "交谈",
-		id = 8001,
+		groupId = 80,
 		only_self = 0,
 		type = 1,
-		groupId = 80,
+		id = 8001,
 		icon = 1,
 		param = "ISLANDTALK10181",
 		show_condition = {}
 	}
 	pg.base.island_interaction[8002] = {
 		text = "管理渔场",
-		id = 8002,
+		groupId = 80,
 		only_self = 0,
 		type = 6,
-		groupId = 80,
+		id = 8002,
 		icon = 15,
 		param = {
 			"IslandRoleDelegationPage",
@@ -7733,10 +7733,10 @@ end)()
 	}
 	pg.base.island_interaction[8003] = {
 		text = "鱼肉加工",
-		id = 8003,
+		groupId = 80,
 		only_self = 0,
 		type = 6,
-		groupId = 80,
+		id = 8003,
 		icon = 15,
 		param = {
 			"IslandExchangePage",
@@ -7753,10 +7753,10 @@ end)()
 	}
 	pg.base.island_interaction[8004] = {
 		text = "查看渔具商店",
-		id = 8004,
+		groupId = 80,
 		only_self = 0,
 		type = 6,
-		groupId = 80,
+		id = 8004,
 		icon = 15,
 		param = {
 			"IslandShopPage",
@@ -7780,10 +7780,10 @@ end)()
 	}
 	pg.base.island_interaction[8005] = {
 		text = "布莉缇？",
-		id = 8005,
+		groupId = 80,
 		only_self = 0,
 		type = 1,
-		groupId = 80,
+		id = 8005,
 		icon = 9,
 		param = "ISLANDSIDE01604",
 		show_condition = {
@@ -7795,10 +7795,10 @@ end)()
 	}
 	pg.base.island_interaction[8006] = {
 		text = "布莉缇！",
-		id = 8006,
+		groupId = 80,
 		only_self = 0,
 		type = 12,
-		groupId = 80,
+		id = 8006,
 		icon = 9,
 		param = "20016002",
 		show_condition = {
@@ -7810,10 +7810,10 @@ end)()
 	}
 	pg.base.island_interaction[8101] = {
 		text = "解锁渔场",
-		id = 8101,
+		groupId = 81,
 		only_self = 0,
 		type = 12,
-		groupId = 81,
+		id = 8101,
 		icon = 9,
 		param = "20016003",
 		show_condition = {
@@ -7825,20 +7825,20 @@ end)()
 	}
 	pg.base.island_interaction[8201] = {
 		text = "交谈",
-		id = 8201,
+		groupId = 82,
 		only_self = 0,
 		type = 1,
-		groupId = 82,
+		id = 8201,
 		icon = 1,
 		param = "ISLANDTALK10151",
 		show_condition = {}
 	}
 	pg.base.island_interaction[8202] = {
 		text = "珍珠售卖",
-		id = 8202,
+		groupId = 82,
 		only_self = 1,
 		type = 6,
-		groupId = 82,
+		id = 8202,
 		icon = 15,
 		param = {
 			"IslandTradePage",
@@ -7853,30 +7853,30 @@ end)()
 	}
 	pg.base.island_interaction[8301] = {
 		text = "交互",
-		id = 8301,
+		groupId = 83,
 		only_self = 1,
 		type = 4,
-		groupId = 83,
+		id = 8301,
 		icon = 5,
 		param = "1",
 		show_condition = {}
 	}
 	pg.base.island_interaction[8401] = {
 		text = "交互",
-		id = 8401,
+		groupId = 84,
 		only_self = 1,
 		type = 4,
-		groupId = 84,
+		id = 8401,
 		icon = 5,
 		param = "2",
 		show_condition = {}
 	}
 	pg.base.island_interaction[8501] = {
 		text = "交互",
-		id = 8501,
+		groupId = 85,
 		only_self = 1,
 		type = 4,
-		groupId = 85,
+		id = 8501,
 		icon = 5,
 		param = "3",
 		show_condition = {}

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"夏日重建！海岛别墅度假计划！\n\n<size=45>重建！蒸蒸日上的码头</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
-			say = "海浪轻轻拍打着新鲜加固过的堤岸，修复完毕的码头在阳光下闪闪发亮。",
 			bgm = "story-villaisland-light",
+			say = "海浪轻轻拍打着新鲜加固过的堤岸，修复完毕的码头在阳光下闪闪发亮。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "突堤表层的灰色混凝土看似单调，但只要走近了，就能在道路上发现几处油漆未干的可爱爪印。",
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "远方，几艘来自港区的物资运输船正缓缓越过海平线。",
@@ -74,27 +74,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_539",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_539",
 			say = "透过望远镜，几道身影以毫厘之差咬住彼此的航迹，在运输船前方展开一场惊心动魄的贴身竞速。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -105,10 +105,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301290,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "——呀哈，超过瘾~！！",
 			typewriter = {
 				speed = 0.05,
@@ -145,10 +145,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那就让你们见识一下吧——在绝对的速度面前，任何技巧都是徒劳的。",
 			typewriter = {
 				speed = 0.05,
@@ -159,10 +159,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301290,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呀哈哈哈，时代早就变啦！就让{namecode:18:岛风}开创新时代的里程碑吧——呜哇！",
 			typewriter = {
 				speed = 0.05,
@@ -186,26 +186,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……这应该就是在度假吧，说好的“迎接运输船”呢？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -239,8 +239,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			hidePaintObj = true,
 			say = "这么想着，就在不知不觉间走到了人群稠密的海岸边。",
@@ -250,8 +250,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			hidePaintObj = true,
 			say = "新区域的重建规划尚未确立，互相熟悉的少女们凑在一起闲聊着。",
@@ -287,8 +287,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			hidePaintObj = true,
 			say = "——几乎每个人手中，都捧着一杯印着绿色猫猫头商标的果汁饮料。",
@@ -340,10 +340,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:98:明石}的摊位是为了满足大家的需求而存在的，这明明是在做慈善喵！",
 			typewriter = {
 				speed = 0.05,
@@ -364,12 +364,12 @@ return {
 			}
 		},
 		{
-			actor = 202111,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202111,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咦……薯条全部不见了？！发生了什么！",
 			typewriter = {
 				speed = 0.05,
@@ -400,8 +400,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			hidePaintObj = true,
 			say = "就这样在轻松惬意的氛围中休息了一会儿。",
@@ -414,10 +414,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，你露出了一副很有成就感的表情啊。",
 			typewriter = {
 				speed = 0.05,
@@ -428,10 +428,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "看着一片废墟似的码头区变成了现在的样子，是不是很能激发人的干劲呢？",
 			typewriter = {
 				speed = 0.05,
@@ -439,8 +439,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_701",
 			hidePaintObj = true,
 			say = "孟菲斯将一杯猫猫头出品的菠萝椰子汁推了过来。",
@@ -479,10 +479,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官快点喝掉吧，这样我才好心安理得地继续和你商量接下来的工作~",
 			typewriter = {
 				speed = 0.05,
@@ -559,10 +559,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "因此我的建议是，接下来优先修缮别墅居住区。",
 			typewriter = {
 				speed = 0.05,
@@ -573,10 +573,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "首先住到了别墅里面，大家才有心情度假……也有动力去完成后面的重建工作嘛。",
 			typewriter = {
 				speed = 0.05,
@@ -587,10 +587,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "另外，别墅和码头之间的道路也已经清理完成，现在可以正常通行了。",
 			typewriter = {
 				speed = 0.05,
@@ -601,10 +601,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_701",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们先过去看看别墅那边的状况吧，指挥官~",
 			typewriter = {
 				speed = 0.05,
@@ -612,8 +612,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

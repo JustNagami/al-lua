@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_706",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "在一片朦胧的意识中，我隐约感觉到，有什么温热而柔软的东西轻轻贴着脸颊。",
+			bgName = "star_level_bg_706",
 			bgm = "story-richang-light",
+			say = "在一片朦胧的意识中，我隐约感觉到，有什么温热而柔软的东西轻轻贴着脸颊。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "耳边还传来微弱而规律的呼吸声，带着午后面包里残留的甜香。",
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "我慢慢睁开双眼，伏尔加低着头，细密的睫毛在微阖的眼睑下投出温柔的阴影。",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "我撑着长椅，正想轻轻坐起身。伏尔加也被这细微的动静惊醒，揉了揉惺忪的睡眼。",
@@ -129,8 +129,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "伏尔加茫然地看了看周围。四周依然安静，仿佛什么都没有变过，让人产生了时间为此刻停驻的错觉。",
@@ -156,10 +156,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我看看……",
 			typewriter = {
 				speed = 0.05,
@@ -248,10 +248,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "刚刚好？",
 			typewriter = {
 				speed = 0.05,
@@ -272,8 +272,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "我张开双臂，舒展地拉伸了一下身体。",
@@ -312,10 +312,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官终于明白这一点了~看来伏尔加的“健康任务”还是很有成效的呢。",
 			typewriter = {
 				speed = 0.05,
@@ -326,10 +326,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "虽然没有完全按照我预想计划执行就是了……呜……",
 			typewriter = {
 				speed = 0.05,
@@ -366,10 +366,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……",
 			typewriter = {
 				speed = 0.05,
@@ -393,10 +393,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔……但上午去的面包店明明是我自己喜欢的地方……",
 			typewriter = {
 				speed = 0.05,
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "伏尔加歪着头，似乎还是没有完全明白我的意思。",
@@ -454,8 +454,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "拂面而过的微风轻轻掠起伏尔加的发梢，也让她的脸颊染上了一抹柔和的红晕。",
@@ -468,10 +468,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "能听到指挥官这么说，伏尔加真的好开心呀……",
 			typewriter = {
 				speed = 0.05,
@@ -492,8 +492,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "短暂的沉默后，她重新转过脸，认真地注视着我。",
@@ -506,10 +506,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过……只要指挥官喜欢的话，以后无论什么时候累了，都可以来伏尔加身边休息哦~",
 			typewriter = {
 				speed = 0.05,
@@ -520,10 +520,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "万一……不对，没有万一，请指挥官以后也一直一直依靠着伏尔加吧！",
 			typewriter = {
 				speed = 0.05,
@@ -547,10 +547,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯！",
 			typewriter = {
 				speed = 0.05,
@@ -587,10 +587,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咦？可以吗？",
 			typewriter = {
 				speed = 0.05,
@@ -614,10 +614,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……我想想……",
 			typewriter = {
 				speed = 0.05,
@@ -628,10 +628,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只要是指挥官做的，我都喜欢~",
 			typewriter = {
 				speed = 0.05,
@@ -655,10 +655,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_706",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 707010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好~",
 			typewriter = {
 				speed = 0.05,
@@ -666,8 +666,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "站在被阳光晒得热热的石子路上，伏尔加自然而然地放慢了脚步，轻轻挽住了我的手臂。",
@@ -677,8 +677,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_706",
 			hidePaintObj = true,
 			say = "我们并肩踏上归途，依偎在一起的影子比脚步更早落向前方。",

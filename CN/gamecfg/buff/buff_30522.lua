@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 30522
+				skill_id = 30522,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -24,14 +24,14 @@ return {
 		}
 	},
 	{},
-	init_effect = "",
-	name = "专属弹幕",
 	time = 0,
-	color = "red",
+	name = "专属弹幕",
+	init_effect = "",
+	id = 30522,
 	picture = "",
 	desc = "上浮时，触发专属弹幕",
 	stack = 1,
-	id = 30522,
+	color = "red",
 	icon = 30520,
 	last_effect = ""
 }

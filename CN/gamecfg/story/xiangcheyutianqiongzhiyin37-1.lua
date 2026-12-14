@@ -6,20 +6,20 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "bg_tianqiong_5",
-			actor = 900478,
 			dir = 1,
+			bgName = "bg_tianqiong_5",
+			bgm = "battle-thechariotVII",
+			actor = 900478,
 			nameColor = "#A9F548FF",
 			say = "豁……密密麻麻的还真不少。",
-			bgm = "battle-thechariotVII",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0

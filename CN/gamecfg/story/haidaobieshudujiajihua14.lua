@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_villaisland_cg1",
+			bgm = "story-villaisland-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "来到了室外娱乐区新建的网球场，发现这里正在进行激烈的网球比赛。",
-			bgm = "story-villaisland-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "马可波罗",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "巴尔的摩",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			say = "巴尔的摩不语，只是一昧地扣杀，转眼间又拿下一分。",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "马可波罗",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克莱蒙梭",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "马可波罗",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克莱蒙梭",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -119,8 +119,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "马可波罗",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "马可波罗",
+			side = 2,
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_villaisland_cg1",
 			hidePaintObj = true,
 			say = "就在克莱蒙梭上场后，巴尔的摩身旁的布莱默顿开始有意地抢占位置，默契地与克莱蒙梭打着来回。",
@@ -167,27 +167,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_518",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_518",
 			say = "一轮结束，四人都坐到了我旁边休息。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -211,10 +211,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，没错，什么都逃不过指挥官的观察呢。",
 			typewriter = {
 				speed = 0.05,
@@ -225,10 +225,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "在这次的新规则里，获胜者只会有一人——也就是打出得分球最多的人。",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一边要注意对方的进攻，一边又要注意友方的得分。表面处在2v2的对抗赛，实际却没有友军。这样才更有意思吧？",
 			typewriter = {
 				speed = 0.05,
@@ -279,10 +279,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "说起来，既然指挥官来观赛了……",
 			typewriter = {
 				speed = 0.05,
@@ -293,10 +293,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那这场四人对抗赛的获胜者，能不能向指挥官讨取一个不过分的奖励呢？",
 			typewriter = {
 				speed = 0.05,
@@ -320,10 +320,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官可是最重要的决定性因素呢，呵呵~",
 			typewriter = {
 				speed = 0.05,
@@ -344,27 +344,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_518",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_518",
 			say = "随着第二轮比赛的进行，逐渐熟练的马可·波罗也找到了节奏，抓住三人体力不济的机会追击了几分。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -372,8 +372,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "而巴尔的摩则一直保持着第一轮那几分的领先直到比赛结束，其他三人的分数始终未能超过她。",
@@ -412,10 +412,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "失算了，敌人的技巧远超我的预期……呵呵，果然，一个小的判断错误就会导致满盘皆输啊……",
 			typewriter = {
 				speed = 0.05,
@@ -435,8 +435,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "与另外三人略带遗憾的表情不同，以实力夺取冠军的巴尔的摩……她的视线则始终没有离开我。",
@@ -449,10 +449,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103162,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "获胜者是我。",
 			typewriter = {
 				speed = 0.05,
@@ -463,10 +463,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103162,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，我可以向你提出我想要的奖励了吧？",
 			typewriter = {
 				speed = 0.05,
@@ -487,10 +487,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103162,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼……比赛结束得太快了，现在的手感依旧很火热啊。",
 			typewriter = {
 				speed = 0.05,
@@ -501,10 +501,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 103162,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，你来陪我再打一场吧！",
 			typewriter = {
 				speed = 0.05,
@@ -525,8 +525,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "之后和巴尔的摩大战了三百回合！！！……当然是不可能的。",
@@ -536,8 +536,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "不过，应该足够让巴尔的摩感到满足了……吧？",

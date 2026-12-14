@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,19 +18,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_665",
-			say = "刚走进下一处演出场地，一支箭便“嗖——”地擦过我的脸颊，钉入身后的木柱。",
 			bgm = "theme-magicalnight-mystic",
+			say = "刚走进下一处演出场地，一支箭便“嗖——”地擦过我的脸颊，钉入身后的木柱。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -43,9 +43,9 @@ return {
 			bgName = "star_level_bg_665",
 			spine = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 806021,
 			actorName = "？？？",
+			actor = 806021,
+			nameColor = "#A9F548FF",
 			say = "哇啊！{playername}！对不起对不起！没射到你吧？！",
 			typewriter = {
 				speed = 0.05,
@@ -93,10 +93,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "？？？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "没事，只是差了一点。",
 			typewriter = {
 				speed = 0.05,
@@ -119,12 +119,12 @@ return {
 			}
 		},
 		{
-			actor = 806021,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_665",
-			spine = true,
-			dir = 1,
 			factiontag = "杂技表演艺术家",
+			dir = 1,
+			actor = 806021,
 			nameColor = "#A9F548FF",
 			say = "对了，{playername}！快过来帮帮我！就像以前那样！",
 			typewriter = {
@@ -138,10 +138,10 @@ return {
 			bgName = "star_level_bg_665",
 			spine = true,
 			factiontag = "？？？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "就像之前那样？",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "？？？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "嗯，很厉害。",
 			typewriter = {
 				speed = 0.05,
@@ -285,14 +285,14 @@ return {
 			}
 		},
 		{
-			actor = 806021,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 806021,
 			nameColor = "#A9F548FF",
 			say = "听到夸奖，她脸上的笑容更加灿烂，随后忽然收紧了怀抱，似乎想起了什么。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -395,10 +395,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "？？？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……那个人，是我？",
 			typewriter = {
 				speed = 0.05,
@@ -562,10 +562,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "马戏团团长",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……跟我来。",
 			typewriter = {
 				speed = 0.05,
@@ -594,10 +594,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "马戏团团长",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "去大门那边，带上所有人。",
 			typewriter = {
 				speed = 0.05,
@@ -626,10 +626,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "马戏团团长",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "对。然后——",
 			typewriter = {
 				speed = 0.05,
@@ -643,10 +643,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "马戏团团长",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 806021,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "我们一起离开这里。",
 			typewriter = {
 				speed = 0.05,

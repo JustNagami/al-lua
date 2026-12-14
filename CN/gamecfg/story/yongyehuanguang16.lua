@@ -1,17 +1,17 @@
 return {
-	id = "YONGYEHUANGUANG16",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "YONGYEHUANGUANG16",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 202110,
 			nameColor = "#a9f548",
 			side = 2,
-			bgm = "bgm-royalnavy",
 			dir = 1,
 			say = "通讯器有反应了…是支援舰队发来的联络！",
+			bgm = "bgm-royalnavy",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,8 +22,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			nameColor = "#a9f548",
 			dir = 1,
 			say = "电告，包括战列舰{namecode:436}号、{namecode:433}号、{namecode:434}号、{namecode:429}号、{namecode:431}号在内的铁血主力舰队已经完成集结，现在正在向巴伦支海的方向逼近。",
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			nameColor = "#a9f548",
 			dir = 1,
 			say = "主力舰队请按照预定计划所有舰船立刻掉头向西方前进，准备迎击铁血主力舰队。",
@@ -55,8 +55,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205090,
 			dir = 1,
+			actor = 205090,
 			say = "铁血终于还是对运输船团动心了么…让我们等的好久啊！",
 			typewriter = {
 				speed = 0.05,

@@ -7,10 +7,10 @@ var_0_0.SettingsGroupMgr = singletonClass("SettingsGroupMgr")
 local var_0_1 = var_0_0.SettingsGroupMgr
 
 var_0_1.State = {
-	None = 1,
+	Success = 3,
 	Updating = 2,
 	Fail = 4,
-	Success = 3
+	None = 1
 }
 
 function var_0_1.Init(arg_1_0, arg_1_1)

@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_303",
-			say = "展馆内，一扇巨大的门扉前伫立着一道身影。",
 			bgm = "story-egypt-mystic",
+			say = "展馆内，一扇巨大的门扉前伫立着一道身影。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,28 +35,28 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "斯库拉手持镰刀，一袭长袍随风轻摆，散发着优雅而神秘的气息。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "她微微抬起头，目光中带着几分戏谑。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -77,14 +77,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "她突然停顿，嘴角勾起一抹神秘的笑意。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -109,10 +109,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202333,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "这里是……审判之门？",
 			typewriter = {
 				speed = 0.05,
@@ -133,14 +133,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "她轻抚着手中的镰刀，继续说道。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -189,11 +189,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 202333,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "不，我想要经历这场审判。",
 			typewriter = {
 				speed = 0.05,
@@ -235,11 +235,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 202333,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "如果直接通行的话，我会在这扇门后看到什么？",
 			typewriter = {
 				speed = 0.05,
@@ -311,11 +311,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 202333,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "好吧，那我接受审判。",
 			typewriter = {
 				speed = 0.05,
@@ -351,14 +351,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "说完，她闭上眼，挥舞了几下手中的镰刀，似乎是在感受所谓的“灵魂”。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -393,14 +393,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "她睁开眼，冲我露出了一个狡黠的笑。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -411,10 +411,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202333,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……？",
 			typewriter = {
 				speed = 0.05,
@@ -450,14 +450,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "斯库拉的表情重新变得柔和了起来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -524,10 +524,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 202333,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "由我来决定？",
 			typewriter = {
 				speed = 0.05,
@@ -549,14 +549,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "她优雅地行了一礼，镰刀在空中划出一道金色的弧线。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -591,14 +591,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "她的声音突然变得温柔起来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -618,14 +618,14 @@ return {
 			}
 		},
 		{
-			actor = 202333,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 202333,
 			nameColor = "#A9F548FF",
 			say = "她侧身让出一条路，向门扉的方向做出“请”的手势。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "BIHAIGUANGLIN4",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "BIHAIGUANGLIN4",
 	fadein = 1.5,
 	scripts = {
 		{
-			nameColor = "#a9f548",
 			side = 2,
 			bgName = "bg_daofeng_1",
-			say = "随着舰队接近，岛屿的轮廓也变得逐渐清晰起来。",
 			dir = 1,
 			bgmDelay = 1,
 			bgm = "map-longgong",
+			nameColor = "#a9f548",
+			say = "随着舰队接近，岛屿的轮廓也变得逐渐清晰起来。",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_daofeng_1",
 			dir = 1,
 			say = "金碧辉煌的亭台与错综复杂的水道构成一座宛如巨大宫殿群一般的海中都市。",
@@ -48,12 +48,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_daofeng_1",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "{namecode:18}",
+			hidePaintObj = true,
 			say = "真是太壮观了…………{namecode:208}阁下，这究竟是什么啊！",
 			typewriter = {
 				speed = 0.05,
@@ -116,8 +116,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -129,10 +129,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_daofeng_1",
-			hidePaintObj = true,
+			actorName = "{namecode:18}",
 			dir = 1,
 			nameColor = "#a9f548",
-			actorName = "{namecode:18}",
+			hidePaintObj = true,
 			say = "是——{namecode:62}阁下，能听到么？",
 			typewriter = {
 				speed = 0.05,
@@ -161,12 +161,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_daofeng_1",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "{namecode:18}",
+			hidePaintObj = true,
 			say = "是这样，我们在侦察路上发现了一个巨大的奇怪岛屿——",
 			typewriter = {
 				speed = 0.05,
@@ -180,15 +180,15 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "bg_daofeng_2",
-			paintingNoise = true,
 			dir = 1,
+			paintingNoise = true,
+			bgName = "bg_daofeng_2",
 			actor = 303060,
 			nameColor = "#a9f548",
 			say = "情况我都明白了，{namecode:182}大人正在休息，我稍后向她汇报。麻烦各位继续收集情报，不要轻举妄动，{namecode:62}通讯结束。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -216,8 +216,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			actor = 307120,
 			dir = 1,
+			actor = 307120,
 			nameColor = "#a9f548",
 			say = "越叫人不要轻举妄动，越让人有行动的欲望啊！",
 			typewriter = {
@@ -233,10 +233,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 301290,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "我完全明白你的感觉，{namecode:208}阁下！",
 			typewriter = {
 				speed = 0.05,
@@ -251,8 +251,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			actor = 307120,
 			dir = 1,
+			actor = 307120,
 			nameColor = "#a9f548",
 			say = "如果不进去看看的话，就没办法更好侦察了，你们说是吧！",
 			typewriter = {
@@ -268,10 +268,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 301480,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "唔……确实是这样！而且这么金碧辉煌的宫殿，说不定会有宝藏藏在里面呢！",
 			typewriter = {
 				speed = 0.05,
@@ -286,10 +286,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 301470,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "确实有一种，会埋藏有宝藏的感觉……",
 			typewriter = {
 				speed = 0.05,
@@ -336,8 +336,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

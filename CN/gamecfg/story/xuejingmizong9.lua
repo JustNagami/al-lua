@@ -4,23 +4,23 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
-			bgmDelay = 2,
 			blackBg = true,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -44,25 +44,25 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_544",
 			dir = 1,
+			bgName = "star_level_bg_544",
 			bgm = "story-cccp-soft",
 			actor = 701110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "大家听，是不是有水声传来了呀~！",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -81,10 +81,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……是山涧瀑布？！还有好几条？！",
 			painting = {
 				alpha = 0.3,
@@ -99,10 +99,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……这地方真的是安塔迪卡？！",
 			painting = {
 				alpha = 0.3,
@@ -114,8 +114,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -127,10 +127,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "远处的山体都已经露出来了……",
 			painting = {
 				alpha = 0.3,
@@ -142,12 +142,12 @@ return {
 			}
 		},
 		{
-			actor = 705080,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "和塔林说的一样，“融雪区”果然名副其实。",
 			painting = {
 				alpha = 0.3,
@@ -162,10 +162,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "从山体开始融化，由内而外散发的热气……果然是散热设施的缘故么。",
 			painting = {
 				alpha = 0.3,
@@ -177,12 +177,12 @@ return {
 			}
 		},
 		{
-			actor = 705020,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "小心，这里的冰雪并不结实。",
 			painting = {
 				alpha = 0.3,
@@ -197,10 +197,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "注意脚下，我们向坚固的山体移动。",
 			painting = {
 				alpha = 0.3,
@@ -214,11 +214,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_544",
 			actor = 701110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "雪原探险，变成登山了呀……",
 			painting = {
 				alpha = 0.3,
@@ -229,17 +229,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -250,10 +250,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哈啊……哈啊……",
 			painting = {
 				alpha = 0.3,
@@ -268,10 +268,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "山地行动……是不应该由舰船来负责的啊！",
 			painting = {
 				alpha = 0.3,
@@ -283,12 +283,12 @@ return {
 			}
 		},
 		{
-			actor = 701110,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 701110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "——大家快看，那些闪亮亮的是不是就是矿物结晶？",
 			painting = {
 				alpha = 0.3,
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_544",
 			hidePaintObj = true,
 			say = "漆黑的岩石山体上，被积雪簇拥着的蓝色的晶簇，显得格外突出。",
@@ -314,10 +314,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "蓝色的结晶……没错，和实验区存放的那个样本一样——虽然小了许多。",
 			painting = {
 				alpha = 0.3,
@@ -332,10 +332,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哇哦……这些晶簇周围的雪都没有融化，难道这种矿物还有制冷的功能？",
 			painting = {
 				alpha = 0.3,
@@ -350,10 +350,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘿嘿……听起来可以做便携冰箱呢。",
 			painting = {
 				alpha = 0.3,
@@ -368,10 +368,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "到时候可以提着冰箱到处走~雪糕冷饮也可以想吃就吃了呢~",
 			painting = {
 				alpha = 0.3,
@@ -386,10 +386,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "多开采一些放到冷库里，电费也能节约不少呢。",
 			painting = {
 				alpha = 0.3,
@@ -404,10 +404,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等等……让这种神奇的结晶去做那些事，实在是大材小用了吧！",
 			painting = {
 				alpha = 0.3,
@@ -422,10 +422,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你们看{namecode:530:同盟}同志的新装备……如果我们将其研究透彻的话，或许能带来一轮新的装备革命啊！",
 			painting = {
 				alpha = 0.3,
@@ -440,10 +440,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "装备革命……好心动。",
 			painting = {
 				alpha = 0.3,
@@ -458,10 +458,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如果我现在也碰一碰这种神奇的矿物，会不会也能让装备发生神奇的变化？",
 			painting = {
 				alpha = 0.3,
@@ -473,8 +473,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -486,10 +486,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等——",
 			painting = {
 				alpha = 0.3,
@@ -501,8 +501,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_544",
 			hidePaintObj = true,
 			say = "{namecode:529:苏维埃同盟}话音未落，凶猛就拿起了一块拳头大的结晶，捧在手心。",
@@ -515,10 +515,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怎、怎么样！（紧张）",
 			painting = {
 				alpha = 0.3,
@@ -530,8 +530,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -543,10 +543,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔……好凉！",
 			painting = {
 				alpha = 0.3,
@@ -558,8 +558,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -571,10 +571,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "其它就没有什么感觉了……什么都没发生呢。",
 			painting = {
 				alpha = 0.3,
@@ -589,10 +589,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "也是，如果碰到就能升级装备的话，塔林应该早就发现了。",
 			painting = {
 				alpha = 0.3,
@@ -607,10 +607,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "难道是因为块头不够大？还是需要某些条件……真是令人搞不清呢。",
 			painting = {
 				alpha = 0.3,
@@ -622,12 +622,12 @@ return {
 			}
 		},
 		{
-			actor = 705020,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "光靠我们恐怕给不出答案，先不要管这些结晶了。",
 			painting = {
 				alpha = 0.3,
@@ -642,10 +642,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "冰雪的融化情况比我预想中还要夸张。",
 			painting = {
 				alpha = 0.3,
@@ -660,10 +660,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们必须尽快进入「智者之环」内部进行调查才行。",
 			painting = {
 				alpha = 0.3,
@@ -675,12 +675,12 @@ return {
 			}
 		},
 		{
-			actor = 701120,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 701120,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呃……我记得「智者之环」是一座地堡吧，可是我们一直在爬山……",
 			painting = {
 				alpha = 0.3,
@@ -692,12 +692,12 @@ return {
 			}
 		},
 		{
-			actor = 705020,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "山体坚固，且容易标记，是设置地堡入口的最好选择。",
 			painting = {
 				alpha = 0.3,
@@ -712,10 +712,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过随着冰雪融化，这里的地貌环境已经变了不少吧，你还记得入口具体在哪里么？",
 			painting = {
 				alpha = 0.3,
@@ -730,10 +730,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "已经认不出来了。",
 			painting = {
 				alpha = 0.3,
@@ -748,10 +748,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸~那我们岂不是要用目测一座山一座山的挨个找？！",
 			painting = {
 				alpha = 0.3,
@@ -763,8 +763,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -776,10 +776,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那倒也不用……地堡的入口安放有识别装置，可以用特定仪器进行定位。",
 			painting = {
 				alpha = 0.3,
@@ -791,12 +791,12 @@ return {
 			}
 		},
 		{
-			actor = 705020,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你们警戒四周，看看是否有可疑目标存在。",
 			painting = {
 				alpha = 0.3,
@@ -811,10 +811,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_544",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我需要一点时间来定位设施入口。",
 			painting = {
 				alpha = 0.3,

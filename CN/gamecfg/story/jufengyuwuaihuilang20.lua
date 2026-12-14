@@ -8,8 +8,8 @@ return {
 			asideType = 3,
 			bgm = "theme-ganjisawai",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			bgName = "bg_wuaihuilang_1",
+			side = 2,
 			factiontag = "女神教会",
 			dir = 1,
 			actor = 9600070,
@@ -41,9 +41,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
 			say = "冈依沙瓦号得意地拍了拍胸脯，然后终于看到了皇家财富号近乎悲愤的脸庞。",
@@ -408,8 +408,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
 			say = "冈依沙瓦号向水中看去，只有些许舢板骸骨兽的残骸漂浮着。",
@@ -479,8 +479,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
 			say = "冈依沙瓦号的真诚不似作假，表情管理亦无懈可击。",
@@ -504,27 +504,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_wuaihuilang_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_wuaihuilang_1",
 			say = "又过了一段时间，珍珠号带着更多的女神教会军舰抵达了沉星之渊。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -562,11 +562,11 @@ return {
 			}
 		},
 		{
-			actor = 9600140,
 			side = 2,
 			bgName = "bg_wuaihuilang_1",
 			factiontag = "女神教会",
 			dir = 1,
+			actor = 9600140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不知诸位能否和我们女神教会合作，一同尽快结束这场危机呢？",
@@ -636,29 +636,29 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_wuaihuilang_1",
-			hidePaintObj = true,
-			shakeTime = 2,
-			say = "滴————",
 			soundeffect = "event:/ui/noice",
+			nameColor = "#A9F548FF",
+			shakeTime = 2,
+			hidePaintObj = true,
+			say = "滴————",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.25,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = false,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -666,8 +666,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
 			say = "刺耳的声波突兀出现，打断了众人的交谈。",
@@ -677,8 +677,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
 			say = "这是第三次声波警告，其意义不言自明。",
@@ -718,8 +718,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -743,8 +743,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
 			say = "冈依沙瓦号看向海平面尽头那座依稀可见的小岛。",
@@ -769,12 +769,12 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "bg_wuaihuilang_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorYFlip = true,
 			say = "等等，不对……难道说！",
 			typewriter = {
@@ -783,10 +783,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			hidePaintObj = true,
+			side = 2,
 			say = "冈依沙瓦号的座舰迸发出一阵金色的冲击，随后远方的空间如同镜面般破碎。",
 			typewriter = {
 				speed = 0.05,
@@ -800,28 +800,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_wuaihuilang_2",
+			bgm = "theme-fogsea",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "观星台所在的雾海尽头之岛，终于展露了其怪异丛生的全貌。",
-			bgm = "theme-fogsea",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

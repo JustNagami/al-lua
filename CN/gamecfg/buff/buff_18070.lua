@@ -418,12 +418,12 @@ return {
 	desc_get = "",
 	name = "神话之传承 +",
 	init_effect = "",
+	id = 18070,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 18070,
+	color = "red",
 	icon = 18070,
 	last_effect = ""
 }

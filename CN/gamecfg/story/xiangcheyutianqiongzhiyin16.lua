@@ -7,16 +7,16 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
 			spacing = 30,
-			asideType = 4,
-			rectAlpha = 0,
 			blackBg = true,
 			bgm = "story-date-light",
+			mode = 1,
+			asideType = 4,
+			rectAlpha = 0,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -36,9 +36,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_aostelab_2",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_aostelab_2",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -78,12 +78,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tianqiong_4",
+			bgm = "story-weimu-link",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "如果眼前的世界与海伦娜有关，那孟菲斯等人的选择并不令人意外。",
-			bgm = "story-weimu-link",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -93,8 +93,8 @@ return {
 				3
 			},
 			flashin = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "真正令我意外的是，不光是一般人，甚至连柯蕾这样的理事会成员都保留着过去的记忆。",
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "根据柯蕾的说法，她能回忆起直到寂灭审判行动执行前的每一件事，但那些并不能称之为记忆，只能算梦中得到的情报。",
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "自己脑海中的真实记忆与这些情报是截然不同的。",
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "至于柯蕾的情况是不是个例，等今天见到奥斯塔之后就知道了。",
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "根据列克星敦从TORCH服务器中得到的消息，奥斯塔和尤托比娅·萨伏伊已经从撒丁共和国乘坐专机出发，预计将在午间时分抵达。",
@@ -157,8 +157,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "同行的还有已经拥有实验机体的ProjectH和ProjectM。",
@@ -181,28 +181,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_148",
+			bgm = "story-dailyfuture-upspeed",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "奥斯塔将会面的地点定在了安克雷奇市的工业区。",
-			bgm = "story-dailyfuture-upspeed",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "虽然嘴上说着是来学习一下现在最尖端的地热能应用技术。",
@@ -221,8 +221,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "不过其人在到了之后完全没去看任何设备，而是迫不及待地展示了海洛芬特的崭新机体。",
@@ -232,8 +232,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "合理猜测，他只是想找个没人的地方显摆一下。",
@@ -568,28 +568,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tianqiong_4",
+			bgm = "theme-weimu",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "通过和奥斯塔与尤托比亚的交流，我得知他们和柯蕾的情况完全一致。",
-			bgm = "theme-weimu",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -597,8 +597,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "也终于知道了理事会委员集结在此地的真正目的——利用某个在国家天文台筹备多时的项目，调查这次群体晕厥事件。",
@@ -608,8 +608,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "同时，我还得知了另一件事。",
@@ -619,8 +619,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "与人类和舰船都不同，安蒂克丝没有关于大晕厥期间的记忆。",
@@ -630,8 +630,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "这一点其实是和第一次群体晕厥时是完全相同的。",
@@ -641,8 +641,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "但是不知道为什么，我总感觉今天的海洛芬特……有一点奇怪呢？",

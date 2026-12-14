@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUZHEDETIANPING27",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUZHEDETIANPING27",
 	fadein = 1.5,
 	scripts = {
 		{
-			nameColor = "#a020f0",
+			stopbgm = true,
 			side = 2,
 			bgName = "bg_story_italy",
 			dir = 1,
-			bgm = "theme-designshipVI",
 			actor = 9702020,
-			stopbgm = true,
+			bgm = "theme-designshipVI",
+			nameColor = "#a020f0",
 			hidePaintObj = true,
 			say = "………………",
 			effects = {
@@ -31,17 +31,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,10 +52,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a020f0",
 			actor = 9702020,
+			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "指挥官，就事论事的话……克莱蒙梭准备的方案确实是当前的最佳选择。",
 			painting = {
 				alpha = 0.3,
@@ -67,12 +67,12 @@ return {
 			}
 		},
 		{
-			actor = 9702020,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9702020,
 			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "甚至比我来之前准备的方案还要稳妥可靠。",
 			painting = {
 				alpha = 0.3,
@@ -87,10 +87,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a020f0",
 			actor = 9702020,
+			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "我倾向于执行这个方案。",
 			painting = {
 				alpha = 0.3,
@@ -102,12 +102,12 @@ return {
 			}
 		},
 		{
-			actor = 9702020,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9702020,
 			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "至于她本人的可信程度……我会执行过程中保持关注的。",
 			painting = {
 				alpha = 0.3,
@@ -119,9 +119,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_italy",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在咨询了孟菲斯·META的意见，又与各阵营代表进行了简短商讨后，众人达成了一致。",
 			effects = {
@@ -135,17 +135,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -153,8 +153,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			say = "目前，通讯联络声在临时指挥室中此起彼伏。",
@@ -164,14 +164,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			say = "海域中各处的武装力量正在因为一个新的目标有条不紊的调动着。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -192,12 +192,12 @@ return {
 			}
 		},
 		{
-			side = 2,
-			nameColor = "#A9F548FF",
-			soundeffect = "event:/ui/huihua",
-			hidePaintObj = true,
-			blackBg = true,
 			say = "直布罗陀、马耳他、罗马、土伦、塔兰托、威尼斯等地原本就有舰队驻防，可以立刻开始处理极光之壁设备。",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			side = 2,
+			blackBg = true,
+			soundeffect = "event:/ui/huihua",
 			canMarkNode = {
 				"huanlujianhai2",
 				{
@@ -211,12 +211,12 @@ return {
 			}
 		},
 		{
-			side = 2,
-			nameColor = "#A9F548FF",
-			soundeffect = "event:/ui/huihua",
-			hidePaintObj = true,
-			blackBg = true,
 			say = "米兰方向，利托里奥表示会调动撒丁帝国武装力量处理掉。",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			side = 2,
+			blackBg = true,
+			soundeffect = "event:/ui/huihua",
 			canMarkNode = {
 				"huanlujianhai2",
 				{
@@ -231,12 +231,12 @@ return {
 			}
 		},
 		{
-			side = 2,
-			nameColor = "#A9F548FF",
-			soundeffect = "event:/ui/huihua",
-			hidePaintObj = true,
-			blackBg = true,
 			say = "鸢尾本土内节点众多，原本是打算派遣舰队前去支援的。",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			side = 2,
+			blackBg = true,
+			soundeffect = "event:/ui/huihua",
 			canMarkNode = {
 				"huanlujianhai2",
 				{
@@ -252,11 +252,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			blackBg = true,
+			side = 2,
 			say = "不过黎塞留表示自己依靠手中的力量足够，所以这一部分就全部交给鸢尾舰队负责。",
+			hidePaintObj = true,
+			blackBg = true,
 			canMarkNode = {
 				"huanlujianhai2",
 				{
@@ -272,11 +272,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			blackBg = true,
+			side = 2,
 			say = "然后关于凯撒里亚和迦太基城……",
+			hidePaintObj = true,
+			blackBg = true,
 			canMarkNode = {
 				"huanlujianhai2",
 				{
@@ -292,11 +292,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			blackBg = true,
+			side = 2,
 			say = "……其实之前也注意到了，克莱蒙梭提供的地图上用了不少地名的古称作为标识。",
+			hidePaintObj = true,
+			blackBg = true,
 			canMarkNode = {
 				"huanlujianhai2",
 				{
@@ -312,11 +312,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			blackBg = true,
+			side = 2,
 			say = "克莱蒙梭对此的解释是——这是构建空间节点在概念上的需要。",
+			hidePaintObj = true,
+			blackBg = true,
 			canMarkNode = {
 				"huanlujianhai2",
 				{
@@ -332,11 +332,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			blackBg = true,
+			side = 2,
 			say = "所以在本次作战期间暂时沿用这些名称好了。",
+			hidePaintObj = true,
+			blackBg = true,
 			canMarkNode = {
 				"huanlujianhai2",
 				{
@@ -352,11 +352,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			blackBg = true,
+			side = 2,
 			say = "关于这两处区域，目前已经发布了调动命令。",
+			hidePaintObj = true,
+			blackBg = true,
 			canMarkNode = {
 				"huanlujianhai2",
 				{
@@ -372,12 +372,12 @@ return {
 			}
 		},
 		{
-			side = 2,
-			nameColor = "#A9F548FF",
-			soundeffect = "event:/ui/huihua",
-			hidePaintObj = true,
-			blackBg = true,
 			say = "阿尔及利亚将会由皇家直布罗陀舰队处理。",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			side = 2,
+			blackBg = true,
+			soundeffect = "event:/ui/huihua",
 			canMarkNode = {
 				"huanlujianhai2",
 				{
@@ -394,12 +394,12 @@ return {
 			}
 		},
 		{
-			side = 2,
-			nameColor = "#A9F548FF",
-			soundeffect = "event:/ui/huihua",
-			hidePaintObj = true,
-			blackBg = true,
 			say = "{namecode:428}带领的铁血舰队将会在与皇家马耳他舰队汇合后，一同前往迦太基。",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			side = 2,
+			blackBg = true,
+			soundeffect = "event:/ui/huihua",
 			canMarkNode = {
 				"huanlujianhai2",
 				{
@@ -417,11 +417,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			blackBg = true,
+			side = 2,
 			say = "……真正麻烦的是东陆间海的部分。",
+			hidePaintObj = true,
+			blackBg = true,
 			canMarkNode = {
 				"huanlujianhai2",
 				{
@@ -439,11 +439,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
+			say = "那片区域拥有将近三分之一的关键节点，但是，却几乎没有驻防舰队可以仰仗……",
 			hidePaintObj = true,
 			blackBg = true,
-			say = "那片区域拥有将近三分之一的关键节点，但是，却几乎没有驻防舰队可以仰仗……",
 			canMarkNode = {
 				"huanlujianhai2",
 				{
@@ -464,10 +464,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a020f0",
 			actor = 9702020,
+			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "非常抱歉，指挥官。",
 			painting = {
 				alpha = 0.3,
@@ -478,17 +478,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -499,10 +499,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a020f0",
 			actor = 9702020,
+			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "除了您所处的陆间海之外，这个世界的其余区域也出现了具有重大风险的异常事态。",
 			painting = {
 				alpha = 0.3,
@@ -514,12 +514,12 @@ return {
 			}
 		},
 		{
-			actor = 9702020,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9702020,
 			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "我这边已经暂时没法投入更多力量前来了。",
 			painting = {
 				alpha = 0.3,
@@ -531,12 +531,12 @@ return {
 			}
 		},
 		{
-			actor = 107090,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "看来东陆间海的部分需要抽调会场的联合舰队来解决了。",
 			painting = {
 				alpha = 0.3,
@@ -551,10 +551,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但也不能一次性抽调太多。",
 			painting = {
 				alpha = 0.3,
@@ -566,12 +566,12 @@ return {
 			}
 		},
 		{
-			actor = 107090,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "敌人在成批次的不断赶来会场周边，要设定顺序，逐次处理才是最佳方案。",
 			painting = {
 				alpha = 0.3,
@@ -622,8 +622,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			say = "维内托的提案很有道理，既然现在条件允许了，没有理由对失去联系的亚历山大驻防舰队坐视不理。",
@@ -633,8 +633,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -645,8 +645,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			say = "私人频道的通讯器突然毫无征兆的响了起来。",
@@ -656,8 +656,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			say = "而发信人是…………{namecode:529:苏维埃同盟}？！",
@@ -670,10 +670,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 900354,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "很高兴能在这种危机的局面中听到你的声音，指挥官同志。",
 			typewriter = {
 				speed = 0.05,
@@ -710,10 +710,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 900354,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "目前我们那边的问题已经解决了……会场情况还好么，指挥官同志？",
 			typewriter = {
 				speed = 0.05,
@@ -721,8 +721,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			say = "向{namecode:529:苏维埃同盟}说明了之前发生的事并解释了现在的计划——",
@@ -731,17 +731,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -752,10 +752,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 900354,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "原来如此……君士坦丁堡和爱琴海方向不用担心。",
 			typewriter = {
 				speed = 0.05,
@@ -766,10 +766,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 900354,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "我将带领北方联合舰队穿过博斯普鲁斯海峡，之后处理分布于爱琴海周边的所有节点。",
 			typewriter = {
 				speed = 0.05,
@@ -777,12 +777,12 @@ return {
 			}
 		},
 		{
-			actor = 905020,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 905020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "抱歉，我要插一句话。",
 			painting = {
 				alpha = 0.3,
@@ -797,10 +797,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我的订单，{namecode:529:苏维埃同盟}，订单的问题解决了么？",
 			painting = {
 				alpha = 0.3,
@@ -815,10 +815,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900354,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那是当然，我来黑海就是为了这件事。",
 			painting = {
 				alpha = 0.3,
@@ -833,10 +833,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900354,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你的订单现在状态良好。不过因为事发突然，我已经临时将其征调到了作战舰队中了，希望你不会介意。",
 			painting = {
 				alpha = 0.3,
@@ -851,10 +851,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没关系哦，用实战来进行性能检验再合适不过了。",
 			painting = {
 				alpha = 0.3,
@@ -872,12 +872,12 @@ return {
 			}
 		},
 		{
-			actor = 905020,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 905020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "某一个在友好国际合作的背景下诞生的产物罢了~",
 			painting = {
 				alpha = 0.3,
@@ -889,12 +889,12 @@ return {
 			}
 		},
 		{
-			actor = 905020,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 905020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没想到这么快就能派上用场——",
 			painting = {
 				alpha = 0.3,
@@ -909,10 +909,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 900354,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "克莱蒙梭指的是，与我们合作研发的计划舰——香槟。",
 			typewriter = {
 				speed = 0.05,
@@ -936,10 +936,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 900354,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "她也可以被计算到战斗力量中。",
 			typewriter = {
 				speed = 0.05,
@@ -950,10 +950,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
+			paintingNoise = true,
 			actor = 900354,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
+			hidePaintObj = true,
 			say = "那么指挥官，我就先调动舰队执行任务了，我们会场见。",
 			typewriter = {
 				speed = 0.05,
@@ -961,8 +961,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			say = "……极地风暴行动正在进行，本应该在中央坐镇指挥的{namecode:529:苏维埃同盟}却出现在了黑海。",
@@ -972,8 +972,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			say = "而恰好……存在故障的计划舰也在此时正常服役了。",
@@ -1069,8 +1069,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -1081,8 +1081,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -1096,10 +1096,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "维内托，我平安回来了~",
 			painting = {
 				alpha = 0.3,
@@ -1126,10 +1126,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没事没事，不用担心，而且这还有这么多人呢……",
 			painting = {
 				alpha = 0.3,
@@ -1144,10 +1144,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "再说了，这种程度的危机怎么可能打垮我利托里奥呢~",
 			painting = {
 				alpha = 0.3,
@@ -1159,12 +1159,12 @@ return {
 			}
 		},
 		{
-			actor = 605020,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 605020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "威尼斯的事我已经办完了，米兰那边也很快就好。",
 			painting = {
 				alpha = 0.3,
@@ -1176,12 +1176,12 @@ return {
 			}
 		},
 		{
-			actor = 605020,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 605020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "事情我已经知道了。",
 			painting = {
 				alpha = 0.3,
@@ -1196,10 +1196,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "亚历山大港的情况我也不清楚，不过我们在苏伊士运河附近并不是没有任何力量的哦。",
 			painting = {
 				alpha = 0.3,
@@ -1211,12 +1211,12 @@ return {
 			}
 		},
 		{
-			actor = 605020,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 605020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "之前我曾让龙骑兵在那一片执行……某个友好交流的任务。",
 			painting = {
 				alpha = 0.3,
@@ -1231,10 +1231,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "会场的通讯装置借用一下，我联系一下看看哦~",
 			painting = {
 				alpha = 0.3,
@@ -1246,8 +1246,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			say = "利托里奥在提到执行任务的部分时，在“友好交流”前略微停顿了一下。",
@@ -1257,8 +1257,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			say = "不过，得知苏伊士运河附近存在海军力量总是一条好消息。",
@@ -1268,8 +1268,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			say = "同时……接二连三到来的支援也让我在脑海中产生了一个想法。",
@@ -1279,8 +1279,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			say = "现在是最需要作战力量的时候，而有一位强力支援，或许能在此时加入战局……",
@@ -1293,10 +1293,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffa500",
 			actor = 9707010,
+			nameColor = "#ffa500",
+			hidePaintObj = true,
 			say = "指挥官，我们也该就此分别了。仲裁机关已经撤退，我们的临时合作关系也随之结束。",
 			effects = {
 				{
@@ -1317,11 +1317,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			stopbgm = true,
+			nameColor = "#ffa500",
 			dir = 1,
 			bgm = "battle-executor-type1",
 			actor = 9707010,
-			nameColor = "#ffa500",
+			stopbgm = true,
 			hidePaintObj = true,
 			say = "想要离开奇异点的话，就顺着原路返回，我会为你们开启通道的。",
 			painting = {
@@ -1337,10 +1337,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffa500",
 			actor = 9707010,
+			nameColor = "#ffa500",
+			hidePaintObj = true,
 			say = "希望下次再见的时候，我们不会站在敌对的立场上，再见咯~",
 			painting = {
 				alpha = 0.3,
@@ -1352,8 +1352,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "等等，你之前说好的事————",
@@ -1363,12 +1363,12 @@ return {
 			}
 		},
 		{
-			actor = 9707010,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9707010,
 			nameColor = "#ffa500",
+			hidePaintObj = true,
 			say = "额……你这人记性真好，是指回答你一个问题的事么……",
 			painting = {
 				alpha = 0.3,
@@ -1383,10 +1383,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffa500",
 			actor = 9707010,
+			nameColor = "#ffa500",
+			hidePaintObj = true,
 			say = "…………好吧，说话算话，我会信守承诺的。",
 			painting = {
 				alpha = 0.3,
@@ -1398,12 +1398,12 @@ return {
 			}
 		},
 		{
-			actor = 9707010,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9707010,
 			nameColor = "#ffa500",
+			hidePaintObj = true,
 			say = "就是……现在实在不是能够坐下来安心谈话的状态啊……",
 			painting = {
 				alpha = 0.3,
@@ -1415,8 +1415,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "感觉外套的口袋中被她塞进了什么东西。",
@@ -1429,10 +1429,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffa500",
 			actor = 9707010,
+			nameColor = "#ffa500",
+			hidePaintObj = true,
 			say = "（那么就这样，回头再联系吧。）",
 			painting = {
 				alpha = 0.3,
@@ -1447,10 +1447,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffa500",
 			actor = 9707010,
+			nameColor = "#ffa500",
+			hidePaintObj = true,
 			say = "（这件事是我们两个人之间的秘密，我知道你的通讯密码，也知道你港区的位置，还请绝对严格保密哦。）",
 			painting = {
 				alpha = 0.3,
@@ -1462,14 +1462,14 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			side = 2,
 			bgName = "bg_story_italy",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			bgm = "theme-designshipVI",
-			say = "…………自那之后，好像一直因为各种事的耽误没能联系过。",
 			soundeffect = "event:/ui/huihua",
+			stopbgm = true,
+			bgm = "theme-designshipVI",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "…………自那之后，好像一直因为各种事的耽误没能联系过。",
 			canMarkNode = {
 				"huanlujianhai2",
 				{
@@ -1494,8 +1494,8 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -1503,8 +1503,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_story_italy",
 			hidePaintObj = true,
 			say = "情况紧急…………嗯，试一试吧。",

@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "来到NY港的第三天，我与列克星敦乘坐客机前往了西雅图。",
+			bgName = "star_level_bg_598",
 			bgm = "story-date-light",
+			say = "来到NY港的第三天，我与列克星敦乘坐客机前往了西雅图。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "伴随着客机带来的空中视野，我对这个世界的繁华程度和科技水平又有了一个崭新的印象。",
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "而后在当晚，我们从西雅图码头登上邮轮，开始了前往安克雷奇的两日三夜邮轮之旅。",
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "一路之上，我们忘记了那些复杂的事，只专注于彼此，专注于这趟旅途。",
@@ -57,27 +57,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_597",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_597",
 			say = "欢乐的时光总是短暂的，不经意间，第三日的阳光已经悄然升起。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -85,8 +85,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "在朦胧的晨雾中，我见到了一个与印象中截然不同的繁华都市版安克雷奇。",
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "而后在邮轮靠岸时，我见到了收到列克星敦的联络后赶来的本地驻防舰队。",
@@ -107,14 +107,14 @@ return {
 			}
 		},
 		{
-			actor = 101100,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "欢迎来到安克雷奇市！理事会第7特遣舰队威廉·D·波特分舰队向两位问好~！",
 			bgm = "story-dailyfuture-soft",
+			actor = 101100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "欢迎来到安克雷奇市！理事会第7特遣舰队威廉·D·波特分舰队向两位问好~！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -124,17 +124,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -171,10 +171,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……就当是这样吧。",
 			typewriter = {
 				speed = 0.05,
@@ -185,10 +185,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "除了我们之外，其他VIP到了么？",
 			typewriter = {
 				speed = 0.05,
@@ -212,10 +212,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101550,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "最佳观测窗口也要等到一周以后。",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "感谢提醒~",
 			typewriter = {
 				speed = 0.05,
@@ -253,10 +253,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，我们又有了一周时间呢~",
 			typewriter = {
 				speed = 0.05,
@@ -293,10 +293,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "有什么景点推荐么？",
 			typewriter = {
 				speed = 0.05,
@@ -499,10 +499,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……总结一下就是，所有的地方都值得参观？",
 			typewriter = {
 				speed = 0.05,
@@ -513,9 +513,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 102350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错~！",
 			typewriter = {
 				speed = 0.05,
@@ -523,8 +523,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -536,10 +536,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_tianqiong_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，看来我们接下来的几天可以过得充实了呢，指挥官~",
 			typewriter = {
 				speed = 0.05,

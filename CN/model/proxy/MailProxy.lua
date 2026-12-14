@@ -14,10 +14,10 @@ var_0_0.DEAL_CMD_LIST = {
 	"move"
 }
 var_0_0.MailMessageBoxType = {
-	ReceiveAward = 1,
+	OverflowConfirm = 3,
 	ReDropConfirm = 5,
 	ShowTips = 2,
-	OverflowConfirm = 3,
+	ReceiveAward = 1,
 	RewardStoreroom = 4
 }
 

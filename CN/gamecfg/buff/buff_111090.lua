@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 111090
+				skill_id = 111090,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -50,8 +50,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 111091
+				skill_id = 111091,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -60,9 +60,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 111091,
 				time = 10,
-				target = "TargetSelf",
-				skill_id = 111091
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -71,9 +71,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 111092,
 				time = 20,
-				target = "TargetSelf",
-				skill_id = 111092
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -82,9 +82,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 111099,
 				time = 20,
-				target = "TargetSelf",
-				skill_id = 111099
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -98,14 +98,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 111090,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 111090,
+	color = "red",
 	icon = 111090,
 	last_effect = ""
 }

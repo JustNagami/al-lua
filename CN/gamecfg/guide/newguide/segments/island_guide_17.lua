@@ -8,15 +8,15 @@ return {
 			style = {
 				text = "努力提升开发排名获取稀有奖励吧",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 2,
-						path = "OverlayCamera/Overlay/UIMain/blur/pages/IslandSeasonRankPanel(Clone)/content/player_rank",
-						pathIndex = -1
+						path = "OverlayCamera/Overlay/UIMain/blur/pages/IslandSeasonRankPanel(Clone)/content/player_rank"
 					}
 				}
 			}
@@ -27,15 +27,15 @@ return {
 			style = {
 				text = "点击返回",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/blur/top/back",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "OverlayCamera/Overlay/UIMain/blur/top/back"
 			}
 		},
 		{
@@ -44,15 +44,15 @@ return {
 			style = {
 				text = "打开管理界面",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandUI(Clone)/top/btn_container/device",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandUI(Clone)/top/btn_container/device"
 			}
 		},
 		{
@@ -61,15 +61,15 @@ return {
 			style = {
 				text = "点击仓库",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandDeviceUI(Clone)/panel/btn_container/inventory",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandDeviceUI(Clone)/panel/btn_container/inventory"
 			}
 		},
 		{
@@ -78,15 +78,15 @@ return {
 			style = {
 				text = "点击此处可将资材转化为岛屿开发PT",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 1,
-						path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandInventoryUI(Clone)/window/batch_sell",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandInventoryUI(Clone)/window/batch_sell"
 					}
 				}
 			}
@@ -97,9 +97,9 @@ return {
 			style = {
 				text = "岛屿开发季结束后，所有资材都将自动转化为当前开发季的岛屿开发PT",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}

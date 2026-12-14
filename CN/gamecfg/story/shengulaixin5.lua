@@ -7,29 +7,29 @@ return {
 	},
 	scripts = {
 		{
-			actor = 303172,
-			side = 2,
 			bgName = "star_level_bg_138",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
-			say = "这位患者……",
 			bgm = "theme-room-rosy",
+			actor = 303172,
+			nameColor = "#A9F548FF",
+			say = "这位患者……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			say = "少女慵懒地趴在床上看着我，唇角上扬着，勾勒出一个暧昧不明的笑容。",
 			typewriter = {
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			say = "而我被她用束缚带严密地绑缚在了床头，无法移动。",
 			typewriter = {
@@ -96,9 +96,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_138",
-			actor = 303172,
 			dir = 1,
 			optionFlag = 1,
+			actor = 303172,
 			nameColor = "#A9F548FF",
 			say = "真相啊……",
 			typewriter = {
@@ -110,9 +110,9 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_138",
-			actor = 303172,
 			dir = 1,
 			optionFlag = 1,
+			actor = 303172,
 			nameColor = "#A9F548FF",
 			say = "与其去琢磨这些不该知道的东西，不如……",
 			typewriter = {
@@ -124,9 +124,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_138",
-			actor = 303172,
 			dir = 1,
 			optionFlag = 2,
+			actor = 303172,
 			nameColor = "#A9F548FF",
 			say = "敌人？朋友？呵呵~这个，可能就不是侦探你说了算哦……",
 			typewriter = {
@@ -138,9 +138,9 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_138",
-			actor = 303172,
 			dir = 1,
 			optionFlag = 2,
+			actor = 303172,
 			nameColor = "#A9F548FF",
 			say = "与其纠结我们之间的关系，不如……",
 			typewriter = {
@@ -149,8 +149,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			say = "{namecode:59:铃谷}将手中的注射器抬至唇边，红色液体摇曳其中，散发着危险而诱人的光泽。",
 			typewriter = {
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			say = "尔后，她微启双唇，舌尖轻轻掠过银色的针头，另一只手悄然落在我的膝盖上，轻轻摩挲着。",
 			typewriter = {
@@ -172,8 +172,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_138",
-			actor = 303172,
 			dir = 1,
+			actor = 303172,
 			nameColor = "#A9F548FF",
 			say = "……猜猜看这支注射器里的药剂是什么？打下去会是什么效果？",
 			typewriter = {
@@ -195,9 +195,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_138",
-			actor = 303172,
 			dir = 1,
 			optionFlag = 1,
+			actor = 303172,
 			nameColor = "#A9F548FF",
 			say = "你选择保持沉默么~？",
 			typewriter = {
@@ -209,9 +209,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_138",
-			actor = 303172,
 			dir = 1,
 			optionFlag = 2,
+			actor = 303172,
 			nameColor = "#A9F548FF",
 			say = "不对呢~",
 			typewriter = {
@@ -233,8 +233,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			say = "{namecode:59:铃谷}微微前倾身体，缩短了我们之间的距离，眸中笑意愈发深邃。",
 			typewriter = {
@@ -269,8 +269,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			say = "{namecode:59:铃谷}轻轻晃了晃手中的注射器，反射的冷光有些晃眼，让我不禁眯了眯眼睛。",
 			typewriter = {
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			say = "预料中刺入皮肉的痛楚并未如期而至，取而代之的是她柔软的触碰。",
 			typewriter = {
@@ -315,8 +315,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			say = "{namecode:59:铃谷}将注射器丢到了一旁，移动着身体、攀上我的身躯。",
 			typewriter = {
@@ -325,8 +325,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			say = "她的脸颊轻轻地蹭着我的膝盖，语气中有些无奈与苦恼。",
 			typewriter = {
@@ -361,8 +361,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			say = "{namecode:59:铃谷}的手越发肆无忌惮地游走着。",
 			typewriter = {
@@ -371,8 +371,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			say = "随着她动作的延续，房间里的气氛变得愈发浓稠，仿佛空气本身也因为她的触碰而变得焦灼。",
 			typewriter = {
@@ -394,8 +394,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_138",
 			say = "她抬起头来，狡黠诱惑的目光与我相撞。",
 			typewriter = {

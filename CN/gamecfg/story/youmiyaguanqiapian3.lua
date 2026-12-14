@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_597",
+			bgm = "story-richang-12",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "某个风雨欲来，阴云厚重的白天，大冒险小分队正在执行一项重要任务——",
-			bgm = "story-richang-12",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -75,10 +75,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_597",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "先是想办法让飞云当上秘书舰，在和她里应外合，趁指挥官不注意的时候，神不知鬼不觉的……",
 			typewriter = {
 				speed = 0.05,
@@ -89,10 +89,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_597",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等等！这次巡逻任务难道不是指挥官下达的么！",
 			typewriter = {
 				speed = 0.05,
@@ -129,10 +129,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_597",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我感觉你们这个大冒险小分队好像……行事有点太危险了。",
 			typewriter = {
 				speed = 0.05,
@@ -179,14 +179,14 @@ return {
 			}
 		},
 		{
-			actor = 201390,
 			side = 2,
 			bgName = "star_level_bg_597",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "啸啸（吹哨声）——向着虚像塔，出发！",
 			soundeffect = "event:/ui/koushao",
+			actor = 201390,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "啸啸（吹哨声）——向着虚像塔，出发！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -45,8 +45,8 @@ function var_0_1.onTakeDamage(arg_3_0, arg_3_1, arg_3_2, arg_3_3)
 			local var_3_3 = {
 				isMiss = false,
 				isCri = false,
-				isHeal = false,
-				isShare = true
+				isShare = true,
+				isHeal = false
 			}
 
 			var_3_1:UpdateHP(-var_3_2, var_3_3)

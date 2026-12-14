@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024瑞凤活动 TP 假面赤城召唤物",
 	time = 1,
+	name = "2024瑞凤活动 TP 假面赤城召唤物",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -15,9 +15,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 201032,
 				time = 2,
-				target = "TargetSelf",
-				skill_id = 201032
+				target = "TargetSelf"
 			}
 		}
 	}

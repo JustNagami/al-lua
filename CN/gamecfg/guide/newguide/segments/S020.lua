@@ -12,8 +12,8 @@ return {
 		{
 			alpha = 0.375,
 			style = {
-				dir = 1,
 				mode = 2,
+				dir = 1,
 				posY = 0,
 				posX = 0,
 				text = var_0_0[1]
@@ -40,15 +40,15 @@ return {
 			alpha = 0.303,
 			waitScene = "BuildShipScene",
 			style = {
-				dir = -1,
 				mode = 2,
+				dir = -1,
 				posY = 125,
 				posX = -520,
 				text = var_0_0[2]
 			},
 			ui = {
-				path = "/OverlayCamera/Overlay/UIMain/blur_panel/adapt/left_length/frame/tagRoot/build_btn",
 				pathIndex = -1,
+				path = "/OverlayCamera/Overlay/UIMain/blur_panel/adapt/left_length/frame/tagRoot/build_btn",
 				triggerType = {
 					2
 				},
@@ -62,8 +62,8 @@ return {
 			alpha = 0.303,
 			waitScene = "BuildShipScene",
 			style = {
-				dir = 1,
 				mode = 2,
+				dir = 1,
 				posY = 0,
 				posX = 0,
 				text = var_0_0[3]
@@ -89,15 +89,15 @@ return {
 		{
 			alpha = 0.408,
 			style = {
-				dir = 1,
 				mode = 1,
+				dir = 1,
 				posY = 0,
 				posX = 205.91,
 				text = var_0_0[4]
 			},
 			ui = {
-				path = "/UICamera/Canvas/UIMain/BuildShipUI(Clone)/BuildShipPoolsPageUI(Clone)/gallery/start_btn",
 				pathIndex = -1,
+				path = "/UICamera/Canvas/UIMain/BuildShipUI(Clone)/BuildShipPoolsPageUI(Clone)/gallery/start_btn",
 				triggerType = {
 					1
 				},
@@ -110,15 +110,15 @@ return {
 		{
 			alpha = 0.318,
 			style = {
-				dir = 1,
 				mode = 2,
+				dir = 1,
 				posY = 0,
 				posX = 0,
 				text = var_0_0[5]
 			},
 			ui = {
-				path = "/OverlayCamera/Overlay/UIMain/BuildShipMsgBoxUI(Clone)/window/btns/confirm_btn",
 				pathIndex = -1,
+				path = "/OverlayCamera/Overlay/UIMain/BuildShipMsgBoxUI(Clone)/window/btns/confirm_btn",
 				triggerType = {
 					1
 				},

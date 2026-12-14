@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "黑长门 海域状态 月亏效果",
 	time = 0,
+	name = "黑长门 海域状态 月亏效果",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -16,8 +16,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.2
+				number = -0.2,
+				attr = "injureRatio"
 			}
 		},
 		{
@@ -26,8 +26,8 @@ return {
 				"onTakeHealing"
 			},
 			arg_list = {
-				corruptRate = 0.5,
-				damageRate = 0
+				damageRate = 0,
+				corruptRate = 0.5
 			}
 		}
 	}

@@ -6,10 +6,10 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				minWeaponNumber = 1,
-				skill_id = 18790,
 				target = "TargetSelf",
+				minWeaponNumber = 1,
 				check_weapon = true,
+				skill_id = 18790,
 				label = {
 					"USS"
 				}
@@ -21,9 +21,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				target = "TargetSelf",
 				time = 15,
-				skill_id = 18791,
-				target = "TargetSelf"
+				skill_id = 18791
 			}
 		},
 		{
@@ -63,12 +63,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 18790,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 18790,
+	color = "red",
 	icon = 19790,
 	last_effect = ""
 }

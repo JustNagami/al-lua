@@ -1,14 +1,14 @@
 return {
-	once = true,
-	mode = 2,
-	id = "FUYINGYINGHUA13",
-	continueBgm = true,
 	fadeType = 1,
+	mode = 2,
+	continueBgm = true,
+	once = true,
+	id = "FUYINGYINGHUA13",
 	fadein = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			sequence = {
 				{
 					"<size=51>长夜仍在继续</size>",
@@ -53,8 +53,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			blackBg = true,
 			effects = {
 				{
@@ -70,27 +70,27 @@ return {
 			}
 		},
 		{
-			bgm = "story-6",
-			side = 2,
 			bgName = "bg_xinnong_cg3",
-			say = "数日前，某处镜面海域内。",
+			side = 2,
 			dir = 1,
 			bgmDelay = 1,
 			soundeffect = "event:/battle/boom2",
+			bgm = "story-6",
+			say = "数日前，某处镜面海域内。",
 			effects = {
 				{
 					active = false,
 					name = "logo_sakura"
 				},
 				{
-					active = true,
+					center = true,
 					name = "miwu_01",
-					center = true
+					active = true
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -115,9 +115,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_xinnong_cg3",
+			dir = 1,
 			say = "空气中弥漫着硝烟，水面覆盖着残骸。",
 			effect = {
 				{
@@ -135,9 +135,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
 			bgName = "bg_xinnong_cg3",
+			side = 2,
+			dir = 1,
 			say = "又一处塞壬据点被彻底摧毁了。",
 			typewriter = {
 				speed = 0.05,
@@ -149,11 +149,11 @@ return {
 			}
 		},
 		{
-			actor = 900192,
 			nameColor = "#a9f548",
-			bgName = "bg_xinnong_cg3",
 			side = 2,
+			bgName = "bg_xinnong_cg3",
 			dir = 1,
+			actor = 900192,
 			actorName = "？？？",
 			say = "…清理完毕，下一处目标在——",
 			typewriter = {
@@ -184,11 +184,11 @@ return {
 			}
 		},
 		{
-			actor = 900192,
 			nameColor = "#a9f548",
-			bgName = "bg_xinnong_cg3",
 			side = 2,
+			bgName = "bg_xinnong_cg3",
 			dir = 1,
+			actor = 900192,
 			actorName = "？？？",
 			say = "………………",
 			typewriter = {
@@ -219,11 +219,11 @@ return {
 			}
 		},
 		{
-			actor = 900192,
 			nameColor = "#a9f548",
-			bgName = "bg_xinnong_cg3",
 			side = 2,
+			bgName = "bg_xinnong_cg3",
 			dir = 1,
+			actor = 900192,
 			actorName = "？？？",
 			say = "……没有和你沟通的必要。",
 			typewriter = {
@@ -326,11 +326,11 @@ return {
 			}
 		},
 		{
-			actor = 900192,
 			nameColor = "#a9f548",
-			bgName = "bg_xinnong_cg3",
 			side = 2,
+			bgName = "bg_xinnong_cg3",
 			dir = 1,
+			actor = 900192,
 			actorName = "？？？",
 			say = "原来是来打听她的计划的……与你无关，消失吧。",
 			typewriter = {
@@ -379,11 +379,11 @@ return {
 			}
 		},
 		{
-			actor = 900192,
 			nameColor = "#a9f548",
-			bgName = "bg_xinnong_cg3",
 			side = 2,
+			bgName = "bg_xinnong_cg3",
 			dir = 1,
+			actor = 900192,
 			actorName = "？？？",
 			say = "……",
 			typewriter = {
@@ -468,11 +468,11 @@ return {
 			}
 		},
 		{
-			actor = 900192,
 			nameColor = "#a9f548",
-			bgName = "bg_xinnong_cg3",
 			side = 2,
+			bgName = "bg_xinnong_cg3",
 			dir = 1,
+			actor = 900192,
 			actorName = "？？？",
 			say = "要说的话说完了？",
 			typewriter = {
@@ -539,11 +539,11 @@ return {
 			}
 		},
 		{
-			actor = 900192,
 			nameColor = "#a9f548",
-			bgName = "bg_xinnong_cg3",
 			side = 2,
+			bgName = "bg_xinnong_cg3",
 			dir = 1,
+			actor = 900192,
 			actorName = "？？？",
 			say = "？！",
 			typewriter = {
@@ -574,11 +574,11 @@ return {
 			}
 		},
 		{
-			actor = 900192,
 			nameColor = "#a9f548",
-			bgName = "bg_xinnong_cg3",
 			side = 2,
+			bgName = "bg_xinnong_cg3",
 			dir = 1,
+			actor = 900192,
 			actorName = "？？？",
 			say = "………",
 			typewriter = {
@@ -591,11 +591,11 @@ return {
 			}
 		},
 		{
-			actor = 900192,
 			nameColor = "#a9f548",
-			bgName = "bg_xinnong_cg3",
 			side = 2,
+			bgName = "bg_xinnong_cg3",
 			dir = 1,
+			actor = 900192,
 			actorName = "？？？",
 			say = "如果是因为过度依赖神明而导致的灾难，那也是人们咎由自取的",
 			typewriter = {
@@ -662,9 +662,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
 			bgName = "bg_xinnong_cg3",
+			side = 2,
+			dir = 1,
 			say = "通讯被单方面切断了",
 			typewriter = {
 				speed = 0.05,
@@ -676,11 +676,11 @@ return {
 			}
 		},
 		{
-			actor = 900192,
 			nameColor = "#a9f548",
-			bgName = "bg_xinnong_cg3",
 			side = 2,
+			bgName = "bg_xinnong_cg3",
 			dir = 1,
+			actor = 900192,
 			actorName = "？？？",
 			say = "等！",
 			typewriter = {
@@ -693,11 +693,11 @@ return {
 			}
 		},
 		{
-			actor = 900192,
 			nameColor = "#a9f548",
-			bgName = "bg_xinnong_cg3",
 			side = 2,
+			bgName = "bg_xinnong_cg3",
 			dir = 1,
+			actor = 900192,
 			actorName = "？？？",
 			say = "……………",
 			typewriter = {
@@ -710,11 +710,11 @@ return {
 			}
 		},
 		{
-			actor = 900192,
 			nameColor = "#a9f548",
-			bgName = "bg_xinnong_cg3",
 			side = 2,
+			bgName = "bg_xinnong_cg3",
 			dir = 1,
+			actor = 900192,
 			actorName = "？？？",
 			say = "看来，又得绕一次远路了啊",
 			typewriter = {

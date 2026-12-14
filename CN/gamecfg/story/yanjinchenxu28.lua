@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YANJINCHENXU28",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YANJINCHENXU28",
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_firedust_5",
 			dialogueBgAlpha = 0.6,
-			stopbgm = true,
 			bgmDelay = 1,
-			say = "█ █ █·█ █ █ █ █ █",
 			bgm = "theme-vichy-church",
+			stopbgm = true,
+			say = "█ █ █·█ █ █ █ █ █",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -29,9 +29,9 @@ return {
 			},
 			effects = {
 				{
-					active = true,
+					interlayer = 1001,
 					name = "yuanzhou_juqing01",
-					interlayer = 1001
+					active = true
 				}
 			}
 		},
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_5",
 			dialogueBgAlpha = 0.6,
 			say = "无人回应怨仇的自言自语，只有黑色的太阳在无声地燃烧着。",
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_5",
 			dialogueBgAlpha = 0.6,
 			say = "怨仇看向不远处的黑色太阳，终于做出了决定。",
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_5",
 			dialogueBgAlpha = 0.6,
 			say = "不过在迈开脚步前，她感到了身后突然出现的气息。",
@@ -145,12 +145,12 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			nameColor = "#BDBDBD",
+			side = 2,
 			bgName = "bg_firedust_5",
 			actorShadow = true,
 			dialogueBgAlpha = 0.6,
-			side = 2,
+			actor = 205010,
 			actorName = "█ █ █ █ █",
 			say = "▇▆▅■▎▃▌█▆▎▇█▎■▄▆▋▂▁▅▎▌█▊▇▊▇",
 			typewriter = {
@@ -183,14 +183,14 @@ return {
 			}
 		},
 		{
-			actorShadow = true,
+			actorName = "█ █ █ █ █",
 			side = 2,
 			bgName = "bg_firedust_5",
-			dialogueBgAlpha = 0.6,
+			actorShadow = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
+			dialogueBgAlpha = 0.6,
 			actor = 205010,
-			actorName = "█ █ █ █ █",
+			nameColor = "#BDBDBD",
 			say = "▅▁▂▋▄▊■▆▎▅▁▂▋▄▊■▆▎▇▆▅■",
 			painting = {
 				alpha = 0.3,
@@ -221,8 +221,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？？",
+			side = 2,
 			bgName = "bg_firedust_5",
 			nameColor = "#ffa500",
 			dialogueBgAlpha = 0.6,
@@ -233,8 +233,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？？",
+			side = 2,
 			bgName = "bg_firedust_5",
 			nameColor = "#ffa500",
 			dialogueBgAlpha = 0.6,
@@ -250,12 +250,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_firedust_5",
 			dialogueBgAlpha = 0.6,
-			say = "轰——————————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰——————————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -301,8 +301,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_5",
 			dialogueBgAlpha = 0.6,
 			say = "一阵猛烈的冲击后，那个发出不明声音的伊丽莎白女王不见了。",
@@ -312,8 +312,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_5",
 			dialogueBgAlpha = 0.6,
 			say = "取而代之的是出现在怨仇身后另一侧的——",
@@ -323,13 +323,13 @@ return {
 			}
 		},
 		{
-			dialogueBgAlpha = 0.6,
+			nameColor = "#ffa500",
 			side = 2,
 			bgName = "bg_firedust_5",
-			actorName = "？？？？",
+			dialogueBgAlpha = 0.6,
 			dir = 1,
 			actor = 900352,
-			nameColor = "#ffa500",
+			actorName = "？？？？",
 			hidePaintObj = true,
 			say = "嗯？这么看着本王做什么？",
 			painting = {
@@ -364,11 +364,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_firedust_5",
-			dialogueBgAlpha = 0.6,
-			dir = 1,
-			actorName = "伊丽莎白女王·META",
-			actor = 900352,
 			nameColor = "#ffa500",
+			dir = 1,
+			dialogueBgAlpha = 0.6,
+			actor = 900352,
+			actorName = "伊丽莎白女王·META",
 			hidePaintObj = true,
 			say = "为何要如此惊讶，不是你呼唤的本王么？",
 			painting = {
@@ -384,11 +384,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_firedust_5",
-			dialogueBgAlpha = 0.6,
-			dir = 1,
-			actorName = "伊丽莎白女王·META",
-			actor = 900352,
 			nameColor = "#ffa500",
+			dir = 1,
+			dialogueBgAlpha = 0.6,
+			actor = 900352,
+			actorName = "伊丽莎白女王·META",
 			hidePaintObj = true,
 			say = "细看下来……你并没有META化呢。",
 			painting = {
@@ -404,11 +404,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_firedust_5",
-			dialogueBgAlpha = 0.6,
-			dir = 1,
-			actorName = "伊丽莎白女王·META",
-			actor = 900352,
 			nameColor = "#ffa500",
+			dir = 1,
+			dialogueBgAlpha = 0.6,
+			actor = 900352,
+			actorName = "伊丽莎白女王·META",
 			hidePaintObj = true,
 			say = "那你为何能呼唤到本王？又是如何被那些东西缠上的？",
 			painting = {
@@ -424,11 +424,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_firedust_5",
-			dialogueBgAlpha = 0.6,
-			dir = 1,
-			actorName = "伊丽莎白女王·META",
-			actor = 900352,
 			nameColor = "#ffa500",
+			dir = 1,
+			dialogueBgAlpha = 0.6,
+			actor = 900352,
+			actorName = "伊丽莎白女王·META",
 			hidePaintObj = true,
 			say = "有些意思……",
 			painting = {
@@ -460,13 +460,13 @@ return {
 			}
 		},
 		{
-			actor = 207070,
-			side = 2,
 			dialogueBgAlpha = 0.6,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_firedust_5",
+			dir = 1,
+			actor = 207070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我这是在做梦么？",
 			painting = {
 				alpha = 0.3,
@@ -478,13 +478,13 @@ return {
 			}
 		},
 		{
-			dialogueBgAlpha = 0.6,
+			nameColor = "#ffa500",
 			side = 2,
 			bgName = "bg_firedust_5",
-			actorName = "伊丽莎白女王·META",
+			dialogueBgAlpha = 0.6,
 			dir = 1,
 			actor = 900352,
-			nameColor = "#ffa500",
+			actorName = "伊丽莎白女王·META",
 			hidePaintObj = true,
 			say = "对于你来说，是。",
 			painting = {
@@ -500,11 +500,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_firedust_5",
-			dialogueBgAlpha = 0.6,
-			dir = 1,
-			actorName = "伊丽莎白女王·META",
-			actor = 900352,
 			nameColor = "#ffa500",
+			dir = 1,
+			dialogueBgAlpha = 0.6,
+			actor = 900352,
+			actorName = "伊丽莎白女王·META",
 			hidePaintObj = true,
 			say = "梦该醒了，这里不是你该来的地方，回去吧。",
 			painting = {
@@ -539,11 +539,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_firedust_5",
-			dialogueBgAlpha = 0.6,
-			dir = 1,
-			actorName = "伊丽莎白女王·META",
-			actor = 900352,
 			nameColor = "#ffa500",
+			dir = 1,
+			dialogueBgAlpha = 0.6,
+			actor = 900352,
+			actorName = "伊丽莎白女王·META",
 			hidePaintObj = true,
 			say = "本王又没在征求你的意见。",
 			painting = {
@@ -559,11 +559,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_firedust_5",
-			dialogueBgAlpha = 0.6,
-			dir = 1,
-			actorName = "伊丽莎白女王·META",
-			actor = 900352,
 			nameColor = "#ffa500",
+			dir = 1,
+			dialogueBgAlpha = 0.6,
+			actor = 900352,
+			actorName = "伊丽莎白女王·META",
 			hidePaintObj = true,
 			say = "「回去」",
 			painting = {

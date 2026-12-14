@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "OUXIANGDASHIGUANQIA15",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "OUXIANGDASHIGUANQIA15",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_1100",
 			dir = 1,
 			bgmDelay = 2,
+			bgName = "star_level_bg_1100",
 			bgm = "idom-Speed",
 			actor = 10700020,
 			nameColor = "#a9f548",
 			say = "虽说输给那样的对手情有可原…但是，单纯只把歌唱出口，是没法打动人心的。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -51,14 +51,14 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_1100",
 			actor = 10700050,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "……啊哈哈，你们要好好照看好对方才行啊。",
 			flashout = {
-				black = true,
 				dur = 0.3,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -89,15 +89,15 @@ return {
 			}
 		},
 		{
-			actor = 10700040,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 10700040,
+			nameColor = "#a9f548",
 			say = "如果我们的歌曲和舞蹈能帮上大家……请务必让我们帮忙。",
 			flashout = {
-				black = true,
 				dur = 0.3,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -128,15 +128,15 @@ return {
 			}
 		},
 		{
-			actor = 10700030,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 10700030,
+			nameColor = "#a9f548",
 			say = "保护同伴不是理所当然的事情嘛。",
 			flashout = {
-				black = true,
 				dur = 0.3,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -167,15 +167,15 @@ return {
 			}
 		},
 		{
-			actor = 10700060,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 10700060,
+			nameColor = "#a9f548",
 			say = "而且要是成功了，不仅可以解除这次危机，我们也能回到原来的世界，皆大欢喜！",
 			flashout = {
-				black = true,
 				dur = 0.3,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -208,14 +208,14 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_1100",
 			actor = 10700070,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "就是就是！真美们的字典里可没有失败这个词—！",
 			flashout = {
-				black = true,
 				dur = 0.3,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -248,14 +248,14 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_1100",
 			actor = 10700010,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "我们也觉得，在所有人都能出场的大舞台上演出更好！",
 			flashout = {
-				black = true,
 				dur = 0.3,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -288,13 +288,13 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 103250,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "（这不仅是自己的舞台，更是和伙伴们一起的舞台）",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -343,8 +343,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 10700010,
 			dir = 1,
+			actor = 10700010,
 			say = "（不仅如此……就连没有使用“μ兵装”舰船的大家们也在努力着。甚至这个世界的伙伴们，还有粉丝们…大家一起营造出了这个最棒的舞台！）",
 			typewriter = {
 				speed = 0.05,
@@ -371,8 +371,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "―――！！",
 			dialogShake = {
 				speed = 0.08,
@@ -392,8 +392,8 @@ return {
 			actor = 307020,
 			side = 2,
 			paintingNoise = true,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "舞台的氛围产生变化了…",
 			typewriter = {
 				speed = 0.05,
@@ -408,8 +408,8 @@ return {
 			actor = 403030,
 			side = 2,
 			paintingNoise = true,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "是啊，看来担心的问题已经解决了。",
 			typewriter = {
 				speed = 0.05,
@@ -424,8 +424,8 @@ return {
 			actor = 403030,
 			side = 2,
 			paintingNoise = true,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "{namecode:98}，能量数值应该也产生变化了吧？",
 			typewriter = {
 				speed = 0.05,
@@ -439,9 +439,9 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
+			dir = 1,
 			actor = 312010,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "真的喵！我们这边的数值已经超过对方了喵！再加把劲喵！",
 			typewriter = {
 				speed = 0.05,
@@ -453,8 +453,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -478,8 +478,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -503,8 +503,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -528,10 +528,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
-			actorName = "全员",
+			side = 2,
 			dir = 1,
+			actorName = "全员",
 			say = "没问题——！",
 			effects = {
 				{

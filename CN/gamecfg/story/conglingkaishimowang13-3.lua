@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
+			bgm = "story-mmorpg",
 			side = 2,
 			bgName = "star_level_bg_545",
+			nameColor = "#A9F548FF",
 			soundeffect = "event:/battle/boom2",
 			say = "轰——————！",
-			bgm = "story-mmorpg",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -54,17 +54,17 @@ return {
 				number = 2
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -126,8 +126,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -165,9 +165,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_545",
+			side = 2,
 			say = "{namecode:450:布吕歇尔}被巨龙狼狈地拖拽着，如流星般消失在远方的乌云中。",
 			typewriter = {
 				speed = 0.05,
@@ -181,11 +181,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_545",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哼，可惜巨龙的皮实在太厚，让她夹着尾巴逃走了。",
@@ -235,11 +235,11 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_545",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "先是用激将法让其孤身深入，紧接着用小队间完美的配合将其击败。",
 			painting = {
@@ -270,11 +270,11 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_545",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "凭借你们的小队……或许有朝一日真的能打败魔王，让和平降临世间吧。",
 			painting = {
@@ -316,12 +316,12 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_545",
 			factiontag = "神圣教会圣女",
 			dir = 1,
 			optionFlag = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "那我就期待你们打倒魔王的那一天能够早日到来了哦~？",
 			painting = {
@@ -366,12 +366,12 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_545",
 			factiontag = "神圣教会圣女",
 			dir = 1,
 			optionFlag = 2,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "那庆功宴上再聊咯~指挥官~",
 			painting = {

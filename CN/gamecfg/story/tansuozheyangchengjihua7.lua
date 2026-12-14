@@ -10,12 +10,12 @@ return {
 		{
 			expression = 9,
 			side = 2,
-			bgName = "bg_project_explorer_room1",
-			tbActor = true,
-			actorName = "艾普洛",
-			bgm = "qe-ova-13",
-			actor = 3002,
 			nameColor = "#A9F548FF",
+			bgName = "bg_project_explorer_room1",
+			bgm = "qe-ova-13",
+			tbActor = true,
+			actor = 3002,
+			actorName = "艾普洛",
 			hidePaintObj = true,
 			say = "哇，好漂亮……",
 			typewriter = {
@@ -23,9 +23,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room1",
 			hidePaintObj = true,
 			say = "艾普洛坐在窗边，认真地阅读着什么。",
@@ -47,10 +47,10 @@ return {
 			expression = 15,
 			side = 2,
 			bgName = "bg_project_explorer_room1",
-			actorName = "艾普洛",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "艾普洛",
 			hidePaintObj = true,
 			say = "欸？{tb}，你回来啦，快看这个……！",
 			typewriter = {
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room1",
 			hidePaintObj = true,
 			say = "艾普洛凑到我身边，努力地踮起脚尖将一本翻开的杂志举到我眼前。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room1",
 			hidePaintObj = true,
 			say = "杂志内页是一片温柔的粉白花林，花朵开得正好。",
@@ -84,10 +84,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_project_explorer_room1",
-			actorName = "艾普洛",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "艾普洛",
 			hidePaintObj = true,
 			say = "如果{tb}有时间的话……艾普洛想和你一起去春游！",
 			typewriter = {
@@ -112,10 +112,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_project_explorer_room1",
-			actorName = "艾普洛",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "艾普洛",
 			hidePaintObj = true,
 			say = "欸……要是等到下个周末的话，花季说不定就过了……",
 			typewriter = {
@@ -140,10 +140,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_project_explorer_room1",
-			actorName = "艾普洛",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "艾普洛",
 			hidePaintObj = true,
 			say = "只能下次了呢。",
 			typewriter = {
@@ -152,27 +152,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_explorer_room1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_explorer_room1",
 			say = "周末清晨，我轻轻叩响艾普洛的房门。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -183,10 +183,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_project_explorer_room1",
-			actorName = "艾普洛",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "艾普洛",
 			hidePaintObj = true,
 			say = "呼啊，艾普洛再睡五分钟就起床上学……欸，今天不是周末吗？",
 			typewriter = {
@@ -211,10 +211,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_project_explorer_room1",
-			actorName = "艾普洛",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "艾普洛",
 			hidePaintObj = true,
 			say = "好~",
 			typewriter = {
@@ -223,27 +223,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "窗外的雨丝划过车窗玻璃，留下细细的水痕。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -254,10 +254,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actorName = "艾普洛",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "艾普洛",
 			hidePaintObj = true,
 			say = "和天气预报说的一样……真的在下雨呢……",
 			typewriter = {
@@ -269,10 +269,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actorName = "艾普洛",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "艾普洛",
 			hidePaintObj = true,
 			say = "{tb}，我们到底要去哪里呀？",
 			typewriter = {
@@ -294,22 +294,22 @@ return {
 			}
 		},
 		{
-			actor = 3002,
 			nameColor = "#A9F548FF",
-			bgName = "bg_story_task",
-			hidePaintObj = true,
-			actorName = "艾普洛",
 			side = 2,
-			say = "艾普洛……猜不到欸……",
+			bgName = "bg_story_task",
 			tbActor = true,
+			actor = 3002,
+			actorName = "艾普洛",
+			hidePaintObj = true,
+			say = "艾普洛……猜不到欸……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "她的声音渐渐变轻，随着车上细微的颠簸，很快呼吸均匀地睡着了……",
@@ -319,8 +319,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "一段时间后——",
@@ -346,10 +346,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "bg_story_task",
-			actorName = "艾普洛",
+			nameColor = "#A9F548FF",
 			tbActor = true,
 			actor = 3002,
-			nameColor = "#A9F548FF",
+			actorName = "艾普洛",
 			hidePaintObj = true,
 			say = "嗯……？欸，这、这是——",
 			typewriter = {
@@ -358,8 +358,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg35",
 			mode = 1,
+			bgName = "bg_project_explorer_cg35",
 			sequence = {
 				{
 					"",
@@ -367,17 +367,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -385,8 +385,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg35",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -397,8 +397,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg35",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -422,8 +422,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg35",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -447,8 +447,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg35",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -459,8 +459,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg35",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -484,8 +484,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg35",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -496,8 +496,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg35",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -521,8 +521,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg35",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -546,27 +546,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_307",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_307",
 			say = "我在野餐垫上躺下，闭上眼睛。阳光透过花枝，在眼皮上落下斑斓的光影。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -574,8 +574,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_307",
 			hidePaintObj = true,
 			say = "身旁突然传来窸窸窣窣的轻响——那个小小的、温暖的身影，悄悄钻进了我的怀里。",

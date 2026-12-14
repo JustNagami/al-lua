@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201898,
-				target = "TargetSelf",
-				time = 25
+				time = 25,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -38,8 +38,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201899,
-				target = "TargetSelf",
 				time = 50,
+				target = "TargetSelf",
 				quota = 1
 			}
 		}
@@ -49,9 +49,9 @@ return {
 	{},
 	{},
 	{},
-	time = 0,
-	name = "2026年信标BOSS 萨拉托加meta 护甲切换与舰载机",
 	init_effect = "",
+	name = "2026年信标BOSS 萨拉托加meta 护甲切换与舰载机",
+	time = 0,
 	stack = 1,
 	id = 201897,
 	picture = "",

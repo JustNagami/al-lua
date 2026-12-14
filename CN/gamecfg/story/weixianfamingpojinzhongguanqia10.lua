@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -16,27 +16,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
-			say = "由娜娜和古手川唯，以及利物浦、德文郡、努比亚人三名皇家女仆所组成的搜索队正在搜索着附近海域。",
 			bgm = "story-richang-refreshing",
+			say = "由娜娜和古手川唯，以及利物浦、德文郡、努比亚人三名皇家女仆所组成的搜索队正在搜索着附近海域。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "然而，就在这时远处的数枚炮弹呼啸接近并炸开，接着远处的敌人朝着众人发起了攻击。",
 			typewriter = {
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "众人互相掩护，迅速对敌人展开反击。",
 			typewriter = {
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "不多时，第一搜索队轻松消灭了敌人，但却没有发现能量石的踪迹。",
 			typewriter = {
@@ -201,17 +201,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -248,10 +248,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_tolove_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，我立刻处理。",
 			typewriter = {
 				speed = 0.05,

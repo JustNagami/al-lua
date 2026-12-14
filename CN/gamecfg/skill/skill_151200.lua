@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "路障盾牌",
 	cd = 0,
+	picture = "0",
+	desc = "",
 	painting = 1,
 	id = 151200,
-	picture = "0",
 	castCV = "skill",
-	desc = "",
 	aniEffect = {
 		effect = "jineng",
 		offset = {
@@ -17,14 +17,14 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillProjectShelter",
-			casterAniEffect = "",
-			target_choise = "TargetNil",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillProjectShelter",
+			target_choise = "TargetNil",
 			arg_list = {
-				duration = 60,
-				effect = "yongqi_hudun",
 				count = 12,
+				effect = "yongqi_hudun",
+				duration = 60,
 				box = {
 					4,
 					10,
@@ -38,14 +38,14 @@ return {
 			}
 		},
 		{
-			type = "BattleSkillProjectShelter",
-			casterAniEffect = "",
-			target_choise = "TargetNil",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillProjectShelter",
+			target_choise = "TargetNil",
 			arg_list = {
-				duration = 60,
-				effect = "yongqi_hudun",
 				count = 12,
+				effect = "yongqi_hudun",
+				duration = 60,
 				box = {
 					4,
 					10,
@@ -59,14 +59,14 @@ return {
 			}
 		},
 		{
-			type = "BattleSkillProjectShelter",
-			casterAniEffect = "",
-			target_choise = "TargetNil",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillProjectShelter",
+			target_choise = "TargetNil",
 			arg_list = {
-				duration = 60,
-				effect = "yongqi_hudun",
 				count = 12,
+				effect = "yongqi_hudun",
+				duration = 60,
 				box = {
 					4,
 					10,

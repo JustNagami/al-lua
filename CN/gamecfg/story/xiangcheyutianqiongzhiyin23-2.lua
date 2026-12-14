@@ -7,17 +7,17 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_493",
+			bgm = "story-weimu-link",
 			actor = 0,
 			nameColor = "#A9F548FF",
 			say = "……抱歉，海伦娜，我不能接受这份提案。",
-			bgm = "story-weimu-link",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -25,8 +25,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			say = "海伦娜的脸上无喜无悲，她只是静静地看着我，我也只能继续说下去。",
 			typewriter = {
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			say = "海伦娜抿了抿嘴，轻轻叹了口气。",
 			typewriter = {
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			say = "列克星敦就站在不远处的沙滩上，或许她一直在那里，只是我没能察觉到罢了。",
 			typewriter = {
@@ -432,8 +432,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			say = "列克星敦的语气有些颤抖，但是她强行稳住情绪，继续说了下去。",
 			typewriter = {
@@ -540,8 +540,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			say = "海伦娜用红色的眼眸紧盯着我，我与她坦然相视。",
 			typewriter = {
@@ -562,8 +562,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			say = "终于，她回了我一个浅浅的微笑。",
 			typewriter = {
@@ -694,9 +694,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
+			side = 2,
 			say = "海蓝色的洪流中，世界开始被光芒覆盖——",
 			typewriter = {
 				speed = 0.05,
@@ -710,14 +710,14 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_1104",
-			mode = 1,
 			asideType = 4,
-			spacing = 30,
+			mode = 1,
+			bgName = "star_level_bg_1104",
 			rectAlpha = 0,
+			spacing = 30,
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1

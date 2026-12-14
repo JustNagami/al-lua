@@ -19,8 +19,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 151412,
+				target = "TargetSelf",
 				countType = 151410
 			}
 		}
@@ -35,14 +35,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "全弹发射",
 	time = 0,
-	color = "red",
+	name = "全弹发射",
+	init_effect = "",
+	id = 151412,
 	picture = "",
 	desc = "主炮每进行2,7s内机动+",
 	stack = 1,
-	id = 151412,
+	color = "red",
 	icon = 151410,
 	last_effect = ""
 }

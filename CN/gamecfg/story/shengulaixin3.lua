@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
 			side = 2,
-			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_308",
 			bgm = "theme-room-rosy",
+			hideRecordIco = true,
 			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "干净明亮的病房中，护士富兰克林抬起头，目光从手里的医疗记录转移到推门而入的我身上。",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -53,70 +53,70 @@ return {
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "我没有立即回话，而是仔细地观察着眼前的富兰克林。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "她神色从容地笑着，看不出什么异常，可仔细观察，又能看见她身上莫名布满了汗水。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "咔嗒——",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "身后的门突然关上并落下了锁。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "按照以往的经验，想必一时半会是无法打开这扇门了。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -207,14 +207,14 @@ return {
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "她的笑意如潮水般层层漫开，眸光潋滟，似在努力地压抑着无处安放的渴望。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -248,14 +248,14 @@ return {
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "富兰克林目光灼灼，热烈而不加掩饰地上下打量着我，脸上的绯红也越发明显。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -276,28 +276,28 @@ return {
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "富兰克林抬手扯了扯自己的领子，又用手给自己扇了扇风。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			dir = 1,
+			fontsize = 24,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "不能心急……不能心急♡~",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -318,56 +318,56 @@ return {
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "富兰克林取来医药箱，在我身前蹲下，身体靠在我的膝盖上，温暖的体温透过布料传递过来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "她托起我的手，为我处理伤口，动作干脆利落，力道很重。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "伤口的疼痛令我不由自主地蜷曲了一下手指。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "富兰克林敏锐地察觉到了我细微的动作，倏然放轻了手上的动作。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -401,14 +401,14 @@ return {
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "她抬眼看我，向我投来难以明说的目光。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -431,9 +431,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_308",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_308",
 			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "这样……处理好了~！",
@@ -442,17 +442,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -464,10 +464,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 107131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "谢谢。",
 			typewriter = {
 				speed = 0.05,
@@ -503,28 +503,28 @@ return {
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "富兰克林用双手握住我的手，拉着我起身，上前一步将我抱住。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "她湿热的体温就这么传递过来，发丝轻擦过我的脸庞，带着她特有的馨香。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -545,28 +545,28 @@ return {
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "眼前的事物颠倒置换，反应过来时，我已被富兰克林推倒在病床上。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 107131,
 			side = 2,
 			bgName = "star_level_bg_308",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 107131,
 			nameColor = "#A9F548FF",
 			say = "她身上似乎出了更多的汗。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

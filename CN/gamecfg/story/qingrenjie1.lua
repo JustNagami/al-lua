@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			bgm = "battle-boss-1",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -50,9 +50,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "砰地一声，指挥室大门被猛地推开，三个惊慌失措的身影争先恐后地冲了进来。",
@@ -123,14 +123,14 @@ return {
 			}
 		},
 		{
-			actor = 808010,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "情人节巧克力大危机！",
 			fontsize = 60,
+			actor = 808010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "情人节巧克力大危机！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -171,10 +171,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不止巧克力，就连制作巧克力的模具和糖果都被抢光了……",
 			typewriter = {
 				speed = 0.05,
@@ -247,30 +247,30 @@ return {
 			}
 		},
 		{
-			actor = 401230,
 			side = 2,
-			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "{namecode:408:Z23}呼叫拉菲！听到请回答！A2、C1、D2巧克力货架急需补货——",
+			bgName = "star_level_bg_171",
 			bgm = "story-richang-1",
+			actor = 401230,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "{namecode:408:Z23}呼叫拉菲！听到请回答！A2、C1、D2巧克力货架急需补货——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -285,10 +285,10 @@ return {
 			portrait = 101170,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "拉菲",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "拉菲",
+			hidePaintObj = true,
 			say = "zzZ……",
 			typewriter = {
 				speed = 0.05,
@@ -312,10 +312,10 @@ return {
 			portrait = 101170,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "拉菲",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "拉菲",
+			hidePaintObj = true,
 			say = "巧克力……出库……zzZ……",
 			typewriter = {
 				speed = 0.05,
@@ -326,10 +326,10 @@ return {
 			portrait = 201210,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "标枪",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "标枪",
+			hidePaintObj = true,
 			say = "标枪呼叫{namecode:408:Z23}！拉菲已经彻底累倒了……",
 			typewriter = {
 				speed = 0.05,
@@ -340,10 +340,10 @@ return {
 			portrait = 201210,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
+			actorName = "标枪",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "标枪",
+			hidePaintObj = true,
 			say = "我们的库存也已经耗尽。",
 			typewriter = {
 				speed = 0.05,
@@ -364,8 +364,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "此刻，我正身处港区巧克力专卖店——",
@@ -375,8 +375,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "虽然四处张贴着“情人节甜蜜特供！”的宣传海报，对应的货架上却空空荡荡。",
@@ -464,12 +464,12 @@ return {
 			}
 		},
 		{
-			actor = 401230,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 401230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "为了情人节，大家一起努力吧！",
 			typewriter = {
 				speed = 0.05,
@@ -495,8 +495,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "稍作思考后，我选择了联络一位特殊的“供货商”。",
@@ -509,10 +509,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "巧克力物资申请已确认：物资输送程序，启动中——",
 			typewriter = {
 				speed = 0.05,
@@ -520,8 +520,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "巨大的轰鸣声由远及近。紧接着，数个带着减速伞的巨大货箱，精准地降落在了店门前的空地上。",
@@ -560,10 +560,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "监测到港区巧克力近期消耗速率呈异常增长。",
 			typewriter = {
 				speed = 0.05,
@@ -574,10 +574,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_171",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我的应急采购程序启动，紧急加购一批巧克力，作为储备物资。",
 			typewriter = {
 				speed = 0.05,
@@ -637,8 +637,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "得到了TB的物资支援后，巧克力供货的问题算是解决了。",
@@ -648,8 +648,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "不过，这样能否让明天来势汹汹的采购对象满意，仍是未知数……",
@@ -659,8 +659,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_171",
 			hidePaintObj = true,
 			say = "对此，我们必须做好充足的准备才行……",

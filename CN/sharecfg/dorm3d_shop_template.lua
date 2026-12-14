@@ -61,8 +61,8 @@ pg.base.dorm3d_shop_template = {}
 
 ;(function()
 	pg.base.dorm3d_shop_template[1] = {
-		name = "甜蜜心事",
 		rarity = 4,
+		name = "甜蜜心事",
 		type = 1,
 		room_id = 20220,
 		unlock = "",
@@ -83,8 +83,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[2] = {
-		name = "午后遐乡",
 		rarity = 4,
+		name = "午后遐乡",
 		type = 1,
 		room_id = 20220,
 		unlock = "",
@@ -105,8 +105,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[3] = {
-		name = "柔软怀抱",
 		rarity = 4,
+		name = "柔软怀抱",
 		type = 1,
 		room_id = 30221,
 		unlock = "",
@@ -128,8 +128,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[4] = {
-		name = "对坐之谈",
 		rarity = 4,
+		name = "对坐之谈",
 		type = 1,
 		room_id = 30221,
 		unlock = "",
@@ -151,8 +151,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[5] = {
-		name = "圣诞雪橇沙发套组",
 		rarity = 5,
+		name = "圣诞雪橇沙发套组",
 		type = 1,
 		room_id = 20220,
 		unlock = "",
@@ -171,8 +171,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[6] = {
-		name = "暖意入梦",
 		rarity = 5,
+		name = "暖意入梦",
 		type = 1,
 		room_id = 30221,
 		unlock = "",
@@ -191,8 +191,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[7] = {
-		name = "童心下午茶",
 		rarity = 4,
+		name = "童心下午茶",
 		type = 1,
 		room_id = 19903,
 		unlock = "",
@@ -214,8 +214,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[8] = {
-		name = "星河满船",
 		rarity = 4,
+		name = "星河满船",
 		type = 1,
 		room_id = 19903,
 		unlock = "",
@@ -237,8 +237,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[9] = {
-		name = "清扫工具箱",
 		rarity = 4,
+		name = "清扫工具箱",
 		type = 2,
 		room_id = 20220,
 		unlock = "",
@@ -259,8 +259,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[10] = {
-		name = "茶享套装",
 		rarity = 4,
+		name = "茶享套装",
 		type = 2,
 		room_id = 20220,
 		unlock = "",
@@ -281,8 +281,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[11] = {
-		name = "素色物语 ",
 		rarity = 4,
+		name = "素色物语 ",
 		type = 2,
 		room_id = 30221,
 		unlock = "",
@@ -303,8 +303,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[12] = {
-		name = "彩虹心语",
 		rarity = 4,
+		name = "彩虹心语",
 		type = 2,
 		room_id = 19903,
 		unlock = "",
@@ -325,8 +325,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[13] = {
-		name = "浪漫满分",
 		rarity = 3,
+		name = "浪漫满分",
 		type = 2,
 		room_id = 0,
 		unlock = "",
@@ -349,8 +349,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[14] = {
-		name = "蛋糕礼盒",
 		rarity = 3,
+		name = "蛋糕礼盒",
 		type = 2,
 		room_id = 0,
 		unlock = "",
@@ -370,8 +370,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[15] = {
-		name = "天狼星沙滩邀请函",
 		rarity = 4,
+		name = "天狼星沙滩邀请函",
 		type = 3,
 		room_id = 20220,
 		unlock = "",
@@ -391,8 +391,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[16] = {
-		name = "{namecode:50}沙滩邀请函",
 		rarity = 4,
+		name = "{namecode:50}沙滩邀请函",
 		type = 3,
 		room_id = 30221,
 		unlock = "",
@@ -411,8 +411,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[17] = {
-		name = "安克雷奇沙滩邀请函",
 		rarity = 4,
+		name = "安克雷奇沙滩邀请函",
 		type = 3,
 		room_id = 19903,
 		unlock = "",
@@ -431,8 +431,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[18] = {
-		name = "能量修复仪",
 		rarity = 4,
+		name = "能量修复仪",
 		type = 2,
 		room_id = 30221,
 		unlock = "",
@@ -453,8 +453,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[19] = {
-		name = "星球一隅",
 		rarity = 4,
+		name = "星球一隅",
 		type = 1,
 		room_id = 10517,
 		unlock = "",
@@ -476,8 +476,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[20] = {
-		name = "水晶糖",
 		rarity = 4,
+		name = "水晶糖",
 		type = 2,
 		room_id = 10517,
 		unlock = "",
@@ -498,8 +498,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[21] = {
-		name = "{namecode:199}咖啡馆邀请函",
 		rarity = 4,
+		name = "{namecode:199}咖啡馆邀请函",
 		type = 3,
 		room_id = 10517,
 		unlock = "",
@@ -518,8 +518,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[22] = {
-		name = "安逸时光",
 		rarity = 4,
+		name = "安逸时光",
 		type = 1,
 		room_id = 30221,
 		unlock = "",
@@ -541,8 +541,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[23] = {
-		name = "动感飞轮",
 		rarity = 4,
+		name = "动感飞轮",
 		type = 1,
 		room_id = 10517,
 		unlock = "",
@@ -564,8 +564,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[24] = {
-		name = "精致画框 ",
 		rarity = 4,
+		name = "精致画框 ",
 		type = 2,
 		room_id = 19903,
 		unlock = "",
@@ -586,8 +586,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[25] = {
-		name = "滨海欢愉",
 		rarity = 5,
+		name = "滨海欢愉",
 		type = 1,
 		room_id = 0,
 		unlock = "",
@@ -606,8 +606,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[26] = {
-		name = "云中甜梦",
 		rarity = 4,
+		name = "云中甜梦",
 		type = 1,
 		room_id = 19903,
 		unlock = "",
@@ -629,8 +629,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[27] = {
-		name = "爱之巢 ",
 		rarity = 4,
+		name = "爱之巢 ",
 		type = 1,
 		room_id = 30707,
 		unlock = "",
@@ -652,8 +652,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[28] = {
-		name = "相连的爱意 ",
 		rarity = 4,
+		name = "相连的爱意 ",
 		type = 2,
 		room_id = 30707,
 		unlock = "",
@@ -674,8 +674,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[29] = {
-		name = "{namecode:97}咖啡馆邀请函",
 		rarity = 4,
+		name = "{namecode:97}咖啡馆邀请函",
 		type = 3,
 		room_id = 30707,
 		unlock = "",
@@ -694,8 +694,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[30] = {
-		name = "天外庇所",
 		rarity = 4,
+		name = "天外庇所",
 		type = 1,
 		room_id = 10517,
 		unlock = "",
@@ -717,8 +717,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[31] = {
-		name = "花乐留韵 ",
 		rarity = 5,
+		name = "花乐留韵 ",
 		type = 1,
 		room_id = 30707,
 		unlock = "",
@@ -740,8 +740,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[32] = {
-		name = "《完美女仆守则》 ",
 		rarity = 4,
+		name = "《完美女仆守则》 ",
 		type = 2,
 		room_id = 20220,
 		unlock = "",
@@ -762,8 +762,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[33] = {
-		name = "真红谧影 ",
 		rarity = 4,
+		name = "真红谧影 ",
 		type = 1,
 		room_id = 49905,
 		unlock = "",
@@ -785,8 +785,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[34] = {
-		name = "郁金香杯 ",
 		rarity = 4,
+		name = "郁金香杯 ",
 		type = 2,
 		room_id = 49905,
 		unlock = "",
@@ -807,8 +807,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[35] = {
-		name = "{namecode:480}咖啡馆邀请函",
 		rarity = 4,
+		name = "{namecode:480}咖啡馆邀请函",
 		type = 3,
 		room_id = 49905,
 		unlock = "",
@@ -827,8 +827,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[36] = {
-		name = "天狼星咖啡馆邀请函",
 		rarity = 4,
+		name = "天狼星咖啡馆邀请函",
 		type = 3,
 		room_id = 20220,
 		unlock = "",
@@ -847,8 +847,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[37] = {
-		name = "智能冰箱IB-7",
 		rarity = 4,
+		name = "智能冰箱IB-7",
 		type = 1,
 		room_id = 10517,
 		unlock = "",
@@ -870,8 +870,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[38] = {
-		name = "绯樱雅席",
 		rarity = 4,
+		name = "绯樱雅席",
 		type = 1,
 		room_id = 30707,
 		unlock = "",
@@ -893,8 +893,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[39] = {
-		name = "童心乐园 ",
 		rarity = 4,
+		name = "童心乐园 ",
 		type = 1,
 		room_id = 19903,
 		unlock = "",
@@ -916,8 +916,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[40] = {
-		name = "知韵沉思 ",
 		rarity = 4,
+		name = "知韵沉思 ",
 		type = 1,
 		room_id = 49905,
 		unlock = "",
@@ -939,8 +939,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[41] = {
-		name = "炫彩游戏手柄 ",
 		rarity = 4,
+		name = "炫彩游戏手柄 ",
 		type = 2,
 		room_id = 10517,
 		unlock = "",
@@ -961,8 +961,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[42] = {
-		name = "绯红邀约",
 		rarity = 4,
+		name = "绯红邀约",
 		type = 2,
 		room_id = 30707,
 		unlock = "",
@@ -983,8 +983,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[43] = {
-		name = "魔方检测仪",
 		rarity = 4,
+		name = "魔方检测仪",
 		type = 1,
 		room_id = 79902,
 		unlock = "",
@@ -1006,8 +1006,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[44] = {
-		name = "本能训练器",
 		rarity = 4,
+		name = "本能训练器",
 		type = 2,
 		room_id = 79902,
 		unlock = "",
@@ -1028,8 +1028,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[45] = {
-		name = "纳希莫夫海军上将维修区工作站邀请函",
 		rarity = 4,
+		name = "纳希莫夫海军上将维修区工作站邀请函",
 		type = 3,
 		room_id = 79902,
 		unlock = "",
@@ -1048,8 +1048,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[46] = {
-		name = "深红逸趣",
 		rarity = 4,
+		name = "深红逸趣",
 		type = 1,
 		room_id = 49905,
 		unlock = "",
@@ -1071,8 +1071,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[47] = {
-		name = "悸动一刻",
 		rarity = 5,
+		name = "悸动一刻",
 		type = 1,
 		room_id = 49905,
 		unlock = "",
@@ -1094,8 +1094,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[48] = {
-		name = "研习长案",
 		rarity = 4,
+		name = "研习长案",
 		type = 1,
 		room_id = 20707,
 		unlock = "",
@@ -1117,8 +1117,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[49] = {
-		name = "眷恋手记",
 		rarity = 4,
+		name = "眷恋手记",
 		type = 2,
 		room_id = 20707,
 		unlock = "",
@@ -1139,8 +1139,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[50] = {
-		name = "怨仇维修区工作站邀请函",
 		rarity = 4,
+		name = "怨仇维修区工作站邀请函",
 		type = 3,
 		room_id = 20707,
 		unlock = "",
@@ -1159,8 +1159,8 @@ pg.base.dorm3d_shop_template = {}
 		}
 	}
 	pg.base.dorm3d_shop_template[51] = {
-		name = "猫绒圆梦巢 ",
 		rarity = 4,
+		name = "猫绒圆梦巢 ",
 		type = 1,
 		room_id = 79902,
 		unlock = "",

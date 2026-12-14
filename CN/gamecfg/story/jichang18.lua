@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "JICHANG18",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "JICHANG18",
 	fadein = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			sequence = {
 				{
 					"<size=51>舰船是兵器，注定是为了击沉敌人而生</size>",
@@ -37,14 +37,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_jichang_3",
-			actorName = "鹩(μ兵装)",
 			dir = 1,
 			bgmDelay = 2,
-			say = "Astrum登场了。",
 			bgm = "idol-kannjouLOYALTY-inst",
+			actorName = "鹩(μ兵装)",
+			say = "Astrum登场了。",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:439}(μ兵装)",
+			side = 2,
 			bgName = "bg_jichang_3",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "大青花鱼(μ兵装)",
+			side = 2,
 			bgName = "bg_jichang_3",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "鹩(μ兵装)",
+			side = 2,
 			bgName = "bg_jichang_3",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -114,10 +114,10 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 108050,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 108050,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "（咦？ 为什么{namecode:97}看到我完全没有动摇…？）",
 			typewriter = {
 				speed = 0.05,
@@ -131,10 +131,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 207110,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 207110,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "气氛如此的不详……这就是 「Verheerender 」的舞台吗？",
 			typewriter = {
 				speed = 0.05,
@@ -148,10 +148,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 103250,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 103250,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "不要被气势压倒了，我们也会在我们的舞台上展现出最高水平。",
 			typewriter = {
 				speed = 0.05,
@@ -165,10 +165,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 701050,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 701050,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "塔什干，不会害怕的！",
 			typewriter = {
 				speed = 0.05,
@@ -182,10 +182,10 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 403080,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403080,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "你们遇到「Polaris」了吗？看这副样子……呵呵呵，果然她们说了很多关于我们的事情。",
 			typewriter = {
 				speed = 0.05,
@@ -199,10 +199,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 202280,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202280,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "你是在……打主人的主意？！",
 			typewriter = {
 				speed = 0.05,
@@ -216,10 +216,10 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 108050,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 108050,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "难道你打算用这个兵装对指挥官…？！",
 			typewriter = {
 				speed = 0.05,
@@ -233,10 +233,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 307110,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307110,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "正是如此。一开始我对 「μ兵装」并不感兴趣，但如果能用它来迷倒指挥官的话，那就另当别论了。",
 			typewriter = {
 				speed = 0.05,
@@ -250,10 +250,10 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 403080,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403080,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "虽然大家都在说什么音乐和热闹气氛，但这个舰装的本质是 「武器 」吧？武器就要像武器一样，为了掠夺而使用。",
 			typewriter = {
 				speed = 0.05,
@@ -267,10 +267,10 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 207110,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 207110,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "你们寄托在歌里的情感……就是 「破坏」吗？",
 			typewriter = {
 				speed = 0.05,
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "鹩(μ兵装)",
+			side = 2,
 			bgName = "bg_jichang_3",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -298,8 +298,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:439}(μ兵装)",
+			side = 2,
 			bgName = "bg_jichang_3",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -314,8 +314,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "鹩(μ兵装)",
+			side = 2,
 			bgName = "bg_jichang_3",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -347,8 +347,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:439}(μ兵装)",
+			side = 2,
 			bgName = "bg_jichang_3",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -363,12 +363,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "鹩(μ兵装)&{namecode:439}(μ兵装)",
+			side = 2,
 			bgName = "bg_jichang_3",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			nameColor = "#a9f548",
 			say = "不能原谅！！！",
 			typewriter = {
 				speed = 0.05,

@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "airPower",
-				number = 350
+				number = 350,
+				attr = "airPower"
 			}
 		},
 		{
@@ -25,8 +25,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 350
+				number = 350,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -36,8 +36,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.01
+				number = -0.01,
+				attr = "injureRatio"
 			}
 		}
 	},
@@ -50,8 +50,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 350
+					number = 350,
+					attr = "airPower"
 				}
 			},
 			{
@@ -61,8 +61,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 350
+					number = 350,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -72,45 +72,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.01
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "airPower",
-					number = 400
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "cannonPower",
-					number = 400
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "injureRatio",
-					number = -0.014
+					number = -0.01,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -124,8 +87,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 450
+					number = 400,
+					attr = "airPower"
 				}
 			},
 			{
@@ -135,8 +98,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 450
+					number = 400,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -146,8 +109,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.018
+					number = -0.014,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -161,8 +124,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 500
+					number = 450,
+					attr = "airPower"
 				}
 			},
 			{
@@ -172,8 +135,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 500
+					number = 450,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -183,8 +146,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.022
+					number = -0.018,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -198,8 +161,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 550
+					number = 500,
+					attr = "airPower"
 				}
 			},
 			{
@@ -209,8 +172,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 550
+					number = 500,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -220,8 +183,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.026
+					number = -0.022,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -235,8 +198,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 600
+					number = 550,
+					attr = "airPower"
 				}
 			},
 			{
@@ -246,8 +209,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 600
+					number = 550,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -257,8 +220,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.03
+					number = -0.026,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -272,8 +235,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 650
+					number = 600,
+					attr = "airPower"
 				}
 			},
 			{
@@ -283,8 +246,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 650
+					number = 600,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -294,8 +257,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.035
+					number = -0.03,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -309,8 +272,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 700
+					number = 650,
+					attr = "airPower"
 				}
 			},
 			{
@@ -320,8 +283,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 700
+					number = 650,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -331,8 +294,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.04
+					number = -0.035,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -346,8 +309,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 750
+					number = 700,
+					attr = "airPower"
 				}
 			},
 			{
@@ -357,8 +320,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 750
+					number = 700,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -368,8 +331,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.045
+					number = -0.04,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -383,8 +346,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "airPower",
-					number = 800
+					number = 750,
+					attr = "airPower"
 				}
 			},
 			{
@@ -394,8 +357,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 800
+					number = 750,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -405,15 +368,52 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.05
+					number = -0.045,
+					attr = "injureRatio"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 800,
+					attr = "airPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 800,
+					attr = "cannonPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = -0.05,
+					attr = "injureRatio"
+				}
+			}
+		}
+	},
 	name = "",
 	init_effect = "jinengchufared",
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,

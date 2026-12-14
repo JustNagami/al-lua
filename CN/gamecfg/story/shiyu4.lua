@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "SHIYU4",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "SHIYU4",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"爱操心的她可不是闹着玩的\n\n<size=45>四 注意绿色</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "在神社内没有发现{namecode:16}，只看到在神社办公室中向这边招手的{namecode:79}和{namecode:78}。",
 			side = 2,
 			bgName = "bg_story_room",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
+			say = "在神社内没有发现{namecode:16}，只看到在神社办公室中向这边招手的{namecode:79}和{namecode:78}。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -98,11 +98,11 @@ return {
 			}
 		},
 		{
-			actor = 301150,
 			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 301150,
+			nameColor = "#a9f548",
 			say = "唔……{namecode:16}那家伙真是……罚她今天只能吃一半的菜！",
 			typewriter = {
 				speed = 0.05,
@@ -114,8 +114,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -140,9 +140,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_room",
+			dir = 1,
 			say = "我们决定听从{namecode:79}的话稍事休息。无意中看到神社办公室里存放着着许多御守和神符。",
 			typewriter = {
 				speed = 0.05,
@@ -202,9 +202,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_room",
+			dir = 1,
 			say = "{namecode:17}兴致满满地摇了摇签筒，然后漂亮地将对应大吉的签摇了出来。",
 			typewriter = {
 				speed = 0.05,
@@ -216,11 +216,11 @@ return {
 			}
 		},
 		{
-			actor = 301150,
 			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 301150,
+			nameColor = "#a9f548",
 			say = "哼哼哼。看到没指挥官！ 果然{namecode:17}大人的运气才是港区第一吧！！",
 			effects = {
 				{
@@ -238,9 +238,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_room",
+			dir = 1,
 			say = "{namecode:17}一边说着，一边又接连摇出了五次“大吉”。",
 			effects = {
 				{
@@ -306,9 +306,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_room",
+			dir = 1,
 			say = "{namecode:79}说着，摇出来的签是——吉。",
 			typewriter = {
 				speed = 0.05,
@@ -368,9 +368,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_room",
+			dir = 1,
 			say = "{namecode:17}突然注意到了{namecode:79}端着的茶杯。",
 			typewriter = {
 				speed = 0.05,
@@ -398,11 +398,11 @@ return {
 			}
 		},
 		{
-			actor = 305020,
 			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 305020,
+			nameColor = "#a9f548",
 			say = "？？？……好烫！！",
 			dialogShake = {
 				speed = 0.09,
@@ -419,9 +419,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_room",
+			dir = 1,
 			say = "{namecode:79}保持着低头的姿势将迅速将嘴离开了茶杯边缘，伸出舌头露出了悲伤的表情。",
 			typewriter = {
 				speed = 0.05,

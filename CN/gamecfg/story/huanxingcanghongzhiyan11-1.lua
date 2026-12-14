@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-nailuo-theme",
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "轰————！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "story-nailuo-theme",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -102,10 +102,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9704050,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "这股力量……果然和我一直以来听闻的META之力不同……",
 			typewriter = {
 				speed = 0.05,
@@ -116,10 +116,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9704050,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "这种令人感觉安心可靠，又有些飘飘然的力量到底是怎么回事……",
 			typewriter = {
 				speed = 0.05,
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_1",
 			hidePaintObj = true,
 			say = "嗡嗡——",
@@ -138,8 +138,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_1",
 			hidePaintObj = true,
 			say = "机械的轰鸣声，自不远处由尘埃构成的云层中传来。",
@@ -178,10 +178,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9704050,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "不行，我得去看看！",
 			typewriter = {
 				speed = 0.05,

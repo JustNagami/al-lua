@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"汇聚于此岸之尘\n\n<size=45>六　危机与转机</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "theme-sakuraholyplace",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "帕克菲克洋·临近重樱周边海域",
-			bgm = "theme-sakuraholyplace",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "暗红色的屏障厚重而浑浊，散发着一种仿佛摄人心魂的沉重压力。",
@@ -57,10 +57,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……糟糕，大结界居然会进入如此状态。",
 			typewriter = {
 				speed = 0.05,
@@ -97,10 +97,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "遵命，{namecode:74:长门}大人。",
 			typewriter = {
 				speed = 0.05,
@@ -108,27 +108,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_504",
 			say = "在{namecode:74:长门}开始净化仪式后，其余众人都默契地向后退出了一段距离，然后散开警戒着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -152,10 +152,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过我还是第一次见到这种类型的……外部边界不但清晰可见，而且异常坚固。",
 			typewriter = {
 				speed = 0.05,
@@ -166,10 +166,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "因为……这不光是镜面海域的边界，同时还已经成为了奇异点的内外分界线。",
 			typewriter = {
 				speed = 0.05,
@@ -206,10 +206,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……我曾经在其他地方，见过性质与它类似的奇异点。",
 			typewriter = {
 				speed = 0.05,
@@ -220,10 +220,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "那个奇异点……最初是为了对抗塞壬的终盘清算而被制造出来的希望。",
 			typewriter = {
 				speed = 0.05,
@@ -234,10 +234,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "而最终……它也确实完成了其在创造之初被赋予的使命——以一个极其扭曲的方式。",
 			typewriter = {
 				speed = 0.05,
@@ -248,10 +248,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……极其扭曲的方式？",
 			typewriter = {
 				speed = 0.05,
@@ -262,10 +262,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……在奇异点的影响下，现实世界开始逐步瓦解、凋零。",
 			typewriter = {
 				speed = 0.05,
@@ -276,10 +276,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "最终，整座实验场之内，除了创造者之外的所有人都被奇异点吞噬了，无一幸免。",
 			typewriter = {
 				speed = 0.05,
@@ -290,10 +290,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "包括全部的塞壬实验机关。",
 			typewriter = {
 				speed = 0.05,
@@ -317,10 +317,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……？！",
 			typewriter = {
 				speed = 0.05,
@@ -331,10 +331,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这个奇异点，竟然如此危险……？！",
 			typewriter = {
 				speed = 0.05,
@@ -345,10 +345,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "危险的不是这个奇异点本身。",
 			typewriter = {
 				speed = 0.05,
@@ -372,10 +372,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "但是因为它的出现，而与你们的实验场产生关联的那些……外部异质就不同了。",
 			typewriter = {
 				speed = 0.05,
@@ -386,10 +386,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……等等，极地的“王冠”，是不是一个奇异点的遗迹？",
 			typewriter = {
 				speed = 0.05,
@@ -400,10 +400,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "{namecode:530:同盟}同志，立刻命令舰队去监控“王冠”的情况！",
 			typewriter = {
 				speed = 0.05,
@@ -414,10 +414,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……王冠？可王冠早就已经……",
 			typewriter = {
 				speed = 0.05,
@@ -428,10 +428,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "我知道，所以只是去监控。不过，还是要命令舰队做好战斗准备……",
 			typewriter = {
 				speed = 0.05,
@@ -455,10 +455,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "不管是天然的还是人工的，正在启动的还是已经关闭的……",
 			typewriter = {
 				speed = 0.05,
@@ -469,10 +469,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "有条件的立刻将其全部摧毁！",
 			typewriter = {
 				speed = 0.05,
@@ -483,10 +483,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "如果摧毁不了的……立刻设置防线将其全面封锁！",
 			typewriter = {
 				speed = 0.05,
@@ -497,10 +497,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……你认为，这些奇异点全都可能出现危险？",
 			typewriter = {
 				speed = 0.05,
@@ -511,10 +511,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "一定会出现！",
 			typewriter = {
 				speed = 0.05,
@@ -525,10 +525,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……当年，我们被打了个措手不及。",
 			typewriter = {
 				speed = 0.05,
@@ -539,10 +539,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "我不希望你们重蹈和我一样的覆辙！",
 			typewriter = {
 				speed = 0.05,
@@ -563,13 +563,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "滴————",
 			soundeffect = "event:/ui/didi",
+			say = "滴————",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -579,10 +579,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……指挥官先打来了？",
 			typewriter = {
 				speed = 0.05,
@@ -593,10 +593,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "喂，指挥官同志，我有一件极其重要的事要告诉你——",
 			typewriter = {
 				speed = 0.05,
@@ -672,10 +672,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 306070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "明、明白！",
 			typewriter = {
 				speed = 0.05,
@@ -685,8 +685,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_504",
 			dir = 1,
+			bgName = "star_level_bg_504",
 			bgm = "story-commander-up",
 			actor = 305050,
 			nameColor = "#A9F548FF",
@@ -697,17 +697,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -731,10 +731,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……如今的一切乱局均来源于此，吾对于此事的看法很复杂。",
 			typewriter = {
 				speed = 0.05,
@@ -745,10 +745,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "三言两语难以尽述。",
 			typewriter = {
 				speed = 0.05,
@@ -782,13 +782,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			shakeTime = 2,
-			say = "砰————————！",
 			soundeffect = "event:/battle/boom2",
+			shakeTime = 2,
+			hidePaintObj = true,
+			say = "砰————————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -834,8 +834,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "突如其来的巨响激荡着整片海域，一条清晰可见的裂缝赫然出现在半空中。",
@@ -848,10 +848,10 @@ return {
 			portrait = 399060,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			actorName = "{namecode:292}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:292}",
+			hidePaintObj = true,
 			say = "{namecode:74:长门}大人！大结界被人从内部物理破坏了！",
 			typewriter = {
 				speed = 0.05,
@@ -862,10 +862,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……物、物理破坏？！",
 			typewriter = {
 				speed = 0.05,
@@ -902,10 +902,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "吾对汝之了解并不深，远谈不上信任的程度。",
 			typewriter = {
 				speed = 0.05,

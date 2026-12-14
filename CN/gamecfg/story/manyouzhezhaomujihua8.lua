@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_137",
-			say = "星期一，凌晨一点十一分。我来到了荆棘市外围的滨海公路。",
 			bgm = "story-nonightcity",
+			say = "星期一，凌晨一点十一分。我来到了荆棘市外围的滨海公路。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_137",
 			say = "漫游者名单上的最后一个名字，{namecode:460:塞德利茨}，反情报小队的特工。我们约定的接头地点就在这里。",
 			typewriter = {
@@ -61,29 +61,29 @@ return {
 			}
 		},
 		{
-			actor = 404034,
 			side = 2,
-			nameColor = "#A9F548FF",
-			say = "我从阴影中走出，看向停在约定地点的重型摩托车，以及车旁的{namecode:460:塞德利茨}。",
 			withoutActorName = true,
 			blackBg = true,
 			hideRecordIco = true,
+			actor = 404034,
+			nameColor = "#A9F548FF",
+			say = "我从阴影中走出，看向停在约定地点的重型摩托车，以及车旁的{namecode:460:塞德利茨}。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -96,8 +96,8 @@ return {
 			bgName = "star_level_bg_137",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "她斜倚在车上，右手正漫不经心地转动着手枪。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -120,11 +120,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_137",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 404034,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "成为长官的利刃。",
 			typewriter = {
 				speed = 0.05,
@@ -147,11 +147,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_137",
-			actor = 404034,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 404034,
 			nameColor = "#A9F548FF",
 			say = "她脸上轻松的神情只维持了一瞬，随即又被更深的警惕取代。她举起了枪，枪口并未对准我，但威慑意味明显。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -174,11 +174,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_137",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 404034,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "这么严格？",
 			typewriter = {
 				speed = 0.05,
@@ -215,11 +215,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_137",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 404034,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你也想抓捕我？",
 			typewriter = {
 				speed = 0.05,
@@ -230,11 +230,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_137",
-			actor = 404034,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 404034,
 			nameColor = "#A9F548FF",
 			say = "她似乎放弃了对峙，将手枪插回腿侧的枪套，重新倚靠在摩托车上。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -257,11 +257,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_137",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 404034,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "不，不是BUG。是有人控制了系统，它已经不可信了。",
 			typewriter = {
 				speed = 0.05,
@@ -300,18 +300,18 @@ return {
 					flag = 1,
 					content = "招募{namecode:460:塞德利茨}",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 4,
 						flagValue = 1,
-						flagIndex = 4
+						flagID = 1
 					}
 				},
 				{
 					flag = 2,
 					content = "不招募",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 4,
 						flagValue = 0,
-						flagIndex = 4
+						flagID = 1
 					}
 				}
 			}
@@ -320,12 +320,12 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_137",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 404034,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "{namecode:460:塞德利茨}，我需要你。不是作为系统定义的下属，而是作为我可以信任的同伴。",
 			typewriter = {
 				speed = 0.05,
@@ -364,9 +364,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_137",
-			actor = 404034,
 			dir = 1,
 			optionFlag = 1,
+			actor = 404034,
 			nameColor = "#A9F548FF",
 			say = "不过，我能问问您的计划吗？比如……",
 			typewriter = {
@@ -393,9 +393,9 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_137",
-			actor = 404034,
 			dir = 1,
 			optionFlag = 1,
+			actor = 404034,
 			nameColor = "#A9F548FF",
 			say = "指挥官！快上车，我带你离开这里！",
 			typewriter = {
@@ -407,12 +407,12 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_137",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 404034,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你不必立刻做出选择，保持静默，保护好自己，就是目前最好的行动。",
 			typewriter = {
 				speed = 0.05,

@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_amahara_3",
+			bgm = "musashi-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "有了{namecode:303:伊404}等人的殿后协助，我们的前进速度立刻快了许多。",
-			bgm = "musashi-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,17 +22,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "加上{namecode:294:云仙}一直在混乱中寻找着可用的捷径，我们终于突破了漆黑的浪潮，来到了天域天原的核心区域——天原之城。",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "只是，预想中的安全并未到来。",
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "天原之城中虽然依然闪烁着各色法阵，但是其边缘地带已被突破，无数宫殿变为了漆黑的腐朽之物。",
@@ -76,10 +76,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……天原之城的外层被突破了？！",
 			typewriter = {
 				speed = 0.05,
@@ -90,10 +90,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怎么可能……一路之上那种程度的敌人再多也不可能突破这里的防御啊？！",
 			typewriter = {
 				speed = 0.05,
@@ -104,10 +104,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "天原正在凋零，怎会如此……",
 			typewriter = {
 				speed = 0.05,
@@ -115,12 +115,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_amahara_3",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -169,10 +169,10 @@ return {
 			portrait = 399020,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
+			actorName = "{namecode:151:出云}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:151:出云}",
+			hidePaintObj = true,
 			say = "{namecode:294:云仙}，你们终于来了，这边。",
 			typewriter = {
 				speed = 0.05,
@@ -183,10 +183,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……{namecode:151:出云}，这是怎么回事？",
 			typewriter = {
 				speed = 0.05,
@@ -210,10 +210,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……连天原之城的结界也能绕过去？",
 			typewriter = {
 				speed = 0.05,
@@ -237,10 +237,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "三位大人……这么久了都还没解决问题么？",
 			typewriter = {
 				speed = 0.05,
@@ -290,10 +290,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……更深层，天域天原怎么会有更深层？",
 			typewriter = {
 				speed = 0.05,
@@ -317,10 +317,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_amahara_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303190,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "幻梦石……",
 			typewriter = {
 				speed = 0.05,
@@ -370,11 +370,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_amahara_3",
-			portrait = 900315,
-			dir = 1,
-			actorName = "海伦娜·META",
-			portraitNoise = true,
 			nameColor = "#FFC960",
+			dir = 1,
+			portrait = 900315,
+			portraitNoise = true,
+			actorName = "海伦娜·META",
 			hidePaintObj = true,
 			say = "（还没有，这一次的袭击确实……有些令我费解。）",
 			typewriter = {
@@ -386,10 +386,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "bg_amahara_3",
-			nameColor = "#FFC960",
+			actorName = "海伦娜·META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "海伦娜·META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（不过她们的判断方向没错，根源在更深层。）",
 			typewriter = {
@@ -401,11 +401,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_amahara_3",
-			portrait = 900315,
-			dir = 1,
-			actorName = "海伦娜·META",
-			portraitNoise = true,
 			nameColor = "#FFC960",
+			dir = 1,
+			portrait = 900315,
+			portraitNoise = true,
+			actorName = "海伦娜·META",
 			hidePaintObj = true,
 			say = "（无需担心，我已经做好了接应准备，如果战局恶化到不可控的程度。我会把你和海伦娜接出来的。）",
 			typewriter = {
@@ -430,11 +430,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_amahara_3",
-			portrait = 900315,
-			dir = 1,
-			actorName = "海伦娜·META",
-			portraitNoise = true,
 			nameColor = "#FFC960",
+			dir = 1,
+			portrait = 900315,
+			portraitNoise = true,
+			actorName = "海伦娜·META",
 			hidePaintObj = true,
 			say = "（好。）",
 			typewriter = {
@@ -443,8 +443,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "一段时间后，我与{namecode:294:云仙}等人跟随{namecode:151:出云}进入了尚且完好的城区中。",
@@ -453,17 +453,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -471,8 +471,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "黑色的浪潮冲击着结界，却终于无法更进一步。",
@@ -482,8 +482,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "我稍微放松下来，开始休息精神，为之后的持久战做准备。",
@@ -493,8 +493,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "我注视着宫殿最高处那日轮般云朵。",
@@ -504,8 +504,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_3",
 			hidePaintObj = true,
 			say = "恍惚间，我似乎看到了一片更为广阔的空间——",
@@ -525,17 +525,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -543,8 +543,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg7",
 			hidePaintObj = true,
 			say = "虚无之中，衣着华丽的少女注视着眼前的画卷。",
@@ -554,8 +554,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg7",
 			hidePaintObj = true,
 			say = "画卷的一端漂浮在她的手边，另一端则消失在无尽的远方。",
@@ -565,8 +565,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:89:凤翔}·META",
+			side = 2,
 			bgName = "bg_amahara_cg7",
 			hidePaintObj = true,
 			dir = 1,
@@ -578,8 +578,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:89:凤翔}·META",
+			side = 2,
 			bgName = "bg_amahara_cg7",
 			hidePaintObj = true,
 			dir = 1,
@@ -591,8 +591,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg7",
 			hidePaintObj = true,
 			say = "她锁定了一张画卷，虚无中千千万万的视线随之一同锁定了那张画卷。",
@@ -602,8 +602,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:89:凤翔}·META",
+			side = 2,
 			bgName = "bg_amahara_cg7",
 			hidePaintObj = true,
 			dir = 1,
@@ -615,8 +615,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_amahara_cg8",
 			mode = 1,
+			bgName = "bg_amahara_cg8",
 			sequence = {
 				{
 					"",
@@ -624,17 +624,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -642,8 +642,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg8",
 			hidePaintObj = true,
 			say = "她的手并未触碰到画卷，画卷的位置却随着她的视线改变了。",
@@ -653,8 +653,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:89:凤翔}·META",
+			side = 2,
 			bgName = "bg_amahara_cg8",
 			hidePaintObj = true,
 			dir = 1,
@@ -666,8 +666,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg8",
 			hidePaintObj = true,
 			say = "只是改变了一下视线，危难便已解除。",
@@ -677,8 +677,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_cg8",
 			hidePaintObj = true,
 			say = "三色蝴蝶在画卷间翩然起舞，虚无逐渐被光芒所覆盖——",
@@ -688,28 +688,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_amahara_4",
+			bgm = "story-amahara-stage1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我站在云端，眺望着宫殿最高处那如同日轮般的云朵。",
-			bgm = "story-amahara-stage1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -717,8 +717,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_4",
 			hidePaintObj = true,
 			say = "金色的光辉下，天原之城完好无损。",
@@ -728,8 +728,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_amahara_4",
 			hidePaintObj = true,
 			say = "此前的激战就仿佛不曾发生过一样。",
@@ -817,8 +817,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "声音因拉长而失真，画面因失真而破碎。",
@@ -828,8 +828,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "世界在顷刻间溶解，我沐浴在无尽的虚无之中。",

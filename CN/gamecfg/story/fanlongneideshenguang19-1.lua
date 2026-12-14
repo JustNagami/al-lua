@@ -4,23 +4,23 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_shenguang_1",
-			say = "一段时间后，在仪式场地中完成了密谈的马可波罗一行人对于战场进行了重新部署。",
 			bgm = "story-shenguang-holy",
+			nameColor = "#A9F548FF",
+			say = "一段时间后，在仪式场地中完成了密谈的马可波罗一行人对于战场进行了重新部署。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_1",
 			say = "众人继续收缩防线，故意放任安德烈亚一方占领各处神光之网的节点。",
 			typewriter = {
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_1",
 			say = "同时，将军队全部集结在罗马城周边，做出了一幅为了执行某种规模浩大的神罚仪式而拼死拖延的景象。",
 			typewriter = {
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_1",
 			say = "果然，在察觉到此处变故后不久，安德烈亚·多利亚带领主力如马可波罗此前预料的一般从海上袭来了。",
 			typewriter = {
@@ -203,14 +203,14 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
+			fontsize = 24,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			say = "达芬奇、阿尔弗雷多，按计划行动。",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

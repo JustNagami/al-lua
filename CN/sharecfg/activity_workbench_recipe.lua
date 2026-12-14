@@ -40,8 +40,8 @@ pg.base.activity_workbench_recipe = {}
 
 ;(function()
 	pg.base.activity_workbench_recipe[1] = {
-		id = 1,
 		name = "优选木料",
+		id = 1,
 		lock_display = "海岛制作台Lv.2解锁",
 		item_num = 750,
 		recipe_lock = {
@@ -63,8 +63,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[3] = {
-		id = 3,
 		name = "红宝石",
+		id = 3,
 		lock_display = "海岛制作台Lv.2解锁",
 		item_num = 40,
 		recipe_lock = {
@@ -86,8 +86,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[4] = {
-		id = 4,
 		name = "黄宝石",
+		id = 4,
 		lock_display = "海岛制作台Lv.2解锁",
 		item_num = 40,
 		recipe_lock = {
@@ -109,8 +109,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[5] = {
-		id = 5,
 		name = "温泉石板",
+		id = 5,
 		lock_display = "海岛制作台Lv.3解锁",
 		item_num = 20,
 		recipe_lock = {
@@ -132,8 +132,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[6] = {
-		id = 6,
 		name = "温泉出水口",
+		id = 6,
 		lock_display = "海岛制作台Lv.3解锁",
 		item_num = 2,
 		recipe_lock = {
@@ -160,8 +160,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[7] = {
-		id = 7,
 		name = "团子牛奶套装",
+		id = 7,
 		lock_display = "海岛制作台Lv.3解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -183,8 +183,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[8] = {
-		id = 8,
 		name = "温泉栅栏",
+		id = 8,
 		lock_display = "海岛制作台Lv.3解锁",
 		item_num = 4,
 		recipe_lock = {
@@ -206,8 +206,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[9] = {
-		id = 9,
 		name = "“温泉打包”服务",
+		id = 9,
 		lock_display = "海岛制作台Lv.3解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -229,8 +229,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[100] = {
-		id = 100,
 		name = "漫花庄园地板",
+		id = 100,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -257,8 +257,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[101] = {
-		id = 101,
 		name = "漫花庄园墙纸",
+		id = 101,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -290,8 +290,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[102] = {
-		id = 102,
 		name = "庄园长椅",
+		id = 102,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -323,8 +323,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[103] = {
-		id = 103,
 		name = "庄园花床",
+		id = 103,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -356,8 +356,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[104] = {
-		id = 104,
 		name = "庄园小屋",
+		id = 104,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -389,8 +389,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[105] = {
-		id = 105,
 		name = "庄园画板",
+		id = 105,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -422,8 +422,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[106] = {
-		id = 106,
 		name = "庄园花车",
+		id = 106,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -455,8 +455,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[107] = {
-		id = 107,
 		name = "庄园花灯",
+		id = 107,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -488,8 +488,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[108] = {
-		id = 108,
 		name = "庄园花棚",
+		id = 108,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -521,8 +521,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[109] = {
-		id = 109,
 		name = "庄园花田",
+		id = 109,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -554,8 +554,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[110] = {
-		id = 110,
 		name = "庄园木桥",
+		id = 110,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -582,8 +582,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[111] = {
-		id = 111,
 		name = "庄园秋千",
+		id = 111,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -615,8 +615,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[112] = {
-		id = 112,
 		name = "庄园水井",
+		id = 112,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -648,8 +648,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[113] = {
-		id = 113,
 		name = "庄园竖琴",
+		id = 113,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -681,8 +681,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[114] = {
-		id = 114,
 		name = "庄园梳妆台",
+		id = 114,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -714,8 +714,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[115] = {
-		id = 115,
 		name = "庄园书桌",
+		id = 115,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -747,8 +747,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[116] = {
-		id = 116,
 		name = "庄园小亭",
+		id = 116,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -780,8 +780,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[117] = {
-		id = 117,
 		name = "庄园小灯",
+		id = 117,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -813,8 +813,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[118] = {
-		id = 118,
 		name = "庄园邮箱",
+		id = 118,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -846,8 +846,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[119] = {
-		id = 119,
 		name = "庄园浴池",
+		id = 119,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -879,8 +879,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[120] = {
-		id = 120,
 		name = "庄园落地钟",
+		id = 120,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 1,
 		recipe_lock = {
@@ -912,8 +912,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[121] = {
-		id = 121,
 		name = "庄园花栏",
+		id = 121,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 3,
 		recipe_lock = {
@@ -945,8 +945,8 @@ pg.base.activity_workbench_recipe = {}
 		}
 	}
 	pg.base.activity_workbench_recipe[122] = {
-		id = 122,
 		name = "绽放刹那",
+		id = 122,
 		lock_display = "海岛制作台Lv.4解锁",
 		item_num = 4,
 		recipe_lock = {

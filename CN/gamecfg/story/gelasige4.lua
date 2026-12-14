@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "GELASIGE4",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "GELASIGE4",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"那便是…恋爱的季节\n\n<size=45>四 脸靠得太近了！</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "休息时间——",
 			side = 2,
 			bgName = "bg_story_school",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
+			say = "休息时间——",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -66,9 +66,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "格拉斯哥抱着叠成小山的讲义，开始了她作为班长最初的工作。",
 			typewriter = {
 				speed = 0.05,
@@ -112,9 +112,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "「……太轻率了吗？」",
 			typewriter = {
 				speed = 0.05,
@@ -142,9 +142,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "「帮你再拿点吧？」",
 			typewriter = {
 				speed = 0.05,
@@ -188,9 +188,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "格拉斯哥加快了脚步——就在这时，前面传来舰船们聊天的声音。",
 			typewriter = {
 				speed = 0.05,
@@ -205,8 +205,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_school",
-			actor = 103061,
 			dir = 1,
+			actor = 103061,
 			nameColor = "#a9f548",
 			say = "等等我嘛，印第酱~头发还没梳好啊~",
 			typewriter = {
@@ -222,8 +222,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_school",
-			actor = 103071,
 			dir = 1,
+			actor = 103071,
 			nameColor = "#a9f548",
 			say = "还不是因为姐姐你一直贴着我不放开…",
 			typewriter = {
@@ -239,8 +239,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_school",
-			actor = 103061,
 			dir = 1,
+			actor = 103061,
 			nameColor = "#a9f548",
 			say = "啊~冷淡的印第酱也超可爱！",
 			typewriter = {
@@ -253,9 +253,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "没注意到迎面而来的的波特兰姐妹，格拉斯哥仍大步向前走着。",
 			typewriter = {
 				speed = 0.05,
@@ -267,9 +267,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "波特兰的目光全都集中在波利斯身上，也没注意到从前面走来的格拉斯哥。",
 			typewriter = {
 				speed = 0.05,
@@ -281,9 +281,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "再这么下去两人就要撞上了——",
 			typewriter = {
 				speed = 0.05,
@@ -295,11 +295,11 @@ return {
 			}
 		},
 		{
-			actor = 202261,
 			side = 2,
 			bgName = "bg_story_school",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 202261,
+			nameColor = "#a9f548",
 			say = "呀——！",
 			typewriter = {
 				speed = 0.05,
@@ -311,8 +311,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 1.2,
 					dur = 1,
 					x = -2500
@@ -320,9 +320,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "连忙抱住格拉斯哥双肩，没想到一下却把她压到了墙边。",
 			typewriter = {
 				speed = 0.05,
@@ -369,8 +369,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_school",
-			actor = 103071,
 			dir = 1,
+			actor = 103071,
 			nameColor = "#a9f548",
 			say = "…姐姐，都是因为你不看前面，撞到格拉斯哥她们了……",
 			typewriter = {
@@ -386,8 +386,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_school",
-			actor = 103061,
 			dir = 1,
+			actor = 103061,
 			nameColor = "#a9f548",
 			say = "啊，真的欸！对不起~我光顾着看印第酱了！",
 			typewriter = {
@@ -400,9 +400,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "波特兰伸舌头道歉，波利斯礼貌地点了点头。",
 			typewriter = {
 				speed = 0.05,
@@ -414,9 +414,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "格拉斯哥没有余力看离去的两人，保持着靠墙的姿势，心脏扑通扑通直跳。",
 			typewriter = {
 				speed = 0.05,
@@ -431,8 +431,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_school",
-			actor = 202261,
 			dir = 1,
+			actor = 202261,
 			nameColor = "#a9f548",
 			say = "（怎么办…虽然说是突发意外…但竟然被壁咚了……！）",
 			typewriter = {
@@ -445,9 +445,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "格拉斯哥头昏目眩，脸通红地抱着讲义。想着自己得说些什么——",
 			typewriter = {
 				speed = 0.05,
@@ -462,8 +462,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_school",
-			actor = 202261,
 			dir = 1,
+			actor = 202261,
 			nameColor = "#a9f548",
 			say = "脸，脸靠得太近了！！我，我们得赶紧回教室发讲义！",
 			typewriter = {
@@ -476,8 +476,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -486,9 +486,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "话音落下，两人才终于从壁咚的状态里恢复过来。格拉斯哥心还砰砰直跳，不过仍然迈开了步伐。",
 			typewriter = {
 				speed = 0.05,
@@ -548,12 +548,12 @@ return {
 			}
 		},
 		{
-			actor = 201020,
 			side = 2,
 			bgName = "bg_story_school",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 201020,
+			nameColor = "#a9f548",
 			say = "嗯，为格拉斯哥加加油吧…",
 			typewriter = {
 				speed = 0.05,

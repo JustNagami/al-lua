@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_595",
+			bgm = "story-ironblood-strong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "{namecode:541:杜伊斯堡}三人以{namecode:540:Z52}的量产舰为中心在残骸之海中来回穿梭着。",
-			bgm = "story-ironblood-strong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "经过了一夜忙碌，终于在凌晨时分，装满战利品的量产舰踏上了归途。",
@@ -69,10 +69,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好久没这么爽快过了~等鲁梅见到这一船东西估计要开心死了！",
 			typewriter = {
 				speed = 0.05,
@@ -96,10 +96,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们都做好了标记，接下来其他人有得忙了~",
 			typewriter = {
 				speed = 0.05,
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "量产舰的休息室中，忙碌了一夜的少女们终于放松下来。",
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "{namecode:541:杜伊斯堡}趁机拿出了一些面包，还有七八个形似饮料瓶的物体摆在了桌子上。",
@@ -132,10 +132,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嚯~拿了这么多菜，大手笔啊~！",
 			typewriter = {
 				speed = 0.05,
@@ -146,10 +146,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "毕竟本次任务算是收获满满，庆祝一下也是应该的嘛~",
 			typewriter = {
 				speed = 0.05,
@@ -160,10 +160,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……期待。",
 			typewriter = {
 				speed = 0.05,
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "{namecode:541:杜伊斯堡}拿起面包片，挑了一个瓶子，将其中的暗色糊状物用力涂了上去。",
@@ -237,10 +237,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一道铁血烤猪肘哦，不来尝尝么？",
 			typewriter = {
 				speed = 0.05,
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "这句话中的每一个字都不难理解，但是在当前的景象下又如此令人费解。",
@@ -288,9 +288,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（难道……这种暗色糊状物就是这个世界的烤猪肘么？！）",
 			typewriter = {
 				speed = 0.05,
@@ -306,10 +306,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊哈哈哈哈~这个表情……看来我们的天外来客朋友没见过这种美食呢！",
 			typewriter = {
 				speed = 0.05,
@@ -320,10 +320,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘿嘿~我大概知道你在想什么啦，不过那种奢侈的东西我可没有。",
 			typewriter = {
 				speed = 0.05,
@@ -344,8 +344,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "一边说着，{namecode:541:杜伊斯堡}一边抽回了手，对着面前的面包片干净利落地咬了下去。",
@@ -358,10 +358,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呜~好吃！你看，真的是一道美味哦~",
 			typewriter = {
 				speed = 0.05,
@@ -369,8 +369,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "话语间，{namecode:541:杜伊斯堡}又涂好了一片面包片，用力伸了过来，似乎在极力证明自己拿出的确实是一种可食用的美味。",
@@ -393,8 +393,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "面包片混合着糊状酱料在口中搅拌着。",
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "确如{namecode:541:杜伊斯堡}所言，烤肉的味道出现在了口中，甚至，还隐隐有些许烤肉的口感。",
@@ -418,10 +418,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘿嘿~如何，没骗你吧？",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "虽然是流水线合成的人造食物，不过味道算是一等一的哦。",
 			typewriter = {
 				speed = 0.05,
@@ -446,10 +446,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且，这个面包片其实也没有表面上看上去那么简单~",
 			typewriter = {
 				speed = 0.05,
@@ -460,10 +460,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "特制的面包加上特制的酱料，二者混合之后，就能方便快捷地品尝到各种各样的美味了~",
 			typewriter = {
 				speed = 0.05,
@@ -474,10 +474,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过——一片面包，最好只涂上一种菜，否则，后果自负哟~",
 			typewriter = {
 				speed = 0.05,
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "{namecode:541:杜伊斯堡}笑着，用手将桌子上的瓶子依次打开，一时间，餐桌上似乎真有了美味大餐的气息。",
@@ -499,10 +499,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "知道你还有不少问题，我们边吃边聊吧？",
 			typewriter = {
 				speed = 0.05,
@@ -513,10 +513,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			recallOption = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……",
 			typewriter = {
 				speed = 0.05,
@@ -676,10 +676,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……海岛？敌人如果以海洋作为大本营的话，海岛岂不是比大陆更难防守么？",
 			typewriter = {
 				speed = 0.05,
@@ -687,13 +687,13 @@ return {
 			}
 		},
 		{
-			actor = 402110,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 402110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "表面上看来或许是这样，不过在大海之上，作为舰船的我们也更有优势哦。",
 			typewriter = {
 				speed = 0.05,
@@ -731,13 +731,13 @@ return {
 			}
 		},
 		{
-			actor = 402110,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 402110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这个光这么说可能很难理解，等你亲眼看到我们的基地之后，自然就能明白啦~",
 			typewriter = {
 				speed = 0.05,
@@ -763,10 +763,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……积累下来？",
 			typewriter = {
 				speed = 0.05,
@@ -897,10 +897,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你们现在的科技水平相比过去……下降得很厉害么？",
 			typewriter = {
 				speed = 0.05,
@@ -908,13 +908,13 @@ return {
 			}
 		},
 		{
-			actor = 402110,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 402110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可以说一个天上一个地下吧……所以对我们来说，残骸潮只要不出现在据点附近，都是天大的好消息。",
 			typewriter = {
 				speed = 0.05,
@@ -952,13 +952,13 @@ return {
 			}
 		},
 		{
-			actor = 402110,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 3,
+			actor = 402110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "鲁梅女士的全名是{namecode:542:弗里茨·鲁梅}，她是我们这支抵抗军的领袖哦！",
 			typewriter = {
 				speed = 0.05,
@@ -969,10 +969,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 3,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:542:弗里茨·鲁梅}……她也是舰船么？",
 			typewriter = {
 				speed = 0.05,
@@ -995,13 +995,13 @@ return {
 			}
 		},
 		{
-			actor = 402110,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 3,
+			actor = 402110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以各阵营在外围的抵抗军领袖，都是舰船哦。",
 			typewriter = {
 				speed = 0.05,
@@ -1024,13 +1024,13 @@ return {
 			}
 		},
 		{
-			actor = 401520,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 3,
+			actor = 401520,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "又酷又帅又厉害！",
 			typewriter = {
 				speed = 0.05,
@@ -1053,13 +1053,13 @@ return {
 			}
 		},
 		{
-			actor = 402110,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 3,
+			actor = 402110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "敬请期待吧~",
 			typewriter = {
 				speed = 0.05,
@@ -1067,27 +1067,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_597",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_597",
 			say = "就这样，在相对放松的氛围中，一艘量产型驱逐舰孤独地在海面上行驶着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1095,8 +1095,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "一路之上，除了广阔又空旷的海面外，我们还经过了数个散发着奇异光芒的荒凉岛屿。",
@@ -1106,8 +1106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "根据{namecode:541:杜伊斯堡}所说，这些岛屿都是曾经的抵抗军外围据点。",
@@ -1117,8 +1117,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "由于受到了敌人使用的辐射武器攻击，岛屿的土地遭到了永久性污染。",
@@ -1128,8 +1128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "别说普通人，就算舰船在长时间停留后都会受到影响。",
@@ -1139,8 +1139,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "原本抵抗军拥有能够净化污染的设备与之对抗，不过在二十年前，最后一台机器也由于零件老化停用了。",
@@ -1150,8 +1150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_597",
 			hidePaintObj = true,
 			say = "在那之后，这些遭受污染的岛屿就都被划为了禁区，事实上成为了沦陷区的一部分。",
@@ -1161,28 +1161,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yuhui_1",
+			bgm = "battle-ironblood-defence",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "又如此平稳行驶了数个小时。大约黄昏时分，航线前方的空气似乎略微扭曲了一下。",
-			bgm = "battle-ironblood-defence",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1190,8 +1190,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "随后，前方原本空旷的海面上陡然出现数个悬浮在半空中的巨大十字型机械结构。",
@@ -1227,8 +1227,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "巨大的十字形机械肆意伸展着近一公里长的悬臂，静静矗立在夕阳下。",
@@ -1238,8 +1238,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "其造型，与记忆之中的任何设施都不匹配。其具体功能……自然也无从知晓。",
@@ -1265,10 +1265,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "它们和此处的镜面海域一样，都是从百年前的旧时代一直留存下来的旧日遗产，而且至今运行良好。",
 			typewriter = {
 				speed = 0.05,
@@ -1279,10 +1279,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以鲁梅女士才会选择这里作为我们的大本营哦。",
 			typewriter = {
 				speed = 0.05,
@@ -1293,10 +1293,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "隐蔽性极强，防御又坚不可摧~",
 			typewriter = {
 				speed = 0.05,
@@ -1307,10 +1307,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过你千万别随意靠的太近哦！",
 			typewriter = {
 				speed = 0.05,
@@ -1321,10 +1321,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "永恒之星都是根据过去设定好的程序自动运行的，我们能做的只有简单管理而已。",
 			typewriter = {
 				speed = 0.05,
@@ -1348,10 +1348,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊——看到那栋大楼了么！",
 			typewriter = {
 				speed = 0.05,
@@ -1359,8 +1359,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "地平线上，出现了一座与之前不同，庞大又生机勃勃的岛屿。",
@@ -1370,8 +1370,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_1",
 			hidePaintObj = true,
 			say = "岛屿中央，一座数百米高的大楼格外醒目。",
@@ -1384,10 +1384,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuhui_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 402110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那就是我们的总部大楼哦~",
 			typewriter = {
 				speed = 0.05,

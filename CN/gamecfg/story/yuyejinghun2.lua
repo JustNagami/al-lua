@@ -1,9 +1,9 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN2",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN2",
 	fadein = 1.5,
 	scripts = {
 		{
@@ -11,10 +11,10 @@ return {
 			side = 2,
 			actorName = "一本正经的后辈KP",
 			factiontag = "真相只有一个",
+			bgm = "story-oldcastle-carnival",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "大失败……这可不太妙啊。",
-			bgm = "story-oldcastle-carnival",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

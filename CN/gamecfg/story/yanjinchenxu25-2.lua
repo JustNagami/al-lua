@@ -7,11 +7,11 @@ return {
 			expression = 1,
 			side = 2,
 			nameColor = "#A9F548FF",
-			actor = 805010,
 			dir = 1,
+			bgm = "battle-whaling-normal",
+			actor = 805010,
 			stopbgm = true,
 			say = "怨仇女士，战争骑士正主动向我们的方向袭来。",
-			bgm = "battle-whaling-normal",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -40,8 +40,8 @@ return {
 			expression = 4,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 207070,
 			dir = 1,
+			actor = 207070,
 			say = "而且……外表看上去完好无损，看来确实是场苦战了……",
 			painting = {
 				alpha = 0.3,
@@ -91,8 +91,8 @@ return {
 			expression = 5,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 207070,
 			dir = 1,
+			actor = 207070,
 			say = "你要是还不出力的话，说不定我们会遭受重大损失的！",
 			painting = {
 				alpha = 0.3,
@@ -122,8 +122,8 @@ return {
 			expression = 4,
 			nameColor = "#ffa500",
 			side = 2,
-			actor = 900353,
 			dir = 1,
+			actor = 900353,
 			say = "硬碰硬不是我的风格，你们就先在正面坚持一下。",
 			painting = {
 				alpha = 0.3,
@@ -138,8 +138,8 @@ return {
 			expression = 1,
 			nameColor = "#ffa500",
 			side = 2,
-			actor = 900353,
 			dir = 1,
+			actor = 900353,
 			say = "我绕到侧面去找它的弱点，看看有没有什么破敌良方。",
 			painting = {
 				alpha = 0.3,
@@ -166,8 +166,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.4,
 					dur = 1,
 					x = -2500
@@ -177,9 +177,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			actor = 207070,
 			nameColor = "#A9F548FF",
-			dir = 1,
 			say = "你……！",
 			painting = {
 				alpha = 0.3,
@@ -199,8 +199,8 @@ return {
 			expression = 1,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "…………怨仇女士，消消气。",
 			painting = {
 				alpha = 0.3,
@@ -230,8 +230,8 @@ return {
 			expression = 4,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 207070,
 			dir = 1,
+			actor = 207070,
 			say = "………………皇家海军，见敌必战！",
 			painting = {
 				alpha = 0.3,
@@ -246,8 +246,8 @@ return {
 			expression = 4,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 207070,
 			dir = 1,
+			actor = 207070,
 			say = "女王陛下的荣光正在照耀着我们呢，奋力战斗，不要让陛下蒙羞！",
 			painting = {
 				alpha = 0.3,

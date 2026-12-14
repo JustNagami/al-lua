@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_T_1",
-				number = 0.1
+				number = 0.1,
+				attr = "DMG_TAG_EHC_T_1"
 			}
 		},
 		{
@@ -23,8 +23,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_T_14",
-				number = 0.1
+				number = 0.1,
+				attr = "DMG_TAG_EHC_T_14"
 			}
 		},
 		{
@@ -33,8 +33,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_T_15",
-				number = 0.1
+				number = 0.1,
+				attr = "DMG_TAG_EHC_T_15"
 			}
 		},
 		{
@@ -43,8 +43,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_T_16",
-				number = 0.1
+				number = 0.1,
+				attr = "DMG_TAG_EHC_T_16"
 			}
 		},
 		{
@@ -53,8 +53,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_T_19",
-				number = 0.1
+				number = 0.1,
+				attr = "DMG_TAG_EHC_T_19"
 			}
 		},
 		{
@@ -63,8 +63,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_T_20",
-				number = 0.1
+				number = 0.1,
+				attr = "DMG_TAG_EHC_T_20"
 			}
 		},
 		{
@@ -73,8 +73,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_T_21",
-				number = 0.1
+				number = 0.1,
+				attr = "DMG_TAG_EHC_T_21"
 			}
 		}
 	},
@@ -86,8 +86,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_1",
-					number = 0.1
+					number = 0.1,
+					attr = "DMG_TAG_EHC_T_1"
 				}
 			},
 			{
@@ -96,8 +96,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_14",
-					number = 0.1
+					number = 0.1,
+					attr = "DMG_TAG_EHC_T_14"
 				}
 			},
 			{
@@ -106,8 +106,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_15",
-					number = 0.1
+					number = 0.1,
+					attr = "DMG_TAG_EHC_T_15"
 				}
 			},
 			{
@@ -116,8 +116,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_16",
-					number = 0.1
+					number = 0.1,
+					attr = "DMG_TAG_EHC_T_16"
 				}
 			},
 			{
@@ -126,8 +126,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_19",
-					number = 0.1
+					number = 0.1,
+					attr = "DMG_TAG_EHC_T_19"
 				}
 			},
 			{
@@ -136,8 +136,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_20",
-					number = 0.1
+					number = 0.1,
+					attr = "DMG_TAG_EHC_T_20"
 				}
 			},
 			{
@@ -146,82 +146,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_21",
-					number = 0.1
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "DMG_TAG_EHC_T_1",
-					number = 0.111
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "DMG_TAG_EHC_T_14",
-					number = 0.111
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "DMG_TAG_EHC_T_15",
-					number = 0.111
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "DMG_TAG_EHC_T_16",
-					number = 0.111
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "DMG_TAG_EHC_T_19",
-					number = 0.111
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "DMG_TAG_EHC_T_20",
-					number = 0.111
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "DMG_TAG_EHC_T_21",
-					number = 0.111
+					number = 0.1,
+					attr = "DMG_TAG_EHC_T_21"
 				}
 			}
 		}
@@ -234,8 +160,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_1",
-					number = 0.122
+					number = 0.111,
+					attr = "DMG_TAG_EHC_T_1"
 				}
 			},
 			{
@@ -244,8 +170,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_14",
-					number = 0.122
+					number = 0.111,
+					attr = "DMG_TAG_EHC_T_14"
 				}
 			},
 			{
@@ -254,8 +180,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_15",
-					number = 0.122
+					number = 0.111,
+					attr = "DMG_TAG_EHC_T_15"
 				}
 			},
 			{
@@ -264,8 +190,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_16",
-					number = 0.122
+					number = 0.111,
+					attr = "DMG_TAG_EHC_T_16"
 				}
 			},
 			{
@@ -274,8 +200,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_19",
-					number = 0.122
+					number = 0.111,
+					attr = "DMG_TAG_EHC_T_19"
 				}
 			},
 			{
@@ -284,8 +210,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_20",
-					number = 0.122
+					number = 0.111,
+					attr = "DMG_TAG_EHC_T_20"
 				}
 			},
 			{
@@ -294,8 +220,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_21",
-					number = 0.122
+					number = 0.111,
+					attr = "DMG_TAG_EHC_T_21"
 				}
 			}
 		}
@@ -308,8 +234,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_1",
-					number = 0.133
+					number = 0.122,
+					attr = "DMG_TAG_EHC_T_1"
 				}
 			},
 			{
@@ -318,8 +244,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_14",
-					number = 0.133
+					number = 0.122,
+					attr = "DMG_TAG_EHC_T_14"
 				}
 			},
 			{
@@ -328,8 +254,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_15",
-					number = 0.133
+					number = 0.122,
+					attr = "DMG_TAG_EHC_T_15"
 				}
 			},
 			{
@@ -338,8 +264,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_16",
-					number = 0.133
+					number = 0.122,
+					attr = "DMG_TAG_EHC_T_16"
 				}
 			},
 			{
@@ -348,8 +274,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_19",
-					number = 0.133
+					number = 0.122,
+					attr = "DMG_TAG_EHC_T_19"
 				}
 			},
 			{
@@ -358,8 +284,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_20",
-					number = 0.133
+					number = 0.122,
+					attr = "DMG_TAG_EHC_T_20"
 				}
 			},
 			{
@@ -368,8 +294,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_21",
-					number = 0.133
+					number = 0.122,
+					attr = "DMG_TAG_EHC_T_21"
 				}
 			}
 		}
@@ -382,8 +308,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_1",
-					number = 0.144
+					number = 0.133,
+					attr = "DMG_TAG_EHC_T_1"
 				}
 			},
 			{
@@ -392,8 +318,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_14",
-					number = 0.144
+					number = 0.133,
+					attr = "DMG_TAG_EHC_T_14"
 				}
 			},
 			{
@@ -402,8 +328,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_15",
-					number = 0.144
+					number = 0.133,
+					attr = "DMG_TAG_EHC_T_15"
 				}
 			},
 			{
@@ -412,8 +338,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_16",
-					number = 0.144
+					number = 0.133,
+					attr = "DMG_TAG_EHC_T_16"
 				}
 			},
 			{
@@ -422,8 +348,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_19",
-					number = 0.144
+					number = 0.133,
+					attr = "DMG_TAG_EHC_T_19"
 				}
 			},
 			{
@@ -432,8 +358,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_20",
-					number = 0.144
+					number = 0.133,
+					attr = "DMG_TAG_EHC_T_20"
 				}
 			},
 			{
@@ -442,8 +368,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_21",
-					number = 0.144
+					number = 0.133,
+					attr = "DMG_TAG_EHC_T_21"
 				}
 			}
 		}
@@ -456,8 +382,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_1",
-					number = 0.155
+					number = 0.144,
+					attr = "DMG_TAG_EHC_T_1"
 				}
 			},
 			{
@@ -466,8 +392,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_14",
-					number = 0.155
+					number = 0.144,
+					attr = "DMG_TAG_EHC_T_14"
 				}
 			},
 			{
@@ -476,8 +402,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_15",
-					number = 0.155
+					number = 0.144,
+					attr = "DMG_TAG_EHC_T_15"
 				}
 			},
 			{
@@ -486,8 +412,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_16",
-					number = 0.155
+					number = 0.144,
+					attr = "DMG_TAG_EHC_T_16"
 				}
 			},
 			{
@@ -496,8 +422,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_19",
-					number = 0.155
+					number = 0.144,
+					attr = "DMG_TAG_EHC_T_19"
 				}
 			},
 			{
@@ -506,8 +432,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_20",
-					number = 0.155
+					number = 0.144,
+					attr = "DMG_TAG_EHC_T_20"
 				}
 			},
 			{
@@ -516,8 +442,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_21",
-					number = 0.155
+					number = 0.144,
+					attr = "DMG_TAG_EHC_T_21"
 				}
 			}
 		}
@@ -530,8 +456,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_1",
-					number = 0.166
+					number = 0.155,
+					attr = "DMG_TAG_EHC_T_1"
 				}
 			},
 			{
@@ -540,8 +466,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_14",
-					number = 0.166
+					number = 0.155,
+					attr = "DMG_TAG_EHC_T_14"
 				}
 			},
 			{
@@ -550,8 +476,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_15",
-					number = 0.166
+					number = 0.155,
+					attr = "DMG_TAG_EHC_T_15"
 				}
 			},
 			{
@@ -560,8 +486,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_16",
-					number = 0.166
+					number = 0.155,
+					attr = "DMG_TAG_EHC_T_16"
 				}
 			},
 			{
@@ -570,8 +496,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_19",
-					number = 0.166
+					number = 0.155,
+					attr = "DMG_TAG_EHC_T_19"
 				}
 			},
 			{
@@ -580,8 +506,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_20",
-					number = 0.166
+					number = 0.155,
+					attr = "DMG_TAG_EHC_T_20"
 				}
 			},
 			{
@@ -590,8 +516,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_21",
-					number = 0.166
+					number = 0.155,
+					attr = "DMG_TAG_EHC_T_21"
 				}
 			}
 		}
@@ -604,8 +530,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_1",
-					number = 0.177
+					number = 0.166,
+					attr = "DMG_TAG_EHC_T_1"
 				}
 			},
 			{
@@ -614,8 +540,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_14",
-					number = 0.177
+					number = 0.166,
+					attr = "DMG_TAG_EHC_T_14"
 				}
 			},
 			{
@@ -624,8 +550,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_15",
-					number = 0.177
+					number = 0.166,
+					attr = "DMG_TAG_EHC_T_15"
 				}
 			},
 			{
@@ -634,8 +560,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_16",
-					number = 0.177
+					number = 0.166,
+					attr = "DMG_TAG_EHC_T_16"
 				}
 			},
 			{
@@ -644,8 +570,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_19",
-					number = 0.177
+					number = 0.166,
+					attr = "DMG_TAG_EHC_T_19"
 				}
 			},
 			{
@@ -654,8 +580,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_20",
-					number = 0.177
+					number = 0.166,
+					attr = "DMG_TAG_EHC_T_20"
 				}
 			},
 			{
@@ -664,8 +590,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_21",
-					number = 0.177
+					number = 0.166,
+					attr = "DMG_TAG_EHC_T_21"
 				}
 			}
 		}
@@ -678,8 +604,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_1",
-					number = 0.188
+					number = 0.177,
+					attr = "DMG_TAG_EHC_T_1"
 				}
 			},
 			{
@@ -688,8 +614,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_14",
-					number = 0.188
+					number = 0.177,
+					attr = "DMG_TAG_EHC_T_14"
 				}
 			},
 			{
@@ -698,8 +624,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_15",
-					number = 0.188
+					number = 0.177,
+					attr = "DMG_TAG_EHC_T_15"
 				}
 			},
 			{
@@ -708,8 +634,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_16",
-					number = 0.188
+					number = 0.177,
+					attr = "DMG_TAG_EHC_T_16"
 				}
 			},
 			{
@@ -718,8 +644,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_19",
-					number = 0.188
+					number = 0.177,
+					attr = "DMG_TAG_EHC_T_19"
 				}
 			},
 			{
@@ -728,8 +654,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_20",
-					number = 0.188
+					number = 0.177,
+					attr = "DMG_TAG_EHC_T_20"
 				}
 			},
 			{
@@ -738,8 +664,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_21",
-					number = 0.188
+					number = 0.177,
+					attr = "DMG_TAG_EHC_T_21"
 				}
 			}
 		}
@@ -752,8 +678,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_1",
-					number = 0.2
+					number = 0.188,
+					attr = "DMG_TAG_EHC_T_1"
 				}
 			},
 			{
@@ -762,8 +688,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_14",
-					number = 0.2
+					number = 0.188,
+					attr = "DMG_TAG_EHC_T_14"
 				}
 			},
 			{
@@ -772,8 +698,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_15",
-					number = 0.2
+					number = 0.188,
+					attr = "DMG_TAG_EHC_T_15"
 				}
 			},
 			{
@@ -782,8 +708,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_16",
-					number = 0.2
+					number = 0.188,
+					attr = "DMG_TAG_EHC_T_16"
 				}
 			},
 			{
@@ -792,8 +718,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_19",
-					number = 0.2
+					number = 0.188,
+					attr = "DMG_TAG_EHC_T_19"
 				}
 			},
 			{
@@ -802,8 +728,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_20",
-					number = 0.2
+					number = 0.188,
+					attr = "DMG_TAG_EHC_T_20"
 				}
 			},
 			{
@@ -812,15 +738,89 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_T_21",
-					number = 0.2
+					number = 0.188,
+					attr = "DMG_TAG_EHC_T_21"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 0.2,
+					attr = "DMG_TAG_EHC_T_1"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 0.2,
+					attr = "DMG_TAG_EHC_T_14"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 0.2,
+					attr = "DMG_TAG_EHC_T_15"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 0.2,
+					attr = "DMG_TAG_EHC_T_16"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 0.2,
+					attr = "DMG_TAG_EHC_T_19"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 0.2,
+					attr = "DMG_TAG_EHC_T_20"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 0.2,
+					attr = "DMG_TAG_EHC_T_21"
+				}
+			}
+		}
+	},
 	name = "sliver phantom",
 	init_effect = "jinengchufared",
+	time = 0,
 	picture = "",
 	desc = "对驱逐舰、自爆船、鱼雷艇、运输舰伤害提高",
 	stack = 1,

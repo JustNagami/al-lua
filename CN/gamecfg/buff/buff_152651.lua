@@ -160,14 +160,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 152651,
 	picture = "",
 	desc = "装备效率调整",
 	stack = 1,
-	id = 152651,
+	color = "red",
 	icon = 4101,
 	last_effect = ""
 }

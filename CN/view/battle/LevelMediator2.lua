@@ -285,9 +285,9 @@ function var_0_0.register(arg_1_0)
 		local var_33_9, var_33_10, var_33_11 = arg_1_0:getDockCallbackFuncs(var_33_3, var_33_2, var_33_4, var_33_1)
 
 		arg_1_0:sendNotification(GAME.GO_SCENE, SCENE.DOCKYARD, {
-			selectedMax = 1,
-			useBlackBlock = true,
 			selectedMin = 0,
+			useBlackBlock = true,
+			selectedMax = 1,
 			energyDisplay = true,
 			ignoredIds = var_33_7,
 			leastLimitMsg = i18n("ship_formationMediator_leastLimit"),
@@ -329,9 +329,9 @@ function var_0_0.register(arg_1_0)
 		local var_34_8, var_34_9, var_34_10 = arg_1_0:getSupportDockCallbackFuncs(var_34_2, var_34_1, var_34_3)
 
 		arg_1_0:sendNotification(GAME.GO_SCENE, SCENE.DOCKYARD, {
-			selectedMax = 1,
-			useBlackBlock = true,
 			selectedMin = 0,
+			useBlackBlock = true,
+			selectedMax = 1,
 			energyDisplay = true,
 			ignoredIds = var_34_6,
 			leastLimitMsg = i18n("ship_formationMediator_leastLimit"),

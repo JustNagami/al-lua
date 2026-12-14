@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
+			bgm = "story-temepest-2",
 			side = 2,
 			bgName = "bg_jufengv3_cg2",
+			nameColor = "#A9F548FF",
 			soundeffect = "event:/battle/boom2",
 			say = "轰————！",
-			bgm = "story-temepest-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_cg2",
 			say = "骸骨兽群构成的汪洋中，莱姆号与圣马丁号宛若散发着金光的天使一般肆意驰骋着。",
 			typewriter = {
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "莱姆号",
+			side = 2,
 			bgName = "bg_jufengv3_cg2",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "莱姆号",
+			side = 2,
 			bgName = "bg_jufengv3_cg2",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "莱姆号",
+			side = 2,
 			bgName = "bg_jufengv3_cg2",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "莱姆号",
+			side = 2,
 			bgName = "bg_jufengv3_cg2",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -132,9 +132,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_504",
 			actor = 9600010,
-			dir = 1,
 			nameColor = "#A9F548FF",
 			say = "喂——莱姆，圣马丁！",
 			typewriter = {
@@ -142,17 +142,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

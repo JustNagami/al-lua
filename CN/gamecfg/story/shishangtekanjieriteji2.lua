@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
-			say = "接到了{namecode:540:Z52}确认位置的来电后，刚走到电梯井就看见她风风火火跑出来的身影。",
 			bgm = "story-nonightcity",
+			say = "接到了{namecode:540:Z52}确认位置的来电后，刚走到电梯井就看见她风风火火跑出来的身影。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -115,8 +115,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -156,10 +156,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "我来帮你找？",
 			typewriter = {
 				speed = 0.05,
@@ -208,11 +208,11 @@ return {
 			}
 		},
 		{
-			actor = 401521,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			withoutActorName = true,
+			actor = 401521,
 			nameColor = "#A9F548FF",
 			say = "{namecode:540:Z52}分享着此前的经历，手上翻找的动作也跟着停了下来。",
 			typewriter = {
@@ -235,11 +235,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "不如先把防滑贴找出来，把衣服粘好，我们再继续聊？",
 			typewriter = {
 				speed = 0.05,
@@ -262,12 +262,12 @@ return {
 			}
 		},
 		{
-			actor = 401521,
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 401521,
 			nameColor = "#A9F548FF",
 			say = "我来粘一下……",
 			typewriter = {
@@ -280,11 +280,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "把手上的东西也给我吧？我帮你拿着。",
 			typewriter = {
 				speed = 0.05,
@@ -296,11 +296,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "先把手上的东西给我吧？我帮你拿着，这样你找防滑贴也方便。",
 			typewriter = {
 				speed = 0.05,
@@ -312,11 +312,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "总之把衣服处理好再说吧。",
 			typewriter = {
 				speed = 0.05,
@@ -438,10 +438,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "好，刚才我已经用手机提前下好单，给你点好了蛋糕和饮品了。",
 			typewriter = {
 				speed = 0.05,
@@ -494,10 +494,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401521,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "咳，其实是那边。",
 			typewriter = {
 				speed = 0.05,

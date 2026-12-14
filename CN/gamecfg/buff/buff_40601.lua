@@ -7,10 +7,10 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
+				skill_id = 40601,
 				hpSigned = 0,
 				hpUpperBound = 0.5,
-				skill_id = 40601
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -27,12 +27,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 40601,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 40601,
+	color = "blue",
 	icon = 40600,
 	last_effect = ""
 }

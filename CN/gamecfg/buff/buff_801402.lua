@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				number = 0.8,
-				absorb = 0.1
+				absorb = 0.1,
+				number = 0.8
 			}
 		}
 	},
@@ -28,8 +28,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.8,
-					absorb = 0.1
+					absorb = 0.1,
+					number = 0.8
 				}
 			}
 		}
@@ -43,8 +43,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.77,
-					absorb = 0.111
+					absorb = 0.111,
+					number = 0.77
 				}
 			}
 		}
@@ -58,8 +58,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.74,
-					absorb = 0.122
+					absorb = 0.122,
+					number = 0.74
 				}
 			}
 		}
@@ -73,8 +73,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.7,
-					absorb = 0.133
+					absorb = 0.133,
+					number = 0.7
 				}
 			}
 		}
@@ -88,8 +88,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.67,
-					absorb = 0.144
+					absorb = 0.144,
+					number = 0.67
 				}
 			}
 		}
@@ -103,8 +103,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.64,
-					absorb = 0.155
+					absorb = 0.155,
+					number = 0.64
 				}
 			}
 		}
@@ -118,8 +118,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.6,
-					absorb = 0.166
+					absorb = 0.166,
+					number = 0.6
 				}
 			}
 		}
@@ -133,8 +133,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.57,
-					absorb = 0.177
+					absorb = 0.177,
+					number = 0.57
 				}
 			}
 		}
@@ -148,8 +148,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.54,
-					absorb = 0.188
+					absorb = 0.188,
+					number = 0.54
 				}
 			}
 		}
@@ -163,15 +163,15 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					number = 0.5,
-					absorb = 0.2
+					absorb = 0.2,
+					number = 0.5
 				}
 			}
 		}
 	},
-	time = 10,
 	name = "",
 	init_effect = "jinengchufablue",
+	time = 10,
 	picture = "",
 	desc = "承受全体主力舰队受到的伤害",
 	stack = 1,

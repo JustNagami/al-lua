@@ -1,15 +1,15 @@
 return {
-	id = "DIEHAIMENGHUA11",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "DIEHAIMENGHUA11",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
-			side = 2,
-			bgm = "xinnong-2",
 			say = "夜色下，一个蓝色的身影向着海边疾驰着。",
+			side = 2,
+			dir = 1,
+			bgm = "xinnong-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -38,8 +38,8 @@ return {
 			expression = 5,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			say = "余烬……这次一定要看到汝等的真面目！",
 			typewriter = {
 				speed = 0.05,
@@ -53,13 +53,13 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			actor = 306090,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "哎…？{namecode:182}大人？！您醒过来了…！",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -84,8 +84,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -97,8 +97,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			say = "（{namecode:188}、{namecode:103}和{namecode:104}…？出席祭典的人员中应该没有她们才对。）",
 			typewriter = {
 				speed = 0.05,
@@ -113,8 +113,8 @@ return {
 			expression = 5,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			say = "（现世经历开始扰动梦境了么）",
 			typewriter = {
 				speed = 0.05,
@@ -158,9 +158,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 306090,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "唉，好不容易解决了成群结队的塞壬，现在又出现了一个从来没见过的敌人！",
 			typewriter = {
 				speed = 0.05,
@@ -172,8 +172,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -185,8 +185,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 306090,
 			dir = 1,
+			actor = 306090,
 			say = "也不知道是不是塞壬的新型兵器…",
 			typewriter = {
 				speed = 0.05,
@@ -201,8 +201,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 306080,
 			dir = 1,
+			actor = 306080,
 			say = "现在，其他人正在带领舰队迎击神秘之敌，但是敌我差距悬殊，战况危机……",
 			typewriter = {
 				speed = 0.05,
@@ -232,8 +232,8 @@ return {
 			expression = 5,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 319010,
 			dir = 1,
+			actor = 319010,
 			say = "啊，{namecode:182}大人您误会了，我们不是从前线逃回来的哦。",
 			typewriter = {
 				speed = 0.05,
@@ -248,8 +248,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 319010,
 			dir = 1,
+			actor = 319010,
 			say = "{namecode:82}大前辈判断对方的目标是摧毁神石，彻底摧毁天宇启户祭的举行。因此命令我们立刻护送神石转移。",
 			typewriter = {
 				speed = 0.05,
@@ -279,8 +279,8 @@ return {
 			expression = 5,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			say = "……妾身去拖住敌人的行动，汝等一定要保护海若的安全。",
 			typewriter = {
 				speed = 0.05,
@@ -295,8 +295,8 @@ return {
 			expression = 6,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 319010,
 			dir = 1,
+			actor = 319010,
 			say = "遵命，祝您武运隆昌。",
 			typewriter = {
 				speed = 0.05,
@@ -310,9 +310,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			actor = 306080,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "哎？{namecode:182}大人要亲自出马了么，太好了！",
 			typewriter = {
 				speed = 0.05,
@@ -324,8 +324,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -352,8 +352,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			say = "…………交给妾身吧。",
 			typewriter = {
 				speed = 0.05,

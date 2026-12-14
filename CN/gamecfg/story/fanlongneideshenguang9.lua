@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_506",
+			bgm = "story-theme-sardinia",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在离开了车站后，在莫名其妙的紧张感的驱使下，马可波罗带领着随行人员向着此行的目标径直而去。",
-			bgm = "story-theme-sardinia",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "然而一路之上，萦绕在佛罗伦萨城市中的自由与活力给这位新任圣座留下了极其深刻的印象。",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "她在不知不觉中放慢了脚步，饶有兴致地欣赏起风景来。",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "等进入了教堂，见到了拉斐尔绘制的精美壁画后，最后仅存的危机感也从她的脑海中彻底消散了。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "此时此刻，新任圣座马可波罗冕下正侧卧在花园庭院的躺椅上，思考着另一件重要的大事。",
@@ -81,11 +81,11 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
 			side = 2,
-			bgName = "bg_shenguang_cg_1",
 			factiontag = "撒丁教国",
 			dir = 1,
+			bgName = "bg_shenguang_cg_1",
+			hidePainting = true,
 			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -95,17 +95,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_1",
 			hidePaintObj = true,
 			say = "躺椅之上，马可波罗手持宝剑，摆出了一个飘逸又潇洒的姿势，不远处的拉斐尔则仔细将眼前的场景记录在了画布中。",
@@ -124,9 +124,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
 			actor = 605080,
@@ -139,9 +139,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -154,9 +154,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -169,9 +169,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -184,9 +184,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -199,9 +199,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
 			actor = 605080,
@@ -214,9 +214,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -229,9 +229,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -244,9 +244,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
 			fontsize = 24,
@@ -260,9 +260,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
 			actor = 605080,
@@ -275,9 +275,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -290,9 +290,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_1",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_1",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -305,27 +305,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_shenguang_cg_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_shenguang_cg_2",
 			say = "少顷，新任圣座马可波罗冕下举起了权杖。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -333,9 +333,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -348,9 +348,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -363,9 +363,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
 			actor = 605080,
@@ -378,9 +378,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -393,9 +393,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
 			actor = 605080,
@@ -408,9 +408,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -423,9 +423,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
 			actor = 605080,
@@ -438,9 +438,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -453,9 +453,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_2",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_2",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -468,27 +468,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_shenguang_cg_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_shenguang_cg_3",
 			say = "少顷，新任圣座马可波罗冕下举起了宝球。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -496,9 +496,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
 			actor = 605080,
@@ -511,9 +511,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -526,9 +526,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
 			actor = 605080,
@@ -541,9 +541,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
 			actor = 605080,
@@ -556,9 +556,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -571,9 +571,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
 			actor = 605080,
@@ -586,9 +586,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -601,9 +601,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
 			actor = 605080,
@@ -616,9 +616,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -631,9 +631,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -646,9 +646,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -661,9 +661,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 608030,
@@ -676,9 +676,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
 			actor = 605080,
@@ -691,9 +691,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -706,9 +706,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 699010,
@@ -721,9 +721,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
 			actor = 605080,
@@ -736,9 +736,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_shenguang_cg_3",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_shenguang_cg_3",
 			factiontag = "撒丁教国",
 			dir = 1,
 			actor = 608030,
@@ -751,27 +751,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_506",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_506",
 			say = "最后，马可波罗还是没能从这些绘画添加的设定中感受到一丝一毫的力量。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -779,8 +779,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "不过——她度过了一个开心又惬意的午后。",
@@ -790,8 +790,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "傍晚时分，一行人收到了分头行动的焦苏埃·卡尔杜齐发来的联络消息。",
@@ -801,8 +801,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			hidePaintObj = true,
 			say = "教堂设施可以进行验收了——",

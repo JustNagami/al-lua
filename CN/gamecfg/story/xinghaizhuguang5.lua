@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_starsea_core_2",
+			bgm = "theme-starsea-core",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "星海基地-核心区-「银河之心」-控制室",
-			bgm = "theme-starsea-core",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_2",
 			hidePaintObj = true,
 			say = "这里，是星海中最神秘的房间。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_2",
 			hidePaintObj = true,
 			say = "它有着能让一切奇迹化为现实的美誉，真正拥有进入权限的人也屈指可数。",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_2",
 			hidePaintObj = true,
 			say = "然而今天，除了注视着奔涌的实验数据的TB，房间中还多了一名少女。",
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "安克雷奇",
+			side = 2,
 			bgName = "bg_zhuguang_cg1",
 			factiontag = "先进舰船研究计划局",
 			dir = 1,
@@ -89,8 +89,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_zhuguang_cg1",
 			factiontag = "星海主机",
 			hidePaintObj = true,
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_zhuguang_cg1",
 			factiontag = "星海主机",
 			hidePaintObj = true,
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "安克雷奇",
+			side = 2,
 			bgName = "bg_zhuguang_cg1",
 			factiontag = "先进舰船研究计划局",
 			dir = 1,
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_zhuguang_cg1",
 			factiontag = "星海主机",
 			hidePaintObj = true,
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_zhuguang_cg1",
 			factiontag = "星海主机",
 			hidePaintObj = true,
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "安克雷奇",
+			side = 2,
 			bgName = "bg_zhuguang_cg1",
 			factiontag = "先进舰船研究计划局",
 			dir = 1,
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "安克雷奇",
+			side = 2,
 			bgName = "bg_zhuguang_cg1",
 			factiontag = "先进舰船研究计划局",
 			dir = 1,
@@ -200,8 +200,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_zhuguang_cg1",
 			factiontag = "星海主机",
 			hidePaintObj = true,
@@ -213,8 +213,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_zhuguang_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -230,8 +230,8 @@ return {
 			bgName = "bg_zhuguang_cg1",
 			factiontag = "装备设计局",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "拉菲II",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "敌方舰队，已歼灭。",
 			painting = {
@@ -249,9 +249,9 @@ return {
 			bgName = "bg_zhuguang_cg1",
 			factiontag = "装备设计局",
 			dir = 1,
+			nameColor = "#A9F548FF",
 			portrait = 101510,
 			actorName = "拉菲II",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "TB，这身新装备，拉菲很喜欢……",
 			painting = {
@@ -269,9 +269,9 @@ return {
 			bgName = "bg_zhuguang_cg1",
 			factiontag = "装备设计局",
 			dir = 1,
+			nameColor = "#A9F548FF",
 			portrait = 101510,
 			actorName = "拉菲II",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "但是敌人太少了……不够打，再多来一些。",
 			painting = {
@@ -284,8 +284,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_zhuguang_cg1",
 			factiontag = "星海主机",
 			hidePaintObj = true,
@@ -297,8 +297,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_zhuguang_cg1",
 			factiontag = "星海主机",
 			hidePaintObj = true,
@@ -310,8 +310,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_zhuguang_cg1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -327,8 +327,8 @@ return {
 			bgName = "bg_zhuguang_cg1",
 			factiontag = "塞壬对策局",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "兰利II",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "领航员小姐，能听到么？",
 			painting = {
@@ -341,8 +341,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_zhuguang_cg1",
 			factiontag = "星海主机",
 			hidePaintObj = true,
@@ -359,8 +359,8 @@ return {
 			bgName = "bg_zhuguang_cg1",
 			factiontag = "塞壬对策局",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "兰利II",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "抱歉需要打断一下诸位的测试了。",
 			painting = {
@@ -378,8 +378,8 @@ return {
 			bgName = "bg_zhuguang_cg1",
 			factiontag = "塞壬对策局",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "兰利II",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "可以将北安普敦弹出来么？约克城那边的一项临时测试需要北安普敦的协助。",
 			painting = {
@@ -392,8 +392,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_zhuguang_cg1",
 			factiontag = "星海主机",
 			hidePaintObj = true,
@@ -405,28 +405,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_zhedie_2",
+			bgm = "theme-aostelab",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "模拟世界NY·测试海域",
-			bgm = "theme-aostelab",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -434,11 +434,11 @@ return {
 			}
 		},
 		{
-			actor = 103260,
 			side = 2,
 			bgName = "bg_zhedie_2",
 			factiontag = "装备设计局",
 			dir = 1,
+			actor = 103260,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "——好的，我明白了。",
@@ -612,11 +612,11 @@ return {
 			}
 		},
 		{
-			actor = 101510,
 			side = 2,
 			bgName = "bg_zhedie_2",
 			factiontag = "装备设计局",
 			dir = 1,
+			actor = 101510,
 			nameColor = "#A9F548FF",
 			say = "拉菲……也收到资料了。目标……迪贝路，准备战斗！",
 			painting = {

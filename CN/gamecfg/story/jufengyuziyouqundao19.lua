@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv3_1",
+			bgm = "theme-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "经过前几日的调查，海豚号其实已经将超级宝物的范围缩小到了三个区域：主岛的遗迹殿堂、二号中岛的金属岩洞、三号中岛的大灯塔。",
-			bgm = "theme-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "皇家财富号决定先带冈依沙瓦号前往遗迹保存状况最好的主岛。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "众人一路前进，在不知不觉间路过了云墙守卫的临时驻地——",
@@ -57,9 +57,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_162",
 			factiontag = "云墙守卫",
 			dir = 1,
+			bgName = "star_level_bg_162",
 			actor = 9600130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -69,17 +69,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -208,11 +208,11 @@ return {
 			}
 		},
 		{
-			actor = 9600130,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "云墙守卫",
 			dir = 1,
+			actor = 9600130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "与其等到弹尽粮绝、士气低落的那一天，不如早点做好突围的打算。",
@@ -222,11 +222,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯！目前我正和冈依沙瓦女士一同寻找驱散魔物群的方法。",
@@ -236,11 +236,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "如果方法失败了，我会立刻建议复仇女王船团组织突围的。",
@@ -250,11 +250,11 @@ return {
 			}
 		},
 		{
-			actor = 9600130,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "云墙守卫",
 			dir = 1,
+			actor = 9600130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "届时，我愿意带领云墙守卫舰队当先锋。",
@@ -309,27 +309,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_1",
 			say = "告别了云墙守卫后，一行人首先前往主岛找到了安妮女王复仇号。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "了解到女神教会的猜想后，安妮女王复仇号亲自带着藏宝图参加了寻宝行动。",
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "众人在遗迹殿堂中逛遍了每一处角落，甚至在海豚号和冈依沙瓦号的带领下找到了多个隐藏密室。",
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "只是最关键的女神级旧世遗产始终不见踪影。",
@@ -400,11 +400,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "别灰心，我们接下来去金属岩洞吧！",
@@ -446,11 +446,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "也好……反正我这里的防御固若金汤。",
@@ -475,11 +475,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我这次来之前做了下充分的补给，手里还有好多好多王座城邦的咖喱呢！",

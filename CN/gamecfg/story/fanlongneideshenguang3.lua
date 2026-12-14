@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_530",
+			bgm = "story-theme-sardinia",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "经过一段时间的车程后，新任圣座马可波罗一行人抵达了出行的目的地。",
-			bgm = "story-theme-sardinia",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "众人下车后，负责本次护卫工作的巴拉卡少校已经先一步等在了教堂前。",
@@ -63,12 +63,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_530",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "砰·——！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "巴拉卡少校一边说着，一边打开了车门，将马可波罗迎了出来。",
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "马可波罗看着眼前的阵势，心中不由得感慨丛生。",
@@ -187,11 +187,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_530",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（现在本圣座的排场可不比你们小了，哈哈哈哈！）",
@@ -216,11 +216,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_530",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "此处教堂，就是本圣座接下来要去开启的九号神之军械库了么？",
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "不得不说，眼前的教堂虽然称得上精致，但是与神之军械库这个名字实在是有些差距。",
@@ -256,11 +256,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_530",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "地下么……听上去合理多了。水下、地下，都是隐藏巨大设施的好地方。",
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "迎着众人好奇的目光，马可波罗硬生生结束了话题，转而有些心虚地打量起周围的景色来。",
@@ -296,8 +296,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "这时，她在半空中发现了两个十分熟悉的身影。",
@@ -309,9 +309,9 @@ return {
 		{
 			portrait = 601080,
 			side = 2,
-			bgName = "star_level_bg_530",
 			factiontag = "撒丁教国",
 			dir = 1,
+			bgName = "star_level_bg_530",
 			hidePainting = true,
 			actor = 601080,
 			nameColor = "#A9F548FF",
@@ -322,17 +322,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -340,12 +340,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_530",
+			side = 2,
+			soundeffect = "event:/ui/kuaimen",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "咔嚓——",
-			soundeffect = "event:/ui/kuaimen",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -422,9 +422,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_530",
 			factiontag = "撒丁教国",
 			dir = 1,
+			bgName = "star_level_bg_530",
 			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -434,17 +434,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -452,11 +452,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_530",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（不对不对……要冷静，说不定只是这个实验场的人而已！）",
@@ -507,8 +507,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_530",
 			hidePaintObj = true,
 			say = "似乎是察觉到了马可波罗眼神中的异样，卡尔杜齐连忙对二人的出现做了些解释。",
@@ -518,11 +518,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_530",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯——她们两位，在这里生活很久了么？",
@@ -561,11 +561,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_530",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "无妨，如此能够见证本圣座英姿的场合，记录人员自然是多多益善~",
@@ -611,27 +611,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "马可波罗跟随巴拉卡少校进入了教堂地下室，而后经过一扇暗门进入了一条隧道。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -639,8 +639,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "随着隧道向前延伸，周围的墙壁逐渐变为了某种金属结构，道路和照明也变得愈发具有科技感。",
@@ -650,8 +650,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "而且在不知不觉中，带领众人前进的人已经由巴拉卡少校变为了拉斐尔。",
@@ -676,11 +676,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "大家一定要先等我完成了安全认证后，再前进哦！",
@@ -690,8 +690,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "拉斐尔一边说着，一边径直走向了不远处那座颇具威慑力的关卡。",
@@ -746,8 +746,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "就在马可波罗思考分析的时候，拉斐尔已经完成了一号检查点的认证。",
@@ -757,8 +757,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "厚重的大门正在开启，前路已然通畅了。而也是在此时，马可波罗突然意识到了一件事。",
@@ -768,11 +768,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……拉斐尔，之前不是说九号神之军械库只能由我打开么？",
@@ -812,11 +812,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不过我能通过的只有外围检查点而已，到了正式的大门前就行不通了，还得您亲自来。",
@@ -826,11 +826,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……这又是为什么？",
@@ -937,11 +937,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "也就是说……你随便画出来的画，某种意义上来说都是……受到信仰祝福的圣物。",
@@ -986,11 +986,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "“心念”是指什么？与神之机械的契合度又是什么？",
@@ -1119,8 +1119,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "在巴拉卡少校的努力提醒下，拉斐尔终于意识到了自己刚刚在教国圣座前“诋毁”教廷的行为似乎确实有些严重。",
@@ -1130,8 +1130,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "她尴尬地摆了个鬼脸，然后暗戳戳地看向马可波罗的方向。",
@@ -1141,8 +1141,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "不过她不知道的是，此时看上去十分平静的新任圣座，心思其实已经不知道飞向何处了。",
@@ -1152,11 +1152,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（能够从画作中创造出力量……？虽然还有着需要符合教廷规则的限制，但是……我可是圣座，还有比我更符合规则的么？！）",
@@ -1181,11 +1181,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（还有帮手，再给我画些帮手来……我作为圣座，手底下有一支忠诚的卫队也很合理吧！）",
@@ -1274,11 +1274,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "拉斐尔，你之后为本圣座作画的时候，能做一些有创意性的设计吗？",
@@ -1348,11 +1348,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不愧是大画家……还是你懂我！",
@@ -1427,13 +1427,13 @@ return {
 			}
 		},
 		{
-			actor = 601110,
 			nameColor = "#A9F548FF",
+			side = 0,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
+			actor = 601110,
 			hideOther = true,
 			actorName = "焦苏埃·卡尔杜齐&巴拉卡少校",
-			side = 0,
+			hidePaintObj = true,
 			say = "……………………",
 			typewriter = {
 				speed = 0.05,

@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
-			say = "毕业后的艾普洛依旧不擅长与人社交，多数时间都安静地待在自己的世界里。",
 			bgm = "qe-ova-4",
+			say = "毕业后的艾普洛依旧不擅长与人社交，多数时间都安静地待在自己的世界里。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_room3",
 			hidePaintObj = true,
 			say = "直到不久前，她找到了想做的事，并开始为此努力……",
@@ -30,8 +30,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_project_explorer_cg11",
 			mode = 1,
+			bgName = "bg_project_explorer_cg11",
 			sequence = {
 				{
 					"",
@@ -39,17 +39,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg11",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg11",
 			hidePaintObj = true,
 			say = "午后的卧室内，阳光透过窗户照亮了艾普洛和她身下半脱掉的玩偶服。",
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg11",
 			hidePaintObj = true,
 			say = "或许玩偶服不透气的缘故，她的脸颊绯红，肌肤上贴着细密的汗珠，几缕发丝湿湿地附着在皮肤上。",
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg11",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -103,8 +103,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg11",
 			hidePaintObj = true,
 			say = "她似乎有些羞于启齿，支支吾吾地小声嘟囔半天，还是鼓起勇气向我解释。",
@@ -114,8 +114,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg11",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -126,8 +126,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg11",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -138,8 +138,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg11",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg11",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -162,8 +162,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "艾普洛",
+			side = 2,
 			bgName = "bg_project_explorer_cg11",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg11",
 			hidePaintObj = true,
 			say = "我帮她拉上了拉链，她有些笨拙地站了起来，对我露出微笑。",
@@ -185,8 +185,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_explorer_cg11",
 			hidePaintObj = true,
 			say = "我想，这条她终于鼓起勇气选择的道路，一定会通往某个温暖而明亮的未来。",

@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
-			say = "枯萎森林，前往西方据点的道路上——",
 			bgm = "story-mmorpg",
+			say = "枯萎森林，前往西方据点的道路上——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -69,11 +69,11 @@ return {
 			}
 		},
 		{
-			actor = 201371,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "药剂师",
 			dir = 1,
+			actor = 201371,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "如果我们能做出与常规甜品不同的口味&应该就算创意了。",
@@ -144,11 +144,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "然后还有颜色和形状~！",
@@ -162,11 +162,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我觉得甜品的颜色和形状也很重要哦~！",
@@ -180,11 +180,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "颜色的话……首先要丰富多彩！最好是五彩斑斓，和彩虹一样！",
@@ -198,11 +198,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "然后形状要有冲击力，能够一下就抓住人眼球的那种！",
@@ -216,8 +216,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -226,11 +226,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "比如……七彩定时炸弹啾莱姆大蛋糕，你们觉得怎么样！",
@@ -446,27 +446,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_156",
-			say = "此刻，我们正拿着制作完成的七彩定时炸弹啾莱姆大蛋糕大摇大摆地接近着西方要塞。",
 			bgm = "story-oldcastle-carnival",
+			say = "此刻，我们正拿着制作完成的七彩定时炸弹啾莱姆大蛋糕大摇大摆地接近着西方要塞。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -474,8 +474,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_156",
 			say = "一路上，果然一只来捣乱的魔物都没有。",
 			typewriter = {
@@ -556,11 +556,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哼哼~计划成功，她果然被吸引过来了~！",
@@ -574,8 +574,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_156",
 			say = "不论制作蛋糕的过程看起来多么胡闹，至少这个蛋糕确实完成了它应该完成的任务。",
 			typewriter = {
@@ -584,8 +584,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_156",
 			say = "就在吸血鬼二小姐毫无防备地走到抚顺面前，视线被大蛋糕完全占据时。",
 			typewriter = {
@@ -594,8 +594,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_156",
 			say = "躲藏在阴影中的吸血鬼猎人，为其奉上了解脱一击——",
 			typewriter = {
@@ -606,12 +606,12 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_156",
 			factiontag = "吸血鬼二小姐",
 			dir = 1,
-			actorName = "{namecode:449}",
-			actor = 402080,
 			nameColor = "#FF9B93",
+			bgName = "star_level_bg_156",
+			actor = 402080,
+			actorName = "{namecode:449}",
 			say = "啊……{namecode:449:埃尔宾}感受到生命之力正在流逝……",
 			painting = {
 				alpha = 0.3,
@@ -622,17 +622,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -640,12 +640,12 @@ return {
 			}
 		},
 		{
-			actor = 402080,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "吸血鬼二小姐",
 			dir = 1,
-			side = 2,
+			actor = 402080,
 			actorName = "{namecode:449}",
 			say = "但是诅咒也随之流逝了……",
 			painting = {
@@ -663,9 +663,9 @@ return {
 			bgName = "star_level_bg_156",
 			factiontag = "吸血鬼二小姐",
 			dir = 1,
-			actorName = "{namecode:449}",
-			actor = 402080,
 			nameColor = "#FF9B93",
+			actor = 402080,
+			actorName = "{namecode:449}",
 			say = "终于，{namecode:449:埃尔宾}等到解脱的这一天……",
 			painting = {
 				alpha = 0.3,
@@ -682,9 +682,9 @@ return {
 			bgName = "star_level_bg_156",
 			factiontag = "吸血鬼二小姐",
 			dir = 1,
-			actorName = "{namecode:449}",
-			actor = 402080,
 			nameColor = "#FF9B93",
+			actor = 402080,
+			actorName = "{namecode:449}",
 			say = "……你们的甜品，真的很有创意。",
 			painting = {
 				alpha = 0.3,
@@ -701,9 +701,9 @@ return {
 			bgName = "star_level_bg_156",
 			factiontag = "吸血鬼二小姐",
 			dir = 1,
-			actorName = "{namecode:449}",
-			actor = 402080,
 			nameColor = "#FF9B93",
+			actor = 402080,
+			actorName = "{namecode:449}",
 			say = "……我的最后一刻，过得真的好开心……",
 			painting = {
 				alpha = 0.3,
@@ -720,9 +720,9 @@ return {
 			bgName = "star_level_bg_156",
 			factiontag = "吸血鬼二小姐",
 			dir = 1,
-			actorName = "{namecode:449}",
-			actor = 402080,
 			nameColor = "#FF9B93",
+			actor = 402080,
+			actorName = "{namecode:449}",
 			say = "姐姐和女仆长……也拜托你们了……",
 			painting = {
 				alpha = 0.3,
@@ -739,10 +739,10 @@ return {
 			bgName = "star_level_bg_156",
 			factiontag = "吸血鬼二小姐",
 			dir = 1,
-			paintingNoise = true,
-			actorName = "{namecode:449}",
-			actor = 402080,
 			nameColor = "#FF9B93",
+			paintingNoise = true,
+			actor = 402080,
+			actorName = "{namecode:449}",
 			say = "祝你们一路顺风……正义的冒险者们……",
 			painting = {
 				alpha = 0.3,

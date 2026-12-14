@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "2026虎UR活动 剧情战 我方潜艇小人",
 	cd = 0,
-	painting = 0,
-	id = 201922,
 	picture = "0",
 	aniEffect = "",
 	desc = "",
+	painting = 0,
+	id = 201922,
 	effect_list = {
 		{
 			target_choise = "TargetNil",
@@ -23,10 +23,10 @@ return {
 					},
 					phase = {
 						{
-							switchType = 1,
+							switchParam = 180,
 							switchTo = 1,
 							index = 0,
-							switchParam = 180,
+							switchType = 1,
 							setAI = 70263,
 							addWeapon = {
 								45453,
@@ -34,11 +34,11 @@ return {
 							}
 						},
 						{
-							switchParam = -120,
+							switchType = 4,
 							dive = "STATE_RETREAT",
 							switchTo = 2,
 							index = 1,
-							switchType = 4
+							switchParam = -120
 						},
 						{
 							index = 2,

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "管理所-地下车库",
@@ -25,19 +25,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
-			say = "电梯门缓缓打开。",
 			bgm = "story-antarctica-serious",
+			say = "电梯门缓缓打开。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			say = "跟随着“怪盗”的脚步，成功进入了一处地下车库。",
 			typewriter = {
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？",
+			side = 2,
 			nameColor = "#FF9B93",
 			blackBg = true,
 			say = "是么？",
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？",
+			side = 2,
 			nameColor = "#FF9B93",
 			blackBg = true,
 			say = "我还当你真有什么奇招呢，也不过如此么。",
@@ -158,8 +158,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？",
+			side = 2,
 			nameColor = "#FF9B93",
 			blackBg = true,
 			say = "该叫你治安者艾伦·萨姆纳，还是怪盗「Mystic」？",
@@ -225,8 +225,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			say = "这位不请自来的警探这么说着，视线却转向了我这一边。",
 			typewriter = {
@@ -277,11 +277,11 @@ return {
 			}
 		},
 		{
-			actor = 299023,
 			side = 2,
 			bgName = "star_level_bg_543",
 			factiontag = "都会警探",
 			dir = 1,
+			actor = 299023,
 			nameColor = "#FF9B93",
 			say = "就当是那么回事吧，吾友。",
 			painting = {
@@ -330,8 +330,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			say = "君主抬起手，缓缓打了一个响指。",
 			typewriter = {
@@ -340,8 +340,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			say = "在下一瞬间，连接着车库楼道的门就被人用力踢开了。",
 			typewriter = {
@@ -368,8 +368,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -459,11 +459,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
-			say = "突如其来的枪械咆哮声打断了这场危险的对峙。",
 			soundeffect = "event:/ui/kaiqiang",
+			say = "突如其来的枪械咆哮声打断了这场危险的对峙。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -478,8 +478,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			say = "君主与火力都被迫缩回了掩体后面，任由这款颇为老派的冲锋枪肆意嘶吼。",
 			typewriter = {
@@ -488,12 +488,12 @@ return {
 			}
 		},
 		{
-			actor = 701121,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_543",
-			hidePaintObj = true,
-			actorName = "艺术家",
 			side = 2,
+			bgName = "star_level_bg_543",
+			actor = 701121,
+			actorName = "艺术家",
+			hidePaintObj = true,
 			say = "啊哈哈哈~让我们好好地干一架吧！！",
 			typewriter = {
 				speed = 0.05,
@@ -501,8 +501,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -511,8 +511,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			say = "又是一阵毫不留情的扫射，局势暂时回到了艾伦·萨姆纳的控制之中。",
 			typewriter = {
@@ -562,10 +562,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_543",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 701121,
 			actorName = "艺术家",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "收到~",
 			typewriter = {
 				speed = 0.05,
@@ -586,8 +586,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			say = "“艺术家”掀开了脚下的井盖，纵身跃了进去。",
 			typewriter = {
@@ -596,8 +596,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			say = "跳进去逃走似乎并不难，但此时此刻，却有无法迈动脚步的理由——",
 			typewriter = {
@@ -669,8 +669,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			say = "在谈话间，火力手中那门曾用来轰炸直升机的巨炮似乎也组装成形了。",
 			typewriter = {
@@ -697,8 +697,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			say = "尽管下定了决心，但在起跳之时，还是不由得朝着火力与君主的方向看去。",
 			typewriter = {
@@ -707,8 +707,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			say = "就在这一瞬间，目光却与那位警探的视线不期而遇。",
 			typewriter = {
@@ -753,11 +753,11 @@ return {
 			}
 		},
 		{
-			actor = 701111,
 			side = 2,
 			bgName = "star_level_bg_543",
 			factiontag = "治安者突击队员",
 			dir = 1,
+			actor = 701111,
 			nameColor = "#FF9B93",
 			say = "火力全开——！",
 			painting = {
@@ -770,8 +770,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -780,8 +780,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			say = "有人在最后一刹那关闭了井盖，爆炸声紧跟着传来。",
 			typewriter = {
@@ -790,8 +790,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_543",
 			say = "在死一般的寂静中，似乎又听到了那“幻影”的自言自语。",
 			typewriter = {
@@ -817,17 +817,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -861,10 +861,10 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 9702070,
 			factiontag = "幻影",
 			dir = 1,
 			blackBg = true,
+			actor = 9702070,
 			nameColor = "#A9F548FF",
 			say = "到天啾塔去——",
 			painting = {
@@ -876,17 +876,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -894,8 +894,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "…………",
 			typewriter = {
@@ -904,8 +904,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "……",
 			typewriter = {

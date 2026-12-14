@@ -9,14 +9,14 @@ return {
 			style = {
 				text = "点击banner可以了解游戏内容！",
 				mode = 2,
-				dir = -1,
 				char = "char",
 				posY = -104.49,
+				dir = -1,
 				posX = -295.6,
 				uiset = {
 					{
-						pathIndex = -1,
 						lineMode = 1,
+						pathIndex = -1,
 						dynamicPath = function()
 							if getProxy(SettingsProxy):IsMellowStyle() then
 								return "OverlayCamera/Overlay/UIMain/NewMainMellowTheme(Clone)/frame/left/banner"
@@ -35,14 +35,14 @@ return {
 			style = {
 				text = "点击入口可以了解游戏活动！",
 				mode = 2,
-				dir = 1,
 				char = "char",
 				posY = 152.3,
+				dir = 1,
 				posX = 666.6,
 				uiset = {
 					{
-						pathIndex = -1,
 						lineMode = 1,
+						pathIndex = -1,
 						dynamicPath = function()
 							if getProxy(SettingsProxy):IsMellowStyle() then
 								return "OverlayCamera/Overlay/UIMain/NewMainMellowTheme(Clone)/frame/right/activity/MainActSummaryBtn"
@@ -61,14 +61,14 @@ return {
 			style = {
 				text = "点击出击可以了解击败敌舰！",
 				mode = 2,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
-						pathIndex = -1,
 						lineMode = 1,
+						pathIndex = -1,
 						dynamicPath = function()
 							if getProxy(SettingsProxy):IsMellowStyle() then
 								return "OverlayCamera/Overlay/UIMain/NewMainMellowTheme(Clone)/frame/right/1/battle"

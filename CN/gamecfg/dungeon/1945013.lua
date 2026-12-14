@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-70,
 				20,
@@ -223,26 +223,26 @@ return {
 							buffList = {},
 							phase = {
 								{
-									switchParam = 0.5,
+									switchType = 1,
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 0.5,
 									setAI = 10001
 								},
 								{
-									index = 1,
 									switchType = 1,
 									switchTo = 2,
+									index = 1,
 									switchParam = 5,
 									addWeapon = {
 										3295001
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 6,
 									switchTo = 3,
 									index = 2,
-									switchParam = 6,
+									switchType = 1,
 									setAI = 10001,
 									addWeapon = {
 										3295002,
@@ -253,10 +253,10 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 1.5,
 									switchTo = 4,
 									index = 3,
-									switchParam = 1.5,
+									switchType = 1,
 									setAI = 75016,
 									removeWeapon = {
 										3295002,
@@ -264,9 +264,9 @@ return {
 									}
 								},
 								{
-									index = 4,
 									switchType = 1,
 									switchTo = 5,
+									index = 4,
 									switchParam = 10,
 									addWeapon = {
 										3295004,
@@ -275,9 +275,9 @@ return {
 									}
 								},
 								{
-									index = 5,
 									switchType = 1,
 									switchTo = 6,
+									index = 5,
 									switchParam = 1,
 									removeWeapon = {
 										3295004,
@@ -286,10 +286,10 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 12,
 									switchTo = 7,
 									index = 6,
-									switchParam = 12,
+									switchType = 1,
 									setAI = 10001,
 									addWeapon = {
 										3295007,
@@ -298,9 +298,9 @@ return {
 									}
 								},
 								{
-									index = 7,
 									switchType = 1,
 									switchTo = 1,
+									index = 7,
 									switchParam = 3.5,
 									removeWeapon = {
 										3295007,

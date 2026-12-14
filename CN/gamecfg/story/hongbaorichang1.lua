@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "HONGBAORICHANG1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "HONGBAORICHANG1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"各自的春节\n\n<size=45>一 爆竹声中除旧岁</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = " 临近春节的港区",
 			side = 2,
 			bgName = "star_level_bg_102",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-china",
+			say = " 临近春节的港区",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -66,11 +66,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_102",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 501020,
+			nameColor = "#a9f548",
 			say = "好~点着了！大家快跑！",
 			typewriter = {
 				speed = 0.05,
@@ -82,8 +82,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -92,10 +92,10 @@ return {
 			}
 		},
 		{
-			hideOther = true,
 			nameColor = "#a9f548",
-			bgName = "star_level_bg_102",
 			side = 0,
+			bgName = "star_level_bg_102",
+			hideOther = true,
 			dir = 1,
 			actor = 501031,
 			actorName = "长春&莲&松",
@@ -127,9 +127,9 @@ return {
 			hideOther = true,
 			side = 2,
 			bgName = "star_level_bg_102",
-			soundeffect = "event:/battle/firework",
-			dir = 1,
 			say = "砰——！啪啦啪啦啪啦——！砰——！",
+			dir = 1,
+			soundeffect = "event:/battle/firework",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -143,8 +143,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_102",
-			actor = 301162,
 			dir = 1,
+			actor = 301162,
 			nameColor = "#a9f548",
 			say = "爆竹居然弄出了小型烟花的效果？！",
 			typewriter = {
@@ -157,8 +157,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -170,8 +170,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_102",
-			actor = 301323,
 			dir = 1,
+			actor = 301323,
 			nameColor = "#a9f548",
 			say = "哇，好厉害！",
 			typewriter = {
@@ -184,11 +184,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_102",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 501020,
+			nameColor = "#a9f548",
 			say = "抚顺特制爆竹，鞍山7号，引爆成功！",
 			typewriter = {
 				speed = 0.05,
@@ -200,8 +200,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -229,8 +229,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_102",
-			actor = 301323,
 			dir = 1,
+			actor = 301323,
 			nameColor = "#a9f548",
 			say = "{namecode:33}也想要放放看！",
 			typewriter = {
@@ -246,8 +246,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_102",
-			actor = 301162,
 			dir = 1,
+			actor = 301162,
 			nameColor = "#a9f548",
 			say = "还有吗还有吗？我也想要玩！！",
 			typewriter = {
@@ -260,8 +260,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -302,10 +302,10 @@ return {
 			}
 		},
 		{
-			hideOther = true,
 			nameColor = "#a9f548",
-			bgName = "star_level_bg_102",
 			side = 0,
+			bgName = "star_level_bg_102",
+			hideOther = true,
 			dir = 1,
 			actor = 301323,
 			actorName = "松&莲",
@@ -328,11 +328,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_102",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 501020,
+			nameColor = "#a9f548",
 			say = "重磅级爆竹！“超级鞍山1号”！！",
 			effects = {
 				{
@@ -350,11 +350,11 @@ return {
 			}
 		},
 		{
-			actor = 501031,
 			side = 2,
 			bgName = "star_level_bg_102",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 501031,
+			nameColor = "#a9f548",
 			say = "唔…真要说起来，那个只是塞满了火药的易拉罐吧…算了…能有什么效果也挺令人好奇的…嘿嘿…",
 			effects = {
 				{
@@ -388,11 +388,11 @@ return {
 			}
 		},
 		{
-			actor = 501010,
 			side = 2,
 			bgName = "star_level_bg_102",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 501010,
+			nameColor = "#a9f548",
 			say = "抚——顺——！",
 			typewriter = {
 				speed = 0.05,
@@ -404,8 +404,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -446,11 +446,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_102",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 501020,
+			nameColor = "#a9f548",
 			say = "我、我知道了啦！现在就过去…别拉我耳朵呀疼疼疼——",
 			typewriter = {
 				speed = 0.05,
@@ -462,16 +462,16 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					x = 0,
 					number = 2
 				},
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.5,
 					dur = 1,
 					x = 2500
@@ -479,10 +479,10 @@ return {
 			}
 		},
 		{
-			hideOther = true,
 			nameColor = "#a9f548",
-			bgName = "star_level_bg_102",
 			side = 0,
+			bgName = "star_level_bg_102",
+			hideOther = true,
 			dir = 1,
 			actor = 501031,
 			actorName = "长春&莲&松",
@@ -529,10 +529,10 @@ return {
 			}
 		},
 		{
-			hideOther = true,
 			nameColor = "#a9f548",
-			bgName = "star_level_bg_102",
 			side = 0,
+			bgName = "star_level_bg_102",
+			hideOther = true,
 			dir = 1,
 			actor = 301323,
 			actorName = "松&莲",
@@ -555,8 +555,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -565,14 +565,14 @@ return {
 			}
 		},
 		{
-			hideOther = true,
 			side = 2,
 			bgName = "bg_night",
 			dir = 1,
+			hideOther = true,
 			say = "不远处…",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -600,8 +600,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_night",
-			actor = 403044,
 			dir = 1,
+			actor = 403044,
 			nameColor = "#a9f548",
 			say = "哼，爆竹吗…看起来也不过是个冒火花的小玩具罢了",
 			typewriter = {
@@ -617,8 +617,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_night",
-			actor = 404011,
 			dir = 1,
+			actor = 404011,
 			nameColor = "#a9f548",
 			say = "哈哈，还是舰炮齐射更有意思啊！不过，最后那个倒是有点让人期待啊，简单粗暴的设计反而有种原始的美感",
 			typewriter = {
@@ -634,8 +634,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_night",
-			actor = 404011,
 			dir = 1,
+			actor = 404011,
 			nameColor = "#a9f548",
 			say = "可惜没能见识到，啧啧…不过，{namecode:429}啊，你如果想要一起玩，就过去呗？",
 			typewriter = {
@@ -651,9 +651,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_night",
-			actor = 403044,
 			dir = 1,
 			blackBg = true,
+			actor = 403044,
 			nameColor = "#a9f548",
 			say = "瞎说什么呢？",
 			typewriter = {

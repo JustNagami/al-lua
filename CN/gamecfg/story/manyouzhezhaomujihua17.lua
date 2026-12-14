@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_148",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "安全屋内，全息地图上只有一两点代表友方的灯光亮起，在庞大的城市地图上显得格外孤寂。",
+			bgName = "star_level_bg_148",
 			bgm = "story-wanderingcity-pv",
+			say = "安全屋内，全息地图上只有一两点代表友方的灯光亮起，在庞大的城市地图上显得格外孤寂。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -31,10 +31,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，我们的人手……太少了。恐怕没法按计划制造足够规模的混乱。",
 			typewriter = {
 				speed = 0.05,
@@ -68,27 +68,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_137",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_137",
 			say = "计划在夜色最深时启动，在变电站制造的过载爆炸准时发生，耀眼的蓝白色电弧短暂地撕裂了夜空。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_137",
 			hidePaintObj = true,
 			say = "趁着这稍纵即逝的干扰，我和{namecode:209:云龙}离开了安全屋——",
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_137",
 			hidePaintObj = true,
 			say = "然而，仅仅三分钟后——",
@@ -121,10 +121,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_137",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哎呀呀~这么晚了，两位这是要去哪里散步呀？",
 			typewriter = {
 				speed = 0.05,
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_137",
 			hidePaintObj = true,
 			say = "岸边的巨大显示屏亮起，长岛出现在上面，她一手托腮，一手握着一个游戏手柄。",
@@ -159,10 +159,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_137",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，游戏时间结束了哦~",
 			typewriter = {
 				speed = 0.05,
@@ -173,10 +173,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_137",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "下次测试，记得多叫点人一起来做任务，人多才热闹嘛！",
 			typewriter = {
 				speed = 0.05,
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_137",
 			hidePaintObj = true,
 			say = "长岛打了个响指，我和{namecode:209:云龙}的身体便开始逐渐溃散，化为无数细小的数据块消失在游戏里。",
@@ -195,11 +195,11 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -233,20 +233,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "强烈的抽离感如潮水般涌来，又迅速退去。未等睁眼，耳边就响起了{namecode:98:明石}的惊呼声。",
+			bgName = "bg_story_task_2",
 			bgm = "bgm-waterwave",
+			say = "强烈的抽离感如潮水般涌来，又迅速退去。未等睁眼，耳边就响起了{namecode:98:明石}的惊呼声。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -277,10 +277,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "她还特地发消息嘲笑我喵！！！",
 			typewriter = {
 				speed = 0.05,
@@ -296,10 +296,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，怎么办……服务器被长岛彻底锁定了……",
 			typewriter = {
 				speed = 0.05,
@@ -310,10 +310,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "漫游之城……已经变成她的私人王国了喵……",
 			typewriter = {
 				speed = 0.05,
@@ -350,10 +350,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好的喵！！……喵？！",
 			typewriter = {
 				speed = 0.05,
@@ -364,10 +364,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官！不能拔喵！那样我测试数据不是全完了吗喵？",
 			typewriter = {
 				speed = 0.05,
@@ -435,10 +435,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "喵！那我这就去把电源拔了！",
 			typewriter = {
 				speed = 0.05,
@@ -446,8 +446,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -456,11 +456,11 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

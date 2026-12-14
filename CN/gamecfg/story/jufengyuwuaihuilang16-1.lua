@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
-			say = "在塞利米耶号和雷伊尔·贝号的共同努力下，最后一处星轨航标也被顺利修复了。",
 			bgm = "story-fogsea-light",
+			say = "在塞利米耶号和雷伊尔·贝号的共同努力下，最后一处星轨航标也被顺利修复了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			say = "当第三道星光升入天际，整片海域都发生了变化。",
 			typewriter = {
@@ -34,8 +34,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			say = "原本四散弥漫的海雾开始收缩、凝聚，海面之上仿佛被某种无形的力量梳理过一般，出现了一条清晰的航路。",
 			typewriter = {
@@ -112,11 +112,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_wuaihuilang_1",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			say = "那我们就——",
 			typewriter = {
@@ -158,8 +158,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			say = "航线前方的水面之下，布满了一道道巨大的裂沟。",
 			typewriter = {
@@ -168,8 +168,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			say = "沟壑深不见底，仿佛存在着某种吸力般吞噬着海水，形成了一条条水下瀑布。",
 			typewriter = {
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			say = "皇家财富号挠了挠头，向在海雾消散后一直神色平淡的安妮女王复仇号发出提问。",
 			typewriter = {
@@ -303,8 +303,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			say = "皇家财富号想要阻止，但是晚了一步。铁角号和雷伊尔·贝号已经双双跳下了船，向着远方的小岛笔直驶去。",
 			typewriter = {
@@ -451,11 +451,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
-			say = "轰————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -561,11 +561,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
-			say = "砰————！",
 			soundeffect = "event:/battle/boom2",
+			say = "砰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -611,8 +611,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			say = "海渊深处传来一声沉闷的巨响，水下瀑布的流速陡然增强。",
 			typewriter = {
@@ -621,8 +621,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			say = "诞生不久的幽灵船来不及逃窜，便一艘艘被水流捕获，瞬间消失在裂隙的黑暗中。",
 			typewriter = {
@@ -631,8 +631,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			say = "随后，这股吸力影响到了铁角号与雷伊尔·贝号二人。",
 			typewriter = {
@@ -695,11 +695,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
-			say = "砰————！",
 			soundeffect = "event:/battle/boom2",
+			say = "砰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -745,8 +745,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			say = "水下的吸引力再次增强。这一次，连伟大的皇家财富号也开始不受控地向着海渊裂隙飘了过去。",
 			typewriter = {

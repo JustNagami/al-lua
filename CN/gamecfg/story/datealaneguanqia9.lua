@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 605010,
 			side = 2,
 			bgName = "star_level_bg_504",
-			nameColor = "#A9F548FF",
 			dir = 1,
-			say = "诸位同僚，本次海域中的异状已经威胁到了港区安全，我们应当迅速平息事态。",
 			bgm = "dal-az-battle",
+			actor = 605010,
+			nameColor = "#A9F548FF",
+			say = "诸位同僚，本次海域中的异状已经威胁到了港区安全，我们应当迅速平息事态。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -20,17 +20,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

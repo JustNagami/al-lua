@@ -4,9 +4,9 @@ return {
 	map = {},
 	scripts = {
 		{
+			say = "搞定！",
 			animation = "nod",
 			characterId = 0,
-			say = "搞定！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE01305",
 	mode = 10,
+	id = "ISLANDSIDE01305",
 	map = {
 		{
 			100200,
@@ -19,9 +19,9 @@ return {
 	},
 	scripts = {
 		{
+			animation = "talk",
 			characterId = 0,
 			say = "虽然把仓库翻了个底朝天，不过总算找到肥料了。",
-			animation = "talk",
 			face2Face = {
 				{
 					0,
@@ -34,35 +34,35 @@ return {
 			}
 		},
 		{
+			say = "太好了~帕特莉这就帮指挥官办出库手续~",
 			animation = "clap",
 			characterId = 100200,
 			subName = "订单管理员",
-			say = "太好了~帕特莉这就帮指挥官办出库手续~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "谢谢，真是帮大忙了。",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "不用谢~只要能帮到指挥官帕特莉就很开心啦~",
 			subName = "订单管理员",
 			characterId = 100200,
-			say = "不用谢~只要能帮到指挥官帕特莉就很开心啦~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			withoutIcon = true,
 			withoutName = true,
+			withoutIcon = true,
 			say = "赶快把薰衣草肥料交给拉科尼娅吧。",
 			typewriter = {
 				speed = 0.05,

@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "story-ironblood-strong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "舰队一路顺利行驶至ID-AX-103号海域时，激烈的战斗陡然间打响了。",
-			bgm = "story-ironblood-strong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,12 +40,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -91,11 +91,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "天外之兽群",
+			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "吼——！！！",
 			typewriter = {
 				speed = 0.05,
@@ -114,8 +114,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_crystal_qingxun",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -132,9 +132,9 @@ return {
 					}
 				},
 				{
-					delay = 0.3,
 					name = "unknownV_crystal_qingxun",
 					time = 3,
+					delay = 0.3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -151,9 +151,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_crystal_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -170,9 +170,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "unknownV_crystal_hangmu",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -189,9 +189,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_crystal_zhanlie",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -213,9 +213,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这个规模……也属于正常范围内么？",
 			typewriter = {
 				speed = 0.05,

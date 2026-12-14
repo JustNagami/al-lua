@@ -1,19 +1,19 @@
 return {
-	id = "WORLD501B",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD501B",
 	fadein = 1.5,
 	scripts = {
 		{
 			paintingNoise = true,
 			side = 2,
+			voice = "event:/tb/33/tb-33",
+			dir = 1,
 			bgm = "xinnong-3",
 			actor = 900284,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "接收到来自前哨站的联络，通讯正在接入——",
-			voice = "event:/tb/33/tb-33",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -27,8 +27,8 @@ return {
 			actor = 102160,
 			nameColor = "#a9f548",
 			side = 2,
-			paintingNoise = true,
 			dir = 1,
+			paintingNoise = true,
 			say = "指挥官，我在附近海域发现了余烬信标存在的痕迹，你们的行动或许被余烬盯上了，请小心。",
 			typewriter = {
 				speed = 0.05,
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "余烬么……明白。",
 			typewriter = {
 				speed = 0.05,
@@ -53,8 +53,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "指挥部的会议已经结束了么，有没有出什么问题？",
 			typewriter = {
 				speed = 0.05,
@@ -69,8 +69,8 @@ return {
 			actor = 102160,
 			nameColor = "#a9f548",
 			side = 2,
-			paintingNoise = true,
 			dir = 1,
+			paintingNoise = true,
 			say = "不用担心，指挥部是完全支持您的作战行动的。祝您行动顺利，一切小心。孟菲斯通信结束。",
 			typewriter = {
 				speed = 0.05,
@@ -84,11 +84,11 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
+			dir = 1,
+			voice = "event:/tb/12/tb-12",
 			actor = 900284,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "指令已确认：正在接受余烬信标情报。",
-			voice = "event:/tb/12/tb-12",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -101,11 +101,11 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
+			dir = 1,
+			voice = "event:/tb/38/tb-38",
 			actor = 900284,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "解析完毕：正在将余烬信标定位区域显示在GM系统中，根据其信号特征推测为{namecode:94}.META。",
-			voice = "event:/tb/38/tb-38",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -134,8 +134,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102230,
 			dir = 1,
+			actor = 102230,
 			say = "只可惜还不能进行精确定位。分析装置因为巨大到难以便携，实时定位也难以实现。",
 			typewriter = {
 				speed = 0.05,
@@ -195,8 +195,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107060,
 			dir = 1,
+			actor = 107060,
 			say = "之前我们已经用类似的方式锁定了余烬{namecode:94}好几次，对面应该多少有所察觉才是。",
 			typewriter = {
 				speed = 0.05,
@@ -256,8 +256,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107060,
 			dir = 1,
+			actor = 107060,
 			say = "既然她在主动诱导我们过去，就算现在无视其暗示，之后对面主动纠缠过来的可能性也很高。",
 			typewriter = {
 				speed = 0.05,
@@ -284,8 +284,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "同意，不过能通过对话解决的话尽量不要战斗。",
 			typewriter = {
 				speed = 0.05,
@@ -297,8 +297,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "当然……作为保险手段，领航员小姐，命令驻扎在前哨站的航空舰队舰载机升空待命，做好进行空中打击的准备。",
 			typewriter = {
 				speed = 0.05,
@@ -312,11 +312,11 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
+			dir = 1,
+			voice = "event:/tb/12/tb-12",
 			actor = 900284,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "指令已确认，正在向前哨站发送命令中。",
-			voice = "event:/tb/12/tb-12",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "舰队做好准备，我们去看个究竟吧。",
 			typewriter = {
 				speed = 0.05,

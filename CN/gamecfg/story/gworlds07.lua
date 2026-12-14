@@ -1,12 +1,12 @@
 return {
-	id = "GWORLDS07",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "GWORLDS07",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "大型作战已经重置！请重新派遣舰队前往海域中进行新一轮作战行动！",
 			typewriter = {
 				speed = 0.05,

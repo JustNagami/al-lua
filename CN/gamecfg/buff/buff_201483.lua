@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025马塞纳活动 EX 黑形态次数盾",
 	init_effect = "",
+	name = "2025马塞纳活动 EX 黑形态次数盾",
+	time = 0,
 	stack = 1,
 	id = 201483,
 	picture = "",

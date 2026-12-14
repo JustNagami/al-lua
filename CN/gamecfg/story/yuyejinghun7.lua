@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN7",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN7",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -22,9 +22,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
-			bgm = "theme-highseasfleet-reborn",
 			actorName = "一本正经的后辈KP",
+			bgm = "theme-highseasfleet-reborn",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哒——哒——哒——",
 			typewriter = {
@@ -155,11 +155,11 @@ return {
 		{
 			portrait = 107090,
 			side = 2,
+			actorName = "一本正经的后辈KP",
 			bgName = "star_level_bg_115",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
 			bgm = "qe-ova-15",
-			actorName = "一本正经的后辈KP",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不久后，那虚幻的呓语消失了。",
 			typewriter = {
@@ -167,17 +167,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -375,9 +375,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			actorName = "？？？",
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			actor = 9600031,
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "抱歉，刚才吓着您了吗？城堡里的电路老化，一遇上雨天就会出问题，时好时坏的。",
 			typewriter = {
@@ -390,9 +390,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			actorName = "？？？",
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			actor = 9600031,
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "今天的暴雨又正好下个不停……对了，您就是父亲找来的调查员吗？",
 			typewriter = {
@@ -417,9 +417,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			actorName = "古堡大小姐",
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			actor = 9600031,
+			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "大女儿。看来父亲没向您提起过我。也是，像我这种给家族……",
 			typewriter = {
@@ -456,9 +456,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			actorName = "古堡大小姐",
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			actor = 9600031,
+			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "听说您在业内被称为“神秘学大师”，也曾配合警方侦破过一些神秘案件。",
 			typewriter = {
@@ -467,11 +467,11 @@ return {
 			}
 		},
 		{
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			side = 2,
+			actor = 9600031,
 			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "我最近……正好在读一些相关内容的书籍，对这些很感兴趣。",
@@ -485,9 +485,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			actorName = "古堡大小姐",
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			actor = 9600031,
+			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "所以，能给我讲讲您那些神奇的经历吗？",
 			typewriter = {
@@ -531,9 +531,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "有疑问找{namecode:428:欧根}",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "代理KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "由于失去了记忆，你无法讲述那些经历，于是试图转移话题。（d100=72）可惜，你的企图落空了。",
 			typewriter = {
@@ -546,9 +546,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "有疑问找{namecode:428:欧根}",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "代理KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "面前的大小姐姿态虽然依旧得体，但你看出她的眼里闪过了一丝不快。",
 			typewriter = {
@@ -561,10 +561,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			actorName = "古堡大小姐",
+			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 9600031,
-			nameColor = "#A9F548FF",
+			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "哦~您是想了解最近发生的失踪案吧？",
 			typewriter = {
@@ -573,13 +573,13 @@ return {
 			}
 		},
 		{
-			actorName = "古堡大小姐",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
 			optionFlag = 1,
 			actor = 9600031,
-			nameColor = "#A9F548FF",
+			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "我其实不太清楚，毕竟家里的佣人这么多，我也不是每一个人都认识。",
 			typewriter = {
@@ -592,10 +592,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			actorName = "古堡大小姐",
+			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 9600031,
-			nameColor = "#A9F548FF",
+			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "还是让我们聊聊您的经历吧~",
 			typewriter = {
@@ -714,9 +714,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			actorName = "古堡大小姐",
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			actor = 9600031,
+			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "虽然我很喜欢您刚才说的那些，但我还是想知道一些更深入的……",
 			typewriter = {
@@ -725,11 +725,11 @@ return {
 			}
 		},
 		{
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			side = 2,
+			actor = 9600031,
 			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "……唔，比如说您在那些地方见过的具体画面，或者其它的一些不为外界所知的秘密……",
@@ -743,9 +743,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			actorName = "古堡大小姐",
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			actor = 9600031,
+			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "啊~我知道了。很多民间研究者都相当珍视自己的研究，一定是我的诚意还不够吧？",
 			typewriter = {
@@ -758,9 +758,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			bgm = "theme-highseasfleet-reborn",
 			actorName = "文学少女KP",
+			bgm = "theme-highseasfleet-reborn",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "正说着，这位大小姐露出了略带歉意的笑容，然后不知从何处“变”出了一个小雕像。",
 			typewriter = {
@@ -768,17 +768,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1024,11 +1024,11 @@ return {
 			}
 		},
 		{
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			side = 2,
+			actor = 9600031,
 			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "调查员，您……该不会是对我的神像有什么意见吧？",

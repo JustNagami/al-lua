@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
+			soundeffect = "event:/battle/boom2",
 			bgm = "theme-vichy-slaughter",
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -174,11 +174,11 @@ return {
 			expression = 1,
 			side = 0,
 			bgName = "star_level_bg_504",
-			actor = 9703020,
-			dir = 1,
-			actorName = "阿尔及利亚·META&拉·加利索尼埃·META",
 			hideOther = true,
+			dir = 1,
 			nameColor = "#FFC960",
+			actor = 9703020,
+			actorName = "阿尔及利亚·META&拉·加利索尼埃·META",
 			say = "遵命。\n明白~",
 			typewriter = {
 				speed = 0.05,
@@ -188,8 +188,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 9702040,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0

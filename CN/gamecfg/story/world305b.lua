@@ -1,17 +1,17 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "WORLD305B",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "WORLD305B",
 	fadein = 1.5,
 	scripts = {
 		{
-			bgm = "level02",
+			say = "西南NA海域·前哨站",
 			side = 2,
 			bgName = "bg_port_chuanwu1",
 			dir = 1,
-			say = "西南NA海域·前哨站",
+			bgm = "level02",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -50,8 +50,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "哼哼~这处前哨站的建立工作也有我出的一份力哦~不过一切的辛苦都是值得的！",
 			typewriter = {
@@ -64,8 +64,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -77,8 +77,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "呼哇~！享受啊......",
 			typewriter = {
@@ -94,8 +94,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
-			actor = 107090,
 			dir = 1,
+			actor = 107090,
 			nameColor = "#a9f548",
 			say = "萨拉托加......已经完全成为沙发的俘虏了.......",
 			typewriter = {
@@ -143,8 +143,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#a9f548",
 			say = "真是太厉害了........请给我来一杯！",
 			typewriter = {
@@ -157,8 +157,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -186,8 +186,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
-			actor = 107090,
 			dir = 1,
+			actor = 107090,
 			nameColor = "#a9f548",
 			say = "那就......也请给我一杯。",
 			typewriter = {
@@ -203,8 +203,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "这就对了，休息放松可是很重要的，这一点千万不要向你的企业前辈学习哦~",
 			typewriter = {
@@ -220,8 +220,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "除了休闲模块之外，前哨站还设置有动力模块、居住模块、补给模块、维修模块、防御模块以及指挥模块。",
 			typewriter = {
@@ -253,8 +253,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "如果后续有需求的话也可以对前哨站进行进一步改装，要变成大洋中的半永久据点也不是不可能。",
 			typewriter = {
@@ -270,8 +270,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			nameColor = "#a9f548",
 			say = "除了厉害之外，我已经找不到其他的形容词了......",
 			typewriter = {
@@ -287,8 +287,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "哼哼哼~被塞壬打压了这么久，也该让塞壬见识一下我们的技术进步了。",
 			typewriter = {
@@ -301,12 +301,12 @@ return {
 			}
 		},
 		{
-			actor = 107030,
 			side = 2,
 			bgName = "bg_port_chuanwu1",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 107030,
+			nameColor = "#a9f548",
 			say = "在总攻开始之前，大家就在这里尽情的休整一番吧~！",
 			typewriter = {
 				speed = 0.05,
@@ -318,8 +318,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

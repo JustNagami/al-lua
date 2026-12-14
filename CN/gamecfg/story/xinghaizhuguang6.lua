@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "theme-starsea-core",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「星海」基地-实验层-「长蛇座」-联合行动组办公室",
-			bgm = "theme-starsea-core",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "一行人推门进入办公室后，自动感应电灯随即点亮了这间干脆能当做会议室使用的宽阔房间。",
@@ -44,11 +44,11 @@ return {
 			}
 		},
 		{
-			actor = 104010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 104010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "两位随便坐吧，不用客气。",
@@ -100,11 +100,11 @@ return {
 			}
 		},
 		{
-			actor = 104010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 104010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "叫你来主要是为了当面向你说明一下本次打捞行动的任务内容。",
@@ -156,8 +156,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -204,11 +204,11 @@ return {
 			}
 		},
 		{
-			actor = 104010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 104010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "至于打捞本身，交给松鲷就好。她已经完成过很多次打捞任务了，能力出色。",
@@ -222,11 +222,11 @@ return {
 			}
 		},
 		{
-			actor = 104010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 104010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你和路易斯维尔只需要在她进行打捞时保护她的安全就好。",
@@ -259,11 +259,11 @@ return {
 			}
 		},
 		{
-			actor = 118020,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "战术行动局",
 			dir = 1,
+			actor = 118020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "任务目标的时间和地点呢？",
@@ -277,11 +277,11 @@ return {
 			}
 		},
 		{
-			actor = 104010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 104010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "珊瑚海，发生海战的那一天。",
@@ -295,11 +295,11 @@ return {
 			}
 		},
 		{
-			actor = 104010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 104010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……我要再调查一次那片战场。",
@@ -351,8 +351,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "关岛仔细查看着星座递来的打捞计划书，表情逐渐凝重起来。",
@@ -362,11 +362,11 @@ return {
 			}
 		},
 		{
-			actor = 118020,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "战术行动局",
 			dir = 1,
+			actor = 118020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……这次的打捞区域，是在此前的历次模拟中都被划为禁区，严禁进入的区域吧。",
@@ -399,11 +399,11 @@ return {
 			}
 		},
 		{
-			actor = 104010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 104010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "放心，萨拉托加已经拿到了本次行动所需的全部许可，行动不会有任何阻碍的。",
@@ -417,11 +417,11 @@ return {
 			}
 		},
 		{
-			actor = 118020,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "战术行动局",
 			dir = 1,
+			actor = 118020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "………………",
@@ -435,11 +435,11 @@ return {
 			}
 		},
 		{
-			actor = 104010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 104010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……还有顾虑？",
@@ -472,11 +472,11 @@ return {
 			}
 		},
 		{
-			actor = 104010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 104010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……谢了。",
@@ -509,11 +509,11 @@ return {
 			}
 		},
 		{
-			actor = 107300,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 107300,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "遵命，两位请随我来~",
@@ -527,28 +527,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
+			bgm = "story-richang-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「星海」基地-实验层-「长蛇座」-打捞行动出发区",
-			bgm = "story-richang-11",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -556,8 +556,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "虽然被称为打捞行动出发区，不过，任何与“打捞”这个字眼相关的设备，都没有出现在众人眼中。",
@@ -567,8 +567,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "能够搭乘的，可以称之为“交通工具”的事物，更是全然没有。",
@@ -578,8 +578,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "取而代之的，就是一个如同门的巨型设备——作为实验室中最与众不同的东西，这扇“门”自然也吸引了全部的目光。",
@@ -627,11 +627,11 @@ return {
 			}
 		},
 		{
-			actor = 107300,
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 107300,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呵呵，毕竟我们进入模拟世界的需求，比其他部门要多得多嘛。",
@@ -664,11 +664,11 @@ return {
 			}
 		},
 		{
-			actor = 107300,
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 107300,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "每一台机器的设计思路都不同，大概算是技术的并行化研究？",
@@ -682,11 +682,11 @@ return {
 			}
 		},
 		{
-			actor = 107300,
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 107300,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "对了，正好介绍一下。我旁边的这位是松鲷。",
@@ -719,11 +719,11 @@ return {
 			}
 		},
 		{
-			actor = 108080,
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 108080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "大家好！我是松鲷，隶属于深海数据解析局的打捞员！接下来的行动请多指教！",
@@ -737,11 +737,11 @@ return {
 			}
 		},
 		{
-			actor = 108080,
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 108080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "关岛姐姐，你的星海vlog都拍得十分有趣，我、我是你的粉丝！",
@@ -850,8 +850,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -860,11 +860,11 @@ return {
 			}
 		},
 		{
-			actor = 108080,
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 108080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "吃……但是，我可不是小动物哦。",
@@ -916,11 +916,11 @@ return {
 			}
 		},
 		{
-			actor = 118020,
 			side = 2,
 			bgName = "star_level_bg_503",
 			factiontag = "战术行动局",
 			dir = 1,
+			actor = 118020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呼呼呼……感觉以后能合作出些有趣的节目了。",
@@ -934,8 +934,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_cg2",
 			hidePaintObj = true,
 			say = "一串仅有圣哈辛托本人才能理解的复杂指令，被键入到了控制台中。",
@@ -945,8 +945,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_cg2",
 			hidePaintObj = true,
 			say = "圆形的门框震动起来，发出了轻微的嗡鸣声。",
@@ -956,8 +956,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_cg2",
 			hidePaintObj = true,
 			say = "几秒钟后，震动也消失了，只剩下控制面板规律的嘀嗒声。",
@@ -967,8 +967,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_cg2",
 			hidePaintObj = true,
 			say = "一道轻柔的光幕从门框中飘荡出来，形成了一道明亮但温和的光之门。",
@@ -978,8 +978,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "路易斯维尔",
+			side = 2,
 			bgName = "bg_zhuguang_cg2",
 			factiontag = "装备设计局",
 			dir = 1,
@@ -996,8 +996,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "路易斯维尔",
+			side = 2,
 			bgName = "bg_zhuguang_cg2",
 			factiontag = "装备设计局",
 			dir = 1,
@@ -1019,8 +1019,8 @@ return {
 			bgName = "bg_zhuguang_cg2",
 			factiontag = "战术行动局",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "关岛",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没错哦。我感觉之所以做成这个外形，可能只是设计者觉得比较酷罢了。",
 			painting = {
@@ -1038,9 +1038,9 @@ return {
 			bgName = "bg_zhuguang_cg2",
 			factiontag = "战术行动局",
 			dir = 1,
+			nameColor = "#A9F548FF",
 			portrait = 118020,
 			actorName = "关岛",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "毕竟长得不够酷的东西，怎么能让使用者相信它的强大呢~",
 			painting = {
@@ -1053,8 +1053,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "路易斯维尔",
+			side = 2,
 			bgName = "bg_zhuguang_cg2",
 			factiontag = "装备设计局",
 			dir = 1,
@@ -1076,8 +1076,8 @@ return {
 			bgName = "bg_zhuguang_cg2",
 			factiontag = "战术行动局",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "关岛",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呃……这个涉及到诸多专业知识……",
 			painting = {
@@ -1095,9 +1095,9 @@ return {
 			bgName = "bg_zhuguang_cg2",
 			factiontag = "战术行动局",
 			dir = 1,
+			nameColor = "#A9F548FF",
 			portrait = 118020,
 			actorName = "关岛",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "本美少女不知道哦，欸嘿☆~",
 			painting = {
@@ -1110,8 +1110,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "松鲷",
+			side = 2,
 			bgName = "bg_zhuguang_cg2",
 			factiontag = "深海数据解析局",
 			dir = 1,
@@ -1128,8 +1128,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "松鲷",
+			side = 2,
 			bgName = "bg_zhuguang_cg2",
 			factiontag = "深海数据解析局",
 			dir = 1,
@@ -1146,8 +1146,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "路易斯维尔",
+			side = 2,
 			bgName = "bg_zhuguang_cg2",
 			factiontag = "装备设计局",
 			dir = 1,
@@ -1164,8 +1164,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "松鲷",
+			side = 2,
 			bgName = "bg_zhuguang_cg2",
 			factiontag = "深海数据解析局",
 			dir = 1,
@@ -1182,8 +1182,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "圣哈辛托",
+			side = 2,
 			bgName = "bg_zhuguang_cg2",
 			factiontag = "深海数据解析局",
 			dir = 1,
@@ -1205,9 +1205,9 @@ return {
 			bgName = "bg_zhuguang_cg2",
 			factiontag = "战术行动局",
 			dir = 1,
+			nameColor = "#A9F548FF",
 			portrait = 118020,
 			actorName = "关岛",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没问题，出发~！",
 			painting = {

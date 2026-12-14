@@ -86,311 +86,311 @@ pg.base.painting_filte_world = {}
 
 ;(function()
 	pg.base.painting_filte_world[1] = {
-		key = 1,
-		name = "shancheng"
+		name = "shancheng",
+		key = 1
 	}
 	pg.base.painting_filte_world[2] = {
-		key = 2,
-		name = "xizhang"
+		name = "xizhang",
+		key = 2
 	}
 	pg.base.painting_filte_world[3] = {
-		key = 3,
-		name = "wuwei"
+		name = "wuwei",
+		key = 3
 	}
 	pg.base.painting_filte_world[4] = {
-		key = 4,
-		name = "deyizhi"
+		name = "deyizhi",
+		key = 4
 	}
 	pg.base.painting_filte_world[5] = {
-		key = 5,
-		name = "bominghan"
+		name = "bominghan",
+		key = 5
 	}
 	pg.base.painting_filte_world[6] = {
-		key = 6,
-		name = "feilong_alter"
+		name = "feilong_alter",
+		key = 6
 	}
 	pg.base.painting_filte_world[7] = {
-		key = 7,
-		name = "tiancheng_hei"
+		name = "tiancheng_hei",
+		key = 7
 	}
 	pg.base.painting_filte_world[8] = {
-		key = 8,
-		name = "mengfeisi"
+		name = "mengfeisi",
+		key = 8
 	}
 	pg.base.painting_filte_world[9] = {
-		key = 9,
-		name = "tbniang"
+		name = "tbniang",
+		key = 9
 	}
 	pg.base.painting_filte_world[10] = {
-		key = 10,
-		name = "dahuangfeng"
+		name = "dahuangfeng",
+		key = 10
 	}
 	pg.base.painting_filte_world[11] = {
-		key = 11,
-		name = "mengbiliai"
+		name = "mengbiliai",
+		key = 11
 	}
 	pg.base.painting_filte_world[12] = {
-		key = 12,
-		name = "temperance"
+		name = "temperance",
+		key = 12
 	}
 	pg.base.painting_filte_world[13] = {
-		key = 13,
-		name = "qiye_hei"
+		name = "qiye_hei",
+		key = 13
 	}
 	pg.base.painting_filte_world[14] = {
-		key = 14,
-		name = "kelifulan"
+		name = "kelifulan",
+		key = 14
 	}
 	pg.base.painting_filte_world[15] = {
-		key = 15,
-		name = "jiahe"
+		name = "jiahe",
+		key = 15
 	}
 	pg.base.painting_filte_world[16] = {
-		key = 16,
-		name = "baerdimo"
+		name = "baerdimo",
+		key = 16
 	}
 	pg.base.painting_filte_world[17] = {
-		key = 17,
-		name = "beierfasite"
+		name = "beierfasite",
+		key = 17
 	}
 	pg.base.painting_filte_world[18] = {
-		key = 18,
-		name = "qiye"
+		name = "qiye",
+		key = 18
 	}
 	pg.base.painting_filte_world[19] = {
-		key = 19,
-		name = "luodeni"
+		name = "luodeni",
+		key = 19
 	}
 	pg.base.painting_filte_world[20] = {
-		key = 20,
-		name = "yilishabai"
+		name = "yilishabai",
+		key = 20
 	}
 	pg.base.painting_filte_world[21] = {
-		key = 21,
-		name = "chicheng"
+		name = "chicheng",
+		key = 21
 	}
 	pg.base.painting_filte_world[22] = {
-		key = 22,
-		name = "shengwang_younv"
+		name = "shengwang_younv",
+		key = 22
 	}
 	pg.base.painting_filte_world[23] = {
-		key = 23,
-		name = "masazhusai"
+		name = "masazhusai",
+		key = 23
 	}
 	pg.base.painting_filte_world[24] = {
-		key = 24,
-		name = "buzhihuo"
+		name = "buzhihuo",
+		key = 24
 	}
 	pg.base.painting_filte_world[25] = {
-		key = 25,
-		name = "yuekecheng_hei"
+		name = "yuekecheng_hei",
+		key = 25
 	}
 	pg.base.painting_filte_world[26] = {
-		key = 26,
-		name = "qiaozhiwushi"
+		name = "qiaozhiwushi",
+		key = 26
 	}
 	pg.base.painting_filte_world[27] = {
-		key = 27,
-		name = "jingang"
+		name = "jingang",
+		key = 27
 	}
 	pg.base.painting_filte_world[28] = {
-		key = 28,
-		name = "niukasier"
+		name = "niukasier",
+		key = 28
 	}
 	pg.base.painting_filte_world[29] = {
-		key = 29,
-		name = "xuefeng"
+		name = "xuefeng",
+		key = 29
 	}
 	pg.base.painting_filte_world[30] = {
-		key = 30,
-		name = "tierbici"
+		name = "tierbici",
+		key = 30
 	}
 	pg.base.painting_filte_world[31] = {
-		key = 31,
-		name = "guanghui"
+		name = "guanghui",
+		key = 31
 	}
 	pg.base.painting_filte_world[32] = {
-		key = 32,
-		name = "huangjiafangzhou_alter"
+		name = "huangjiafangzhou_alter",
+		key = 32
 	}
 	pg.base.painting_filte_world[33] = {
-		key = 33,
-		name = "unknown5"
+		name = "unknown5",
+		key = 33
 	}
 	pg.base.painting_filte_world[34] = {
-		key = 34,
-		name = "xianghe"
+		name = "xianghe",
+		key = 34
 	}
 	pg.base.painting_filte_world[35] = {
-		key = 35,
-		name = "kewei"
+		name = "kewei",
+		key = 35
 	}
 	pg.base.painting_filte_world[36] = {
-		key = 36,
-		name = "weiershiqinwang"
+		name = "weiershiqinwang",
+		key = 36
 	}
 	pg.base.painting_filte_world[37] = {
-		key = 37,
-		name = "feilong"
+		name = "feilong",
+		key = 37
 	}
 	pg.base.painting_filte_world[38] = {
-		key = 38,
-		name = "yatelanda"
+		name = "yatelanda",
+		key = 38
 	}
 	pg.base.painting_filte_world[39] = {
-		key = 39,
-		name = "z2"
+		name = "z2",
+		key = 39
 	}
 	pg.base.painting_filte_world[40] = {
-		key = 40,
-		name = "ruihe"
+		name = "ruihe",
+		key = 40
 	}
 	pg.base.painting_filte_world[41] = {
-		key = 41,
-		name = "strength"
+		name = "strength",
+		key = 41
 	}
 	pg.base.painting_filte_world[42] = {
-		key = 42,
-		name = "safuke"
+		name = "safuke",
+		key = 42
 	}
 	pg.base.painting_filte_world[43] = {
-		key = 43,
-		name = "changdao"
+		name = "changdao",
+		key = 43
 	}
 	pg.base.painting_filte_world[44] = {
-		key = 44,
-		name = "shengli"
+		name = "shengli",
+		key = 44
 	}
 	pg.base.painting_filte_world[45] = {
-		key = 45,
-		name = "shengwang"
+		name = "shengwang",
+		key = 45
 	}
 	pg.base.painting_filte_world[46] = {
-		key = 46,
-		name = "nandaketa"
+		name = "nandaketa",
+		key = 46
 	}
 	pg.base.painting_filte_world[47] = {
-		key = 47,
-		name = "gelunweier"
+		name = "gelunweier",
+		key = 47
 	}
 	pg.base.painting_filte_world[48] = {
-		key = 48,
-		name = "yingxianzuo"
+		name = "yingxianzuo",
+		key = 48
 	}
 	pg.base.painting_filte_world[49] = {
-		key = 49,
-		name = "alabama"
+		name = "alabama",
+		key = 49
 	}
 	pg.base.painting_filte_world[50] = {
-		key = 50,
-		name = "u47"
+		name = "u47",
+		key = 50
 	}
 	pg.base.painting_filte_world[51] = {
-		key = 51,
-		name = "beikaluolaina"
+		name = "beikaluolaina",
+		key = 51
 	}
 	pg.base.painting_filte_world[52] = {
-		key = 52,
-		name = "dujiaoshou"
+		name = "dujiaoshou",
+		key = 52
 	}
 	pg.base.painting_filte_world[53] = {
-		key = 53,
-		name = "kente"
+		name = "kente",
+		key = 53
 	}
 	pg.base.painting_filte_world[54] = {
-		key = 54,
-		name = "bushi"
+		name = "bushi",
+		key = 54
 	}
 	pg.base.painting_filte_world[55] = {
-		key = 55,
-		name = "aisaikesi"
+		name = "aisaikesi",
+		key = 55
 	}
 	pg.base.painting_filte_world[56] = {
-		key = 56,
-		name = "qiye_dark_shadow"
+		name = "qiye_dark_shadow",
+		key = 56
 	}
 	pg.base.painting_filte_world[57] = {
-		key = 57,
-		name = "ying"
+		name = "ying",
+		key = 57
 	}
 	pg.base.painting_filte_world[58] = {
-		key = 58,
-		name = "xianggelila"
+		name = "xianggelila",
+		key = 58
 	}
 	pg.base.painting_filte_world[59] = {
-		key = 59,
-		name = "hao"
+		name = "hao",
+		key = 59
 	}
 	pg.base.painting_filte_world[60] = {
-		key = 60,
-		name = "linuo"
+		name = "linuo",
+		key = 60
 	}
 	pg.base.painting_filte_world[61] = {
-		key = 61,
-		name = "lituoliao"
+		name = "lituoliao",
+		key = 61
 	}
 	pg.base.painting_filte_world[62] = {
-		key = 62,
-		name = "dahuangfeng_hei"
+		name = "dahuangfeng_hei",
+		key = 62
 	}
 	pg.base.painting_filte_world[63] = {
-		key = 63,
-		name = "xiefeierde"
+		name = "xiefeierde",
+		key = 63
 	}
 	pg.base.painting_filte_world[64] = {
-		key = 64,
-		name = "jiahezhanlie"
+		name = "jiahezhanlie",
+		key = 64
 	}
 	pg.base.painting_filte_world[65] = {
-		key = 65,
-		name = "zaoshen"
+		name = "zaoshen",
+		key = 65
 	}
 	pg.base.painting_filte_world[66] = {
-		key = 66,
-		name = "yuekegongjue"
+		name = "yuekegongjue",
+		key = 66
 	}
 	pg.base.painting_filte_world[67] = {
-		key = 67,
-		name = "juejiang"
+		name = "juejiang",
+		key = 67
 	}
 	pg.base.painting_filte_world[68] = {
-		key = 68,
-		name = "aidingbao"
+		name = "aidingbao",
+		key = 68
 	}
 	pg.base.painting_filte_world[69] = {
-		key = 69,
-		name = "salatuojia"
+		name = "salatuojia",
+		key = 69
 	}
 	pg.base.painting_filte_world[70] = {
-		key = 70,
-		name = "mingshi"
+		name = "mingshi",
+		key = 70
 	}
 	pg.base.painting_filte_world[71] = {
-		key = 71,
-		name = "nuofuke"
+		name = "nuofuke",
+		key = 71
 	}
 	pg.base.painting_filte_world[72] = {
-		key = 72,
-		name = "hude"
+		name = "hude",
+		key = 72
 	}
 	pg.base.painting_filte_world[73] = {
-		key = 73,
-		name = "kubo"
+		name = "kubo",
+		key = 73
 	}
 	pg.base.painting_filte_world[74] = {
-		key = 74,
-		name = "lumang"
+		name = "lumang",
+		key = 74
 	}
 	pg.base.painting_filte_world[75] = {
-		key = 75,
-		name = "hermit"
+		name = "hermit",
+		key = 75
 	}
 	pg.base.painting_filte_world[76] = {
-		key = 76,
-		name = "shentong"
+		name = "shentong",
+		key = 76
 	}
 	pg.base.painting_filte_world[77] = {
-		key = 77,
-		name = "yanzhan"
+		name = "yanzhan",
+		key = 77
 	}
 end)()

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"魔女的命运之夜\n\n<size=45>三 命定之地</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_518",
+			bgm = "story-richang-7",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "采购完毕后，我和{namecode:482:奥古斯特}乘车来到了远郊。",
-			bgm = "story-richang-7",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "城市的喧嚣逐渐被甩在身后，车窗外是起伏的丘陵与不断浓密的林木。",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "最终我们在一片不起眼的小道前停下。没有指示牌，也没有明显的路标。",
@@ -103,8 +103,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "{namecode:482:奥古斯特}率先踏入那条几乎被树影掩盖的小径。",
@@ -114,8 +114,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "枝叶在头顶交错，阳光从缝隙中碎落，在她透亮的皮肤上映出斑斓光点。",
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "{namecode:482:奥古斯特}忽然停下步伐，惩罚式地捏了捏我的下巴。",
@@ -213,8 +213,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "不久，穿出林间，眼前的景象豁然开朗。",
@@ -340,8 +340,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "{namecode:482:奥古斯特}缓步向高地中心走去，转过身，轻轻张开双臂，像是邀请，又像是在引导某种命运的开始。",
@@ -377,8 +377,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			say = "{namecode:482:奥古斯特}的话提醒了我——我们要在这里过夜。",
@@ -505,9 +505,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 499060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "放心，今晚，这里只属于我们。",
 			typewriter = {
 				speed = 0.05,
@@ -528,10 +528,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只属于我们？听起来不差。",
 			typewriter = {
 				speed = 0.05,
@@ -542,10 +542,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 499060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "很好，对于优秀使魔的奖励——",
 			typewriter = {
 				speed = 0.05,
@@ -556,10 +556,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 499060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "接下来的每一步，我都不介意你靠得更近些。",
 			typewriter = {
 				speed = 0.05,
@@ -570,10 +570,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那就全权交给你来指挥了。",
 			typewriter = {
 				speed = 0.05,
@@ -584,10 +584,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 499060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "很好。顺从有时不代表被掌控，而是彼此的默契。",
 			typewriter = {
 				speed = 0.05,
@@ -598,10 +598,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 499060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "命运不会放弃回应追随者，而我，从不让人走失。",
 			typewriter = {
 				speed = 0.05,

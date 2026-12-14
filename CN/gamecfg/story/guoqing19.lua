@@ -11,8 +11,8 @@ return {
 			actor = 307010,
 			actorName = "{namecode:91}",
 			side = 2,
-			nameColor = "#ff0000",
 			dir = -1,
+			nameColor = "#ff0000",
 			say = "啊啊…神明大人，您看到了吗…灵魂间碰撞激发出的熠熠光辉…这也是您所期望的「觉醒」吗？",
 			typewriter = {
 				speed = 0.05,
@@ -27,8 +27,8 @@ return {
 			actor = 307010,
 			actorName = "{namecode:91}",
 			side = 2,
-			nameColor = "#ff0000",
 			dir = -1,
+			nameColor = "#ff0000",
 			say = "美丽而脆弱…让人忍不住想一把捏碎…呵呵……呵呵呵……",
 			typewriter = {
 				speed = 0.05,
@@ -40,12 +40,12 @@ return {
 			}
 		},
 		{
-			actor = 307020,
+			say = "唉…果然还是陷入这种状态了…也罢，这一次的表演也差不多接近尾声了",
 			side = 0,
 			actorName = "{namecode:92}",
-			nameColor = "#ff0000",
 			dir = -1,
-			say = "唉…果然还是陷入这种状态了…也罢，这一次的表演也差不多接近尾声了",
+			actor = 307020,
+			nameColor = "#ff0000",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -63,8 +63,8 @@ return {
 			actor = 307010,
 			actorName = "{namecode:91}",
 			side = 1,
-			nameColor = "#ff0000",
 			dir = -1,
+			nameColor = "#ff0000",
 			say = "是吗…真遗憾～既然如此，那就准备吧…呵呵…前往…下一处的“圣域”——",
 			typewriter = {
 				speed = 0.05,
@@ -79,8 +79,8 @@ return {
 			actor = 307060,
 			actorName = "{namecode:96}",
 			side = 2,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "呜……别、别想走……我还有话——",
 			typewriter = {
 				speed = 0.05,
@@ -92,30 +92,13 @@ return {
 			}
 		},
 		{
-			actor = 900011,
+			withoutPainting = true,
 			side = 0,
+			actorName = "系统",
+			dir = 0,
 			soundeffect = "event:/ui/alarm",
-			actorName = "系统",
-			dir = 0,
-			nameColor = "#ff0000",
-			say = "警告——回收进程已启动，本区域即将废弃——",
-			withoutPainting = true,
-			typewriter = {
-				speed = 0.02,
-				speedUp = 0.01
-			},
-			painting = {
-				alpha = 0.3,
-				time = 1
-			}
-		},
-		{
 			actor = 900011,
-			side = 0,
 			nameColor = "#ff0000",
-			actorName = "系统",
-			dir = 0,
-			withoutPainting = true,
 			say = "警告——回收进程已启动，本区域即将废弃——",
 			typewriter = {
 				speed = 0.02,
@@ -127,13 +110,30 @@ return {
 			}
 		},
 		{
-			actor = 900011,
+			say = "警告——回收进程已启动，本区域即将废弃——",
 			side = 0,
 			nameColor = "#ff0000",
-			actorName = "系统",
 			dir = 0,
+			actor = 900011,
+			actorName = "系统",
 			withoutPainting = true,
+			typewriter = {
+				speed = 0.02,
+				speedUp = 0.01
+			},
+			painting = {
+				alpha = 0.3,
+				time = 1
+			}
+		},
+		{
 			say = "警告——回收进程已启动，本区域即将废弃——",
+			side = 0,
+			nameColor = "#ff0000",
+			dir = 0,
+			actor = 900011,
+			actorName = "系统",
+			withoutPainting = true,
 			typewriter = {
 				speed = 0.02,
 				speedUp = 0.01
@@ -147,8 +147,8 @@ return {
 			actor = 307020,
 			actorName = "{namecode:92}",
 			side = 2,
-			nameColor = "#ff0000",
 			dir = 1,
+			nameColor = "#ff0000",
 			say = "同胞啊，世间万物一切自有其因果。但是命运果真就是如此既定的么？",
 			typewriter = {
 				speed = 0.05,
@@ -163,8 +163,8 @@ return {
 			actor = 307020,
 			actorName = "{namecode:92}",
 			side = 2,
-			nameColor = "#ff0000",
 			dir = 1,
+			nameColor = "#ff0000",
 			say = "在这无限轮回的“圣域”中，我们一直在寻找着命运的另一种可能性",
 			typewriter = {
 				speed = 0.05,
@@ -179,8 +179,8 @@ return {
 			actor = 307020,
 			actorName = "{namecode:92}",
 			side = 2,
-			nameColor = "#ff0000",
 			dir = 1,
+			nameColor = "#ff0000",
 			say = "总有一天你会明白…我们在做什么，为什么会这么做……",
 			typewriter = {
 				speed = 0.05,
@@ -195,8 +195,8 @@ return {
 			actor = 307020,
 			actorName = "{namecode:92}",
 			side = 2,
-			nameColor = "#ff0000",
 			dir = 1,
+			nameColor = "#ff0000",
 			say = "愿八百万神明的守护常伴于你——",
 			typewriter = {
 				speed = 0.05,
@@ -208,11 +208,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			actorName = "测试者",
 			side = 2,
-			nameColor = "#ff0000",
 			blackBg = true,
+			actor = 900011,
+			nameColor = "#ff0000",
 			say = "实验场γ…又完成了一轮测试",
 			flashout = {
 				dur = 1.5,

@@ -3,8 +3,8 @@ return {
 	mode = 2,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			say = "你手边有些在森林里采集到的苹果，于是喂了一个给它。",
 			typewriter = {
 				speed = 0.05,
@@ -12,8 +12,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			say = "小狐狸很快吃完了苹果，而后依然眼巴巴地看着你，似乎依旧饥饿的样子。",
 			typewriter = {
 				speed = 0.05,

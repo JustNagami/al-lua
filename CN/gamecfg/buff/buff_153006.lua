@@ -1,10 +1,10 @@
 return {
-	icon = 153000,
+	picture = "",
 	name = "",
 	time = 10,
 	stack = 1,
 	id = 153006,
-	picture = "",
+	icon = 153000,
 	effect_list = {
 		{
 			type = "BattleBuffAddReloadRequirement",

@@ -1,15 +1,15 @@
 return {
-	id = "OUXIANGDASHIGUANQIA4",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "OUXIANGDASHIGUANQIA4",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
-			side = 2,
-			bgm = "idom-Speed",
 			say = "―――！！",
+			side = 2,
+			dir = 1,
+			bgm = "idom-Speed",
 			dialogShake = {
 				speed = 0.08,
 				x = 15,
@@ -28,8 +28,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			expression = 2,
-			actor = 202250,
 			dir = 1,
+			actor = 202250,
 			nameColor = "#a9f548",
 			say = "干得不错…嘛！",
 			typewriter = {
@@ -42,8 +42,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					x = 30,
@@ -55,8 +55,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			expression = 2,
-			actor = 102240,
 			dir = 1,
+			actor = 102240,
 			nameColor = "#a9f548",
 			say = "没想到对方居然这么厉害…",
 			typewriter = {
@@ -72,8 +72,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			expression = 4,
-			actor = 905030,
 			dir = 1,
+			actor = 905030,
 			nameColor = "#a9f548",
 			say = "演唱・舞蹈・视觉——确认对方的演出处于全方位的优势",
 			typewriter = {
@@ -89,8 +89,8 @@ return {
 			actor = 403070,
 			side = 2,
 			paintingNoise = true,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "接下来怎么办，{namecode:91}？这么僵持下去也不是办法。",
 			typewriter = {
 				speed = 0.05,
@@ -105,8 +105,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 307100,
 			dir = 1,
+			actor = 307100,
 			say = "……撤退吧。虽然很不甘心，这场演出的确是我们输了。",
 			typewriter = {
 				speed = 0.05,
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "……………",
 			typewriter = {
 				speed = 0.05,
@@ -133,11 +133,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700010,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "……输了呢。",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -150,11 +150,11 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700070,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "讨厌，明明只差一点点了~",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -183,8 +183,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 401236,
 			dir = 1,
+			actor = 401236,
 			say = "没、没关系的啦！大家都没受伤，之后再来挑战就好！",
 			typewriter = {
 				speed = 0.05,
@@ -243,11 +243,11 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700030,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "那个冒牌货怎么回事嘛！……不可原谅！",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -258,8 +258,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -270,11 +270,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700040,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "真是抱歉，为了我们…",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -287,11 +287,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700020,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "（大家的演出水平其实并不差，但是怎么说呢…）",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -304,11 +304,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700020,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "没有传达出“为了谁而歌唱”的心…",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -321,11 +321,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700010,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "千早，你有什么在意的地方吗？",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -338,11 +338,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700020,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "嗯…有点……",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -355,11 +355,11 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700020,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "虽说输给那样的对手情有可原…但是，单纯只把歌唱出口，是没法打动人心的。",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -373,9 +373,9 @@ return {
 			actor = 10700020,
 			nameColor = "#a9f548",
 			side = 2,
-			hidePaintEquip = true,
 			dir = 1,
 			say = "刚才的“失败”应该就是这个原因吧。",
+			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -388,11 +388,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700050,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "原来如此……现在重要的是先搞清了“为谁而唱，想要传达什么”，再进行表演是吧。",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -406,9 +406,9 @@ return {
 			actor = 10700050,
 			nameColor = "#a9f548",
 			side = 2,
-			hidePaintEquip = true,
 			dir = 1,
 			say = "身为偶像的我们，时刻都意识着何谓能够打动人心的表演。如果舰船的的大家也能做出打动人心的表演，应该就能改变现在这个状况？",
+			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -419,8 +419,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "全员",
+			side = 2,
 			nameColor = "#a9f548",
 			dir = 1,
 			say = "……………！",
@@ -434,11 +434,11 @@ return {
 			}
 		},
 		{
-			actor = 205012,
 			nameColor = "#a9f548",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actor = 205012,
+			actorName = "？？？",
 			say = "事情的经过，本王了解了！",
 			typewriter = {
 				speed = 0.05,
@@ -450,8 +450,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -463,8 +463,8 @@ return {
 			actor = 202250,
 			side = 2,
 			paintingNoise = true,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "陛下…！",
 			typewriter = {
 				speed = 0.05,
@@ -479,8 +479,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205012,
 			dir = 1,
+			actor = 205012,
 			say = "我是皇家的女王陛下，伊丽莎白女王！你们这样下去可不行啊！",
 			typewriter = {
 				speed = 0.05,
@@ -507,8 +507,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -532,8 +532,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -545,8 +545,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205012,
 			dir = 1,
+			actor = 205012,
 			say = "765事务所的偶像们，能否助我们一臂之力呢？",
 			typewriter = {
 				speed = 0.05,
@@ -560,11 +560,11 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700050,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "诶？是在问我们吗……？",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -577,11 +577,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700040,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "哎呀~怎么办呢……",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -610,8 +610,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205022,
 			dir = 1,
+			actor = 205022,
 			say = "对啊！陛下，不管怎么说这也…",
 			typewriter = {
 				speed = 0.05,
@@ -638,8 +638,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -666,9 +666,9 @@ return {
 			actor = 10700020,
 			nameColor = "#a9f548",
 			side = 2,
-			hidePaintEquip = true,
 			dir = 1,
 			say = "明白了……我们会帮忙的。如果我们能帮上忙的话。",
+			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -679,12 +679,12 @@ return {
 			}
 		},
 		{
-			actor = 10700060,
 			side = 2,
-			nameColor = "#a9f548",
-			say = "好像很有趣的样子，亚美也会帮你们的！",
 			dir = 1,
 			hidePaintEquip = true,
+			actor = 10700060,
+			nameColor = "#a9f548",
+			say = "好像很有趣的样子，亚美也会帮你们的！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -695,8 +695,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -707,11 +707,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700070,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "异世界偶像…听上去就好帅啊！",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -740,9 +740,9 @@ return {
 			actor = 10700040,
 			nameColor = "#a9f548",
 			side = 2,
-			hidePaintEquip = true,
 			dir = 1,
 			say = "我也会加油帮忙的。",
+			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -756,9 +756,9 @@ return {
 			actor = 10700030,
 			nameColor = "#a9f548",
 			side = 2,
-			hidePaintEquip = true,
 			dir = 1,
 			say = "就交给超级偶像伊织酱我吧！嘻嘻嘻♪",
+			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -771,11 +771,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700010,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "“碧蓝航线”的各位，请多多关照！一起加油吧！",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -786,8 +786,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -796,15 +796,15 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 312010,
+			nameColor = "#a9f548",
 			say = "哼哼哼…………",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -848,8 +848,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 401236,
 			dir = 1,
+			actor = 401236,
 			say = "想什么呢…她们只是“顾问”而已。",
 			typewriter = {
 				speed = 0.05,
@@ -864,8 +864,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 401236,
 			dir = 1,
+			actor = 401236,
 			say = "她们只是来帮我们进行训练和彩排而已，可别给她们安排什么奇怪的任务哦？",
 			typewriter = {
 				speed = 0.05,
@@ -880,9 +880,9 @@ return {
 			actor = 10700050,
 			nameColor = "#a9f548",
 			side = 2,
-			hidePaintEquip = true,
 			dir = 1,
 			say = "二位是{namecode:98}…还有{namecode:408}…对吧？现在方便吗？",
+			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -910,11 +910,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700050,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "其实我有点在意，那个冒牌“伊织”身上的机械一样的东西……",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

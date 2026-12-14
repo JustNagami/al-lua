@@ -20,13 +20,13 @@ pg.base.child_site = {}
 
 ;(function()
 	pg.base.child_site[110] = {
-		icon = "child_icon_food",
 		name = "美食坊",
 		type = 1,
-		id = 110,
 		name_pic = "child_icon_food_name",
 		pic = "site_1",
 		desc = "欢迎来到美食坊，这里汇聚各种了美味，让你的味蕾尽情徜徉。",
+		id = 110,
+		icon = "child_icon_food",
 		ability = {},
 		coordinate = {
 			-201.6,
@@ -58,13 +58,13 @@ pg.base.child_site = {}
 		option_random = {}
 	}
 	pg.base.child_site[111] = {
-		icon = "",
 		name = "好味餐厅",
 		type = 2,
-		id = 111,
 		name_pic = "",
 		pic = "site_1",
 		desc = "每一种口味都是对食材的独特表达，愿为你的味蕾献上美好。",
+		id = 111,
+		icon = "",
 		ability = {},
 		coordinate = {
 			0,
@@ -91,13 +91,13 @@ pg.base.child_site = {}
 		option_random = {}
 	}
 	pg.base.child_site[120] = {
-		icon = "child_icon_manor",
 		name = "度假庄园",
 		type = 1,
-		id = 120,
 		name_pic = "child_icon_manor_name",
 		pic = "site_2",
 		desc = "无需繁琐的前期准备，快捷又便利的一站式服务度假庄园。",
+		id = 120,
+		icon = "child_icon_manor",
 		ability = {},
 		coordinate = {
 			554.4,
@@ -126,13 +126,13 @@ pg.base.child_site = {}
 		option_random = {}
 	}
 	pg.base.child_site[121] = {
-		icon = "",
 		name = "静谧之峰",
 		type = 2,
-		id = 121,
 		name_pic = "",
 		pic = "site_2",
 		desc = "寻找内心宁静的绝佳去处，据说山上还有一座非常灵验的神庙哦。",
+		id = 121,
+		icon = "",
 		ability = {},
 		coordinate = {
 			0,
@@ -162,13 +162,13 @@ pg.base.child_site = {}
 		option_random = {}
 	}
 	pg.base.child_site[130] = {
-		icon = "child_icon_shopping",
 		name = "商业街",
 		type = 1,
-		id = 130,
 		name_pic = "child_icon_shopping_name",
 		pic = "site_3",
 		desc = "无论是购物、娱乐还是打工，这里一定能满足你的全部需求。",
+		id = 130,
+		icon = "child_icon_shopping",
 		ability = {},
 		coordinate = {
 			38.4,
@@ -203,13 +203,13 @@ pg.base.child_site = {}
 		option_random = {}
 	}
 	pg.base.child_site[131] = {
-		icon = "",
 		name = "影像工作室",
 		type = 2,
-		id = 131,
 		name_pic = "",
 		pic = "site_3",
 		desc = "捕捉瞬间的美，让每一帧都成为永恒的记忆。",
+		id = 131,
+		icon = "",
 		ability = {},
 		coordinate = {
 			0,
@@ -311,13 +311,13 @@ pg.base.child_site = {}
 		}
 	}
 	pg.base.child_site[140] = {
-		icon = "child_icon_park",
 		name = "海滨公园",
 		type = 1,
-		id = 140,
 		name_pic = "child_icon_park_name",
 		pic = "site_4",
 		desc = "沙滩与海浪交织，是放松身心的理想港湾。",
+		id = 140,
+		icon = "child_icon_park",
 		ability = {},
 		coordinate = {
 			-627.5,
@@ -346,13 +346,13 @@ pg.base.child_site = {}
 		option_random = {}
 	}
 	pg.base.child_site[141] = {
-		icon = "",
 		name = "星光舞台",
 		type = 2,
-		id = 141,
 		name_pic = "",
 		pic = "site_4",
 		desc = "每一场演出都是一次沉浸之旅。",
+		id = 141,
+		icon = "",
 		ability = {},
 		coordinate = {
 			0,
@@ -454,13 +454,13 @@ pg.base.child_site = {}
 		}
 	}
 	pg.base.child_site[150] = {
-		icon = "child_icon_amusement",
 		name = "游乐场",
 		type = 1,
-		id = 150,
 		name_pic = "child_icon_amusement_name",
 		pic = "site_5",
 		desc = "烦恼留给我，欢乐带回家！",
+		id = 150,
+		icon = "child_icon_amusement",
 		ability = {},
 		coordinate = {
 			262.9,
@@ -485,13 +485,13 @@ pg.base.child_site = {}
 		option_random = {}
 	}
 	pg.base.child_site[160] = {
-		icon = "child_icon_gym",
 		name = "体育馆",
 		type = 1,
-		id = 160,
 		name_pic = "child_icon_gym_name",
 		pic = "site_6",
 		desc = "挑战极限，释放激情。",
+		id = 160,
+		icon = "child_icon_gym",
 		ability = {},
 		coordinate = {
 			107.7,
@@ -525,13 +525,13 @@ pg.base.child_site = {}
 		option_random = {}
 	}
 	pg.base.child_site[170] = {
-		icon = "child_icon_school",
 		name = "学院",
 		type = 1,
-		id = 170,
 		name_pic = "child_icon_school_name",
 		pic = "site_7",
 		desc = "学院，直升式学院，再也不用为升学所烦恼。",
+		id = 170,
+		icon = "child_icon_school",
 		ability = {},
 		coordinate = {
 			-282,

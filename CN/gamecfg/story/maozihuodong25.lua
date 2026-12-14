@@ -1,20 +1,20 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "MAOZIHUODONG25",
-	once = true,
 	fadeType = 1,
+	once = true,
+	id = "MAOZIHUODONG25",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 2,
 			side = 2,
 			bgName = "bg_cccp_7",
-			actor = 107030,
 			dir = 1,
+			bgm = "bgm-cccp3",
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "发现指挥官！萨拉妹妹把舰队平安带来咯~",
-			bgm = "bgm-cccp3",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -28,8 +28,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_cccp_7",
-			actor = 705050,
 			dir = 1,
+			actor = 705050,
 			nameColor = "#a9f548",
 			say = "辛苦了，干得好，基洛夫、甘古特、明斯克！",
 			typewriter = {
@@ -77,8 +77,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_cccp_7",
-			actor = 701030,
 			dir = 1,
+			actor = 701030,
 			nameColor = "#a9f548",
 			say = "明斯克，完成任务顺利归来~嘿嘿",
 			typewriter = {
@@ -110,8 +110,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_cccp_7",
-			actor = 702030,
 			dir = 1,
+			actor = 702030,
 			nameColor = "#a9f548",
 			say = "白鹰的各位也辛苦了呢，都没有受什么伤吧？",
 			typewriter = {
@@ -124,13 +124,13 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
 			bgName = "bg_cccp_7",
+			side = 2,
+			dir = 1,
 			say = "经过一番介绍，这次的联合作战成员算是真正地集结了。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -158,8 +158,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_cccp_7",
-			actor = 701030,
 			dir = 1,
+			actor = 701030,
 			nameColor = "#a9f548",
 			say = "啊，对了！听我说啊，从刚刚路上开始通讯器就被一个嚣张的人给黑了，跟你们也联络不上了！",
 			typewriter = {
@@ -175,8 +175,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_cccp_7",
-			actor = 702030,
 			dir = 1,
+			actor = 702030,
 			nameColor = "#a9f548",
 			say = "这边也遇到同样的情况了呢，呵呵，能顺利合流真是太好了~",
 			typewriter = {
@@ -192,8 +192,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_cccp_7",
-			actor = 705010,
 			dir = 1,
+			actor = 705010,
 			nameColor = "#a9f548",
 			say = "啊哈哈哈！再来就是令人热血沸腾的最终决战了吧！",
 			typewriter = {
@@ -209,8 +209,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_cccp_7",
-			actor = 701020,
 			dir = 1,
+			actor = 701020,
 			nameColor = "#a9f548",
 			say = "кролик也准备好了…！",
 			typewriter = {
@@ -239,11 +239,11 @@ return {
 			}
 		},
 		{
-			actor = 705050,
 			side = 2,
 			bgName = "bg_cccp_7",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 705050,
+			nameColor = "#a9f548",
 			say = "好！让塞壬迎接她们的末日！",
 			typewriter = {
 				speed = 0.05,
@@ -261,11 +261,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_cccp_7",
-			actorName = "全员",
 			dir = 1,
+			actorName = "全员",
 			say = "Ура！/哦！",
 			effects = {
 				{

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "story-amahara-stage1",
 			sequence = {
@@ -27,27 +27,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_111",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_111",
 			say = "自天域天原返回天岩户后，我跟随{namecode:294:云仙}前往了{namecode:83:大和}位于此处的居所。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_111",
 			hidePaintObj = true,
 			say = "令人意外的是，等候在此的只有{namecode:13:雷}与{namecode:14:电}，{namecode:83:大和}依然不知所踪。",
@@ -118,13 +118,13 @@ return {
 			}
 		},
 		{
-			actor = 301112,
+			say = "「汝之一路所见，草木云海，花鸟亭台，皆是吾。」",
 			side = 0,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301112,
 			nameColor = "#A9F548FF",
-			say = "「汝之一路所见，草木云海，花鸟亭台，皆是吾。」",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -200,13 +200,13 @@ return {
 			}
 		},
 		{
-			actor = 301122,
+			say = "「经过返魂仪式，汝亦亲眼所见，有形的躯体，对吾等来说仍非必需品。」",
 			side = 0,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301122,
 			nameColor = "#A9F548FF",
-			say = "「经过返魂仪式，汝亦亲眼所见，有形的躯体，对吾等来说仍非必需品。」",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -256,13 +256,13 @@ return {
 			}
 		},
 		{
-			actor = 301112,
+			say = "「此次，是吾考虑不周。」",
 			side = 0,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301112,
 			nameColor = "#A9F548FF",
-			say = "「此次，是吾考虑不周。」",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -364,13 +364,13 @@ return {
 			}
 		},
 		{
-			actor = 301122,
+			say = "「正如吾所愿。」",
 			side = 0,
 			bgName = "star_level_bg_111",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301122,
 			nameColor = "#A9F548FF",
-			say = "「正如吾所愿。」",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1

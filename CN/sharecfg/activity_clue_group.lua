@@ -45,10 +45,10 @@ pg.base.activity_clue_group = {}
 
 ;(function()
 	pg.base.activity_clue_group[1] = {
-		title = "深谷病院·上",
+		task_id = "21613",
 		type = 1,
 		id = 1,
-		task_id = "21613",
+		title = "深谷病院·上",
 		pic = "1",
 		unlock_jump = {
 			{
@@ -58,10 +58,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[2] = {
-		title = "深谷病院·下",
+		task_id = "21613",
 		type = 1,
 		id = 2,
-		task_id = "21613",
+		title = "深谷病院·下",
 		pic = "2",
 		unlock_jump = {
 			{
@@ -71,10 +71,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[3] = {
-		title = "诊疗中心",
+		task_id = "21613",
 		type = 1,
 		id = 3,
-		task_id = "21613",
+		title = "诊疗中心",
 		pic = "3",
 		unlock_jump = {
 			{
@@ -84,10 +84,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[4] = {
-		title = "医生办公室",
+		task_id = "21612",
 		type = 1,
 		id = 4,
-		task_id = "21612",
+		title = "医生办公室",
 		pic = "4",
 		unlock_jump = {
 			{
@@ -102,10 +102,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[5] = {
-		title = "诊疗中心(地下)",
+		task_id = "21612",
 		type = 1,
 		id = 5,
-		task_id = "21612",
+		title = "诊疗中心(地下)",
 		pic = "5",
 		unlock_jump = {
 			{
@@ -120,10 +120,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[6] = {
-		title = "住院大楼",
+		task_id = "21606",
 		type = 1,
 		id = 6,
-		task_id = "21606",
+		title = "住院大楼",
 		pic = "6",
 		unlock_jump = {
 			{
@@ -136,10 +136,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[7] = {
-		title = "护士站",
+		task_id = "21606",
 		type = 1,
 		id = 7,
-		task_id = "21606",
+		title = "护士站",
 		pic = "7",
 		unlock_jump = {
 			{
@@ -153,10 +153,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[8] = {
-		title = "病房",
+		task_id = "21606",
 		type = 1,
 		id = 8,
-		task_id = "21606",
+		title = "病房",
 		pic = "8",
 		unlock_jump = {
 			{
@@ -170,10 +170,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[9] = {
-		title = "住院大楼(地下)",
+		task_id = "21607",
 		type = 1,
 		id = 9,
-		task_id = "21607",
+		title = "住院大楼(地下)",
 		pic = "9",
 		unlock_jump = {
 			{
@@ -187,10 +187,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[10] = {
-		title = "研究中心",
+		task_id = "21609",
 		type = 1,
 		id = 10,
-		task_id = "21609",
+		title = "研究中心",
 		pic = "10",
 		unlock_jump = {
 			{
@@ -203,10 +203,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[11] = {
-		title = "研究中心(地下)",
+		task_id = "21610",
 		type = 1,
 		id = 11,
-		task_id = "21610",
+		title = "研究中心(地下)",
 		pic = "11",
 		unlock_jump = {
 			{
@@ -221,10 +221,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[12] = {
-		title = "疗养中心",
+		task_id = "21607",
 		type = 1,
 		id = 12,
-		task_id = "21607",
+		title = "疗养中心",
 		pic = "12",
 		unlock_jump = {
 			{
@@ -237,10 +237,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[13] = {
-		title = "疗养中心(地下)",
+		task_id = "21607",
 		type = 1,
 		id = 13,
-		task_id = "21607",
+		title = "疗养中心(地下)",
 		pic = "13",
 		unlock_jump = {
 			{
@@ -255,10 +255,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[14] = {
-		title = "后勤中心",
+		task_id = "21608",
 		type = 1,
 		id = 14,
-		task_id = "21608",
+		title = "后勤中心",
 		pic = "14",
 		unlock_jump = {
 			{
@@ -271,10 +271,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[15] = {
-		title = "后勤中心(地下)",
+		task_id = "21608",
 		type = 1,
 		id = 15,
-		task_id = "21608",
+		title = "后勤中心(地下)",
 		pic = "15",
 		unlock_jump = {
 			{
@@ -287,10 +287,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[16] = {
-		title = "停车场",
+		task_id = "21610",
 		type = 1,
 		id = 16,
-		task_id = "21610",
+		title = "停车场",
 		pic = "16",
 		unlock_jump = {
 			{
@@ -304,10 +304,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[17] = {
-		title = "停车场(地下)",
+		task_id = "21610",
 		type = 1,
 		id = 17,
-		task_id = "21610",
+		title = "停车场(地下)",
 		pic = "17",
 		unlock_jump = {
 			{
@@ -322,10 +322,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[18] = {
-		title = "门卫亭",
+		task_id = "21611",
 		type = 1,
 		id = 18,
-		task_id = "21611",
+		title = "门卫亭",
 		pic = "18",
 		unlock_jump = {
 			{
@@ -339,10 +339,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[19] = {
-		title = "古典长廊",
+		task_id = "21612",
 		type = 1,
 		id = 19,
-		task_id = "21612",
+		title = "古典长廊",
 		pic = "19",
 		unlock_jump = {
 			{
@@ -357,10 +357,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[20] = {
-		title = "庭院",
+		task_id = "21609",
 		type = 1,
 		id = 20,
-		task_id = "21609",
+		title = "庭院",
 		pic = "20",
 		unlock_jump = {
 			{
@@ -375,10 +375,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[21] = {
-		title = "樱花树",
+		task_id = "21609",
 		type = 1,
 		id = 21,
-		task_id = "21609",
+		title = "樱花树",
 		pic = "21",
 		unlock_jump = {
 			{
@@ -393,10 +393,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[22] = {
-		title = "小树林",
+		task_id = "21608",
 		type = 1,
 		id = 22,
-		task_id = "21608",
+		title = "小树林",
 		pic = "22",
 		unlock_jump = {
 			{
@@ -411,10 +411,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[23] = {
-		title = "正门",
+		task_id = "21611",
 		type = 1,
 		id = 23,
-		task_id = "21611",
+		title = "正门",
 		pic = "23",
 		unlock_jump = {
 			{
@@ -427,10 +427,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[24] = {
-		title = "后门",
+		task_id = "21611",
 		type = 1,
 		id = 24,
-		task_id = "21611",
+		title = "后门",
 		pic = "24",
 		unlock_jump = {
 			{
@@ -445,10 +445,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[25] = {
-		title = "莫加多尔",
+		task_id = "21614",
 		type = 2,
 		id = 25,
-		task_id = "21614",
+		title = "莫加多尔",
 		pic = "25",
 		unlock_jump = {
 			{
@@ -458,10 +458,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[26] = {
-		title = "富兰克林",
+		task_id = "21615",
 		type = 2,
 		id = 26,
-		task_id = "21615",
+		title = "富兰克林",
 		pic = "26",
 		unlock_jump = {
 			{
@@ -473,10 +473,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[27] = {
-		title = "华盛顿",
+		task_id = "21616",
 		type = 2,
 		id = 27,
-		task_id = "21616",
+		title = "华盛顿",
 		pic = "27",
 		unlock_jump = {
 			{
@@ -491,10 +491,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[28] = {
-		title = "{namecode:59}",
+		task_id = "21617",
 		type = 2,
 		id = 28,
-		task_id = "21617",
+		title = "{namecode:59}",
 		pic = "28",
 		unlock_jump = {
 			{
@@ -506,10 +506,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[29] = {
-		title = "伏罗希洛夫",
+		task_id = "21618",
 		type = 2,
 		id = 29,
-		task_id = "21618",
+		title = "伏罗希洛夫",
 		pic = "29",
 		unlock_jump = {
 			{
@@ -524,10 +524,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[30] = {
-		title = "鹰",
+		task_id = "21619",
 		type = 2,
 		id = 30,
-		task_id = "21619",
+		title = "鹰",
 		pic = "30",
 		unlock_jump = {
 			{
@@ -540,10 +540,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[31] = {
-		title = "神速",
+		task_id = "21620",
 		type = 2,
 		id = 31,
-		task_id = "21620",
+		title = "神速",
 		pic = "31",
 		unlock_jump = {
 			{
@@ -555,10 +555,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[32] = {
-		title = "圣塔菲",
+		task_id = "21621",
 		type = 2,
 		id = 32,
-		task_id = "21621",
+		title = "圣塔菲",
 		pic = "32",
 		unlock_jump = {
 			{
@@ -570,10 +570,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[33] = {
-		title = "米勒",
+		task_id = "21622",
 		type = 2,
 		id = 33,
-		task_id = "21622",
+		title = "米勒",
 		pic = "33",
 		unlock_jump = {
 			{
@@ -588,10 +588,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[34] = {
-		title = "哈尔福德",
+		task_id = "21623",
 		type = 2,
 		id = 34,
-		task_id = "21623",
+		title = "哈尔福德",
 		pic = "34",
 		unlock_jump = {
 			{
@@ -601,10 +601,10 @@ pg.base.activity_clue_group = {}
 		}
 	}
 	pg.base.activity_clue_group[35] = {
-		title = "{namecode:91}",
+		task_id = "21624",
 		type = 2,
 		id = 35,
-		task_id = "21624",
+		title = "{namecode:91}",
 		pic = "35",
 		unlock_jump = {
 			{

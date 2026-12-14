@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_320",
-			say = "长屋修好后不久，就传出了闹鬼的传闻。",
 			bgm = "sk-az-pv2",
+			say = "长屋修好后不久，就传出了闹鬼的传闻。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -75,8 +75,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "{namecode:305:浅间}斜倚在矮几旁，身上松松垮垮地拢着黑纱裘衣。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -88,8 +88,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "她修长的指甲尖轻轻挑动身侧的灯芯，神色藏在变幻莫测的光影之间。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -125,8 +125,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "她掩唇微笑着贴近了些许，压低的嗓音带着难以捉摸的蛊惑。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -209,8 +209,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "茶汤香气馥郁，带着一丝奇妙的甘甜。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -222,8 +222,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "在{namecode:305:浅间}姿态柔顺的服侍下，我饮下茶汤，片刻后就感到困意袭来。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -270,8 +270,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "{namecode:305:浅间}轻轻拨开黑纱裘衣，如同要向我揭示迷雾深处的真实，一身苍白肌肤透出非人的苍白光泽。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -283,8 +283,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "她的影子也在摇曳的光影中开始扭曲、拉长，生出了妖异的鬼角——",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -294,11 +294,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_320",
-			actor = 303201,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 303201,
 			nameColor = "#A9F548FF",
 			say = "——又在下一秒瞬间溃散。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -345,8 +345,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "{namecode:305:浅间}缓缓伏低身形，用微凉的脸颊轻轻蹭着我的手背。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -429,8 +429,8 @@ return {
 			bgName = "star_level_bg_320",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "她的声音轻如耳语，似乎是为了掩饰难忍的饥饿感。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

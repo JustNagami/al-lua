@@ -84,8 +84,8 @@ return {
 							interval = 10,
 							onceNumber = 5,
 							formation = 10006,
-							delay = 0,
 							templateID = 3456084,
+							delay = 0,
 							totalNumber = 5,
 							weaponID = {
 								3456089,
@@ -100,8 +100,8 @@ return {
 					}
 				},
 				{
-					triggerType = 0,
 					key = true,
+					triggerType = 0,
 					waveIndex = 102,
 					conditionType = 1,
 					preWaves = {
@@ -183,8 +183,8 @@ return {
 							interval = 10,
 							onceNumber = 5,
 							formation = 10006,
-							delay = 0,
 							templateID = 3456084,
+							delay = 0,
 							totalNumber = 10,
 							weaponID = {
 								3456089,
@@ -312,26 +312,26 @@ return {
 									switchParam = 1.5
 								},
 								{
-									switchType = 1,
+									switchParam = 4.5,
 									switchTo = 2,
 									index = 1,
-									switchParam = 4.5,
+									switchType = 1,
 									setAI = 70252,
 									addWeapon = {
 										3455301
 									}
 								},
 								{
-									switchParam = 1,
+									switchType = 1,
 									switchTo = 3,
 									index = 2,
-									switchType = 1,
+									switchParam = 1,
 									setAI = 75016
 								},
 								{
-									index = 3,
 									switchParam = 4,
 									switchTo = 4,
+									index = 3,
 									switchType = 1,
 									addWeapon = {
 										3455302
@@ -341,27 +341,27 @@ return {
 									}
 								},
 								{
-									index = 4,
 									switchType = 1,
 									switchTo = 5,
+									index = 4,
 									switchParam = 6,
 									addWeapon = {
 										3455303
 									}
 								},
 								{
-									index = 5,
 									switchType = 1,
 									switchTo = 6,
+									index = 5,
 									switchParam = 4,
 									removeWeapon = {
 										3455302
 									}
 								},
 								{
-									index = 6,
 									switchParam = 1.5,
 									switchTo = 7,
+									index = 6,
 									switchType = 1,
 									addWeapon = {
 										3455304
@@ -371,9 +371,9 @@ return {
 									}
 								},
 								{
-									index = 7,
 									switchType = 1,
 									switchTo = 8,
+									index = 7,
 									switchParam = 12,
 									addWeapon = {
 										3455305,
@@ -381,9 +381,9 @@ return {
 									}
 								},
 								{
-									index = 8,
 									switchType = 1,
 									switchTo = 1,
+									index = 8,
 									switchParam = 1.5,
 									removeWeapon = {
 										3455304,

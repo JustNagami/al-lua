@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_529",
+			bgm = "theme-richard-white",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "结果还真有。",
-			bgm = "theme-richard-white",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_529",
 			hidePaintObj = true,
 			say = "当然，愿意买这种口味并吃得津津有味的理查德也同样——令人惊诧。",
@@ -56,10 +56,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼呼呼~啊——感觉活过来了！",
 			typewriter = {
 				speed = 0.05,
@@ -70,10 +70,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_529",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "老师要来点一个么？",
 			typewriter = {
 				speed = 0.05,
@@ -110,8 +110,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -155,28 +155,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_313",
+			bgm = "story-whiterichard-chasing",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "进入酒店的总统套房后，映入眼帘的是一地狼藉。",
-			bgm = "story-whiterichard-chasing",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -191,10 +191,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "昨天走的时候没看仔细……居然被翻得这么乱！",
 			typewriter = {
 				speed = 0.05,
@@ -205,10 +205,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呜呜……我的衣服和漫画书……",
 			typewriter = {
 				speed = 0.05,
@@ -216,8 +216,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -226,8 +226,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "现场如同风暴过境一般惨烈，衣服、被子、电器、甚至书桌柜子，都不在它们本应待着的地方。",
@@ -237,8 +237,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "三个硕大无比的行李箱甚至彼此重叠在一起，组成了一个怪异的形状。",
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "想不起来了。",
@@ -311,8 +311,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "奇怪，出门要带行李箱，我为什么会怀疑这种常识性问题。",
@@ -348,27 +348,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_313",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_313",
 			say = "狼藉的正中心，静静躺着一个门户大开的保险柜。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -379,10 +379,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "新歌母带的加密数据盘原本就是放在这里的！",
 			typewriter = {
 				speed = 0.05,
@@ -393,10 +393,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没想到都塞在保险柜里了还是没能幸免……呜呜……",
 			typewriter = {
 				speed = 0.05,
@@ -420,10 +420,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊，老师，你看这是什么！",
 			typewriter = {
 				speed = 0.05,
@@ -436,8 +436,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "理查德似乎在被破坏的保险柜大门下找到了什么东西。",
@@ -460,8 +460,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "理查德找出了一张名片大小的白色卡，卡片上多个从报纸上剪下的字块拼成了一句话：愿望已经收下了。",
@@ -474,10 +474,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "名侦探老师，这是小偷留下的吧！",
 			typewriter = {
 				speed = 0.05,
@@ -514,10 +514,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_313",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怎么样，名侦探老师，能看出小偷是谁么！",
 			typewriter = {
 				speed = 0.05,
@@ -538,8 +538,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "或许传统派的侦探能够通过卡片的材质，拼贴报纸的纸张和墨迹来判断小偷的身份和生活轨迹。",
@@ -549,8 +549,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_313",
 			hidePaintObj = true,
 			say = "但来自现代的我，决定采用一些更现代的手段。",
@@ -573,28 +573,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
+			bgm = "story-thinking-philosophy",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "酒店安全中心今日只有一个人——或者说一团火苗值守。",
-			bgm = "story-thinking-philosophy",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -602,8 +602,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "那是一团黄色的，正在瑟瑟发抖的火苗。",
@@ -613,8 +613,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "emotion_quzhu",
+					time = 1000,
 					spine = {
 						action = "normal",
 						scale = 1
@@ -636,11 +636,11 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			actorName = "目击者YELLOW",
 			nameColor = "#A9F548FF",
-			say = "监……监控？出故障，没有了！",
 			hideRecordIco = true,
+			actorName = "目击者YELLOW",
+			hidePaintObj = true,
+			say = "监……监控？出故障，没有了！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -663,11 +663,11 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			actorName = "目击者YELLOW",
 			nameColor = "#A9F548FF",
-			say = "因为好可怕……！昨天来酒店的那个小偷好可怕！",
 			hideRecordIco = true,
+			actorName = "目击者YELLOW",
+			hidePaintObj = true,
+			say = "因为好可怕……！昨天来酒店的那个小偷好可怕！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -677,11 +677,11 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			actorName = "目击者YELLOW",
 			nameColor = "#A9F548FF",
-			say = "要是留下证据的话……会被灭口的！",
 			hideRecordIco = true,
+			actorName = "目击者YELLOW",
+			hidePaintObj = true,
+			say = "要是留下证据的话……会被灭口的！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -704,10 +704,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼哼~你会删掉监控，说明你已经看过了吧——你见过小偷的样子。",
 			typewriter = {
 				speed = 0.05,
@@ -718,10 +718,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那你猜猜看~那个穷凶极恶的小偷会不会因为你删了监控就放过你？",
 			typewriter = {
 				speed = 0.05,
@@ -732,10 +732,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以嘛，不如还是老老实实——",
 			typewriter = {
 				speed = 0.05,
@@ -746,19 +746,19 @@ return {
 			portrait = "YELLOW",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			actorName = "目击者YELLOW",
 			nameColor = "#A9F548FF",
-			say = "噫——不、不会放过我的！我完蛋了——",
 			hideRecordIco = true,
+			actorName = "目击者YELLOW",
+			hidePaintObj = true,
+			say = "噫——不、不会放过我的！我完蛋了——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "黄色的小火苗晕了过去。",
@@ -768,8 +768,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "虽然用“晕”形容一团火苗有些奇怪，但它确实颜色黯淡地瘫软在了地板上。",
@@ -782,10 +782,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "抱歉老师……我只是看它那么胆小想稍微吓唬它一下。",
 			typewriter = {
 				speed = 0.05,
@@ -796,10 +796,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……好像吓唬过头了。",
 			typewriter = {
 				speed = 0.05,
@@ -810,10 +810,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900479,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "诶嘿——",
 			typewriter = {
 				speed = 0.05,
@@ -821,8 +821,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "理查德小姐尴尬地吐了吐舌头。",

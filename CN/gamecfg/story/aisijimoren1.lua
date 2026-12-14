@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "AISIJIMOREN1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "AISIJIMOREN1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"夏日里的“惊喜”\n\n<size=45>一　极地的爱斯基摩人？</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "某日的港区",
 			side = 2,
 			bgName = "star_level_bg_113",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
+			say = "某日的港区",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -194,11 +194,11 @@ return {
 			}
 		},
 		{
-			actor = 101270,
 			side = 2,
 			bgName = "star_level_bg_113",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 101270,
+			nameColor = "#a9f548",
 			say = "咦？本森姐姐也没有见过爱斯基摩人么！",
 			typewriter = {
 				speed = 0.05,
@@ -210,8 +210,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -239,8 +239,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_113",
-			actor = 101370,
 			dir = 1,
+			actor = 101370,
 			nameColor = "#a9f548",
 			say = "这样这话，很快就能在指挥室里见到了，会是一个什么样的同伴呢...",
 			typewriter = {
@@ -253,8 +253,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_113",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -269,11 +269,11 @@ return {
 			}
 		},
 		{
-			actor = 101270,
 			side = 2,
 			bgName = "star_level_bg_113",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 101270,
+			nameColor = "#a9f548",
 			say = "咦...？树的后面发出了一阵阵嚎叫声？！",
 			typewriter = {
 				speed = 0.05,
@@ -285,8 +285,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -295,11 +295,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "star_level_bg_113",
-			actorName = "？？？",
 			dir = 1,
+			actorName = "？？？",
 			say = "噔噔噔噔~！噔噔噔噔~！",
 			dialogShake = {
 				speed = 0.08,
@@ -316,11 +316,11 @@ return {
 			}
 		},
 		{
-			actor = 101160,
 			side = 2,
 			bgName = "star_level_bg_113",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 101160,
+			nameColor = "#a9f548",
 			say = "又传出来一阵鼓声...！",
 			typewriter = {
 				speed = 0.05,
@@ -332,8 +332,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -342,8 +342,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_113",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -361,8 +361,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_113",
-			actor = 101370,
 			dir = 1,
+			actor = 101370,
 			nameColor = "#a9f548",
 			say = "（吞口水）",
 			typewriter = {
@@ -378,8 +378,8 @@ return {
 			actor = 201320,
 			side = 2,
 			bgName = "star_level_bg_113",
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "锵锵锵锵~我就是皇家部族级驱逐舰，爱斯基摩人，从今天开始担任港区秘书舰的工作，请多指教啦~",
 			dialogShake = {
 				speed = 0.08,
@@ -402,11 +402,11 @@ return {
 			}
 		},
 		{
-			actor = 101270,
 			side = 2,
 			bgName = "star_level_bg_113",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 101270,
+			nameColor = "#a9f548",
 			say = "自称爱斯基摩人的少女从树后面出现了！",
 			effects = {
 				{
@@ -443,8 +443,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_113",
-			actor = 101370,
 			dir = 1,
+			actor = 101370,
 			nameColor = "#a9f548",
 			say = "不过穿着极地风格的厚大衣还带着全套的雪地装备，好帅啊。",
 			typewriter = {
@@ -521,12 +521,12 @@ return {
 			}
 		},
 		{
-			actor = 101270,
 			side = 2,
 			bgName = "star_level_bg_113",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 101270,
+			nameColor = "#a9f548",
 			say = "和名称印象不同，是个十分精力旺盛的人啊。哼哼，感觉很快就会有有趣的事发生了~",
 			typewriter = {
 				speed = 0.05,

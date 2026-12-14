@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK2204",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK2204",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 20707,
-			say = "{dorm3d}~我一笔笔记下……对你长久的眷恋哦~",
 			voice = "event:/dorm/drom3d_implacable_gift1_voice1/drom3d_implacable_gift1_voice1",
+			actorName = 20707,
+			nameColor = "#FFFFFF",
+			say = "{dorm3d}~我一笔笔记下……对你长久的眷恋哦~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -47,10 +47,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFFFFF",
-			actorName = 20707,
-			say = "那些需要“忏悔”的行为……可都是我对您的爱呢~",
 			voice = "event:/dorm/drom3d_implacable_gift1_voice2/drom3d_implacable_gift1_voice2",
+			actorName = 20707,
+			nameColor = "#FFFFFF",
+			say = "那些需要“忏悔”的行为……可都是我对您的爱呢~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

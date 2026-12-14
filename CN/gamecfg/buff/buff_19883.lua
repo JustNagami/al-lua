@@ -217,14 +217,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 19883,
 	picture = "",
 	desc = "武器效率提高-仅装备武器",
 	stack = 1,
-	id = 19883,
+	color = "red",
 	icon = 19880,
 	last_effect = ""
 }

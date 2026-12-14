@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			soundeffect = "event:/battle/boom2",
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "轰————！",
 			bgm = "battle-roma-sky",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -20,17 +20,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "在数枚炮弹爆炸的掩护下，少女与她的手偶钻进了商城。",
@@ -144,28 +144,28 @@ return {
 		{
 			portrait = "sisinai",
 			side = 2,
-			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			actorName = "？？？",
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_148",
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "「真是的，那些家伙居然不由分说地直接开火。四糸乃，你没什么大碍吧？」",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "面对摇晃着身体的手偶，少女摇了摇头，但紧接着便微微皱了皱眉。",
@@ -213,10 +213,10 @@ return {
 			portrait = "sisinai",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「呜哇哇？！原来这里已经满员了吗？」",
 			typewriter = {
 				speed = 0.05,
@@ -253,10 +253,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我是贾维斯，她是雅努斯。我们大概和你们一样，是被意外卷入这里的。",
 			typewriter = {
 				speed = 0.05,
@@ -267,10 +267,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "雅努斯发现你受伤了，她想要帮你。",
 			typewriter = {
 				speed = 0.05,
@@ -294,10 +294,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "非常……抱歉……",
 			typewriter = {
 				speed = 0.05,
@@ -334,10 +334,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201350,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊……嗯！请交给我吧！四糸乃，让我来帮你处理伤口吧。",
 			typewriter = {
 				speed = 0.05,
@@ -348,10 +348,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……请多多关照。",
 			typewriter = {
 				speed = 0.05,
@@ -375,10 +375,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不能确定，不过从之前的情况判断，这里大概率是镜面海域，塞壬的试验场。",
 			typewriter = {
 				speed = 0.05,
@@ -389,10 +389,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "——哦，就是外面那些看到你就不由分说地攻击过来的家伙。",
 			typewriter = {
 				speed = 0.05,
@@ -429,10 +429,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……异世界吗……",
 			typewriter = {
 				speed = 0.05,
@@ -456,10 +456,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好像建筑被胡乱拼凑起来一样……",
 			typewriter = {
 				speed = 0.05,
@@ -509,10 +509,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 11500040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "谢……谢谢……",
 			typewriter = {
 				speed = 0.05,
@@ -536,10 +536,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……四糸奈你说这里很像天宫市，是不是对这里比较熟悉呢？",
 			typewriter = {
 				speed = 0.05,
@@ -563,10 +563,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "能知晓大致情况就足够了……起码不用走回头路。",
 			typewriter = {
 				speed = 0.05,
@@ -590,10 +590,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201340,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这样支援部队一到达就能快速清理掉这片区域的塞壬，离开镜面海域。",
 			typewriter = {
 				speed = 0.05,

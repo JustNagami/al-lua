@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10141",
 	mode = 9,
+	id = "ISLANDTALK10141",
 	map = {
 		{
 			101400,
@@ -19,9 +19,9 @@ return {
 	},
 	scripts = {
 		{
+			subName = "苗圃管理员",
 			say = "嗯……蜜蜂们喜欢后山那片林子了，花很多，很香……啊，你要尝尝看吗？",
 			characterId = 101400,
-			subName = "苗圃管理员",
 			face2Face = {
 				{
 					0,

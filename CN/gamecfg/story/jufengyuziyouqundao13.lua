@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_598",
+			bgm = "story-temepest-1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "当飓风船团等人拖着冒险号赶到时，复仇女王船团正在海上与另一支光鲜亮丽的舰队进行着对峙。",
-			bgm = "story-temepest-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -67,11 +67,11 @@ return {
 			}
 		},
 		{
-			actor = 9600130,
-			side = 2,
-			bgName = "star_level_bg_598",
 			factiontag = "云墙守卫",
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_598",
+			actor = 9600130,
 			nameColor = "#A9F548FF",
 			say = "前面的船团听好，我是云墙守卫第三舰队旗舰莱姆号。",
 			typewriter = {
@@ -79,17 +79,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -209,12 +209,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_598",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -260,8 +260,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "愤怒的莱姆号进行了一轮威吓射击。",
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "射击落在了广阔的水面上，却让局势愈发剑拔弩张。",
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "更多船团从自由群岛中驶出，加入了复仇女王船团的一侧。",
@@ -295,9 +295,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_598",
 			factiontag = "飓风船团",
 			dir = 1,
+			bgName = "star_level_bg_598",
 			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -307,17 +307,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -370,11 +370,11 @@ return {
 			}
 		},
 		{
-			actor = 9600020,
-			side = 2,
-			bgName = "star_level_bg_598",
 			factiontag = "云墙守卫",
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_598",
+			actor = 9600020,
 			nameColor = "#A9F548FF",
 			say = "糟了……我早跟你说过，不要如此冲动。",
 			typewriter = {
@@ -382,17 +382,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -444,9 +444,9 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "star_level_bg_598",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			bgName = "star_level_bg_598",
 			actor = 9600120,
 			nameColor = "#A9F548FF",
 			say = "有趣……是想比比谁的炮口更大么?",
@@ -455,17 +455,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -487,12 +487,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_598",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -538,8 +538,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "自由群岛主岛上的遗迹大炮发出一轮齐射，在海面上掀起了滔天波浪。",
@@ -660,9 +660,9 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "star_level_bg_598",
 			factiontag = "飓风船团",
 			dir = 1,
+			bgName = "star_level_bg_598",
 			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -672,17 +672,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -705,11 +705,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "欸……哼哼~还得是我们飓风船团！",
@@ -719,11 +719,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我就去卖卖面子吧，否则她们真的打起来就不好了~！",

@@ -1,9 +1,9 @@
 local var_0_0 = class("IslandDeviceShipOrderBtn", import(".IslandDeviceBaseBtn"))
 
 var_0_0.STATES = {
-	RUNNING = 2,
+	WAITING = 3,
 	FINISHED = 1,
-	WAITING = 3
+	RUNNING = 2
 }
 
 function var_0_0.Init(arg_1_0)

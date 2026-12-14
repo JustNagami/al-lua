@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_664",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "马戏团紧闭的大门前，我静静地看着守卫在两侧的骑士雕像与巨狮。",
+			bgName = "star_level_bg_664",
 			bgm = "theme-magicalnight-mystic",
+			say = "马戏团紧闭的大门前，我静静地看着守卫在两侧的骑士雕像与巨狮。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,11 +39,11 @@ return {
 			}
 		},
 		{
-			actor = 801061,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "驯兽师",
 			dir = 1,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官，我们来啦！大家都到齐了哇！",
@@ -67,11 +67,11 @@ return {
 			}
 		},
 		{
-			actor = 608022,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "天才发明家",
 			dir = 1,
+			actor = 608022,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嘿嘿，这样才有趣嘛~一起突破难关什么的，超有实验精神的！",
@@ -81,11 +81,11 @@ return {
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "画家",
 			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我们一起面对吧！反正无论如何，我都不要再和团长分开啦♪",
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "似乎是感觉到了我们的到来，狮子动了动耳朵，骑士雕像的眼睛亮起了微光。",
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "与此同时，在骑士雕像和巨狮投下的阴影中，缓缓走出两道熟悉的人影。",
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			actor = 403103,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "魔术师",
 			dir = 1,
+			actor = 403103,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "喔——还真是大阵仗啊~",
@@ -146,11 +146,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "？？",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "看起来你已经做出最后的选择了。是准备带着所有人一起离开吗？",
@@ -188,11 +188,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "？？",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "勇气可嘉。可眼前的阻碍，你们打算怎么解决呢？",
@@ -202,8 +202,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "仿佛响应她的话语，狮子和骑士雕像同时\"活\"了过来，站起身挡在门前。",
@@ -242,11 +242,11 @@ return {
 			}
 		},
 		{
-			actor = 605082,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "画家",
 			dir = 1,
+			actor = 605082,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "交给我吧。有时候，画作也可以反映真实哦~",
@@ -256,8 +256,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "她挥动画笔，一道小小的身影被迅速勾勒而出。",
@@ -267,8 +267,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "虽然和预想中不太一样的是……这道身影手里似乎正握着一瓶牛奶？",
@@ -281,10 +281,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_664",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801051,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸……欸？！已经轮到人家出场的时候了吗？！咳咳咳——",
 			typewriter = {
 				speed = 0.05,
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "她连忙抹了抹嘴，将牛奶瓶藏到身后，故作威严地轻咳了一声。",
@@ -306,10 +306,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_664",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801051,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "佩勒厄，我的武装！你的职责已经结束了！该走啦~快点快点~",
 			typewriter = {
 				speed = 0.05,
@@ -317,8 +317,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "巨大的骑士雕像似乎顿了顿，竟然真就跟着少女消失了。",
@@ -328,11 +328,11 @@ return {
 			}
 		},
 		{
-			actor = 801061,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "驯兽师",
 			dir = 1,
+			actor = 801061,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那这只大狮子就交给我来解决吧！",
@@ -357,8 +357,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "她晃了晃烤肉，狮子立刻被吸引，摇头晃脑地跟了上去。",
@@ -398,11 +398,11 @@ return {
 			}
 		},
 		{
-			actor = 608022,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "天才发明家",
 			dir = 1,
+			actor = 608022,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "对对对！我刚好有一个超级厉害的爆破装置呢！",
@@ -499,11 +499,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "？？",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "原来如此……那么，{playername}，恭喜你终于来到了梦与现实的交界。",
@@ -528,8 +528,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "然而她的话语却没有让我迈开脚步。我认真地看向了她。",
@@ -655,11 +655,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "马戏团副团长",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "真是的……你的每一个选择，总能让我看到未曾设想的可能性呢，呵呵呵呵~",
@@ -699,8 +699,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "她们走上前来，轻轻握住了我的手。",
@@ -710,11 +710,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_664",
 			factiontag = "马戏团副团长",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这一次……我们的团长大人肯定不会忘记我们了吧？呵呵~",
@@ -739,8 +739,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "马戏团的大门缓缓打开，阳光洒在我们每个人的身上。",
@@ -750,8 +750,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_664",
 			hidePaintObj = true,
 			say = "曾经只存在于故事里的大家……如今，即将陪伴我一起走向新的生活——",

@@ -1,13 +1,13 @@
 return {
-	init_effect = "",
+	last_effect = "kalvbudisi_xuanwo",
 	name = "2026风帆四期 沉星之渊 旋涡",
 	time = 0,
-	last_effect_cld_scale = true,
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
 	id = 201931,
-	last_effect = "kalvbudisi_xuanwo",
+	last_effect_cld_scale = true,
 	effect_list = {
 		{
 			type = "BattleBuffCastSkill",

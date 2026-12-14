@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "那不勒斯王国·首都",
@@ -21,28 +21,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_506",
+			bgm = "story-shenguang-holy",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "巨大的沙盘前，永夜的女王正在进行着最后的推演。",
-			bgm = "story-shenguang-holy",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -108,11 +108,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "两西西里王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "再加上四国境内处于我们掌控中的三成子节点，神光之网的威胁就可以降到最低了。",
@@ -240,11 +240,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "两西西里王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "否则，就地消灭他们。",
@@ -283,11 +283,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "两西西里王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "在我带领两西西里王国军队发起正面进攻，将撒丁教国军队集中到南线之后，你们就从北线和东线乘虚而入。",
@@ -312,11 +312,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "两西西里王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "神光之网就算被削弱了，神的力量投射依然不可小觑。",
@@ -356,11 +356,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "两西西里王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "一定要注意严令各部队按照计划行动，不得私自破坏节点设施。",
@@ -400,11 +400,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "两西西里王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "唯有硬啃了，各处的永夜战旗布置越顺利，我们的赢面越大。",
@@ -429,11 +429,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "两西西里王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "好了，还有不到半天，各自去准备吧。",

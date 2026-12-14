@@ -8,8 +8,8 @@ return {
 			},
 			arg_list = {
 				group = 1011242,
-				attr = "isInvincible",
-				number = 1
+				number = 1,
+				attr = "isInvincible"
 			}
 		},
 		{
@@ -64,12 +64,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 1011242,
 	time = 1,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1011242,
+	color = "red",
 	icon = 11240,
 	last_effect = ""
 }

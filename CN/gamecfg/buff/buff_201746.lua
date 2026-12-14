@@ -1,7 +1,7 @@
 return {
-	time = 30,
-	name = "2026DOA三期 EX困难 召唤激光发射器",
 	init_effect = "",
+	name = "2026DOA三期 EX困难 召唤激光发射器",
+	time = 30,
 	stack = 1,
 	id = 201746,
 	picture = "",
@@ -24,8 +24,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 4,
+				target = "TargetSelf",
 				skill_id = 201746
 			}
 		},
@@ -36,8 +36,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 8,
+				target = "TargetSelf",
 				skill_id = 201745
 			}
 		}

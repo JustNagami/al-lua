@@ -1,17 +1,17 @@
 return {
-	id = "FUXIANGXIANZUOZHAN18",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "FUXIANGXIANZUOZHAN18",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 403090,
 			side = 2,
-			nameColor = "#a9f548",
-			say = "喂喂喂，{namecode:471}你在听么？{namecode:454}即将抵达目标位置！",
 			dir = 1,
 			bgm = "xinnong-2",
+			actor = 403090,
+			nameColor = "#a9f548",
+			say = "喂喂喂，{namecode:471}你在听么？{namecode:454}即将抵达目标位置！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,8 +22,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -35,8 +35,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 406010,
 			dir = 1,
+			actor = 406010,
 			say = "收到。侦查显示“铁血”舰队正在调整航线，也许是察觉到我们的意图了，请加速行动。",
 			typewriter = {
 				speed = 0.05,
@@ -51,8 +51,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 403090,
 			dir = 1,
+			actor = 403090,
 			say = "{namecode:454}收到~咦？怎么是{namecode:467}呀，{namecode:471}呢？",
 			typewriter = {
 				speed = 0.05,
@@ -67,8 +67,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 406010,
 			dir = 1,
+			actor = 406010,
 			say = "{namecode:471}正在准备一个一举结束这些异常棋子和量产型“叛乱”的计划，目前作战暂时由我负责指挥。",
 			typewriter = {
 				speed = 0.05,
@@ -95,8 +95,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -107,13 +107,13 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			actor = 403090,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "接近目标中……小铁，对面看起来还没有做好准备的样子，是个发起强袭的好机会————",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -138,11 +138,11 @@ return {
 			}
 		},
 		{
-			actor = 406010,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 406010,
+			nameColor = "#a9f548",
 			say = "……在这里最缺乏观察力的人不就是你么，{namecode:454}。",
 			effects = {
 				{
@@ -163,8 +163,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			actor = 403090,
 			dir = 1,
+			actor = 403090,
 			nameColor = "#a9f548",
 			say = "哎~上次的事是我不对啦，放心吧，这次一定不会弄错的！",
 			effects = {
@@ -183,11 +183,11 @@ return {
 			}
 		},
 		{
-			actor = 403090,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 403090,
+			nameColor = "#a9f548",
 			say = "对于联络没有回应的是棋子，无法正常交流的是棋子，还有二话不说上来就攻击的是棋子对吧！",
 			effects = {
 				{
@@ -207,9 +207,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 403090,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "算了……以防万一，还是先按照流程首先呼叫一下————",
 			effects = {
 				{
@@ -227,8 +227,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			nameColor = "#ff5c5c",
 			dir = 1,
 			say = "————————————",
@@ -257,8 +257,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

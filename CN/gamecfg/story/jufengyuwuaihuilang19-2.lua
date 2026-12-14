@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
+			soundeffect = "event:/battle/boom2",
 			bgm = "theme-crownpolis",
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "纷飞的战火中，两条长蛇海怪受伤愈发严重，白发少女的进攻却始终无法取得实质性进展。",
 			typewriter = {
@@ -202,8 +202,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "白发少女真的命令两条长蛇海怪停下了攻击，认真思索起来。铁角号等人也默契停火。",
 			typewriter = {
@@ -225,27 +225,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
-			say = "塞利米耶号手中的水晶球突然散发出耀眼光芒，远方同时有三道刺眼星光直冲天际。",
 			bgm = "theme-ganjisawai",
+			say = "塞利米耶号手中的水晶球突然散发出耀眼光芒，远方同时有三道刺眼星光直冲天际。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -267,8 +267,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_1",
 			say = "雾霭回廊被星光驱散，观星台所在的岛屿重新出现在地平线的尽头——遍布水下的深渊沟壑亦露出了狰狞的面庞。",
 			typewriter = {
@@ -277,9 +277,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
+			side = 2,
 			say = "只是没等吸力显现，无数道金色光幕就从水面下将所有的沟壑全部封死，危险密布的海面亦成为一片坦途。",
 			typewriter = {
 				speed = 0.05,
@@ -307,11 +307,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
-			say = "轰————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -357,8 +357,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
 			say = "一艘光芒万丈的大船赫然从水下浮出，同时顺手打出了一轮炮击。",
 			typewriter = {
@@ -386,8 +386,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
 			say = "只是擦过，就两条长蛇海怪彻底震入水中，在海面上掀起了滔天巨浪。",
 			typewriter = {
@@ -414,11 +414,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "star_level_bg_524",
 			factiontag = "女神教会",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "抱歉，准备工作有些冗长，支援来迟了。",
@@ -428,11 +428,11 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "star_level_bg_524",
 			factiontag = "女神教会",
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
 			actorYFlip = true,
 			say = "深海的邪物——受死吧！",
@@ -456,8 +456,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_524",
 			say = "在气势汹汹的冈依沙瓦号面前，身处不利的长蛇号没有一丝犹豫地潜入水中消失了。",
 			typewriter = {
@@ -499,8 +499,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

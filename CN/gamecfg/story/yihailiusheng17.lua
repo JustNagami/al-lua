@@ -7,19 +7,19 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			soundeffect = "event:/battle/boom2",
 			dir = 1,
 			bgm = "story-worldα-brokenlight",
 			actor = 9702010,
 			nameColor = "#FFC960",
+			soundeffect = "event:/battle/boom2",
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -121,11 +121,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			actor = 9702010,
 			dir = 1,
+			soundeffect = "event:/battle/boom2",
+			actor = 9702010,
 			nameColor = "#FFC960",
 			say = "强烈的，不可抵抗的威胁……来自X的威胁。",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -239,11 +239,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			actor = 9702010,
 			dir = 1,
+			soundeffect = "event:/battle/boom2",
+			actor = 9702010,
 			nameColor = "#FFC960",
 			say = "但这一切也要在今天结束了。",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -367,8 +367,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "世界仿佛被整个点燃了。",
 			typewriter = {
@@ -376,17 +376,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -394,8 +394,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "海水在燃烧、云层在燃烧，甚至落下的闪电都在燃烧。",
 			typewriter = {
@@ -454,8 +454,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "远方的巨兽无声地咆哮着，燃烧的台风转瞬间吞噬了那支小小的舰队。",
 			typewriter = {
@@ -464,8 +464,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "而后，耀眼的光芒迸发而出，在这片人间炼狱中硬生生凿出一条离开的坦途。",
 			typewriter = {
@@ -486,8 +486,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "star_level_bg_538",
 			nameColor = "#A9F548FF",
 			say = "嘀嘀嘀——",
@@ -497,8 +497,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			say = "通讯器突兀地响了起来。",
 			typewriter = {
@@ -545,8 +545,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "star_level_bg_538",
 			nameColor = "#A9F548FF",
 			say = "嘀嘀嘀——",
@@ -607,29 +607,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "海伦娜·META",
-			bgName = "bg_helena_cg1",
-			nameColor = "#C3ABFF",
+			side = 2,
 			dir = 1,
-			say = "我不可沉溺于此。",
+			bgName = "bg_helena_cg1",
 			bgm = "theme-helena",
+			nameColor = "#C3ABFF",
+			say = "我不可沉溺于此。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -637,8 +637,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "海伦娜·META",
+			side = 2,
 			bgName = "bg_helena_cg1",
 			nameColor = "#C3ABFF",
 			dir = 1,
@@ -649,9 +649,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			blackBg = true,
 			bgm = "theme-helena",
 			rectOffset = {
@@ -667,8 +667,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -676,19 +676,19 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "海伦娜·META",
-			bgName = "bg_helena_cg2",
+			side = 2,
 			nameColor = "#C3ABFF",
 			dir = 1,
+			bgName = "bg_helena_cg2",
 			say = "不——不会的。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -696,8 +696,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "海伦娜·META",
+			side = 2,
 			bgName = "bg_helena_cg2",
 			nameColor = "#C3ABFF",
 			dir = 1,
@@ -708,8 +708,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "海伦娜·META",
+			side = 2,
 			bgName = "bg_helena_cg2",
 			nameColor = "#C3ABFF",
 			dir = 1,
@@ -720,8 +720,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_helena_cg2",
 			say = "无数「碎片」如群星般在苍穹中闪烁着，亦如那星光，既在此处，同在彼方。",
 			typewriter = {
@@ -730,8 +730,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_helena_cg2",
 			say = "「心念」汇聚成洪流，裹挟着群星以不可阻挡之势猛然砸下。",
 			typewriter = {
@@ -740,28 +740,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "海伦娜·META",
+			side = 2,
+			dir = 1,
 			bgName = "bg_helena_cg3",
 			nameColor = "#BDBDBD",
-			dir = 1,
 			say = "所谓牢笼……不过如此。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -769,8 +769,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "海伦娜·META",
+			side = 2,
 			bgName = "bg_helena_cg3",
 			nameColor = "#BDBDBD",
 			dir = 1,
@@ -781,8 +781,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "海伦娜·META",
+			side = 2,
 			bgName = "bg_helena_cg3",
 			nameColor = "#BDBDBD",
 			dir = 1,
@@ -793,8 +793,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "海伦娜·META",
+			side = 2,
 			bgName = "bg_helena_cg3",
 			nameColor = "#BDBDBD",
 			dir = 1,
@@ -805,8 +805,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "海伦娜·META",
+			side = 2,
 			bgName = "bg_helena_cg3",
 			nameColor = "#BDBDBD",
 			dir = 1,
@@ -817,8 +817,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_helena_cg4",
 			say = "蓝色的巨人自天穹探出手臂。",
 			typewriter = {
@@ -826,17 +826,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -844,8 +844,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_helena_cg4",
 			say = "「碎片」基于「心念」在此相融。",
 			typewriter = {
@@ -854,8 +854,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "海伦娜",
+			side = 2,
 			bgName = "bg_helena_cg4",
 			nameColor = "#BDBDBD",
 			dir = 1,
@@ -866,8 +866,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "海伦娜",
+			side = 2,
 			bgName = "bg_helena_cg4",
 			nameColor = "#BDBDBD",
 			dir = 1,
@@ -878,8 +878,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "海伦娜",
+			side = 2,
 			bgName = "bg_helena_cg4",
 			nameColor = "#BDBDBD",
 			dir = 1,

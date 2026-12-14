@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
-			actorName = "天城（伪物）",
 			side = 2,
-			say = "真没想到，尔等居然追到这里来自投罗网了呢？",
+			bgName = "bg_canghongzhiyan_1",
 			bgm = "theme-akagi-inside",
+			actor = 900445,
+			actorName = "天城（伪物）",
+			hidePaintObj = true,
+			say = "真没想到，尔等居然追到这里来自投罗网了呢？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -38,10 +38,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "余对汝已是知根知底，不要再虚张声势了。",
 			typewriter = {
 				speed = 0.05,
@@ -65,10 +65,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "汝因执念而生，作为执念的化身，却又诞生了自己的执念——何其可悲。",
 			typewriter = {
 				speed = 0.05,
@@ -79,10 +79,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "汝不惜否认{namecode:161:天城}最后的存在，也要用自己的方式将其“复活”——何其可笑。",
 			typewriter = {
 				speed = 0.05,
@@ -93,10 +93,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "一个可悲可笑之物，有何面目占用「{namecode:161:天城}」的概念苟活于世？",
 			typewriter = {
 				speed = 0.05,
@@ -172,10 +172,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……无可救药。",
 			typewriter = {
 				speed = 0.05,
@@ -191,10 +191,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "余果然一开始就不该和汝废话……",
 			typewriter = {
 				speed = 0.05,
@@ -205,10 +205,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "既然是执念化形之物，就老老实实作为执念显形，而后作为执念消散吧。",
 			typewriter = {
 				speed = 0.05,
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "众多形为天城之物",
+			side = 2,
 			bgName = "bg_canghongzhiyan_1",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -241,8 +241,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 2.4,
 					name = "tiancheng_m_quzhu",
+					time = 2.4,
 					spine = {
 						action = "move",
 						scale = 0.9
@@ -259,9 +259,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "tiancheng_m_zhanlie",
 					time = 3.2,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 0.9
@@ -278,9 +278,9 @@ return {
 					}
 				},
 				{
-					delay = 0.6,
 					name = "tiancheng_m_qingxun",
 					time = 2.8,
+					delay = 0.6,
 					spine = {
 						action = "move",
 						scale = 0.9
@@ -297,9 +297,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "tiancheng_m_qianting",
 					time = 3,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 0.9
@@ -316,9 +316,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "tiancheng_m_zhongxun",
 					time = 2.9,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 0.9
@@ -335,9 +335,9 @@ return {
 					}
 				},
 				{
-					delay = 1.5,
 					name = "tiancheng_m_hangmu",
 					time = 3.3,
+					delay = 1.5,
 					spine = {
 						action = "move",
 						scale = 0.9

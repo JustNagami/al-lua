@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "TIERBICI4",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "TIERBICI4",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"融冰\n\n<size=45>四　出击</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "某海域",
-			side = 2,
 			bgName = "bg_story_nepu1",
+			side = 2,
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "battle-1",
+			say = "某海域",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -46,9 +46,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_nepu1",
+			dir = 1,
 			say = "今天的巡逻分队由{namecode:436}担当旗舰",
 			typewriter = {
 				speed = 0.05,
@@ -72,12 +72,12 @@ return {
 			}
 		},
 		{
-			actor = 401190,
+			say = "集中注意力！要是这种时候敌人出现了怎么办！",
 			side = 0,
 			bgName = "bg_story_nepu1",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "集中注意力！要是这种时候敌人出现了怎么办！",
+			actor = 401190,
+			nameColor = "#a9f548",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -140,15 +140,15 @@ return {
 			}
 		},
 		{
-			actor = 405020,
 			side = 2,
 			bgName = "bg_story_nepu1",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 405020,
+			nameColor = "#a9f548",
 			say = "我们差不多到达巡逻折返点了，做好返航的准备吧。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -173,10 +173,10 @@ return {
 			}
 		},
 		{
-			hideOther = true,
 			nameColor = "#a9f548",
-			bgName = "bg_story_nepu1",
 			side = 0,
+			bgName = "bg_story_nepu1",
+			hideOther = true,
 			dir = 1,
 			actor = 401190,
 			actorName = "{namecode:405}&{namecode:406}&{namecode:407}",
@@ -221,12 +221,12 @@ return {
 			}
 		},
 		{
-			actor = 401190,
+			say = "雷达发现敌人！是塞壬的驱逐舰部队！",
 			side = 0,
 			bgName = "bg_story_nepu1",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "雷达发现敌人！是塞壬的驱逐舰部队！",
+			actor = 401190,
+			nameColor = "#a9f548",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -273,9 +273,9 @@ return {
 			}
 		},
 		{
-			soundeffect = "event:/battle/boom2",
-			bgName = "bg_story_nepu1",
 			say = "连续的猛烈炮击从后方响起",
+			bgName = "bg_story_nepu1",
+			soundeffect = "event:/battle/boom2",
 			flashN = {
 				color = {
 					1,
@@ -326,12 +326,12 @@ return {
 			}
 		},
 		{
-			actor = 401190,
+			say = "是{namecode:436}的支援炮击…敌方部队，全灭",
 			side = 0,
 			bgName = "bg_story_nepu1",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "是{namecode:436}的支援炮击…敌方部队，全灭",
+			actor = 401190,
+			nameColor = "#a9f548",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -410,16 +410,16 @@ return {
 			}
 		},
 		{
-			actor = 405020,
 			stopbgm = true,
 			side = 2,
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 405020,
+			nameColor = "#a9f548",
 			say = "（我这是怎么了？）",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

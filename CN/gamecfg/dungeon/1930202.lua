@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-75,
 				20,
@@ -351,26 +351,26 @@ return {
 							buffList = {},
 							phase = {
 								{
-									switchParam = 1,
+									switchType = 1,
 									switchTo = 11,
 									index = 0,
-									switchType = 1,
+									switchParam = 1,
 									setAI = 20006
 								},
 								{
-									index = 11,
 									switchType = 1,
 									switchTo = 1,
+									index = 11,
 									switchParam = 0.5,
 									addWeapon = {
 										3281101
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 6.5,
 									switchTo = 2,
 									index = 1,
-									switchParam = 6.5,
+									switchType = 1,
 									setAI = 10001,
 									addWeapon = {
 										3281102,
@@ -378,9 +378,9 @@ return {
 									}
 								},
 								{
-									index = 2,
 									switchParam = 13,
 									switchTo = 3,
+									index = 2,
 									switchType = 1,
 									addWeapon = {
 										3281104,
@@ -392,10 +392,10 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 1,
 									switchTo = 4,
 									index = 3,
-									switchParam = 1,
+									switchType = 1,
 									setAI = 75016,
 									removeWeapon = {
 										3281104,
@@ -403,9 +403,9 @@ return {
 									}
 								},
 								{
-									index = 4,
 									switchType = 1,
 									switchTo = 5,
+									index = 4,
 									switchParam = 7,
 									addWeapon = {
 										3281106,
@@ -413,18 +413,18 @@ return {
 									}
 								},
 								{
-									index = 5,
 									switchType = 1,
 									switchTo = 6,
+									index = 5,
 									switchParam = 6,
 									addWeapon = {
 										3281108
 									}
 								},
 								{
-									index = 6,
 									switchType = 1,
 									switchTo = 1,
+									index = 6,
 									switchParam = 1,
 									emoveWeapon = {
 										3281106,
@@ -487,11 +487,11 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 180,
+									switchType = 1,
 									dive = "STATE_RAID",
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 180,
 									setAI = 20005
 								}
 							}

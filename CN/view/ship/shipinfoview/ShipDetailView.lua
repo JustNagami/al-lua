@@ -2,12 +2,12 @@ local var_0_0 = class("ShipDetailView", import("...base.BaseSubView"))
 local var_0_1 = require("view.equipment.EquipmentSortCfg")
 local var_0_2 = {
 	equipCampIndex = 2047,
+	equipAmmoIndex2 = 3,
+	typeIndex = 2047,
+	extraIndex = 0,
 	equipPropertyIndex = 4095,
 	equipPropertyIndex2 = 4095,
 	equipAmmoIndex1 = 15,
-	equipAmmoIndex2 = 3,
-	extraIndex = 0,
-	typeIndex = 2047,
 	rarityIndex = 31
 }
 

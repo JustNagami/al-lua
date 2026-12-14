@@ -30,12 +30,12 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "您会困扰吗？",
 			typewriter = {
 				speed = 0.05,
@@ -53,13 +53,13 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "呵呵，您这样说，那我就不客气了哦~",
 			typewriter = {
 				speed = 0.05,
@@ -67,13 +67,13 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "请放心，我知道分寸……大概……",
 			typewriter = {
 				speed = 0.05,
@@ -81,13 +81,13 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "那就好，紧张和讨厌是两回事，对吧？",
 			typewriter = {
 				speed = 0.05,
@@ -95,13 +95,13 @@ return {
 			}
 		},
 		{
-			actor = 9600032,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 9600032,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "以后靠近时，我会慢一点的~",
 			typewriter = {
 				speed = 0.05,

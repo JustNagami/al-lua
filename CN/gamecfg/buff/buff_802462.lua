@@ -7,8 +7,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = 120
+				number = 120,
+				attr = "attackRating"
 			}
 		},
 		{
@@ -18,8 +18,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 120
+				number = 120,
+				attr = "loadSpeed"
 			}
 		}
 	},
@@ -32,8 +32,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 120
+					number = 120,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -43,34 +43,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 120
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onStack"
-				},
-				arg_list = {
-					attr = "attackRating",
-					number = 140
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onStack"
-				},
-				arg_list = {
-					attr = "loadSpeed",
-					number = 140
+					number = 120,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -84,8 +58,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 160
+					number = 140,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -95,8 +69,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 160
+					number = 140,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -110,8 +84,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 180
+					number = 160,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -121,8 +95,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 180
+					number = 160,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -136,8 +110,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 200
+					number = 180,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -147,8 +121,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 200
+					number = 180,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -162,8 +136,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 220
+					number = 200,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -173,8 +147,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 220
+					number = 200,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -188,8 +162,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 240
+					number = 220,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -199,8 +173,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 240
+					number = 220,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -214,8 +188,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 260
+					number = 240,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -225,8 +199,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 260
+					number = 240,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -240,8 +214,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 280
+					number = 260,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -251,8 +225,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 280
+					number = 260,
+					attr = "loadSpeed"
 				}
 			}
 		}
@@ -266,8 +240,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 300
+					number = 280,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -277,20 +251,46 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "loadSpeed",
-					number = 300
+					number = 280,
+					attr = "loadSpeed"
 				}
 			}
 		}
 	},
-	init_effect = "jinengchufared",
-	name = "",
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onStack"
+				},
+				arg_list = {
+					number = 300,
+					attr = "attackRating"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onStack"
+				},
+				arg_list = {
+					number = 300,
+					attr = "loadSpeed"
+				}
+			}
+		}
+	},
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "jinengchufared",
+	id = 802462,
 	picture = "",
 	desc = "",
 	stack = 3,
-	id = 802462,
+	color = "red",
 	icon = 802460,
 	last_effect = ""
 }

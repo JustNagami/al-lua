@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "SHISHANGTEKANSAICHE3",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "SHISHANGTEKANSAICHE3",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"港区时尚特刊：Race Begins！\n\n<size=45>Final Lap</size>",
@@ -17,14 +17,14 @@ return {
 			}
 		},
 		{
-			hidePaintObj = true,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_132",
 			withoutActorName = true,
 			bgm = "story-richang-6",
 			actor = 403034,
 			nameColor = "#A9F548FF",
-			live2d = true,
+			hidePaintObj = true,
 			say = "在已经进入白热化阶段的赛场一角，发现了一个悠然自得的人。",
 			typewriter = {
 				speed = 0.05,
@@ -32,11 +32,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			live2d = true,
 			withoutActorName = true,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "——以及一瓶藏在她身后的，正要开封的香槟。",
@@ -46,11 +46,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = "expedition",
 			say = "诶呀~看来被发现了？",
@@ -64,11 +64,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			live2d = true,
 			withoutActorName = true,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "似乎，{namecode:428}已经打算提前庆祝铁血的胜利了。",
@@ -78,11 +78,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "呵呵，征服机械可是我们铁血最擅长的事。",
@@ -96,11 +96,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "我对自家车队还是很有信心的。",
@@ -114,11 +114,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = "main1",
 			say = "既然被发现了，那么要一起来一杯么，指挥官~",
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			live2d = true,
 			withoutActorName = true,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "鉴于{namecode:428}的酒量，这似乎并不是一个好选择。",
@@ -146,11 +146,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "……我的酒量？",
@@ -164,11 +164,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "不用担心，我今天的应援工作已经完成了。",
@@ -182,11 +182,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = "main3",
 			say = "接下来就算醉到明早也无妨。",
@@ -212,11 +212,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "嗯？那自然是要拜托你了？",
@@ -230,11 +230,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "你不会忍心我一个弱女子，在空旷的会场里意识模糊的躺一晚上吧？",
@@ -248,11 +248,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "不会吧~不会吧~",
@@ -290,14 +290,14 @@ return {
 			}
 		},
 		{
-			live2d = true,
+			llive2d = "main2",
 			side = 2,
 			bgName = "star_level_bg_132",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 403034,
 			nameColor = "#A9F548FF",
-			llive2d = "main2",
-			hidePaintObj = true,
+			live2d = true,
 			say = "比赛虽然还没结束，不过胜利者基本已经确定了哦。",
 			painting = {
 				alpha = 0.3,
@@ -309,11 +309,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "还是说……指挥官其实是支持其他车队的？",
@@ -327,11 +327,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "唔……这可不好。",
@@ -345,11 +345,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "得让指挥官尽快意识到自己的错误才行。",
@@ -363,11 +363,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			live2d = true,
 			withoutActorName = true,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "突然，{namecode:428}一把将我拽至她的身前。",
@@ -377,11 +377,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = "expedition",
 			say = "指挥官，我今天穿的应援服，好看么？",
@@ -395,11 +395,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "不要避开目光。",
@@ -413,11 +413,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "好·看·么？",
@@ -445,11 +445,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = "main3",
 			say = "呵呵~这一身，可是铁血专属的应援服哦。",
@@ -463,11 +463,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "庆功宴上，我也会穿过去。",
@@ -481,11 +481,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "接下来的比赛，指挥官会支持铁血队的，对吧？",
@@ -499,11 +499,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			live2d = true,
 			withoutActorName = true,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "{namecode:428}将身体缓缓贴了上来……",
@@ -513,11 +513,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "然后，在庆功宴之后，也会负起责任照顾喝醉的我。",
@@ -531,11 +531,11 @@ return {
 			}
 		},
 		{
-			actor = 403034,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_132",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403034,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "对吧，指挥官————",

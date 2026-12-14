@@ -123,381 +123,381 @@ pg.base.child2_memory = {}
 
 ;(function()
 	pg.base.child2_memory[101] = {
-		desc = "初次见面……？",
+		lua = "LINGYANGZHEYANGCHENGJIHUA3",
 		character = 1,
 		id = 101,
 		pic = "bg_project_oceana_cg1",
-		lua = "LINGYANGZHEYANGCHENGJIHUA3"
+		desc = "初次见面……？"
 	}
 	pg.base.child2_memory[102] = {
-		desc = "她的另一面",
+		lua = "LINGYANGZHEYANGCHENGJIHUA6",
 		character = 1,
 		id = 102,
 		pic = "bg_project_oceana_cg2",
-		lua = "LINGYANGZHEYANGCHENGJIHUA6"
+		desc = "她的另一面"
 	}
 	pg.base.child2_memory[103] = {
-		desc = "新的爱好？I",
+		lua = "LINGYANGZHEYANGCHENGJIHUA8",
 		character = 1,
 		id = 103,
 		pic = "bg_project_oceana_cg3",
-		lua = "LINGYANGZHEYANGCHENGJIHUA8"
+		desc = "新的爱好？I"
 	}
 	pg.base.child2_memory[104] = {
-		desc = "新的爱好？II",
+		lua = "LINGYANGZHEYANGCHENGJIHUA9",
 		character = 1,
 		id = 104,
 		pic = "bg_project_oceana_cg4",
-		lua = "LINGYANGZHEYANGCHENGJIHUA9"
+		desc = "新的爱好？II"
 	}
 	pg.base.child2_memory[105] = {
-		desc = "去室外运动吧！I",
+		lua = "LINGYANGZHEYANGCHENGJIHUA10",
 		character = 1,
 		id = 105,
 		pic = "bg_project_oceana_cg5",
-		lua = "LINGYANGZHEYANGCHENGJIHUA10"
+		desc = "去室外运动吧！I"
 	}
 	pg.base.child2_memory[106] = {
-		desc = "去室外运动吧！II",
+		lua = "LINGYANGZHEYANGCHENGJIHUA11",
 		character = 1,
 		id = 106,
 		pic = "bg_project_oceana_cg6",
-		lua = "LINGYANGZHEYANGCHENGJIHUA11"
+		desc = "去室外运动吧！II"
 	}
 	pg.base.child2_memory[107] = {
-		desc = "课余生活？I",
+		lua = "LINGYANGZHEYANGCHENGJIHUA12",
 		character = 1,
 		id = 107,
 		pic = "bg_project_oceana_cg7",
-		lua = "LINGYANGZHEYANGCHENGJIHUA12"
+		desc = "课余生活？I"
 	}
 	pg.base.child2_memory[108] = {
-		desc = "课余生活？II",
+		lua = "LINGYANGZHEYANGCHENGJIHUA13",
 		character = 1,
 		id = 108,
 		pic = "bg_project_oceana_cg7",
-		lua = "LINGYANGZHEYANGCHENGJIHUA13"
+		desc = "课余生活？II"
 	}
 	pg.base.child2_memory[109] = {
-		desc = "充实的陪伴时光！I",
+		lua = "LINGYANGZHEYANGCHENGJIHUA14",
 		character = 1,
 		id = 109,
 		pic = "bg_project_oceana_cg8",
-		lua = "LINGYANGZHEYANGCHENGJIHUA14"
+		desc = "充实的陪伴时光！I"
 	}
 	pg.base.child2_memory[110] = {
-		desc = "充实的陪伴时光！II",
+		lua = "LINGYANGZHEYANGCHENGJIHUA15",
 		character = 1,
 		id = 110,
 		pic = "bg_project_oceana_cg9",
-		lua = "LINGYANGZHEYANGCHENGJIHUA15"
+		desc = "充实的陪伴时光！II"
 	}
 	pg.base.child2_memory[111] = {
-		desc = "平衡大师？",
+		lua = "LINGYANGZHEYANGCHENGJIHUA16",
 		character = 1,
 		id = 111,
 		pic = "bg_project_oceana_cg10",
-		lua = "LINGYANGZHEYANGCHENGJIHUA16"
+		desc = "平衡大师？"
 	}
 	pg.base.child2_memory[112] = {
-		desc = "整理旧物",
+		lua = "LINGYANGZHEYANGCHENGJIHUA17",
 		character = 1,
 		id = 112,
 		pic = "bg_project_oceana_cg11",
-		lua = "LINGYANGZHEYANGCHENGJIHUA17"
+		desc = "整理旧物"
 	}
 	pg.base.child2_memory[113] = {
-		desc = "球场交锋",
+		lua = "LINGYANGZHEYANGCHENGJIHUA18",
 		character = 1,
 		id = 113,
 		pic = "bg_project_oceana_cg12",
-		lua = "LINGYANGZHEYANGCHENGJIHUA18"
+		desc = "球场交锋"
 	}
 	pg.base.child2_memory[114] = {
-		desc = "少女心事？",
+		lua = "LINGYANGZHEYANGCHENGJIHUA19",
 		character = 1,
 		id = 114,
 		pic = "bg_project_oceana_cg13",
-		lua = "LINGYANGZHEYANGCHENGJIHUA19"
+		desc = "少女心事？"
 	}
 	pg.base.child2_memory[115] = {
-		desc = "未来的方向I",
+		lua = "LINGYANGZHEYANGCHENGJIHUA20",
 		character = 1,
 		id = 115,
 		pic = "bg_project_oceana_cg14",
-		lua = "LINGYANGZHEYANGCHENGJIHUA20"
+		desc = "未来的方向I"
 	}
 	pg.base.child2_memory[116] = {
-		desc = "未来的方向II",
+		lua = "LINGYANGZHEYANGCHENGJIHUA21",
 		character = 1,
 		id = 116,
 		pic = "bg_project_oceana_cg14",
-		lua = "LINGYANGZHEYANGCHENGJIHUA21"
+		desc = "未来的方向II"
 	}
 	pg.base.child2_memory[117] = {
-		desc = "良好的开始",
+		lua = "LINGYANGZHEYANGCHENGJIHUA22",
 		character = 1,
 		id = 117,
 		pic = "bg_project_oceana_cg15",
-		lua = "LINGYANGZHEYANGCHENGJIHUA22"
+		desc = "良好的开始"
 	}
 	pg.base.child2_memory[118] = {
-		desc = "饮料风波",
+		lua = "LINGYANGZHEYANGCHENGJIHUA23",
 		character = 1,
 		id = 118,
 		pic = "bg_project_oceana_cg16",
-		lua = "LINGYANGZHEYANGCHENGJIHUA23"
+		desc = "饮料风波"
 	}
 	pg.base.child2_memory[119] = {
-		desc = "创作之日",
+		lua = "LINGYANGZHEYANGCHENGJIHUA24",
 		character = 1,
 		id = 119,
 		pic = "bg_project_oceana_cg17",
-		lua = "LINGYANGZHEYANGCHENGJIHUA24"
+		desc = "创作之日"
 	}
 	pg.base.child2_memory[120] = {
-		desc = "美食的秘密配方",
+		lua = "LINGYANGZHEYANGCHENGJIHUA25",
 		character = 1,
 		id = 120,
 		pic = "bg_project_oceana_cg18",
-		lua = "LINGYANGZHEYANGCHENGJIHUA25"
+		desc = "美食的秘密配方"
 	}
 	pg.base.child2_memory[121] = {
-		desc = "两人的生活",
+		lua = "LINGYANGZHEYANGCHENGJIHUA26",
 		character = 1,
 		id = 121,
 		pic = "bg_project_oceana_cg19",
-		lua = "LINGYANGZHEYANGCHENGJIHUA26"
+		desc = "两人的生活"
 	}
 	pg.base.child2_memory[122] = {
-		desc = "深夜的努力",
+		lua = "LINGYANGZHEYANGCHENGJIHUA27",
 		character = 1,
 		id = 122,
 		pic = "bg_project_oceana_cg20",
-		lua = "LINGYANGZHEYANGCHENGJIHUA27"
+		desc = "深夜的努力"
 	}
 	pg.base.child2_memory[123] = {
-		desc = "认真的她",
+		lua = "LINGYANGZHEYANGCHENGJIHUA28",
 		character = 1,
 		id = 123,
 		pic = "bg_project_oceana_cg21",
-		lua = "LINGYANGZHEYANGCHENGJIHUA28"
+		desc = "认真的她"
 	}
 	pg.base.child2_memory[124] = {
-		desc = "有你的未来I",
+		lua = "LINGYANGZHEYANGCHENGJIHUA29",
 		character = 1,
 		id = 124,
 		pic = "bg_project_oceana_cg22",
-		lua = "LINGYANGZHEYANGCHENGJIHUA29"
+		desc = "有你的未来I"
 	}
 	pg.base.child2_memory[125] = {
-		desc = "有你的未来II",
+		lua = "LINGYANGZHEYANGCHENGJIHUA30",
 		character = 1,
 		id = 125,
 		pic = "bg_project_oceana_cg22",
-		lua = "LINGYANGZHEYANGCHENGJIHUA30"
+		desc = "有你的未来II"
 	}
 	pg.base.child2_memory[201] = {
-		desc = "探索者养成计划，启动！",
+		lua = "TANSUOZHEYANGCHENGJIHUA1",
 		character = 2,
 		id = 201,
 		pic = "bg_project_explorer_cg33",
-		lua = "TANSUOZHEYANGCHENGJIHUA1"
+		desc = "探索者养成计划，启动！"
 	}
 	pg.base.child2_memory[202] = {
-		desc = "青涩的上学日",
+		lua = "TANSUOZHEYANGCHENGJIHUA3",
 		character = 2,
 		id = 202,
 		pic = "bg_project_explorer_cg38",
-		lua = "TANSUOZHEYANGCHENGJIHUA3"
+		desc = "青涩的上学日"
 	}
 	pg.base.child2_memory[203] = {
-		desc = "旋转木马",
+		lua = "TANSUOZHEYANGCHENGJIHUA4",
 		character = 2,
 		id = 203,
 		pic = "bg_project_explorer_cg36",
-		lua = "TANSUOZHEYANGCHENGJIHUA4"
+		desc = "旋转木马"
 	}
 	pg.base.child2_memory[204] = {
-		desc = "冬日暖意",
+		lua = "TANSUOZHEYANGCHENGJIHUA5",
 		character = 2,
 		id = 204,
 		pic = "bg_project_explorer_cg37",
-		lua = "TANSUOZHEYANGCHENGJIHUA5"
+		desc = "冬日暖意"
 	}
 	pg.base.child2_memory[205] = {
-		desc = "与小兔子们的一日",
+		lua = "TANSUOZHEYANGCHENGJIHUA6",
 		character = 2,
 		id = 205,
 		pic = "bg_project_explorer_cg34",
-		lua = "TANSUOZHEYANGCHENGJIHUA6"
+		desc = "与小兔子们的一日"
 	}
 	pg.base.child2_memory[206] = {
-		desc = "花树之下",
+		lua = "TANSUOZHEYANGCHENGJIHUA7",
 		character = 2,
 		id = 206,
 		pic = "bg_project_explorer_cg35",
-		lua = "TANSUOZHEYANGCHENGJIHUA7"
+		desc = "花树之下"
 	}
 	pg.base.child2_memory[207] = {
-		desc = "秋千上的约定",
+		lua = "TANSUOZHEYANGCHENGJIHUA8",
 		character = 2,
 		id = 207,
 		pic = "bg_project_explorer_cg39",
-		lua = "TANSUOZHEYANGCHENGJIHUA8"
+		desc = "秋千上的约定"
 	}
 	pg.base.child2_memory[208] = {
-		desc = "轻盈的期望I",
+		lua = "TANSUOZHEYANGCHENGJIHUA9",
 		character = 2,
 		id = 208,
 		pic = "bg_project_explorer_cg9",
-		lua = "TANSUOZHEYANGCHENGJIHUA9"
+		desc = "轻盈的期望I"
 	}
 	pg.base.child2_memory[209] = {
-		desc = "轻盈的期望II",
+		lua = "TANSUOZHEYANGCHENGJIHUA10",
 		character = 2,
 		id = 209,
 		pic = "bg_project_explorer_cg9",
-		lua = "TANSUOZHEYANGCHENGJIHUA10"
+		desc = "轻盈的期望II"
 	}
 	pg.base.child2_memory[210] = {
-		desc = "清凉水花大作战",
+		lua = "TANSUOZHEYANGCHENGJIHUA11",
 		character = 2,
 		id = 210,
 		pic = "bg_project_explorer_cg2",
-		lua = "TANSUOZHEYANGCHENGJIHUA11"
+		desc = "清凉水花大作战"
 	}
 	pg.base.child2_memory[211] = {
-		desc = "独角仙的味道",
+		lua = "TANSUOZHEYANGCHENGJIHUA12",
 		character = 2,
 		id = 211,
 		pic = "bg_project_explorer_cg6",
-		lua = "TANSUOZHEYANGCHENGJIHUA12"
+		desc = "独角仙的味道"
 	}
 	pg.base.child2_memory[212] = {
-		desc = "深夜的修补时光",
+		lua = "TANSUOZHEYANGCHENGJIHUA13",
 		character = 2,
 		id = 212,
 		pic = "bg_project_explorer_cg7",
-		lua = "TANSUOZHEYANGCHENGJIHUA13"
+		desc = "深夜的修补时光"
 	}
 	pg.base.child2_memory[213] = {
-		desc = "画下的光景",
+		lua = "TANSUOZHEYANGCHENGJIHUA14",
 		character = 2,
 		id = 213,
 		pic = "bg_project_explorer_cg1",
-		lua = "TANSUOZHEYANGCHENGJIHUA14"
+		desc = "画下的光景"
 	}
 	pg.base.child2_memory[214] = {
-		desc = "于细雨中",
+		lua = "TANSUOZHEYANGCHENGJIHUA15",
 		character = 2,
 		id = 214,
 		pic = "bg_project_explorer_cg4",
-		lua = "TANSUOZHEYANGCHENGJIHUA15"
+		desc = "于细雨中"
 	}
 	pg.base.child2_memory[215] = {
-		desc = "留下这美丽雪天",
+		lua = "TANSUOZHEYANGCHENGJIHUA16",
 		character = 2,
 		id = 215,
 		pic = "bg_project_explorer_cg3",
-		lua = "TANSUOZHEYANGCHENGJIHUA16"
+		desc = "留下这美丽雪天"
 	}
 	pg.base.child2_memory[216] = {
-		desc = "见习大副日志",
+		lua = "TANSUOZHEYANGCHENGJIHUA17",
 		character = 2,
 		id = 216,
 		pic = "bg_project_explorer_cg5",
-		lua = "TANSUOZHEYANGCHENGJIHUA17"
+		desc = "见习大副日志"
 	}
 	pg.base.child2_memory[217] = {
-		desc = "与最爱的你，奔赴明日I",
+		lua = "TANSUOZHEYANGCHENGJIHUA18",
 		character = 2,
 		id = 217,
 		pic = "bg_project_explorer_cg8",
-		lua = "TANSUOZHEYANGCHENGJIHUA18"
+		desc = "与最爱的你，奔赴明日I"
 	}
 	pg.base.child2_memory[218] = {
-		desc = "与最爱的你，奔赴明日II",
+		lua = "TANSUOZHEYANGCHENGJIHUA19",
 		character = 2,
 		id = 218,
 		pic = "bg_project_explorer_cg8",
-		lua = "TANSUOZHEYANGCHENGJIHUA19"
+		desc = "与最爱的你，奔赴明日II"
 	}
 	pg.base.child2_memory[219] = {
-		desc = "衣柜大换新I",
+		lua = "TANSUOZHEYANGCHENGJIHUA20",
 		character = 2,
 		id = 219,
 		pic = "bg_project_explorer_cg30",
-		lua = "TANSUOZHEYANGCHENGJIHUA20"
+		desc = "衣柜大换新I"
 	}
 	pg.base.child2_memory[220] = {
-		desc = "衣柜大换新II",
+		lua = "TANSUOZHEYANGCHENGJIHUA21",
 		character = 2,
 		id = 220,
 		pic = "bg_project_explorer_cg30",
-		lua = "TANSUOZHEYANGCHENGJIHUA21"
+		desc = "衣柜大换新II"
 	}
 	pg.base.child2_memory[221] = {
-		desc = "少女的秘密",
+		lua = "TANSUOZHEYANGCHENGJIHUA22",
 		character = 2,
 		id = 221,
 		pic = "bg_project_explorer_cg27",
-		lua = "TANSUOZHEYANGCHENGJIHUA22"
+		desc = "少女的秘密"
 	}
 	pg.base.child2_memory[222] = {
-		desc = "心映琳琅",
+		lua = "TANSUOZHEYANGCHENGJIHUA23",
 		character = 2,
 		id = 222,
 		pic = "bg_project_explorer_cg29",
-		lua = "TANSUOZHEYANGCHENGJIHUA23"
+		desc = "心映琳琅"
 	}
 	pg.base.child2_memory[223] = {
-		desc = "弦上之意",
+		lua = "TANSUOZHEYANGCHENGJIHUA24",
 		character = 2,
 		id = 223,
 		pic = "bg_project_explorer_cg28",
-		lua = "TANSUOZHEYANGCHENGJIHUA24"
+		desc = "弦上之意"
 	}
 	pg.base.child2_memory[224] = {
-		desc = "甜蜜分享",
+		lua = "TANSUOZHEYANGCHENGJIHUA25",
 		character = 2,
 		id = 224,
 		pic = "bg_project_explorer_cg24",
-		lua = "TANSUOZHEYANGCHENGJIHUA25"
+		desc = "甜蜜分享"
 	}
 	pg.base.child2_memory[225] = {
-		desc = "定格的春天",
+		lua = "TANSUOZHEYANGCHENGJIHUA26",
 		character = 2,
 		id = 225,
 		pic = "bg_project_explorer_cg25",
-		lua = "TANSUOZHEYANGCHENGJIHUA26"
+		desc = "定格的春天"
 	}
 	pg.base.child2_memory[226] = {
-		desc = "占卜初体验",
+		lua = "TANSUOZHEYANGCHENGJIHUA27",
 		character = 2,
 		id = 226,
 		pic = "bg_project_explorer_cg26",
-		lua = "TANSUOZHEYANGCHENGJIHUA27"
+		desc = "占卜初体验"
 	}
 	pg.base.child2_memory[227] = {
-		desc = "伴你同行I",
+		lua = "TANSUOZHEYANGCHENGJIHUA28",
 		character = 2,
 		id = 227,
 		pic = "bg_project_explorer_cg31",
-		lua = "TANSUOZHEYANGCHENGJIHUA28"
+		desc = "伴你同行I"
 	}
 	pg.base.child2_memory[228] = {
-		desc = "伴你同行II",
+		lua = "TANSUOZHEYANGCHENGJIHUA29",
 		character = 2,
 		id = 228,
 		pic = "bg_project_explorer_cg31",
-		lua = "TANSUOZHEYANGCHENGJIHUA29"
+		desc = "伴你同行II"
 	}
 	pg.base.child2_memory[229] = {
-		desc = "新的起点",
+		lua = "TANSUOZHEYANGCHENGJIHUA30",
 		character = 2,
 		id = 229,
 		pic = "bg_project_explorer_cg32",
-		lua = "TANSUOZHEYANGCHENGJIHUA30"
+		desc = "新的起点"
 	}
 end)()

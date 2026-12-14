@@ -13,9 +13,9 @@ return {
 			style = {
 				text = "指挥官，请先前往生活区",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
@@ -36,9 +36,9 @@ return {
 			style = {
 				text = "岛屿计划现已开启，指挥官可随时前往岛屿开发区",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 200,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}

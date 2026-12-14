@@ -18,8 +18,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 115206,
-				time = 10,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				time = 10
 			}
 		},
 		{
@@ -29,10 +29,10 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				quota = 1,
 				time = 3,
-				target = "TargetSelf",
 				skill_id = 115200,
+				quota = 1,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -56,12 +56,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 115200,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 115200,
+	color = "red",
 	icon = 115200,
 	last_effect = ""
 }

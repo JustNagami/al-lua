@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 15,
-				skill_id = 60660
+				skill_id = 60660,
+				time = 15
 			}
 		}
 	},
@@ -25,12 +25,12 @@ return {
 	desc_get = "",
 	name = "高速速运无人机",
 	init_effect = "",
+	id = 60660,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 60660,
+	color = "red",
 	icon = 60660,
 	last_effect = ""
 }

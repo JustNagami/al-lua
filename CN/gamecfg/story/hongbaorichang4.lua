@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "HONGBAORICHANG4",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "HONGBAORICHANG4",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"各自的春节\n\n<size=45>四 和乐融融的春节</size>",
@@ -19,16 +19,16 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_night",
 			dir = 1,
 			bgmDelay = 2,
+			bgName = "bg_night",
 			bgm = "story-china",
 			actor = 399041,
 			nameColor = "#a9f548",
 			say = "唔…这件衣服…果然还是不太好穿呢…特别是背后…",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -72,8 +72,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_night",
-			actor = 399041,
 			dir = 1,
+			actor = 399041,
 			nameColor = "#a9f548",
 			say = "嘻嘻~谢谢你，帮大忙了呢，{namecode:46}~",
 			typewriter = {
@@ -118,15 +118,15 @@ return {
 			}
 		},
 		{
-			actor = 502010,
 			side = 2,
 			bgName = "star_level_bg_128",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 502010,
+			nameColor = "#a9f548",
 			say = "感谢各位，还有指挥官来参加东煌主办的春节晚会~",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -151,10 +151,10 @@ return {
 			}
 		},
 		{
-			actor = 502030,
 			actorName = "平海&宁海",
-			bgName = "star_level_bg_128",
 			side = 0,
+			bgName = "star_level_bg_128",
+			actor = 502030,
 			dir = 1,
 			hideOther = true,
 			nameColor = "#a9f548",
@@ -183,14 +183,14 @@ return {
 			}
 		},
 		{
-			actor = 501010,
+			say = "给各位拜年啦！",
 			side = 2,
 			bgName = "star_level_bg_128",
-			nameColor = "#a9f548",
+			actor = 501010,
 			dir = 1,
+			nameColor = "#a9f548",
 			hideOther = true,
 			actorName = "鞍山&抚顺&长春&太原",
-			say = "给各位拜年啦！",
 			actorPosition = {
 				x = -750,
 				y = 0
@@ -225,11 +225,11 @@ return {
 			}
 		},
 		{
-			actor = 502010,
 			side = 2,
 			bgName = "star_level_bg_128",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 502010,
+			nameColor = "#a9f548",
 			say = "还要特别感谢{namecode:71}的支援呢，果然办宴会还是{namecode:71}最有经验啊~",
 			effects = {
 				{
@@ -250,8 +250,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_128",
-			actor = 304022,
 			dir = 1,
+			actor = 304022,
 			nameColor = "#a9f548",
 			say = "举手之劳罢了~看到大家在宴会上开心，我就很满足了~",
 			typewriter = {
@@ -360,13 +360,13 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
 			bgName = "star_level_bg_128",
+			side = 2,
+			dir = 1,
 			say = "不仅限于东煌，各个阵营都带来了或是精彩、或是有趣的表演，确实是场热闹无比的春节晚会，而最后……",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -391,13 +391,13 @@ return {
 			}
 		},
 		{
-			actor = 502010,
 			side = 2,
 			bgName = "star_level_bg_128",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "谢谢各位的精彩演出~接下来就进入压轴的环节——",
 			soundeffect = "event:/battle/firework",
+			actor = 502010,
+			nameColor = "#a9f548",
+			say = "谢谢各位的精彩演出~接下来就进入压轴的环节——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -444,11 +444,11 @@ return {
 			}
 		},
 		{
-			hideOther = true,
 			actorName = "众人",
-			bgName = "star_level_bg_128",
 			side = 2,
+			bgName = "star_level_bg_128",
 			dir = 1,
+			hideOther = true,
 			nameColor = "#a9f548",
 			say = "(热烈鼓掌)",
 			typewriter = {
@@ -491,15 +491,15 @@ return {
 			}
 		},
 		{
-			say = "几天后，重樱本岛",
 			side = 2,
 			bgName = "star_level_bg_129",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "newyear2",
+			say = "几天后，重樱本岛",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

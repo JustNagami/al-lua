@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN27",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN27",
 	fadein = 1.5,
 	scripts = {
 		{
 			portrait = 107090,
 			side = 2,
+			actorName = "一本正经的后辈KP",
 			bgName = "star_level_bg_515",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
 			bgm = "xinnong-3",
-			actorName = "一本正经的后辈KP",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "女仆长带着决绝的背影离开了。门外嘈杂的响声更盛，但是你很清楚她拖延不了多久。",
 			typewriter = {
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -534,11 +534,11 @@ return {
 		{
 			portrait = 502070,
 			side = 2,
+			actorName = "文学少女KP",
 			bgName = "star_level_bg_130",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
 			bgm = "theme-shallowoftheworld",
-			actorName = "文学少女KP",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "提灯在黑暗中发出微弱的光芒，不知走了多久，你终于到达了一个石室，一个闪烁着幽光的魔法阵出现在你的眼前。",
 			typewriter = {
@@ -546,17 +546,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -782,9 +782,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_130",
 			factiontag = "有疑问找{namecode:428:欧根}",
-			nameColor = "#A9F548FF",
-			optionFlag = 3,
 			actorName = "代理KP",
+			optionFlag = 3,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在喊出这句口号的下个瞬间，你的内心突然浮现出了一丝悲凉。",
 			typewriter = {
@@ -797,9 +797,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_130",
 			factiontag = "有疑问找{namecode:428:欧根}",
-			nameColor = "#A9F548FF",
-			optionFlag = 3,
 			actorName = "代理KP",
+			optionFlag = 3,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "既然布莱克勋爵才是一系列事件的元凶，那事件结束后还能否成功拿到委托费？你为此深感忧虑。",
 			typewriter = {
@@ -812,9 +812,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_130",
 			factiontag = "有疑问找{namecode:428:欧根}",
-			nameColor = "#A9F548FF",
-			optionFlag = 3,
 			actorName = "代理KP",
+			optionFlag = 3,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不过，这点小事，并不会动摇你钢铁般的意志，对吧？",
 			typewriter = {
@@ -923,11 +923,11 @@ return {
 		{
 			portrait = 502070,
 			side = 2,
+			actorName = "文学少女KP",
 			bgName = "star_level_bg_161",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
 			bgm = "story-richang-10",
-			actorName = "文学少女KP",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "最后，你找到了密室里的出口，离开了莱顿城堡。",
 			typewriter = {
@@ -935,17 +935,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1149,8 +1149,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -1160,8 +1160,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			effects = {
 				{
 					active = true,

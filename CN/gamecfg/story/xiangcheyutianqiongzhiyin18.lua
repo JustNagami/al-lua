@@ -4,16 +4,16 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
 			spacing = 30,
-			asideType = 4,
-			rectAlpha = 0,
 			blackBg = true,
 			bgm = "story-date-light",
+			mode = 1,
+			asideType = 4,
+			rectAlpha = 0,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -33,9 +33,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_604",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_604",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -75,12 +75,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_tianqiong_4",
+			bgm = "story-dailyfuture-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "安洁在今天终于来了！",
-			bgm = "story-dailyfuture-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -90,8 +90,8 @@ return {
 				3
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -99,8 +99,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "不仅如此，她还看上去“气势汹汹”地带来了大批舰船随行。",
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "数量比整个安克雷奇市的驻防舰队总量还要多。",
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "怎么说呢——嗯，不愧是安洁。",
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "由于她在抵达后有一些不得不先去处理的要事，所以我们将会面时间约到了傍晚。",
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_4",
 			hidePaintObj = true,
 			say = "又由于众人高涨的热情，所以这场会面变为了一场计划由傍晚一直持续到午夜的大聚会。",
@@ -154,27 +154,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_570",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_570",
 			say = "来到山间别墅后，列克星敦立刻兴致勃勃地加入了厨房烹饪组。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -182,8 +182,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "她还撺掇我去把酒吧吧台占领下来开始调酒业务。",
@@ -193,8 +193,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "可惜——关于这部分技能的碎片目前还没能回来。",
@@ -204,8 +204,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "所以我在半推半就下承担了一项光荣而艰巨的任务——“迎宾”。",
@@ -215,27 +215,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_133",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_133",
 			say = "院落中人头攒动，一副副面孔来来往往。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_133",
 			hidePaintObj = true,
 			say = "其中有不少熟悉的面孔。",
@@ -254,8 +254,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_133",
 			hidePaintObj = true,
 			say = "比如孟菲斯、女灶神、{namecode:39:神通}、{namecode:180:霞}等人。",
@@ -265,8 +265,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_133",
 			hidePaintObj = true,
 			say = "又比如威廉·D·波特、帕萨迪纳、科本斯和克拉伦斯·K·布朗森等人。",
@@ -276,8 +276,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_133",
 			hidePaintObj = true,
 			say = "当然了，作为本地驻防舰队，她们能够在今天参与聚会还要感谢安洁大手一挥征用了海洛芬特和麦纪莎暂时代替她们的职责。",
@@ -287,8 +287,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_133",
 			hidePaintObj = true,
 			say = "也有一些陌生的面孔。",
@@ -298,8 +298,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_133",
 			hidePaintObj = true,
 			say = "比如大黄蜂·META、杜威·META、克利夫兰·META、埃塞克斯·META。",
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_133",
 			hidePaintObj = true,
 			say = "还有一位极其特殊的，很难简单用熟悉和陌生来划分的人。",
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_133",
 			hidePaintObj = true,
 			say = "在她阻止了那差点砍下的一刀后，时隔多年，我再次见到了企业·META。",
@@ -331,30 +331,30 @@ return {
 			}
 		},
 		{
-			actor = 900072,
 			nameColor = "#FFC960",
-			bgName = "star_level_bg_133",
-			hidePaintObj = true,
-			actorName = "企业·META",
 			side = 2,
-			say = "……竟然是你在门口站岗？",
+			bgName = "star_level_bg_133",
 			bgm = "story-weimu-link",
+			actor = 900072,
+			actorName = "企业·META",
+			hidePaintObj = true,
+			say = "……竟然是你在门口站岗？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -609,28 +609,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_571",
+			bgm = "story-dailyfuture-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "安洁因为一些事务的耽误，一直到晚饭时分才脱身赶回来。",
-			bgm = "story-dailyfuture-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -638,8 +638,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_571",
 			hidePaintObj = true,
 			say = "一片欢声笑语中，我再次见到了安洁。",
@@ -649,8 +649,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_571",
 			hidePaintObj = true,
 			say = "自由的，不受「牢笼」束缚的安洁。",
@@ -699,8 +699,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_571",
 			hidePaintObj = true,
 			say = "我还是第一次知道安洁酒量居然这么差。",
@@ -765,10 +765,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_571",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "收到~",
 			typewriter = {
 				speed = 0.05,
@@ -958,8 +958,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_571",
 			hidePaintObj = true,
 			say = "安洁抛来了一个得意的眼神。",

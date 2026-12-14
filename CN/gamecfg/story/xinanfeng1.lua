@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "XINANFENG1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "XINANFENG1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"西南风，全速前进！\n\n<size=45>一　西南风想当秘书舰</size>",
@@ -17,14 +17,14 @@ return {
 			}
 		},
 		{
-			bgm = "story-1",
+			say = "某日的指挥室",
 			side = 2,
 			bgName = "bg_story_task",
 			bgmDelay = 2,
-			say = "某日的指挥室",
+			bgm = "story-1",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -48,10 +48,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，这就是今天最后的文件了，请您审阅后签字~",
 			painting = {
 				alpha = 0.3,
@@ -75,10 +75,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼哼~有我利托里奥亲自出马，工作效率会提高自然是理所当然的。",
 			painting = {
 				alpha = 0.3,
@@ -90,12 +90,12 @@ return {
 			}
 		},
 		{
-			actor = 605020,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 605020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么我就先回去了，祝难得早下班的指挥官能度过一个舒适的夜晚哦~",
 			painting = {
 				alpha = 0.3,
@@ -119,10 +119,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官！Ciao！",
 			painting = {
 				alpha = 0.3,
@@ -137,10 +137,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咦，利托里奥大人也在么！太好了！",
 			painting = {
 				alpha = 0.3,
@@ -152,8 +152,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -165,10 +165,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这不是西南风吗？太好了是指……？",
 			painting = {
 				alpha = 0.3,
@@ -183,10 +183,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 601050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，利托里奥大人，我也想当秘书舰！",
 			painting = {
 				alpha = 0.3,
@@ -211,9 +211,9 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			optionFlag = 1,
-			dir = 1,
 			blackBg = true,
+			dir = 1,
+			optionFlag = 1,
 			actor = 601050,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -228,9 +228,9 @@ return {
 			}
 		},
 		{
-			optionFlag = 2,
 			side = 2,
 			bgName = "bg_story_task",
+			optionFlag = 2,
 			say = "今天工作结束的比较早，之后陪西南风出去玩玩吧——",
 			typewriter = {
 				speed = 0.05,
@@ -295,9 +295,9 @@ return {
 			}
 		},
 		{
-			optionFlag = 2,
 			side = 2,
 			bgName = "bg_story_task",
+			optionFlag = 2,
 			say = "西南风掏出了一张被密密麻麻的笔记覆盖的信纸。",
 			typewriter = {
 				speed = 0.05,
@@ -305,9 +305,9 @@ return {
 			}
 		},
 		{
-			optionFlag = 2,
 			side = 2,
 			bgName = "bg_story_task",
+			optionFlag = 2,
 			say = "嗯……不愧出自西北风之手，写得十分细致。",
 			typewriter = {
 				speed = 0.05,
@@ -372,13 +372,13 @@ return {
 			}
 		},
 		{
-			actor = 605020,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 605020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "人不可貌相，不试试看怎么知道合适不合适呢~",
 			painting = {
 				alpha = 0.3,
@@ -390,9 +390,9 @@ return {
 			}
 		},
 		{
-			optionFlag = 2,
 			side = 2,
 			bgName = "bg_story_task",
+			optionFlag = 2,
 			say = "话虽如此————",
 			typewriter = {
 				speed = 0.05,
@@ -419,8 +419,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -429,9 +429,9 @@ return {
 			}
 		},
 		{
-			optionFlag = 2,
 			side = 2,
 			bgName = "bg_story_task",
+			optionFlag = 2,
 			say = "既然如此————",
 			typewriter = {
 				speed = 0.05,
@@ -445,13 +445,13 @@ return {
 			}
 		},
 		{
-			actor = 601050,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 3,
+			actor = 601050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好耶——！谢谢指挥官~！西南风会努力的！",
 			painting = {
 				alpha = 0.3,
@@ -482,9 +482,9 @@ return {
 			}
 		},
 		{
-			optionFlag = 3,
 			side = 2,
 			bgName = "bg_story_task",
+			optionFlag = 3,
 			say = "得到确认回复的西南风如同一阵风一般跑出了指挥室。",
 			typewriter = {
 				speed = 0.05,
@@ -549,10 +549,10 @@ return {
 			}
 		},
 		{
-			optionFlag = 3,
+			blackBg = true,
 			side = 2,
 			bgName = "bg_story_task",
-			blackBg = true,
+			optionFlag = 3,
 			say = "做秘书舰的西南风……感觉接下来要热闹一阵子了。",
 			typewriter = {
 				speed = 0.05,

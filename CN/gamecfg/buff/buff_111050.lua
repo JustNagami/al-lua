@@ -6,11 +6,11 @@ return {
 				"onBulletHitBefore"
 			},
 			arg_list = {
-				skill_id = 111050,
+				target = "TargetSelf",
 				initialCD = true,
 				time = 8,
 				rant = 400,
-				target = "TargetSelf"
+				skill_id = 111050
 			}
 		},
 		{
@@ -20,8 +20,8 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 0.3,
-				target = "TargetSelf",
 				skill_id = 111051,
+				target = "TargetSelf",
 				quota = 1
 			}
 		}
@@ -34,11 +34,11 @@ return {
 					"onBulletHitBefore"
 				},
 				arg_list = {
-					skill_id = 111050,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 8,
 					rant = 400,
-					target = "TargetSelf"
+					skill_id = 111050
 				}
 			},
 			{
@@ -48,8 +48,8 @@ return {
 				},
 				arg_list = {
 					hpUpperBound = 0.3,
-					target = "TargetSelf",
 					skill_id = 111051,
+					target = "TargetSelf",
 					quota = 1
 				}
 			}
@@ -63,11 +63,11 @@ return {
 					"onBulletHitBefore"
 				},
 				arg_list = {
-					skill_id = 111050,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 8,
 					rant = 460,
-					target = "TargetSelf"
+					skill_id = 111050
 				}
 			},
 			{
@@ -77,8 +77,8 @@ return {
 				},
 				arg_list = {
 					hpUpperBound = 0.3,
-					target = "TargetSelf",
 					skill_id = 111051,
+					target = "TargetSelf",
 					quota = 1
 				}
 			}
@@ -92,11 +92,11 @@ return {
 					"onBulletHitBefore"
 				},
 				arg_list = {
-					skill_id = 111050,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 8,
 					rant = 520,
-					target = "TargetSelf"
+					skill_id = 111050
 				}
 			},
 			{
@@ -106,8 +106,8 @@ return {
 				},
 				arg_list = {
 					hpUpperBound = 0.3,
-					target = "TargetSelf",
 					skill_id = 111051,
+					target = "TargetSelf",
 					quota = 1
 				}
 			}
@@ -121,11 +121,11 @@ return {
 					"onBulletHitBefore"
 				},
 				arg_list = {
-					skill_id = 111050,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 8,
 					rant = 600,
-					target = "TargetSelf"
+					skill_id = 111050
 				}
 			},
 			{
@@ -135,8 +135,8 @@ return {
 				},
 				arg_list = {
 					hpUpperBound = 0.3,
-					target = "TargetSelf",
 					skill_id = 111051,
+					target = "TargetSelf",
 					quota = 1
 				}
 			}
@@ -150,11 +150,11 @@ return {
 					"onBulletHitBefore"
 				},
 				arg_list = {
-					skill_id = 111050,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 8,
 					rant = 660,
-					target = "TargetSelf"
+					skill_id = 111050
 				}
 			},
 			{
@@ -164,8 +164,8 @@ return {
 				},
 				arg_list = {
 					hpUpperBound = 0.3,
-					target = "TargetSelf",
 					skill_id = 111051,
+					target = "TargetSelf",
 					quota = 1
 				}
 			}
@@ -179,11 +179,11 @@ return {
 					"onBulletHitBefore"
 				},
 				arg_list = {
-					skill_id = 111050,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 8,
 					rant = 720,
-					target = "TargetSelf"
+					skill_id = 111050
 				}
 			},
 			{
@@ -193,8 +193,8 @@ return {
 				},
 				arg_list = {
 					hpUpperBound = 0.3,
-					target = "TargetSelf",
 					skill_id = 111051,
+					target = "TargetSelf",
 					quota = 1
 				}
 			}
@@ -208,11 +208,11 @@ return {
 					"onBulletHitBefore"
 				},
 				arg_list = {
-					skill_id = 111050,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 8,
 					rant = 800,
-					target = "TargetSelf"
+					skill_id = 111050
 				}
 			},
 			{
@@ -222,8 +222,8 @@ return {
 				},
 				arg_list = {
 					hpUpperBound = 0.3,
-					target = "TargetSelf",
 					skill_id = 111051,
+					target = "TargetSelf",
 					quota = 1
 				}
 			}
@@ -237,11 +237,11 @@ return {
 					"onBulletHitBefore"
 				},
 				arg_list = {
-					skill_id = 111050,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 8,
 					rant = 860,
-					target = "TargetSelf"
+					skill_id = 111050
 				}
 			},
 			{
@@ -251,8 +251,8 @@ return {
 				},
 				arg_list = {
 					hpUpperBound = 0.3,
-					target = "TargetSelf",
 					skill_id = 111051,
+					target = "TargetSelf",
 					quota = 1
 				}
 			}
@@ -266,11 +266,11 @@ return {
 					"onBulletHitBefore"
 				},
 				arg_list = {
-					skill_id = 111050,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 8,
 					rant = 920,
-					target = "TargetSelf"
+					skill_id = 111050
 				}
 			},
 			{
@@ -280,8 +280,8 @@ return {
 				},
 				arg_list = {
 					hpUpperBound = 0.3,
-					target = "TargetSelf",
 					skill_id = 111051,
+					target = "TargetSelf",
 					quota = 1
 				}
 			}
@@ -295,11 +295,11 @@ return {
 					"onBulletHitBefore"
 				},
 				arg_list = {
-					skill_id = 111050,
+					target = "TargetSelf",
 					initialCD = true,
 					time = 8,
 					rant = 1000,
-					target = "TargetSelf"
+					skill_id = 111050
 				}
 			},
 			{
@@ -309,8 +309,8 @@ return {
 				},
 				arg_list = {
 					hpUpperBound = 0.3,
-					target = "TargetSelf",
 					skill_id = 111051,
+					target = "TargetSelf",
 					quota = 1
 				}
 			}
@@ -319,12 +319,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 111050,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 111050,
+	color = "red",
 	icon = 111050,
 	last_effect = ""
 }

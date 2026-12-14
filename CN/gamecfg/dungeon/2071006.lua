@@ -3,8 +3,8 @@ return {
 	stages = {
 		{
 			backGroundStageID = 1,
-			sstageIndex = 1,
 			timeCount = 180,
+			sstageIndex = 1,
 			totalArea = {
 				-70,
 				20,

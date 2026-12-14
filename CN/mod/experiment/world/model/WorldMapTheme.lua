@@ -1,16 +1,16 @@
 local var_0_0 = class("WorldMapTheme", import("...BaseEntity"))
 
 var_0_0.Fields = {
-	sinAngle = "number",
+	angle = "number",
 	cellSpace = "table",
-	fov = "number",
+	sinAngle = "number",
 	offsetx = "number",
 	assetSea = "string",
 	offsetz = "number",
 	cosAngle = "number",
 	offsety = "number",
 	cellSize = "table",
-	angle = "number"
+	fov = "number"
 }
 
 function var_0_0.Setup(arg_1_0, arg_1_1)

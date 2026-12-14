@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			voice = "event:/educate/tb/educate-tb-story-1-11",
+			actorName = "领航员-TB",
 			side = 2,
 			bgName = "bg_project_tb_cg7",
-			nameColor = "#A9F548FF",
 			dir = 1,
 			bgm = "qe-ova-10",
-			actorName = "领航员-TB",
+			voice = "event:/educate/tb/educate-tb-story-1-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我会乖乖听话的……",
 			painting = {
@@ -22,17 +22,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg7",
 			hidePaintObj = true,
 			say = "相比起前段时间，现在的TB已经可以说出更完整的句子了。",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg7",
 			hidePaintObj = true,
 			say = "不过因为会说的句子变长，让她毫无波动起伏的语调显得更违和了。",
@@ -86,32 +86,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "嗯……？",
 			voice = "event:/educate/tb/educate-tb-story-1-12",
-			painting = {
-				alpha = 0.3,
-				time = 1
-			},
-			typewriter = {
-				speed = 0.05,
-				speedUp = 0.01
-			}
-		},
-		{
-			side = 2,
-			actorName = "领航员-TB",
-			bgName = "bg_project_tb_cg7",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "有声音……",
-			voice = "event:/educate/tb/educate-tb-story-1-13",
+			say = "嗯……？",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -122,8 +104,26 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
+			actorName = "领航员-TB",
 			side = 2,
+			bgName = "bg_project_tb_cg7",
+			dir = 1,
+			voice = "event:/educate/tb/educate-tb-story-1-13",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "有声音……",
+			painting = {
+				alpha = 0.3,
+				time = 1
+			},
+			typewriter = {
+				speed = 0.05,
+				speedUp = 0.01
+			}
+		},
+		{
+			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg7",
 			hidePaintObj = true,
 			say = "幼儿园的铃声响了起来。",
@@ -145,14 +145,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "拜拜……？",
 			voice = "event:/educate/tb/educate-tb-story-1-14",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "拜拜……？",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -163,8 +163,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg7",
 			hidePaintObj = true,
 			say = "她学着我的动作晃了晃手掌。",
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg7",
 			hidePaintObj = true,
 			say = "春光和煦，风吹起樱花，萦绕在她身边。",

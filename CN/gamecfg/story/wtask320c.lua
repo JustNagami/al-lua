@@ -1,12 +1,12 @@
 return {
-	id = "WTask320C",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "WTask320C",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "打捞了海域中所有可回收资源，任务完成！",
 			typewriter = {
 				speed = 0.05,

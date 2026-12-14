@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 10881,
-				time = 20,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				time = 20
 			}
 		}
 	},
@@ -22,14 +22,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "LuckyLou",
 	time = 0,
-	color = "red",
+	name = "LuckyLou",
+	init_effect = "",
+	id = 10880,
 	picture = "",
 	desc = "每隔20秒，有$1的概率发动，提高自身$2炮击、装填、机动属性，持续8秒",
 	stack = 1,
-	id = 10880,
+	color = "red",
 	icon = 10880,
 	last_effect = ""
 }

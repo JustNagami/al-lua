@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-amagi-up",
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "轰————！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "story-amagi-up",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "{namecode:91:赤城}·META不顾损伤，肆意爆发着自己的力量。",
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "不过，{namecode:161:天城}却带领舰队逐渐掌握了战斗的主导权。",
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "随着时间推移，战斗的天平已经开始倾斜，{namecode:91:赤城}·META逐渐后继无力了。",
@@ -109,10 +109,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900448,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "咳……这就是你在浴火归来后的力量么。",
 			typewriter = {
 				speed = 0.05,
@@ -123,10 +123,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
+			nameColor = "#FF9B93",
 			actor = 900448,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "……洗涤一切罪恶的火炎，正适合作为我的终结。",
 			typewriter = {
 				speed = 0.05,
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "{namecode:91:赤城}·META周身的黑色气息陡然膨胀，而{namecode:161:天城}的火焰则以更快的速度覆盖上去。",
@@ -145,8 +145,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "而后，黑色气息在火焰的燃烧中逐渐消散。片刻前还不可一世的{namecode:91:赤城}·META，缓缓倒下了。",
@@ -168,8 +168,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "{namecode:161:天城}向着{namecode:91:赤城}·META倒下的方向疾驰而去。",
@@ -179,29 +179,29 @@ return {
 			}
 		},
 		{
-			actor = 307060,
-			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:161:天城}大人……？！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -251,10 +251,10 @@ return {
 			portrait = 900232,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePainting = true,
-			dir = 1,
-			actor = 900232,
 			portraitNoise = true,
+			dir = 1,
+			hidePainting = true,
+			actor = 900232,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（哦？没想到你能看出这一点来。）",
@@ -267,10 +267,10 @@ return {
 			portrait = 900232,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePainting = true,
-			dir = 1,
-			actor = 900232,
 			portraitNoise = true,
+			dir = 1,
+			hidePainting = true,
+			actor = 900232,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（不错，那个META化的状态本来就是伪装出来的，）",
@@ -283,10 +283,10 @@ return {
 			portrait = 900232,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePainting = true,
-			dir = 1,
-			actor = 900232,
 			portraitNoise = true,
+			dir = 1,
+			hidePainting = true,
+			actor = 900232,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（至于技术方法嘛，就和你家海伦娜——）",
@@ -296,8 +296,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "特殊通讯频道",
+			side = 2,
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -326,9 +326,9 @@ return {
 			bgName = "bg_canghongzhiyan_4",
 			portrait = 900315,
 			dir = 1,
+			portraitNoise = true,
 			hidePainting = true,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（抱歉，返航路线计算上需要用到它的力量，我暂时把它抽调走了。）",
@@ -369,9 +369,9 @@ return {
 			bgName = "bg_canghongzhiyan_4",
 			portrait = 900315,
 			dir = 1,
+			portraitNoise = true,
 			hidePainting = true,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（你希望她没事的话，就会没事的。）",
@@ -399,9 +399,9 @@ return {
 			bgName = "bg_canghongzhiyan_4",
 			portrait = 900315,
 			dir = 1,
+			portraitNoise = true,
 			hidePainting = true,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（——{namecode:161:天城}的想法也很重要？）",
@@ -429,9 +429,9 @@ return {
 			bgName = "bg_canghongzhiyan_4",
 			portrait = 900315,
 			dir = 1,
+			portraitNoise = true,
 			hidePainting = true,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（……虽然数据还在统计分析中，不过目前看来一切正常，甚至比预期中还要好，不用担心。）",
@@ -446,9 +446,9 @@ return {
 			bgName = "bg_canghongzhiyan_4",
 			portrait = 900315,
 			dir = 1,
+			portraitNoise = true,
 			hidePainting = true,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（我继续去准备返航的事，先不聊了。）",
@@ -458,8 +458,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "海伦娜单方面结束了这场通话。",

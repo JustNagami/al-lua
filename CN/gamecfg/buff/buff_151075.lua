@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.01
+				number = -0.01,
+				attr = "injureRatio"
 			}
 		},
 		{
@@ -18,8 +18,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = 100
+				number = 100,
+				attr = "attackRating"
 			}
 		},
 		{
@@ -29,8 +29,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = 100
+				number = 100,
+				attr = "dodgeRate"
 			}
 		}
 	},
@@ -43,8 +43,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.01
+					number = -0.01,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -54,8 +54,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 100
+					number = 100,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -65,45 +65,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 100
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "injureRatio",
-					number = -0.02
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "attackRating",
-					number = 200
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach",
-					"onRemove"
-				},
-				arg_list = {
-					attr = "dodgeRate",
-					number = 200
+					number = 100,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -117,8 +80,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.03
+					number = -0.02,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -128,8 +91,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 300
+					number = 200,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -139,8 +102,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 300
+					number = 200,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -154,8 +117,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.04
+					number = -0.03,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -165,8 +128,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 400
+					number = 300,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -176,8 +139,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 400
+					number = 300,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -191,8 +154,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.05
+					number = -0.04,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -202,8 +165,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 500
+					number = 400,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -213,8 +176,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 500
+					number = 400,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -228,8 +191,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.06
+					number = -0.05,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -239,8 +202,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 600
+					number = 500,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -250,8 +213,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 600
+					number = 500,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -265,8 +228,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.07
+					number = -0.06,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -276,8 +239,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 700
+					number = 600,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -287,8 +250,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 700
+					number = 600,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -302,8 +265,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.08
+					number = -0.07,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -313,8 +276,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 800
+					number = 700,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -324,8 +287,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 800
+					number = 700,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -339,8 +302,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.09
+					number = -0.08,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -350,8 +313,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 900
+					number = 800,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -361,8 +324,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 900
+					number = 800,
+					attr = "dodgeRate"
 				}
 			}
 		}
@@ -376,8 +339,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.1
+					number = -0.09,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -387,8 +350,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 1000
+					number = 900,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -398,20 +361,57 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1000
+					number = 900,
+					attr = "dodgeRate"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = -0.1,
+					attr = "injureRatio"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 1000,
+					attr = "attackRating"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach",
+					"onRemove"
+				},
+				arg_list = {
+					number = 1000,
+					attr = "dodgeRate"
+				}
+			}
+		}
+	},
 	time = 0.1,
-	color = "blue",
+	name = "",
+	init_effect = "",
+	id = 151071,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151071,
+	color = "blue",
 	icon = 151070,
 	last_effect = ""
 }

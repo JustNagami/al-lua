@@ -1,12 +1,12 @@
 return {
-	time = 5,
 	name = "紧急回避",
 	init_effect = "jinengchufablue",
-	color = "blue",
+	id = 190013,
+	time = 5,
 	picture = "",
 	desc = "完全闪避",
 	stack = 1,
-	id = 190013,
+	color = "blue",
 	icon = 190010,
 	last_effect = "",
 	blink = {
@@ -25,8 +25,8 @@ return {
 			},
 			arg_list = {
 				group = 190010,
-				attr = "isInvincible",
-				number = 1
+				number = 1,
+				attr = "isInvincible"
 			}
 		}
 	}

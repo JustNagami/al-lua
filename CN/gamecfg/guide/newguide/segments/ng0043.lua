@@ -6,8 +6,8 @@ return {
 			style = {
 				text = "距离投票开始还有时间，再去其他区域逛逛吧！（提示：点击带有！的区域）",
 				mode = 1,
-				posY = 250,
 				dir = -1,
+				posY = 250,
 				posX = -92,
 				uiFunc = function()
 					local var_1_0 = {}

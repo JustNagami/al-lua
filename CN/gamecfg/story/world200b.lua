@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "WORLD200B",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "WORLD200B",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "利维浦港近海·皇家舰队集结地",
 			side = 2,
 			bgName = "bg_port_liwupu",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-richang",
+			say = "利维浦港近海·皇家舰队集结地",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -147,8 +147,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_liwupu",
-			actor = 207050,
 			dir = 1,
+			actor = 207050,
 			nameColor = "#a9f548",
 			say = "不过自由鸢尾会派舰队来有些意外啊，黎塞留那边自己的战况都这么紧张......况且这次和赤色协商她们不也是明确反对的么？",
 			typewriter = {
@@ -180,8 +180,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_liwupu",
-			actor = 207050,
 			dir = 1,
+			actor = 207050,
 			nameColor = "#a9f548",
 			say = "原来如此......黎塞留考虑的很周密呢。",
 			typewriter = {
@@ -197,8 +197,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_port_liwupu",
-			actor = 202190,
 			dir = 1,
+			actor = 202190,
 			nameColor = "#a9f548",
 			say = "现在进行通讯测试。胡德小姐，这里是LD司令部的纽卡斯尔，通讯器的状况没问题吧。",
 			typewriter = {
@@ -214,8 +214,8 @@ return {
 			paintingNoise = false,
 			side = 2,
 			bgName = "bg_port_liwupu",
-			actor = 204030,
 			dir = 1,
+			actor = 204030,
 			nameColor = "#a9f548",
 			say = "嗯，通讯状况良好。要是深入塞壬控制区之后通讯还能维持着这样的状态就好了...",
 			typewriter = {
@@ -231,8 +231,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_port_liwupu",
-			actor = 202190,
 			dir = 1,
+			actor = 202190,
 			nameColor = "#a9f548",
 			say = "我们会尽最大努力支援前方作战的。而且指挥部专门强化了通讯设备，塞壬想要干扰我们也没有以前那么轻松了。",
 			typewriter = {
@@ -248,8 +248,8 @@ return {
 			paintingNoise = false,
 			side = 2,
 			bgName = "bg_port_liwupu",
-			actor = 207050,
 			dir = 1,
+			actor = 207050,
 			nameColor = "#a9f548",
 			say = "这倒是个好消息，以前可没少在通讯干扰方面吃苦头啊。",
 			typewriter = {
@@ -265,8 +265,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_port_liwupu",
-			actor = 202190,
 			dir = 1,
+			actor = 202190,
 			nameColor = "#a9f548",
 			say = "之后将由我在作战中向各位传达司令部的指令。在没有明确指令的时候，胡德小姐可以根据战场情况自由决断。",
 			typewriter = {
@@ -282,8 +282,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_port_liwupu",
-			actor = 202190,
 			dir = 1,
+			actor = 202190,
 			nameColor = "#a9f548",
 			say = "另外...女王陛下那边一旦有了进展，我也会第一时间通知大家。",
 			typewriter = {
@@ -312,11 +312,11 @@ return {
 			}
 		},
 		{
-			actor = 204030,
 			side = 2,
 			bgName = "bg_port_liwupu",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 204030,
+			nameColor = "#a9f548",
 			say = "我宣布，皇家此刻正式开始执行对塞壬大型作战，各舰队按照计划行动，祝各位武运隆昌，天佑女王！",
 			effects = {
 				{

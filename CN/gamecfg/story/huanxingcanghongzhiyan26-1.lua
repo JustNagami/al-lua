@@ -7,26 +7,26 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#FF9B93",
 			side = 2,
+			nameColor = "#FF9B93",
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
-			shakeTime = 3,
-			actorName = "响亮的嚎叫声",
-			say = "嗷呜——————",
 			bgm = "story-amagi-up",
+			actorName = "响亮的嚎叫声",
+			shakeTime = 3,
+			hidePaintObj = true,
+			say = "嗷呜——————",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -34,8 +34,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "chongying_m_boss02",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 2
@@ -58,17 +58,17 @@ return {
 			}
 		},
 		{
-			nameColor = "#FF9B93",
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
-			shakeTime = 3,
+			nameColor = "#FF9B93",
 			actorName = "响亮的嚎叫声",
+			shakeTime = 3,
+			hidePaintObj = true,
 			say = "嗷呜——————",
 			movableNode = {
 				{
-					time = 1000,
 					name = "chongying_m_boss03",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 2
@@ -94,10 +94,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……又有敌人来阻拦了。",
 			typewriter = {
 				speed = 0.05,
@@ -108,10 +108,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "真是的，一波又一波……我们赶时间啊。",
 			typewriter = {
 				speed = 0.05,
@@ -247,17 +247,17 @@ return {
 			}
 		},
 		{
-			nameColor = "#FF9B93",
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
-			shakeTime = 3,
+			nameColor = "#FF9B93",
 			actorName = "响亮的嚎叫声",
+			shakeTime = 3,
+			hidePaintObj = true,
 			say = "嗷呜——————",
 			movableNode = {
 				{
-					time = 1000,
 					name = "chongying_m_boss03",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 2

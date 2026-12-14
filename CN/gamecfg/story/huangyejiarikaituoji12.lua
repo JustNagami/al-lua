@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_164",
+			bgm = "story-richang-westdaily",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "来到泳池时，意外看到了正在这里休息的{namecode:440:腓特烈大帝}。",
-			bgm = "story-richang-westdaily",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,11 +36,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = "login",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "login",
 			say = "我的孩子，此时的相遇就是所谓的缘分么？",
 			typewriter = {
 				speed = 0.05,
@@ -51,11 +51,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "还是说，你来此处，就是为了来见我？",
 			typewriter = {
 				speed = 0.05,
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "{namecode:440:腓特烈大帝}躺在充气床上，用手朝我的方向轻轻拨动着池水。",
@@ -87,12 +87,12 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "呵呵，你看起来确实有些疲倦，来我这里休息一会儿吧。",
 			typewriter = {
 				speed = 0.05,
@@ -103,12 +103,12 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "很好，我的孩子，我喜欢你的这份率直。",
 			typewriter = {
 				speed = 0.05,
@@ -119,12 +119,12 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = "touch",
+			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "touch",
 			say = "作为奖励，到我身边来吧。",
 			typewriter = {
 				speed = 0.05,
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			actor = 499022,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
 			dir = 1,
+			actor = 499022,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "稍微吃点樱桃，喝些饮料，放松一下。",
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "她摇曳着杯中酒红色的液体，面色潮红，金色的双眸中带着湿润的笑意。",
@@ -196,11 +196,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "哦？我的孩子，你是在担心我么……？呵呵……",
 			typewriter = {
 				speed = 0.05,
@@ -211,11 +211,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = "main1",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "main1",
 			say = "无需担心，我并没有醉。",
 			typewriter = {
 				speed = 0.05,
@@ -226,11 +226,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "看，今夜的烟火表演开始了，到我身边来吧，一同欣赏这美景。",
 			typewriter = {
 				speed = 0.05,
@@ -238,8 +238,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "依言走到了她的身边。",
@@ -252,11 +252,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "傻傻地站着做什么？还是不放心么？",
 			typewriter = {
 				speed = 0.05,
@@ -267,11 +267,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "那就试试吧，酒精浓度并不高。",
 			typewriter = {
 				speed = 0.05,
@@ -279,8 +279,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "{namecode:440:腓特烈大帝}朝我递来了高脚杯，上面还印着浅色的唇印。",
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -315,12 +315,12 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "或许有更直接的方式，满足你的欲望，呵呵……",
 			typewriter = {
 				speed = 0.05,
@@ -328,8 +328,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -343,12 +343,12 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "你这是在害羞么？呵呵……",
 			typewriter = {
 				speed = 0.05,
@@ -371,11 +371,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "啊，这里日间阳光太晒，风沙也比我预想中大得多，皮肤敏感才会发红吧。",
 			typewriter = {
 				speed = 0.05,
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "{namecode:440:腓特烈大帝}换了个姿势，身上半透的黑纱摇曳，半遮掩着她白皙的肌肤。",
@@ -397,11 +397,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "为何这般看着我？是想吃樱桃了吗？",
 			typewriter = {
 				speed = 0.05,
@@ -421,8 +421,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "正想开口，{namecode:440:腓特烈大帝}却先一步将鲜红欲滴的樱桃递到我的嘴边。",
@@ -435,11 +435,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "很甜的，没有核，试试看吧。",
 			typewriter = {
 				speed = 0.05,
@@ -447,8 +447,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "张开嘴，吃下樱桃后，鲜甜的气味仍在口中萦绕。",
@@ -473,11 +473,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "被你这么一说，倒是有几分凉意。",
 			typewriter = {
 				speed = 0.05,
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "{namecode:440:腓特烈大帝}并没有将衣物整理好，而是轻轻拍了拍自己身边空出的位置。",
@@ -499,11 +499,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "来我身边躺下，与我分享肌肤的温热吧……",
 			typewriter = {
 				speed = 0.05,
@@ -511,8 +511,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "夜空中绚烂的烟火绽放，池水摇曳着旖旎的光。",
@@ -525,11 +525,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = true,
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "我的孩子，在夏夜结束前……",
 			typewriter = {
 				speed = 0.05,
@@ -540,11 +540,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_164",
-			live2d = "touch2",
+			hidePaintObj = true,
 			dir = 1,
 			actor = 499022,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "touch2",
 			say = "于我的怀中，尽情地撒娇吧……",
 			typewriter = {
 				speed = 0.05,

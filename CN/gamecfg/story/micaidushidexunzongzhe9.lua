@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_spycity_3",
-			asideType = 4,
 			bgm = "story-antarctica-serious",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -69,30 +69,30 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			bgName = "star_level_bg_160",
 			factiontag = "特别顾问",
-			nameColor = "#A9F548FF",
-			bgm = "story-nonightcity",
+			actorName = "{playername}",
+			bgName = "star_level_bg_160",
 			hideRecordIco = true,
 			actor = 607022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
+			bgm = "story-nonightcity",
 			say = "（来居酒屋吃饭么……终于等到拍吃饭的场景了。）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -114,11 +114,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "特别顾问",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 607022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "老板，我想吃炸鸡汉堡、海军咖喱、烤香肠、烤猪肘、罗宋汤、红酒焗蜗牛、仰望星空派、玛格丽特披萨，以及满汉全席！",
 			typewriter = {
 				speed = 0.05,
@@ -130,11 +130,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "旁白",
-			actorName = "剧中旁白",
+			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 607022,
-			nameColor = "#A9F548FF",
+			actorName = "剧中旁白",
 			say = "……………………",
 			typewriter = {
 				speed = 0.05,
@@ -146,11 +146,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "旁白",
-			actorName = "剧中旁白",
+			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 607022,
-			nameColor = "#A9F548FF",
+			actorName = "剧中旁白",
 			say = "你一走进店内，就一口气点了一连串居酒屋菜单上没有的菜。",
 			typewriter = {
 				speed = 0.05,
@@ -162,11 +162,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "旁白",
-			actorName = "剧中旁白",
+			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 607022,
-			nameColor = "#A9F548FF",
+			actorName = "剧中旁白",
 			say = "这一举动不但没有引起老板的注意，反而引来了一位熟人的目光。",
 			typewriter = {
 				speed = 0.05,
@@ -259,12 +259,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "特别顾问",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 607022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "就算被逮捕坐牢了，也是需要工作的吧。",
 			typewriter = {
 				speed = 0.05,
@@ -306,12 +306,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "特别顾问",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 607022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "是啊……刚加班结束。",
 			typewriter = {
 				speed = 0.05,
@@ -323,12 +323,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "特别顾问",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 607022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "最近的事情真是越来越多，越来越累了……",
 			typewriter = {
 				speed = 0.05,
@@ -340,12 +340,12 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "特别顾问",
-			portrait = "zhihuiguan",
+			actorName = "{playername}",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			portrait = "zhihuiguan",
 			hideRecordIco = true,
 			actor = 607022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "帝国警视长呢？也是么？",
 			typewriter = {
 				speed = 0.05,
@@ -679,11 +679,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "特别顾问",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 607022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "帝国……绿头猫咪给了你多少钱让你念广告？",
 			typewriter = {
 				speed = 0.05,
@@ -709,11 +709,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "特别顾问",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 607022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "没事了……那我先回家了，帝国警视长。",
 			typewriter = {
 				speed = 0.05,
@@ -725,11 +725,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "特别顾问",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 607022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你也别喝太多，回家的时候注意安全。",
 			typewriter = {
 				speed = 0.05,
@@ -767,28 +767,28 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_160",
-			factiontag = "导演",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "{namecode:98:明石}",
+			factiontag = "导演",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_160",
 			say = "喵呼呼~！CUT~喵！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

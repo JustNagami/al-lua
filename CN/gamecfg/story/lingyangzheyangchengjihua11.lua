@@ -10,27 +10,27 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "“户外游戏是必不可少的一项运动。有效利用户外时间，可以锻炼平衡能力、协调能力……”",
 			bgm = "qe-ova-2",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "“户外游戏是必不可少的一项运动。有效利用户外时间，可以锻炼平衡能力、协调能力……”",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -38,8 +38,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "合上从图书馆深处找到的教育类藏书，我揉了揉眉心。",
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "以娜比娅现阶段呈现出的个性来说，她也并不抗拒“出去玩”这件事。",
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "想到这里，我再度戴上了终端。",
@@ -84,27 +84,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_oceana_room1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_oceana_room1",
 			say = "在熟悉的白光闪过后，回到了小镇的家中。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -112,8 +112,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room1",
 			hidePaintObj = true,
 			say = "简单做了些准备之后，我便带着娜比娅出发去室外运动。",
@@ -123,27 +123,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_project_oceana_cg6",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_project_oceana_cg6",
 			say = "午后的阳光照耀着这片农场中的小花园。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "娜比娅",
+			side = 2,
 			bgName = "bg_project_oceana_cg6",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -163,8 +163,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg6",
 			hidePaintObj = true,
 			say = "她小心翼翼地把刚刚培好的泥土拍实，生怕弄坏了新种下的花。",
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "娜比娅",
+			side = 2,
 			bgName = "bg_project_oceana_cg6",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "娜比娅",
+			side = 2,
 			bgName = "bg_project_oceana_cg6",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -198,8 +198,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg6",
 			hidePaintObj = true,
 			say = "注意到我的到来，她立刻扬起了笑脸，脸颊上还沾着一点不知何时蹭上的泥土。",
@@ -222,8 +222,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "娜比娅",
+			side = 2,
 			bgName = "bg_project_oceana_cg6",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -234,8 +234,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "娜比娅",
+			side = 2,
 			bgName = "bg_project_oceana_cg6",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "娜比娅",
+			side = 2,
 			bgName = "bg_project_oceana_cg6",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -258,8 +258,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "娜比娅",
+			side = 2,
 			bgName = "bg_project_oceana_cg6",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -270,8 +270,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_cg6",
 			hidePaintObj = true,
 			say = "和娜比娅拉勾做好约定之后，悠闲地踏上了回家的路。",

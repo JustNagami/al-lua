@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "2024大凤meta 领域",
 	init_effect = "",
+	name = "2024大凤meta 领域",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201177,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffHealingCorrupt",
@@ -14,8 +14,8 @@ return {
 				"onTakeHealing"
 			},
 			arg_list = {
-				corruptRate = 1,
-				damageRate = 1
+				damageRate = 1,
+				corruptRate = 1
 			}
 		},
 		{

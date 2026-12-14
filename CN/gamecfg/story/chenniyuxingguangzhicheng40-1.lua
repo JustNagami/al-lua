@@ -4,18 +4,18 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
-			say = "蠕动的纯白中，宝座上的少女向我挥了挥手。",
 			bgm = "theme-underheaven",
+			say = "蠕动的纯白中，宝座上的少女向我挥了挥手。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
 			say = "毫无疑问，早已等候在迷雾外，抓住机会顷刻入侵星光城的人是海洛芬特，会说话的海洛芬特。",
 			typewriter = {
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
 			say = "海洛芬特随手从蠕动的纯白中薅了几缕，编织成一个白色的冠冕，顺手戴在了我头上。",
 			typewriter = {
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_0",
 			say = "海洛芬特又顺手多编了几个。",
 			typewriter = {
@@ -245,29 +245,29 @@ return {
 			}
 		},
 		{
-			actor = 900357,
-			side = 2,
 			bgName = "bg_underheaven_0",
-			nameColor = "#BDBDBD",
+			side = 2,
 			dir = 1,
-			say = "▅全▊▇部▇▅▆吞噬▇▆▅",
 			bgm = "battle-thehierophantv",
+			actor = 900357,
+			nameColor = "#BDBDBD",
+			say = "▅全▊▇部▇▅▆吞噬▇▆▅",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

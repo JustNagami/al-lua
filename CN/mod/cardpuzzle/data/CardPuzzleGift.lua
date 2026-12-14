@@ -6,11 +6,11 @@ var_0_0.TYPE = {
 	BATTLE = 2
 }
 var_0_0.EFFECT_TYPE = {
+	BATTLE_BUFF = 2,
 	COIN_BONUS = 5,
-	GLOBAL_ATTRIBUTE_BONUS = 1,
 	ROGUE_DROP_BONUS = 3,
 	CARD_CLIPPING = 4,
-	BATTLE_BUFF = 2
+	GLOBAL_ATTRIBUTE_BONUS = 1
 }
 
 function var_0_0.CreateByNetData(arg_1_0)

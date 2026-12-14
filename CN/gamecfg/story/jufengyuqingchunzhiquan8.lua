@@ -1,27 +1,27 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "JUFENGYUQINGCHUNZHIQUAN8",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "JUFENGYUQINGCHUNZHIQUAN8",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			stopbgm = true,
+			side = 2,
 			bgName = "bg_jufengv1_1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "所谓在海上远洋的生活——",
 			bgm = "theme-seaandsun-image",
+			say = "所谓在海上远洋的生活——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_1",
 			hidePaintObj = true,
 			say = "新鲜、刺激、壮丽，",
@@ -31,8 +31,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_1",
 			hidePaintObj = true,
 			say = "枯燥、规律、危险。",
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_1",
 			hidePaintObj = true,
 			say = "结束了晨间的忙碌，坐在甲板的木桶上，端详起指引着命运的罗盘——",
@@ -53,12 +53,12 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv1_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这个罗盘是遗迹中真正的宝物，也是通过试炼的证明。",
 			painting = {
 				alpha = 0.3,
@@ -76,12 +76,12 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv1_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼哼~虽然试炼中危险的部分已经被我全部搞定了。",
 			painting = {
 				alpha = 0.3,
@@ -93,12 +93,12 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv1_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "千万保管好哦，以后一定会用得上的~",
 			painting = {
 				alpha = 0.3,
@@ -110,12 +110,12 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv1_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么，我们也快追上去吧——",
 			painting = {
 				alpha = 0.3,
@@ -127,11 +127,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv1_1",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哈喽哈喽？",
@@ -151,11 +151,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv1_1",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在做什么呢？",
@@ -288,11 +288,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv1_1",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "是惦记上了传说中埋藏着宝藏的海岸？还是担心遇上堆满了残骸的暗礁？",
@@ -325,8 +325,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_1",
 			hidePaintObj = true,
 			say = "…………",
@@ -361,11 +361,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv1_1",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "毕竟“为了掩人耳目，所以只能带着一艘战舰行动”……好吧，这数量确实有些少。",
@@ -398,11 +398,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv1_1",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "而且能在海洋上自由的驰骋，我的梦想就已经实现了。",
@@ -490,11 +490,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv1_1",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你那是什么眼神？我可没有亏到只能吃救济粮哦！",
@@ -527,11 +527,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv1_1",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我去找金鹿了，你说的确实是个问题，得要她解释清楚才行。",
@@ -545,11 +545,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "bg_jufengv1_1",
 			factiontag = "投资人",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在找我么？",
@@ -582,11 +582,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "bg_jufengv1_1",
 			factiontag = "投资人",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "看那边的那艘船。",
@@ -600,11 +600,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv1_1",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那不就是一艘舢板……？",
@@ -638,21 +638,21 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			bgName = "bg_jufengv1_cg1",
+			mode = 1,
 			bgm = "theme-tempest",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -671,12 +671,12 @@ return {
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			withoutPainting = true,
+			actorName = "皇家财富号",
+			actor = 9600010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……好大！战列舰？！",
-			actor = 9600010,
-			actorName = "皇家财富号",
-			hidePaintObj = true,
-			withoutPainting = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -692,12 +692,12 @@ return {
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			withoutPainting = true,
+			actorName = "皇家财富号",
+			actor = 9600010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这是哪个城邦的官军？",
-			actor = 9600010,
-			actorName = "皇家财富号",
-			hidePaintObj = true,
-			withoutPainting = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -713,12 +713,12 @@ return {
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			withoutPainting = true,
+			actorName = "皇家财富号",
+			actor = 9600010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……看我做什么？我可不知道哦？",
-			actor = 9600010,
-			actorName = "皇家财富号",
-			hidePaintObj = true,
-			withoutPainting = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -734,12 +734,12 @@ return {
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "投资人",
 			dir = 1,
+			withoutPainting = true,
+			actorName = "金鹿号",
+			actor = 9600030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那可未必，只是你不曾听过圣马丁这个名字而已。",
-			actor = 9600030,
-			actorName = "金鹿号",
-			hidePaintObj = true,
-			withoutPainting = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -755,12 +755,12 @@ return {
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "投资人",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "她可是如今最强大的舰船，威名从王座城邦到新世界无人不知无人不晓……",
-			actor = 9600030,
+			withoutPainting = true,
 			actorName = "金鹿号",
+			actor = 9600030,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			withoutPainting = true,
+			say = "她可是如今最强大的舰船，威名从王座城邦到新世界无人不知无人不晓……",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -776,12 +776,12 @@ return {
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			withoutPainting = true,
+			actorName = "皇家财富号",
+			actor = 9600010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等等……这个描述……",
-			actor = 9600010,
-			actorName = "皇家财富号",
-			hidePaintObj = true,
-			withoutPainting = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -797,12 +797,12 @@ return {
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "蓝洋新星",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "我知道她是谁了！她是「无敌之冠」！",
-			actor = 9600010,
-			actorName = "皇家财富号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "皇家财富号",
+			actor = 9600010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "我知道她是谁了！她是「无敌之冠」！",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -824,12 +824,12 @@ return {
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			withoutPainting = true,
+			actorName = "皇家财富号",
+			actor = 9600010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "字面上的意思。",
-			actor = 9600010,
-			actorName = "皇家财富号",
-			hidePaintObj = true,
-			withoutPainting = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -845,12 +845,12 @@ return {
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			withoutPainting = true,
+			actorName = "皇家财富号",
+			actor = 9600010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只有海洋的伟力，才能从正面击败她。",
-			actor = 9600010,
-			actorName = "皇家财富号",
-			hidePaintObj = true,
-			withoutPainting = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -866,12 +866,12 @@ return {
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			withoutPainting = true,
+			actorName = "皇家财富号",
+			actor = 9600010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可这说不通啊，我们怎么会被这种角色盯上？你不是正经生意人吗？",
-			actor = 9600010,
-			actorName = "皇家财富号",
-			hidePaintObj = true,
-			withoutPainting = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -887,12 +887,12 @@ return {
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "投资人",
 			dir = 1,
+			withoutPainting = true,
+			actorName = "金鹿号",
+			actor = 9600030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔~可商战也分好多种啊，对不对？",
-			actor = 9600030,
-			actorName = "金鹿号",
-			hidePaintObj = true,
-			withoutPainting = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -908,12 +908,12 @@ return {
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "投资人",
 			dir = 1,
+			withoutPainting = true,
+			actorName = "金鹿号",
+			actor = 9600030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这也是“正当竞争”的一环哦。",
-			actor = 9600030,
-			actorName = "金鹿号",
-			hidePaintObj = true,
-			withoutPainting = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -929,12 +929,12 @@ return {
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "投资人",
 			dir = 1,
+			withoutPainting = true,
+			actorName = "金鹿号",
+			actor = 9600030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过……如此巧合，恐怕也是盯上了青春之泉的传说吧。",
-			actor = 9600030,
-			actorName = "金鹿号",
-			hidePaintObj = true,
-			withoutPainting = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -950,12 +950,12 @@ return {
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "投资人",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "哎呀，就算是城邦之盟，也还是势大者为王啊~",
-			actor = 9600030,
+			withoutPainting = true,
 			actorName = "金鹿号",
+			actor = 9600030,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			withoutPainting = true,
+			say = "哎呀，就算是城邦之盟，也还是势大者为王啊~",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -971,12 +971,12 @@ return {
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			withoutPainting = true,
+			actorName = "皇家财富号",
+			actor = 9600010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以说来说去，这是来抢你们生意的咯？",
-			actor = 9600010,
-			actorName = "皇家财富号",
-			hidePaintObj = true,
-			withoutPainting = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -992,12 +992,12 @@ return {
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "蓝洋新星",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "那不也是海盗吗喂！",
-			actor = 9600010,
-			actorName = "皇家财富号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "皇家财富号",
+			actor = 9600010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "那不也是海盗吗喂！",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -1008,8 +1008,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_cg1",
 			hidePaintObj = true,
 			say = "就在众人讨论时，那艘庞大的战舰已经借着顺风越来越近。",
@@ -1019,8 +1019,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv1_cg1",
 			hidePaintObj = true,
 			say = "一位娇小但颇具威严的女士从那艘战舰的船帮上一跃而下，稳稳落在了水面中，横挡在了“伟大的皇家财富”的必经之路上。",
@@ -1034,12 +1034,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "无敌桂冠",
+			withoutPainting = true,
+			actorName = "圣马丁号",
+			actor = 9600020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……通告前方船只，请停船接受检查。",
-			actor = 9600020,
-			actorName = "圣马丁号",
-			hidePaintObj = true,
-			withoutPainting = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1050,12 +1050,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "无敌桂冠",
+			withoutPainting = true,
+			actorName = "圣马丁号",
+			actor = 9600020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你们的船只与协查公告中的船只特征相符。",
-			actor = 9600020,
-			actorName = "圣马丁号",
-			hidePaintObj = true,
-			withoutPainting = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1066,12 +1066,12 @@ return {
 			side = 2,
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "无敌桂冠",
-			nameColor = "#A9F548FF",
-			say = "这是例行事项，请理解——",
-			actor = 9600020,
-			actorName = "圣马丁号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "圣马丁号",
+			actor = 9600020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "这是例行事项，请理解——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1083,12 +1083,12 @@ return {
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "蓝洋新星",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "怎么可能！停船的傻子是要被打劫的啊！",
-			actor = 9600010,
-			actorName = "皇家财富号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "皇家财富号",
+			actor = 9600010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "怎么可能！停船的傻子是要被打劫的啊！",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -1104,12 +1104,12 @@ return {
 			bgName = "bg_jufengv1_cg1",
 			factiontag = "蓝洋新星",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "把帆张满，让我们会一会官军的大小姐！",
-			actor = 9600010,
-			actorName = "皇家财富号",
-			hidePaintObj = true,
 			withoutPainting = true,
+			actorName = "皇家财富号",
+			actor = 9600010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "把帆张满，让我们会一会官军的大小姐！",
 			painting = {
 				alpha = 0.3,
 				time = 1

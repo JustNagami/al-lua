@@ -91,8 +91,8 @@ pg.base.child_item = {}
 
 ;(function()
 	pg.base.child_item[1] = {
-		rarity = 2,
 		name = "啾啾奶茶",
+		rarity = 2,
 		type = 4,
 		is_show = 1,
 		desc = "口感醇厚，入口丝滑~",
@@ -109,8 +109,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[2] = {
-		rarity = 1,
 		name = "草莓牛奶",
+		rarity = 1,
 		type = 4,
 		is_show = 1,
 		desc = "绝对不会出错的口味。",
@@ -127,8 +127,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[3] = {
-		rarity = 2,
 		name = "柠檬蜂蜜饮",
+		rarity = 2,
 		type = 4,
 		is_show = 1,
 		desc = "得在柠檬发苦之前一口气喝掉它！",
@@ -150,8 +150,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[4] = {
-		rarity = 2,
 		name = "香蕉椰椰",
+		rarity = 2,
 		type = 4,
 		is_show = 1,
 		desc = "香蕉与椰奶的组合，气息既独特又浓厚。",
@@ -173,8 +173,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[5] = {
-		rarity = 2,
 		name = "蜜瓜双球",
+		rarity = 2,
 		type = 4,
 		is_show = 1,
 		desc = "将蜜瓜的清甜与糖浆结合，是甜食爱好者的福音。",
@@ -196,8 +196,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[6] = {
-		rarity = 3,
 		name = "雪顶奶昔",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "先吃雪顶还是先喝奶昔？",
@@ -214,8 +214,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[11] = {
-		rarity = 2,
 		name = "蛋包饭",
+		rarity = 2,
 		type = 4,
 		is_show = 1,
 		desc = "软嫩的欧姆蛋和带着番茄酸甜的炒饭，美味！",
@@ -237,8 +237,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[12] = {
-		rarity = 3,
 		name = "酥皮浓汤",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "脆口的酥皮沾着温暖可口的浓汤让人赞不绝口。",
@@ -255,8 +255,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[13] = {
-		rarity = 3,
 		name = "马卡龙",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "酥脆的甜食能让人心情变好。",
@@ -273,8 +273,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[14] = {
-		rarity = 3,
 		name = "西瓜奶油披萨",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "会让披萨原教旨主义震怒的创新口味。",
@@ -291,8 +291,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[15] = {
-		rarity = 4,
 		name = "香蕉可丽饼",
+		rarity = 4,
 		type = 4,
 		is_show = 1,
 		desc = "普通的香蕉奶油的可丽饼。",
@@ -309,8 +309,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[16] = {
-		rarity = 4,
 		name = "肉排三明治",
+		rarity = 4,
 		type = 4,
 		is_show = 1,
 		desc = "大块肉排加上吐司面包，汁水四溢，分量十足。",
@@ -327,8 +327,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[17] = {
-		rarity = 4,
 		name = "罗勒炖肉",
+		rarity = 4,
 		type = 4,
 		is_show = 1,
 		desc = "浓香四溢，搭配上罗勒的香气，别是一番美味。",
@@ -345,8 +345,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[21] = {
-		rarity = 2,
 		name = "初学者钓竿",
+		rarity = 2,
 		type = 3,
 		is_show = 1,
 		desc = "最适合初学者的钓竿。",
@@ -368,8 +368,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[22] = {
-		rarity = 2,
 		name = "铁斧头",
+		rarity = 2,
 		type = 3,
 		is_show = 1,
 		desc = "金斧头还是银斧头？——原来是铁斧头啊。",
@@ -386,8 +386,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[23] = {
-		rarity = 3,
 		name = "进阶者钓竿",
+		rarity = 3,
 		type = 3,
 		is_show = 1,
 		desc = "适合进阶者使用的钓竿，闪着微微银光。",
@@ -409,8 +409,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[24] = {
-		rarity = 3,
 		name = "银斧头",
+		rarity = 3,
 		type = 3,
 		is_show = 1,
 		desc = "金斧头还是银斧头？——这次是银斧头呢！",
@@ -427,8 +427,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[25] = {
-		rarity = 4,
 		name = "大师级钓竿",
+		rarity = 4,
 		type = 3,
 		is_show = 1,
 		desc = "只有钓鱼大师才能驾驭的王者级钓竿！",
@@ -445,8 +445,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[26] = {
-		rarity = 4,
 		name = "金斧头",
+		rarity = 4,
 		type = 3,
 		is_show = 1,
 		desc = "金斧头还是银斧头？——最趁手的果然是金斧头！",
@@ -463,8 +463,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[31] = {
-		rarity = 1,
 		name = "《从零开始的皇家女仆生活》",
+		rarity = 1,
 		type = 1,
 		is_show = 1,
 		desc = "讲述了笨手笨脚的女仆学习料理，屡战屡败，屡败屡战的故事。",
@@ -486,8 +486,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[32] = {
-		rarity = 1,
 		name = "《十五行诗》",
+		rarity = 1,
 		type = 1,
 		is_show = 1,
 		desc = "经典名著，引人深思，就是行数不太对劲。",
@@ -509,8 +509,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[33] = {
-		rarity = 1,
 		name = "《舰装养护指南》",
+		rarity = 1,
 		type = 1,
 		is_show = 1,
 		desc = "专业性极强的书籍。",
@@ -532,8 +532,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[34] = {
-		rarity = 2,
 		name = "《如何俘获指挥官的心？》",
+		rarity = 2,
 		type = 1,
 		is_show = 1,
 		desc = "书中内容简单直白，但是好像不太适合学习。",
@@ -550,8 +550,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[35] = {
-		rarity = 2,
 		name = "《天才创造指北！》",
+		rarity = 2,
 		type = 1,
 		is_show = 1,
 		desc = "充斥着浓郁个人特色的发明指南，但感觉大部分派不上用场。",
@@ -568,8 +568,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[36] = {
-		rarity = 2,
 		name = "《心动假期旅游指南》",
+		rarity = 2,
 		type = 1,
 		is_show = 1,
 		desc = "罗列着各种与大海、无人岛等地点有关的旅游指南。",
@@ -586,8 +586,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[41] = {
-		rarity = 3,
 		name = "唱片",
+		rarity = 3,
 		type = 2,
 		is_show = 1,
 		desc = "一张唱片，里面收录着什么风格的音乐呢？",
@@ -604,8 +604,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[42] = {
-		rarity = 3,
 		name = "麦克风",
+		rarity = 3,
 		type = 2,
 		is_show = 1,
 		desc = "内置混响，音质饱满细腻，K歌的不二之选。",
@@ -622,8 +622,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[43] = {
-		rarity = 3,
 		name = "单簧管",
+		rarity = 3,
 		type = 2,
 		is_show = 1,
 		desc = "音色嘹亮的木管乐器，据说非常难学。",
@@ -645,8 +645,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[44] = {
-		rarity = 4,
 		name = "竖琴",
+		rarity = 4,
 		type = 2,
 		is_show = 1,
 		desc = "声域宽广，余音悠长。",
@@ -663,8 +663,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[45] = {
-		rarity = 4,
 		name = "小提琴",
+		rarity = 4,
 		type = 2,
 		is_show = 1,
 		desc = "音色洪亮，张力十足。",
@@ -686,8 +686,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[46] = {
-		rarity = 4,
 		name = "钢琴",
+		rarity = 4,
 		type = 2,
 		is_show = 1,
 		desc = "高雅与优美的代名词。",
@@ -704,8 +704,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[47] = {
-		rarity = 4,
 		name = "小号",
+		rarity = 4,
 		type = 2,
 		is_show = 1,
 		desc = "音色明亮锐利，兼具嘹亮与优美。",
@@ -727,8 +727,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[51] = {
-		rarity = 3,
 		name = "白珍珠",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "磨成粉的话，会不会有什么神奇美白的效果呢？",
@@ -745,8 +745,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[52] = {
-		rarity = 4,
 		name = "贝壳摆件",
+		rarity = 4,
 		type = 4,
 		is_show = 1,
 		desc = "将贝壳打磨后制成的摆件。",
@@ -763,8 +763,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[53] = {
-		rarity = 3,
 		name = "章鱼玩偶",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "以“熟透了的章鱼”为设计理念制作的玩偶，真的会有人喜欢吗？",
@@ -781,8 +781,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[54] = {
-		rarity = 4,
 		name = "许愿瓶",
+		rarity = 4,
 		type = 4,
 		is_show = 1,
 		desc = "据说把愿望写好后再丢进海里，就会实现。",
@@ -799,8 +799,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[55] = {
-		rarity = 3,
 		name = "神奇海螺",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "为什么不问问神奇海螺呢？",
@@ -822,8 +822,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[56] = {
-		rarity = 3,
 		name = "椰子",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "虽然是专卖纪念品的商店，但是也会卖卖椰子呢。",
@@ -845,8 +845,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[101] = {
-		rarity = 2,
 		name = "白灼生菜",
+		rarity = 2,
 		type = 4,
 		is_show = 1,
 		desc = "新鲜的食材，往往只需要简单的烹饪和调味。",
@@ -863,8 +863,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[102] = {
-		rarity = 2,
 		name = "蜜汁猪排",
+		rarity = 2,
 		type = 4,
 		is_show = 1,
 		desc = "最后刷上蜂蜜，再送入烤箱……一口下去肉香四溢。",
@@ -881,8 +881,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[103] = {
-		rarity = 2,
 		name = "酥皮浓汤",
+		rarity = 2,
 		type = 4,
 		is_show = 1,
 		desc = "脆口的酥皮沾着温暖可口的浓汤让人赞不绝口。",
@@ -899,8 +899,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[104] = {
-		rarity = 2,
 		name = "饺子拼盘",
+		rarity = 2,
 		type = 4,
 		is_show = 1,
 		desc = "人生就像一盘饺子，你永远不知道下一颗是什么滋味。",
@@ -917,8 +917,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[105] = {
-		rarity = 3,
 		name = "麻婆豆腐",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "人见人爱的家常料理。",
@@ -935,8 +935,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[106] = {
-		rarity = 3,
 		name = "香蕉可丽饼",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "普通的香蕉奶油的可丽饼。",
@@ -953,8 +953,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[107] = {
-		rarity = 3,
 		name = "杂煮锅",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "甜甜的汤汁、美味的蔬菜和肉，再裹上蛋液~好吃！",
@@ -971,8 +971,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[108] = {
-		rarity = 3,
 		name = "迷迭香羊排",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "肉质细腻，味道鲜美。",
@@ -989,8 +989,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[109] = {
-		rarity = 3,
 		name = "肉排三明治",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "大块肉排加上吐司面包，汁水四溢，分量十足。",
@@ -1007,8 +1007,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[110] = {
-		rarity = 3,
 		name = "神秘料理",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "在试吃之前，没人知道是什么味道。",
@@ -1025,8 +1025,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[121] = {
-		rarity = 3,
 		name = "画作",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "被仔细装裱起来的画作。",
@@ -1043,8 +1043,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[131] = {
-		rarity = 2,
 		name = "小河虾",
+		rarity = 2,
 		type = 4,
 		is_show = 1,
 		desc = "钓上来小河虾，收获聊胜于无。",
@@ -1061,8 +1061,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[132] = {
-		rarity = 2,
 		name = "小鱼",
+		rarity = 2,
 		type = 4,
 		is_show = 1,
 		desc = "钓上来的小鱼，运气还不错。",
@@ -1079,8 +1079,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[134] = {
-		rarity = 2,
 		name = "大鱼",
+		rarity = 2,
 		type = 4,
 		is_show = 1,
 		desc = "钓上来的大鱼，可以加餐了！",
@@ -1097,8 +1097,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[135] = {
-		rarity = 2,
 		name = "龙虾",
+		rarity = 2,
 		type = 4,
 		is_show = 1,
 		desc = "龙虾一只！不过为什么龙虾会上钩呢……？",
@@ -1115,8 +1115,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[151] = {
-		rarity = 2,
 		name = "写真",
+		rarity = 2,
 		type = 4,
 		is_show = 1,
 		desc = "特地洗出来的写真，会被放进相册里好好收藏。",
@@ -1133,8 +1133,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[161] = {
-		rarity = 4,
 		name = "纪念奖章-文学大奖赛",
+		rarity = 4,
 		type = 4,
 		is_show = 1,
 		desc = "参与文学大奖赛获得的纪念奖章。",
@@ -1145,8 +1145,8 @@ pg.base.child_item = {}
 		display = {}
 	}
 	pg.base.child_item[162] = {
-		rarity = 4,
 		name = "纪念奖章-摄影大赛",
+		rarity = 4,
 		type = 4,
 		is_show = 1,
 		desc = "参与摄影大赛获得的纪念奖章。",
@@ -1157,8 +1157,8 @@ pg.base.child_item = {}
 		display = {}
 	}
 	pg.base.child_item[163] = {
-		rarity = 4,
 		name = "纪念奖章-运动大赛",
+		rarity = 4,
 		type = 4,
 		is_show = 1,
 		desc = "参与运动大赛获得的纪念奖章。",
@@ -1169,8 +1169,8 @@ pg.base.child_item = {}
 		display = {}
 	}
 	pg.base.child_item[164] = {
-		rarity = 4,
 		name = "纪念奖章-绘画大奖赛",
+		rarity = 4,
 		type = 4,
 		is_show = 1,
 		desc = "参与绘画大奖赛获得的纪念奖章。",
@@ -1181,8 +1181,8 @@ pg.base.child_item = {}
 		display = {}
 	}
 	pg.base.child_item[165] = {
-		rarity = 4,
 		name = "纪念奖章-厨神大赛",
+		rarity = 4,
 		type = 4,
 		is_show = 1,
 		desc = "参与厨神大赛获得的纪念奖章。",
@@ -1193,8 +1193,8 @@ pg.base.child_item = {}
 		display = {}
 	}
 	pg.base.child_item[166] = {
-		rarity = 4,
 		name = "纪念奖章-钓鱼达人赛",
+		rarity = 4,
 		type = 4,
 		is_show = 1,
 		desc = "参与钓鱼达人赛获得的纪念奖章。",
@@ -1205,8 +1205,8 @@ pg.base.child_item = {}
 		display = {}
 	}
 	pg.base.child_item[167] = {
-		rarity = 4,
 		name = "纪念奖章-歌者之声大奖赛",
+		rarity = 4,
 		type = 4,
 		is_show = 1,
 		desc = "参与歌者之声大奖赛获得的纪念奖章。",
@@ -1217,8 +1217,8 @@ pg.base.child_item = {}
 		display = {}
 	}
 	pg.base.child_item[168] = {
-		rarity = 4,
 		name = "纪念奖章-明日之星大赛",
+		rarity = 4,
 		type = 4,
 		is_show = 1,
 		desc = "参与明日之星大赛获得的纪念奖章。",
@@ -1229,8 +1229,8 @@ pg.base.child_item = {}
 		display = {}
 	}
 	pg.base.child_item[201] = {
-		rarity = 3,
 		name = "成长目标完成纪念·Ⅰ",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "完成成长目标的奖励\n心情+10 金钱+60 体能+20",
@@ -1257,8 +1257,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[202] = {
-		rarity = 3,
 		name = "成长目标完成纪念·Ⅰ",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "完成成长目标的奖励\n心情+10 金钱+60 智慧+20",
@@ -1285,8 +1285,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[203] = {
-		rarity = 3,
 		name = "成长目标完成纪念·Ⅰ",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "完成成长目标的奖励\n心情+10 金钱+60 气质+20",
@@ -1313,8 +1313,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[204] = {
-		rarity = 3,
 		name = "成长目标完成纪念·Ⅰ",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "完成成长目标的奖励\n心情+10 金钱+60 感知+20",
@@ -1341,8 +1341,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[205] = {
-		rarity = 3,
 		name = "成长目标完成纪念·Ⅱ",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "完成成长目标的奖励\n心情+15 金钱+100 体能+100",
@@ -1369,8 +1369,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[206] = {
-		rarity = 3,
 		name = "成长目标完成纪念·Ⅱ",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "完成成长目标的奖励\n心情+15 金钱+100 智慧+100",
@@ -1397,8 +1397,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[207] = {
-		rarity = 3,
 		name = "成长目标完成纪念·Ⅱ",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "完成成长目标的奖励\n心情+15 金钱+100 气质+100",
@@ -1425,8 +1425,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[208] = {
-		rarity = 3,
 		name = "成长目标完成纪念·Ⅱ",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "完成成长目标的奖励\n心情+15 金钱+100 感知+100",
@@ -1453,8 +1453,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[209] = {
-		rarity = 3,
 		name = "成长目标完成纪念·Ⅲ",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "完成成长目标的奖励\n心情+20 金钱+150 运动+10 实践+5 细心+5",
@@ -1491,8 +1491,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[210] = {
-		rarity = 3,
 		name = "成长目标完成纪念·Ⅲ",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "完成成长目标的奖励\n心情+20 金钱+150 实践+10 想象+5 表现+5",
@@ -1529,8 +1529,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[211] = {
-		rarity = 3,
 		name = "成长目标完成纪念·Ⅲ",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "完成成长目标的奖励\n心情+20 金钱+150 细心+10 想象+10",
@@ -1562,8 +1562,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[212] = {
-		rarity = 3,
 		name = "成长目标完成纪念·Ⅲ",
+		rarity = 3,
 		type = 4,
 		is_show = 1,
 		desc = "完成成长目标的奖励\n心情+20 金钱+150 表现+10 乐理+10",
@@ -1595,8 +1595,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[213] = {
-		rarity = 4,
 		name = "成长目标完成纪念·Ⅳ",
+		rarity = 4,
 		type = 4,
 		is_show = 1,
 		desc = "完成成长目标的奖励\n心情+20 金钱+200 运动+30",
@@ -1623,8 +1623,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[214] = {
-		rarity = 4,
 		name = "成长目标完成纪念·Ⅳ",
+		rarity = 4,
 		type = 4,
 		is_show = 1,
 		desc = "完成成长目标的奖励\n心情+20 金钱+200 想象+30",
@@ -1651,8 +1651,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[215] = {
-		rarity = 4,
 		name = "成长目标完成纪念·Ⅳ",
+		rarity = 4,
 		type = 4,
 		is_show = 1,
 		desc = "完成成长目标的奖励\n心情+20 金钱+200 细心+30",
@@ -1679,8 +1679,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[216] = {
-		rarity = 4,
 		name = "成长目标完成纪念·Ⅳ",
+		rarity = 4,
 		type = 4,
 		is_show = 1,
 		desc = "完成成长目标的奖励\n心情+20 金钱+200 实践+30 ",
@@ -1707,8 +1707,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[217] = {
-		rarity = 4,
 		name = "成长目标完成纪念·Ⅳ",
+		rarity = 4,
 		type = 4,
 		is_show = 1,
 		desc = "完成成长目标的奖励\n心情+20 金钱+200 乐理+30",
@@ -1735,8 +1735,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[218] = {
-		rarity = 4,
 		name = "成长目标完成纪念·Ⅳ",
+		rarity = 4,
 		type = 4,
 		is_show = 1,
 		desc = "完成成长目标的奖励\n心情+20 金钱+200 表现+30",
@@ -1763,8 +1763,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[301] = {
-		rarity = 1,
 		name = "主线目标奖章",
+		rarity = 1,
 		type = 4,
 		is_show = 1,
 		desc = "完成主线目标的纪念奖章，持有后全属性+1。",
@@ -1796,8 +1796,8 @@ pg.base.child_item = {}
 		}
 	}
 	pg.base.child_item[302] = {
-		rarity = 1,
 		name = "成长目标进度点数",
+		rarity = 1,
 		type = 4,
 		is_show = 0,
 		desc = "成长目标任务的完成进度点数",

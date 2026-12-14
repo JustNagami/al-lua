@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025马塞纳活动 EX 黑形态沉睡",
 	init_effect = "",
+	name = "2025马塞纳活动 EX 黑形态沉睡",
+	time = 0,
 	stack = 1,
 	id = 201495,
 	picture = "",

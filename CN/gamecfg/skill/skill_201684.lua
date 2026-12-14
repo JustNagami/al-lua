@@ -1,8 +1,8 @@
 return {
-	id = 201684,
-	name = "2025列克星敦II活动 剧情战7 我方额外单位",
 	cd = 0,
+	name = "2025列克星敦II活动 剧情战7 我方额外单位",
 	painting = 0,
+	id = 201684,
 	effect_list = {
 		{
 			target_choise = "TargetNil",

@@ -6,9 +6,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_160",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_160",
 			bgm = "story-richang-westdaily",
 			actor = 105151,
 			nameColor = "#A9F548FF",
@@ -19,17 +19,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "印第安纳随性地坐在了木箱子上感慨。",
@@ -66,11 +66,11 @@ return {
 			}
 		},
 		{
-			actor = 105151,
 			side = 2,
 			bgName = "star_level_bg_160",
 			spine = true,
 			dir = 1,
+			actor = 105151,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯……也对，还重拍了几次。",
@@ -152,11 +152,11 @@ return {
 			}
 		},
 		{
-			actor = 105151,
 			side = 2,
 			bgName = "star_level_bg_160",
 			spine = true,
 			dir = 1,
+			actor = 105151,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不过我一个人也清理不完，所以请她们来帮忙。",
@@ -205,11 +205,11 @@ return {
 			}
 		},
 		{
-			actor = 105151,
 			side = 2,
 			bgName = "star_level_bg_160",
 			spine = true,
 			dir = 1,
+			actor = 105151,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯？指挥官还蛮关注我的？",
@@ -333,11 +333,11 @@ return {
 			}
 		},
 		{
-			actor = 105151,
 			side = 2,
 			bgName = "star_level_bg_160",
 			spine = true,
 			dir = 1,
+			actor = 105151,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这个嘛……拥有一拳就能击倒敌人的力量固然重要，但是也不能缺少智慧。",
@@ -362,8 +362,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "印第安纳带着爽朗明媚的笑容，冲我挑了挑眉。",
@@ -373,8 +373,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "就在此时，阳光穿过天花板上的破洞，落入酒馆内。",
@@ -384,8 +384,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "柔软温和的淡色光芒笼罩住了印第安纳。",
@@ -410,8 +410,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "她抬头看了眼阳光，又将目光落在了我身上。",
@@ -421,11 +421,11 @@ return {
 			}
 		},
 		{
-			actor = 105151,
 			side = 2,
 			bgName = "star_level_bg_160",
 			spine = true,
 			dir = 1,
+			actor = 105151,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "阳光落在指挥官的身上，氛围好像还蛮好的……",
@@ -508,11 +508,11 @@ return {
 			}
 		},
 		{
-			actor = 105151,
 			side = 2,
 			bgName = "star_level_bg_160",
 			spine = true,
 			dir = 1,
+			actor = 105151,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我想了想，你还是先回去休息吧，剩下的交给我和她们就好。",

@@ -1,17 +1,17 @@
 return {
-	id = "FUYINGYINGHUA27",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "FUYINGYINGHUA27",
 	fadein = 1.5,
 	scripts = {
 		{
-			bgm = "story-1",
+			say = "数日后·某处海域",
 			side = 2,
 			bgName = "bg_story_nepu2",
 			dir = 1,
 			bgmDelay = 1,
-			say = "数日后·某处海域",
+			bgm = "story-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,11 +22,11 @@ return {
 			}
 		},
 		{
-			actor = 403030,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 403030,
+			nameColor = "#a9f548",
 			say = "结果最后，重樱的祭典还是失败了啊~",
 			typewriter = {
 				speed = 0.05,
@@ -38,8 +38,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -80,11 +80,11 @@ return {
 			}
 		},
 		{
-			actor = 401020,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 401020,
+			nameColor = "#a9f548",
 			say = "真是的，都怪{namecode:428}你在宴会阶段就醉倒了，仪式厅里发生了什么我们都没看到",
 			typewriter = {
 				speed = 0.05,
@@ -96,8 +96,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -122,11 +122,11 @@ return {
 			}
 		},
 		{
-			actor = 403030,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 403030,
+			nameColor = "#a9f548",
 			say = "（脸红）我那哪是醉了，只是演技，演技而已！！",
 			dialogShake = {
 				speed = 0.09,
@@ -159,11 +159,11 @@ return {
 			}
 		},
 		{
-			actor = 403030,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 403030,
+			nameColor = "#a9f548",
 			say = "（脸红）记得回去以后不许再讨论这件事！",
 			typewriter = {
 				speed = 0.05,
@@ -175,8 +175,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -201,11 +201,11 @@ return {
 			}
 		},
 		{
-			actor = 401020,
+			dir = 1,
 			side = 2,
 			bgName = "bg_story_nepu2",
 			withoutActorName = true,
-			dir = 1,
+			actor = 401020,
 			nameColor = "#a9f548",
 			say = "{namecode:401}瞄了一眼旁边这艘拖着一船重樱酒的铁血新锐重巡洋舰，发出了一声叹息",
 			typewriter = {
@@ -218,15 +218,15 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 30,
+					type = "move",
 					delay = 0.25,
 					dur = 0.5,
 					x = 0
 				},
 				{
-					type = "move",
 					y = -50,
+					type = "move",
 					delay = 0.75,
 					dur = 0.7,
 					x = 0
@@ -234,11 +234,11 @@ return {
 			}
 		},
 		{
-			actor = 403030,
 			side = 2,
 			bgName = "bg_story_nepu2",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 403030,
+			nameColor = "#a9f548",
 			say = "不管怎样，至少重樱内部的派系、新锐战舰的性能这些情报已经入手了",
 			typewriter = {
 				speed = 0.05,
@@ -250,8 +250,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -292,16 +292,16 @@ return {
 			}
 		},
 		{
-			actor = 307010,
-			side = 2,
 			bgName = "bg_story_nepu2",
-			nameColor = "#a9f548",
+			side = 2,
 			dir = 1,
-			say = "{namecode:427}，请留步",
 			bgm = "xinnong-3",
+			actor = 307010,
+			nameColor = "#a9f548",
+			say = "{namecode:427}，请留步",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -326,12 +326,12 @@ return {
 			}
 		},
 		{
-			actor = 403030,
+			say = "啊啦，这不是{namecode:91}大人和{namecode:92}大人吗？不需要这么客气送我们到这么远的~",
 			side = 1,
 			bgName = "bg_story_nepu2",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "啊啦，这不是{namecode:91}大人和{namecode:92}大人吗？不需要这么客气送我们到这么远的~",
+			actor = 403030,
+			nameColor = "#a9f548",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -346,8 +346,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0.8,
 					dur = 0.15,
 					x = 0,
@@ -372,11 +372,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 0,
 			bgName = "bg_story_nepu2",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 307010,
+			nameColor = "#a9f548",
 			say = "我就直说了，我想要得到铁血舰船和有关塞壬更多的资料",
 			typewriter = {
 				speed = 0.05,
@@ -388,8 +388,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

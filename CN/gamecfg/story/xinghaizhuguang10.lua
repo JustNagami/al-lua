@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_zhedie_2",
+			bgm = "theme-aostelab",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "模拟世界「未来NY」-测试海域",
-			bgm = "theme-aostelab",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -112,8 +112,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_cg3",
 			hidePaintObj = true,
 			say = "远方，一台巨大的黑色机甲正在接近。",
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_cg3",
 			hidePaintObj = true,
 			say = "机甲的背部矗立着一个巨大的储存罐，其中存放的不明液态物质正散发着骇人的红色烟雾。",
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_cg3",
 			hidePaintObj = true,
 			say = "正面的装甲板则扭曲成了一副狰狞的图案，宛如一颗地狱骑士的头颅。",
@@ -145,8 +145,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhuguang_cg3",
 			hidePaintObj = true,
 			say = "而头颅之上，坐着一位娇小的少女。",
@@ -156,8 +156,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "迪贝路·XV",
+			side = 2,
 			bgName = "bg_zhuguang_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -168,8 +168,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "迪贝路·XV",
+			side = 2,
 			bgName = "bg_zhuguang_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -180,8 +180,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "迪贝路·XV",
+			side = 2,
 			bgName = "bg_zhuguang_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "迪贝路·XV",
+			side = 2,
 			bgName = "bg_zhuguang_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -209,8 +209,8 @@ return {
 			bgName = "bg_zhuguang_cg3",
 			factiontag = "装备设计局",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "普林斯顿",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（……好有礼貌？！）",
 			painting = {
@@ -228,9 +228,9 @@ return {
 			bgName = "bg_zhuguang_cg3",
 			factiontag = "装备设计局",
 			dir = 1,
+			nameColor = "#A9F548FF",
 			portrait = 107230,
 			actorName = "普林斯顿",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（感觉……和印象中的塞壬差距好大……）",
 			painting = {
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "迪贝路·XV",
+			side = 2,
 			bgName = "bg_zhuguang_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "迪贝路·XV",
+			side = 2,
 			bgName = "bg_zhuguang_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -267,8 +267,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "拉菲II",
+			side = 2,
 			bgName = "bg_zhuguang_cg3",
 			factiontag = "装备设计局",
 			dir = 1,
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "迪贝路·XV",
+			side = 2,
 			bgName = "bg_zhuguang_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -297,12 +297,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_zhuguang_cg3",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "拉菲II",
+			side = 2,
 			bgName = "bg_zhuguang_cg3",
 			factiontag = "装备设计局",
 			dir = 1,
@@ -366,8 +366,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "迪贝路·XV",
+			side = 2,
 			bgName = "bg_zhuguang_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -383,8 +383,8 @@ return {
 			bgName = "bg_zhuguang_cg3",
 			factiontag = "装备设计局",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "普林斯顿",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（怎么感觉……好可爱。）",
 			painting = {
@@ -402,9 +402,9 @@ return {
 			bgName = "bg_zhuguang_cg3",
 			factiontag = "装备设计局",
 			dir = 1,
+			nameColor = "#A9F548FF",
 			portrait = 107230,
 			actorName = "普林斯顿",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（这些真的是……TB按照仲裁机关的数据模拟出来的？）",
 			painting = {
@@ -417,12 +417,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_zhuguang_cg3",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -468,8 +468,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "拉菲II",
+			side = 2,
 			bgName = "bg_zhuguang_cg3",
 			factiontag = "装备设计局",
 			dir = 1,
@@ -486,8 +486,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "迪贝路·XV",
+			side = 2,
 			bgName = "bg_zhuguang_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -498,11 +498,11 @@ return {
 			}
 		},
 		{
-			actor = 101510,
 			side = 2,
 			bgName = "bg_zhuguang_cg3",
 			factiontag = "装备设计局",
 			dir = 1,
+			actor = 101510,
 			nameColor = "#A9F548FF",
 			say = "正合我意……歼灭模式，启动——！",
 			painting = {

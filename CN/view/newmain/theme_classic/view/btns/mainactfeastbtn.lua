@@ -6,11 +6,11 @@ function var_0_0.InShowTime(arg_1_0)
 	arg_1_0.config = {
 		param = "0",
 		name = "event_minigame",
-		type = 0,
 		text_pic = "text_event_minigame",
+		type = 0,
+		pic = "event_minigame",
 		id = 20,
 		group_id = 5,
-		pic = "event_minigame",
 		order = 1,
 		time = {
 			"default"

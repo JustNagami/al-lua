@@ -1,22 +1,22 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "ZIJIANGJINLAN1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "ZIJIANGJINLAN1",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_wuzang_bg0",
-			hidePaintObj = true,
-			stopbgm = true,
-			say = "——此处乃重樱圣地，尊贵之人所处的居所。",
 			bgm = "story-mayrain",
+			stopbgm = true,
+			hidePaintObj = true,
+			say = "——此处乃重樱圣地，尊贵之人所处的居所。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_wuzang_bg0",
 			hidePaintObj = true,
 			say = "宏伟城池的天守阁中，黑发的丽人正独自眺望着远方。",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_wuzang_bg0",
 			hidePaintObj = true,
 			say = "晨曦透过薄雾落在她的身上，于木质的地板上落下纤长的淡影。",
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_wuzang_bg0",
 			hidePaintObj = true,
 			say = "远方的黑云依稀可见。在将至的风暴前，喧嚣的生灵已然噤声。此方世界，只余下一片无风的静籁。",
@@ -86,10 +86,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900330,
 			actorName = "？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "结界内部不会受到影响……外部，怕是要落花纷飞了。",
 			typewriter = {
 				speed = 0.05,
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_wuzang_bg0",
 			hidePaintObj = true,
 			say = "就在黑发丽人感慨之时，身边不远处传来一阵鸟鸣声。",
@@ -111,10 +111,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900330,
 			actorName = "？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "燕子？是在寻找避雨之处么。",
 			typewriter = {
 				speed = 0.05,
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_wuzang_bg0",
 			hidePaintObj = true,
 			say = "黑发丽人向燕子伸出手，那燕子竟然真的抖动着翅膀落到了她的指尖之上。",
@@ -136,10 +136,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900330,
 			actorName = "？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "在吾这里感受到了安全感所以贴过来了么，你这没戒心的小家伙……",
 			typewriter = {
 				speed = 0.05,
@@ -150,10 +150,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900330,
 			actorName = "？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "现正值季节迭换之时，晴雨更替可谓常态。不早做打算，在风暴到来前才临时寻找避难所可不行哦。",
 			typewriter = {
 				speed = 0.05,
@@ -164,10 +164,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900330,
 			actorName = "？？？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这守望远方的天守阁，可不是给你这样迷路的小家伙避雨用的，知道么？",
 			typewriter = {
 				speed = 0.05,
@@ -175,8 +175,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_wuzang_bg0",
 			hidePaintObj = true,
 			say = "作为对于丽人话语的回应，燕子似乎点了点头，然后继续在丽人的手中安心梳理着羽毛。",
@@ -212,8 +212,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_wuzang_bg0",
 			hidePaintObj = true,
 			say = "丽人之名乃为{namecode:84}，重樱之中地位最为尊贵的{namecode:83}级之一，理应掌管重樱的军事内政，身居高位之人。",
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_wuzang_bg0",
 			hidePaintObj = true,
 			say = "在这间绝无第二人的房间中，另一个女性的声音从某处凭空传来了。",
@@ -237,10 +237,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，只是一句应景的感慨罢了。客人已经来了么？",
 			painting = {
 				alpha = 0.3,
@@ -265,12 +265,12 @@ return {
 			}
 		},
 		{
-			actor = 900330,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900330,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "了然。",
 			painting = {
 				alpha = 0.3,
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_wuzang_bg0",
 			hidePaintObj = true,
 			say = "空荡的房间再度恢复沉寂。{namecode:84}轻轻摆了摆手，燕子也随即飞起，而后消失在窗外。",
@@ -293,8 +293,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_wuzang_bg0",
 			hidePaintObj = true,
 			say = "敲门声————",
@@ -304,12 +304,12 @@ return {
 			}
 		},
 		{
-			actor = 302230,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 302230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:84}大人，打扰了。现在{namecode:91}大人一行已经穿过了结界，{namecode:225}正在为她们引路。",
 			painting = {
 				alpha = 0.3,
@@ -324,10 +324,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我知道了。你也去会客室接待吧，我随后就到。",
 			painting = {
 				alpha = 0.3,
@@ -339,12 +339,12 @@ return {
 			}
 		},
 		{
-			actor = 302230,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 302230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "遵命，{namecode:84}大人。",
 			painting = {
 				alpha = 0.3,
@@ -356,12 +356,12 @@ return {
 			}
 		},
 		{
-			actor = 900330,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900330,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "………………",
 			painting = {
 				alpha = 0.3,
@@ -376,10 +376,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……{namecode:91}，汝居然会如此心急。",
 			painting = {
 				alpha = 0.3,
@@ -394,10 +394,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "城内的屋檐皆可作为避雨之所……",
 			painting = {
 				alpha = 0.3,
@@ -412,10 +412,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "小家伙，倘若风雨过后还能飞翔，还是尽快去往远方吧——",
 			painting = {
 				alpha = 0.3,
@@ -427,8 +427,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			bgm = "story-maystorm",
 			sequence = {
@@ -463,8 +463,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

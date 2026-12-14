@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
-			say = "在海中潜游时，我听到了一阵优美的歌声。",
 			bgm = "bsm-2",
+			say = "在海中潜游时，我听到了一阵优美的歌声。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "在歌声的吸引下，我来到了某处海底洞穴中。",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "看着眼前游弋而过的鱼群，我陷入了沉思。",
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "在寻宝热情的驱使下，我小心翼翼地游向了洞穴深处。",
@@ -86,27 +86,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_134",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_134",
 			say = "在洞穴的尽头，我看到了一位被囚禁在此的少女。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -114,8 +114,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "少女的双手高高举过头顶，被不知何种材料的束带紧紧捆着。",
@@ -125,8 +125,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "少女的下身没有双腿，取而代之的是长长的黑色鱼尾，同样被束带紧扣着。",
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "而我先前所听到的优美歌声，正是从她的口中发出的。",
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "被束缚着的人鱼注意到了我的到来，冲我露出一个大大的笑容。",
@@ -187,10 +187,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我叫冈依沙瓦号哦~！如你所见，我是人鱼！",
 			typewriter = {
 				speed = 0.05,
@@ -201,10 +201,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且是曾经净化了这片灾厄之海的超厉害的人鱼哦~",
 			typewriter = {
 				speed = 0.05,
@@ -215,10 +215,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好心的旅人啊，你能否帮帮我……帮我解开封印呢？",
 			typewriter = {
 				speed = 0.05,
@@ -229,10 +229,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "再这样被封印下去的话，我就要虚弱而死啦……呜呜……",
 			typewriter = {
 				speed = 0.05,
@@ -240,8 +240,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "人鱼发出了夸张的呜咽声。",
@@ -267,10 +267,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这……",
 			typewriter = {
 				speed = 0.05,
@@ -281,10 +281,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咳咳，我看起来精神好，只是因为见到你开心哦！",
 			typewriter = {
 				speed = 0.05,
@@ -295,10 +295,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "自从我被封印在这里，就只能唱歌给那些鱼听了。",
 			typewriter = {
 				speed = 0.05,
@@ -309,10 +309,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "现在好不容易出现了一个能陪我说话的人，我当然开心啦！嗯嗯！就是这样哦！",
 			typewriter = {
 				speed = 0.05,
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "人鱼说完后又点了点头，似乎觉得这样就能增加自己的可信度。",
@@ -360,10 +360,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "灾厄是一场会席卷这片海域的、可怕的灾难，被沾染上的生灵都会变成噬人的怪物。",
 			typewriter = {
 				speed = 0.05,
@@ -374,10 +374,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我也担心自己会被灾厄侵染，所以起初只是单纯将自己封印在这里。",
 			typewriter = {
 				speed = 0.05,
@@ -388,10 +388,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过等我从封印的沉睡中醒来时，发现海域已经被我的力量净化了~！",
 			typewriter = {
 				speed = 0.05,
@@ -402,10 +402,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但我却也再也无法解开自己设下的这层封印了。",
 			typewriter = {
 				speed = 0.05,
@@ -416,10 +416,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "能听到我歌声的好心旅人啊……唯有你。",
 			typewriter = {
 				speed = 0.05,
@@ -430,10 +430,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唯有你是能拯救我，能帮助我解开封印的，那个被选定的人！",
 			typewriter = {
 				speed = 0.05,
@@ -444,10 +444,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且，也是我让你拥有了能在海水中自如呼吸的能力哦~",
 			typewriter = {
 				speed = 0.05,
@@ -455,8 +455,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "自称为人鱼的少女的眼神里充满了祈求与温柔。",
@@ -466,8 +466,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "而她的声音更是甜美动人，还有种挑拨心弦的力量。",
@@ -490,10 +490,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好吧，我来帮你。",
 			typewriter = {
 				speed = 0.05,
@@ -516,8 +516,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -528,8 +528,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -543,10 +543,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等等，你的说辞好像有些问题。",
 			typewriter = {
 				speed = 0.05,
@@ -609,10 +609,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哎呀……真是的。这么敏锐干嘛呢~",
 			typewriter = {
 				speed = 0.05,
@@ -623,10 +623,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过帮我解除封印这件事，可由不得你拒绝呢。",
 			typewriter = {
 				speed = 0.05,
@@ -647,28 +647,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_134",
+			bgm = "story-oldcastle-carnival",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我想要后退逃离，却发现身体已经不受控制了。",
-			bgm = "story-oldcastle-carnival",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -676,8 +676,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "歌声再次传来，我的双手一种无形的力量驱使着，打开了束缚人鱼的枷锁。",
@@ -690,10 +690,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_134",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900460,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哎呀~你的身体会不听使唤，当然是因为在渴望着我哦~！",
 			typewriter = {
 				speed = 0.05,
@@ -713,8 +713,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "黑色的鱼尾轻松裹住我的腰身，一个灵活的甩动，将我甩入了人鱼的怀中。",
@@ -724,8 +724,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "她露出了灿烂的笑容。",
@@ -735,8 +735,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "那是……终于得到猎物的、幸福的笑容。",

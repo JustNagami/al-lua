@@ -1,17 +1,17 @@
 return {
-	id = "XIAWANJIANDEFANJI2",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "XIAWANJIANDEFANJI2",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 401180,
 			nameColor = "#ff5c5c",
 			side = 0,
-			bgm = "level02",
 			dir = 1,
 			say = "唔…{namecode:495}和{namecode:496}一直跟着我们后面，{namecode:403}来了，那边的是{namecode:497}……{namecode:405}还是没到。",
+			bgm = "level02",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -55,8 +55,8 @@ return {
 			expression = 2,
 			nameColor = "#ff5c5c",
 			side = 1,
-			actor = 401020,
 			dir = 1,
+			actor = 401020,
 			say = "……这样的话她可能根本就没收到撤退的命令。",
 			typewriter = {
 				speed = 0.05,
@@ -71,8 +71,8 @@ return {
 			expression = 3,
 			nameColor = "#ff5c5c",
 			side = 1,
-			actor = 401020,
 			dir = 1,
+			actor = 401020,
 			say = "我们的弹药已经快要见底，这下麻烦了呢…",
 			typewriter = {
 				speed = 0.05,

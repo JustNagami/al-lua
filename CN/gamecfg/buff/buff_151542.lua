@@ -52,8 +52,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 151542,
+				target = "TargetSelf",
 				countType = 151542
 			}
 		},
@@ -64,8 +64,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 151543,
+				target = "TargetSelf",
 				countType = 151543
 			}
 		},
@@ -95,12 +95,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151542,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 3,
-	id = 151542,
+	color = "red",
 	icon = 151540,
 	last_effect = ""
 }

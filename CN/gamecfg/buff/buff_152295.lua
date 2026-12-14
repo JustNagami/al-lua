@@ -23,9 +23,9 @@ return {
 	desc_get = "",
 	name = "",
 	time = 1,
-	stack = 1,
 	color = "blue",
 	picture = "",
-	id = 152295,
-	desc = ""
+	desc = "",
+	stack = 1,
+	id = 152295
 }

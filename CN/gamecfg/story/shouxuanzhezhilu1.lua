@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"受选者之路\n\n<size=45>一件小事</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_541",
+			bgm = "story-richang-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "短暂的休会期结束后，鸢尾的会场中又恢复了往日热闹的景象。",
-			bgm = "story-richang-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "在「奈落」事件顺利解决后，因为重樱态度的转变和世界各国在此次事件中受到的冲击，联盟合并的议题正逐渐向着好的方向发展。",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "不过，“如何看待和处理塞壬遗留物”不出所料地成为了一个新的分歧点。",
@@ -65,8 +65,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "经过几轮会议，最终也只是达成了在彻底扫除塞壬造物遗留在世界各处的威胁之前，碧蓝航线的功能和组织形式维持不变的共识。",
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "还好，不知道是幸运还是不幸，因为观察者之前的匆忙断线，全球残留下来的能够自我维持的塞壬设施数量相当夸张。",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "已经彻底与实验场β切割的观察者只能提供这些设施的分布图，至于后续的处理，还需要碧蓝航线调动舰队亲自排除。",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "很显然，这将会是一场漫长的战役。",
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "至于在战役结束后世界的格局将会如何变化，这个未来尚且隐藏在重重迷雾中。",
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "就在我以为这样平静的泥潭会以季度为单位持续下去的时候——",
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_541",
 			hidePaintObj = true,
 			say = "一份克莱蒙梭发来的加密联络，带来了一个不太好的信号。",
@@ -142,8 +142,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "鸢尾教国·某地",
@@ -165,8 +165,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_306",
 			dir = 1,
+			bgName = "star_level_bg_306",
 			bgm = "theme-vichy-church",
 			actor = 901040,
 			nameColor = "#A9F548FF",
@@ -177,17 +177,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -198,10 +198,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这里是本次事件中我方收集的全部资料，请您过目。",
 			typewriter = {
 				speed = 0.05,
@@ -212,10 +212,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "克莱蒙梭大人与{namecode:182:信浓}阁下的前期调查还未结束，在主教大人返回之前，您遇到的任何问题都由我来为您解答。",
 			typewriter = {
 				speed = 0.05,
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "凯尔圣表情严肃地递过来了一份标注为绝密的文件。",
@@ -276,10 +276,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错，和您所遭遇的「消散星空」事件发生在同一时间。",
 			typewriter = {
 				speed = 0.05,
@@ -290,10 +290,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "表现形式也……很类似。",
 			typewriter = {
 				speed = 0.05,
@@ -304,10 +304,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "马可波罗就在所有监控者面前凭空消失了数次，最长的时候居然有一整夜……",
 			typewriter = {
 				speed = 0.05,
@@ -318,10 +318,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 901040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……直到重樱启动了那个驱散全世界干扰的仪式之后，克莱蒙梭大人才在重新检查记录时意识到这一点。",
 			typewriter = {
 				speed = 0.05,
@@ -384,11 +384,11 @@ return {
 			portrait = "tongxunqi",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			actorName = "通讯器",
 			nameColor = "#A9F548FF",
-			say = "滴滴——",
 			soundeffect = "event:/ui/didi",
+			actorName = "通讯器",
+			hidePaintObj = true,
+			say = "滴滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -398,10 +398,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "让你久等了，看完资料之后有什么想法？",
 			typewriter = {
 				speed = 0.05,

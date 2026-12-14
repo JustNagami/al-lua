@@ -39,8 +39,8 @@ var_0_0.ONCE_ANGRY_TIME = 2
 var_0_0.XUANWO_STOP_PERCENT = 40
 var_0_0.HONGCHA_PERCENT = 100
 var_0_0.SP_CAR_ID = {
-	[101] = true,
-	[102] = true
+	[102] = true,
+	[101] = true
 }
 var_0_0.SHIP_TPL = {
 	"aierdeliqi_tpl",
@@ -80,26 +80,26 @@ var_0_0.CAR_STATE = {
 	goSideWalk = 3
 }
 var_0_0.SHIP_STATE = {
+	angry = 3,
 	walk = 2,
-	stop = 1,
 	crash = 5,
 	select = 4,
-	angry = 3
+	stop = 1
 }
 var_0_0.SHIP_STATE_ACTION = {
-	normal = "normal",
+	walk = "walk",
 	crash = "crash",
-	walk = "walk"
+	normal = "normal"
 }
 var_0_0.PLAYER_STATE = {
 	stop_walk = "stop_walk",
-	stop = "stop",
+	recover = "recover",
 	crash = "crash",
+	stop = "stop",
 	walk = "walk",
 	sign = "sign",
 	sign_walk = "sign_walk",
-	normal = "normal",
-	recover = "recover"
+	normal = "normal"
 }
 var_0_0.SP_CAR_MOVE = {
 	moveEnd = 4,

@@ -1,20 +1,20 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "BIHAIGUANGLIN21",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "BIHAIGUANGLIN21",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 403030,
-			side = 2,
 			bgName = "bg_daofeng_4",
-			nameColor = "#ffff4d",
+			side = 2,
 			dir = 1,
 			bgmDelay = 1,
-			say = "{namecode:486}，准备好了么？",
 			bgm = "xinnong-2",
+			actor = 403030,
+			nameColor = "#ffff4d",
+			say = "{namecode:486}，准备好了么？",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -53,8 +53,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			actor = 499040,
 			dir = 1,
+			actor = 499040,
 			nameColor = "#ffff4d",
 			say = "刺穿吧————————冈格尼尔！",
 			typewriter = {
@@ -67,10 +67,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#a9f548",
 			side = 2,
 			bgName = "bg_daofeng_5",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "一道粗大光束毫无征兆出现在{namecode:486}正前方，然后紧贴水面向远方的敌人直射而去。",
 			flashout = {
 				dur = 0.5,
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_daofeng_5",
 			dir = 1,
 			say = "光束的炫目仿佛刺破了眼皮，将耀眼的白光强行投射在眼球之上。",
@@ -112,8 +112,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_daofeng_5",
 			dir = 1,
 			say = "由攻击引发的冲击则掀起巨浪，使人几乎难以维持平衡。",
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_daofeng_5",
 			dir = 1,
 			say = "在双眼终于从致盲中恢复后，不久前还占据着水道的庞大敌方舰队已经荡然无存了。",
@@ -209,8 +209,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_daofeng_5",
-			actor = 302070,
 			dir = 1,
+			actor = 302070,
 			nameColor = "#a9f548",
 			say = "简直像是大天狗的龙卷一样…………",
 			typewriter = {
@@ -226,8 +226,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_daofeng_5",
-			actor = 305140,
 			dir = 1,
+			actor = 305140,
 			nameColor = "#a9f548",
 			say = "刚刚的攻击是什么……？那个夸张的冲击波是从舰装上发射出来的？？",
 			typewriter = {
@@ -243,8 +243,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_daofeng_5",
-			actor = 305140,
 			dir = 1,
+			actor = 305140,
 			nameColor = "#a9f548",
 			say = "{namecode:486}小姐真和我们一样同为「舰船」么？！",
 			typewriter = {
@@ -257,8 +257,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -334,8 +334,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			actor = 303060,
 			dir = 1,
+			actor = 303060,
 			nameColor = "#a9f548",
 			say = "原本只是作为情报了解过的程度而已，实际见到还是第一次…………",
 			typewriter = {
@@ -351,8 +351,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			actor = 303060,
 			dir = 1,
+			actor = 303060,
 			nameColor = "#a9f548",
 			say = "那些情报从阿非利加飘过来的时候我还在怀疑有夸大的成分……现在看来那些情报最大的问题是描述不足啊！",
 			typewriter = {
@@ -365,8 +365,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -391,12 +391,12 @@ return {
 			}
 		},
 		{
-			actor = 403030,
 			side = 2,
 			bgName = "bg_daofeng_4",
-			nameColor = "#ffff4d",
 			dir = 1,
 			blackBg = true,
+			actor = 403030,
+			nameColor = "#ffff4d",
 			say = "{namecode:486}已经没法再次开火了，我们还是先去解决掉机关的问题吧~",
 			typewriter = {
 				speed = 0.05,

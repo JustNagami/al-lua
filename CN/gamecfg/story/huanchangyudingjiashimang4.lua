@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
-			say = "港区·人工湖边——",
 			bgm = "main-chunjie3",
+			say = "港区·人工湖边——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			say = "在寰昌的带领下，众人很快找到了一处位于湖畔的雨棚。",
@@ -43,10 +43,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哇哦……没想到湖边还有这样的风水宝地呢！",
 			painting = {
 				alpha = 0.3,
@@ -61,10 +61,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是个钓鱼的好地方！",
 			painting = {
 				alpha = 0.3,
@@ -79,10 +79,10 @@ return {
 			expression = 16,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过，我们出门的时候好像没带钓鱼竿……",
 			painting = {
 				alpha = 0.3,
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			say = "寰昌一边说着，一边从雨棚下取出了自己的钓鱼竿。",
@@ -134,10 +134,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好长……！",
 			painting = {
 				alpha = 0.3,
@@ -149,12 +149,12 @@ return {
 			}
 		},
 		{
-			actor = 501060,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咦，这么说，寰昌姐姐是经常在这里钓鱼么？",
 			painting = {
 				alpha = 0.3,
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			say = "寰昌说着，眼神也飘了过来。",
@@ -224,10 +224,10 @@ return {
 			expression = 15,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "震惊，指挥官也提前准备好鱼竿了！",
 			painting = {
 				alpha = 0.3,
@@ -239,8 +239,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -252,10 +252,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……现在看来，这个棚子不光有存放钓具的柜子，连摆放厨具的置物架和存放食材的冰箱都有呢。",
 			painting = {
 				alpha = 0.3,
@@ -270,10 +270,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "感觉都能当做郊游和野炊的营地了……",
 			painting = {
 				alpha = 0.3,
@@ -288,10 +288,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不愧是“寰昌姐姐”尽心“卜算”出的宝地呢~",
 			painting = {
 				alpha = 0.3,
@@ -319,10 +319,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "其实我还挺喜欢这里的氛围和布置啦，麻雀虽小但五脏俱全。",
 			painting = {
 				alpha = 0.3,
@@ -337,10 +337,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "准备到如此周全的程度，莫非你和指挥官经常一起钓鱼么？",
 			painting = {
 				alpha = 0.3,
@@ -368,10 +368,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "“偶尔”呢——",
 			painting = {
 				alpha = 0.3,
@@ -480,10 +480,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哦哦，很有道理的样子……",
 			painting = {
 				alpha = 0.3,
@@ -498,10 +498,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸……？这么说，寰昌姐姐那天是没钓到鱼……？",
 			painting = {
 				alpha = 0.3,
@@ -542,10 +542,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不明白……",
 			painting = {
 				alpha = 0.3,
@@ -560,11 +560,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 504010,
-			say = "没事，不明白就对了……",
 			fontsize = 24,
+			actor = 504010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "没事，不明白就对了……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -574,10 +574,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "寰昌姐姐，我可以试试钓鱼么！",
 			painting = {
 				alpha = 0.3,
@@ -605,10 +605,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那个！飞云也想试试！",
 			painting = {
 				alpha = 0.3,
@@ -629,10 +629,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好耶！谢谢指挥官！",
 			painting = {
 				alpha = 0.3,
@@ -646,11 +646,11 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_142",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼哼！飞云大人肯定会钓上大鱼的！",
 			painting = {
 				alpha = 0.3,
@@ -661,17 +661,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -708,10 +708,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "上钩啦！",
 			painting = {
 				alpha = 0.3,
@@ -726,10 +726,10 @@ return {
 			expression = 17,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我这边也是！",
 			painting = {
 				alpha = 0.3,
@@ -741,8 +741,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			say = "还没等寰昌说完，两条大鱼就被虎贲和飞云各自从水里拽了上来。",
@@ -755,9 +755,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 504010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸？！",
 			typewriter = {
 				speed = 0.05,
@@ -786,10 +786,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好大的鱼！寰昌姐姐算的没错，这里果然有很棒的食材！",
 			painting = {
 				alpha = 0.3,
@@ -803,11 +803,11 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_142",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "又上钩啦！",
 			painting = {
 				alpha = 0.3,
@@ -818,17 +818,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -862,8 +862,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			say = "大受震撼的寰昌，连忙掐着手指算了几卦——",
@@ -954,10 +954,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没问题呀！",
 			painting = {
 				alpha = 0.3,
@@ -972,10 +972,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那我们干脆就来比试一下吧，寰昌姐姐！",
 			painting = {
 				alpha = 0.3,
@@ -990,11 +990,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 504010,
-			say = "呵呵，那我肯定不会输的……",
 			fontsize = 24,
+			actor = 504010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "呵呵，那我肯定不会输的……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1004,11 +1004,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 504010,
-			say = "在这方面，我可是资深玩家……",
 			fontsize = 24,
+			actor = 504010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "在这方面，我可是资深玩家……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1039,8 +1039,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			say = "就这样，莫名其妙的钓鱼大赛开始了——",
@@ -1050,12 +1050,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "最后，作为赛后总结——",
 			painting = {
 				alpha = 0.3,
@@ -1066,17 +1066,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1099,9 +1099,9 @@ return {
 			portrait = 504010,
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			actorName = "寰昌",
 			blackBg = true,
+			actorName = "寰昌",
+			hidePaintObj = true,
 			say = "——指挥官~~！！！",
 			typewriter = {
 				speed = 0.05,

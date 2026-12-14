@@ -1,23 +1,23 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "POXIAOBINGHUA29",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "POXIAOBINGHUA29",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 900307,
-			side = 2,
 			bgName = "bg_cccpv2_9",
-			nameColor = "#ffff4d",
+			side = 2,
 			dir = 1,
 			bgmDelay = 2,
-			say = "听说你最近的研究取得了突破性进展？",
 			bgm = "blueocean-image",
+			actor = 900307,
+			nameColor = "#ffff4d",
+			say = "听说你最近的研究取得了突破性进展？",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -42,11 +42,11 @@ return {
 			}
 		},
 		{
-			actor = 900308,
 			side = 1,
 			bgName = "bg_cccpv2_9",
-			nameColor = "#ffff4d",
 			dir = 1,
+			actor = 900308,
+			nameColor = "#ffff4d",
 			say = "没错没错！听我说，最近我好像终于在心智觉醒的研究方向迈出关键一步了……！",
 			typewriter = {
 				speed = 0.05,
@@ -62,8 +62,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -152,12 +152,12 @@ return {
 			}
 		},
 		{
-			actor = 900308,
 			side = 1,
 			bgName = "bg_cccpv2_9",
-			nameColor = "#ffff4d",
 			dir = 1,
 			blackBg = true,
+			actor = 900308,
+			nameColor = "#ffff4d",
 			say = "你还记得之前我跟你说过的那个对于心智魔方有着独特适应性的人么————",
 			typewriter = {
 				speed = 0.05,

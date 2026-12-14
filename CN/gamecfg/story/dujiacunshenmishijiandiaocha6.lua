@@ -1,21 +1,21 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DUJIACUNSHENMISHIJIANDIAOCHA6",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DUJIACUNSHENMISHIJIANDIAOCHA6",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			actorName = "剧中旁白",
-			stopbgm = true,
-			paintingNoise = true,
+			bgName = "star_level_bg_504",
 			bgm = "cw-story",
 			actor = 305130,
-			nameColor = "#A9F548FF",
+			stopbgm = true,
+			paintingNoise = true,
 			hidePaintObj = true,
 			say = "白雾散去后，旅人们发现自己来到了木船之上。",
 			typewriter = {
@@ -23,17 +23,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -63,10 +63,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 305130,
 			actorName = "剧中旁白",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错，现在是剧目的第二幕哟。",
 			typewriter = {
 				speed = 0.05,
@@ -74,11 +74,11 @@ return {
 			}
 		},
 		{
-			actor = 301810,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "和噗噗在一起",
 			dir = 1,
+			actor = 301810,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "真的好神奇……前一秒还在雪山上，现在已经在惊涛骇浪中了。",
@@ -95,10 +95,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			paintingNoise = true,
-			actorName = "剧中旁白",
-			actor = 305130,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			actor = 305130,
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "狂风暴雨，巨浪迭起，旅人们感觉自己似乎有些晕船了。",
 			typewriter = {
@@ -107,11 +107,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "寻找本日的刺激",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不，我完全不晕。",
@@ -125,11 +125,11 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "传奇调查员（自称）",
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "毕竟，我们是舰船，会晕船的话也太奇怪了。",
@@ -146,10 +146,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 305130,
 			actorName = "剧中旁白",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咳……虽然狂风暴雨，巨浪迭起，但旅人们依然感觉神清气爽！",
 			typewriter = {
 				speed = 0.05,
@@ -160,10 +160,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			paintingNoise = true,
-			actorName = "剧中旁白",
-			actor = 305130,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			actor = 305130,
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "只是，旅人在大海面前始终只是渺小的存在。",
 			typewriter = {
@@ -175,10 +175,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 305130,
 			actorName = "剧中旁白",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "几艘渺小的渔船，在海上的大妖怪面前，又算得了什么呢。",
 			typewriter = {
 				speed = 0.05,
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "海坊主",
+			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "有实力的年长者",
 			nameColor = "#A9F548FF",
@@ -207,8 +207,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "海坊主",
+			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "有实力的年长者",
 			nameColor = "#A9F548FF",
@@ -263,10 +263,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301290,
 			actorName = "善良的渔民",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如果海坊主大人对贡品不满意，暴雨就不会停。",
 			typewriter = {
 				speed = 0.05,
@@ -287,11 +287,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "寻找本日的刺激",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "连老实的渔民都欺负？不可饶恕！我们去打倒它吧。",
@@ -305,11 +305,11 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "传奇调查员（自称）",
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "赞同！再厉害的妖怪，也抵挡不住舰炮的厉害！",
@@ -339,10 +339,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 302210,
 			actorName = "勇敢的渔民",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我不服！凭什么要把我们辛辛苦苦赚来的钱财和食物送给妖怪！",
 			typewriter = {
 				speed = 0.05,
@@ -353,10 +353,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301290,
 			actorName = "善良的渔民",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "冷静，冷静点……你不服又能怎么办呢。",
 			typewriter = {
 				speed = 0.05,
@@ -393,10 +393,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 305130,
 			actorName = "剧中旁白",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "勇敢的渔民手举鱼叉，气势汹汹地跳下了船。",
 			typewriter = {
 				speed = 0.05,
@@ -407,10 +407,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			paintingNoise = true,
-			actorName = "剧中旁白",
-			actor = 305130,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			actor = 305130,
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "下一个瞬间，本就不平稳的海面突然掀起巨浪，将勇敢的渔民吞入了漆黑的海水之下。",
 			typewriter = {
@@ -422,10 +422,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301290,
 			actorName = "善良的渔民",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唉~又一个以卵击石的傻瓜！这又是何必呢？",
 			typewriter = {
 				speed = 0.05,
@@ -484,11 +484,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "寻找本日的刺激",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "但是老实去交贡品真的能成功通关吗？",
@@ -534,8 +534,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "海坊主",
+			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "有实力的年长者",
 			nameColor = "#A9F548FF",
@@ -558,10 +558,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			paintingNoise = true,
-			actorName = "剧中旁白",
-			actor = 305130,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			actor = 305130,
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "海坊主似乎对于贡品的数量颇为不满。一道巨浪袭来，认真的渔民也消失在漆黑的海水下。",
 			typewriter = {
@@ -573,10 +573,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301290,
 			actorName = "善良的渔民",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唉……看来我们带来的贡品根本不够啊。",
 			typewriter = {
 				speed = 0.05,
@@ -597,11 +597,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "寻找本日的刺激",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "既不能下船给它一炮，也不能直接交贡品……怎么办？",
@@ -615,11 +615,11 @@ return {
 			}
 		},
 		{
-			actor = 301890,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "独占欲强的小恶魔",
 			dir = 1,
+			actor = 301890,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "如果把大家的贡品都凑在一起呢？",
@@ -652,13 +652,13 @@ return {
 			}
 		},
 		{
-			hideOther = true,
 			actorName = "抚顺&布里斯托尔",
+			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			hideOther = true,
 			actor = 501020,
 			nameColor = "#A9F548FF",
-			side = 2,
+			hidePaintObj = true,
 			say = "天才————！",
 			dialogShake = {
 				speed = 0.08,
@@ -683,10 +683,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301290,
 			actorName = "善良的渔民",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（……天才！）",
 			dialogShake = {
 				speed = 0.08,
@@ -701,11 +701,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			paintingNoise = true,
-			actorName = "剧中旁白",
 			actor = 305130,
-			nameColor = "#A9F548FF",
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "一筐接一筐，四周渔船上的贡品全部集中到了一处，连海坊主也不禁投来了贪婪的目光。",
 			typewriter = {
@@ -713,17 +713,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -731,8 +731,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "海坊主",
+			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "有实力的年长者",
 			nameColor = "#A9F548FF",
@@ -755,10 +755,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			paintingNoise = true,
-			actorName = "剧中旁白",
-			actor = 305130,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			actor = 305130,
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "一边说着，海坊主一边贪婪地向着小船的方位缓缓靠近。",
 			typewriter = {
@@ -786,11 +786,11 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "传奇调查员（自称）",
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "{namecode:189}，投一点贡品到水里去，吸引它离得再近点。",
@@ -804,11 +804,11 @@ return {
 			}
 		},
 		{
-			actor = 301890,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "独占欲强的小恶魔",
 			dir = 1,
+			actor = 301890,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "好的，包在我身上~",
@@ -822,8 +822,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -851,8 +851,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					x = 0,
@@ -880,8 +880,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -893,10 +893,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			paintingNoise = true,
-			actorName = "剧中旁白",
-			actor = 305130,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			actor = 305130,
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "啊……那些好像是，鬼火。",
 			typewriter = {
@@ -924,8 +924,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 2000,
+					type = "move",
 					delay = 0.5,
 					dur = 0.4,
 					x = 0
@@ -936,10 +936,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			paintingNoise = true,
-			actorName = "剧中旁白",
-			actor = 305130,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			actor = 305130,
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "……嗯，也许是太过害怕的缘故，其中一位旅人小小的身躯中爆发出了无穷力量。",
 			typewriter = {
@@ -951,10 +951,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			paintingNoise = true,
-			actorName = "剧中旁白",
-			actor = 305130,
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			actor = 305130,
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "只见她纵身一跃，从空中跳到了另一条船上，然而等待她却是——",
 			typewriter = {
@@ -982,8 +982,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 2000,
+					type = "move",
 					delay = 0.5,
 					dur = 0.4,
 					x = 0
@@ -994,10 +994,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 305130,
 			actorName = "剧中旁白",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一艘船接着一艘船，直到跳到第八艘时，旅人发现自己已经来到了海坊主的面前。",
 			typewriter = {
 				speed = 0.05,
@@ -1005,8 +1005,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "海坊主",
+			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "有实力的年长者",
 			nameColor = "#A9F548FF",
@@ -1045,8 +1045,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 2000,
+					type = "move",
 					delay = 0.5,
 					dur = 0.4,
 					x = 0
@@ -1056,11 +1056,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			paintingNoise = true,
-			actorName = "剧中旁白",
 			actor = 305130,
-			nameColor = "#A9F548FF",
+			actorName = "剧中旁白",
 			hidePaintObj = true,
 			say = "就这样，海坊主被消灭了，大海恢复了平静，渔民们也终于过上了幸福的生活。",
 			typewriter = {
@@ -1068,17 +1068,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1089,10 +1089,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 305130,
 			actorName = "剧中旁白",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可喜可贺，可喜可贺。",
 			typewriter = {
 				speed = 0.05,

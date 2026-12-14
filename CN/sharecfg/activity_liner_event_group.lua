@@ -13,8 +13,8 @@ pg.base.activity_liner_event_group = {}
 
 ;(function()
 	pg.base.activity_liner_event_group[1] = {
-		id = 1,
 		title = "神秘的字条",
+		id = 1,
 		ids = {
 			1,
 			2,
@@ -32,8 +32,8 @@ pg.base.activity_liner_event_group = {}
 		}
 	}
 	pg.base.activity_liner_event_group[2] = {
-		id = 2,
 		title = "美食消失事件",
+		id = 2,
 		ids = {
 			4,
 			5,
@@ -51,8 +51,8 @@ pg.base.activity_liner_event_group = {}
 		}
 	}
 	pg.base.activity_liner_event_group[3] = {
-		id = 3,
 		title = "居住区的幽灵",
+		id = 3,
 		ids = {
 			7,
 			8,
@@ -70,8 +70,8 @@ pg.base.activity_liner_event_group = {}
 		}
 	}
 	pg.base.activity_liner_event_group[4] = {
-		id = 4,
 		title = "邮轮狂欢夜",
+		id = 4,
 		ids = {
 			10,
 			11,

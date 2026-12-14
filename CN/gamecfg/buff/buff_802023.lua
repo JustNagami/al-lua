@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_1_T_2",
-				number = 0.05
+				number = 0.05,
+				attr = "DMG_FROM_TAG_1_T_2"
 			}
 		}
 	},
@@ -21,8 +21,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_2",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_1_T_2"
 				}
 			}
 		}
@@ -36,8 +36,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_2",
-					number = 0.061
+					number = 0.061,
+					attr = "DMG_FROM_TAG_1_T_2"
 				}
 			}
 		}
@@ -51,8 +51,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_2",
-					number = 0.072
+					number = 0.072,
+					attr = "DMG_FROM_TAG_1_T_2"
 				}
 			}
 		}
@@ -66,8 +66,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_2",
-					number = 0.083
+					number = 0.083,
+					attr = "DMG_FROM_TAG_1_T_2"
 				}
 			}
 		}
@@ -81,8 +81,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_2",
-					number = 0.094
+					number = 0.094,
+					attr = "DMG_FROM_TAG_1_T_2"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_2",
-					number = 0.105
+					number = 0.105,
+					attr = "DMG_FROM_TAG_1_T_2"
 				}
 			}
 		}
@@ -111,8 +111,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_2",
-					number = 0.116
+					number = 0.116,
+					attr = "DMG_FROM_TAG_1_T_2"
 				}
 			}
 		}
@@ -126,8 +126,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_2",
-					number = 0.127
+					number = 0.127,
+					attr = "DMG_FROM_TAG_1_T_2"
 				}
 			}
 		}
@@ -141,8 +141,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_2",
-					number = 0.138
+					number = 0.138,
+					attr = "DMG_FROM_TAG_1_T_2"
 				}
 			}
 		}
@@ -156,15 +156,15 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_1_T_2",
-					number = 0.15
+					number = 0.15,
+					attr = "DMG_FROM_TAG_1_T_2"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 8,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "轻巡洋舰炮击易伤，8秒",
 	stack = 1,

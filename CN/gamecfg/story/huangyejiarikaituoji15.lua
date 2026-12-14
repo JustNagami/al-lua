@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_160",
+			bgm = "story-richang-westdaily",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "推门走入酒馆后，是少女热情的问候声。",
-			bgm = "story-richang-westdaily",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "贝尔将破破烂烂的手写菜单塞到我手中后，就端着托盘手忙脚乱地穿行在酒馆之中。",
@@ -79,9 +79,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "哟！指挥官！你怎么才来？我和鲱鱼在这里等你好久了。",
 			typewriter = {
@@ -95,9 +95,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "快来这边坐！",
 			typewriter = {
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "熟悉的身影冲我招手，就在准备前往她身旁坐下时——",
@@ -136,8 +136,8 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "神秘女郎",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "「指挥官」？呵呵……看来这个悬赏吸引来了不得了的家伙呢。",
 			typewriter = {
@@ -146,11 +146,11 @@ return {
 			}
 		},
 		{
-			actor = 105151,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "赏金猎人",
-			side = 2,
+			actor = 105151,
 			actorName = "？？？？",
 			hidePaintObj = true,
 			say = "自我介绍一下，我是印第安纳。是个赏金猎人。",
@@ -160,11 +160,11 @@ return {
 			}
 		},
 		{
-			actor = 105151,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "赏金猎人",
 			dir = 1,
+			actor = 105151,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我为了破除这个小镇上有关金矿的诅咒而来的……你有没有兴趣入我的伙？",
@@ -194,9 +194,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "神秘女郎",
 			dir = 1,
-			actorName = "？？？",
-			actor = 103281,
 			nameColor = "#A9F548FF",
+			actor = 103281,
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "这么快就想拉拢「指挥官」……是当我不存在么~？",
 			typewriter = {
@@ -235,8 +235,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "少女坐在桌沿，状似不经意地把玩着手中的左轮。",
@@ -266,9 +266,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "是我和鲱鱼两个先和指挥官约好了的！对吧，指挥官！",
 			typewriter = {
@@ -339,9 +339,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "就是啊！我看坐在那边喝茶的修女就很适合加入你们哦！",
 			typewriter = {
@@ -350,8 +350,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "大黄蜂说着，随便往酒馆的角落中一指。",
@@ -361,8 +361,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "我这才发现这间小小的酒馆中不单单是人满为患，更是“卧虎藏龙”。",
@@ -398,11 +398,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "神秘女郎",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呵呵，我对于指挥官入谁的伙这件事倒是不介意……印第安纳，你呢~？",
@@ -457,8 +457,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "少女发出了一阵爽朗的笑声，随后走过来拍了拍我的肩。",
@@ -483,11 +483,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "神秘女郎",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哎~你就把人还给大黄蜂和鲱鱼她们吧~",
@@ -512,8 +512,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "匹兹堡从桌沿边轻巧地跃下，抓住我的胳膊后往大黄蜂所在的方向一推。",
@@ -538,11 +538,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "神秘女郎",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "放心，我对解除诅咒之类的不感兴趣，只是想见识一下你们和指挥官的行动罢了~",
@@ -557,9 +557,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "话是这么说啦！但其实我们自己也没想好要怎么办……",
 			typewriter = {
@@ -573,9 +573,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "而且最近沙尘暴还这么频繁，想出去调查也很难。",
 			typewriter = {
@@ -589,9 +589,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "也就只有这里的披萨能给我一点安慰……果然！披萨还是菠萝的好吃啊！",
 			typewriter = {
@@ -600,8 +600,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "她说着咬了一大口手中的披萨，随即便有几道愤懑的目光投注了过来。",
@@ -629,9 +629,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "欸？虽然不理解是为什么……但既然是指挥官说的……那我下次注意好了！",
 			typewriter = {
@@ -645,9 +645,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "不过要是再这么住下去，我的家底就要耗干净了。",
 			typewriter = {
@@ -699,11 +699,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "神秘女郎",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "稍后吧台结给你。",
@@ -728,8 +728,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "贝尔适时插入的报价声让疑问有了解答。",
@@ -772,9 +772,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "不知道啊！反正我被这个解除诅咒的悬赏吸引来的时候就是这个物价了。",
 			typewriter = {
@@ -798,8 +798,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "匹兹堡仰头喝完一杯果汁，然后带着几分微醺之意贴到了我身边。",
@@ -837,11 +837,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "神秘女郎",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "算了，不逗你了。镇上的物价并不是一直都这么高的。",
@@ -920,8 +920,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "酒馆中的女招待不知何时停留在了我们的座位旁边。",
@@ -957,11 +957,11 @@ return {
 			}
 		},
 		{
-			actor = 101521,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "酒馆女招待",
 			dir = 1,
+			actor = 101521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "布里斯托尔在矿洞中神秘失踪了，大着胆子去寻找她的人只在矿洞附近找到了一只兔子。",
@@ -1001,11 +1001,11 @@ return {
 			}
 		},
 		{
-			actor = 101521,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "酒馆女招待",
 			dir = 1,
+			actor = 101521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不过我其实才搬到这个小镇上不久，这些历史也都是{namecode:416}告诉我的。",
@@ -1015,11 +1015,11 @@ return {
 			}
 		},
 		{
-			actor = 101521,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "酒馆女招待",
 			dir = 1,
+			actor = 101521,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "如果你们好奇的话……啊，再过一会儿，{namecode:416}就要送东西来了，你们可以直接去问她哦！",

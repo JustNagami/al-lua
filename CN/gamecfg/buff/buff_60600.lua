@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 60600,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 60600,
+	color = "yellow",
 	icon = 60600,
 	last_effect = "",
 	effect_list = {
@@ -18,8 +18,8 @@ return {
 			arg_list = {
 				minTargetNumber = 1,
 				buff_id = 60601,
-				target = "TargetSelf",
 				nationality = 3,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetPlayerVanguardFleet",
@@ -35,8 +35,8 @@ return {
 			arg_list = {
 				minTargetNumber = 1,
 				buff_id = 60602,
-				target = "TargetSelf",
 				nationality = 3,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetPlayerVanguardFleet",

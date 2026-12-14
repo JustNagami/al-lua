@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "狐尾扬起，华丽而危险的锋芒交错袭来，虎在第一时间迎上前去，为我撕开那片白色残影。",
 			bgm = "story-visioncity-1",
+			say = "狐尾扬起，华丽而危险的锋芒交错袭来，虎在第一时间迎上前去，为我撕开那片白色残影。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -34,9 +34,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "幽影",
 			dir = 1,
-			NextIcon = 1,
-			actor = 307162,
 			nameColor = "#A9F548FF",
+			actor = 307162,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "真没想到，您能带给她们如此多的改变……",
 			typewriter = {
@@ -50,9 +50,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "幽影",
 			dir = 1,
-			NextIcon = 1,
-			actor = 307162,
 			nameColor = "#A9F548FF",
+			actor = 307162,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "您比我想象中，更有意思呢。",
 			typewriter = {
@@ -61,30 +61,30 @@ return {
 			}
 		},
 		{
-			actor = 317030,
 			NextIcon = 1,
-			bgName = "star_level_bg_523",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "一个普通的后勤人员",
+			bgName = "star_level_bg_523",
 			nameColor = "#A9F548FF",
+			actor = 317030,
+			actorName = "一个普通的后勤人员",
+			hidePaintObj = true,
 			say = "“今天，我来到了新纪元都市NO.4……”",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -99,10 +99,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_523",
-			actorName = "一个普通的后勤人员",
-			NextIcon = 1,
-			actor = 317030,
 			nameColor = "#A9F548FF",
+			actorName = "一个普通的后勤人员",
+			actor = 317030,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "“人们可以在这里当个‘成熟’的大人，用金钱购买想要的一切，直到填满内心的空洞。”",
 			typewriter = {
@@ -111,8 +111,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_523",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_523",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -140,9 +140,9 @@ return {
 			bgName = "star_level_bg_523",
 			factiontag = "幽影",
 			dir = 1,
-			NextIcon = 1,
-			actor = 900561,
 			nameColor = "#FF9B93",
+			actor = 900561,
+			NextIcon = 1,
 			say = "睡吧，睡吧……可爱的孩子们。",
 			typewriter = {
 				speed = 0.05,
@@ -150,12 +150,12 @@ return {
 			}
 		},
 		{
-			actor = 900561,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "幽影",
 			dir = 1,
-			side = 2,
+			actor = 900561,
 			NextIcon = 1,
 			say = "在光辉的歌声中，一起进入梦乡吧~",
 			typewriter = {
@@ -164,13 +164,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "无辜的路人",
 			dir = 1,
 			actor = 408140,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "躺……",
 			typewriter = {
@@ -179,13 +179,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_523",
 			factiontag = "无辜的路人",
 			dir = 1,
 			actor = 101310,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "Zzz……",
 			typewriter = {
@@ -199,9 +199,9 @@ return {
 			bgName = "star_level_bg_523",
 			factiontag = "新手行动员",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "呜哇，商场里怎么睡了一地的人呀！",
 			typewriter = {
@@ -210,8 +210,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -225,9 +225,9 @@ return {
 			bgName = "star_level_bg_523",
 			factiontag = "幽影",
 			dir = 1,
-			NextIcon = 1,
-			actor = 900561,
 			nameColor = "#FF9B93",
+			actor = 900561,
+			NextIcon = 1,
 			say = "这次，你们不需要做任何决定……",
 			typewriter = {
 				speed = 0.05,
@@ -240,9 +240,9 @@ return {
 			bgName = "star_level_bg_523",
 			factiontag = "幽影",
 			dir = 1,
-			NextIcon = 1,
-			actor = 900561,
 			nameColor = "#FF9B93",
+			actor = 900561,
+			NextIcon = 1,
 			say = "不需要挑选更合适的商品，更体面的生活……",
 			typewriter = {
 				speed = 0.05,
@@ -255,9 +255,9 @@ return {
 			bgName = "star_level_bg_523",
 			factiontag = "幽影",
 			dir = 1,
-			NextIcon = 1,
-			actor = 900561,
 			nameColor = "#FF9B93",
+			actor = 900561,
+			NextIcon = 1,
 			say = "不必担心选错，也不必担心失去。",
 			typewriter = {
 				speed = 0.05,
@@ -270,9 +270,9 @@ return {
 			bgName = "star_level_bg_523",
 			factiontag = "幽影",
 			dir = 1,
-			NextIcon = 1,
-			actor = 900561,
 			nameColor = "#FF9B93",
+			actor = 900561,
+			NextIcon = 1,
 			say = "像这样温柔的歌声，能抚平你们的痛苦吗？",
 			typewriter = {
 				speed = 0.05,
@@ -283,10 +283,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_523",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我明白你的心情，你只是担心她们撑不住。",
 			typewriter = {
 				speed = 0.05,
@@ -297,10 +297,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_523",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但一个人的情绪，不应该被她人夺取。",
 			typewriter = {
 				speed = 0.05,
@@ -308,8 +308,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_523",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

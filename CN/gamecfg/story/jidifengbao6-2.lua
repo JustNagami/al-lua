@@ -6,12 +6,12 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 701030,
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "敌方清除者确认消灭，Ура————————！",
 			soundeffect = "event:/battle/boom2",
+			actor = 701030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "敌方清除者确认消灭，Ура————————！",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -69,10 +69,10 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 702030,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔……从战斗力上来看，这个清除者似乎不是本体，应该只是个量产型机体。",
 			painting = {
 				alpha = 0.3,
@@ -86,10 +86,10 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 702030,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过刚刚的量产型…………是什么型号，你们有印象么？",
 			painting = {
 				alpha = 0.3,
@@ -103,10 +103,10 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 900266,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900266,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我从来没遇到过…………可以确认的是这些敌人拥有远超III型的作战强度和灵活性。",
 			painting = {
 				alpha = 0.3,
@@ -120,10 +120,10 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 900266,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900266,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "就算击破了混杂在其中精英敌人，舰队也没有陷入混乱……",
 			painting = {
 				alpha = 0.3,
@@ -137,10 +137,10 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 707010,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 707010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大家小心！又有一个清除者出现了，也许还是量产型机体！",
 			painting = {
 				alpha = 0.3,
@@ -154,10 +154,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 702030,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "罗西亚，我们的量产型舰队损失速度超出预期，是否撤退？",
 			painting = {
 				alpha = 0.3,
@@ -171,10 +171,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 900266,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900266,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……现在我们还没看到北极点要塞，清除者本体又没出现。",
 			painting = {
 				alpha = 0.3,
@@ -188,10 +188,10 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 900266,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900266,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "再坚持一下，哪怕只是摸清这些新型塞壬舰队的特性也好，继续作战！",
 			painting = {
 				alpha = 0.3,

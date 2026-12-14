@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = 500
+				number = 500,
+				attr = "dodgeRate"
 			}
 		},
 		{
@@ -24,8 +24,8 @@ return {
 			},
 			arg_list = {
 				rant = 4000,
-				target = "TargetSelf",
 				skill_id = 152761,
+				target = "TargetSelf",
 				quota = 1
 			}
 		}
@@ -38,8 +38,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 500
+					number = 500,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -49,8 +49,8 @@ return {
 				},
 				arg_list = {
 					rant = 4000,
-					target = "TargetSelf",
 					skill_id = 152761,
+					target = "TargetSelf",
 					quota = 1
 				}
 			}
@@ -64,8 +64,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 610
+					number = 610,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -75,8 +75,8 @@ return {
 				},
 				arg_list = {
 					rant = 4330,
-					target = "TargetSelf",
 					skill_id = 152761,
+					target = "TargetSelf",
 					quota = 1
 				}
 			}
@@ -90,8 +90,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 720
+					number = 720,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -101,8 +101,8 @@ return {
 				},
 				arg_list = {
 					rant = 4660,
-					target = "TargetSelf",
 					skill_id = 152761,
+					target = "TargetSelf",
 					quota = 1
 				}
 			}
@@ -116,8 +116,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 830
+					number = 830,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -127,8 +127,8 @@ return {
 				},
 				arg_list = {
 					rant = 4990,
-					target = "TargetSelf",
 					skill_id = 152761,
+					target = "TargetSelf",
 					quota = 1
 				}
 			}
@@ -142,8 +142,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 940
+					number = 940,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -153,8 +153,8 @@ return {
 				},
 				arg_list = {
 					rant = 5320,
-					target = "TargetSelf",
 					skill_id = 152761,
+					target = "TargetSelf",
 					quota = 1
 				}
 			}
@@ -168,8 +168,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1050
+					number = 1050,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -179,8 +179,8 @@ return {
 				},
 				arg_list = {
 					rant = 5650,
-					target = "TargetSelf",
 					skill_id = 152761,
+					target = "TargetSelf",
 					quota = 1
 				}
 			}
@@ -194,8 +194,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1160
+					number = 1160,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -205,8 +205,8 @@ return {
 				},
 				arg_list = {
 					rant = 5980,
-					target = "TargetSelf",
 					skill_id = 152761,
+					target = "TargetSelf",
 					quota = 1
 				}
 			}
@@ -220,8 +220,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1270
+					number = 1270,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -231,8 +231,8 @@ return {
 				},
 				arg_list = {
 					rant = 6310,
-					target = "TargetSelf",
 					skill_id = 152761,
+					target = "TargetSelf",
 					quota = 1
 				}
 			}
@@ -246,8 +246,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1380
+					number = 1380,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -257,8 +257,8 @@ return {
 				},
 				arg_list = {
 					rant = 6640,
-					target = "TargetSelf",
 					skill_id = 152761,
+					target = "TargetSelf",
 					quota = 1
 				}
 			}
@@ -272,8 +272,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1500
+					number = 1500,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -283,16 +283,16 @@ return {
 				},
 				arg_list = {
 					rant = 7000,
-					target = "TargetSelf",
 					skill_id = 152761,
+					target = "TargetSelf",
 					quota = 1
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "",
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,

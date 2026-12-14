@@ -162,14 +162,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 5,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 151169,
 	picture = "",
 	desc = "埃吉尔lily减速",
 	stack = 1,
-	id = 151169,
+	color = "red",
 	icon = 151160,
 	last_effect = "Darkness"
 }

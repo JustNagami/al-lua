@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_305",
+			bgm = "battle-shenguang-freely",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "经过了一夜追查，马可波罗一行人追踪线索来到了一片城市广场。",
-			bgm = "battle-shenguang-freely",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -141,11 +141,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "本圣座有个问题啊，气味是进入这片广场之后突然断的，而不是在某个建筑前断的对吧？",
@@ -170,8 +170,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -210,8 +210,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -265,8 +265,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "马可波罗说着，缓步走到气味消失的地点，然后顺着来时的路线倒退着走出了广场。",
@@ -276,11 +276,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "达芬奇，你过来再看看，现在这里还有气味么？",
@@ -364,11 +364,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你们仔细观察周围，能感受到任何不协调之处么？",
@@ -438,11 +438,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯？仔细说说。",
@@ -482,8 +482,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "拉斐尔一边说，一边随手指向了几个方向。",
@@ -508,8 +508,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "自然，除了她之外，所有人都是一脸茫然。",
@@ -519,11 +519,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "咳……既然你能看出来异常之处，那问题就简单多了。",
@@ -533,8 +533,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "只是片刻失神后，马可波罗便如充气的气球般瞬间膨胀了起来。",
@@ -579,11 +579,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "拉斐尔，你能把所有不同之处全都指出来么？",
@@ -608,11 +608,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这么盲目指认不行，本圣座需要一个不漏地将它们标记出来。",
@@ -698,27 +698,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_shenguang_cg_4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_shenguang_cg_4",
 			say = "阳光下，卡尔杜齐向空中伸出手臂，光芒与微风在她的掌中凝聚着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -726,8 +726,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_4",
 			hidePaintObj = true,
 			say = "一旁的空地上，进入工作状态的拉斐尔正在飞速绘制着城市的草图。",
@@ -737,8 +737,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_4",
 			hidePaintObj = true,
 			say = "一张张草图伴随微风飘到卡尔杜齐身前，在光芒中逐步拼合成一幅细致的布局图。",
@@ -748,11 +748,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
+			factiontag = "佛罗伦萨共和国",
 			side = 2,
 			bgName = "bg_shenguang_cg_5",
-			factiontag = "佛罗伦萨共和国",
 			hidePainting = true,
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呼……比对工作进行顺利。",
@@ -761,17 +761,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -779,11 +779,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "佛罗伦萨共和国",
+			side = 2,
 			bgName = "bg_shenguang_cg_5",
+			factiontag = "佛罗伦萨共和国",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "如果不是拉斐尔记忆力超群，我也没发现此处的不同之处居然这么多。",
@@ -809,11 +809,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "佛罗伦萨共和国",
+			side = 2,
 			bgName = "bg_shenguang_cg_5",
+			factiontag = "佛罗伦萨共和国",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "圣座冕下，这是一种由我的信仰之力所引发的奇迹现象。",
@@ -839,11 +839,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "佛罗伦萨共和国",
+			side = 2,
 			bgName = "bg_shenguang_cg_5",
+			factiontag = "佛罗伦萨共和国",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……我通常用它来处理文书工作中不精确的用词。",
@@ -869,11 +869,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "佛罗伦萨共和国",
+			side = 2,
 			bgName = "bg_shenguang_cg_5",
+			factiontag = "佛罗伦萨共和国",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……好好好，“心念”的力量！你们开心就好！",
@@ -883,11 +883,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "佛罗伦萨共和国",
+			side = 2,
 			bgName = "bg_shenguang_cg_5",
+			factiontag = "佛罗伦萨共和国",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "快点画，还想不想破解幻境了？！",
@@ -914,11 +914,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "佛罗伦萨共和国",
+			side = 2,
 			bgName = "bg_shenguang_cg_5",
+			factiontag = "佛罗伦萨共和国",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你说什么？",
@@ -944,27 +944,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_shenguang_cg_6",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_shenguang_cg_6",
 			say = "又过了一段时间，在拉斐尔的绘制结束后，最后一片画页随风飘至卡尔杜齐面前。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -972,8 +972,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_cg_6",
 			hidePaintObj = true,
 			say = "光芒闪烁后，一幅细致还原的城市布局图也完成了。",
@@ -999,11 +999,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "佛罗伦萨共和国",
+			side = 2,
 			bgName = "bg_shenguang_cg_6",
+			factiontag = "佛罗伦萨共和国",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我这边的比对工作也完成了，所有不同之处我都在图上进行了标注。",
@@ -1013,11 +1013,11 @@ return {
 			}
 		},
 		{
-			actor = 601110,
-			side = 2,
 			hidePainting = true,
-			factiontag = "佛罗伦萨共和国",
+			side = 2,
 			bgName = "bg_shenguang_cg_6",
+			factiontag = "佛罗伦萨共和国",
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "圣座冕下，接下来我们怎么做？",
@@ -1059,9 +1059,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_305",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "马可波罗双手合十，在心中默念起祂的名字。",
 			typewriter = {
@@ -1069,17 +1069,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1093,10 +1093,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			say = "随即，虚假的帷幕破碎，众人回到了真实之中。",
 			effects = {
 				{
@@ -1110,8 +1110,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "而在不远之处，一个令众人意想不到的人正等在那里。",
@@ -1246,10 +1246,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			say = "在发表了宣言并留下一份正式文件后，巴托洛梅奥·科来奥尼的身影伴随着突然出现的烟雾迅速消散了。",
 			effects = {
 				{
@@ -1364,11 +1364,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……她是拉了一大堆人在向我宣战？可是为什么啊……？",
@@ -1587,11 +1587,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呵，从刚才的联合宣言来看，米兰公国这个盟友也不怎么牢固啊。",
@@ -1732,11 +1732,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "既然本圣座最大，那就不用商量了。",
@@ -1761,11 +1761,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "行了，作战部署路上慢慢想，我们快出发吧——！",

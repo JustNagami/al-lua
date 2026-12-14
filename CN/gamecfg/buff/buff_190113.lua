@@ -6,8 +6,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				bulletRange = 105,
 				weaponRange = 105,
+				bulletRange = 105,
 				index = {
 					2
 				}
@@ -32,8 +32,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 105,
 					weaponRange = 105,
+					bulletRange = 105,
 					index = {
 						2
 					}
@@ -59,8 +59,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 105,
 					weaponRange = 105,
+					bulletRange = 105,
 					index = {
 						2
 					}
@@ -86,8 +86,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 105,
 					weaponRange = 105,
+					bulletRange = 105,
 					index = {
 						2
 					}
@@ -113,8 +113,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 105,
 					weaponRange = 105,
+					bulletRange = 105,
 					index = {
 						2
 					}
@@ -140,8 +140,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 105,
 					weaponRange = 105,
+					bulletRange = 105,
 					index = {
 						2
 					}
@@ -167,8 +167,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 105,
 					weaponRange = 105,
+					bulletRange = 105,
 					index = {
 						2
 					}
@@ -194,8 +194,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 105,
 					weaponRange = 105,
+					bulletRange = 105,
 					index = {
 						2
 					}
@@ -221,8 +221,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 105,
 					weaponRange = 105,
+					bulletRange = 105,
 					index = {
 						2
 					}
@@ -248,8 +248,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 105,
 					weaponRange = 105,
+					bulletRange = 105,
 					index = {
 						2
 					}
@@ -275,8 +275,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					bulletRange = 105,
 					weaponRange = 105,
+					bulletRange = 105,
 					index = {
 						2
 					}
@@ -294,9 +294,9 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "副炮射程+回血",
 	time = 0,
+	name = "副炮射程+回血",
+	init_effect = "",
 	picture = "",
 	desc = "副炮射程",
 	stack = 1,

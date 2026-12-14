@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-shenguang-holy",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,19 +28,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_hrr_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_hrr_2",
 			say = "马可波罗的行动迅速而有效。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_2",
 			hidePaintObj = true,
 			say = "在她跳出机舱又凭空消失的五分钟后，世界发生了改变。",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_2",
 			hidePaintObj = true,
 			say = "耀眼的光芒从黑境中迸发，依稀勾勒出了整个亚平宁半岛的轮廓。",
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_2",
 			hidePaintObj = true,
 			say = "我凝视着远方的光芒——",
@@ -94,27 +94,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_hrr_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_hrr_2",
 			say = "忽然间，我也身处光芒之中了——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -122,28 +122,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "battle-theemperoriv-question",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "无垠的纯白中，存在着三个模糊的身影。",
-			bgm = "battle-theemperoriv-question",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -154,10 +154,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
+			nameColor = "#FEF15E",
 			actor = 900357,
 			actorName = "？？？？",
-			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "▇▆▆▇▆▆▆▆▇",
 			typewriter = {
 				speed = 0.05,
@@ -168,10 +168,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_499",
-			actorName = "？？？",
+			nameColor = "#FEF15E",
 			dir = 1,
 			actor = 900335,
-			nameColor = "#FEF15E",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "▆▇▆▆▆▆▇▇▆",
 			typewriter = {
@@ -210,10 +210,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
+			nameColor = "#FEF15E",
 			actor = 900357,
 			actorName = "仲裁者·海洛芬特·V",
-			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "▆▇▆▆▆▆▇▇▆▆▆",
 			typewriter = {
 				speed = 0.05,
@@ -224,10 +224,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FEF15E",
 			actor = 900335,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "▆▆▆▇▇▆▆▇▆▆▇▆▆▇▆",
 			typewriter = {
 				speed = 0.05,
@@ -343,28 +343,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-unknown-undefined",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我试图仔细观察眼前的身影，但是突然，空间中出现了剧烈的轰鸣声。",
-			bgm = "theme-unknown-undefined",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -372,56 +372,56 @@ return {
 			}
 		},
 		{
-			actor = 900530,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 900530,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "轰鸣的源头，来自半空中的光团。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 900530,
 			side = 2,
 			bgName = "star_level_bg_499",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "它散发着比太阳更耀眼的光芒，干扰着我的五感，阻止着我继续观察眼前的景象。",
 			hideRecordIco = true,
+			actor = 900530,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "它散发着比太阳更耀眼的光芒，干扰着我的五感，阻止着我继续观察眼前的景象。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_aircraft_future",
+			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "世界破碎了，我回到了审判号中。",
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -429,8 +429,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "亚平宁半岛正散发着愈发耀眼的光芒，但是不论我如何继续观察，那个神秘的幻境再也没有出现。",

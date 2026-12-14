@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_589",
-			say = "伊丽莎白·META漫步在虚无之中。",
 			bgm = "story-startravel",
+			nameColor = "#A9F548FF",
+			say = "伊丽莎白·META漫步在虚无之中。",
 			location = {
 				"？？？·？？？",
 				3
@@ -18,17 +18,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "伊丽莎白·META聚精会神地观察着这片虚无。",
 			typewriter = {
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "而后，她如陨石一般撞击在大地上。",
 			typewriter = {
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "她与天外之兽群一同尽情地肆虐着。",
 			typewriter = {
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "军舰的抵抗崩溃了、舰船的抵抗崩溃了、塞壬的抵抗崩溃了。",
 			typewriter = {
@@ -89,8 +89,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "世界陷入了死寂，空间回归了虚无。",
 			typewriter = {
@@ -125,8 +125,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "伊丽莎白·META再次聚精会神地观察着这片虚无。",
 			typewriter = {
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "这一次，虚无发生了不同的变化。",
 			typewriter = {
@@ -145,27 +145,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_306",
-			say = "充满科技感的设施中，灯火通明，人声鼎沸。",
+			side = 2,
 			bgm = "theme-shallowoftheworld",
+			nameColor = "#A9F548FF",
+			say = "充满科技感的设施中，灯火通明，人声鼎沸。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			say = "伊丽莎白·META穿过人群与墙壁，径直走向存放同步装置的房间。",
 			typewriter = {
@@ -202,8 +202,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			say = "而后，她在装置前注视到了祂。",
 			typewriter = {
@@ -212,11 +212,11 @@ return {
 			}
 		},
 		{
-			actor = 900489,
 			nameColor = "#BDBDBD",
-			bgName = "star_level_bg_306",
 			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_306",
+			actor = 900489,
 			actorName = "？？？",
 			say = "…………",
 			typewriter = {
@@ -224,17 +224,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -281,9 +281,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_1",
+			side = 2,
 			say = "荒芜的世界中，天外之兽军团形成兽潮，满月之蕾蠢蠢欲动。",
 			typewriter = {
 				speed = 0.05,
@@ -296,17 +296,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -314,8 +314,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_1",
 			say = "兽潮来势汹汹，探查装置的伊丽莎白·META依然在沉睡，谢菲尔德·META一行人尽力维持着防线。",
 			typewriter = {
@@ -326,28 +326,28 @@ return {
 		{
 			portrait = 900468,
 			side = 2,
+			dir = 1,
 			bgName = "bg_yuhui_cg_3",
 			actorName = "星之兽",
-			dir = 1,
+			bgm = "theme-starbeast",
 			nameColor = "#FF9B93",
 			say = "——˛ť×ÔÁżÁŚ/*不自量力*/",
-			bgm = "theme-starbeast",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -355,8 +355,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_3",
 			say = "更高层传来的压迫让伊丽莎白·META短暂分神，眼前的世界转瞬间破碎了。",
 			typewriter = {
@@ -430,27 +430,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_2",
-			say = "荒芜的世界中，满月之蕾张开了萼片。",
 			bgm = "story-temepest-2",
+			say = "荒芜的世界中，满月之蕾张开了萼片。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -458,8 +458,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_2",
 			say = "山川河流、都市田园，一幕幕画面在萼片之下闪动着。",
 			typewriter = {
@@ -561,28 +561,28 @@ return {
 		{
 			portrait = 900468,
 			side = 2,
+			dir = 1,
 			bgName = "bg_yuhui_cg_3",
 			actorName = "星之兽",
-			dir = 1,
+			bgm = "theme-starbeast",
 			nameColor = "#FF9B93",
 			say = "——ÓŠťđÖŽšâ/*萤火之光*/",
-			bgm = "theme-starbeast",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -616,8 +616,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_3",
 			say = "更高层次的压力再次传来。",
 			typewriter = {
@@ -691,27 +691,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_3",
-			say = "荒芜的世界中，满月之蕾下堆满了尸体。",
 			bgm = "story-temepest-2",
+			say = "荒芜的世界中，满月之蕾下堆满了尸体。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -719,8 +719,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_3",
 			say = "不知为何，天外之兽群如潮水般冲向满月之蕾，而后被奇异点入口撕得粉碎。",
 			typewriter = {
@@ -742,8 +742,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_3",
 			say = "兽潮无穷无尽，尸骸亦无穷无尽。荒芜的世界，变为了天外之兽的坟场。",
 			typewriter = {
@@ -752,29 +752,29 @@ return {
 			}
 		},
 		{
-			actor = 900468,
-			side = 2,
 			bgName = "bg_yuhui_cg_3",
-			nameColor = "#FF9B93",
+			side = 2,
 			dir = 1,
-			say = "——ÎáÄËĐÇÖŽĘŢ/*吾乃星之兽*/",
 			bgm = "theme-starbeast",
+			actor = 900468,
+			nameColor = "#FF9B93",
+			say = "——ÎáÄËĐÇÖŽĘŢ/*吾乃星之兽*/",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -808,27 +808,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
-			say = "荒芜的世界，如今变成了尸骸的世界。",
 			bgm = "theme-objectx-spread",
+			say = "荒芜的世界，如今变成了尸骸的世界。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -836,8 +836,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			say = "无尽的尸骸将海面染成了白色。",
 			typewriter = {
@@ -846,8 +846,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			say = "而后，变化出现了。",
 			typewriter = {
@@ -856,8 +856,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			say = "尸骸之中，孕育出了一种新的敌人。",
 			typewriter = {
@@ -877,8 +877,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3.7,
 					name = "unknownV_siren_hangmu",
+					time = 3.7,
 					spine = {
 						action = "move",
 						scale = 1
@@ -895,8 +895,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "unknownV_siren_boss01",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -913,8 +913,8 @@ return {
 					}
 				},
 				{
-					time = 3.5,
 					name = "unknownV_siren_qingxun",
+					time = 3.5,
 					spine = {
 						action = "move",
 						scale = 1
@@ -931,8 +931,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_siren_zhanlie",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -951,8 +951,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			say = "这一次，它们顺利穿过了。",
 			typewriter = {
@@ -961,8 +961,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_4",
 			say = "而后，满月之蕾中的画面一幅幅陷入了死寂。",
 			typewriter = {
@@ -1049,27 +1049,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "世界在转瞬间化为虚无。",
-			blackBg = true,
+			nameColor = "#A9F548FF",
 			bgm = "bgm-waterwave",
+			blackBg = true,
+			say = "世界在转瞬间化为虚无。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1077,8 +1077,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "无法倾听、无法思考、无法感受。连自身存在都在变得稀薄，每一瞬间都好似永恒。",
 			typewriter = {
@@ -1113,12 +1113,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
+			bgm = "theme-shallowoftheworld",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "探查中的伊丽莎白·META倒下了。",
-			bgm = "theme-shallowoftheworld",
 			location = {
 				"第五战区·女王之光号周边",
 				3
@@ -1128,17 +1128,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1162,10 +1162,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actor = 9705040,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "……żěłˇŔë",
 			typewriter = {
 				speed = 0.05,
@@ -1189,10 +1189,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actor = 9705040,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "……żě、快，快撤离……",
 			typewriter = {
 				speed = 0.05,
@@ -1203,10 +1203,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#BDBDBD",
 			actor = 9705040,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
 			say = "所有人上车……先……返回蔷薇塔……",
 			typewriter = {
 				speed = 0.05,

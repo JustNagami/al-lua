@@ -27,21 +27,21 @@ function var_0_0.Ctor(arg_1_0)
 		"WorldUI"
 	}
 	arg_1_0.storeDic = {
-		["ui/share/msgbox_atlas"] = 1,
+		["ui/share/world_common_atlas"] = 1,
 		["shipyardicon/unknown"] = 1,
 		["ui/commonui_atlas"] = 1,
-		shipframeb = 1,
+		channel = 1,
 		skillframe = 1,
-		energy = 1,
 		["painting/mat"] = 1,
-		shipstatus = 1,
+		["ui/share/msgbox_atlas"] = 1,
+		shipframeb = 1,
 		["ui/story_atlas"] = 1,
 		["ui/guide_atlas"] = 1,
-		["ui/share/world_common_atlas"] = 1,
+		energy = 1,
 		weaponframes = 1,
 		attricon = 1,
 		skinicon = 1,
-		channel = 1,
+		shipstatus = 1,
 		custom_builtin = 1,
 		shiptype = 1,
 		shipframe = 1

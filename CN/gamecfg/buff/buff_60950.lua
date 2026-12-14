@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "封解主-更换BGM",
 	time = 0,
-	color = "red",
+	name = "封解主-更换BGM",
+	init_effect = "",
+	id = 60950,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 60950,
+	color = "red",
 	icon = 60950,
 	last_effect = "",
 	effect_list = {

@@ -12,8 +12,8 @@ pg.base.dorm3d_stocking_trigger = {}
 
 ;(function()
 	pg.base.dorm3d_stocking_trigger[1] = {
-		trigger_pos = 0.2,
 		exit = 1,
+		trigger_pos = 0.2,
 		id = 1,
 		compare_type = 1,
 		trigger_type = 1,
@@ -22,8 +22,8 @@ pg.base.dorm3d_stocking_trigger = {}
 		}
 	}
 	pg.base.dorm3d_stocking_trigger[2] = {
-		trigger_pos = 0.2,
 		exit = 0,
+		trigger_pos = 0.2,
 		id = 2,
 		compare_type = 1,
 		trigger_type = 1,
@@ -32,8 +32,8 @@ pg.base.dorm3d_stocking_trigger = {}
 		}
 	}
 	pg.base.dorm3d_stocking_trigger[3] = {
-		trigger_pos = 0.2,
 		exit = 0,
+		trigger_pos = 0.2,
 		id = 3,
 		compare_type = 1,
 		trigger_type = 1,

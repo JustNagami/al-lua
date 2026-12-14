@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
-			say = "深夜，我听见一阵窸窸窣窣的声音，似乎有人在翻找些什么。",
 			bgm = "bar-soft",
+			say = "深夜，我听见一阵窸窸窣窣的声音，似乎有人在翻找些什么。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
 			say = "推开房门，我循声来到了客厅。",
 			typewriter = {
@@ -50,8 +50,8 @@ return {
 			bgName = "star_level_bg_146",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "借着从冰箱内淌出的微弱光亮，我终于看清了声音的来源——安克雷奇正在冰箱里努力翻找着什么。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -88,10 +88,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_146",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 199033,
 			actorName = "{playername}",
 			say = "安克雷奇是饿了吗？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -114,11 +114,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			actor = 199033,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199033,
 			nameColor = "#A9F548FF",
 			say = "安克雷奇转头看向我，似乎被吓了一跳。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -155,10 +155,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_146",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 199033,
 			actorName = "{playername}",
 			say = "可以哦。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -194,11 +194,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_146",
-			actor = 199033,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199033,
 			nameColor = "#A9F548FF",
 			say = "安克雷奇努力拉牛奶盒，小心翼翼向杯中倾倒。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -234,11 +234,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_146",
-			actor = 199033,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199033,
 			nameColor = "#A9F548FF",
 			say = "收势失衡就在一瞬间，牛奶满溢，然后飞溅而出。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -261,11 +261,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_146",
-			actor = 199033,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199033,
 			nameColor = "#A9F548FF",
 			say = "冰凉液体顺着肌肤一路畅通无阻地滑落，安克雷奇慌乱中向我投来求助的视线。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -327,11 +327,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_146",
-			actor = 199033,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199033,
 			nameColor = "#A9F548FF",
 			say = "安克雷奇舔了舔嘴角，然后将沾着牛奶的脸颊凑到了我面前。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

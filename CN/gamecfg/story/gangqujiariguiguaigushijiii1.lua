@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,27 +18,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_156",
-			say = "面对突如其来的暴雨，我不得不终止登山行动，前往了最近的洋馆避雨。",
 			bgm = "story-ghostnight-fascinsting",
+			say = "面对突如其来的暴雨，我不得不终止登山行动，前往了最近的洋馆避雨。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_156",
 			say = "只是这里似乎——",
 			typewriter = {
@@ -56,30 +56,30 @@ return {
 			}
 		},
 		{
-			actor = 9600121,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_156",
-			live2d = true,
-			dir = 1,
-			actorName = "？？？",
 			side = 2,
+			dir = 1,
+			bgName = "star_level_bg_156",
+			actor = 9600121,
+			actorName = "？？？",
+			live2d = true,
 			say = "渺小的存在啊……你惊扰了沉睡的古神。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -87,14 +87,14 @@ return {
 			}
 		},
 		{
-			actor = 9600121,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "幽暗的水池中，巨大的触手四处蠕动。在那畸形的王座之上，少女缓缓睁开了眼。",
 			hideRecordIco = true,
+			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "幽暗的水池中，巨大的触手四处蠕动。在那畸形的王座之上，少女缓缓睁开了眼。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -104,10 +104,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "我是不可名状的至高存在，安妮女王复仇号……",
 			typewriter = {
 				speed = 0.05,
@@ -118,10 +118,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "凡人，你安敢擅闯我的圣殿？",
 			typewriter = {
 				speed = 0.05,
@@ -147,10 +147,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "不过……就这么吃掉也太可惜了。",
 			typewriter = {
 				speed = 0.05,
@@ -176,10 +176,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "考虑到我居住的神殿太大，打理起来非常麻烦……",
 			typewriter = {
 				speed = 0.05,
@@ -190,10 +190,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "所以我大发慈悲……恩准你成为侍奉我的古神眷族。",
 			typewriter = {
 				speed = 0.05,
@@ -204,10 +204,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "成为食物还是眷族，选一个吧？",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "……毛巾和香皂？",
 			typewriter = {
@@ -289,10 +289,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "这就是你的第一项任务……清理我这尊贵的身躯。",
 			typewriter = {
 				speed = 0.05,
@@ -303,10 +303,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "记住了，每根触手都必须清洗干净。",
 			typewriter = {
 				speed = 0.05,
@@ -317,10 +317,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "每一根触手，每一根吸盘都要清理干净。",
 			typewriter = {
 				speed = 0.05,
@@ -346,10 +346,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "你还在等什么？快动手。",
 			typewriter = {
 				speed = 0.05,
@@ -375,10 +375,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "嗯……唔……",
 			typewriter = {
 				speed = 0.05,
@@ -389,10 +389,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "呼……如此完美的清洁，竟能令身为至高存在的我都感到愉悦……",
 			typewriter = {
 				speed = 0.05,
@@ -403,10 +403,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "勤勉的眷族啊，你表现得极为出色。",
 			typewriter = {
 				speed = 0.05,
@@ -417,10 +417,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "作为赏赐……我特此降下旨意，允许你参与神明的至高仪式。",
 			typewriter = {
 				speed = 0.05,
@@ -461,10 +461,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "凡人，能够见证并成为这伟大时刻的一部分，乃是你的无上荣光……",
 			typewriter = {
 				speed = 0.05,
@@ -475,10 +475,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "接下来，摒弃尘世的一切杂念，全心臣服于古神的支配吧……",
 			typewriter = {
 				speed = 0.05,
@@ -504,10 +504,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "哈……哈……",
 			typewriter = {
 				speed = 0.05,
@@ -518,10 +518,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "至高无上的时刻，即将来临……",
 			typewriter = {
 				speed = 0.05,
@@ -532,10 +532,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_156",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600121,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "眷族，你准备好进入我……虚无的深渊了吗？",
 			typewriter = {
 				speed = 0.05,

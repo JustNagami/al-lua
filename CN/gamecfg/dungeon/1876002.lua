@@ -6,8 +6,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 300,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-80,
 				20,
@@ -60,17 +60,17 @@ return {
 							buffList = {},
 							phase = {
 								{
-									switchParam = 1.5,
+									switchType = 1,
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 1.5,
 									setAI = 20006
 								},
 								{
-									switchType = 1,
+									switchParam = 0.1,
 									switchTo = 2,
 									index = 1,
-									switchParam = 0.1,
+									switchType = 1,
 									setAI = 10001,
 									addWeapon = {
 										3226104,
@@ -79,18 +79,18 @@ return {
 									}
 								},
 								{
-									index = 2,
 									switchType = 1,
 									switchTo = 3,
+									index = 2,
 									switchParam = 9,
 									addWeapon = {
 										3226101
 									}
 								},
 								{
-									index = 3,
 									switchParam = 8,
 									switchTo = 4,
+									index = 3,
 									switchType = 1,
 									addWeapon = {
 										3226102
@@ -100,28 +100,28 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 2,
 									switchTo = 5,
 									index = 4,
-									switchParam = 2,
+									switchType = 1,
 									setAI = 70188,
 									removeWeapon = {
 										3226102
 									}
 								},
 								{
-									index = 5,
 									switchType = 1,
 									switchTo = 6,
+									index = 5,
 									switchParam = 15,
 									addWeapon = {
 										3226103
 									}
 								},
 								{
-									index = 6,
 									switchType = 1,
 									switchTo = 2,
+									index = 6,
 									switchParam = 1,
 									removeWeapon = {
 										3226103

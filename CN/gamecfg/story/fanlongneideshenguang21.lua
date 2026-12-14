@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_shenguang_1",
+			bgm = "battle-shenguang-freely",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "马可波罗执行仪式的效果立竿见影。",
-			bgm = "battle-shenguang-freely",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_1",
 			hidePaintObj = true,
 			say = "几乎所有人都感受到了一股与往日截然不同的信仰之力从罗马城中涌现而出，并且顺着残缺的神光之网蔓延。",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_1",
 			hidePaintObj = true,
 			say = "熟悉又陌生的气息凝聚在撒丁尼亚群岛的上空，仿佛在向世界宣告着一个全新存在的诞生。",
@@ -74,11 +74,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "更何况这股心念流向上的变化是做不了假的。",
@@ -148,11 +148,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "据她说，这股思潮指向一位能够帮助我们消灭一切敌人的，真正的神。",
@@ -237,11 +237,11 @@ return {
 			}
 		},
 		{
-			actor = 605080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "佛罗伦萨共和国",
 			dir = 1,
+			actor = 605080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "啊，圣座冕下发来消息，说希望与您好好谈谈。",
@@ -266,27 +266,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_shenguang_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_shenguang_1",
 			say = "终于，阵营的双方领袖在通讯器中完成了彼此间的第一次对话。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -294,8 +294,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_1",
 			hidePaintObj = true,
 			say = "有了此前一系列的铺垫，谈判本身进行得极其顺利。",
@@ -305,8 +305,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_1",
 			hidePaintObj = true,
 			say = "二人在代表各自联盟签订休战协议后，就立刻开始制定起接下来的联合作战行动方针。",
@@ -316,8 +316,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_1",
 			hidePaintObj = true,
 			say = "不过就在此时，变故出现了——",
@@ -330,11 +330,11 @@ return {
 			portrait = "tongxunqi",
 			side = 2,
 			bgName = "bg_shenguang_1",
-			hidePaintObj = true,
-			actorName = "通讯器",
 			nameColor = "#A9F548FF",
-			say = "滴————",
 			soundeffect = "event:/ui/didi",
+			actorName = "通讯器",
+			hidePaintObj = true,
+			say = "滴————",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -388,11 +388,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "两西西里王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "……这是怎么回事？！",
@@ -479,11 +479,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "两西西里王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "我认可这件事与你无关。",
@@ -556,11 +556,11 @@ return {
 			}
 		},
 		{
-			actor = 9705080,
 			side = 2,
 			bgName = "bg_shenguang_1",
 			factiontag = "两西西里王国",
 			dir = 1,
+			actor = 9705080,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "塞壬么……也不错。那对于你那边的“神”呢？",

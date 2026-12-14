@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_571",
-			say = "在听到浴室中传来的杂乱声响后，我疑惑地来到浴室门前。",
 			bgm = "bar-soft",
+			say = "在听到浴室中传来的杂乱声响后，我疑惑地来到浴室门前。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,14 +35,14 @@ return {
 			}
 		},
 		{
-			actor = 102054,
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102054,
 			nameColor = "#A9F548FF",
 			say = "而后……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -147,14 +147,14 @@ return {
 			}
 		},
 		{
-			actor = 102054,
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102054,
 			nameColor = "#A9F548FF",
 			say = "不知是否是被浴室的热气熏染的缘故，她的脸颊微微泛着红晕。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -165,10 +165,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
+			hideRecordIco = true,
 			actor = 102054,
 			actorName = "{playername}",
 			say = "……原来如此。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -179,10 +179,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
+			hideRecordIco = true,
 			actor = 102054,
 			actorName = "{playername}",
 			say = "我听到了东西打翻的声音，需要帮忙么？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -315,14 +315,14 @@ return {
 			}
 		},
 		{
-			actor = 102054,
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102054,
 			nameColor = "#A9F548FF",
 			say = "她先是一怔，随即睁圆了眼睛，这才发现苦苦寻找的东西原来近在咫尺。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -358,14 +358,14 @@ return {
 			}
 		},
 		{
-			actor = 102054,
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 102054,
 			nameColor = "#A9F548FF",
 			say = "然而当她抓起肥皂的时候，身形猛然一晃，踉跄着撞上玻璃门，这才堪堪稳住身形。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -376,10 +376,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_571",
 			spine = true,
+			hideRecordIco = true,
 			actor = 102054,
 			actorName = "{playername}",
 			say = "没事吧，海伦娜？还是我进来帮你吧！",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

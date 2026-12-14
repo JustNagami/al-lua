@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "story-worldα-brokenlight",
@@ -44,9 +44,9 @@ return {
 			}
 		},
 		{
-			spacing = 30,
 			mode = 1,
 			asideType = 4,
+			spacing = 30,
 			blackBg = true,
 			rectOffset = {
 				700,
@@ -61,17 +61,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -81,10 +81,10 @@ return {
 		{
 			portrait = 102059,
 			side = 2,
-			actorName = "海伦娜",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			blackBg = true,
+			actorName = "海伦娜",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……指挥官，终于找到你了。",
 			typewriter = {
 				speed = 0.05,
@@ -95,17 +95,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 2,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 2,
 				dur = 2,
 				black = true,
+				delay = 2,
 				alpha = {
 					1,
 					0
@@ -129,9 +129,9 @@ return {
 			portrait = 102059,
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
-			actorName = "海伦娜",
 			blackBg = true,
+			actorName = "海伦娜",
+			hidePaintObj = true,
 			say = "指挥官！",
 			typewriter = {
 				speed = 0.05,
@@ -144,17 +144,17 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_1100",
-			mode = 8,
 			nextBgName = "bg_xiangting_2",
+			mode = 8,
+			bgName = "star_level_bg_1100",
 			blurTimeFactor = {
 				0.7,
 				1
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "无数枝杈迅速收回，意识渐渐清晰。",
@@ -196,8 +196,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "海伦娜的声音带上了些许哭腔。",
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "毁灭的景象不知在何时定格下来。",
@@ -255,17 +255,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -273,8 +273,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "此刻，我和海伦娜被困在了一片燃烧的战场中。",
@@ -297,8 +297,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "爆炸与火光点亮了无光的夜晚，让我看得更清楚了一些。",

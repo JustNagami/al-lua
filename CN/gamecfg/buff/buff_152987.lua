@@ -14,8 +14,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.02
+				number = 0.02,
+				attr = "damageRatioBullet"
 			}
 		}
 	},
@@ -29,9 +29,9 @@ return {
 	{},
 	{},
 	{},
-	time = 0,
 	name = "属性变更",
 	init_effect = "jinengchufablue",
+	time = 0,
 	picture = "",
 	desc = "属性提升",
 	stack = 5,

@@ -24,12 +24,12 @@ return {
 	desc_get = "",
 	name = "春菜1技能",
 	init_effect = "",
+	id = 111130,
 	time = 1,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 111130,
+	color = "blue",
 	icon = 111130,
 	last_effect = ""
 }

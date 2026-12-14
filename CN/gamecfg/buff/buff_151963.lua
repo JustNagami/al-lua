@@ -1,7 +1,7 @@
 return {
-	time = 0.1,
 	name = "回避本次伤害",
 	init_effect = "jinengchufablue",
+	time = 0.1,
 	picture = "",
 	desc = "无敌",
 	stack = 1,
@@ -24,8 +24,8 @@ return {
 			},
 			arg_list = {
 				group = 151960,
-				attr = "isInvincible",
-				number = 1
+				number = 1,
+				attr = "isInvincible"
 			}
 		},
 		{

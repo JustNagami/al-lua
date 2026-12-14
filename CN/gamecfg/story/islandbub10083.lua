@@ -10,10 +10,10 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
-			characterId = 100800,
-			animation = "nod",
+			say = "今天的客流量又增长了一些……",
 			hideType = 2,
-			say = "今天的客流量又增长了一些……"
+			characterId = 100800,
+			animation = "nod"
 		}
 	}
 }

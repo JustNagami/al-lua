@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_4_AstyUSSAir",
-				number = 0.015
+				number = 0.015,
+				attr = "DMG_FROM_TAG_4_AstyUSSAir"
 			}
 		}
 	},
@@ -21,8 +21,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_AstyUSSAir",
-					number = 0.015
+					number = 0.015,
+					attr = "DMG_FROM_TAG_4_AstyUSSAir"
 				}
 			}
 		}
@@ -36,8 +36,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_AstyUSSAir",
-					number = 0.018
+					number = 0.018,
+					attr = "DMG_FROM_TAG_4_AstyUSSAir"
 				}
 			}
 		}
@@ -51,8 +51,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_AstyUSSAir",
-					number = 0.021
+					number = 0.021,
+					attr = "DMG_FROM_TAG_4_AstyUSSAir"
 				}
 			}
 		}
@@ -66,8 +66,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_AstyUSSAir",
-					number = 0.025
+					number = 0.025,
+					attr = "DMG_FROM_TAG_4_AstyUSSAir"
 				}
 			}
 		}
@@ -81,8 +81,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_AstyUSSAir",
-					number = 0.028
+					number = 0.028,
+					attr = "DMG_FROM_TAG_4_AstyUSSAir"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_AstyUSSAir",
-					number = 0.031
+					number = 0.031,
+					attr = "DMG_FROM_TAG_4_AstyUSSAir"
 				}
 			}
 		}
@@ -111,8 +111,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_AstyUSSAir",
-					number = 0.035
+					number = 0.035,
+					attr = "DMG_FROM_TAG_4_AstyUSSAir"
 				}
 			}
 		}
@@ -126,8 +126,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_AstyUSSAir",
-					number = 0.039
+					number = 0.039,
+					attr = "DMG_FROM_TAG_4_AstyUSSAir"
 				}
 			}
 		}
@@ -141,8 +141,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_AstyUSSAir",
-					number = 0.043
+					number = 0.043,
+					attr = "DMG_FROM_TAG_4_AstyUSSAir"
 				}
 			}
 		}
@@ -156,8 +156,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_4_AstyUSSAir",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_4_AstyUSSAir"
 				}
 			}
 		}
@@ -165,12 +165,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 1011479,
 	time = 6,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1011479,
+	color = "red",
 	icon = 11470,
 	last_effect = ""
 }

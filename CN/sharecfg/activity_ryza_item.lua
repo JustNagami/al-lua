@@ -102,19 +102,19 @@ pg.base.activity_ryza_item = {}
 
 ;(function()
 	pg.base.activity_ryza_item[1] = {
-		rarity = 4,
+		icon = "ryza_item_1",
 		display = "钓鱼竿的强化版。经过强化后，会让鱼失去戒心主动靠近。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 6,
 		version = 1,
-		is_show = 1,
-		prop_level = 1,
-		name = "神杆慈悲",
 		base_circle = "",
 		got_voice = "",
 		id = 1,
-		icon = "ryza_item_1",
+		prop_level = 1,
+		name = "神杆慈悲",
 		normal_circle = "",
 		prop = {
 			2,
@@ -126,19 +126,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[2] = {
-		rarity = 4,
+		icon = "ryza_item_2",
 		display = "炎烧杖的强化版。前端的宝玉更换为蓝色，因此能更有效率地破坏岩石和水晶。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 6,
 		version = 1,
-		is_show = 1,
-		prop_level = 1,
-		name = "蓝炎烧杖",
 		base_circle = "",
 		got_voice = "",
 		id = 2,
-		icon = "ryza_item_2",
+		prop_level = 1,
+		name = "蓝炎烧杖",
 		normal_circle = "",
 		prop = {
 			2
@@ -149,19 +149,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[3] = {
-		rarity = 4,
+		icon = "ryza_item_3",
 		display = "因为经过改良，仔细调整了锋利度和重量，采集木材和木柴会比一般斧头更轻松。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 6,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "黄金之斧",
 		base_circle = "",
 		got_voice = "",
 		id = 3,
-		icon = "ryza_item_3",
+		prop_level = 2,
+		name = "黄金之斧",
 		normal_circle = "",
 		prop = {
 			3,
@@ -173,19 +173,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[4] = {
-		rarity = 4,
+		icon = "ryza_item_4",
 		display = "这把镰刀被改良得更方便采集，可以像风一样安静轻巧地割下花草。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 6,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "寂静镰刀",
 		base_circle = "",
 		got_voice = "",
 		id = 4,
-		icon = "ryza_item_4",
+		prop_level = 2,
+		name = "寂静镰刀",
 		normal_circle = "",
 		prop = {
 			2,
@@ -197,19 +197,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[5] = {
-		rarity = 4,
+		icon = "ryza_item_5",
 		display = "拥有强大的握力和推力的塞壬机械臂，还能发射灼热的开采激光——用来进行炼金术素材的采集似乎是个不错的选择？",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 6,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "激光切割器",
 		base_circle = "",
 		got_voice = "",
 		id = 5,
-		icon = "ryza_item_5",
+		prop_level = 2,
+		name = "激光切割器",
 		normal_circle = "",
 		prop = {
 			1,
@@ -223,17 +223,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[6] = {
-		rarity = 2,
+		icon = "ryza_item_6",
 		display = "在沙滩相对容易发现的贝类。含有适量的盐分，直接烤一下就很好吃。",
 		prop_type = 0,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
+		id = 6,
 		prop_level = 1,
 		name = "普鲁姆鲁螺",
-		id = 6,
-		icon = "ryza_item_6",
 		prop = {
 			2
 		},
@@ -269,17 +269,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[7] = {
-		rarity = 3,
+		icon = "ryza_item_7",
 		display = "栖息在河川和湖泊中的淡水鱼，是常见鱼类之一。",
 		prop_type = 0,
+		rarity = 3,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
+		id = 7,
 		prop_level = 2,
 		name = "沙丁鱼",
-		id = 7,
-		icon = "ryza_item_7",
 		prop = {
 			2
 		},
@@ -315,17 +315,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[8] = {
-		rarity = 4,
+		icon = "ryza_item_8",
 		display = "据说栖息于湖底最深处，是湖中的鱼类之主。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
+		id = 8,
 		prop_level = 3,
 		name = "湖底之主",
-		id = 8,
-		icon = "ryza_item_8",
 		prop = {
 			2
 		},
@@ -366,18 +366,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[9] = {
-		rarity = 2,
+		icon = "ryza_item_9",
 		display = "如结晶般透明的石头碎片。碎片种类包罗万象，从普通石头到矿石都有，甚至会有高级宝石混在其中。",
 		prop_type = 0,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
-		prop_level = 1,
-		name = "小晶石",
 		base_circle = "",
 		id = 9,
-		icon = "ryza_item_9",
+		prop_level = 1,
+		name = "小晶石",
 		prop = {
 			1
 		},
@@ -411,17 +411,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[10] = {
-		rarity = 3,
+		icon = "ryza_item_10",
 		display = "敲碎岩石时可采集到的砂，散发出挥发性气体的气味，一点火就会燃烧。",
 		prop_type = 0,
+		rarity = 3,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
+		id = 10,
 		prop_level = 2,
 		name = "可燃之砂",
-		id = 10,
-		icon = "ryza_item_10",
 		prop = {
 			1
 		},
@@ -457,17 +457,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[11] = {
-		rarity = 4,
+		icon = "ryza_item_11",
 		display = "由熔岩矿粉碎而成的粉末状物质。虽为粉末，但仍具有熔岩特质，因此仅是闲置在旁就有发热或起火的危险。要是被风吹走，估计会酿成悲剧。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
+		id = 11,
 		prop_level = 3,
 		name = "岩浆粉",
-		id = 11,
-		icon = "ryza_item_11",
 		prop = {
 			1
 		},
@@ -503,18 +503,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[12] = {
-		rarity = 2,
+		icon = "ryza_item_12",
 		display = "只是杂草。唯一的特点就是无所不在，所以只被称为杂草。由于太常见，因此也常被列入炼金术的配方。",
 		prop_type = 0,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
-		prop_level = 1,
-		name = "无名草",
 		base_circle = "",
 		id = 12,
-		icon = "ryza_item_12",
+		prop_level = 1,
+		name = "无名草",
 		prop = {
 			4
 		},
@@ -543,17 +543,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[13] = {
-		rarity = 3,
+		icon = "ryza_item_13",
 		display = "形状像鸟类翅膀的叶片。因为很轻，只要风一吹就会打转飘走。",
 		prop_type = 0,
+		rarity = 3,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
+		id = 13,
 		prop_level = 2,
 		name = "翼叶草",
-		id = 13,
-		icon = "ryza_item_13",
 		prop = {
 			4
 		},
@@ -589,17 +589,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[14] = {
-		rarity = 4,
+		icon = "ryza_item_14",
 		display = "和一般通草不同，是红黑色的。通常认为是因生长在含有铁质的土壤中才会变成这个颜色。特征是即使刚砍下来尚未干燥，一旦靠近火源也会烧得很旺。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
+		id = 14,
 		prop_level = 3,
 		name = "血红通草",
-		id = 14,
-		icon = "ryza_item_14",
 		prop = {
 			4
 		},
@@ -640,18 +640,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[15] = {
-		rarity = 2,
+		icon = "ryza_item_15",
 		display = "拥有雷之力的矿石。经常在雷雨多发之地、山丘等高处挖掘到。据说是因落雷导致岩石变质，进而产生这种矿石。",
 		prop_type = 0,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
-		prop_level = 1,
-		name = "闪电矿",
 		base_circle = "",
 		id = 15,
-		icon = "ryza_item_15",
+		prop_level = 1,
+		name = "闪电矿",
 		prop = {
 			3
 		},
@@ -680,17 +680,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[16] = {
-		rarity = 3,
+		icon = "ryza_item_16",
 		display = "巨大陨石的碎片。这种碎片必定成对存在，而且两者之间有着无论相隔多远都能超越空间相系的连结。只要利用这点就能进行空间移动……也说不定。",
 		prop_type = 0,
+		rarity = 3,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
+		id = 16,
 		prop_level = 2,
 		name = "引导之星碎片",
-		id = 16,
-		icon = "ryza_item_16",
 		prop = {
 			3
 		},
@@ -731,17 +731,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[17] = {
-		rarity = 4,
+		icon = "ryza_item_17",
 		display = "内部闪耀七彩光辉且带有透明感的矿石。强度与其他矿石天差地别，据说无法使用正常方法进行加工。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 1,
-		is_show = 1,
+		id = 17,
 		prop_level = 3,
 		name = "圣石",
-		id = 17,
-		icon = "ryza_item_17",
 		prop = {
 			3
 		},
@@ -777,17 +777,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[18] = {
-		rarity = 2,
+		icon = "ryza_item_18",
 		display = "从核心区挖掘获得的未知结晶。质地坚硬，其中融合了各种元素的能量，或许是不错的炼金素材？",
 		prop_type = 0,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 4,
 		version = 1,
-		is_show = 1,
+		id = 18,
 		prop_level = 1,
 		name = "未知结晶矿",
-		id = 18,
-		icon = "ryza_item_18",
 		prop = {
 			1,
 			2,
@@ -841,17 +841,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[19] = {
-		rarity = 3,
+		icon = "ryza_item_19",
 		display = "拆解核心区残骸获得的神秘装甲板，坚韧光洁的白色外壳显然经过各种元素的淬炼，似乎可以作为高阶炼金素材来使用。",
 		prop_type = 0,
+		rarity = 3,
+		is_show = 1,
 		benefit_buff = "",
 		type = 4,
 		version = 1,
-		is_show = 1,
+		id = 19,
 		prop_level = 2,
 		name = "未知装甲板",
-		id = 19,
-		icon = "ryza_item_19",
 		prop = {
 			1,
 			2,
@@ -905,17 +905,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[20] = {
-		rarity = 4,
+		icon = "ryza_item_20",
 		display = "古代遗迹守护者的动力来源。即使离开了守护者的躯体，依然在向外散发着仿佛无穷无尽的能量。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 4,
 		version = 1,
-		is_show = 1,
+		id = 20,
 		prop_level = 3,
 		name = "未知能源核心",
-		id = 20,
-		icon = "ryza_item_20",
 		prop = {
 			1,
 			2,
@@ -969,19 +969,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[21] = {
-		rarity = 2,
+		icon = "ryza_item_21",
 		display = "小瓶中封存了以炼金术人工制造的精灵之力。可适应任何属性，却不易使用。",
 		prop_type = 0,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 1,
-		is_show = 1,
-		prop_level = 1,
-		name = "精灵的小瓶",
 		base_circle = "",
 		got_voice = "",
 		id = 21,
-		icon = "ryza_item_21",
+		prop_level = 1,
+		name = "精灵的小瓶",
 		prop = {
 			1,
 			2,
@@ -1001,19 +1001,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[22] = {
-		rarity = 3,
+		icon = "ryza_item_22",
 		display = "频繁出现在炼金术调合中的基础药剂。为红色液体，与火属性素材的契合度高。",
 		prop_type = 0,
+		rarity = 3,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "中和剂·红",
 		base_circle = "",
 		got_voice = "",
 		id = 22,
-		icon = "ryza_item_22",
+		prop_level = 2,
+		name = "中和剂·红",
 		prop = {
 			1
 		},
@@ -1030,19 +1030,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[23] = {
-		rarity = 3,
+		icon = "ryza_item_23",
 		display = "频繁出现在炼金术调合中的基础药剂。为蓝色液体，与冰属性素材的契合度高。",
 		prop_type = 0,
+		rarity = 3,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "中和剂·蓝",
 		base_circle = "",
 		got_voice = "",
 		id = 23,
-		icon = "ryza_item_23",
+		prop_level = 2,
+		name = "中和剂·蓝",
 		prop = {
 			2
 		},
@@ -1059,19 +1059,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[24] = {
-		rarity = 3,
+		icon = "ryza_item_25",
 		display = "频繁出现在炼金术调合中的基础药剂。为黄色液体，与雷属性素材的契合度高。",
 		prop_type = 0,
+		rarity = 3,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "中和剂·黄",
 		base_circle = "",
 		got_voice = "",
 		id = 24,
-		icon = "ryza_item_25",
+		prop_level = 2,
+		name = "中和剂·黄",
 		prop = {
 			3
 		},
@@ -1088,19 +1088,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[25] = {
-		rarity = 3,
+		icon = "ryza_item_24",
 		display = "频繁出现在炼金术调合中的基础药剂。为绿色液体，与风属性素材的契合度高",
 		prop_type = 0,
+		rarity = 3,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "中和剂·绿",
 		base_circle = "",
 		got_voice = "",
 		id = 25,
-		icon = "ryza_item_24",
+		prop_level = 2,
+		name = "中和剂·绿",
 		prop = {
 			4
 		},
@@ -1117,19 +1117,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[26] = {
-		rarity = 4,
+		icon = "ryza_item_26",
 		display = "从四种元素核心制作而成的最高阶素材之一。具备全属性与高属性值，进行高阶调合时可派上用场。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "核水晶元素",
 		base_circle = "",
 		got_voice = "",
 		id = 26,
-		icon = "ryza_item_26",
+		prop_level = 3,
+		name = "核水晶元素",
 		prop = {
 			1,
 			2,
@@ -1149,19 +1149,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[27] = {
-		rarity = 4,
+		icon = "ryza_item_27",
 		display = "代表异界之森的遗迹之钥，匙柄上镶嵌有粉色的托帕石。握在手中，会让人想起这片森林曾经葳蕤的岁月。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "遗迹之钥·异界之森",
 		base_circle = "",
 		got_voice = "",
 		id = 27,
-		icon = "ryza_item_27",
+		prop_level = 2,
+		name = "遗迹之钥·异界之森",
 		normal_circle = "",
 		prop = {
 			3
@@ -1172,19 +1172,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[28] = {
-		rarity = 4,
+		icon = "ryza_item_28",
 		display = "代表起始之地的遗迹之钥，匙柄上镶嵌有无暇的钻石。愿冒险之人的本心始终如钻石般洁白无暇。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "遗迹之钥·起始之地",
 		base_circle = "",
 		got_voice = "",
 		id = 28,
-		icon = "ryza_item_28",
+		prop_level = 2,
+		name = "遗迹之钥·起始之地",
 		normal_circle = "",
 		prop = {
 			4
@@ -1195,19 +1195,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[29] = {
-		rarity = 4,
+		icon = "ryza_item_29",
 		display = "代表失落之都的遗迹之钥，匙柄上镶嵌有青翠的祖母绿。比起宝藏本身，寻找宝藏的过程才是冒险者真正的财富。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "遗迹之钥·失落之都",
 		base_circle = "",
 		got_voice = "",
 		id = 29,
-		icon = "ryza_item_29",
+		prop_level = 2,
+		name = "遗迹之钥·失落之都",
 		normal_circle = "",
 		prop = {
 			2
@@ -1218,19 +1218,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[30] = {
-		rarity = 4,
+		icon = "ryza_item_30",
 		display = "代表争斗之城的遗迹之钥，匙柄上镶嵌有绚烂的红宝石。往昔的残酷真相，或许已经伴着时间溶解在其中。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "遗迹之钥·争斗之城",
 		base_circle = "",
 		got_voice = "",
 		id = 30,
-		icon = "ryza_item_30",
+		prop_level = 2,
+		name = "遗迹之钥·争斗之城",
 		normal_circle = "",
 		prop = {
 			1
@@ -1241,19 +1241,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[31] = {
-		rarity = 5,
+		icon = "ryza_item_31",
 		display = "借助炼金术融合四把钥匙之后形成的类似门卡的装置，形状似乎能与核心之所大门上的凹槽完美对应。",
 		prop_type = 0,
+		rarity = 5,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "遗迹之钥·核心之所",
 		base_circle = "",
 		got_voice = "",
 		id = 31,
-		icon = "ryza_item_31",
+		prop_level = 3,
+		name = "遗迹之钥·核心之所",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1267,19 +1267,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[32] = {
-		rarity = 4,
+		icon = "ryza_item_32",
 		display = "累计收集「遗迹水晶簇」10000点获得的纪念徽章，用来调合「遗迹冒险之证」的必要素材",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "徽章·遗迹水晶簇",
 		base_circle = "",
 		got_voice = "",
 		id = 32,
-		icon = "ryza_item_32",
+		prop_level = 3,
+		name = "徽章·遗迹水晶簇",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1291,19 +1291,19 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[33] = {
-		rarity = 4,
+		icon = "ryza_item_33",
 		display = "成功开发温泉获得的纪念徽章，用来调合「遗迹冒险之证」的必要素材",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "徽章·温泉开发战",
 		base_circle = "",
 		got_voice = "",
 		id = 33,
-		icon = "ryza_item_33",
+		prop_level = 3,
+		name = "徽章·温泉开发战",
 		normal_circle = "",
 		prop = {
 			2,
@@ -1315,18 +1315,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[34] = {
-		rarity = 4,
+		icon = "300001",
 		display = "于「炼金术士与遗迹群岛」控制中心中使用。使用后，在活动关卡中可以获得炮击、航空、雷击属性提高的效果",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		type = 5,
 		version = 1,
-		prop_level = 2,
-		is_show = 1,
-		name = "输出提升核心",
 		base_circle = "",
 		got_voice = "",
 		id = 34,
-		icon = "300001",
+		prop_level = 2,
+		name = "输出提升核心",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1345,18 +1345,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[35] = {
-		rarity = 4,
+		icon = "300011",
 		display = "于「炼金术士与遗迹群岛」控制中心中使用。使用后，在活动关卡中可以获得伤害降低的效果",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		type = 5,
 		version = 1,
-		prop_level = 2,
-		is_show = 1,
-		name = "防御提升核心",
 		base_circle = "",
 		got_voice = "",
 		id = 35,
-		icon = "300011",
+		prop_level = 2,
+		name = "防御提升核心",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1375,18 +1375,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[36] = {
-		rarity = 4,
+		icon = "300021",
 		display = "于「炼金术士与遗迹群岛」控制中心中使用。使用后，在活动关卡中可以获得恢复耐久的效果",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		type = 5,
 		version = 1,
-		prop_level = 2,
-		is_show = 1,
-		name = "缓慢修复核心",
 		base_circle = "",
 		got_voice = "",
 		id = 36,
-		icon = "300021",
+		prop_level = 2,
+		name = "缓慢修复核心",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1405,18 +1405,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[37] = {
-		rarity = 4,
+		icon = "300031",
 		display = "于「炼金术士与遗迹群岛」控制中心中使用。使用后，在活动关卡中可以获得损伤管控的效果",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		type = 5,
 		version = 1,
-		prop_level = 2,
-		is_show = 1,
-		name = "损伤管控核心",
 		base_circle = "",
 		got_voice = "",
 		id = 37,
-		icon = "300031",
+		prop_level = 2,
+		name = "损伤管控核心",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1435,18 +1435,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[38] = {
-		rarity = 4,
+		icon = "300041",
 		display = "于「炼金术士与遗迹群岛」控制中心中使用。使用后，在活动关卡中可以获得点燃弹幕支援的效果",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		type = 5,
 		version = 1,
-		prop_level = 2,
-		is_show = 1,
-		name = "点燃支援核心",
 		base_circle = "",
 		got_voice = "",
 		id = 38,
-		icon = "300041",
+		prop_level = 2,
+		name = "点燃支援核心",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1465,18 +1465,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[39] = {
-		rarity = 4,
+		icon = "300051",
 		display = "于「炼金术士与遗迹群岛」控制中心中使用。使用后，在活动关卡中可以获得易伤弹幕支援的效果",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		type = 5,
 		version = 1,
-		prop_level = 2,
-		is_show = 1,
-		name = "易伤支援核心",
 		base_circle = "",
 		got_voice = "",
 		id = 39,
-		icon = "300051",
+		prop_level = 2,
+		name = "易伤支援核心",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1495,18 +1495,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[40] = {
-		rarity = 4,
+		icon = "300061",
 		display = "于「炼金术士与遗迹群岛」控制中心中使用。使用后，在活动关卡中可以获得经验提升的效果",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		type = 5,
 		version = 1,
-		prop_level = 2,
-		is_show = 1,
-		name = "经验提升核心",
 		base_circle = "",
 		got_voice = "",
 		id = 40,
-		icon = "300061",
+		prop_level = 2,
+		name = "经验提升核心",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1525,18 +1525,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[41] = {
-		rarity = 4,
+		icon = "300071",
 		display = "于「炼金术士与遗迹群岛」控制中心中使用。使用后，在活动关卡中可以获得好感提升的效果",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		type = 5,
 		version = 1,
-		prop_level = 2,
-		is_show = 1,
-		name = "好感提升核心",
 		base_circle = "",
 		got_voice = "",
 		id = 41,
-		icon = "300071",
+		prop_level = 2,
+		name = "好感提升核心",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1553,18 +1553,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[42] = {
-		rarity = 4,
+		icon = "ryza_item_42",
 		display = "特殊兵装「闪耀梦想」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「闪耀梦想」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "模块-闪耀梦想",
 		got_voice = "",
 		id = 42,
-		icon = "ryza_item_42",
+		prop_level = 3,
+		name = "模块-闪耀梦想",
 		normal_circle = "",
 		prop = {
 			2,
@@ -1583,18 +1583,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[43] = {
-		rarity = 4,
+		icon = "ryza_item_43",
 		display = "特殊兵装「暗夜星矢」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「暗夜星矢」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "模块-暗夜星矢",
 		got_voice = "",
 		id = 43,
-		icon = "ryza_item_43",
+		prop_level = 3,
+		name = "模块-暗夜星矢",
 		normal_circle = "",
 		prop = {
 			2,
@@ -1613,18 +1613,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[44] = {
-		rarity = 4,
+		icon = "ryza_item_44",
 		display = "特殊兵装「百花盛开」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「百花盛开」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "模块-百花盛开",
 		got_voice = "",
 		id = 44,
-		icon = "ryza_item_44",
+		prop_level = 3,
+		name = "模块-百花盛开",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1643,18 +1643,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[45] = {
-		rarity = 4,
+		icon = "ryza_item_45",
 		display = "特殊兵装「爱瑟尔剑」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「爱瑟尔剑」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "模块-爱瑟尔剑",
 		got_voice = "",
 		id = 45,
-		icon = "ryza_item_45",
+		prop_level = 3,
+		name = "模块-爱瑟尔剑",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1673,18 +1673,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[46] = {
-		rarity = 4,
+		icon = "ryza_item_46",
 		display = "特殊兵装「百合长老」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「百合长老」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "模块-百合长老",
 		got_voice = "",
 		id = 46,
-		icon = "ryza_item_46",
+		prop_level = 2,
+		name = "模块-百合长老",
 		normal_circle = "",
 		prop = {
 			2,
@@ -1703,18 +1703,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[47] = {
-		rarity = 4,
+		icon = "ryza_item_47",
 		display = "特殊兵装「幽兰爪」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「幽兰爪」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "模块-幽兰爪",
 		got_voice = "",
 		id = 47,
-		icon = "ryza_item_47",
+		prop_level = 3,
+		name = "模块-幽兰爪",
 		normal_circle = "",
 		prop = {
 			2,
@@ -1733,18 +1733,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[48] = {
-		rarity = 4,
+		icon = "ryza_item_48",
 		display = "设备装备「炙烈炎烧」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「炙烈炎烧」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "模块-炙烈炎烧",
 		got_voice = "",
 		id = 48,
-		icon = "ryza_item_48",
+		prop_level = 3,
+		name = "模块-炙烈炎烧",
 		normal_circle = "",
 		prop = {
 			1
@@ -1762,18 +1762,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[49] = {
-		rarity = 4,
+		icon = "ryza_item_49",
 		display = "设备装备「结晶冰精」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「结晶冰精」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "模块-结晶冰精",
 		got_voice = "",
 		id = 49,
-		icon = "ryza_item_49",
+		prop_level = 3,
+		name = "模块-结晶冰精",
 		normal_circle = "",
 		prop = {
 			2
@@ -1791,18 +1791,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[50] = {
-		rarity = 4,
+		icon = "ryza_item_50",
 		display = "设备装备「震耳雷球」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「震耳雷球」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "模块-震耳雷球",
 		got_voice = "",
 		id = 50,
-		icon = "ryza_item_50",
+		prop_level = 3,
+		name = "模块-震耳雷球",
 		normal_circle = "",
 		prop = {
 			3
@@ -1820,18 +1820,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[51] = {
-		rarity = 4,
+		icon = "ryza_item_51",
 		display = "设备装备「涡旋风精」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「涡旋风精」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "模块-涡旋风精",
 		got_voice = "",
 		id = 51,
-		icon = "ryza_item_51",
+		prop_level = 3,
+		name = "模块-涡旋风精",
 		normal_circle = "",
 		prop = {
 			4
@@ -1849,18 +1849,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[52] = {
-		rarity = 4,
+		icon = "ryza_item_52",
 		display = "设备装备「创世之槌」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「创世之槌」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "模块-创世之槌",
 		got_voice = "",
 		id = 52,
-		icon = "ryza_item_52",
+		prop_level = 2,
+		name = "模块-创世之槌",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1879,18 +1879,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[53] = {
-		rarity = 4,
+		icon = "ryza_item_53",
 		display = "设备装备「泡云弹车」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「泡云弹车」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "模块-泡云弹车",
 		got_voice = "",
 		id = 53,
-		icon = "ryza_item_53",
+		prop_level = 2,
+		name = "模块-泡云弹车",
 		normal_circle = "",
 		prop = {
 			2,
@@ -1909,18 +1909,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[54] = {
-		rarity = 4,
+		icon = "ryza_item_54",
 		display = "设备装备「Ｎ／Ａ」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「Ｎ／Ａ」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "模块-Ｎ／Ａ",
 		got_voice = "",
 		id = 54,
-		icon = "ryza_item_54",
+		prop_level = 3,
+		name = "模块-Ｎ／Ａ",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1939,18 +1939,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[55] = {
-		rarity = 4,
+		icon = "ryza_item_55",
 		display = "设备装备「默示录」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「默示录」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "模块-默示录",
 		got_voice = "",
 		id = 55,
-		icon = "ryza_item_55",
+		prop_level = 3,
+		name = "模块-默示录",
 		normal_circle = "",
 		prop = {
 			1,
@@ -1971,18 +1971,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[56] = {
-		rarity = 4,
+		icon = "ryza_item_56",
 		display = "设备装备「神秘的羽衣」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「神秘的羽衣」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "模块-神秘的羽衣",
 		got_voice = "",
 		id = 56,
-		icon = "ryza_item_56",
+		prop_level = 2,
+		name = "模块-神秘的羽衣",
 		normal_circle = "",
 		prop = {
 			2,
@@ -2001,18 +2001,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[57] = {
-		rarity = 4,
+		icon = "ryza_item_57",
 		display = "设备装备「万灵药剂」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「万灵药剂」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 3,
-		name = "模块-万灵药剂",
 		got_voice = "",
 		id = 57,
-		icon = "ryza_item_57",
+		prop_level = 3,
+		name = "模块-万灵药剂",
 		normal_circle = "",
 		prop = {
 			1,
@@ -2031,18 +2031,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[58] = {
-		rarity = 4,
+		icon = "ryza_item_58",
 		display = "设备装备「形意口琴」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「形意口琴」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 1,
-		is_show = 1,
-		prop_level = 2,
-		name = "模块-形意口琴",
 		got_voice = "",
 		id = 58,
-		icon = "ryza_item_58",
+		prop_level = 2,
+		name = "模块-形意口琴",
 		normal_circle = "",
 		prop = {
 			2,
@@ -2061,18 +2061,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[101] = {
-		rarity = 2,
+		icon = "yumia_item_1",
 		display = "菌盖上有结晶化孢子的菌菇，加工后能作为珠宝饰品贩卖，无法食用。",
 		prop_type = 1,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 2,
-		is_show = 1,
-		prop_level = 1,
-		name = "宝晶塞欧伊菇",
 		base_circle = "",
 		id = 101,
-		icon = "yumia_item_1",
+		prop_level = 1,
+		name = "宝晶塞欧伊菇",
 		normal_circle = "",
 		prop = {
 			4
@@ -2090,18 +2090,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[102] = {
-		rarity = 2,
+		icon = "yumia_item_2",
 		display = "长得像菌菇，但包含菌菇部位在内都是虫，不适合食用。",
 		prop_type = 1,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 2,
-		is_show = 1,
-		prop_level = 1,
-		name = "拟菇虫",
 		base_circle = "",
 		id = 102,
-		icon = "yumia_item_2",
+		prop_level = 1,
+		name = "拟菇虫",
 		normal_circle = "",
 		prop = {
 			1
@@ -2119,17 +2119,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[103] = {
-		rarity = 2,
+		icon = "yumia_item_3",
 		display = "表面覆盖着一层尖刺的植物果实，可当作投掷武器，果肉可食用。",
 		prop_type = 2,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 2,
-		is_show = 1,
+		id = 103,
 		prop_level = 1,
 		name = "海胆",
-		id = 103,
-		icon = "yumia_item_3",
 		prop = {
 			3
 		},
@@ -2160,17 +2160,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[104] = {
-		rarity = 2,
+		icon = "yumia_item_4",
 		display = "大部分果肉化为结晶的海胆，未化为结晶的部分可食用，但说不上美味。",
 		prop_type = 2,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 2,
-		is_show = 1,
+		id = 104,
 		prop_level = 1,
 		name = "结晶海胆",
-		id = 104,
-		icon = "yumia_item_4",
 		prop = {
 			2
 		},
@@ -2201,17 +2201,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[105] = {
-		rarity = 2,
+		icon = "yumia_item_5",
 		display = "从持续释放有毒气体的朽木采集到的毒雾，毒性猛烈，吸入会造成麻痹。",
 		prop_type = 3,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 2,
-		is_show = 1,
+		id = 105,
 		prop_level = 1,
 		name = "朽木毒雾",
-		id = 105,
-		icon = "yumia_item_5",
 		prop = {
 			4
 		},
@@ -2242,18 +2242,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[106] = {
-		rarity = 2,
+		icon = "yumia_item_6",
 		display = "超微粒子状态的金属……与其说是金属，不如说是气体更准确。",
 		prop_type = 3,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 2,
-		is_show = 1,
-		prop_level = 1,
-		name = "金属气体",
 		base_circle = "",
 		id = 106,
-		icon = "yumia_item_6",
+		prop_level = 1,
+		name = "金属气体",
 		prop = {
 			3
 		},
@@ -2277,17 +2277,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[107] = {
-		rarity = 2,
+		icon = "yumia_item_7",
 		display = "蕴含将周围热气转变为冷气力量的矿石，适合用来保持食材鲜度。",
 		prop_type = 4,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 2,
-		is_show = 1,
+		id = 107,
 		prop_level = 1,
 		name = "寒冰石",
-		id = 107,
-		icon = "yumia_item_7",
 		prop = {
 			2
 		},
@@ -2318,17 +2318,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[108] = {
-		rarity = 2,
+		icon = "yumia_item_8",
 		display = "花瓣如水晶般的木槿亚种，即可作为植物素材，也可作为金属素材使用。",
 		prop_type = 4,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 2,
-		is_show = 1,
+		id = 108,
 		prop_level = 1,
 		name = "铋矿木槿",
-		id = 108,
-		icon = "yumia_item_8",
 		prop = {
 			1
 		},
@@ -2359,18 +2359,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[109] = {
-		rarity = 2,
+		icon = "yumia_item_9",
 		display = "表面布满了可以轻易刺穿试图触摸它的人的尖刺。经常被人误解成球海藻……但其实是海胆的亚种。",
 		prop_type = 5,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 2,
-		is_show = 1,
-		prop_level = 1,
-		name = "球藻",
 		base_circle = "",
 		id = 109,
-		icon = "yumia_item_9",
+		prop_level = 1,
+		name = "球藻",
 		prop = {
 			4
 		},
@@ -2394,17 +2394,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[110] = {
-		rarity = 2,
+		icon = "yumia_item_10",
 		display = "有毒刺的鱼，受到攻击时会从体内伸出毒刺来保护自己。",
 		prop_type = 5,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 1,
 		version = 2,
-		is_show = 1,
+		id = 110,
 		prop_level = 1,
 		name = "毒气球",
-		id = 110,
-		icon = "yumia_item_10",
 		prop = {
 			4
 		},
@@ -2435,17 +2435,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[111] = {
-		rarity = 2,
+		icon = "yumia_item_11",
 		display = "在天际塔周边生长的晶矿，晶矿内蕴含着物质能量。",
 		prop_type = 6,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 4,
 		version = 2,
-		is_show = 1,
+		id = 111,
 		prop_level = 1,
 		name = "天际塔结晶矿",
-		id = 111,
-		icon = "yumia_item_11",
 		prop = {
 			1,
 			2,
@@ -2479,18 +2479,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[112] = {
-		rarity = 2,
+		icon = "yumia_item_12",
 		display = "由天际塔能源凝缩而成的晶核，晶核内凝聚着庞大能源。",
 		prop_type = 6,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 4,
 		version = 2,
-		is_show = 1,
-		prop_level = 1,
-		name = "天际塔能源核心",
 		base_circle = "",
 		id = 112,
-		icon = "yumia_item_12",
+		prop_level = 1,
+		name = "天际塔能源核心",
 		prop = {
 			1,
 			2,
@@ -2517,17 +2517,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[116] = {
-		rarity = 4,
+		icon = "yumia_item_13",
 		display = "特殊兵装「刹那追忆」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「刹那追忆」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 1,
+		id = 116,
 		prop_level = 2,
 		name = "模块-刹那追忆",
-		id = 116,
-		icon = "yumia_item_13",
 		prop = {
 			1
 		},
@@ -2578,17 +2578,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[117] = {
-		rarity = 4,
+		icon = "yumia_item_14",
 		display = "特殊兵装「秘枪三叉戟」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「秘枪三叉戟」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 1,
+		id = 117,
 		prop_level = 2,
 		name = "模块-秘枪三叉戟",
-		id = 117,
-		icon = "yumia_item_14",
 		prop = {
 			3
 		},
@@ -2639,17 +2639,17 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[118] = {
-		rarity = 4,
+		icon = "yumia_item_15",
 		display = "特殊兵装「女猎人」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「女猎人」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 1,
+		id = 118,
 		prop_level = 2,
 		name = "模块-女猎人",
-		id = 118,
-		icon = "yumia_item_15",
 		prop = {
 			4
 		},
@@ -2700,18 +2700,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[119] = {
-		rarity = 4,
+		icon = "yumia_item_16",
 		display = "特殊兵装「黄泉之螳螂」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「黄泉之螳螂」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "模块-黄泉之螳螂",
 		got_voice = "",
 		id = 119,
-		icon = "yumia_item_16",
+		prop_level = 2,
+		name = "模块-黄泉之螳螂",
 		prop = {
 			1
 		},
@@ -2735,18 +2735,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[120] = {
-		rarity = 4,
+		icon = "yumia_item_17",
 		display = "设备装备「最终陨石」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「最终陨石」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "模块-最终陨石",
 		got_voice = "",
 		id = 120,
-		icon = "yumia_item_17",
+		prop_level = 2,
+		name = "模块-最终陨石",
 		prop = {
 			1,
 			3
@@ -2771,18 +2771,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[121] = {
-		rarity = 4,
+		icon = "yumia_item_18",
 		display = "设备装备「高级魔导书」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「高级魔导书」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "模块-高级魔导书",
 		got_voice = "",
 		id = 121,
-		icon = "yumia_item_18",
+		prop_level = 2,
+		name = "模块-高级魔导书",
 		prop = {
 			4
 		},
@@ -2806,18 +2806,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[122] = {
-		rarity = 4,
+		icon = "yumia_item_19",
 		display = "设备装备「宏伟光辉」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「宏伟光辉」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "模块-宏伟光辉",
 		got_voice = "",
 		id = 122,
-		icon = "yumia_item_19",
+		prop_level = 2,
+		name = "模块-宏伟光辉",
 		prop = {
 			1,
 			2,
@@ -2844,18 +2844,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[126] = {
-		rarity = 4,
+		icon = "yumia_item_20",
 		display = "设备装备「神药球」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「神药球」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "模块-神药球",
 		got_voice = "",
 		id = 126,
-		icon = "yumia_item_20",
+		prop_level = 2,
+		name = "模块-神药球",
 		prop = {
 			3
 		},
@@ -2879,18 +2879,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[127] = {
-		rarity = 4,
+		icon = "yumia_item_21",
 		display = "设备装备「天恩浑仪」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「天恩浑仪」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "模块-天恩浑仪",
 		got_voice = "",
 		id = 127,
-		icon = "yumia_item_21",
+		prop_level = 2,
+		name = "模块-天恩浑仪",
 		prop = {
 			3
 		},
@@ -2914,18 +2914,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[128] = {
-		rarity = 4,
+		icon = "yumia_item_22",
 		display = "设备装备「地狱立方体」的核心模块。作为配方中不可或缺的素材，可在炼金工房中用于「地狱立方体」的调合。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 1,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "模块-地狱立方体",
 		got_voice = "",
 		id = 128,
-		icon = "yumia_item_22",
+		prop_level = 2,
+		name = "模块-地狱立方体",
 		prop = {
 			1
 		},
@@ -2949,18 +2949,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[129] = {
-		rarity = 2,
+		icon = "yumia_item_23",
 		display = "频繁运用于炼金术的基础药剂，红色中和剂与火属性具有良好的契合度。",
 		prop_type = 7,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "中和剂·红",
 		got_voice = "",
 		id = 129,
-		icon = "yumia_item_23",
+		prop_level = 2,
+		name = "中和剂·红",
 		prop = {
 			1
 		},
@@ -2984,18 +2984,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[130] = {
-		rarity = 2,
+		icon = "yumia_item_24",
 		display = "频繁运用于炼金术的基础药剂，蓝色中和剂与冰属性具有良好的契合度。",
 		prop_type = 7,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "中和剂·蓝",
 		got_voice = "",
 		id = 130,
-		icon = "yumia_item_24",
+		prop_level = 2,
+		name = "中和剂·蓝",
 		prop = {
 			2
 		},
@@ -3019,18 +3019,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[131] = {
-		rarity = 2,
+		icon = "yumia_item_25",
 		display = "频繁运用于炼金术的基础药剂，黄色中和剂与雷属性具有良好的契合度。",
 		prop_type = 7,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "中和剂·黄",
 		got_voice = "",
 		id = 131,
-		icon = "yumia_item_25",
+		prop_level = 2,
+		name = "中和剂·黄",
 		prop = {
 			3
 		},
@@ -3054,18 +3054,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[132] = {
-		rarity = 2,
+		icon = "yumia_item_26",
 		display = "频繁运用于炼金术的基础药剂，绿色中和剂与风属性具有良好的契合度。",
 		prop_type = 7,
+		rarity = 2,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "中和剂·绿",
 		got_voice = "",
 		id = 132,
-		icon = "yumia_item_26",
+		prop_level = 2,
+		name = "中和剂·绿",
 		prop = {
 			4
 		},
@@ -3089,18 +3089,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[133] = {
-		rarity = 3,
+		icon = "yumia_item_27",
 		display = "频繁用于炼金术的基础药剂。经过改良后，成了与任何素材均可高度契合的万能中和剂。",
 		prop_type = 7,
+		rarity = 3,
+		is_show = 1,
 		benefit_buff = "",
 		type = 2,
 		version = 2,
-		is_show = 1,
-		prop_level = 2,
-		name = "中和剂·七彩",
 		got_voice = "",
 		id = 133,
-		icon = "yumia_item_27",
+		prop_level = 2,
+		name = "中和剂·七彩",
 		prop = {
 			1,
 			2,
@@ -3127,18 +3127,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[134] = {
-		rarity = 4,
+		icon = "yumia_item_28",
 		display = "Ⅰ级调节器，用于调节天际塔能源的专属设备。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 0,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 0,
-		prop_level = 2,
-		name = "天际塔能源调节器I",
 		got_voice = "",
 		id = 134,
-		icon = "yumia_item_28",
+		prop_level = 2,
+		name = "天际塔能源调节器I",
 		prop = {},
 		get_access = {
 			"产出途径：炼金工房调合获得",
@@ -3160,18 +3160,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[135] = {
-		rarity = 4,
+		icon = "yumia_item_29",
 		display = "Ⅱ级调节器，用于调节天际塔能源的专属设备。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 0,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 0,
-		prop_level = 2,
-		name = "天际塔能源调节器II",
 		got_voice = "",
 		id = 135,
-		icon = "yumia_item_29",
+		prop_level = 2,
+		name = "天际塔能源调节器II",
 		prop = {},
 		get_access = {
 			"产出途径：炼金工房调合获得",
@@ -3193,18 +3193,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[136] = {
-		rarity = 4,
+		icon = "yumia_item_30",
 		display = "Ⅲ级调节器，用于调节天际塔能源的专属设备。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 0,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 0,
-		prop_level = 2,
-		name = "天际塔能源调节器III",
 		got_voice = "",
 		id = 136,
-		icon = "yumia_item_30",
+		prop_level = 2,
+		name = "天际塔能源调节器III",
 		prop = {},
 		get_access = {
 			"产出途径：炼金工房调合获得",
@@ -3226,18 +3226,18 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[137] = {
-		rarity = 4,
+		icon = "yumia_item_31",
 		display = "Ⅳ级调节器，用于调节天际塔能源的专属设备。",
 		prop_type = 0,
+		rarity = 4,
+		is_show = 0,
 		benefit_buff = "",
 		type = 3,
 		version = 2,
-		is_show = 0,
-		prop_level = 2,
-		name = "天际塔能源调节器IV",
 		got_voice = "",
 		id = 137,
-		icon = "yumia_item_31",
+		prop_level = 2,
+		name = "天际塔能源调节器IV",
 		prop = {},
 		get_access = {
 			"产出途径：炼金工房调合获得",
@@ -3259,74 +3259,74 @@ pg.base.activity_ryza_item = {}
 		}
 	}
 	pg.base.activity_ryza_item[138] = {
-		rarity = 3,
+		icon = "65653",
 		display = "通用建筑材料，可用于建设任何木类建筑。",
 		prop_type = 0,
-		benefit_buff = "",
-		type = 3,
+		rarity = 3,
 		get_access = "",
 		is_show = 0,
+		benefit_buff = "",
+		type = 3,
 		version = 2,
-		prop_level = 2,
-		name = "通用建设木板",
 		base_circle = "",
 		got_voice = "",
 		id = 138,
-		icon = "65653",
+		prop_level = 2,
+		name = "通用建设木板",
 		normal_circle = "",
 		prop = {}
 	}
 	pg.base.activity_ryza_item[139] = {
-		rarity = 3,
+		icon = "65654",
 		display = "通用建筑素材，可用于制作任何石类建筑。",
 		prop_type = 0,
-		benefit_buff = "",
-		type = 3,
+		rarity = 3,
 		get_access = "",
 		is_show = 0,
+		benefit_buff = "",
+		type = 3,
 		version = 2,
-		prop_level = 2,
-		name = "通用建设石材",
 		base_circle = "",
 		got_voice = "",
 		id = 139,
-		icon = "65654",
+		prop_level = 2,
+		name = "通用建设石材",
 		normal_circle = "",
 		prop = {}
 	}
 	pg.base.activity_ryza_item[140] = {
-		rarity = 3,
+		icon = "65655",
 		display = "通用建筑素材，可用于制作任何金属类建筑。",
 		prop_type = 0,
-		benefit_buff = "",
-		type = 3,
+		rarity = 3,
 		get_access = "",
 		is_show = 0,
+		benefit_buff = "",
+		type = 3,
 		version = 2,
-		prop_level = 2,
-		name = "通用建设金属",
 		base_circle = "",
 		got_voice = "",
 		id = 140,
-		icon = "65655",
+		prop_level = 2,
+		name = "通用建设金属",
 		normal_circle = "",
 		prop = {}
 	}
 	pg.base.activity_ryza_item[141] = {
-		rarity = 3,
+		icon = "65656",
 		display = "通用建筑素材，可用于制作任何植被类建筑。",
 		prop_type = 0,
-		benefit_buff = "",
-		type = 3,
+		rarity = 3,
 		get_access = "",
 		is_show = 0,
+		benefit_buff = "",
+		type = 3,
 		version = 2,
-		prop_level = 2,
-		name = "通用建设植被",
 		base_circle = "",
 		got_voice = "",
 		id = 141,
-		icon = "65656",
+		prop_level = 2,
+		name = "通用建设植被",
 		normal_circle = "",
 		prop = {}
 	}

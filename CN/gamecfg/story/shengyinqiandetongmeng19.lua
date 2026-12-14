@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "story-mirrorheart-mystic",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,19 +28,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_548",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_548",
 			say = "收到紧急联络后，{namecode:558:U-2501}停止了上浮，独自在幽暗中等待着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_548",
 			hidePaintObj = true,
 			say = "不久后，她感受到了一股柔和的光芒。",
@@ -62,10 +62,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_548",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……光芒，在这里？",
 			typewriter = {
 				speed = 0.05,
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_hrr_cg1",
 			mode = 1,
+			bgName = "bg_hrr_cg1",
 			sequence = {
 				{
 					"",
@@ -82,17 +82,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -105,9 +105,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "「圣座」",
 			dir = 1,
+			actorName = "马可波罗",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
 			hidePaintObj = true,
 			say = "喂——能听到么！",
 			typewriter = {
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg1",
 			hidePaintObj = true,
 			say = "伴随光芒而来的，是一个朦胧的身影。",
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_hrr_cg1",
 			factiontag = "神圣联合帝国",
 			dir = 1,
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_hrr_cg1",
 			factiontag = "神圣联合帝国",
 			dir = 1,
@@ -160,9 +160,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "「圣座」",
 			dir = 1,
+			actorName = "马可波罗",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
 			hidePaintObj = true,
 			say = "那当然是因为本圣座已经变成了光来引导你完成仪式啊！",
 			typewriter = {
@@ -171,8 +171,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_hrr_cg1",
 			factiontag = "神圣联合帝国",
 			dir = 1,
@@ -190,9 +190,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "「圣座」",
 			dir = 1,
+			actorName = "马可波罗",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
 			hidePaintObj = true,
 			say = "没错，这个仪式需要助手，需要有人把稳定锚打下去！",
 			typewriter = {
@@ -206,9 +206,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "「圣座」",
 			dir = 1,
+			actorName = "马可波罗",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
 			hidePaintObj = true,
 			say = "正好你在水里，就交给你了~！",
 			typewriter = {
@@ -217,8 +217,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_hrr_cg1",
 			factiontag = "神圣联合帝国",
 			dir = 1,
@@ -236,9 +236,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "「圣座」",
 			dir = 1,
+			actorName = "马可波罗",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
 			hidePaintObj = true,
 			say = "稳定锚就是这束光啊~现在，你来看，你来听。",
 			typewriter = {
@@ -247,8 +247,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg1",
 			hidePaintObj = true,
 			say = "一瞬间，光芒中隐约出现了锚链，传来了沉重的碰撞声。",
@@ -263,9 +263,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "「圣座」",
 			dir = 1,
+			actorName = "马可波罗",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
 			hidePaintObj = true,
 			say = "这束光就是稳定锚，顺着光向下，将锚引导到最深处！",
 			typewriter = {
@@ -279,9 +279,9 @@ return {
 			bgName = "bg_hrr_cg1",
 			factiontag = "「圣座」",
 			dir = 1,
+			actorName = "马可波罗",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
 			hidePaintObj = true,
 			say = "事关整个世界的安危，能做到吧！",
 			typewriter = {
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_hrr_cg1",
 			factiontag = "神圣联合帝国",
 			dir = 1,
@@ -304,8 +304,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_hrr_cg1",
 			factiontag = "神圣联合帝国",
 			dir = 1,
@@ -318,27 +318,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_hrr_cg2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_hrr_cg2",
 			say = "少女独自向着下方的深渊前进着。此刻的深度，早已超过了曾经达到过的纪录。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -346,8 +346,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg2",
 			hidePaintObj = true,
 			say = "光束一刻不停地驱散着黑暗，但无形的恐惧还是形成了一座逐渐收紧的监牢。",
@@ -357,12 +357,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -396,11 +396,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
-			bgName = "bg_hrr_cg2",
+			side = 2,
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			bgName = "bg_hrr_cg2",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……坏念头。",
@@ -409,9 +409,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -419,8 +419,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_hrr_cg2",
 			factiontag = "神圣联合帝国",
 			dir = 1,
@@ -433,8 +433,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_hrr_cg2",
 			factiontag = "神圣联合帝国",
 			dir = 1,
@@ -447,27 +447,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_hrr_cg1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_hrr_cg1",
 			say = "一小时？……一天？……一周？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -475,8 +475,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg1",
 			hidePaintObj = true,
 			say = "一月……一年……一百年？",
@@ -486,8 +486,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg1",
 			hidePaintObj = true,
 			say = "时间在变得模糊，仅一层薄薄的光幕外，深渊正散发着愈发沉重的压力。",
@@ -497,8 +497,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg1",
 			hidePaintObj = true,
 			say = "这层光幕是如此脆弱，仿佛下一秒就会崩裂破碎，死亡也将顷刻而至。",
@@ -508,12 +508,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -531,11 +531,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
-			bgName = "bg_hrr_cg3",
+			side = 2,
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			bgName = "bg_hrr_cg3",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……坏念头，你开始着急了。",
@@ -544,9 +544,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -554,8 +554,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_hrr_cg3",
 			factiontag = "神圣联合帝国",
 			dir = 1,
@@ -568,8 +568,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_hrr_cg3",
 			factiontag = "神圣联合帝国",
 			dir = 1,
@@ -582,8 +582,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_hrr_cg3",
 			factiontag = "神圣联合帝国",
 			dir = 1,
@@ -596,8 +596,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_hrr_cg3",
 			factiontag = "神圣联合帝国",
 			dir = 1,
@@ -610,8 +610,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_hrr_cg3",
 			factiontag = "神圣联合帝国",
 			dir = 1,
@@ -624,8 +624,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:558:U-2501}",
+			side = 2,
 			bgName = "bg_hrr_cg3",
 			factiontag = "神圣联合帝国",
 			dir = 1,
@@ -638,8 +638,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_hrr_cg4",
 			mode = 1,
+			bgName = "bg_hrr_cg4",
 			sequence = {
 				{
 					"",
@@ -647,17 +647,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -671,8 +671,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg4",
 			hidePaintObj = true,
 			say = "光芒开始出现了。",
@@ -682,8 +682,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg4",
 			hidePaintObj = true,
 			say = "那是自深渊下方而来的，第二束光。",
@@ -693,8 +693,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg4",
 			hidePaintObj = true,
 			say = "光芒逐渐扩散，创造出一条分界线，重新区分了水下与水面。",
@@ -704,8 +704,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg4",
 			hidePaintObj = true,
 			say = "在新的水面上，矗立着一个充满光明的世界。",
@@ -715,8 +715,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg4",
 			hidePaintObj = true,
 			say = "一个新世界——",
@@ -726,8 +726,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg4",
 			hidePaintObj = true,
 			say = "一个属于撒丁尼亚联盟的世界——",

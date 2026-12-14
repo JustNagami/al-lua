@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -21,17 +21,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,11 +39,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
-			say = "在勇者小队返回王都后，一行人受到了英雄伟业相符的热烈接待。",
 			bgm = "story-mmorpg",
+			say = "在勇者小队返回王都后，一行人受到了英雄伟业相符的热烈接待。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_155",
 			say = "庆典结束后，小队特意在勇者抚顺的带领下回了一趟乌尔斯普村。",
 			typewriter = {
@@ -85,17 +85,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -129,29 +129,29 @@ return {
 			}
 		},
 		{
-			actor = 201371,
-			side = 2,
 			bgName = "star_level_bg_158",
-			hidePaintObj = true,
+			side = 2,
 			withoutActorName = true,
+			actor = 201371,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "再之后，药剂师努比亚人回到了自己在特尔玛尔村的家中，继续为村民们提供着免费的治疗服务。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -185,8 +185,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			say = "每日都生活在忙碌中的药剂师再也没有带任何人前往过银滩岛。",
 			typewriter = {
@@ -194,17 +194,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -225,29 +225,29 @@ return {
 			}
 		},
 		{
-			actor = 202341,
-			side = 2,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
+			side = 2,
 			withoutActorName = true,
+			actor = 202341,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "神官利物浦和独角兽最后选择加入了王国的神圣教会提升自己的技能。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -281,8 +281,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_156",
 			say = "吸血鬼猎人们在文明之外孤独的战斗数百年后，终于得到了人类王国的接纳。",
 			typewriter = {
@@ -290,17 +290,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -321,8 +321,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			say = "荒芜之地重现生机的消息很快就传遍了王国的每一个角落。",
 			typewriter = {
@@ -330,17 +330,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			say = "王国之中出现了一股狂热的拓荒浪潮。",
 			typewriter = {
@@ -397,29 +397,29 @@ return {
 			}
 		},
 		{
-			actor = 205130,
-			side = 2,
 			bgName = "star_level_bg_541",
-			hidePaintObj = true,
+			side = 2,
 			withoutActorName = true,
+			actor = 205130,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "至于王国军，在魔王被打倒之后，反而迎来了更为忙碌的生活。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -453,29 +453,29 @@ return {
 			}
 		},
 		{
-			actor = 907010,
-			side = 2,
 			bgName = "star_level_bg_506",
-			hidePaintObj = true,
+			side = 2,
 			withoutActorName = true,
+			actor = 907010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "对于天冠城墙遗迹的修复工作也在钢铁教会的主导下有序进行着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -483,8 +483,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			say = "至于旧王都遗迹。因为其过于残破又过于危险，国王最终放弃了对它的重建方案。",
 			typewriter = {
@@ -493,8 +493,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_506",
 			say = "不过其中埋藏的大量珍贵文物依然是一笔无价的财富。",
 			typewriter = {
@@ -557,11 +557,11 @@ return {
 		{
 			expression = 9,
 			side = 2,
-			bgName = "star_level_bg_105",
 			factiontag = "？？？",
-			actorName = "吟游诗人",
-			actor = 401466,
 			nameColor = "#FEF15E",
+			bgName = "star_level_bg_105",
+			actor = 401466,
+			actorName = "吟游诗人",
 			hidePaintObj = true,
 			say = "至于那位传奇指挥官，则从此在历史上失去了踪迹♪",
 			typewriter = {
@@ -569,17 +569,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -591,9 +591,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_105",
 			factiontag = "？？？",
-			actorName = "吟游诗人",
-			actor = 401466,
 			nameColor = "#FEF15E",
+			actor = 401466,
+			actorName = "吟游诗人",
 			hidePaintObj = true,
 			say = "有些人说，指挥官最后成为了一位统治偏远地区的边境领主♪",
 			typewriter = {
@@ -606,9 +606,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_105",
 			factiontag = "？？？",
-			actorName = "吟游诗人",
-			actor = 401466,
 			nameColor = "#FEF15E",
+			actor = 401466,
+			actorName = "吟游诗人",
 			hidePaintObj = true,
 			say = "有些人说，指挥官前往了传说中的北方之塔进行为期百年的学习♪",
 			typewriter = {
@@ -621,9 +621,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_105",
 			factiontag = "？？？",
-			actorName = "吟游诗人",
-			actor = 401466,
 			nameColor = "#FEF15E",
+			actor = 401466,
+			actorName = "吟游诗人",
 			hidePaintObj = true,
 			say = "有地方志记载着，指挥官成立了一支新的小队，为了追寻新大陆而前往了远方♪",
 			typewriter = {
@@ -636,9 +636,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_105",
 			factiontag = "？？？",
-			actorName = "吟游诗人",
-			actor = 401466,
 			nameColor = "#FEF15E",
+			actor = 401466,
+			actorName = "吟游诗人",
 			hidePaintObj = true,
 			say = "也有野史记载着，其实指挥官才是真正的魔王，而整个王国，也早已被其被控制了♪",
 			typewriter = {
@@ -651,9 +651,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_105",
 			factiontag = "？？？",
-			actorName = "吟游诗人",
-			actor = 401466,
 			nameColor = "#FEF15E",
+			actor = 401466,
+			actorName = "吟游诗人",
 			hidePaintObj = true,
 			say = "不过从许许多多在这场旅途中与指挥官并肩作战之人的表现来看♪",
 			typewriter = {
@@ -666,9 +666,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_105",
 			factiontag = "？？？",
-			actorName = "吟游诗人",
-			actor = 401466,
 			nameColor = "#FEF15E",
+			actor = 401466,
+			actorName = "吟游诗人",
 			hidePaintObj = true,
 			say = "或许，指挥官只是在某个祥和之地，平静又幸福的生活着吧♪",
 			typewriter = {
@@ -677,8 +677,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			sequence = {
@@ -693,8 +693,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			sequence = {
 				{
 					"「从零开始的魔王讨伐之旅」·FIN。",
@@ -703,9 +703,9 @@ return {
 			}
 		},
 		{
+			spacing = 40,
 			time = 50,
 			mode = 6,
-			spacing = 40,
 			layout = {
 				{
 					4

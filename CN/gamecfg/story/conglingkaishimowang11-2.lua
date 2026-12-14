@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-mmorpg",
 			side = 2,
 			bgName = "star_level_bg_518",
+			soundeffect = "event:/battle/boom2",
+			bgm = "story-mmorpg",
 			nameColor = "#A9F548FF",
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -108,11 +108,11 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "如果不是你们仗义相助，今天恐怕就要出现重大伤亡了。",
 			painting = {
@@ -125,11 +125,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不用客气~这是勇者小队分内的事~",
@@ -198,11 +198,11 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "没想到距离要塞这么近的地方都会发生魔王军的袭击事件……",
 			painting = {
@@ -251,11 +251,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "圣女殿下请讲！",
@@ -269,11 +269,11 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "守望长城受到光明与正义之神在内的多位神祇加护，就连魔王本人都无法轻易穿越，常规魔物就更不可能了。",
 			painting = {
@@ -340,11 +340,11 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "我现在需要立刻前往要塞进行军事部署，但……也不能放着这些家园被袭击的村民不管。",
 			painting = {
@@ -393,11 +393,11 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "驱逐魔物的任务，我可以交给你们么？",
 			painting = {
@@ -410,11 +410,11 @@ return {
 			}
 		},
 		{
-			actor = 501070,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "弗里茨村村长",
 			dir = 1,
+			actor = 501070,
 			nameColor = "#A9F548FF",
 			say = "呜呜呜……请一定要救救飞云的村子啊，冒险者大人们！",
 			painting = {
@@ -427,8 +427,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -437,11 +437,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……驱逐魔物拯救村落……这简直就是为勇者量身定制的任务啊！",
@@ -455,11 +455,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官，你怎么看？",
@@ -502,12 +502,12 @@ return {
 			}
 		},
 		{
-			actor = 501070,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "弗里茨村村长",
 			dir = 1,
 			optionFlag = 2,
+			actor = 501070,
 			nameColor = "#A9F548FF",
 			say = "当然、当然……只要能完成任务的话，报酬是不会少的！",
 			painting = {
@@ -520,12 +520,12 @@ return {
 			}
 		},
 		{
-			actor = 501070,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "弗里茨村村长",
 			dir = 1,
 			optionFlag = 2,
+			actor = 501070,
 			nameColor = "#A9F548FF",
 			say = "只要完成任务的话……",
 			painting = {
@@ -538,11 +538,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那这件事，就放心包在勇者抚顺的小队身上吧~",
@@ -556,11 +556,11 @@ return {
 			}
 		},
 		{
-			actor = 501070,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "弗里茨村村长",
 			dir = 1,
+			actor = 501070,
 			nameColor = "#A9F548FF",
 			say = "嘿嘿~愿平安与守护之神庇佑各位，一路平安！",
 			painting = {

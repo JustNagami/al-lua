@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
-			say = "当光影出现后，我在一瞬间内以居高临下的视角看到了整片战场的全貌。",
 			bgm = "theme-glorious-meta",
+			say = "当光影出现后，我在一瞬间内以居高临下的视角看到了整片战场的全貌。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "而后，我便回到了作战指挥室外的大门前。",
 			typewriter = {
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "作战指挥室的大门紧闭，不过我已经知晓了里面正在发生的奇迹。",
 			typewriter = {
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "我没有再打扰光荣·META，而是分别找到伊丽莎白与狮说明了蔷薇塔正在发生的事，并召集构建者一同重新进行了部署。",
 			typewriter = {
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "目前，伊丽莎白·META收回了女王之光号列车，构建者机体也回到了蔷薇塔。",
 			typewriter = {
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "除了依然在各处奇怪角落出现的塞壬量产型舰队外，我们将整片战场交还给了盛放的蔷薇塔。",
 			typewriter = {
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "做出这样的决定，一方面是因为蔷薇塔的攻击无法与舰船舰队形成配合，",
 			typewriter = {
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "另一方面则是除了受伤的伊丽莎白·META外，只有蔷薇塔的攻击能对拟态物造成真正有效的伤害。",
 			typewriter = {
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "我们现在能做的，只有修整与等待。",
 			typewriter = {
@@ -115,8 +115,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_600",
-			actor = 201380,
 			dir = 1,
+			actor = 201380,
 			nameColor = "#A9F548FF",
 			say = "克利奥佩特拉……特立尼达……勇气……",
 			typewriter = {
@@ -128,17 +128,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -431,8 +431,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			say = "蔷薇塔的冲击一次比一次微弱，残骸潮也缓慢陷入沉寂，到了该做最终决定的时候了。",
 			typewriter = {
@@ -444,17 +444,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

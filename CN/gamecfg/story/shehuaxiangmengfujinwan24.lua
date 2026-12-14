@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"奢华！享梦！浮金湾！\n\n<size=45>奇迹之光</size>",
@@ -14,14 +14,14 @@ return {
 			}
 		},
 		{
-			actor = 9600160,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "安妮，我又拿了三盘烤肉回来！这里的食物居然全都可以随便拿哦~！",
 			bgm = "story-richang-wavelight",
+			actor = 9600160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "安妮，我又拿了三盘烤肉回来！这里的食物居然全都可以随便拿哦~！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -31,10 +31,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯——这个世界的食物味道确实不错。",
 			typewriter = {
 				speed = 0.05,
@@ -45,10 +45,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "再分我一点。",
 			typewriter = {
 				speed = 0.05,
@@ -72,10 +72,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗨~好久不见啦~",
 			typewriter = {
 				speed = 0.05,
@@ -92,10 +92,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哇——！有、有人找上门了……！一定是来抢宝石的坏人……！",
 			typewriter = {
 				speed = 0.05,
@@ -106,10 +106,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "别自乱阵脚了。既然是跟着海豚号找过来的，那大概不是我们的敌人吧。",
 			typewriter = {
 				speed = 0.05,
@@ -120,10 +120,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你——对，就是你，看着是个领袖的家伙。报上身份来吧。",
 			typewriter = {
 				speed = 0.05,
@@ -137,27 +137,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_115",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_115",
 			say = "经过一番情报交换——我向她们说明了“浮金珍宝”对这座城市的意义，安妮则简短讲述了她们被风暴卷来后的经历。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -168,10 +168,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以说，你们是从天上掉下来的时候，正好把浮金大厦上的宝石砸飞了？",
 			typewriter = {
 				speed = 0.05,
@@ -231,27 +231,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_135",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_135",
 			say = "一行人跟随安妮女王复仇号和冒险号，来到奇迹花园的喷泉旁。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -262,10 +262,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_135",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "宝石居然藏在喷泉里……",
 			typewriter = {
 				speed = 0.05,
@@ -289,10 +289,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_135",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错，只需要打开这个出水口……",
 			typewriter = {
 				speed = 0.05,
@@ -303,10 +303,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_135",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……我按。我按。",
 			typewriter = {
 				speed = 0.05,
@@ -317,10 +317,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_135",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "奇怪，这个机关怎么打不开了……？",
 			typewriter = {
 				speed = 0.05,
@@ -331,10 +331,10 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_135",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这下怎么办……总不能把喷泉拆了吧？",
 			typewriter = {
 				speed = 0.05,
@@ -371,10 +371,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_135",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900542,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这种时候，只需要施展魔力，稍加引导……",
 			typewriter = {
 				speed = 0.05,
@@ -385,10 +385,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_135",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900542,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "就可以打开喷泉上的封印了。",
 			typewriter = {
 				speed = 0.05,
@@ -396,8 +396,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_135",
 			hidePaintObj = true,
 			say = "{namecode:482:奥古斯特}手腕轻转，如同施展魔法一般。",
@@ -407,8 +407,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_135",
 			hidePaintObj = true,
 			say = "只见喷泉的顶部自动打开，水流随之变换，虹光之中——璀璨的宝石缓缓升起。",
@@ -421,11 +421,11 @@ return {
 			expression = 3,
 			side = 0,
 			bgName = "star_level_bg_135",
-			actor = 9600160,
-			dir = 1,
-			actorName = "冒险号&不屈",
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			actor = 9600160,
+			actorName = "冒险号&不屈",
 			hidePaintObj = true,
 			say = "好厉害……！",
 			typewriter = {
@@ -462,8 +462,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_135",
 			hidePaintObj = true,
 			say = "几乎是在找回“浮金珍宝”的同时，我收到了来自{namecode:98:明石}的通讯。",
@@ -476,10 +476,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_135",
-			portrait = 312010,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "{namecode:98:明石}",
+			dir = 1,
+			portrait = 312010,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官！你们成功了喵！！！",
 			typewriter = {
@@ -491,10 +491,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_135",
-			portrait = 312010,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "{namecode:98:明石}",
+			dir = 1,
+			portrait = 312010,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "现在尽快立刻马上把它送回浮金大厦吧~！！",
 			typewriter = {
@@ -506,10 +506,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_135",
-			portrait = 312010,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "{namecode:98:明石}",
+			dir = 1,
+			portrait = 312010,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "{namecode:98:明石}已经为你们准备好了惊喜喵~!",
 			typewriter = {
@@ -518,12 +518,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_fujinwan_cg5",
+			bgm = "story-richang-softlight",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我将失而复得的“浮金珍宝”重新安置在顶端的基座上。",
-			bgm = "story-richang-softlight",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -533,17 +533,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -551,8 +551,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg5",
 			hidePaintObj = true,
 			say = "之前提供过诸多帮助的同伴们也纷纷到场，仰头见证着此刻。",
@@ -562,8 +562,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg5",
 			hidePaintObj = true,
 			say = "片刻沉寂后，宝石内部渐渐亮起柔和的光——",
@@ -573,8 +573,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg5",
 			hidePaintObj = true,
 			say = "璀璨的光芒从大厦顶端倾泄而下，仿佛光之瀑布，在夜空中蔓延、生长，最终化作一棵笼罩城市的、巨大而梦幻的“光之树”。",
@@ -584,8 +584,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "雅努斯",
+			side = 2,
 			bgName = "bg_fujinwan_cg5",
 			hidePaintObj = true,
 			dir = 1,
@@ -600,10 +600,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_fujinwan_cg5",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "{namecode:481:奥古斯特·冯·帕塞瓦尔}",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这可真是……如同施展了点亮整座城市的魔法呢~",
 			typewriter = {
 				speed = 0.05,
@@ -614,10 +614,10 @@ return {
 			portrait = "anninvwang",
 			side = 2,
 			bgName = "bg_fujinwan_cg5",
-			hidePaintObj = true,
+			actorName = "安妮女王复仇号",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "安妮女王复仇号",
+			hidePaintObj = true,
 			say = "想不到那个宝石居然还有这种作用。",
 			typewriter = {
 				speed = 0.05,
@@ -641,10 +641,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_fujinwan_cg5",
-			portrait = 312010,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "{namecode:98:明石}",
+			dir = 1,
+			portrait = 312010,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没错喵~浮金大厦的楼身在之前的风暴中受损了，修复时{namecode:98:明石}特地拜托达·芬奇和灵敏加装了灯光表演模块喵！",
 			typewriter = {
@@ -656,10 +656,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_fujinwan_cg5",
-			portrait = 901130,
-			dir = 1,
-			actorName = "不屈",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 901130,
+			actorName = "不屈",
 			hidePaintObj = true,
 			say = "好厉害！连天上的流星也是灯光效果吗？像真的一样！",
 			typewriter = {
@@ -671,10 +671,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "bg_fujinwan_cg5",
-			portrait = 9600110,
-			dir = 1,
-			actorName = "海豚号",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 9600110,
+			actorName = "海豚号",
 			hidePaintObj = true,
 			say = "那个……我觉得好像是真的流星哦？",
 			typewriter = {
@@ -686,10 +686,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_fujinwan_cg5",
-			portrait = 201390,
-			dir = 1,
-			actorName = "勇气",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 201390,
+			actorName = "勇气",
 			hidePaintObj = true,
 			say = "哇啊！真的是流星雨！大家快许愿——不然流星雨要结束啦！",
 			typewriter = {
@@ -698,8 +698,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg5",
 			hidePaintObj = true,
 			say = "众人纷纷闭上双眼，双手交握，对着流星许下了属于自己的愿望。",
@@ -712,10 +712,10 @@ return {
 			portrait = 9600160,
 			side = 2,
 			bgName = "bg_fujinwan_cg5",
-			hidePaintObj = true,
+			actorName = "冒险号",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "冒险号",
+			hidePaintObj = true,
 			say = "……",
 			typewriter = {
 				speed = 0.05,
@@ -726,10 +726,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_fujinwan_cg5",
-			portrait = 9600120,
-			dir = 1,
-			actorName = "安妮女王复仇号",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 9600120,
+			actorName = "安妮女王复仇号",
 			hidePaintObj = true,
 			say = "……",
 			typewriter = {
@@ -751,8 +751,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg5",
 			hidePaintObj = true,
 			say = "绚烂星光之下，这场奇迹般的假日寻宝故事，迎来了它最美好的结尾——",
@@ -762,27 +762,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_137",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_137",
 			say = "许愿结束后，众人三三两两地往回走去。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 1,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -832,10 +832,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_137",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那你应该向我许愿才对呢。",
 			typewriter = {
 				speed = 0.05,
@@ -846,10 +846,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_137",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "毕竟要是想回去的话，我随时都有办法。",
 			typewriter = {
 				speed = 0.05,
@@ -860,10 +860,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_137",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过嘛……",
 			typewriter = {
 				speed = 0.05,
@@ -871,8 +871,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_137",
 			hidePaintObj = true,
 			say = "安妮女王看向我，耸了耸肩。",
@@ -885,10 +885,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_137",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我也想再多待一阵子就是了。",
 			typewriter = {
 				speed = 0.05,

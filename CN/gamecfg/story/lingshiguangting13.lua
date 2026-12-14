@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "LINGSHIGUANGTING13",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "LINGSHIGUANGTING13",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "在净化者的带领下，众人在重重封锁线的间隙中顺利前进着。",
 			side = 2,
 			bgName = "bg_camelot_7",
 			dir = 1,
 			bgmDelay = 1,
 			bgm = "theme-royalknights-battle",
+			say = "在净化者的带领下，众人在重重封锁线的间隙中顺利前进着。",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -35,10 +35,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 205110,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "净化者真的有在老老实实带我们穿过塞壬的封锁线哎……",
 			typewriter = {
 				speed = 0.05,
@@ -50,12 +50,12 @@ return {
 			}
 		},
 		{
-			actor = 201340,
 			side = 2,
 			bgName = "bg_camelot_7",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 201340,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "塞壬带着我们躲塞壬，太怪了……",
 			typewriter = {
 				speed = 0.05,
@@ -67,12 +67,12 @@ return {
 			}
 		},
 		{
-			actor = 202310,
 			side = 2,
 			bgName = "bg_camelot_7",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202310,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "难道这里的塞壬正在打内战么？",
 			typewriter = {
 				speed = 0.05,
@@ -84,12 +84,12 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			side = 2,
 			bgName = "bg_camelot_7",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900233,
 			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "哼哼哼~(*^▽^*)♪",
 			typewriter = {
 				speed = 0.05,
@@ -104,10 +104,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 205110,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "看起来也不太像……",
 			typewriter = {
 				speed = 0.05,
@@ -119,12 +119,12 @@ return {
 			}
 		},
 		{
-			actor = 207120,
 			side = 2,
 			bgName = "bg_camelot_7",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 207120,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "别问我，我好累，我不想思考了……",
 			typewriter = {
 				speed = 0.05,
@@ -136,12 +136,12 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			side = 2,
 			bgName = "bg_camelot_7",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900233,
 			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "怎么样，这里的防御设置不错吧！",
 			typewriter = {
 				speed = 0.05,
@@ -156,10 +156,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffff4d",
 			actor = 900233,
+			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "完全符合理事会的标准，堪称天罗地网插翅难飞！",
 			typewriter = {
 				speed = 0.05,
@@ -171,8 +171,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -184,10 +184,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 205130,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "然而你还是带我们混进来了。",
 			typewriter = {
 				speed = 0.05,
@@ -202,10 +202,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffff4d",
 			actor = 900233,
+			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "那不是肯定的？我设置的防御，那自然知道怎么绕开它~负责本次行动的最佳人选哦。",
 			typewriter = {
 				speed = 0.05,
@@ -220,10 +220,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffff4d",
 			actor = 900233,
+			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "等救援结束之后，你们就赶紧带人速速回你们的总部去，再也别过来了。",
 			typewriter = {
 				speed = 0.05,
@@ -238,10 +238,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffff4d",
 			actor = 900233,
+			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "记得回去的时候也尽量别发生战斗！不然我这边要处理的麻烦事又要变多了……",
 			typewriter = {
 				speed = 0.05,

@@ -8,9 +8,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 11820,
 					target = "TargetSelf",
-					time = 40,
-					skill_id = 11820
+					time = 40
 				}
 			}
 		}
@@ -23,9 +23,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 11820,
 					target = "TargetSelf",
-					time = 38,
-					skill_id = 11820
+					time = 38
 				}
 			}
 		}
@@ -38,9 +38,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 11820,
 					target = "TargetSelf",
-					time = 36,
-					skill_id = 11820
+					time = 36
 				}
 			}
 		}
@@ -53,9 +53,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 11820,
 					target = "TargetSelf",
-					time = 34,
-					skill_id = 11820
+					time = 34
 				}
 			}
 		}
@@ -68,9 +68,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 11820,
 					target = "TargetSelf",
-					time = 32,
-					skill_id = 11820
+					time = 32
 				}
 			}
 		}
@@ -83,9 +83,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 11820,
 					target = "TargetSelf",
-					time = 30,
-					skill_id = 11820
+					time = 30
 				}
 			}
 		}
@@ -98,9 +98,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 11820,
 					target = "TargetSelf",
-					time = 27,
-					skill_id = 11820
+					time = 27
 				}
 			}
 		}
@@ -113,9 +113,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 11820,
 					target = "TargetSelf",
-					time = 25,
-					skill_id = 11820
+					time = 25
 				}
 			}
 		}
@@ -128,9 +128,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 11820,
 					target = "TargetSelf",
-					time = 23,
-					skill_id = 11820
+					time = 23
 				}
 			}
 		}
@@ -143,9 +143,9 @@ return {
 					"onUpdate"
 				},
 				arg_list = {
+					skill_id = 11820,
 					target = "TargetSelf",
-					time = 20,
-					skill_id = 11820
+					time = 20
 				}
 			}
 		}
@@ -153,12 +153,12 @@ return {
 	desc_get = "",
 	name = "攻无不取",
 	init_effect = "",
+	id = 11821,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 11821,
+	color = "red",
 	icon = 11820,
 	last_effect = ""
 }

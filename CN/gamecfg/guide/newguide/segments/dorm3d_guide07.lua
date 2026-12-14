@@ -6,9 +6,9 @@ return {
 			style = {
 				text = "别忘了查看任务列表哦！",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
@@ -28,15 +28,15 @@ return {
 			style = {
 				text = "查看每周任务",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/TaskScene(Clone)/blur_panel/adapt/left_length/frame/tagRoot/weekly",
 				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/TaskScene(Clone)/blur_panel/adapt/left_length/frame/tagRoot/weekly",
 				triggerType = {
 					2,
 					true
@@ -48,15 +48,15 @@ return {
 			style = {
 				text = "记得多去和舰船们聊聊天哦！",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = -100,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = 0,
 						lineMode = 2,
-						path = "UICamera/Canvas/UIMain/TaskScene(Clone)/pages/TaskListForWeekPage(Clone)/right_panel/content",
-						pathIndex = 0
+						path = "UICamera/Canvas/UIMain/TaskScene(Clone)/pages/TaskListForWeekPage(Clone)/right_panel/content"
 					}
 				}
 			}

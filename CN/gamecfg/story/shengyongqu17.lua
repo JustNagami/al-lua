@@ -1,15 +1,15 @@
 return {
-	id = "SHENGYONGQU17",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "SHENGYONGQU17",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
-			side = 2,
-			bgm = "hunhe-level",
 			say = "维希教廷圣堂·近海",
+			side = 2,
+			dir = 1,
+			bgm = "hunhe-level",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -20,8 +20,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "无视了维希舰队的诱导企图，联合舰队如同射向心脏的利箭一般径直向圣堂的方向行驶着。",
 			typewriter = {
 				speed = 0.05,
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "虽然不可避免的因为各处防御设施而被拖延了速度。不过最终，联合舰队还是抵达了圣堂所在的近海。",
 			typewriter = {
 				speed = 0.05,
@@ -63,9 +63,9 @@ return {
 		{
 			expression = 9,
 			side = 2,
+			dir = 1,
 			actor = 801030,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "居……居然刚刚的那些还不算圣堂本身的防御设施么（倒）",
 			typewriter = {
 				speed = 0.05,
@@ -77,8 +77,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = -30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -90,8 +90,8 @@ return {
 			expression = 8,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 807010,
 			dir = 1,
+			actor = 807010,
 			say = "阿尔及利亚她们还是没有任何行动，也没有看到任何接近的维希舰队。因为计划被我们识破了在商量对策么？",
 			typewriter = {
 				speed = 0.05,
@@ -106,8 +106,8 @@ return {
 			expression = 6,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 801030,
 			dir = 1,
+			actor = 801030,
 			say = "唔……只要我们拿下了圣堂，她们就没有和我们战斗的必要了。",
 			typewriter = {
 				speed = 0.05,
@@ -122,8 +122,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 801030,
 			dir = 1,
+			actor = 801030,
 			say = "果然阿尔及利亚姐姐还是不想和我们认真打，所以故意放我们来占领圣堂吧。",
 			typewriter = {
 				speed = 0.05,
@@ -138,8 +138,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 802020,
 			dir = 1,
+			actor = 802020,
 			say = "这恐怕是不可能的。阿尔及利亚也是教廷骑士，我们有多坚定她们就有多固执。",
 			typewriter = {
 				speed = 0.05,
@@ -199,8 +199,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "圣堂的防御体系十分完备，本身就拥有不错的战斗能力，如果试图依靠圣堂防御进行决战也不是不可能。",
 			typewriter = {
 				speed = 0.05,
@@ -215,8 +215,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "不过就算这样，现在也该看到迎击舰队了才对……",
 			typewriter = {
 				speed = 0.05,
@@ -246,8 +246,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 807010,
 			dir = 1,
+			actor = 807010,
 			say = "果然还是坐不住了，打算依靠圣堂防御进行最后的抵抗么？",
 			typewriter = {
 				speed = 0.05,
@@ -277,8 +277,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "主力舰队和航空舰队航线不变，继续向目标前进。早一分钟拿下圣堂，就能早一分钟结束这场无意义的战斗。",
 			typewriter = {
 				speed = 0.05,
@@ -320,8 +320,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -333,8 +333,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 802020,
 			dir = 1,
+			actor = 802020,
 			say = "那么，黎塞留，光辉，我们出发了。",
 			typewriter = {
 				speed = 0.05,

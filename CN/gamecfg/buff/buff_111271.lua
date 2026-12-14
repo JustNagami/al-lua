@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = 500
+				number = 500,
+				attr = "dodgeRate"
 			}
 		},
 		{
@@ -25,8 +25,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 500
+				number = 500,
+				attr = "cannonPower"
 			}
 		}
 	},
@@ -40,14 +40,14 @@ return {
 	{},
 	{},
 	{},
-	time = 0,
 	name = "风纪整肃",
 	init_effect = "jinengchufared",
-	color = "yellow",
+	id = 111271,
+	time = 0,
 	picture = "",
 	desc = "提高先锋机动和炮击",
 	stack = 1,
-	id = 111271,
+	color = "yellow",
 	icon = 111270,
 	last_effect = ""
 }

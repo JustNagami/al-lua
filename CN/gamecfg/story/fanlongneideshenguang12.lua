@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "？？？·？？？",
@@ -21,28 +21,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "再次从门中返回后，我与远方空间中的那个纯白的轮廓更近了一步。",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "——审判者计划，一个由奥斯塔……或许再加上安洁，甚至还包括我和众多我还没能回忆起来的老朋友在内都知晓并为之准备的计划。",
@@ -126,8 +126,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "关于这项计划，观察者告诉我，这是一个为了未来而寻求变化的庞大计划，并且拿出来了众多它所负责执行的实验记录。",
@@ -137,8 +137,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "伊丽莎白女王·META发来了 “物竞天择，适者生存”八个大字作为其个人总结。",
@@ -148,8 +148,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "海伦娜·META则只是让我相信安洁的选择，除此之外就不愿意多说了。",
@@ -172,27 +172,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "心生感慨之际，道路前方又出现了一扇门。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -200,8 +200,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "伸手触碰门扉之后，眼前的世界随即改变——",
@@ -211,25 +211,25 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			side = 2,
+			oldPhoto = true,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "阴云之下，海面正在燃烧。",
 			bgm = "battle-executor-type1",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "阴云之下，海面正在燃烧。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -316,13 +316,13 @@ return {
 			}
 		},
 		{
-			actor = 9703040,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 9703040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "就是可惜了这处据点了……塞壬完成终盘清算的实验场世界，原本应该是其最大的盲区才对。",
 			typewriter = {
 				speed = 0.05,
@@ -330,13 +330,13 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不要再抵抗了，就此束手就擒如何？",
 			typewriter = {
 				speed = 0.05,
@@ -359,13 +359,13 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵，我反正按流程劝降过了。既然你们没这个打算，那就——",
 			typewriter = {
 				speed = 0.05,
@@ -373,8 +373,8 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			side = 2,
@@ -386,8 +386,8 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			side = 2,
@@ -398,8 +398,8 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			side = 2,
@@ -456,13 +456,13 @@ return {
 			}
 		},
 		{
-			actor = 9703040,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 9703040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "本处实验场残留下来的……还是从其他实验场冲出来的？！",
 			typewriter = {
 				speed = 0.05,
@@ -485,29 +485,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "远方，风暴正在凝聚。",
 			bgm = "theme-objectx-spread",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "远方，风暴正在凝聚。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -518,9 +518,9 @@ return {
 			eventDelay = 1,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "风暴之下，散发着幽蓝色光芒的流体物质漂浮在海中，如同水面上的浮萍。",
 			typewriter = {
 				speed = 0.05,
@@ -528,8 +528,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_qingxun",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -546,9 +546,9 @@ return {
 					}
 				},
 				{
-					delay = 0.3,
 					name = "unknownV_qingxun",
 					time = 3,
+					delay = 0.3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -565,9 +565,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -584,9 +584,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "unknownV_hangmu",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -603,9 +603,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_zhanlie",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -627,9 +627,9 @@ return {
 			eventDelay = 1,
 			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "浮萍之中，更多无法辨认的独立个体爬动着、喧嚣着。",
 			typewriter = {
 				speed = 0.05,
@@ -637,8 +637,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_qingxun",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -655,9 +655,9 @@ return {
 					}
 				},
 				{
-					delay = 0.3,
 					name = "unknownV_qingxun",
 					time = 3,
+					delay = 0.3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -674,9 +674,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -693,9 +693,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "unknownV_hangmu",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -712,9 +712,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_zhanlie",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -731,9 +731,9 @@ return {
 					}
 				},
 				{
-					delay = 1.7,
 					name = "unknownV_qingxun",
 					time = 3,
+					delay = 1.7,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -750,9 +750,9 @@ return {
 					}
 				},
 				{
-					delay = 1.9,
 					name = "unknownV_qingxun",
 					time = 3,
+					delay = 1.9,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -791,13 +791,13 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啧……作战目标改变，准备迎击拟态兽。",
 			typewriter = {
 				speed = 0.05,
@@ -886,30 +886,30 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			dir = 1,
+			bgName = "star_level_bg_595",
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵，有人运气好，有人运气就不好。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -917,13 +917,13 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "拟态兽居然撞到我们头上来了啊……",
 			typewriter = {
 				speed = 0.05,
@@ -931,13 +931,13 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "海洛芬特，还是老样子，我来为你增幅「裁决之杖」。",
 			typewriter = {
 				speed = 0.05,
@@ -945,13 +945,13 @@ return {
 			}
 		},
 		{
-			actor = 900335,
 			side = 2,
-			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			bgName = "star_level_bg_595",
+			dir = 1,
+			actor = 900335,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们尽快完成中和，不要给污染扩散的机会！",
 			typewriter = {
 				speed = 0.05,
@@ -959,24 +959,24 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "光芒涌现，久未消散。",
-			bgm = "theme-underheaven",
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -988,8 +988,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "我依然在门中的世界，然而门内的景色已然与门外无异。",
@@ -999,8 +999,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "齐颂之音在纯白的世界中响起，在我的耳边回荡。",
@@ -1010,8 +1010,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "不知为何，这些陌生又怪异的音节，此时是如此柔和。",
@@ -1021,8 +1021,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "齐颂之音",
+			side = 2,
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",
@@ -1046,8 +1046,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "齐颂之音",
+			side = 2,
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",
@@ -1071,8 +1071,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "齐颂之音",
+			side = 2,
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			nameColor = "#BDBDBD",

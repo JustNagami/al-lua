@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_guild_red_n",
+			bgm = "bsm-4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "帕克菲克洋·铁血浮岛要塞群",
-			bgm = "bsm-4",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -143,10 +143,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "其实，我这里也收到了一个和安塔迪卡有关的情报。",
 			painting = {
 				alpha = 0.3,
@@ -161,10 +161,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "前天收到审判庭发来的消息，她们的情报网络发现，北方联合和白鹰最近似乎都在围绕安塔迪卡做文章。",
 			painting = {
 				alpha = 0.3,
@@ -210,10 +210,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "昨日，我联系了科考站，让其调查一下安塔迪卡让白鹰和北方联合都如此在意的原因。",
 			painting = {
 				alpha = 0.3,
@@ -228,10 +228,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "然后我收到了一份报告，科研团队在山脉中发现了一些异常的冰层融化区。",
 			painting = {
 				alpha = 0.3,
@@ -246,10 +246,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "并从其中回收到了某种似乎可以与舰装形成共鸣的矿物样本。",
 			painting = {
 				alpha = 0.3,
@@ -264,10 +264,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "初步研究表明，共鸣现象发生时，舰装的作战效能有可见的提高。",
 			painting = {
 				alpha = 0.3,
@@ -403,10 +403,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "或许。你立刻准备舰队，前往安塔迪卡查明科考站失联的原因。",
 			painting = {
 				alpha = 0.3,
@@ -421,10 +421,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_guild_red_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "然后，根据事态发展——随机应变。",
 			painting = {
 				alpha = 0.3,

@@ -278,8 +278,8 @@ function var_0_0.onAdded(arg_39_0)
 			end
 
 			pg.MsgboxMgr.GetInstance():ShowMsgBox({
-				yesText = "text_forward",
 				noText = "text_iknow",
+				yesText = "text_forward",
 				content = i18n("tip_add_task", arg_39_0:getConfig("name")),
 				onYes = var_40_1
 			})

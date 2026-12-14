@@ -1,12 +1,12 @@
 return {
-	time = 3,
 	name = "",
 	init_effect = "",
-	color = "red",
+	id = 60603,
+	time = 3,
 	picture = "",
 	desc = "提高炮击属性--效果减半",
 	stack = 1,
-	id = 60603,
+	color = "red",
 	icon = 60600,
 	last_effect = "",
 	blink = {
@@ -35,8 +35,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 250
+				number = 250,
+				attr = "cannonPower"
 			}
 		},
 		{

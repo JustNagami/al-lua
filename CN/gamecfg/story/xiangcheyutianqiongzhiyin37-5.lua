@@ -7,21 +7,21 @@ return {
 	},
 	scripts = {
 		{
-			actor = 900191,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			nameColor = "#A9F548FF",
 			dir = 1,
-			say = "——很好，帷幕的承载压力正在迅速下降。",
 			bgm = "story-antix-past",
+			actor = 900191,
+			nameColor = "#A9F548FF",
+			say = "——很好，帷幕的承载压力正在迅速下降。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -48,11 +48,11 @@ return {
 			paintingNoise = true,
 			side = 0,
 			bgName = "bg_tianqiong_3",
-			hideOther = true,
-			dir = 1,
-			actorName = "仲裁者·天帕岚斯·XIV&仲裁者·赫米忒·IX",
 			actor = 900286,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			hideOther = true,
+			actorName = "仲裁者·天帕岚斯·XIV&仲裁者·赫米忒·IX",
 			say = "是。\n收到。",
 			typewriter = {
 				speed = 0.05,
@@ -62,8 +62,8 @@ return {
 				{
 					paintingNoise = true,
 					actor = 900287,
-					dir = 1,
 					hidePaintObj = false,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0

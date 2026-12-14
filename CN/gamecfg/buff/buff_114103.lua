@@ -13,8 +13,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "cri",
-				number = 0.1
+				number = 0.1,
+				attr = "cri"
 			}
 		},
 		{
@@ -23,8 +23,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "criDamage",
-				number = 0.1
+				number = 0.1,
+				attr = "criDamage"
 			}
 		},
 		{
@@ -33,8 +33,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = 1000
+				number = 1000,
+				attr = "dodgeRate"
 			}
 		},
 		{
@@ -69,8 +69,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 114104,
+				target = "TargetSelf",
 				countType = 114100
 			}
 		}
@@ -83,8 +83,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.1
+					number = 0.1,
+					attr = "cri"
 				}
 			},
 			{
@@ -93,8 +93,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.1
+					number = 0.1,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -103,8 +103,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1000
+					number = 1000,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -139,8 +139,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					skill_id = 114104,
+					target = "TargetSelf",
 					countType = 114100
 				}
 			}
@@ -154,8 +154,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.112
+					number = 0.112,
+					attr = "cri"
 				}
 			},
 			{
@@ -164,8 +164,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.112
+					number = 0.112,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -174,8 +174,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1110
+					number = 1110,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -210,8 +210,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					skill_id = 114104,
+					target = "TargetSelf",
 					countType = 114100
 				}
 			}
@@ -225,8 +225,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.124
+					number = 0.124,
+					attr = "cri"
 				}
 			},
 			{
@@ -235,8 +235,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.124
+					number = 0.124,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -245,8 +245,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1220
+					number = 1220,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -281,8 +281,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					skill_id = 114104,
+					target = "TargetSelf",
 					countType = 114100
 				}
 			}
@@ -296,8 +296,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.145
+					number = 0.145,
+					attr = "cri"
 				}
 			},
 			{
@@ -306,8 +306,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.145
+					number = 0.145,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -316,8 +316,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1330
+					number = 1330,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -352,8 +352,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					skill_id = 114104,
+					target = "TargetSelf",
 					countType = 114100
 				}
 			}
@@ -367,8 +367,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.157
+					number = 0.157,
+					attr = "cri"
 				}
 			},
 			{
@@ -377,8 +377,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.157
+					number = 0.157,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -387,8 +387,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1440
+					number = 1440,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -423,8 +423,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					skill_id = 114104,
+					target = "TargetSelf",
 					countType = 114100
 				}
 			}
@@ -438,8 +438,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.169
+					number = 0.169,
+					attr = "cri"
 				}
 			},
 			{
@@ -448,8 +448,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.169
+					number = 0.169,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -458,8 +458,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1550
+					number = 1550,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -494,8 +494,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					skill_id = 114104,
+					target = "TargetSelf",
 					countType = 114100
 				}
 			}
@@ -509,8 +509,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.19
+					number = 0.19,
+					attr = "cri"
 				}
 			},
 			{
@@ -519,8 +519,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.19
+					number = 0.19,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -529,8 +529,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1660
+					number = 1660,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -565,8 +565,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					skill_id = 114104,
+					target = "TargetSelf",
 					countType = 114100
 				}
 			}
@@ -580,8 +580,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.208
+					number = 0.208,
+					attr = "cri"
 				}
 			},
 			{
@@ -590,8 +590,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.208
+					number = 0.208,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -600,8 +600,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1770
+					number = 1770,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -636,8 +636,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					skill_id = 114104,
+					target = "TargetSelf",
 					countType = 114100
 				}
 			}
@@ -651,8 +651,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.226
+					number = 0.226,
+					attr = "cri"
 				}
 			},
 			{
@@ -661,8 +661,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.226
+					number = 0.226,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -671,8 +671,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1880
+					number = 1880,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -707,8 +707,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					skill_id = 114104,
+					target = "TargetSelf",
 					countType = 114100
 				}
 			}
@@ -722,8 +722,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.25
+					number = 0.25,
+					attr = "cri"
 				}
 			},
 			{
@@ -732,8 +732,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "criDamage",
-					number = 0.25
+					number = 0.25,
+					attr = "criDamage"
 				}
 			},
 			{
@@ -742,8 +742,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 2000
+					number = 2000,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -778,8 +778,8 @@ return {
 					"onBattleBuffCount"
 				},
 				arg_list = {
-					target = "TargetSelf",
 					skill_id = 114104,
+					target = "TargetSelf",
 					countType = 114100
 				}
 			}
@@ -788,12 +788,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "jinengchufared",
+	id = 114103,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 114103,
+	color = "red",
 	icon = 114100,
 	last_effect = ""
 }

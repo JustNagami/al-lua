@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "SHISHANGTEKANBINFENYE4",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "SHISHANGTEKANBINFENYE4",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"港区时尚特刊：炫彩缤纷夜\n\n<size=45>星选之夜</size>",
@@ -49,11 +49,11 @@ return {
 			}
 		},
 		{
-			actor = 104011,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			actor = 104011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "绚烂的星空顶下，一身侍者装的星座正向我挥手。",
@@ -75,9 +75,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_145",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_145",
 			actor = 104011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -91,17 +91,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -140,11 +140,11 @@ return {
 			}
 		},
 		{
-			actor = 104011,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			dir = 1,
+			actor = 104011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "确实呢~不过，指挥官不觉得，这里的星空也别有一番风味吗？",
@@ -177,11 +177,11 @@ return {
 			}
 		},
 		{
-			actor = 104011,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			dir = 1,
+			actor = 104011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "然而，这片星空顶却能让繁星看起来近在咫尺，仿佛一伸手就能拥抱整片银河。",
@@ -195,11 +195,11 @@ return {
 			}
 		},
 		{
-			actor = 104011,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			actor = 104011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "她说着，抬手指向上方的星空。",
@@ -228,11 +228,11 @@ return {
 			}
 		},
 		{
-			actor = 104011,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			actor = 104011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一旦聊起关于星星的话题，少女就变得格外高兴和健谈。",
@@ -254,11 +254,11 @@ return {
 			}
 		},
 		{
-			actor = 104011,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			dir = 1,
+			actor = 104011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "是的，真是一项浪漫的技术呢~指挥官不觉得吗？",
@@ -403,11 +403,11 @@ return {
 			}
 		},
 		{
-			actor = 104011,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			dir = 1,
+			actor = 104011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "咳咳……这位客人，想好要喝些什么了吗？",
@@ -421,11 +421,11 @@ return {
 			}
 		},
 		{
-			actor = 104011,
 			side = 2,
-			bgName = "star_level_bg_145",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_145",
+			actor = 104011,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "让您久等了~这是您的饮料，还有——",
@@ -438,17 +438,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

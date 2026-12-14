@@ -1,17 +1,17 @@
 return {
-	id = "YONGYEHUANGUANG40",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "YONGYEHUANGUANG40",
 	fadein = 1.5,
 	scripts = {
 		{
-			bgmDelay = 2,
-			side = 2,
-			say = "北方联合·北地群岛 战役结束后",
-			dir = 1,
 			blackBg = true,
+			side = 2,
+			dir = 1,
+			bgmDelay = 2,
 			bgm = "bsm-2",
+			say = "北方联合·北地群岛 战役结束后",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -65,10 +65,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 705050,
-			nameColor = "#ffff4d",
 			dir = 1,
 			blackBg = true,
+			actor = 705050,
+			nameColor = "#ffff4d",
 			say = "塞壬的行动和铁血的步调太一致了，我不相信只是单纯的巧合而已。",
 			typewriter = {
 				speed = 0.05,
@@ -98,10 +98,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 705050,
-			nameColor = "#ffff4d",
 			dir = 1,
 			blackBg = true,
+			actor = 705050,
+			nameColor = "#ffff4d",
 			say = "运达的物资已经全部装卸完毕，现在正以最快的速度分配到各个战场。对于受伤运输船的维修也开始了。",
 			typewriter = {
 				speed = 0.05,
@@ -131,10 +131,10 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 705050,
-			nameColor = "#ffff4d",
 			dir = 1,
 			blackBg = true,
+			actor = 705050,
+			nameColor = "#ffff4d",
 			say = "可是路上还是受到了将近十分之一的损失，这算是设计铁血所付出的必要代价么...真是可恶。",
 			typewriter = {
 				speed = 0.05,

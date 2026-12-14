@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_558",
+			bgm = "story-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在一切都安顿好后，太阳已经在不知不觉间落入了地平线。",
-			bgm = "story-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "斯特拉斯堡市和雷根斯堡市一样，城堡和大教堂中有包装成神之机械的电灯照明，其余区域偶尔有零星的火把和油灯。",
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "当然，更多的部分则是彻底又一望无际的黑暗。",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "我本想去找克莱蒙梭询问一下当时博览会水下装置的事，没想到遇到了一个和我有同样想法的人。",
@@ -67,9 +67,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_311",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			bgName = "star_level_bg_311",
 			actor = 9706050,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -79,17 +79,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -138,11 +138,11 @@ return {
 			}
 		},
 		{
-			actor = 9706050,
 			side = 2,
 			bgName = "star_level_bg_311",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9706050,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "但是现在看来……这个问题似乎也没那么复杂了。",
@@ -167,11 +167,11 @@ return {
 			}
 		},
 		{
-			actor = 9706050,
 			side = 2,
 			bgName = "star_level_bg_311",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9706050,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "就在我来的路上刚收到一条急报……来自黑境的攻势果然加强了。",
@@ -184,10 +184,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "前线告急了么？",
 			typewriter = {
 				speed = 0.05,
@@ -213,10 +213,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……七大选侯又缺其一，真是一个重大的损失。",
 			typewriter = {
 				speed = 0.05,
@@ -227,10 +227,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但这样……{namecode:479:美因茨}的问题也确实不再是问题了。",
 			typewriter = {
 				speed = 0.05,
@@ -254,10 +254,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "关于{namecode:479:美因茨}的身份定义问题。",
 			typewriter = {
 				speed = 0.05,
@@ -268,10 +268,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "选侯，顾名思义，是可以通过投票选出帝国皇帝的强大诸侯。",
 			typewriter = {
 				speed = 0.05,
@@ -295,10 +295,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但是当帝国面对重大危机的时候，选侯继承制度将按照舰船优先顺位。",
 			typewriter = {
 				speed = 0.05,
@@ -309,10 +309,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_311",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "特里尔大主教是选侯之一，舰船{namecode:479:美因茨}则是符合条件的继承人之一。",
 			typewriter = {
 				speed = 0.05,

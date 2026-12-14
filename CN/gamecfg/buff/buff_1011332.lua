@@ -24,12 +24,12 @@ return {
 	desc_get = "",
 	name = "荣光",
 	init_effect = "",
+	id = 1011330,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1011330,
+	color = "yellow",
 	icon = 11330,
 	last_effect = ""
 }

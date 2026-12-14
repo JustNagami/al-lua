@@ -1250,10 +1250,10 @@ function var_0_0.addEffect(arg_83_0, arg_83_1)
 	var_83_1.localPosition = var_83_0
 
 	table.insert(arg_83_0.effectDatas, {
-		vy = 2,
-		ay = 0,
 		vx = 2,
 		ax = 0,
+		ay = 0,
+		vy = 2,
 		tf = var_83_1
 	})
 end

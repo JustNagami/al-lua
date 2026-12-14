@@ -1,17 +1,17 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN28",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN28",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 10,
 			side = 2,
-			bgName = "star_level_bg_159",
 			factiontag = "文学少女KP",
 			dir = 1,
+			bgName = "star_level_bg_159",
 			bgm = "theme-ijndailymeeting",
 			actor = 502070,
 			nameColor = "#A9F548FF",
@@ -26,17 +26,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -63,11 +63,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_159",
 			factiontag = "饰：古堡女仆长",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官，你都不知道一边看见你骰运不济，一边憋笑，然后还要一本正经演出有多困难。",
@@ -100,11 +100,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "star_level_bg_159",
 			factiontag = "饰：古堡大小姐",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我也是~",
@@ -137,11 +137,11 @@ return {
 			}
 		},
 		{
-			actor = 301160,
 			side = 2,
 			bgName = "star_level_bg_159",
 			factiontag = "运势高涨的KP大人",
 			dir = 1,
+			actor = 301160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "所以说，都让{namecode:22:雪风}大人来扔骰子就好啦！",
@@ -155,11 +155,11 @@ return {
 			}
 		},
 		{
-			actor = 401020,
 			side = 2,
 			bgName = "star_level_bg_159",
 			factiontag = "代理KP",
 			dir = 1,
+			actor = 401020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不行，那样会破坏游戏平衡。",
@@ -250,11 +250,11 @@ return {
 			}
 		},
 		{
-			actor = 107090,
 			side = 2,
 			bgName = "star_level_bg_159",
 			factiontag = "一本正经的后辈KP",
 			dir = 1,
+			actor = 107090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "至于其它的细节，还是留给指挥官自己回味好啦。",
@@ -335,11 +335,11 @@ return {
 			}
 		},
 		{
-			actor = 9600040,
 			side = 2,
 			bgName = "star_level_bg_159",
 			factiontag = "饰：古老神祇之影",
 			dir = 1,
+			actor = 9600040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "顺带一提，剧中很多逼真的效果是我用阿尔戈做出来的哦。",
@@ -372,11 +372,11 @@ return {
 			}
 		},
 		{
-			actor = 107060,
 			side = 2,
 			bgName = "star_level_bg_159",
 			factiontag = "一本正经的KP",
 			dir = 1,
+			actor = 107060,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "感觉确实有一定的改进空间。",
@@ -457,8 +457,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -468,8 +468,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			blackBg = true,
 			effects = {
 				{

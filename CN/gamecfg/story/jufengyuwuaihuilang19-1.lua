@@ -6,9 +6,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_525",
 			factiontag = "飓风船团",
 			dir = 1,
+			bgName = "star_level_bg_525",
 			actorScale = 0.6,
 			bgm = "theme-fogsea",
 			actor = 9600010,
@@ -19,9 +19,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					number = 3
@@ -56,8 +56,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0.65,
 					dur = 0.1,
 					number = 3
@@ -73,8 +73,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 1.3,
 					dur = 0.1,
 					number = 3
@@ -82,9 +82,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
+			side = 2,
 			say = "睁开双眼，就看到了慌张跑来的皇家财富号。",
 			typewriter = {
 				speed = 0.05,
@@ -196,17 +196,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -218,8 +218,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg3",
 			say = "抵达上甲板的一瞬间，我便看到了不远处那极具压迫感的对峙景象。",
 			typewriter = {
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg3",
 			say = "远方汹涌的浪涛中，一位白发少女在两条长蛇海怪的托举下，冷漠地扫视着与她对峙的人。",
 			typewriter = {
@@ -238,8 +238,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg3",
 			say = "在座舰一侧，各舰也已经摆成了战斗队形。",
 			typewriter = {
@@ -248,8 +248,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg3",
 			say = "塞利米耶号居后，安妮女王复仇号居中，雷伊尔·贝号与铁角号则冲在了最前方。",
 			typewriter = {
@@ -258,8 +258,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "长蛇号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg3",
 			factiontag = "深海遗响",
 			dir = 1,
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "长蛇号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg3",
 			factiontag = "深海遗响",
 			dir = 1,
@@ -298,8 +298,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "长蛇号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg3",
 			factiontag = "深海遗响",
 			dir = 1,
@@ -311,8 +311,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "长蛇号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg3",
 			factiontag = "深海遗响",
 			dir = 1,
@@ -324,8 +324,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg3",
 			say = "白发少女伸手一挥，一条长蛇海怪旋即用尾巴扫向雷伊尔·贝号。",
 			typewriter = {
@@ -334,11 +334,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg3",
-			say = "轰————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -386,9 +386,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "star_level_bg_504",
 			factiontag = "云墙守卫",
 			dir = 1,
+			bgName = "star_level_bg_504",
 			actor = 9600180,
 			nameColor = "#A9F548FF",
 			say = "休想——！",
@@ -397,17 +397,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -420,8 +420,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "长蛇海怪的尾巴遭受猛击，迅速缩入水下退了回去。",
 			typewriter = {
@@ -470,8 +470,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "这时候我才注意到，塞利米耶号并不是单纯地躲在众人身后，而是拿着水晶球振振有词地维持着一个散发着蓝光的法阵。",
 			typewriter = {
@@ -480,8 +480,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "周围的海雾在法阵的影响下几乎消失。",
 			typewriter = {
@@ -546,14 +546,14 @@ return {
 			}
 		},
 		{
-			actor = 9600200,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "深海遗响",
 			dir = 1,
+			fontsize = 24,
+			actor = 9600200,
 			nameColor = "#FF9B93",
 			say = "呃……好像是这么回事……",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -593,11 +593,11 @@ return {
 			}
 		},
 		{
-			actor = 9600200,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "深海遗响",
 			dir = 1,
+			actor = 9600200,
 			nameColor = "#FF9B93",
 			say = "谁弄出来的你们去找谁啊？！",
 			typewriter = {
@@ -651,11 +651,11 @@ return {
 			}
 		},
 		{
-			actor = 9600200,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "深海遗响",
 			dir = 1,
+			actor = 9600200,
 			nameColor = "#FF9B93",
 			say = "我厌烦了，要么走，要么打！",
 			typewriter = {
@@ -717,8 +717,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "两条长蛇海怪重新摆好了攻击姿态，白发少女也缓缓抬起了枪。",
 			typewriter = {

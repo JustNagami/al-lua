@@ -9,8 +9,8 @@ return {
 				minTargetNumber = 1,
 				range = 65,
 				check_target = "TargetHarmNearest",
-				target = "TargetSelf",
-				skill_id = 112223
+				skill_id = 112223,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -21,9 +21,9 @@ return {
 			arg_list = {
 				check_target = "TargetHarmNearest",
 				range = 65,
-				target = "TargetSelf",
+				skill_id = 112224,
 				maxTargetNumber = 0,
-				skill_id = 112224
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -37,14 +37,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 1,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 112224,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 112224,
+	color = "yellow",
 	icon = 112220,
 	last_effect = ""
 }

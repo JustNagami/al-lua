@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			bgm = "battle-donghuang-static",
-			say = "滴——",
 			soundeffect = "event:/ui/didi",
+			bgm = "battle-donghuang-static",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -83,10 +83,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，南海风暴解析舰队也已经消灭了全部敌人，目前正按照预定计划进行出发前的再次补给。",
 			typewriter = {
 				speed = 0.05,
@@ -122,10 +122,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，我这边也一样。因为接近BP司令部，支援火力更强，北海风暴解析舰队战斗力损失小于3%。",
 			typewriter = {
 				speed = 0.05,
@@ -136,10 +136,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "南海风暴解析舰队实力损失接近9%，好像稍微高了一点呢……",
 			typewriter = {
 				speed = 0.05,
@@ -186,10 +186,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 504010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "根据陆续汇总而来的情报，马里亚纳要塞的塞壬舰队正在严阵以待，但其他区域的塞壬并无向其增援的迹象。",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "许可执行「冰龙破风」行动的第二阶段计划。",
 			typewriter = {
 				speed = 0.05,

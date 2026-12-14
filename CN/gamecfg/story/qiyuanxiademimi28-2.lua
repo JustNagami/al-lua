@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "login-2022401us",
 			side = 2,
 			bgName = "star_level_bg_542",
+			soundeffect = "event:/battle/boom2",
+			bgm = "login-2022401us",
 			nameColor = "#A9F548FF",
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			say = "被击退的克莱蒙梭还欲上前时，传送门的辉光再次亮起，暴雪骤至。",
 			typewriter = {
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "夜色中，灾厄之子飞入云霄，似是在期待着接下来的对决。",
 			typewriter = {
@@ -155,17 +155,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「灾厄之子」{namecode:448:埃姆登}",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「呵呵……你终于来了，可爱的人类。」",
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「灾厄之子」{namecode:448:埃姆登}",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「直视我的所有人中，有的疯了，有的死了；有人放弃，有人屈服。」",
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「灾厄之子」{namecode:448:埃姆登}",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「但为什么，可爱的人类，唯有你始终敢于直视我？」",
@@ -206,8 +206,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「灾厄之子」{namecode:448:埃姆登}",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「灾厄之子想探究答案。」",
@@ -227,8 +227,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「灾厄之子」{namecode:448:埃姆登}",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「人类自信的表情……也很有趣呢。」",
@@ -238,8 +238,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「灾厄之子」{namecode:448:埃姆登}",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「谢谢你，让灾厄之子享受到了这么多的乐趣。」",
@@ -249,8 +249,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「灾厄之子」{namecode:448:埃姆登}",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「不过。人类是不是忘了什么重要的事情？」",
@@ -260,8 +260,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「灾厄之子」{namecode:448:埃姆登}",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「想要让敌人臣服，最好的办法就是……」",
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "「想要让敌人臣服，最好的办法就是……」",
 			typewriter = {
@@ -281,8 +281,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「灾厄之子」{namecode:448:埃姆登}",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「砰————是炮弹哦。」",
@@ -316,8 +316,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「灾厄之子」{namecode:448:埃姆登}",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「是啊，很有趣呢，那就让我们——相互轰炸吧~」",

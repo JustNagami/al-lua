@@ -1,20 +1,20 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YONGYEHUANGUANG7",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YONGYEHUANGUANG7",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 4,
 			side = 2,
 			bgName = "bg_hms_7",
-			actor = 202270,
 			dir = 1,
+			bgm = "bgm-cccp2",
+			actor = 202270,
 			nameColor = "#a9f548",
 			say = "...司令部首先发来联络了，发信人是…伊丽莎白女王陛下？！",
-			bgm = "bgm-cccp2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -80,8 +80,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_hms_7",
-			actor = 207010,
 			dir = 1,
+			actor = 207010,
 			nameColor = "#a9f548",
 			say = "不对......哎？我是不是听错了，陛下刚刚说什么...？",
 			typewriter = {
@@ -97,8 +97,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_hms_7",
-			actor = 202270,
 			dir = 1,
+			actor = 202270,
 			nameColor = "#a9f548",
 			say = "命令说...要我们立刻掉头与支援舰队汇合，准备迎击铁血主力舰队......",
 			typewriter = {
@@ -114,8 +114,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_hms_7",
-			actor = 207010,
 			dir = 1,
+			actor = 207010,
 			nameColor = "#a9f548",
 			say = "按照皇家海军的传统，一旦发现敌方舰队集结我方舰队确实应该主动迎击，不过...哎？现在我们可是在护航中啊！",
 			typewriter = {
@@ -147,8 +147,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_hms_7",
-			actor = 202270,
 			dir = 1,
+			actor = 202270,
 			nameColor = "#a9f548",
 			say = "现在离开将会是抛弃整个运输船队和北方联合的背叛行为，陛下怎么会下出这样的命令来...！",
 			typewriter = {
@@ -164,8 +164,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_hms_7",
-			actor = 207010,
 			dir = 1,
+			actor = 207010,
 			nameColor = "#a9f548",
 			say = "也许真的发生了情报泄露，也许局势发生了某些预料之外的变化…立刻向司令部回复核实刚刚的命令！",
 			typewriter = {
@@ -181,8 +181,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_hms_7",
-			actor = 202270,
 			dir = 1,
+			actor = 202270,
 			nameColor = "#a9f548",
 			say = "是！",
 			typewriter = {
@@ -195,15 +195,15 @@ return {
 			}
 		},
 		{
-			actor = 408060,
 			side = 2,
 			bgName = "star_level_bg_134",
-			nameColor = "#ff5c5c",
 			dir = 1,
+			actor = 408060,
+			nameColor = "#ff5c5c",
 			say = "{namecode:417}按照计划撤退了，天上的飞机也返航了，这下皇家的运输舰队就暂时安全了哦~",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -295,9 +295,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_134",
-			actor = 408070,
 			dir = 1,
 			blackBg = true,
+			actor = 408070,
 			nameColor = "#ff5c5c",
 			say = "好嘛好嘛~作为潜艇，最不缺的可就是耐心了哦，嘻嘻~",
 			typewriter = {

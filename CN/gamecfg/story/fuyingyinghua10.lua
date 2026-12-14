@@ -1,18 +1,18 @@
 return {
-	id = "FUYINGYINGHUA10",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "FUYINGYINGHUA10",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
+			bgm = "story-4",
 			actor = 302210,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "一路而来辛苦了，远道而来的铁血朋友们，欢迎莅临天岩岛。",
-			bgm = "story-4",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -26,8 +26,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 302210,
 			dir = 1,
+			actor = 302210,
 			say = "{namecode:49}级轻巡洋舰{namecode:50}，受{namecode:182}大人的委托，在此恭候各位多时了。",
 			typewriter = {
 				speed = 0.05,
@@ -41,8 +41,8 @@ return {
 		{
 			actor = 403030,
 			side = 0,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "能做为赤色中轴的盟友受邀参与重樱的重大祭典，对铁血来讲也是莫大的荣幸~",
 			paintingFadeOut = {
 				time = 0.5,
@@ -76,8 +76,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 1,
-			actor = 302210,
 			dir = 1,
+			actor = 302210,
 			say = "这是一定的。时间不早了，按照计划各位客人请随我直接前往内城…",
 			typewriter = {
 				speed = 0.05,
@@ -122,8 +122,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 1,
-			actor = 302210,
 			dir = 1,
+			actor = 302210,
 			say = "不过，演武只针对重樱内的来访成员，来自铁血的诸位就不必辛苦进行战斗了。",
 			typewriter = {
 				speed = 0.05,
@@ -153,8 +153,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 1,
-			actor = 302210,
 			dir = 1,
+			actor = 302210,
 			say = "哎…？这……",
 			typewriter = {
 				speed = 0.05,
@@ -184,8 +184,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 1,
-			actor = 302210,
 			dir = 1,
+			actor = 302210,
 			say = "唔…好吧。既然您坚持的话，作为接待人自然不能让各位客人扫兴…",
 			typewriter = {
 				speed = 0.05,
@@ -200,8 +200,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 1,
-			actor = 302210,
 			dir = 1,
+			actor = 302210,
 			say = "向神明展现勇武，向神明纳奉才智，向神明给予信仰——",
 			typewriter = {
 				speed = 0.05,
@@ -216,8 +216,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 1,
-			actor = 302210,
 			dir = 1,
+			actor = 302210,
 			say = "不才{namecode:50}，在铁血诸位盟友面前，献丑了！",
 			typewriter = {
 				speed = 0.05,

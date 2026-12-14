@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			bgName = "bg_hrr_cg8",
+			mode = 1,
 			bgm = "story-hrr-pv",
 			sequence = {
 				{
@@ -14,9 +14,9 @@ return {
 				}
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg8",
 			say = "轰————！",
 			typewriter = {
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:557:葛兹·冯·伯利欣根}",
+			side = 2,
 			bgName = "bg_hrr_cg8",
 			factiontag = "神圣联合帝国",
 			nameColor = "#A9F548FF",
@@ -144,8 +144,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_4",
 			say = "在少女们的带领下，圣印同盟军气势如虹，一条起自帝国护壁，终至二号通天塔的安全通路出现了。",
 			typewriter = {
@@ -153,17 +153,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -176,9 +176,9 @@ return {
 			bgName = "bg_hrr_4",
 			factiontag = "「圣座」",
 			dir = 1,
+			actorName = "马可波罗",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
 			say = "很好，诸将士辛苦了！",
 			typewriter = {
 				speed = 0.05,
@@ -191,9 +191,9 @@ return {
 			bgName = "bg_hrr_4",
 			factiontag = "「圣座」",
 			dir = 1,
+			actorName = "马可波罗",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
 			say = "接下来，就是吾之时刻！",
 			typewriter = {
 				speed = 0.05,
@@ -206,9 +206,9 @@ return {
 			bgName = "bg_hrr_4",
 			factiontag = "「圣座」",
 			dir = 1,
+			actorName = "马可波罗",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
 			say = "吾以圣座之名，在此呼唤神之注视——",
 			typewriter = {
 				speed = 0.05,
@@ -221,9 +221,9 @@ return {
 			bgName = "bg_hrr_4",
 			factiontag = "「圣座」",
 			dir = 1,
+			actorName = "马可波罗",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
 			say = "——「神啊，净化这片污浊吧」",
 			typewriter = {
 				speed = 0.05,
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_hrr_cg9",
 			mode = 1,
+			bgName = "bg_hrr_cg9",
 			sequence = {
 				{
 					"",
@@ -247,8 +247,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg9",
 			say = "天空之上，巨眼代替了太阳。",
 			typewriter = {
@@ -257,8 +257,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:557:葛兹·冯·伯利欣根}",
+			side = 2,
 			bgName = "bg_hrr_cg9",
 			factiontag = "神圣联合帝国",
 			nameColor = "#A9F548FF",
@@ -274,9 +274,9 @@ return {
 			bgName = "bg_hrr_cg9",
 			factiontag = "「圣座」",
 			dir = 1,
+			actorName = "马可波罗",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
 			say = "正是~！在神的注视下，心怀光荣的战斗吧！",
 			typewriter = {
 				speed = 0.05,
@@ -284,8 +284,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg9",
 			say = "巨眼的注视下，黑色通天塔开始了壮观的崩塌，",
 			typewriter = {
@@ -294,8 +294,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg9",
 			say = "不仅如此，就连黑境本身都在大范围转变无害的灰。",
 			typewriter = {
@@ -309,9 +309,9 @@ return {
 			bgName = "bg_hrr_cg9",
 			factiontag = "「圣座」",
 			dir = 1,
+			actorName = "马可波罗",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
 			say = "指挥官，本圣座的仪式结束了，华丽程度如何？",
 			typewriter = {
 				speed = 0.05,
@@ -337,9 +337,9 @@ return {
 			bgName = "bg_hrr_cg9",
 			factiontag = "「圣座」",
 			dir = 1,
+			actorName = "马可波罗",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
 			say = "啊哈哈哈~~~！",
 			typewriter = {
 				speed = 0.05,
@@ -352,9 +352,9 @@ return {
 			bgName = "bg_hrr_cg9",
 			factiontag = "「圣座」",
 			dir = 1,
+			actorName = "马可波罗",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
 			say = "啊哈哈——啊哈……啊咧，这种突如其来的无力感是……？",
 			typewriter = {
 				speed = 0.05,
@@ -367,9 +367,9 @@ return {
 			bgName = "bg_hrr_cg9",
 			factiontag = "「圣座」",
 			dir = 1,
+			actorName = "马可波罗",
 			portrait = 699010,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
 			say = "……怎么回事？",
 			typewriter = {
 				speed = 0.05,

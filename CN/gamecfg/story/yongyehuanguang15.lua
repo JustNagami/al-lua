@@ -1,17 +1,17 @@
 return {
-	id = "YONGYEHUANGUANG15",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "YONGYEHUANGUANG15",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "巴伦支海·皇家主力舰队 稍早前",
 			side = 2,
 			bgName = "bg_hms_5",
 			dir = 1,
 			bgmDelay = 1,
 			bgm = "bgm-royalnavy",
+			say = "巴伦支海·皇家主力舰队 稍早前",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -31,8 +31,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊卡洛斯",
+			side = 2,
 			bgName = "bg_hms_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "豪",
+			side = 1,
 			bgName = "bg_hms_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊卡洛斯",
+			side = 2,
 			bgName = "bg_hms_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "豪",
+			side = 1,
 			bgName = "bg_hms_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "英勇",
+			side = 1,
 			bgName = "bg_hms_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -111,8 +111,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "爱丁堡",
+			side = 2,
 			bgName = "bg_hms_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "英勇",
+			side = 1,
 			bgName = "bg_hms_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "豪",
+			side = 1,
 			bgName = "bg_hms_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "英勇",
+			side = 1,
 			bgName = "bg_hms_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -194,8 +194,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_hms_7",
-			actor = 205090,
 			dir = 1,
+			actor = 205090,
 			nameColor = "#a9f548",
 			say = "{namecode:433}、{namecode:434}、{namecode:436}、{namecode:431}…都在之前的打击行动里先后受到了不同程度的损伤，也有一段时间没有在海面上看到了吧。",
 			typewriter = {
@@ -211,8 +211,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_hms_7",
-			actor = 201330,
 			dir = 1,
+			actor = 201330,
 			nameColor = "#a9f548",
 			say = "经历了这么长时间的失败，铁血舰队就算还有能用的船，真的还有主动挑战我们的勇气么…？",
 			typewriter = {
@@ -276,8 +276,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_hms_7",
-			actor = 201330,
 			dir = 1,
+			actor = 201330,
 			nameColor = "#a9f548",
 			say = "呵呵，要不然由我们这边主动向铁血进行广播挑衅，光明正大的开过去吧！",
 			typewriter = {
@@ -293,8 +293,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_hms_7",
-			actor = 205100,
 			dir = 1,
+			actor = 205100,
 			nameColor = "#a9f548",
 			say = "啊！？等，等等！这个再怎么说也太激进了吧！说好的轻敌不可取呢！？",
 			typewriter = {
@@ -307,8 +307,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -320,8 +320,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_hms_7",
-			actor = 205090,
 			dir = 1,
+			actor = 205090,
 			nameColor = "#a9f548",
 			say = "直面敌人，然后予以敌人最直接的打击，从某些角度来看，倒也不错呢…",
 			typewriter = {
@@ -369,8 +369,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_hms_7",
-			actor = 205090,
 			dir = 1,
+			actor = 205090,
 			nameColor = "#a9f548",
 			say = "许可到了现场再去申请不就好了嘛~北方联合也真是的，战斗都打到这个份上了还这么客气...",
 			typewriter = {
@@ -386,8 +386,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_hms_7",
-			actor = 205090,
 			dir = 1,
+			actor = 205090,
 			nameColor = "#a9f548",
 			say = "算了，既然没有发现任何异常情况，我们也按照预定航线继续前进吧。",
 			typewriter = {

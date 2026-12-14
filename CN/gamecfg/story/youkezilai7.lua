@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,9 +15,9 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "theme-camelot",
 			sequence = {
 				{
@@ -31,19 +31,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_321",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_321",
 			say = "从鸢尾到皇家的旅途没有发生任何意外。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_321",
 			hidePaintObj = true,
 			say = "好人理查德就仿佛不存在一般，安静地在座位上看了一路的云。",
@@ -62,9 +62,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_321",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "抵达会客区后，早已收到消息的两位女王立刻用目光在我身边搜寻起来。",
 			typewriter = {
@@ -72,17 +72,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -97,10 +97,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900479,
 			actorName = "好人理查德？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "伊丽莎白，好久不见啦~",
 			typewriter = {
 				speed = 0.05,
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_321",
 			hidePaintObj = true,
 			say = "理查德笑盈盈地上前打了招呼，不过不论伊丽莎白还是伊丽莎白·META都视若无睹。",
@@ -135,10 +135,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900352,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "嗯——指挥官，我想那位理查德小姐已经身在此处了吧。",
 			typewriter = {
 				speed = 0.05,
@@ -162,10 +162,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900352,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "那还真是失礼了。理查德小姐，欢迎来到皇家。",
 			typewriter = {
 				speed = 0.05,
@@ -176,10 +176,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900479,
 			actorName = "好人理查德？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯嗯~祝我玩得开心~",
 			typewriter = {
 				speed = 0.05,
@@ -203,10 +203,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900352,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "很遗憾，在现在的环境下不行。",
 			typewriter = {
 				speed = 0.05,
@@ -217,10 +217,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900352,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "如果能对你进行「审视」的话说不定就能看到了……不过直觉告诉本王绝对不要做这种事。",
 			typewriter = {
 				speed = 0.05,
@@ -231,10 +231,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900479,
 			actorName = "好人理查德？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我也不推荐哦~",
 			typewriter = {
 				speed = 0.05,
@@ -255,29 +255,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "滴滴——",
 			soundeffect = "event:/ui/didi",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "滴滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_321",
 			hidePaintObj = true,
 			say = "通讯器适时响了起来。",
@@ -299,10 +299,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900390,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "指挥官，我们正在装载设备，预计还需要半个小时。",
 			typewriter = {
 				speed = 0.05,
@@ -414,10 +414,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900390,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "大家一起经评估后，还是觉得现在走阿瓦隆之门安全系数更高……",
 			typewriter = {
 				speed = 0.05,
@@ -579,10 +579,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900390,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "果然有必要进行一番检测呢……指挥官，我们计划在阿瓦隆之门内建立一个临时研究所，把相关设备和测试者都一起搬过来。",
 			typewriter = {
 				speed = 0.05,
@@ -593,10 +593,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_321",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900390,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "距离准备完成还需要些时间，指挥官在阿瓦隆之门内多停留几天如何？",
 			typewriter = {
 				speed = 0.05,
@@ -658,28 +658,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_307",
+			bgm = "story-richang-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在等待的时间中，我被理查德拉到了一处视野极佳的观景台。",
-			bgm = "story-richang-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -720,10 +720,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900479,
 			actorName = "好人理查德？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那我呢，老师会带我一起玩么~？",
 			typewriter = {
 				speed = 0.05,
@@ -747,10 +747,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900479,
 			actorName = "好人理查德？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯哼~♪",
 			typewriter = {
 				speed = 0.05,
@@ -761,10 +761,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900479,
 			actorName = "好人理查德？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我只是在明知故问，跟老师创造一下话题嘛~",
 			typewriter = {
 				speed = 0.05,
@@ -814,10 +814,10 @@ return {
 			portrait = 900430,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
+			actorName = "D小姐",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "D小姐",
+			hidePaintObj = true,
 			say = "哇——助手，你来找我玩了吗！",
 			typewriter = {
 				speed = 0.05,
@@ -825,8 +825,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_307",
 			hidePaintObj = true,
 			say = "拐角处，突然冲出了一个黑色身影。",
@@ -839,10 +839,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "助手(*^▽^*)——",
 			typewriter = {
 				speed = 0.05,
@@ -854,8 +854,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 1,
 					dur = 0.5,
 					x = 2000
@@ -866,10 +866,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咦？理查德“∑っ °Д °;っ”？！！！",
 			typewriter = {
 				speed = 0.05,
@@ -880,10 +880,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900479,
 			actorName = "好人理查德？",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……欸？",
 			typewriter = {
 				speed = 0.05,
@@ -907,10 +907,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_307",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "能啊？但是她人已经没了哦。",
 			typewriter = {
 				speed = 0.05,
@@ -931,8 +931,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_307",
 			hidePaintObj = true,
 			say = "我环顾四周，好人理查德不知何时已经从她所在的位置彻底消失了，视野之内也没有任何她的身影。",
@@ -955,21 +955,21 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "star_level_bg_307",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "滴滴——",
 			soundeffect = "event:/ui/didi",
+			say = "滴滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_307",
 			hidePaintObj = true,
 			say = "通讯器响了起来，发信人的信息没有登记在系统内。",
@@ -987,13 +987,13 @@ return {
 		{
 			expression = 7,
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			paintingNoise = true,
-			actorName = "好人理查德？",
-			portrait = "tongxunqi",
 			bgm = "story-darkplan",
 			actor = 900479,
-			nameColor = "#A9F548FF",
+			actorName = "好人理查德？",
+			portrait = "tongxunqi",
 			hidePaintObj = true,
 			say = "喂……是老师么？你现在在哪里？",
 			typewriter = {
@@ -1001,17 +1001,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1019,8 +1019,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "从通讯器中传来了意想不到的声音。",
@@ -1046,11 +1046,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_154",
+			nameColor = "#A9F548FF",
 			paintingNoise = true,
 			portrait = "tongxunqi",
-			actorName = "好人理查德？",
 			actor = 900479,
-			nameColor = "#A9F548FF",
+			actorName = "好人理查德？",
 			hidePaintObj = true,
 			say = "我也不知道！回过神来的时候我就在一条阴森的小巷子里了！",
 			typewriter = {
@@ -1072,8 +1072,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "直到这时，我才猛然意识到，身边的孟菲斯和D小姐都不见了，阿瓦隆之门的景观区也不见了。",
@@ -1083,8 +1083,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "我大约和理查德小姐一样，正身处一条阴森的小巷子中。",
@@ -1097,9 +1097,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……",
 			typewriter = {
 				speed = 0.05,
@@ -1113,12 +1113,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -1152,14 +1152,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

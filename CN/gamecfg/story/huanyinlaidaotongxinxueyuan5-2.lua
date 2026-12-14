@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_childschool",
+			bgm = "story-richang-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "经过了105圈的比试，异常石膏喵全数败下阵来。",
-			bgm = "story-richang-11",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_childschool",
 			hidePaintObj = true,
 			say = "比试失败的石膏喵全数变成了石膏雕塑，跑道也停了下来。",
@@ -47,10 +47,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼……呼……知道未来海上骑士的厉害了吧！",
 			painting = {
 				alpha = 0.3,
@@ -65,10 +65,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 204040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "堂堂正正的比试我可是不会输！",
 			painting = {
 				alpha = 0.3,
@@ -83,10 +83,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好耶！果然我们是最厉害的~！",
 			painting = {
 				alpha = 0.3,
@@ -101,10 +101,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么接下来——",
 			painting = {
 				alpha = 0.3,
@@ -141,28 +141,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_705",
+			bgm = "story-richang-7",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "操场之上，少女们开始了休息时光。",
-			bgm = "story-richang-7",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -170,8 +170,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_705",
 			hidePaintObj = true,
 			say = "而后，很快休息时光转变成了游戏时光——",
@@ -193,8 +193,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_705",
 			hidePaintObj = true,
 			say = "为了不打扰她们，我暂时将前线频道从临时指挥室公屏切换到了私人频道。",
@@ -204,8 +204,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_705",
 			hidePaintObj = true,
 			say = "此刻的健康活力操场上，大家正热热闹闹地使用着操场上的各类设施游玩，只有{namecode:494:Z47}独自坐在跷跷板上玩手机。",
@@ -231,10 +231,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_705",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401471,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好吧，既然指挥官都这么说了……那就不玩手机了……",
 			painting = {
 				alpha = 0.3,
@@ -249,10 +249,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_705",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401471,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但是……指挥官又不在，我不知道和大家说什么……",
 			painting = {
 				alpha = 0.3,
@@ -290,12 +290,12 @@ return {
 			}
 		},
 		{
-			actor = 401471,
 			side = 2,
 			bgName = "star_level_bg_705",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 401471,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可是……指挥官都没有回我消息……虽然知道可能是因为异变的关系……",
 			painting = {
 				alpha = 0.3,
@@ -310,10 +310,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_705",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401471,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……这样啊，我发的短信帮上忙了啊。",
 			painting = {
 				alpha = 0.3,
@@ -328,10 +328,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_705",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401471,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那我想要奖励。",
 			painting = {
 				alpha = 0.3,
@@ -356,12 +356,12 @@ return {
 			}
 		},
 		{
-			actor = 401471,
 			side = 2,
 			bgName = "star_level_bg_705",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 401471,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "事件结束后，单独陪我出来玩……",
 			painting = {
 				alpha = 0.3,
@@ -389,10 +389,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_705",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401471,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那就这么说定了……不准反悔哦。",
 			painting = {
 				alpha = 0.3,
@@ -404,28 +404,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_603",
+			bgm = "level",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "将视线从屏幕上收回，重新梳理了一遍当前的情况。",
-			bgm = "level",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -457,8 +457,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_603",
 			hidePaintObj = true,
 			say = "几条线索结合后，我想起了不久前曾审批过的一份提案。",

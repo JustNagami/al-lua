@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 0,
-			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
+			side = 2,
+			actor = 0,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "一日的游玩结束后，终于回到了房间的床上。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "就在昏昏欲睡的时刻，察觉到了一些细微的异样。",
@@ -58,10 +58,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 900454,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "哼哼~早上好啊，指挥官！",
 			typewriter = {
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "床轻微震动几下，紧接着是少女的温度与重量都落在了身上。",
@@ -190,8 +190,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -284,10 +284,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你闭着眼睛享受就好啦~！其他的交给我！",
 			typewriter = {
 				speed = 0.05,
@@ -298,10 +298,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我先给你抹上精油哦……嗯~好香！先在掌心捂热一些……",
 			typewriter = {
 				speed = 0.05,
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "少女用温热的掌心将精油抹上了肩背，淡淡的香气充斥着鼻腔。",
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "随后，力道适中的按压精准地落在了身上。",
@@ -347,10 +347,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "看来今天真的玩累了呢，肌肉都绷得紧紧的！",
 			typewriter = {
 				speed = 0.05,
@@ -358,12 +358,12 @@ return {
 			}
 		},
 		{
-			actor = 900454,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900454,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "今天在游乐园中体验怎么样？跟我聊聊吧~",
 			typewriter = {
 				speed = 0.05,
@@ -396,13 +396,13 @@ return {
 			}
 		},
 		{
-			actor = 900454,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 900454,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯！指挥官也很久没这样大玩特玩了吧~！",
 			typewriter = {
 				speed = 0.05,
@@ -410,8 +410,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "与布莱默顿闲聊着、在规律的按摩下，睡意逐渐重新上涌。",
@@ -424,10 +424,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼~指挥官，这里呢？我也帮你按一按吗？",
 			typewriter = {
 				speed = 0.05,
@@ -450,10 +450,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不说话的话我就开始了哦！",
 			typewriter = {
 				speed = 0.05,
@@ -473,27 +473,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_109",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_109",
 			say = "半梦半醒间，听见了少女带着抱怨的嘟喃。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -504,10 +504,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "真是的……人家这么努力地按摩，你倒是睡得挺香的！",
 			typewriter = {
 				speed = 0.05,
@@ -528,8 +528,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_109",
 			hidePaintObj = true,
 			say = "床再次微微震动，随后温暖而轻柔的吻落在了脸颊上。",
@@ -542,10 +542,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "睡个好觉吧，指挥官。",
 			typewriter = {
 				speed = 0.05,
@@ -556,10 +556,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_109",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900454,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "晚安~",
 			typewriter = {
 				speed = 0.05,

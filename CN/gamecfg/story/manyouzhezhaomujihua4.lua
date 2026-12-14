@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_104",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "一家不起眼的街角咖啡馆，遮住脸的我坐在最内侧的卡座上，指尖无意识地摩挲着杯沿，面前的咖啡早已凉透。",
+			bgName = "star_level_bg_104",
 			bgm = "story-spycity-fashion",
+			say = "一家不起眼的街角咖啡馆，遮住脸的我坐在最内侧的卡座上，指尖无意识地摩挲着杯沿，面前的咖啡早已凉透。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,10 +44,10 @@ return {
 			portrait = 307171,
 			side = 2,
 			bgName = "star_level_bg_104",
-			hidePaintObj = true,
+			actorName = "{namecode:209:云龙}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:209:云龙}",
+			hidePaintObj = true,
 			say = "姐姐大人可不会因为爆炸受伤，要我去周围确认一下情况吗？",
 			typewriter = {
 				speed = 0.05,
@@ -58,10 +58,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_104",
-			portrait = 307171,
-			dir = 1,
-			actorName = "{namecode:209:云龙}",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 307171,
+			actorName = "{namecode:209:云龙}",
 			hidePaintObj = true,
 			say = "你等的人已经超时太久了，会不会有什么变数？",
 			typewriter = {
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_104",
 			hidePaintObj = true,
 			say = "根据{namecode:311:名寄}的情报，身为情报商的不屈应该会在这个地方与我接头才对，但是她似乎遇到了什么麻烦……",
@@ -97,10 +97,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_104",
-			portrait = 307171,
-			dir = 1,
-			actorName = "{namecode:209:云龙}",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 307171,
+			actorName = "{namecode:209:云龙}",
 			hidePaintObj = true,
 			say = "指挥官，她来了……我去监视外围，指挥官你自己小心。",
 			typewriter = {
@@ -111,28 +111,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 901133,
-			nameColor = "#A9F548FF",
 			withoutActorName = true,
 			blackBg = true,
-			say = "咖啡馆门上的铃铛轻响，一道身影推门而入，她似乎对这里很熟悉，径直走向了——我背后的卡座。",
 			hideRecordIco = true,
+			actor = 901133,
+			nameColor = "#A9F548FF",
+			say = "咖啡馆门上的铃铛轻响，一道身影推门而入，她似乎对这里很熟悉，径直走向了——我背后的卡座。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -156,11 +156,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_104",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 901133,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "但我需要情报。",
 			typewriter = {
 				speed = 0.05,
@@ -184,11 +184,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_104",
-			actor = 901133,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901133,
 			nameColor = "#A9F548FF",
 			say = "不屈端起咖啡抿了一口，她小心看了看周围又压低了一些声音。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -248,10 +248,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_104",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 901133,
 			nameColor = "#A9F548FF",
 			say = "连你的身份都被移除了么……对方应该是在清除可能构成威胁的身份。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -274,11 +274,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_104",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 901133,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "是系统，但有人操控了系统……",
 			typewriter = {
 				speed = 0.05,
@@ -289,11 +289,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_104",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 901133,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "在昨晚爆炸的时候，我听到了她的声音……有人在引导着这场游戏。",
 			typewriter = {
 				speed = 0.05,
@@ -329,10 +329,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_104",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 901133,
 			nameColor = "#A9F548FF",
 			say = "所以我需要找到城市其他漫游者——她们不是敌人，而是潜在的盟友。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -343,10 +343,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_104",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 901133,
 			nameColor = "#A9F548FF",
 			say = "只有联合起来，才可能对抗那个藏在系统背后的家伙。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -356,11 +356,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_104",
-			actor = 901133,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901133,
 			nameColor = "#A9F548FF",
 			say = "不屈沉默了片刻，手指在终端上快速滑动，随后将一个加密数据包推送到我的设备上。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -409,11 +409,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_104",
-			actor = 901133,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 901133,
 			nameColor = "#A9F548FF",
 			say = "待我的终端上弹出了“已接收”的标识后，不屈按着帽子起身。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

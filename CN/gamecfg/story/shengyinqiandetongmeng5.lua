@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_aircraft_future",
+			bgm = "theme-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在龙骑兵手舞足蹈地说了些什么后，介绍环节似乎顺利结束了。",
-			bgm = "theme-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "{namecode:516:雷根斯堡}打开了哨卡，然后跟龙骑兵一同登上了审判号。",
@@ -73,11 +73,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "bg_aircraft_future",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "{namecode:427:欧根亲王}，{namecode:479:美因茨}，还有{playername}团长是么，你们好啊，我是{namecode:516:雷根斯堡}。",
@@ -117,27 +117,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_305",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_305",
 			say = "有了{namecode:516:雷根斯堡}大主教护卫队的护送，这场旅途的排场一下子提高了不少。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -145,8 +145,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "在进入市区后，我仔细观察着这座属于神圣联合帝国的重要城市。",
@@ -156,8 +156,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "不出所料，这座城市在以传统的样貌运作的同时，还混入了令人难以忽视的先进设备，就和它的军队一样。",
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "虽然这些名为恶念残影的敌人相比噩兆实体不值一提，但那毕竟是相对于舰船舰队而言。",
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "拿它们与中世纪水平的剑与骑士相比就实在有些……",
@@ -245,11 +245,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "虽然做不到人人配装的程度，但足以保护主力部队的。",
@@ -259,8 +259,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "看出了我的担忧，{namecode:516:雷根斯堡}认真解释了一下。",
@@ -298,8 +298,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "{namecode:516:雷根斯堡}突然用别有深意的眼神直直地盯着我。",
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "这时候我突然意识到，我问出了太多对于这个世界的人相当于常识的基础问题。",
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "而相比龙骑兵·META对于{namecode:479:美因茨}和{namecode:427:欧根亲王}的尊敬，{namecode:516:雷根斯堡}明显对于我要更尊敬一些。",
@@ -331,11 +331,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "一个自由佣兵不清楚的事，一个大主教未必不清楚哦。",
@@ -386,11 +386,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "如果你问的是我是否参与了一个名为“登临者”的古老仪式的话，是的，我参与了。",
@@ -415,11 +415,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "……毕竟正如外部传言，在那个仪式结束后，直到今天半月有余，我们也没有在帝国发现任何不同之处。",
@@ -487,11 +487,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "唉……我们其实并不清楚“登临者”仪式结束后具体会带来什么结果。",
@@ -501,11 +501,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "只知道这个仪式是在圣座缺位的情况下，执行加冕仪式的先决条件。",
@@ -674,11 +674,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "神还在的上古时期留下的诸多奇迹工程之一，水道以人工河网的形式联通了帝国境内的主要城市。",
@@ -746,11 +746,11 @@ return {
 			}
 		},
 		{
-			actor = 9702110,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702110,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "城内的各界名流，所有我想招待的人，还有你们能打听到消息的人都会在。",

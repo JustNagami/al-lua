@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
-			say = "旧都遗迹·王宫",
 			bgm = "story-mmorpg",
+			say = "旧都遗迹·王宫",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,11 +32,11 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_500",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "指挥官，你确定在王宫的遗迹里能找到足够多的金币么？",
 			painting = {
@@ -129,9 +129,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_500",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			bgName = "star_level_bg_500",
 			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "大家看那边的墙上，是不是有一块石头正在发光！",
@@ -144,17 +144,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -162,11 +162,11 @@ return {
 			}
 		},
 		{
-			actor = 202084,
 			side = 2,
 			bgName = "star_level_bg_500",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 202084,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "难道说……有密室？",
@@ -180,8 +180,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			say = "厚重的墙体随着机关缓缓开启，一间尘封多年的书房映入眼帘。",
 			typewriter = {
@@ -189,17 +189,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -207,8 +207,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			say = "空气中弥漫着陈旧的气息，地面上铺着布满灰尘的地毯，靠魔力驱动的灯具虽然还在运作却已经非常昏暗。",
 			typewriter = {
@@ -217,8 +217,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			say = "房间最深处的书桌上，静静悬浮着一个金色魔法球。",
 			typewriter = {
@@ -227,11 +227,11 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_500",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "这个魔法……是用来减缓物品时间流速的宫廷魔法。",
 			painting = {
@@ -262,8 +262,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			say = "触碰法阵后，法阵自动解除，露出了其保护了数百年的内容物。",
 			typewriter = {
@@ -272,8 +272,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			say = "一叠文件和——一封信。",
 			typewriter = {
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "吸血鬼公爵",
 			dir = 1,
@@ -300,17 +300,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -375,12 +375,12 @@ return {
 			}
 		},
 		{
-			actor = 205072,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "吸血鬼公爵",
 			dir = 1,
-			side = 2,
+			actor = 205072,
 			nameColor = "#FEF15E",
 			say = "一个月前，一种奇怪的“症状”开始在余的家族中蔓延。",
 			painting = {
@@ -412,12 +412,12 @@ return {
 			}
 		},
 		{
-			actor = 205072,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "吸血鬼公爵",
 			dir = 1,
-			side = 2,
+			actor = 205072,
 			nameColor = "#FEF15E",
 			say = "可是随后，余发现这种疾病会削吸血鬼家族成员之间的联系，使感染者逐渐臣服于另一个声音……",
 			painting = {
@@ -468,12 +468,12 @@ return {
 			}
 		},
 		{
-			actor = 205072,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "吸血鬼公爵",
 			dir = 1,
-			side = 2,
+			actor = 205072,
 			nameColor = "#FEF15E",
 			say = "此刻，余所深爱的王都正在燃烧……在由吸血鬼所引发的“背叛”中燃烧。",
 			painting = {
@@ -543,12 +543,12 @@ return {
 			}
 		},
 		{
-			actor = 205072,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "吸血鬼公爵",
 			dir = 1,
-			side = 2,
+			actor = 205072,
 			nameColor = "#FEF15E",
 			say = "以及这间密室……",
 			painting = {
@@ -580,12 +580,12 @@ return {
 			}
 		},
 		{
-			actor = 205072,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "吸血鬼公爵",
 			dir = 1,
-			side = 2,
+			actor = 205072,
 			nameColor = "#FEF15E",
 			say = "书桌的文件里则包含解除“永夜之暗”的术式，和……消灭吸血鬼的术式。",
 			painting = {
@@ -617,12 +617,12 @@ return {
 			}
 		},
 		{
-			actor = 205072,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "吸血鬼公爵",
 			dir = 1,
-			side = 2,
+			actor = 205072,
 			nameColor = "#FEF15E",
 			say = "做正确的事，赐予余之眷属解脱吧……",
 			painting = {
@@ -635,8 +635,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_500",
 			say = "信件中愈发潦草的字迹，到这里就彻底结束了。",
 			typewriter = {
@@ -644,17 +644,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -662,11 +662,11 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_500",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 404031,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……原来吸血鬼家族并没有主动背叛……而是遭到了魔王的控制。",
@@ -699,11 +699,11 @@ return {
 			}
 		},
 		{
-			actor = 404031,
 			side = 2,
 			bgName = "star_level_bg_500",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 404031,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "啊哈哈，真是令人笑不出来的真相。",
@@ -786,11 +786,11 @@ return {
 			}
 		},
 		{
-			actor = 202084,
 			side = 2,
 			bgName = "star_level_bg_500",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 202084,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……还有三个要塞要拔除呢。",
@@ -804,27 +804,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
-			say = "离开密室后，我将所有找到的旧王国金币全部给了飓风海盗团。",
 			bgm = "theme-tempest-up",
+			say = "离开密室后，我将所有找到的旧王国金币全部给了飓风海盗团。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -832,11 +832,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "飓风海盗团",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			say = "这、这么多……？",
 			painting = {
@@ -867,11 +867,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "飓风海盗团",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			say = "伟大的冒险者……你们真是太慷慨了！",
 			painting = {
@@ -938,8 +938,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "冒险终端",
+			side = 2,
 			bgName = "star_level_bg_525",
 			nameColor = "#A9F548FF",
 			say = "「系统提示，获得新技能：海潮号角，评级：SSS」",
@@ -957,8 +957,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "冒险终端",
+			side = 2,
 			bgName = "star_level_bg_525",
 			nameColor = "#A9F548FF",
 			say = "「系统提示，当前可学习技能已达上限，请选择替换技能或放弃学习。」",
@@ -1012,8 +1012,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			say = "在下定决心后，对着“奔跑”技能，摁下了替换键——",
 			typewriter = {

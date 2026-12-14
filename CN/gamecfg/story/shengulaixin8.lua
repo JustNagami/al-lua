@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
-			say = "来到关押米勒的房间，四下张望之际——",
 			bgm = "theme-room-rosy",
+			say = "来到关押米勒的房间，四下张望之际——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,12 +35,12 @@ return {
 			}
 		},
 		{
-			actor = 101531,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_130",
 			hidePainting = true,
 			dir = 1,
-			side = 2,
+			actor = 101531,
 			actorName = "？？？",
 			say = "搭档——！！！",
 			typewriter = {
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "可爱雀跃的呼唤自头顶传来，我抬头看去——",
 			typewriter = {
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "米勒借着脚踝上束缚着她的镣铐锁链，从天而降，刚好倒吊着、落在了我的面前。",
 			typewriter = {
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "米勒的沾沾自喜还没结束，悬空的身体便因为没有支点而摇晃旋转起来。",
 			typewriter = {
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "米勒将她的猫爪放在了我的肩膀上，总算固定住了自己，不再旋转。",
 			typewriter = {
@@ -149,8 +149,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "我四下观察，希望能找到钥匙或者是能够斩断锁链的工具。",
 			typewriter = {
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "与此同时，我也感受到了米勒一直停留在我的脸上的目光。",
 			typewriter = {
@@ -183,19 +183,19 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_130",
-			actor = 101531,
 			dir = 1,
+			fontsize = 24,
+			actor = 101531,
 			nameColor = "#A9F548FF",
 			say = "没什么……",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "米勒轻声嘟囔着，小心翼翼地将锋利的爪子避开了我，双臂环绕上我的肩头，给了我一个亲密的拥抱。",
 			typewriter = {
@@ -209,16 +209,16 @@ return {
 			bgName = "star_level_bg_130",
 			nameColor = "#A9F548FF",
 			dir = 1,
-			say = "就是想抱抱你……",
 			fontsize = 24,
+			say = "就是想抱抱你……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "两人最后的距离悄然融化在暧昧的温度里。",
 			typewriter = {
@@ -227,8 +227,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "随后，我听见“咔嗒”一声——那是镣铐被解开的声音。",
 			typewriter = {
@@ -237,8 +237,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "我眼疾手快地接住了落下的米勒，将小小一团的她紧紧抱在怀里。",
 			typewriter = {
@@ -319,8 +319,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "她蹭了蹭我的脸，温暖而柔软，毛茸茸的头发蹭得人有些发痒。",
 			typewriter = {
@@ -329,8 +329,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "接着，一个犹如羽毛般轻盈的吻落在了我的脸颊上。",
 			typewriter = {

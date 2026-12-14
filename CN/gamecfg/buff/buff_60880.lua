@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "最终陨石",
 	time = 5,
-	color = "red",
+	name = "最终陨石",
+	init_effect = "",
+	id = 60880,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 60880,
+	color = "red",
 	icon = 60880,
 	last_effect = "",
 	effect_list = {

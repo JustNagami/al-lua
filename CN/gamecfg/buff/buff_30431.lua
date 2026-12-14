@@ -19,8 +19,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 30431,
+				target = "TargetSelf",
 				countType = 30430
 			}
 		}
@@ -28,14 +28,14 @@ return {
 	{
 		desc = "主炮每进行15次攻击，触发"
 	},
-	init_effect = "",
-	name = "全弹发射",
 	time = 0,
-	color = "red",
+	name = "全弹发射",
+	init_effect = "",
+	id = 30431,
 	picture = "",
 	desc = "主炮每进行15次攻击，触发",
 	stack = 1,
-	id = 30431,
+	color = "red",
 	icon = 30430,
 	last_effect = ""
 }

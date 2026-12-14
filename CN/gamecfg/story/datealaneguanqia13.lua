@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 202120,
 			side = 2,
 			bgName = "star_level_bg_504",
-			nameColor = "#A9F548FF",
 			dir = 1,
-			say = "陛下，厌战女士、胡德女士、光辉女士、威尔士亲王、{namecode:457:约克}公爵、皇家橡树女士、怨仇女士、豪小姐、纳尔逊女士和罗德尼女士已经各自带领舰队前往作战位置。",
 			bgm = "dal-az-battle",
+			actor = 202120,
+			nameColor = "#A9F548FF",
+			say = "陛下，厌战女士、胡德女士、光辉女士、威尔士亲王、{namecode:457:约克}公爵、皇家橡树女士、怨仇女士、豪小姐、纳尔逊女士和罗德尼女士已经各自带领舰队前往作战位置。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -20,17 +20,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

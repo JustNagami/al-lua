@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -20,9 +20,9 @@ return {
 		},
 		{
 			side = 2,
-			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			bgName = "bg_jufengv3_1",
 			bgm = "battle-nightmare-theme",
 			actor = 9600150,
 			nameColor = "#A9F548FF",
@@ -33,17 +33,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -66,11 +66,11 @@ return {
 			}
 		},
 		{
-			actor = 9600150,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "啊……！大家快看，前方是不是真的有岛屿出现了！",
@@ -155,11 +155,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "啰嗦！我的财宝千千万，记不清不是很正常！",
@@ -169,11 +169,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "关键是，这处群岛不存在于通用海图上，岛上也没看到原住民。",
@@ -318,11 +318,11 @@ return {
 			}
 		},
 		{
-			actor = 9600160,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600160,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "或者宝藏群岛……？是从藏宝图中找到的，上面又有很多宝藏……",
@@ -347,11 +347,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "作为复仇女王船团的团长，我现在将这处由我们首先发现的无人群岛命名为——",
@@ -376,8 +376,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			effects = {
 				{
 					active = true,
@@ -385,17 +385,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

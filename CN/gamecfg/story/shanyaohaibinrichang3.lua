@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
-			say = "夜晚的酒吧区寂静无人，只有吧台后亮着一盏暖黄的灯。",
 			bgm = "doa-az-story-1",
+			say = "夜晚的酒吧区寂静无人，只有吧台后亮着一盏暖黄的灯。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,28 +27,28 @@ return {
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "我本想找香迪调一杯睡前的酒，却看到吧台后赫然摆着一个浴缸。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "氤氲的水汽中，香迪正慵懒地靠在浴缸边缘，水面浮着几片橘皮与迷迭香枝。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -57,9 +57,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_145",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_145",
 			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "哎呀？欢迎光临，指挥官……我正在想，今夜的第一位客人会是谁呢。",
@@ -68,17 +68,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -100,14 +100,14 @@ return {
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "她拨开湿润的头发，手臂搭在浴缸边缘。水珠沿着她的肩膀滑落，没入晃荡的水面。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -155,14 +155,14 @@ return {
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "她轻轻拨动水面，漾开的波纹映着灯光，晃过她带笑的眼角。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -186,10 +186,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "在这种状态下？",
 			typewriter = {
 				speed = 0.05,
@@ -258,10 +258,10 @@ return {
 			bgName = "star_level_bg_145",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你早就料到我会来？",
 			typewriter = {
 				speed = 0.05,
@@ -283,28 +283,28 @@ return {
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "冰块落入杯中，清脆的响声在昏暗的空间里格外清晰。她熟练地摇晃调酒器，手腕划出流畅的弧线。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "她娴熟地摇匀酒液，滤入早已冰镇的酒杯，最后点缀上了一小枝新鲜薄荷与一片青柠角。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -344,10 +344,10 @@ return {
 			bgName = "star_level_bg_145",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600121,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "嗯，能感觉味道比平时更柔和。",
 			typewriter = {
 				speed = 0.05,
@@ -369,14 +369,14 @@ return {
 			}
 		},
 		{
-			actor = 10600121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600121,
 			nameColor = "#A9F548FF",
 			say = "我慢慢饮尽杯中的酒。温暖的酒液与空气中氤氲的水汽仿佛融为了一体。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

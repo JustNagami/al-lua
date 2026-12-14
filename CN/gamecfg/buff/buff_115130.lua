@@ -1,12 +1,12 @@
 return {
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "yellow",
+	id = 115130,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 115130,
+	color = "yellow",
 	icon = 115130,
 	last_effect = "",
 	blink = {
@@ -32,9 +32,9 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "CRI_TAG_EHC_stuned",
+				number = 1,
 				bulletID = 180016,
-				number = 1
+				attr = "CRI_TAG_EHC_stuned"
 			}
 		},
 		{
@@ -43,9 +43,9 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "CRI_TAG_EHC_stuned",
+				number = 1,
 				bulletID = 180017,
-				number = 1
+				attr = "CRI_TAG_EHC_stuned"
 			}
 		}
 	}

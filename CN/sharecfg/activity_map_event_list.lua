@@ -65,15 +65,15 @@ pg.base.activity_map_event_list = {}
 ;(function()
 	pg.base.activity_map_event_list[1001] = {
 		node_name = "露营前的准备",
-		event_id = 1001,
-		id = 1001,
+		icon_name = "storylv1_1_name",
 		type = 1,
-		area = 2,
+		event_id = 1001,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1001,
 		icon = "storylv1_1",
-		icon_name = "storylv1_1_name",
+		area = 2,
 		address = {
 			-541,
 			-167
@@ -87,15 +87,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1002] = {
 		node_name = "码头的选址",
-		event_id = 1002,
-		id = 1002,
+		icon_name = "storylv1_2_name",
 		type = 1,
-		area = 1,
+		event_id = 1002,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1002,
 		icon = "storylv1_2",
-		icon_name = "storylv1_2_name",
+		area = 1,
 		address = {
 			-1004,
 			-438
@@ -109,15 +109,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1003] = {
 		node_name = "海鸟的赠礼",
-		event_id = 1003,
-		id = 1003,
+		icon_name = "storylv1_3_name",
 		type = 1,
-		area = 3,
+		event_id = 1003,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1003,
 		icon = "storylv1_3",
-		icon_name = "storylv1_3_name",
+		area = 3,
 		address = {
 			504,
 			-656
@@ -131,15 +131,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1004] = {
 		node_name = "灰烬与宝石",
-		event_id = 1004,
-		id = 1004,
+		icon_name = "storylv1_4_name",
 		type = 1,
-		area = 5,
+		event_id = 1004,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1004,
 		icon = "storylv1_4",
-		icon_name = "storylv1_4_name",
+		area = 5,
 		address = {
 			745,
 			134
@@ -153,15 +153,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1005] = {
 		node_name = "临时据点",
-		event_id = 1005,
-		id = 1005,
+		icon_name = "judian_name",
 		type = 1,
-		area = 1,
+		event_id = 1005,
+		node_status = 0,
 		refresh = 0,
 		node_change = 1050,
-		node_status = 0,
+		id = 1005,
 		icon = "judian_lv1",
-		icon_name = "judian_name",
+		area = 1,
 		address = {
 			-498,
 			-545
@@ -180,15 +180,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1006] = {
 		node_name = "尚未放松的人",
-		event_id = 1006,
-		id = 1006,
+		icon_name = "storylv2_1_name",
 		type = 1,
-		area = 1,
+		event_id = 1006,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1006,
 		icon = "storylv2_1",
-		icon_name = "storylv2_1_name",
+		area = 1,
 		address = {
 			-1246,
 			-784
@@ -204,15 +204,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1007] = {
 		node_name = "椰林的“赠礼”",
-		event_id = 1007,
-		id = 1007,
+		icon_name = "storylv2_2_name",
 		type = 1,
-		area = 4,
+		event_id = 1007,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1007,
 		icon = "storylv2_2",
-		icon_name = "storylv2_2_name",
+		area = 4,
 		address = {
 			1151,
 			-99
@@ -228,15 +228,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1008] = {
 		node_name = "另类捕鱼法",
-		event_id = 1008,
-		id = 1008,
+		icon_name = "storylv2_3_name",
 		type = 1,
-		area = 3,
+		event_id = 1008,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1008,
 		icon = "storylv2_3",
-		icon_name = "storylv2_3_name",
+		area = 3,
 		address = {
 			-79,
 			-784
@@ -252,15 +252,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1009] = {
 		node_name = "海边的白日梦",
-		event_id = 1009,
-		id = 1009,
+		icon_name = "story_swimsuit1_name",
 		type = 1,
-		area = 4,
+		event_id = 1009,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1009,
 		icon = "story_swimsuit",
-		icon_name = "story_swimsuit1_name",
+		area = 4,
 		address = {
 			969,
 			-504
@@ -276,15 +276,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1010] = {
 		node_name = "海龟栖息地",
-		event_id = 1010,
-		id = 1010,
+		icon_name = "storylv2_4_name",
 		type = 1,
-		area = 6,
+		event_id = 1010,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1010,
 		icon = "storylv2_4",
-		icon_name = "storylv2_4_name",
+		area = 6,
 		address = {
 			1216,
 			625
@@ -300,15 +300,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1011] = {
 		node_name = "温泉谷",
-		event_id = 1011,
-		id = 1011,
+		icon_name = "wenquan_name",
 		type = 1,
-		area = 5,
+		event_id = 1011,
+		node_status = 0,
 		refresh = 0,
 		node_change = 1054,
-		node_status = 0,
+		id = 1011,
 		icon = "storylv2_5",
-		icon_name = "wenquan_name",
+		area = 5,
 		address = {
 			241,
 			-36
@@ -324,15 +324,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1012] = {
 		node_name = "落日烧烤会",
-		event_id = 1012,
-		id = 1012,
+		icon_name = "storylv2_6_name",
 		type = 1,
-		area = 1,
+		event_id = 1012,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1012,
 		icon = "storylv2_6",
-		icon_name = "storylv2_6_name",
+		area = 1,
 		address = {
 			-42,
 			-450
@@ -353,15 +353,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1013] = {
 		node_name = "丽日茶会",
-		event_id = 1013,
-		id = 1013,
+		icon_name = "storylv3_1_name",
 		type = 1,
-		area = 1,
+		event_id = 1013,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1013,
 		icon = "storylv3_1",
-		icon_name = "storylv3_1_name",
+		area = 1,
 		address = {
 			-1004,
 			-438
@@ -377,15 +377,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1014] = {
 		node_name = "开辟菜地的计划！",
-		event_id = 1014,
-		id = 1014,
+		icon_name = "storylv3_2_name",
 		type = 1,
-		area = 2,
+		event_id = 1014,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1014,
 		icon = "storylv3_2",
-		icon_name = "storylv3_2_name",
+		area = 2,
 		address = {
 			-915,
 			-12
@@ -401,15 +401,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1015] = {
 		node_name = "密林调查组",
-		event_id = 1015,
-		id = 1015,
+		icon_name = "storylv3_3_name",
 		type = 1,
-		area = 2,
+		event_id = 1015,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1015,
 		icon = "storylv3_3",
-		icon_name = "storylv3_3_name",
+		area = 2,
 		address = {
 			-399,
 			101
@@ -425,15 +425,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1016] = {
 		node_name = "温泉乡抢先体验",
-		event_id = 1016,
-		id = 1016,
+		icon_name = "storylv3_4_name",
 		type = 1,
-		area = 5,
+		event_id = 1016,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1016,
 		icon = "storylv3_4",
-		icon_name = "storylv3_4_name",
+		area = 5,
 		address = {
 			241,
 			-36
@@ -449,15 +449,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1017] = {
 		node_name = "心跳的日光浴时间",
-		event_id = 1017,
-		id = 1017,
+		icon_name = "story_swimsuit2_name",
 		type = 1,
-		area = 4,
+		event_id = 1017,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1017,
 		icon = "story_swimsuit",
-		icon_name = "story_swimsuit2_name",
+		area = 4,
 		address = {
 			969,
 			-504
@@ -473,15 +473,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1018] = {
 		node_name = "海龙的邀约",
-		event_id = 1018,
-		id = 1018,
+		icon_name = "story_swimsuit3_name",
 		type = 1,
-		area = 4,
+		event_id = 1018,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1018,
 		icon = "story_swimsuit2",
-		icon_name = "story_swimsuit3_name",
+		area = 4,
 		address = {
 			1288,
 			-371
@@ -497,15 +497,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1019] = {
 		node_name = "遗迹探险",
-		event_id = 1019,
-		id = 1019,
+		icon_name = "storylv3_5_name",
 		type = 1,
-		area = 7,
+		event_id = 1019,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1019,
 		icon = "storylv3_5",
-		icon_name = "storylv3_5_name",
+		area = 7,
 		address = {
 			-220,
 			500
@@ -521,15 +521,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1020] = {
 		node_name = "并不危险的旅途",
-		event_id = 1020,
-		id = 1020,
+		icon_name = "storylv3_6_name",
 		type = 1,
-		area = 7,
+		event_id = 1020,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1020,
 		icon = "storylv3_6",
-		icon_name = "storylv3_6_name",
+		area = 7,
 		address = {
 			-488,
 			759
@@ -545,15 +545,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1021] = {
 		node_name = "也许是宝物？",
-		event_id = 1021,
-		id = 1021,
+		icon_name = "storylv3_7_name",
 		type = 1,
-		area = 7,
+		event_id = 1021,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1021,
 		icon = "storylv3_7",
-		icon_name = "storylv3_7_name",
+		area = 7,
 		address = {
 			-780,
 			716
@@ -569,15 +569,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1022] = {
 		node_name = "乘风破浪之行",
-		event_id = 1022,
-		id = 1022,
+		icon_name = "storylv3_8_name",
 		type = 1,
-		area = 1,
+		event_id = 1022,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1022,
 		icon = "storylv3_8",
-		icon_name = "storylv3_8_name",
+		area = 1,
 		address = {
 			-1026,
 			-726
@@ -601,15 +601,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1024] = {
 		node_name = "奇妙的钓鱼比赛",
-		event_id = 1024,
-		id = 1024,
+		icon_name = "storylv2_3_name1",
 		type = 1,
-		area = 4,
+		event_id = 1024,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1024,
 		icon = "storylv2_3",
-		icon_name = "storylv2_3_name1",
+		area = 4,
 		address = {
 			-79,
 			-784
@@ -625,15 +625,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1025] = {
 		node_name = "波光粼粼的游泳课",
-		event_id = 1025,
-		id = 1025,
+		icon_name = "story_swimsuit4_name",
 		type = 1,
-		area = 5,
+		event_id = 1025,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1025,
 		icon = "story_swimsuit",
-		icon_name = "story_swimsuit4_name",
+		area = 5,
 		address = {
 			969,
 			-504
@@ -649,15 +649,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1026] = {
 		node_name = "马可波罗的计划",
-		event_id = 1026,
-		id = 1026,
+		icon_name = "storylv4_2_name",
 		type = 1,
-		area = 2,
+		event_id = 1026,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1026,
 		icon = "storylv4_2",
-		icon_name = "storylv4_2_name",
+		area = 2,
 		address = {
 			693,
 			766
@@ -673,15 +673,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1027] = {
 		node_name = "菜地变花田",
-		event_id = 1027,
-		id = 1027,
+		icon_name = "storylv4_3_name",
 		type = 1,
-		area = 2,
+		event_id = 1027,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1027,
 		icon = "storylv4_3",
-		icon_name = "storylv4_3_name",
+		area = 2,
 		address = {
 			-915,
 			-12
@@ -697,15 +697,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1028] = {
 		node_name = "泳池与佳人",
-		event_id = 1028,
-		id = 1028,
+		icon_name = "story_swimsuit5_name",
 		type = 1,
-		area = 4,
+		event_id = 1028,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1028,
 		icon = "story_swimsuit2",
-		icon_name = "story_swimsuit5_name",
+		area = 4,
 		address = {
 			1288,
 			-371
@@ -721,15 +721,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1029] = {
 		node_name = "黄金海滩的尾音",
-		event_id = 1029,
-		id = 1029,
+		icon_name = "storylv4_4_name",
 		type = 1,
-		area = 8,
+		event_id = 1029,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1029,
 		icon = "storylv4_4",
-		icon_name = "storylv4_4_name",
+		area = 8,
 		address = {
 			-1342,
 			6
@@ -749,15 +749,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1030] = {
 		node_name = "晚风的送行",
-		event_id = 1030,
-		id = 1030,
+		icon_name = "storylv3_1_name1",
 		type = 1,
-		area = 1,
+		event_id = 1030,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1030,
 		icon = "storylv3_1",
-		icon_name = "storylv3_1_name1",
+		area = 1,
 		address = {
 			-1004,
 			-438
@@ -773,15 +773,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1050] = {
 		node_name = "临时据点",
-		event_id = 1050,
-		id = 1050,
+		icon_name = "judian_name",
 		type = 5,
-		area = 1,
+		event_id = 1050,
+		node_status = 1,
 		refresh = 0,
 		node_change = 1051,
-		node_status = 1,
+		id = 1050,
 		icon = "judian_lv1",
-		icon_name = "judian_name",
+		area = 1,
 		address = {
 			-498,
 			-545
@@ -799,15 +799,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1051] = {
 		node_name = "临时据点",
-		event_id = 1051,
-		id = 1051,
+		icon_name = "judian_name",
 		type = 5,
-		area = 1,
+		event_id = 1051,
+		node_status = 1,
 		refresh = 0,
 		node_change = 1052,
-		node_status = 1,
+		id = 1051,
 		icon = "judian_lv2",
-		icon_name = "judian_name",
+		area = 1,
 		address = {
 			-498,
 			-545
@@ -825,15 +825,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1052] = {
 		node_name = "临时据点",
-		event_id = 1052,
-		id = 1052,
+		icon_name = "judian_name",
 		type = 5,
-		area = 1,
+		event_id = 1052,
+		node_status = 1,
 		refresh = 0,
 		node_change = 1053,
-		node_status = 1,
+		id = 1052,
 		icon = "judian_lv3",
-		icon_name = "judian_name",
+		area = 1,
 		address = {
 			-498,
 			-545
@@ -851,15 +851,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1053] = {
 		node_name = "临时据点",
-		event_id = 1053,
-		id = 1053,
+		icon_name = "judian_name",
 		type = 5,
-		area = 1,
+		event_id = 1053,
+		node_status = 1,
 		refresh = 0,
 		node_change = 0,
-		node_status = 1,
+		id = 1053,
 		icon = "judian_lv4",
-		icon_name = "judian_name",
+		area = 1,
 		address = {
 			-498,
 			-545
@@ -877,15 +877,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1054] = {
 		node_name = "温泉谷",
-		event_id = 1054,
-		id = 1054,
+		icon_name = "wenquan_name",
 		type = 5,
-		area = 5,
+		event_id = 1054,
+		node_status = 1,
 		refresh = 0,
 		node_change = 1055,
-		node_status = 1,
+		id = 1054,
 		icon = "storylv3_4",
-		icon_name = "wenquan_name",
+		area = 5,
 		address = {
 			241,
 			-36
@@ -903,15 +903,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1055] = {
 		node_name = "露天温泉",
-		event_id = 1055,
-		id = 1055,
+		icon_name = "storylv4_9_name",
 		type = 5,
-		area = 5,
+		event_id = 1055,
+		node_status = 1,
 		refresh = 0,
 		node_change = 0,
-		node_status = 1,
+		id = 1055,
 		icon = "storylv4_9",
-		icon_name = "storylv4_9_name",
+		area = 5,
 		address = {
 			241,
 			-36
@@ -933,15 +933,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1056] = {
 		node_name = "花田",
-		event_id = 1056,
-		id = 1056,
+		icon_name = "huatian_name",
 		type = 5,
-		area = 2,
+		event_id = 1056,
+		node_status = 1,
 		refresh = 0,
 		node_change = 0,
-		node_status = 1,
+		id = 1056,
 		icon = "storylv4_3",
-		icon_name = "huatian_name",
+		area = 2,
 		address = {
 			-915,
 			-12
@@ -959,15 +959,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1101] = {
 		node_name = "啾啾搬运工",
-		event_id = 1101,
-		id = 1101,
+		icon_name = "minigame_1_name",
 		type = 5,
-		area = 5,
+		event_id = 1101,
+		node_status = 1,
 		refresh = 0,
 		node_change = 0,
-		node_status = 1,
+		id = 1101,
 		icon = "minigame_1",
-		icon_name = "minigame_1_name",
+		area = 5,
 		address = {
 			-40,
 			290
@@ -985,15 +985,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1102] = {
 		node_name = "啾啾打捞团",
-		event_id = 1102,
-		id = 1102,
+		icon_name = "minigame_2_name",
 		type = 5,
-		area = 3,
+		event_id = 1102,
+		node_status = 1,
 		refresh = 0,
 		node_change = 0,
-		node_status = 1,
+		id = 1102,
 		icon = "minigame_2",
-		icon_name = "minigame_2_name",
+		area = 3,
 		address = {
 			878,
 			-852
@@ -1011,15 +1011,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1103] = {
 		node_name = "啾啾大冒险",
-		event_id = 1103,
-		id = 1103,
+		icon_name = "minigame_3_name",
 		type = 5,
-		area = 7,
+		event_id = 1103,
+		node_status = 1,
 		refresh = 0,
 		node_change = 0,
-		node_status = 1,
+		id = 1103,
 		icon = "minigame_3",
-		icon_name = "minigame_3_name",
+		area = 7,
 		address = {
 			-127,
 			798
@@ -1037,15 +1037,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1201] = {
 		node_name = "啾啾清扫队",
-		event_id = 1201,
-		id = 1201,
+		icon_name = "Qgame_1_name",
 		type = 2,
-		area = 6,
+		event_id = 1201,
+		node_status = 1,
 		refresh = 1,
 		node_change = 0,
-		node_status = 1,
+		id = 1201,
 		icon = "Qgame_1",
-		icon_name = "Qgame_1_name",
+		area = 6,
 		address = {
 			1435,
 			668
@@ -1061,15 +1061,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1202] = {
 		node_name = "过分的“亲密接触”？",
-		event_id = 1202,
-		id = 1202,
+		icon_name = "Qgame_2_name",
 		type = 2,
-		area = 2,
+		event_id = 1202,
+		node_status = 1,
 		refresh = 1,
 		node_change = 0,
-		node_status = 1,
+		id = 1202,
 		icon = "Qgame_2",
-		icon_name = "Qgame_2_name",
+		area = 2,
 		address = {
 			-578,
 			-184
@@ -1085,15 +1085,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1203] = {
 		node_name = "丛林中的嬉戏",
-		event_id = 1203,
-		id = 1203,
+		icon_name = "Qgame_3_name",
 		type = 2,
-		area = 4,
+		event_id = 1203,
+		node_status = 1,
 		refresh = 1,
 		node_change = 0,
-		node_status = 1,
+		id = 1203,
 		icon = "Qgame_3",
-		icon_name = "Qgame_3_name",
+		area = 4,
 		address = {
 			1502,
 			62
@@ -1109,15 +1109,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1204] = {
 		node_name = "当心坠落！",
-		event_id = 1204,
-		id = 1204,
+		icon_name = "Qgame_4_name",
 		type = 2,
-		area = 7,
+		event_id = 1204,
+		node_status = 1,
 		refresh = 1,
 		node_change = 0,
-		node_status = 1,
+		id = 1204,
 		icon = "Qgame_4",
-		icon_name = "Qgame_4_name",
+		area = 7,
 		address = {
 			-1178,
 			552
@@ -1133,15 +1133,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1205] = {
 		node_name = "旅行中的小憩",
-		event_id = 1205,
-		id = 1205,
+		icon_name = "Qgame_5_name",
 		type = 2,
-		area = 1,
+		event_id = 1205,
+		node_status = 1,
 		refresh = 1,
 		node_change = 0,
-		node_status = 1,
+		id = 1205,
 		icon = "Qgame_5",
-		icon_name = "Qgame_5_name",
+		area = 1,
 		address = {
 			1235,
 			287
@@ -1157,15 +1157,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1301] = {
 		node_name = "诡异的洞穴？",
-		event_id = 2001,
-		id = 1301,
+		icon_name = "event_1_name",
 		type = 3,
-		area = 8,
+		event_id = 2001,
+		node_status = 1,
 		refresh = 1,
 		node_change = 0,
-		node_status = 1,
+		id = 1301,
 		icon = "event_1",
-		icon_name = "event_1_name",
+		area = 8,
 		address = {
 			-1341,
 			145
@@ -1181,15 +1181,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1302] = {
 		node_name = "紧急援助行动！",
-		event_id = 2101,
-		id = 1302,
+		icon_name = "event_2_name",
 		type = 3,
-		area = 8,
+		event_id = 2101,
+		node_status = 1,
 		refresh = 1,
 		node_change = 0,
-		node_status = 1,
+		id = 1302,
 		icon = "event_2",
-		icon_name = "event_2_name",
+		area = 8,
 		address = {
 			-452,
 			108
@@ -1205,15 +1205,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1303] = {
 		node_name = "咕咕鸟置换巢",
-		event_id = 2201,
-		id = 1303,
+		icon_name = "event_3_name",
 		type = 3,
-		area = 8,
+		event_id = 2201,
+		node_status = 1,
 		refresh = 1,
 		node_change = 0,
-		node_status = 1,
+		id = 1303,
 		icon = "event_3",
-		icon_name = "event_3_name",
+		area = 8,
 		address = {
 			238,
 			652
@@ -1227,15 +1227,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1304] = {
 		node_name = "大梦奇遇记",
-		event_id = 2301,
-		id = 1304,
+		icon_name = "event_4_name",
 		type = 3,
-		area = 8,
+		event_id = 2301,
+		node_status = 1,
 		refresh = 1,
 		node_change = 0,
-		node_status = 1,
+		id = 1304,
 		icon = "event_4",
-		icon_name = "event_4_name",
+		area = 8,
 		address = {
 			668,
 			-260
@@ -1249,15 +1249,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1305] = {
 		node_name = "抉择时刻",
-		event_id = 2501,
-		id = 1305,
+		icon_name = "event_6_name",
 		type = 3,
-		area = 8,
+		event_id = 2501,
+		node_status = 1,
 		refresh = 1,
 		node_change = 0,
-		node_status = 1,
+		id = 1305,
 		icon = "event_6",
-		icon_name = "event_6_name",
+		area = 8,
 		address = {
 			-779,
 			461
@@ -1271,15 +1271,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1306] = {
 		node_name = "雨中的邂逅",
-		event_id = 2401,
-		id = 1306,
+		icon_name = "event_5_name",
 		type = 3,
-		area = 8,
+		event_id = 2401,
+		node_status = 1,
 		refresh = 1,
 		node_change = 0,
-		node_status = 1,
+		id = 1306,
 		icon = "event_5",
-		icon_name = "event_5_name",
+		area = 8,
 		address = {
 			-157,
 			-25
@@ -1293,15 +1293,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1401] = {
 		node_name = "据点隐藏宝箱",
-		event_id = 3001,
-		id = 1401,
+		icon_name = "",
 		type = 4,
-		area = 1,
+		event_id = 3001,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1401,
 		icon = "",
-		icon_name = "",
+		area = 1,
 		address = {
 			-296,
 			-703
@@ -1324,15 +1324,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1402] = {
 		node_name = "森林隐藏宝箱",
-		event_id = 3002,
-		id = 1402,
+		icon_name = "",
 		type = 4,
-		area = 2,
+		event_id = 3002,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1402,
 		icon = "",
-		icon_name = "",
+		area = 2,
 		address = {
 			-510,
 			-38
@@ -1351,15 +1351,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1403] = {
 		node_name = "椰子林隐藏宝箱",
-		event_id = 3003,
-		id = 1403,
+		icon_name = "",
 		type = 4,
-		area = 4,
+		event_id = 3003,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1403,
 		icon = "",
-		icon_name = "",
+		area = 4,
 		address = {
 			1022,
 			-338
@@ -1380,15 +1380,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1404] = {
 		node_name = "火山隐藏宝箱",
-		event_id = 3004,
-		id = 1404,
+		icon_name = "",
 		type = 4,
-		area = 5,
+		event_id = 3004,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1404,
 		icon = "",
-		icon_name = "",
+		area = 5,
 		address = {
 			715,
 			220
@@ -1407,15 +1407,15 @@ pg.base.activity_map_event_list = {}
 	}
 	pg.base.activity_map_event_list[1405] = {
 		node_name = "遗迹隐藏宝箱",
-		event_id = 3005,
-		id = 1405,
+		icon_name = "",
 		type = 4,
-		area = 7,
+		event_id = 3005,
+		node_status = 0,
 		refresh = 0,
 		node_change = 0,
-		node_status = 0,
+		id = 1405,
 		icon = "",
-		icon_name = "",
+		area = 7,
 		address = {
 			-558,
 			592

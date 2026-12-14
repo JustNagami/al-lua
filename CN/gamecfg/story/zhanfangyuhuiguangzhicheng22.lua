@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#5CE6FF",
+			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			soundeffect = "event:/battle/boom2",
-			say = "轰——————！",
 			bgm = "theme-objectx-spread",
+			soundeffect = "event:/battle/boom2",
+			hidePaintObj = true,
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -73,8 +73,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "海域中的战斗正按照作战计划，激烈又稳步推进着。",
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "近处，作为战场支援的浮空舰队持续不断地释放着猛烈火力，将整片整片的敌人打成碎片。",
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "之前在星座的报告中，我就听闻过理事会浮舰队的威力。",
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "这次亲眼所见，感觉报告中推测的还是太保守了。",
@@ -117,8 +117,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "以实验场β现在的实力，量产型舰队自不必说，就算是主力舰船舰队，也会被其轻而易举地压制并消灭掉吧。",
@@ -128,8 +128,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "至于身处一线的舰船舰队，其实力也比实验场β的高出许多。",
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "以同样是阿尔萨斯为例。此处的阿尔萨斯，在身负中等程度的损伤，仅有一门火炮能正常运作的情况下——",
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "战斗能力依然要远高于实验场β处于完好无损状态下的阿尔萨斯。",
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "导致这一情况的原因，还需要进一步观察——",
@@ -196,29 +196,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			nameColor = "#5CE6FF",
-			say = "滴——",
 			soundeffect = "event:/ui/noice",
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
+			say = "滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -300,27 +300,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
-			bgName = "star_level_bg_504",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_504",
 			say = "伴随着余烬二人组摧枯拉朽的打击，残存的X相互聚拢形成了一个个大球体消失在水面下。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -328,8 +328,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "我们终于获得了喘息之机。",
@@ -342,10 +342,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "哇啊啊——助手！终于找到你了！",
 			painting = {
 				alpha = 0.3,
@@ -357,8 +357,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -370,10 +370,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "你怎么在这里啊！",
 			painting = {
 				alpha = 0.3,
@@ -388,10 +388,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "X来了！X来了！快跑啊！！！",
 			painting = {
 				alpha = 0.3,
@@ -403,8 +403,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -416,10 +416,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "哈啊……X不但来了，还被我们全都打碎了呢。",
 			painting = {
 				alpha = 0.3,
@@ -434,10 +434,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "你一路上眼睛是都没看到么？",
 			painting = {
 				alpha = 0.3,
@@ -452,10 +452,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "哼，现在打碎的用不了多久就拼回来了！到时候看你怎么办！",
 			painting = {
 				alpha = 0.3,
@@ -467,8 +467,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -480,10 +480,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……我说你到底是站哪边的啊？！",
 			painting = {
 				alpha = 0.3,
@@ -498,10 +498,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "站助手在的那一边！",
 			painting = {
 				alpha = 0.3,
@@ -513,8 +513,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -526,10 +526,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "行行行，好好好……你的助手就在那边站着呢，你快过去吧。",
 			painting = {
 				alpha = 0.3,
@@ -544,10 +544,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "还用你说！笨——蛋！",
 			painting = {
 				alpha = 0.3,
@@ -559,8 +559,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -632,10 +632,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "唔……空间承载的概念依然是“死亡”，所以大概还是辉光之城的一部分？",
 			painting = {
 				alpha = 0.3,
@@ -650,10 +650,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "不过……这里不是由列车的车厢形成的空间，而是由别的什么东西形成的！",
 			painting = {
 				alpha = 0.3,
@@ -665,8 +665,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -678,10 +678,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "总之！这里的空间结构很复杂！",
 			painting = {
 				alpha = 0.3,
@@ -696,10 +696,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "我还是用放在你身上的定位器好不容易才找过来的呢！",
 			painting = {
 				alpha = 0.3,
@@ -711,8 +711,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -736,10 +736,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "最开始下床出门的时候哦~！我聪明吧~(~▽~)～",
 			painting = {
 				alpha = 0.3,
@@ -751,8 +751,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -766,8 +766,8 @@ return {
 			bgName = "star_level_bg_504",
 			portrait = 9705040,
 			dir = 1,
-			actorName = "伊丽莎白女王·META",
 			nameColor = "#FFC960",
+			actorName = "伊丽莎白女王·META",
 			hidePaintObj = true,
 			say = "呼……没想到，这支神秘的援军竟然会是你们。",
 			painting = {
@@ -785,8 +785,8 @@ return {
 			bgName = "star_level_bg_504",
 			portrait = 9705040,
 			dir = 1,
-			actorName = "伊丽莎白女王·META",
 			nameColor = "#FFC960",
+			actorName = "伊丽莎白女王·META",
 			hidePaintObj = true,
 			say = "多亏你们的支援，本次战斗我方才没有出现任何伤亡。",
 			painting = {
@@ -804,8 +804,8 @@ return {
 			bgName = "star_level_bg_504",
 			portrait = 9705040,
 			dir = 1,
-			actorName = "伊丽莎白女王·META",
 			nameColor = "#FFC960",
+			actorName = "伊丽莎白女王·META",
 			hidePaintObj = true,
 			say = "不过你们不是在其他战区么，怎么会跑到本王这边来？而且……还变强了那么多？",
 			painting = {
@@ -821,10 +821,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "伊丽莎白……",
 			painting = {
 				alpha = 0.3,
@@ -839,10 +839,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "我们这边的情况很复杂，事情的前因后果有点难以说清楚……",
 			painting = {
 				alpha = 0.3,
@@ -857,10 +857,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "算啦算啦，本王理解。这几天就没一件事不复杂的，匪夷所思的事实在太多了。",
 			painting = {
 				alpha = 0.3,
@@ -872,12 +872,12 @@ return {
 			}
 		},
 		{
-			actor = 9705040,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "不论如何，很高兴在这种时候见到你们。",
 			painting = {
 				alpha = 0.3,
@@ -892,10 +892,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "有了你们的增援……搞不好，我们今天真的能活着回去了……",
 			painting = {
 				alpha = 0.3,
@@ -910,10 +910,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "放心，我一定会让你们活着回去的。",
 			painting = {
 				alpha = 0.3,
@@ -928,10 +928,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9701040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "嗯。",
 			painting = {
 				alpha = 0.3,
@@ -984,10 +984,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "果然……它们在这片区域中早有埋伏。",
 			painting = {
 				alpha = 0.3,
@@ -1045,10 +1045,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "足够了。刚才在战斗时你也看到了……我们现在的实力。",
 			painting = {
 				alpha = 0.3,
@@ -1063,10 +1063,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900432,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "接下来的硬仗，就交给我们吧。",
 			painting = {
 				alpha = 0.3,

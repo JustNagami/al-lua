@@ -1,22 +1,22 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUANHUIDIANZUOZHAN15",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUANHUIDIANZUOZHAN15",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
+			soundeffect = "event:/battle/boom2",
 			side = 2,
-			bgName = "bg_yuanhuidian",
+			stopbgm = true,
 			bgm = "story-6",
+			bgName = "bg_yuanhuidian",
 			nameColor = "#A9F548FF",
 			say = "轰————————！",
-			soundeffect = "event:/battle/boom2",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuanhuidian",
 			say = "炮弹的爆响与爽朗的笑声回荡在海域上空——",
 			typewriter = {
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuanhuidian",
 			say = "一阵悠闲的声音同时从背后与众人的通讯器中传来，打断了三人接下来的动作。",
 			typewriter = {
@@ -295,8 +295,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_yuanhuidian",
-			actor = 499020,
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			say = "{namecode:450}，以及{namecode:442}，测试实验辛苦了。你们的成果对于铁血很有帮助。",
 			painting = {
@@ -336,8 +336,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_yuanhuidian",
-			actor = 499020,
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			say = "呵呵，多谢夸奖。",
 			painting = {
@@ -554,8 +554,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_yuanhuidian",
 			blackBg = true,
 			say = "在{namecode:450}与{namecode:427}有一搭没一搭的闲聊中，一行人的背影逐渐远去，最终从镜面海域中消失了。",

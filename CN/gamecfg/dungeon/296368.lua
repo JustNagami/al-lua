@@ -47,8 +47,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 295368,
-							delay = 0.2,
 							sickness = 0.5,
+							delay = 0.2,
 							corrdinate = {
 								-10,
 								0,
@@ -61,16 +61,16 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 0.5,
+									switchType = 1,
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 0.5,
 									setAI = 20006
 								},
 								{
-									index = 1,
 									switchType = 1,
 									switchTo = 2,
+									index = 1,
 									switchParam = 0.5,
 									addBuff = {
 										201960,
@@ -78,9 +78,9 @@ return {
 									}
 								},
 								{
-									index = 2,
 									switchType = 1,
 									switchTo = 3,
+									index = 2,
 									switchParam = 12,
 									addWeapon = {
 										2987002,
@@ -88,9 +88,9 @@ return {
 									}
 								},
 								{
-									index = 3,
 									switchParam = 12,
 									switchTo = 4,
+									index = 3,
 									switchType = 1,
 									addWeapon = {
 										2987012,
@@ -102,9 +102,9 @@ return {
 									}
 								},
 								{
-									index = 4,
 									switchType = 1,
 									switchTo = 2,
+									index = 4,
 									switchParam = 1,
 									removeWeapon = {
 										2987012,
@@ -112,9 +112,9 @@ return {
 									}
 								},
 								{
-									index = 11,
-									switchParam = 2,
 									switchTo = 12,
+									switchParam = 2,
+									index = 11,
 									switchType = 1,
 									removeBuff = {
 										295031
@@ -130,9 +130,9 @@ return {
 									}
 								},
 								{
-									index = 12,
 									switchType = 1,
 									switchTo = 13,
+									index = 12,
 									switchParam = 9,
 									addWeapon = {
 										2987022,
@@ -140,9 +140,9 @@ return {
 									}
 								},
 								{
-									index = 13,
 									switchParam = 1,
 									switchTo = 14,
+									index = 13,
 									switchType = 1,
 									addWeapon = {
 										2987032
@@ -153,18 +153,18 @@ return {
 									}
 								},
 								{
-									index = 14,
 									switchType = 1,
 									switchTo = 15,
+									index = 14,
 									switchParam = 14,
 									addWeapon = {
 										2987037
 									}
 								},
 								{
-									index = 15,
 									switchType = 1,
 									switchTo = 12,
+									index = 15,
 									switchParam = 1,
 									removeWeapon = {
 										2987032,
@@ -172,9 +172,9 @@ return {
 									}
 								},
 								{
-									index = 21,
-									switchParam = 2,
 									switchTo = 22,
+									switchParam = 2,
+									index = 21,
 									switchType = 1,
 									removeBuff = {
 										295032
@@ -190,9 +190,9 @@ return {
 									}
 								},
 								{
-									index = 22,
 									switchType = 1,
 									switchTo = 23,
+									index = 22,
 									switchParam = 8,
 									addWeapon = {
 										2987042,
@@ -200,9 +200,9 @@ return {
 									}
 								},
 								{
-									index = 23,
 									switchType = 1,
 									switchTo = 24,
+									index = 23,
 									switchParam = 1.5,
 									removeWeapon = {
 										2987042,
@@ -210,9 +210,9 @@ return {
 									}
 								},
 								{
-									index = 24,
 									switchType = 1,
 									switchTo = 25,
+									index = 24,
 									switchParam = 3,
 									addWeapon = {
 										2987052,
@@ -220,36 +220,36 @@ return {
 									}
 								},
 								{
-									index = 25,
 									switchType = 1,
 									switchTo = 26,
+									index = 25,
 									switchParam = 2,
 									addWeapon = {
 										2987062
 									}
 								},
 								{
-									index = 26,
 									switchType = 1,
 									switchTo = 27,
+									index = 26,
 									switchParam = 11,
 									addWeapon = {
 										2987067
 									}
 								},
 								{
-									index = 27,
 									switchType = 1,
 									switchTo = 28,
+									index = 27,
 									switchParam = 2,
 									removeWeapon = {
 										2987062
 									}
 								},
 								{
-									index = 28,
 									switchType = 1,
 									switchTo = 22,
+									index = 28,
 									switchParam = 2,
 									removeWeapon = {
 										2987052,

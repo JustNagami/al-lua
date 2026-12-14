@@ -43,20 +43,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hms_0",
 			hidePaintObj = true,
-			say = "模拟世界「？？？」-？？？",
 			bgm = "theme-ucnf-beacon",
+			say = "模拟世界「？？？」-？？？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hms_0",
 			hidePaintObj = true,
 			say = "视觉回归后，一个被冰雪覆盖的世界出现在众人眼前。",
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hms_0",
 			hidePaintObj = true,
 			say = "除此之外，最引人注目的，是远方一座由金属与寒冰混合而成的巨大构造体。",
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hms_0",
 			hidePaintObj = true,
 			say = "宛如一顶王冠。",
@@ -88,11 +88,11 @@ return {
 			}
 		},
 		{
-			actor = 104010,
 			side = 2,
 			bgName = "bg_hms_0",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 104010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……看来现实透镜运作正常，我们已经成功抵达数据块之中了！",
@@ -201,8 +201,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -306,11 +306,11 @@ return {
 			}
 		},
 		{
-			actor = 104010,
 			side = 2,
-			bgName = "bg_hms_0",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			bgName = "bg_hms_0",
+			actor = 104010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你注意到了么？此处的王冠跟我们认知中的王冠存在差异。",
@@ -323,17 +323,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -341,11 +341,11 @@ return {
 			}
 		},
 		{
-			actor = 107300,
 			side = 2,
 			bgName = "bg_hms_0",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 107300,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "确实有所不同……远处的王冠内部充满能量，感觉就像一个……正在运作中的奇异点？",
@@ -587,11 +587,11 @@ return {
 			}
 		},
 		{
-			actor = 104010,
 			side = 2,
 			bgName = "bg_hms_0",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 104010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "可是我们所熟悉的王冠并不是这样的……",
@@ -605,11 +605,11 @@ return {
 			}
 		},
 		{
-			actor = 107300,
 			side = 2,
 			bgName = "bg_hms_0",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 107300,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "有没有可能，王冠其实并不是一个天然奇异点，而是和铁血的米德加尔特之塔这种人工奇异点类似，能够自由进行开启和关闭？",
@@ -623,11 +623,11 @@ return {
 			}
 		},
 		{
-			actor = 107300,
 			side = 2,
 			bgName = "bg_hms_0",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 107300,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "或者……王冠曾经在诞生后正常运作过一段时间，然后出于某些原因彻底关闭了……？",
@@ -641,11 +641,11 @@ return {
 			}
 		},
 		{
-			actor = 104010,
 			side = 2,
 			bgName = "bg_hms_0",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 104010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在实际调查一下王冠之前我还不能下定论。",
@@ -754,13 +754,13 @@ return {
 			}
 		},
 		{
-			soundeffect = "event:/battle/boom1",
+			say = "轰隆隆——————",
 			side = 2,
 			bgName = "bg_hms_0",
-			hidePaintObj = true,
+			soundeffect = "event:/battle/boom1",
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			seDelay = 0.5,
-			say = "轰隆隆——————",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -772,8 +772,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hms_0",
 			hidePaintObj = true,
 			say = "突然出现的巨响击碎了寂静的夜空，也打断了星座的沉思。",
@@ -802,11 +802,11 @@ return {
 			}
 		},
 		{
-			actor = 107300,
 			side = 2,
 			bgName = "bg_hms_0",
 			factiontag = "深海数据解析局",
 			dir = 1,
+			actor = 107300,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那个是……啊，你快看，天边出现的那些，是黑色龙卷风么！",
@@ -820,8 +820,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hms_0",
 			hidePaintObj = true,
 			say = "无需刻意观察，也无需刻意寻找。",
@@ -831,8 +831,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hms_0",
 			hidePaintObj = true,
 			say = "在第一声巨响出现后的转瞬之间，黑色风暴的巨墙便已耸立在了天际线上。",
@@ -842,8 +842,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hms_0",
 			hidePaintObj = true,
 			say = "此时此刻，云系正以惊人的速度扩展着，就连王冠的光辉也渐渐隐去，消失在风暴之中。",
@@ -891,27 +891,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_starsea_core_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_starsea_core_3",
 			say = "同一时间，银河之心控制室——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -995,8 +995,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_starsea_core_3",
 			hidePaintObj = true,
 			say = "控制室中警报大作，无数闪烁的红框彰显着此刻情况的危急。",
@@ -1025,8 +1025,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1206,8 +1206,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

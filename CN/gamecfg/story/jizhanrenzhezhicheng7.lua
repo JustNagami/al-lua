@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_129",
-			say = "经过紧急抢修，米仓终于补上了最后一个窟窿，城内的食物供给有了保障。",
 			bgm = "sk-az-pv2",
+			say = "经过紧急抢修，米仓终于补上了最后一个窟窿，城内的食物供给有了保障。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_129",
 			say = "正当我准备封闭仓库时，隐约听见了一阵窸窸窣窣的声响……",
 			typewriter = {
@@ -82,11 +82,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_129",
-			actor = 301921,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301921,
 			nameColor = "#A9F548FF",
 			say = "树影摇晃，忍者从中探出头来，小心翼翼地四下张望着。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -132,11 +132,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_129",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301921,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "抓到行迹可疑的忍者了……饭团陷阱果然有效。",
 			typewriter = {
 				speed = 0.05,
@@ -147,11 +147,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_129",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301921,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "说吧，来做什么的？",
 			typewriter = {
 				speed = 0.05,
@@ -198,11 +198,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_129",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301921,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "只要你如实交代，饭团要多少有多少。",
 			typewriter = {
 				speed = 0.05,
@@ -260,11 +260,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_129",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301921,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "“忍者五人众”……？",
 			typewriter = {
 				speed = 0.05,
@@ -275,11 +275,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_129",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301921,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "那也就是说至少有五个人，也有可能是六个人或者七个人已经潜入城内了啊……",
 			typewriter = {
 				speed = 0.05,
@@ -290,11 +290,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_129",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301921,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "看来得抓紧修复进度了。",
 			typewriter = {
 				speed = 0.05,

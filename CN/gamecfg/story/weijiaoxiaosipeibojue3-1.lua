@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 102200,
 			side = 2,
-			nameColor = "#A9F548FF",
-			say = "抓住你了！抢夺甜品的犯人！",
 			dir = 1,
 			bgm = "login-2022401us",
+			actor = 102200,
+			nameColor = "#A9F548FF",
+			say = "抓住你了！抢夺甜品的犯人！",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -20,8 +20,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -63,8 +63,8 @@ return {
 			expression = 1,
 			side = 2,
 			nameColor = "#ff5c5c",
-			actor = 403130,
 			dir = 1,
+			actor = 403130,
 			actorName = "小{namecode:432}",
 			say = "我是不会把甜品交出来的哟。",
 			painting = {
@@ -80,8 +80,8 @@ return {
 			expression = 3,
 			side = 2,
 			nameColor = "#ff5c5c",
-			actor = 403130,
 			dir = 1,
+			actor = 403130,
 			actorName = "小{namecode:432}",
 			say = "铁血也不止是啤酒和香肠，明明甜品也很重要……但是很少有人注意到这一点。",
 			painting = {
@@ -97,8 +97,8 @@ return {
 			expression = 2,
 			side = 2,
 			nameColor = "#ff5c5c",
-			actor = 403130,
 			dir = 1,
+			actor = 403130,
 			actorName = "小{namecode:432}",
 			say = "……所以我制定了一个计划，一个可以把大海变成甜品的伟大计划！",
 			painting = {
@@ -114,8 +114,8 @@ return {
 			expression = 1,
 			side = 2,
 			nameColor = "#ff5c5c",
-			actor = 403130,
 			dir = 1,
+			actor = 403130,
 			actorName = "小{namecode:432}",
 			say = "现在已经进行到最后一步了……",
 			painting = {

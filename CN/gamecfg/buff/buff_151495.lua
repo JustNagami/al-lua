@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "删除20s，换上10s",
 	time = 2,
+	name = "删除20s，换上10s",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			bgm = "story-richang-westdaily",
 			sequence = {
@@ -36,28 +36,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_176",
+			bgm = "story-richang-5",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "干枯的草团随着风的轨迹来到脚边，身旁的马匹凑近后打了个响鼻，又是一副无精打采的模样。",
-			bgm = "story-richang-5",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -78,8 +78,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "不过马儿并不会回答问题，耳畔依旧只有呼啸的风，还有——",
@@ -108,8 +108,8 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "大黄蜂",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "是么？我希望你已经写好遗嘱了，鲱鱼。",
 			typewriter = {
@@ -123,8 +123,8 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "大黄蜂",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我要让你知道，谁才是这里唯一的“快枪手”。",
 			typewriter = {
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "话语声打破了荒原之上的宁静与萧瑟。",
@@ -144,8 +144,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "循着话音传来的方向望去，两名少女对峙着，俨然处于一场决斗之中。",
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -189,8 +189,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "就在如此思考着，牵着身旁早已疲倦的马匹行进的时候——",
@@ -212,13 +212,13 @@ return {
 			}
 		},
 		{
-			hideOther = true,
+			nameColor = "#A9F548FF",
 			side = 0,
 			bgName = "star_level_bg_176",
-			actorName = "大黄蜂&鲱鱼",
-			dir = 1,
 			actor = 107120,
-			nameColor = "#A9F548FF",
+			dir = 1,
+			hideOther = true,
+			actorName = "大黄蜂&鲱鱼",
 			hidePaintObj = true,
 			say = "站住！",
 			typewriter = {
@@ -237,11 +237,11 @@ return {
 			}
 		},
 		{
-			actor = 108091,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "边境快枪手",
 			dir = 1,
+			actor = 108091,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "就站在那里，别动。你也不想胸前多几个窟窿，对吧？",
@@ -256,9 +256,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "没错，乖乖把手举高，站在那里。也别试图拔枪，因为我会比你更快。",
 			typewriter = {
@@ -280,8 +280,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "看到我将双手抬起后，两名少女冲彼此点了点头，向我靠近。",
@@ -291,8 +291,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "名为鲱鱼的少女直接将手伸向了我的腰间，将我的左轮掏出后丢给了一旁的大黄蜂。",
@@ -343,13 +343,13 @@ return {
 			}
 		},
 		{
-			actorName = "大黄蜂",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
 			actor = 107120,
-			nameColor = "#A9F548FF",
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "别那么着急嘛，陌生人！总之让我先把你的子弹……",
 			typewriter = {
@@ -363,9 +363,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "嗯？这个标志……范德赖特帮 (Van der Light Gang)？！",
 			typewriter = {
@@ -394,9 +394,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "不会有错，枪上的这个标记能证明这家伙的身份。",
 			typewriter = {
@@ -410,9 +410,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "不过我记得……传言中只有这个帮派的创始人——「指挥官」的标记在枪上……",
 			typewriter = {
@@ -511,9 +511,9 @@ return {
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
 			optionFlag = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "没错！你一定就是指挥官！",
 			typewriter = {
@@ -559,9 +559,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "不过，指挥官为什么会来到这里？",
 			typewriter = {
@@ -613,13 +613,13 @@ return {
 			}
 		},
 		{
-			actorName = "大黄蜂",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
 			actor = 107120,
-			nameColor = "#A9F548FF",
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "没错没错~！眼下更重要的是……指挥官，你要不要加入我们？",
 			typewriter = {
@@ -646,9 +646,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "啊哈哈哈，你误会了！我们不是来拉拢你加入什么帮派的。",
 			typewriter = {
@@ -672,8 +672,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "顺着少女手指所指的方向，隐约可以从沙尘中看到建筑的痕迹。",
@@ -683,11 +683,11 @@ return {
 			}
 		},
 		{
-			actor = 108091,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "边境快枪手",
 			dir = 1,
+			actor = 108091,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那里有比帮派争斗有趣数十倍的事情哦~？",
@@ -710,8 +710,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "说话间，方才还晴朗的天空便开始转暗。",
@@ -721,8 +721,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "原本萧瑟的风开始了咆哮，远方的沙尘即将席卷而来。",
@@ -737,9 +737,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "不好……又是沙尘暴。",
 			typewriter = {
@@ -753,9 +753,9 @@ return {
 			bgName = "star_level_bg_176",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "最近这里的沙尘暴多得有些不正常……算了，指挥官，你的马还能跑么？",
 			typewriter = {
@@ -792,11 +792,11 @@ return {
 			}
 		},
 		{
-			actor = 108091,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "边境快枪手",
 			dir = 1,
+			actor = 108091,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官，我们镇上见！",
@@ -806,8 +806,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "她们冲我挥了挥手，然后骑上了被她们拴在一旁的马，顷刻间消失在扬起的沙尘之中。",
@@ -830,8 +830,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "翻身上马，捋了捋它的鬃毛，用力夹住了马镫。",
@@ -854,8 +854,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			hidePaintObj = true,
 			say = "向着沙尘中的小镇义无反顾地冲了过去。",

@@ -11,8 +11,8 @@ return {
 			asideType = 3,
 			bgm = "theme-fogsea",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -30,19 +30,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_528",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_528",
 			say = "长蛇号败退，骸骨兽群在风暴和内乱中溃散，通向观星台的道路再无阻碍。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "我们登上岛屿进入观星台。",
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "此前的激战似乎并未影响到观星台的主体塔楼，此处依旧如常运转着。",
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "一个倒映着星空的大水池几乎填满了塔楼的第一层。",
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "纵使天空被风暴云所遮蔽，水中的星空依然闪烁着耀眼光芒。",
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "蓝色长发的少女紧闭双目漂浮在水池正上方。",
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "无数宛若星光纺成的细小丝线将她的身体与塔楼各处紧密连接。",
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "空间中充满了齿轮转动的咔嚓声。",
@@ -157,8 +157,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "冈依沙瓦号向着水池边缘走去，也示意我跟上来。",
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "她轻摇随身香炉，一阵氤氲的绿色烟雾静止垂落，随后沿着水面蔓延，直至铺满了整个水池。",
@@ -223,8 +223,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "被绿色烟雾包裹的瞬间，周围的景色瞬间改变。",
@@ -234,28 +234,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_593",
+			bgm = "theme-amahara-core",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "星空与大海无序交错的空间中，蓝色长发的少女依旧双目紧闭。",
-			bgm = "theme-amahara-core",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -308,8 +308,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_593",
 			hidePaintObj = true,
 			say = "听到呼唤的少女勉强睁开双眼。",
@@ -319,11 +319,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_593",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "冈依沙瓦号……",
@@ -348,11 +348,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_593",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……必须……警告所有人……",
@@ -362,11 +362,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_593",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……不要……寻找答案……",
@@ -411,8 +411,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_593",
 			hidePaintObj = true,
 			say = "冈依沙瓦号情绪激动地走向水星号，伸手拍向她的肩头。",
@@ -422,27 +422,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_593",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_593",
 			say = "咔啦——如同玻璃碎裂般，无序的空间彻底碎裂了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.25,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.25,
 				dur = 0.25,
 				black = false,
+				delay = 0.25,
 				alpha = {
 					1,
 					0
@@ -450,28 +450,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_528",
+			bgm = "theme-tempest",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "观星台的水池上空，蓝色长发的少女睁开了双眼。",
-			bgm = "theme-tempest",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -479,11 +479,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……我，醒来了么。",
@@ -493,11 +493,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……你们是什么人，为什么会在观星台里？",
@@ -507,11 +507,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……你们是怎么进来的？",
@@ -521,8 +521,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "水池中的星空与星光纺成的丝线一同消失，水星号落在水面上，警惕地环顾着四周。",
@@ -577,28 +577,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_528",
+			bgm = "theme-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "冈依沙瓦号以女神教会的视角对这起事件的前因后果做出了解释，我与众人也依次进行了补充。",
-			bgm = "theme-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -621,11 +621,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……抱歉，我完全不记得了。",
@@ -695,11 +695,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "请问……要怎么做才能结束这场危机呢？",
@@ -784,11 +784,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_528",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "如果带走了核心供能装置……",
@@ -963,8 +963,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "安妮女王复仇号转身离开了。而后，冈依沙瓦号偏头与我对视，似乎也在好奇我的态度。",
@@ -1018,11 +1018,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_jufengv2_cg7",
 			factiontag = "女神教会",
 			dir = 1,
-			actorName = "冈依沙瓦号",
 			nameColor = "#A9F548FF",
+			bgName = "bg_jufengv2_cg7",
+			actorName = "冈依沙瓦号",
 			hidePaintObj = true,
 			say = "{playername}阁下，我可以告诉你，我不是你的敌人。",
 			typewriter = {
@@ -1030,17 +1030,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1056,11 +1056,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_jufengv2_cg7",
 			factiontag = "女神教会",
 			dir = 1,
-			actorName = "冈依沙瓦号",
 			nameColor = "#A9F548FF",
+			bgName = "bg_jufengv2_cg7",
+			actorName = "冈依沙瓦号",
 			hidePaintObj = true,
 			say = "放心吧，你的同伴不会有事的，我以冈依沙瓦号之名保证。",
 			typewriter = {
@@ -1068,17 +1068,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1086,11 +1086,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "冈依沙瓦号",
-			bgName = "bg_jufengv2_cg7",
+			side = 2,
 			factiontag = "女神教会",
 			dir = 1,
+			bgName = "bg_jufengv2_cg7",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "无需告别之语。",
@@ -1099,17 +1099,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1122,8 +1122,8 @@ return {
 			bgName = "bg_jufengv2_cg7",
 			factiontag = "女神教会",
 			dir = 1,
-			actorName = "冈依沙瓦号",
 			nameColor = "#A9F548FF",
+			actorName = "冈依沙瓦号",
 			hidePaintObj = true,
 			say = "因为，我们必将再次相见——",
 			typewriter = {
@@ -1134,8 +1134,8 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			bgName = "star_level_bg_528",
 			factiontag = "指挥官",
+			bgName = "star_level_bg_528",
 			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -1145,17 +1145,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1169,12 +1169,12 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorYFlip = true,
 			say = "{playername}阁下，你……",
 			typewriter = {
@@ -1183,8 +1183,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "我抿了抿嘴，算是不打算对此提出公开质疑。",
@@ -1194,8 +1194,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_528",
 			hidePaintObj = true,
 			say = "冈依沙瓦号回以我一个灿烂的微笑。",
@@ -1205,12 +1205,12 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "star_level_bg_528",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorYFlip = true,
 			say = "那么{playername}阁下，我们一起来商量下封印仪式的具体细节吧~",
 			typewriter = {
@@ -1219,14 +1219,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -1246,20 +1246,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_539",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "女神教团顺利完成仪式，带走了观星台中的旧世遗产。",
+			bgName = "star_level_bg_539",
 			bgm = "story-tempest-daily-light",
+			say = "女神教团顺利完成仪式，带走了观星台中的旧世遗产。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -1267,8 +1267,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "风暴云与错乱的星空一同消散，天空露出了属于白日的光芒。",
@@ -1278,8 +1278,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "不知不觉间，又到一日正午时分了。",
@@ -1334,11 +1334,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_539",
 			factiontag = "自由城邦",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "同行一场，给你指条路。",
@@ -1348,11 +1348,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_539",
 			factiontag = "自由城邦",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "自由城邦随时为所有向往自由之人敞开大门，下次再逃跑的话，可以好好斟酌一下目的地。",
@@ -1467,11 +1467,11 @@ return {
 			}
 		},
 		{
-			actor = 9600190,
 			side = 2,
 			bgName = "star_level_bg_539",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600190,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那我也带水星号阁下返回繁星城邦治疗了，没问题吧，女神教会的祭祀小姐？",
@@ -1496,12 +1496,12 @@ return {
 			}
 		},
 		{
-			actor = 9600070,
 			side = 2,
 			bgName = "star_level_bg_539",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9600070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorYFlip = true,
 			say = "诸位，我和珍珠号还需返回教会复命，就在此别过了。",
 			typewriter = {
@@ -1523,11 +1523,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
-			bgName = "star_level_bg_539",
 			factiontag = "飓风船团",
 			dir = 1,
+			bgName = "star_level_bg_539",
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呼~乘客和朋友们都要下船回家了，指挥官，你接下来什么打算？",
@@ -1536,17 +1536,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1597,11 +1597,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_539",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "欸~我的床又大又软，正合适呢！",
@@ -1632,8 +1632,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "众目睽睽下，皇家财富号将我拦腰抱起，快步奔入了船舱。",
@@ -1648,8 +1648,8 @@ return {
 			bgName = "star_level_bg_539",
 			factiontag = "王座城邦",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "雷伊尔·贝号",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哇……",
 			typewriter = {
@@ -1658,19 +1658,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "颠簸中，意识正在不受控制地向下坠——",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			blackBg = true,
 			bgm = "theme-seaandsun-soft",
+			blackBg = true,
+			say = "颠簸中，意识正在不受控制地向下坠——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -1678,8 +1678,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "对于世界的感知正变得愈发模糊——",
@@ -1689,12 +1689,12 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
-			nameColor = "#A9F548FF",
 			factiontag = "飓风船团",
 			dir = 1,
 			blackBg = true,
+			actor = 9600010,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这次也辛苦你了，指挥官……",
 			typewriter = {
@@ -1703,12 +1703,12 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
-			nameColor = "#A9F548FF",
 			factiontag = "飓风船团",
 			dir = 1,
 			blackBg = true,
+			actor = 9600010,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你又一次在我需要的时候，出现在了我的身边……",
 			typewriter = {
@@ -1762,12 +1762,12 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
-			nameColor = "#A9F548FF",
 			factiontag = "飓风船团",
 			dir = 1,
 			blackBg = true,
+			actor = 9600010,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不论有什么危险，我们都会一起面对的，对吧……？",
 			typewriter = {
@@ -1806,8 +1806,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "意识坠落到了谷底，耳畔的呢喃亦随之消失。",
@@ -1817,8 +1817,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "在意识消散的最后一刻——",
@@ -1828,8 +1828,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "——似乎感受到了一阵清甜的回甘。",
@@ -1839,14 +1839,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

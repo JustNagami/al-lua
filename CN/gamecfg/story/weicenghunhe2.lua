@@ -1,13 +1,13 @@
 return {
-	id = "WEICENGHUNHE2",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WEICENGHUNHE2",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			stopbgm = true,
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "数日前，前往巴拿马要塞的支援舰队在发出了一封增援请求的电文后便失去了联络.",
@@ -21,8 +21,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "NY司令部紧急组织了调查舰队前往要塞驻扎，同时寻找失联舰队的踪迹.",
 			typewriter = {
@@ -35,15 +35,15 @@ return {
 			}
 		},
 		{
-			say = "巴拿马要塞东侧·外海",
 			side = 2,
 			bgName = "bg_banama_1",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "hunhe-story",
+			say = "巴拿马要塞东侧·外海",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -68,11 +68,11 @@ return {
 			}
 		},
 		{
-			actor = 103240,
 			side = 2,
 			bgName = "bg_banama_1",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 103240,
+			nameColor = "#a9f548",
 			say = "哇哦，这就是传说中的巴拿马要塞？！实际到这里来还是第一次…看上去真壮观啊！",
 			typewriter = {
 				speed = 0.05,
@@ -84,8 +84,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -97,8 +97,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			nameColor = "#a9f548",
 			say = "布莱默顿一直在大西洋内活跃，没有路过这里的经历吧。",
 			typewriter = {
@@ -130,8 +130,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 106550,
 			dir = 1,
+			actor = 106550,
 			nameColor = "#a9f548",
 			say = "尤其是对于后勤运输系统来说，简直可以称作枢纽通道哦。",
 			typewriter = {
@@ -163,8 +163,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 103240,
 			dir = 1,
+			actor = 103240,
 			nameColor = "#a9f548",
 			say = "哎？原来只知道这里很重要，没想到这么厉害啊！开始期待起来在这里的驻防生活了~",
 			typewriter = {
@@ -177,8 +177,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -187,15 +187,15 @@ return {
 			}
 		},
 		{
-			actor = 107090,
 			side = 2,
 			bgName = "bg_banama_1",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 107090,
+			nameColor = "#a9f548",
 			say = "唔…都快到要塞了，一路上别说塞壬了连点战斗的痕迹都没有发现。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -239,8 +239,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			nameColor = "#a9f548",
 			say = "埃塞克斯，她们会不会是被卷入镜面海域迷航了？",
 			typewriter = {
@@ -272,8 +272,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 106550,
 			dir = 1,
+			actor = 106550,
 			nameColor = "#a9f548",
 			say = "根据记录，在失踪当日附近航线上的运输舰队也没有汇报任何有关塞壬袭击造成损失或者运输舰失联的情况。",
 			typewriter = {
@@ -305,8 +305,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			nameColor = "#a9f548",
 			say = "遭遇海雾，然后通讯系统和导航系统全都发生故障，最后误入塞壬聚集的海域…不会有这么倒霉的迷航理由吧，啊哈哈。",
 			typewriter = {
@@ -338,8 +338,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 107060,
 			dir = 1,
+			actor = 107060,
 			nameColor = "#a9f548",
 			say = "没，目前为止什么发现都没有，反而总感觉平静的有点反常。",
 			typewriter = {
@@ -355,8 +355,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 107060,
 			dir = 1,
+			actor = 107060,
 			nameColor = "#a9f548",
 			say = "就算现在看起来一切正常也不能掉以轻心，巴尔的摩她们是不会无缘无故发来警告的。",
 			typewriter = {

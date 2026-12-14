@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026风帆四期 雾霭回廊 我方debuff",
 	init_effect = "",
+	name = "2026风帆四期 雾霭回廊 我方debuff",
+	time = 0,
 	stack = 1,
 	id = 201926,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = -300
+				number = -300,
+				attr = "attackRating"
 			}
 		}
 	}

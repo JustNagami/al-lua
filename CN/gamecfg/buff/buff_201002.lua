@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024匹兹堡活动 EX BOSS本体监听",
 	time = 0,
-	color = "yellow",
+	name = "2024匹兹堡活动 EX BOSS本体监听",
+	init_effect = "",
+	id = 201002,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201002,
+	color = "yellow",
 	icon = 201002,
 	last_effect = "",
 	effect_list = {
@@ -37,8 +37,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201004,
-				target = "TargetSelf",
-				time = 0.1
+				time = 0.1,
+				target = "TargetSelf"
 			}
 		},
 		{

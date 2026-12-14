@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
-			say = "我躺在柔软干净的病床上，疲倦席卷全身，昏昏欲睡。",
 			bgm = "theme-room-rosy",
+			say = "我躺在柔软干净的病床上，疲倦席卷全身，昏昏欲睡。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,12 +35,12 @@ return {
 			}
 		},
 		{
-			actor = 102341,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_309",
 			hidePainting = true,
 			dir = 1,
-			side = 2,
+			actor = 102341,
 			actorName = "？？？",
 			say = "嘿咻——",
 			typewriter = {
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "伴随着一声嘟囔，我身下的床也震动了几下。",
 			typewriter = {
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "我睁开双眼，看向了动静的源头。",
 			typewriter = {
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "圣塔菲保持着鬼鬼祟祟的爬床姿势，脸上挂着被当场抓获的尴尬神色。",
 			typewriter = {
@@ -214,8 +214,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "得到了我的应允，圣塔菲眼中的紧张感渐渐褪去，取而代之的是轻快的笑意。",
 			typewriter = {
@@ -224,8 +224,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "她抱着枕头挨着我坐下，眨巴着双眼，目光在我身上游走。",
 			typewriter = {
@@ -257,8 +257,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "圣塔菲双手撑在床上，神秘兮兮地轻声说话。",
 			typewriter = {
@@ -306,8 +306,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "咚——！",
 			typewriter = {
@@ -316,8 +316,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "病房外突然传来一声闷响。",
 			typewriter = {
@@ -329,8 +329,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_309",
-			actor = 102341,
 			dir = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
 			say = "哇呀——！侦探救我！！",
 			typewriter = {
@@ -339,8 +339,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -349,8 +349,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "圣塔菲原地弹起，扑进我的怀里，紧紧抓住我的衣襟。",
 			typewriter = {
@@ -373,8 +373,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_309",
-			actor = 102341,
 			dir = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
 			say = "等等！电影里这种时候一个人出门看的人不会有好下场的！",
 			typewriter = {
@@ -392,9 +392,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_309",
-			actor = 102341,
 			dir = 1,
 			optionFlag = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
 			say = "突然好有说服力……",
 			typewriter = {
@@ -406,9 +406,9 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_309",
-			actor = 102341,
 			dir = 1,
 			optionFlag = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
 			say = "那等等……如果你是主角，那被你留下的我岂不是会很危险？！",
 			typewriter = {
@@ -420,9 +420,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_309",
-			actor = 102341,
 			dir = 1,
 			optionFlag = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
 			say = "我、我陪你去……！",
 			typewriter = {
@@ -431,8 +431,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			optionFlag = 1,
 			say = "圣塔菲手忙脚乱地起身，紧紧抱住我的胳膊。",
@@ -445,9 +445,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_309",
-			actor = 102341,
 			dir = 1,
 			optionFlag = 1,
+			actor = 102341,
 			nameColor = "#A9F548FF",
 			say = "好了~走吧！",
 			typewriter = {
@@ -458,9 +458,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_309",
 			actor = 102341,
-			dir = 1,
 			nameColor = "#A9F548FF",
 			say = "呼~什么嘛，原来只是块破黑板从墙上掉下来了~！",
 			typewriter = {
@@ -468,17 +468,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -486,8 +486,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "确认走廊无事发生后，与圣塔菲回到了病房。",
 			typewriter = {
@@ -496,8 +496,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "她嘴上说得轻快，却一直抱着我的手臂没有放开。",
 			typewriter = {
@@ -506,8 +506,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "我一上床，她就再次钻进了我的怀里，身体还在轻轻地发颤。",
 			typewriter = {
@@ -516,8 +516,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "直到过了一阵，她的身体才渐渐放松了下来。",
 			typewriter = {
@@ -526,8 +526,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "“好了伤疤忘了疼”的特质开始毫无保留地显露出来。",
 			typewriter = {
@@ -574,8 +574,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_309",
 			say = "少女紧紧抱住我，笑着将头埋在我的胸口。",
 			typewriter = {

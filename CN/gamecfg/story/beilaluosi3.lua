@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "BEILALUOSI3",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "BEILALUOSI3",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"飒爽之白\n\n<size=45>三 Welcome to 港区！</size>",
@@ -17,17 +17,17 @@ return {
 			}
 		},
 		{
-			actor = 705040,
-			side = 2,
 			bgName = "star_level_bg_107",
-			nameColor = "#a9f548",
+			side = 2,
 			dir = 1,
 			bgmDelay = 2,
-			say = "За здоровье！干杯！",
 			bgm = "story-1",
+			actor = 705040,
+			nameColor = "#a9f548",
+			say = "За здоровье！干杯！",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -52,8 +52,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -62,11 +62,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "star_level_bg_107",
-			actorName = "大家",
 			dir = 1,
+			actorName = "大家",
 			say = "干杯！",
 			effects = {
 				{
@@ -95,9 +95,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_107",
+			dir = 1,
 			say = "结束了一天的工作，给北方联合的伙伴们开了场欢迎会。",
 			effects = {
 				{
@@ -118,8 +118,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_107",
-			actor = 705040,
 			dir = 1,
+			actor = 705040,
 			nameColor = "#a9f548",
 			say = "感谢你的支持，指挥官同志。",
 			typewriter = {
@@ -151,8 +151,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_107",
-			actor = 705040,
 			dir = 1,
+			actor = 705040,
 			nameColor = "#a9f548",
 			say = "本来以为抽到大奖是赚到，没想到却因此整了个更大的应酬出来啊。",
 			typewriter = {
@@ -165,9 +165,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_107",
+			dir = 1,
 			say = "{namecode:98}抽奖活动里的一等奖，原来是张宴会的优惠券。",
 			typewriter = {
 				speed = 0.05,
@@ -182,8 +182,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_107",
-			actor = 705040,
 			dir = 1,
+			actor = 705040,
 			nameColor = "#a9f548",
 			say = "洪亮她们就算努力拿到了这个，也没有什么用的机会啊。",
 			typewriter = {
@@ -199,8 +199,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_107",
-			actor = 701070,
 			dir = 1,
+			actor = 701070,
 			nameColor = "#a9f548",
 			say = "嗯，是这样呢…我们买的时候也不知道一等奖到底有什么就是了。",
 			typewriter = {
@@ -216,8 +216,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_107",
-			actor = 705040,
 			dir = 1,
+			actor = 705040,
 			nameColor = "#a9f548",
 			say = "……你们不会连是什么都不知道就一口气买了几十张吧？",
 			typewriter = {
@@ -233,8 +233,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_107",
-			actor = 701080,
 			dir = 1,
+			actor = 701080,
 			nameColor = "#a9f548",
 			say = "看、看到“就剩几张”的告示就忍不住…><",
 			typewriter = {
@@ -247,9 +247,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_107",
+			dir = 1,
 			say = "好像在不知不觉中做了件好事(?)的样子",
 			typewriter = {
 				speed = 0.05,
@@ -261,15 +261,15 @@ return {
 			}
 		},
 		{
-			actor = 705040,
 			side = 2,
 			bgName = "star_level_bg_107",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 705040,
+			nameColor = "#a9f548",
 			say = "好啦，洪亮她们走了，我这得跟指挥官同志道个歉才行呢。没想到最后变成得开个规模这么大的宴会。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -297,8 +297,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_107",
-			actor = 705040,
 			dir = 1,
+			actor = 705040,
 			nameColor = "#a9f548",
 			say = "“贝拉罗斯啊，性格上来说，偶尔会有些我行我素”，经常被这么说呢。",
 			typewriter = {
@@ -314,8 +314,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_107",
-			actor = 705040,
 			dir = 1,
+			actor = 705040,
 			nameColor = "#a9f548",
 			say = "要拿什么比喻的话…难以驯服的桀骜之马？给指挥官同志多少会带来些麻烦…你又是怎么想的呢，指挥官同志？",
 			typewriter = {
@@ -328,9 +328,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_107",
+			dir = 1,
 			say = "确实，从她上任秘书舰的第一天就被吓了一跳……",
 			typewriter = {
 				speed = 0.05,
@@ -342,9 +342,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_107",
+			dir = 1,
 			say = "不过既然结果是好的，就没有必要去刻意压制她的自主性。最多是注意下别让她做过头了就好。",
 			typewriter = {
 				speed = 0.05,

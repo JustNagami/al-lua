@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"港区时尚特刊：新春合集[1]\n\n<size=45>腾龙新春宴</size>",
@@ -14,23 +14,23 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_165",
 			hidePaintObj = true,
-			say = "跨年宴的会场中，一位少女此刻正坐立难安。",
 			bgm = "main-chunjie3",
+			say = "跨年宴的会场中，一位少女此刻正坐立难安。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 501051,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501051,
 			nameColor = "#A9F548FF",
 			live2d = "mail",
 			say = "好担心……好担心……",
@@ -44,11 +44,11 @@ return {
 			}
 		},
 		{
-			actor = 501051,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501051,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "呜……好担心啊————！",
@@ -84,14 +84,14 @@ return {
 			}
 		},
 		{
-			live2d = "touch",
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_165",
 			dir = 1,
 			optionFlag = 1,
 			actor = 501051,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "touch",
 			say = "不太好！",
 			painting = {
 				alpha = 0.3,
@@ -103,14 +103,14 @@ return {
 			}
 		},
 		{
-			live2d = true,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_165",
 			dir = 1,
 			optionFlag = 2,
 			actor = 501051,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = true,
 			say = "我今天根本就没进厨房！！！",
 			painting = {
 				alpha = 0.3,
@@ -122,11 +122,11 @@ return {
 			}
 		},
 		{
-			actor = 501051,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501051,
 			nameColor = "#A9F548FF",
 			live2d = "main3",
 			say = "今天一大早大家就把我按在了厨房的外面，不许我进去。说要给我一个惊喜……",
@@ -140,11 +140,11 @@ return {
 			}
 		},
 		{
-			actor = 501051,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501051,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "但……啊啊啊啊啊——我好担心啊！",
@@ -158,11 +158,11 @@ return {
 			}
 		},
 		{
-			actor = 501051,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501051,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "我之前备的菜……平海和宁海能不能做？",
@@ -176,11 +176,11 @@ return {
 			}
 		},
 		{
-			actor = 501051,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501051,
 			nameColor = "#A9F548FF",
 			live2d = "mission_complete",
 			say = "万一做错了怎么办？",
@@ -194,11 +194,11 @@ return {
 			}
 		},
 		{
-			actor = 501051,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501051,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "还有，每个人的口味都不一样，万一……",
@@ -212,8 +212,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_165",
 			hidePaintObj = true,
 			say = "少女不停地想象着厨房里可能会发生的意外事件，整个人散发出浓浓的焦虑气息。",
@@ -223,11 +223,11 @@ return {
 			}
 		},
 		{
-			actor = 501051,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501051,
 			nameColor = "#A9F548FF",
 			live2d = "headtouch",
 			say = "不行！我要去看看！",
@@ -319,11 +319,11 @@ return {
 			}
 		},
 		{
-			actor = 501051,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501051,
 			nameColor = "#A9F548FF",
 			live2d = "expedition",
 			say = "老实说，我完全没搞清楚这两句话的逻辑关系！",
@@ -337,11 +337,11 @@ return {
 			}
 		},
 		{
-			actor = 501051,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501051,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "不过既然指挥官这么说了……那我就吃一个好了。",
@@ -355,11 +355,11 @@ return {
 			}
 		},
 		{
-			actor = 501051,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501051,
 			nameColor = "#A9F548FF",
 			live2d = "main1",
 			say = "……唔唔唔……",
@@ -379,11 +379,11 @@ return {
 			}
 		},
 		{
-			actor = 501051,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501051,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "这面皮！这肉馅！虽然有点不甘心，但是平海她们做的包子真的很好吃！",
@@ -409,11 +409,11 @@ return {
 			}
 		},
 		{
-			actor = 501051,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501051,
 			nameColor = "#A9F548FF",
 			live2d = "main1",
 			say = "……唔唔唔……",
@@ -427,11 +427,11 @@ return {
 			}
 		},
 		{
-			actor = 501051,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501051,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "鲜嫩肥美……是不是用了我准备的上等花雕？酱油的配比也恰到好处！",
@@ -493,9 +493,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_165",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "从螃蟹堆中再次抬起头时，龙武的身影消失了。",
 			typewriter = {
@@ -503,17 +503,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -531,8 +531,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_165",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -543,8 +543,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_165",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -555,8 +555,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_165",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -567,27 +567,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_165",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_165",
 			say = "很快，晚宴的最后一道菜——春卷，已经上桌。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -595,8 +595,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_165",
 			hidePaintObj = true,
 			say = "看来今天拖住龙武的任务已经顺利完成了。",
@@ -606,11 +606,11 @@ return {
 			}
 		},
 		{
-			actor = 501051,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501051,
 			nameColor = "#A9F548FF",
 			live2d = "mission_complete",
 			say = "指挥官，过年一定要吃春卷！快尝尝~",
@@ -624,8 +624,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_165",
 			hidePaintObj = true,
 			say = "将春卷放入口中咀嚼两下后，立刻感受到了一股难以言说的火辣感。",
@@ -649,11 +649,11 @@ return {
 			}
 		},
 		{
-			actor = 501051,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501051,
 			nameColor = "#A9F548FF",
 			live2d = "expedition",
 			say = "哈哈哈~辣就对了！",
@@ -667,11 +667,11 @@ return {
 			}
 		},
 		{
-			actor = 501051,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501051,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "这是我刚溜进厨房做的！新鲜出炉的爆辣春卷！",
@@ -688,10 +688,10 @@ return {
 			portrait = 501060,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "虎贲",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "爆辣？",
 			painting = {
 				alpha = 0.3,
@@ -706,10 +706,10 @@ return {
 			portrait = 501060,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "虎贲",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………啊！姐姐，你怎么吃了这么多醉蟹啊！",
 			painting = {
 				alpha = 0.3,
@@ -724,10 +724,10 @@ return {
 			portrait = 501060,
 			side = 2,
 			bgName = "star_level_bg_165",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "虎贲",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，姐姐喝醉了之后去做菜的话，做出来的全都是爆辣口味的啊！",
 			painting = {
 				alpha = 0.3,

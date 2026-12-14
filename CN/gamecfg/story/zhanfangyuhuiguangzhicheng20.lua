@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 0,
 			side = 2,
+			blackBg = true,
+			bgm = "story-startravel",
+			actor = 0,
 			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "这里是……之前的那片空间。",
-			blackBg = true,
-			bgm = "story-startravel",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			blackBg = true,
 			say = "无垠、广袤、虚无，方位与时间似乎在此处失去了意义。",
 			typewriter = {
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			blackBg = true,
 			say = "蓝色的清泉依然包裹着我的意识，让它不至于在此消散。",
 			typewriter = {
@@ -74,9 +74,9 @@ return {
 			expression = 2,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "？？？",
 			say = "……你又来了。",
 			painting = {
@@ -115,12 +115,12 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
-			blackBg = true,
 			side = 2,
-			dir = 1,
 			optionFlag = 1,
+			dir = 1,
+			blackBg = true,
+			actor = 9705050,
 			actorName = "？？？",
 			say = "这个问题没有意义。",
 			painting = {
@@ -133,12 +133,12 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
-			blackBg = true,
 			side = 2,
-			dir = 1,
 			optionFlag = 2,
+			dir = 1,
+			blackBg = true,
+			actor = 9705050,
 			actorName = "？？？",
 			say = "虚无。",
 			painting = {
@@ -151,12 +151,12 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
-			blackBg = true,
 			side = 2,
-			dir = 1,
 			optionFlag = 3,
+			dir = 1,
+			blackBg = true,
+			actor = 9705050,
 			actorName = "？？？",
 			say = "嗯。",
 			painting = {
@@ -172,9 +172,9 @@ return {
 			expression = 2,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "？？？",
 			say = "该我提问了。",
 			painting = {
@@ -190,9 +190,9 @@ return {
 			expression = 4,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "？？？",
 			say = "你知道么，此前之景只为虚像。",
 			painting = {
@@ -208,9 +208,9 @@ return {
 			expression = 2,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "？？？",
 			say = "一切已成定局，如过往云烟，注定消散。",
 			painting = {
@@ -237,9 +237,9 @@ return {
 			expression = 4,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "？？？",
 			say = "既知如此，何必苦苦挣扎，在痛苦中迎来毁灭？",
 			painting = {
@@ -252,12 +252,12 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
+			actorName = "？？？",
 			say = "你做这一切，有什么意义？",
 			painting = {
 				alpha = 0.3,
@@ -324,12 +324,12 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
+			actorName = "？？？",
 			say = "……你的回答，我收到了。",
 			painting = {
 				alpha = 0.3,
@@ -344,9 +344,9 @@ return {
 			expression = 4,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "？？？",
 			say = "……你对于改变既定的现实，还心存幻想。",
 			painting = {
@@ -395,9 +395,9 @@ return {
 			expression = 3,
 			side = 2,
 			nameColor = "#BDBDBD",
-			actor = 9705050,
 			dir = 1,
 			blackBg = true,
+			actor = 9705050,
 			actorName = "？？？",
 			say = "……答案是“做徒劳无功的事”？",
 			painting = {
@@ -498,27 +498,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "star_level_bg_103",
-			say = "光芒消散后，映入眼帘的是一片斑驳树影。",
 			bgm = "story-2",
+			nameColor = "#5CE6FF",
+			say = "光芒消散后，映入眼帘的是一片斑驳树影。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -532,8 +532,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_103",
 			hidePaintObj = true,
 			say = "温暖的阳光自叶片的空隙间洒下，伴随着花香与鸟鸣声，此处是一片祥和之地。",
@@ -543,8 +543,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_103",
 			hidePaintObj = true,
 			say = "长椅子上，我与一位少女同向而坐。在我们的中间，放置着一盒精致的点心。",
@@ -557,10 +557,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_103",
-			actorName = "罗德尼",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "罗德尼",
 			hidePaintObj = true,
 			say = "嗯……这里真是个好地方啊。",
 			painting = {
@@ -588,10 +588,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_103",
-			actorName = "罗德尼",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "罗德尼",
 			hidePaintObj = true,
 			say = "为什么要问我？",
 			painting = {
@@ -604,13 +604,13 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
-			bgName = "star_level_bg_103",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "罗德尼",
 			side = 2,
+			bgName = "star_level_bg_103",
+			dir = 1,
+			actor = 9705050,
+			actorName = "罗德尼",
+			hidePaintObj = true,
 			say = "这里不是自你内心之中呈现出的光景么？",
 			painting = {
 				alpha = 0.3,
@@ -625,10 +625,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_103",
-			actorName = "罗德尼",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "罗德尼",
 			hidePaintObj = true,
 			say = "由你的内心所诠释的「终结」。",
 			painting = {
@@ -665,13 +665,13 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
-			bgName = "star_level_bg_103",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "罗德尼",
 			side = 2,
+			bgName = "star_level_bg_103",
+			dir = 1,
+			actor = 9705050,
+			actorName = "罗德尼",
+			hidePaintObj = true,
 			say = "……但是我明白了。",
 			painting = {
 				alpha = 0.3,
@@ -686,10 +686,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_103",
-			actorName = "罗德尼",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "罗德尼",
 			hidePaintObj = true,
 			say = "呵呵……去吧。",
 			painting = {
@@ -705,10 +705,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_103",
-			actorName = "罗德尼",
+			nameColor = "#BDBDBD",
 			dir = 1,
 			actor = 9705050,
-			nameColor = "#BDBDBD",
+			actorName = "罗德尼",
 			hidePaintObj = true,
 			say = "回到你的战场之上，进行那徒劳的抗争吧——",
 			painting = {
@@ -723,9 +723,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_white",
-			nameColor = "#BDBDBD",
 			dir = 1,
+			nameColor = "#BDBDBD",
+			bgName = "bg_white",
 			actor = 9705050,
 			actorName = "罗德尼",
 			say = "我会一直注视着你的，「指挥官」。",
@@ -738,17 +738,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0

@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "igniteReduce",
-				number = 500
+				number = 500,
+				attr = "igniteReduce"
 			}
 		},
 		{
@@ -23,8 +23,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "damageReduceFromAmmoType_3",
-				number = 0.05
+				number = 0.05,
+				attr = "damageReduceFromAmmoType_3"
 			}
 		}
 	},
@@ -36,8 +36,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = 500
+					number = 500,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -46,32 +46,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_3",
-					number = 0.05
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "igniteReduce",
-					number = 610
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "damageReduceFromAmmoType_3",
-					number = 0.061
+					number = 0.05,
+					attr = "damageReduceFromAmmoType_3"
 				}
 			}
 		}
@@ -84,8 +60,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = 720
+					number = 610,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -94,8 +70,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_3",
-					number = 0.072
+					number = 0.061,
+					attr = "damageReduceFromAmmoType_3"
 				}
 			}
 		}
@@ -108,8 +84,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = 830
+					number = 720,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -118,8 +94,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_3",
-					number = 0.083
+					number = 0.072,
+					attr = "damageReduceFromAmmoType_3"
 				}
 			}
 		}
@@ -132,8 +108,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = 940
+					number = 830,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -142,8 +118,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_3",
-					number = 0.094
+					number = 0.083,
+					attr = "damageReduceFromAmmoType_3"
 				}
 			}
 		}
@@ -156,8 +132,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = 1050
+					number = 940,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -166,8 +142,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_3",
-					number = 0.105
+					number = 0.094,
+					attr = "damageReduceFromAmmoType_3"
 				}
 			}
 		}
@@ -180,8 +156,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = 1160
+					number = 1050,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -190,8 +166,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_3",
-					number = 0.116
+					number = 0.105,
+					attr = "damageReduceFromAmmoType_3"
 				}
 			}
 		}
@@ -204,8 +180,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = 1270
+					number = 1160,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -214,8 +190,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_3",
-					number = 0.127
+					number = 0.116,
+					attr = "damageReduceFromAmmoType_3"
 				}
 			}
 		}
@@ -228,8 +204,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = 1380
+					number = 1270,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -238,8 +214,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_3",
-					number = 0.138
+					number = 0.127,
+					attr = "damageReduceFromAmmoType_3"
 				}
 			}
 		}
@@ -252,8 +228,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteReduce",
-					number = 1500
+					number = 1380,
+					attr = "igniteReduce"
 				}
 			},
 			{
@@ -262,15 +238,39 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageReduceFromAmmoType_3",
-					number = 0.15
+					number = 0.138,
+					attr = "damageReduceFromAmmoType_3"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 1500,
+					attr = "igniteReduce"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 0.15,
+					attr = "damageReduceFromAmmoType_3"
+				}
+			}
+		}
+	},
 	name = "",
 	init_effect = "jinengchufablue",
+	time = 0,
 	picture = "",
 	desc = "高爆弹、点燃减伤",
 	stack = 1,

@@ -7,8 +7,8 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				convertRate = 0.2,
 				effect = "Shield_mojiaduoer",
+				convertRate = 0.2,
 				exhaust_remove = 1,
 				srcTag = {
 					"MJDESLOW"
@@ -39,14 +39,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 17957,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 17957,
+	color = "red",
 	icon = 17950,
 	last_effect = ""
 }

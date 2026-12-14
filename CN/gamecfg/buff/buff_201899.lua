@@ -1,7 +1,7 @@
 return {
-	time = 25,
-	name = "2026年信标BOSS 萨拉托加meta 护甲切换",
 	init_effect = "",
+	name = "2026年信标BOSS 萨拉托加meta 护甲切换",
+	time = 25,
 	stack = 1,
 	id = 201899,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "armorType",
-				number = 1
+				number = 1,
+				attr = "armorType"
 			}
 		}
 	}

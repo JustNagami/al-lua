@@ -1,22 +1,22 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "FUXIANGXIANZUOZHAN14",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "FUXIANGXIANZUOZHAN14",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 307050,
-			side = 2,
 			bgName = "bg_fuxiangxian_2",
-			nameColor = "#a9f548",
+			side = 2,
 			dir = 1,
-			say = "{namecode:96}，这些棋子的飞机稍微有点难缠……！战斗力不错，组织也很严密……总之我继续尝试打乱它们的阵型！",
 			bgm = "xinnong-2",
+			actor = 307050,
+			nameColor = "#a9f548",
+			say = "{namecode:96}，这些棋子的飞机稍微有点难缠……！战斗力不错，组织也很严密……总之我继续尝试打乱它们的阵型！",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -41,11 +41,11 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "bg_fuxiangxian_2",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 307060,
+			nameColor = "#a9f548",
 			say = "不要勉强，{namecode:95}姐！舰载机数量上我们有优势，分割之后多打少消灭它们！",
 			typewriter = {
 				speed = 0.05,
@@ -57,8 +57,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -134,8 +134,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_fuxiangxian_2",
-			actor = 304010,
 			dir = 1,
+			actor = 304010,
 			nameColor = "#a9f548",
 			say = "{namecode:95}，{namecode:96}也许我们遇到的不止塞壬舰队这么简单的问题……我们真的还在预定航线上么？",
 			typewriter = {
@@ -183,8 +183,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_fuxiangxian_2",
-			actor = 304010,
 			dir = 1,
+			actor = 304010,
 			nameColor = "#a9f548",
 			say = "嗯……周边的海域给我一种很陌生的感觉。虽然镜面海域本身会干扰判断，但是周边陆续出现的小岛……这绝对不是我当时从欧罗巴返回重樱的航线……",
 			typewriter = {
@@ -197,11 +197,11 @@ return {
 			}
 		},
 		{
-			actor = 305020,
 			side = 2,
 			bgName = "bg_fuxiangxian_2",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 305020,
+			nameColor = "#a9f548",
 			say = "呜……居然迷航和遭遇塞壬二者全中了么……！",
 			typewriter = {
 				speed = 0.05,
@@ -213,8 +213,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -226,8 +226,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_fuxiangxian_2",
-			actor = 304010,
 			dir = 1,
+			actor = 304010,
 			nameColor = "#a9f548",
 			say = "综合现有信息，我们也许大幅偏离航线进入了某处塞壬严格守卫的试验场。在补给有限敌情不明的情况下，我建议进行避战，尽快撤离。",
 			typewriter = {
@@ -275,8 +275,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_fuxiangxian_2",
-			actor = 304010,
 			dir = 1,
+			actor = 304010,
 			nameColor = "#a9f548",
 			say = "重点留意一下岛屿的方位和标志性地理环境，我们需要尽快确定当前所处的方位。",
 			typewriter = {
@@ -305,12 +305,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "bg_fuxiangxian_2",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 307060,
+			nameColor = "#a9f548",
 			say = "前锋舰队取消侦察任务立即返回，舰队调整航向，做好撤离准备！",
 			typewriter = {
 				speed = 0.05,

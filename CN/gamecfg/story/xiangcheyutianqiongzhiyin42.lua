@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "battle-eagleunion",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,19 +28,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_guild_blue_n",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_guild_blue_n",
 			say = "「天穹帷幕」事件结束后，我立刻返回了鸢尾教国。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "由于之前在「美好世界」中得到的情报优势，加之各阵营再次对X的威胁有了直观认识。",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "新一轮联盟合并会议的协商出奇的顺利。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "终于——在三个月后，无尽的会议迎来了终结。",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "分裂的联盟，于今日再次统一——",
@@ -92,30 +92,30 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦II",
-			bgName = "bg_tianqiong_cg17",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "两条道路，合二为一",
+			bgName = "bg_tianqiong_cg17",
 			bgm = "battle-newwind",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "两条道路，合二为一",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦II",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦II",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -149,8 +149,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦II",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -162,8 +162,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦II",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -175,8 +175,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦II",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -188,8 +188,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦II",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦II",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -214,8 +214,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦II",
+			side = 2,
 			bgName = "bg_tianqiong_cg17",
 			hidePaintObj = true,
 			dir = 1,
@@ -227,27 +227,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_guild_blue_n",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_guild_blue_n",
 			say = "主席台上传来了似曾相识的演讲。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "但是与记忆中不同的演讲人，已经略有不同的演讲词都在证明着，眼前的景象不是又一个被编织的美好世界。",
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "而是现实——一个所有人凭借自己的力量抵达的现实。",
@@ -277,8 +277,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "所以这一次，我选择登上了主席台。",
@@ -288,8 +288,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "以，且只以碧蓝航线的指挥官的身份总结过去，展望未来，为这场会议画上一个圆满的句号。",
@@ -299,9 +299,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg3",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_tianqiong_cg3",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -310,17 +310,17 @@ return {
 				200
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -354,9 +354,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg3",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_tianqiong_cg3",
 			spacing = 30,
 			rectMargin = {
 				100,

@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "battle-thehierophantv",
+			soundeffect = "event:/ui/dalei",
 			side = 2,
 			bgName = "bg_xingguangcheng_3",
+			bgm = "battle-thehierophantv",
 			nameColor = "#A9F548FF",
 			shakeTime = 2,
 			say = "轰隆隆隆————",
-			soundeffect = "event:/ui/dalei",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -25,8 +25,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "海洛芬特和好人理查德的军团无情碰撞着。",
 			typewriter = {
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "双方的冲突从海面直至天空，甚至空间本身都泛起了涟漪。",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_3",
 			say = "我与D小姐和本宁顿一行人固守着一个靠近陆地的角落，静候着大战的结果。",
 			typewriter = {
@@ -108,8 +108,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_xingguangcheng_3",
-			actor = 107200,
 			dir = 1,
+			actor = 107200,
 			nameColor = "#A9F548FF",
 			say = "安蒂克丝……没听说过！",
 			typewriter = {

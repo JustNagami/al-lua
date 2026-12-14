@@ -1,12 +1,12 @@
 return {
-	id = "W1254",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W1254",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "正在进行搜寻作业的指挥喵随同舰队一起撤离了，搜寻结束。",
 			typewriter = {
 				speed = 0.05,

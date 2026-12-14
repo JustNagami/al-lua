@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
+			bgm = "theme-weimu",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "索菲亚口中的住处并非指宾馆，而是其停泊在军港中的理事会第5特遣舰队旗舰「卡拉布里亚之骄傲」号。",
-			bgm = "theme-weimu",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,8 +22,8 @@ return {
 				3
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -31,8 +31,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "在船舱内，我见到了被意外卷入至此的海伦娜。",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "她虽然有些惊慌，但总体保持了冷静，在回答完索菲亚的提问后就一直安静地在船舱里等我。",
@@ -65,8 +65,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "或许要归功于这段时间的怪事频发，她的经历也变得丰富起来了吧。",
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "索菲亚还说了一件事，在她的调查中，这个世界里的「海伦娜」，就是特指我眼前的海伦娜。",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "这件事的意义不言而明。",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "在这个完美的未来中——创造这一切的海伦娜·META并不存在于其中。",
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "她在某个更高的层次注视着这一切，而这一切美好又与她全然无关。",
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "或许这就是她不得不把另一个自己卷入的原因。",
@@ -144,27 +144,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_306",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_306",
 			say = "明日，来到安克雷奇的第七日午夜，就是异常天象的出现时间，也是理事会执行计划的时间点。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "索菲亚和我都认为，这个时间点一定有意义。",
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "这个汇集了各方的重要事件，或许就是海伦娜·META刻意设定的。",
@@ -194,8 +194,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "虽然不知道她的本来意图，但是……这或许是一次能够主动联系上她的机会。",
@@ -208,10 +208,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900407,
 			actorName = "索菲亚",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "分头行动。你去找安洁，我去找奥斯塔。",
 			typewriter = {
 				speed = 0.05,
@@ -222,10 +222,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 900407,
 			actorName = "索菲亚",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不论如何，所有人都应该知道真相……然后做出一个选择。",
 			typewriter = {
 				speed = 0.05,
@@ -233,12 +233,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_580",
+			bgm = "story-weimu-link",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "前往山间别墅的途中，企业·META和埃塞克斯·META静静站在山道上。",
-			bgm = "story-weimu-link",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -248,17 +248,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "她们已经在此恭候多时了。",
@@ -618,11 +618,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_580",
-			actor = 900406,
 			dir = 1,
+			bgm = "battle-ashes-theme",
+			actor = 900406,
 			nameColor = "#FFC960",
 			say = "……呵，呵呵……",
-			bgm = "battle-ashes-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -639,17 +639,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -660,8 +660,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_580",
-			actor = 900406,
 			dir = 1,
+			actor = 900406,
 			nameColor = "#FFC960",
 			say = "你们为什么如此自私……总是如此自私！",
 			typewriter = {
@@ -701,8 +701,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "随着埃塞克斯·META的精神状况突然恶化，她的身边开始聚集起逐渐凝实的黑色气息。",
@@ -715,9 +715,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这是……META化侵蚀？！",
 			typewriter = {
 				speed = 0.05,
@@ -759,9 +759,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……什么？！",
 			typewriter = {
 				speed = 0.05,
@@ -774,12 +774,12 @@ return {
 			}
 		},
 		{
-			actor = 900072,
 			nameColor = "#FFC960",
-			bgName = "star_level_bg_580",
-			hidePaintObj = true,
-			actorName = "企业·META",
 			side = 2,
+			bgName = "star_level_bg_580",
+			actor = 900072,
+			actorName = "企业·META",
+			hidePaintObj = true,
 			say = "总之，你先冷静下来！",
 			typewriter = {
 				speed = 0.05,
@@ -792,12 +792,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_580",
+			bgm = "story-weimu-link",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "企业不知道启动了什么设备，周围的META化侵蚀瞬间消失了，埃塞克斯也昏睡了过去。",
-			bgm = "story-weimu-link",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -809,17 +809,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -827,8 +827,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "这个突发事件携带着巨量的信息破坏了眼前的氛围，我和企业一时间相顾无言。",
@@ -916,27 +916,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_580",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_580",
 			say = "勉强找了个借口后，企业头也不回地离开了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -944,8 +944,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "山道上只剩下了自始至终一直陪在我身边，纵使面对企业的威压也没分毫退缩的列克星敦。",
@@ -955,8 +955,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_580",
 			hidePaintObj = true,
 			say = "我可以坦然面对企业的质问，但是面对因此重获新生的她……",
@@ -982,10 +982,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘘——我们之间无须说这些。",
 			typewriter = {
 				speed = 0.05,
@@ -996,10 +996,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不论你做什么决定我都支持你。",
 			typewriter = {
 				speed = 0.05,
@@ -1010,10 +1010,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_580",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "走吧~现在才到半山腰呢~",
 			typewriter = {
 				speed = 0.05,

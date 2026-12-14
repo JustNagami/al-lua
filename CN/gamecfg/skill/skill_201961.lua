@@ -1,8 +1,8 @@
 return {
-	id = 201961,
-	name = "2026信标BOSS 可怖meta 高速咏唱消耗印记",
 	cd = 0,
+	name = "2026信标BOSS 可怖meta 高速咏唱消耗印记",
 	painting = 0,
+	id = 201961,
 	effect_list = {
 		{
 			target_choise = "TargetSelf",

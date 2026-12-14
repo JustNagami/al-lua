@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatioByCannon",
-				number = -0.01
+				number = -0.01,
+				attr = "injureRatioByCannon"
 			}
 		}
 	},
@@ -28,8 +28,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.01
+					number = -0.01,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -43,8 +43,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.02
+					number = -0.02,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -58,8 +58,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.03
+					number = -0.03,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -73,8 +73,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.04
+					number = -0.04,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -88,8 +88,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.05
+					number = -0.05,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -103,8 +103,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.06
+					number = -0.06,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -118,8 +118,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.07
+					number = -0.07,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -133,8 +133,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.08
+					number = -0.08,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -148,8 +148,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.09
+					number = -0.09,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -163,21 +163,21 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.1
+					number = -0.1,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
 	},
-	desc_get = "炮击减伤",
 	name = "",
 	init_effect = "",
+	id = 151351,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
+	desc_get = "炮击减伤",
 	stack = 1,
-	id = 151351,
+	color = "blue",
 	icon = 151350,
 	last_effect = ""
 }

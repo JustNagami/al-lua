@@ -1,12 +1,12 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DDAILYCONVERSATION34",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DDAILYCONVERSATION34",
 	placeholder = {
 		"dorm3d"
 	},
@@ -14,15 +14,15 @@ return {
 		{
 			actor = 0,
 			side = 0,
-			say = "要出去走走吗？",
-			hidePaintObj = true
+			hidePaintObj = true,
+			say = "要出去走走吗？"
 		},
 		{
-			side = 2,
 			actorName = 20220,
+			side = 2,
+			dir = 1,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "我很乐意，我的{dorm3d}。不过，您是觉得天狼星这里有些乏味……吗？",
 			typewriter = {
 				speed = 0.05,
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 20220,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			dir = 1,

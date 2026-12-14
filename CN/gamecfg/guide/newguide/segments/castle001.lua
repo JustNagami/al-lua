@@ -6,8 +6,8 @@ return {
 			style = {
 				text = "现在需要进行一次投掷哦！",
 				mode = 1,
-				posY = -80,
 				dir = -1,
+				posY = -80,
 				posX = -561.6
 			},
 			ui = {

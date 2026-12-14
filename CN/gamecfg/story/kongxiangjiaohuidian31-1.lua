@@ -1,17 +1,17 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "KONGXIANGJIAOHUIDIAN31-1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "KONGXIANGJIAOHUIDIAN31-1",
 	scripts = {
 		{
-			stopbgm = true,
 			nameColor = "#A9F548FF",
-			side = 2,
-			bgm = "theme-thedevilXV",
-			bgmDelay = 2,
+			stopbgm = true,
 			say = "革律翁的双翼掀起风暴，咆哮着冲向水面的敌人。",
+			side = 2,
+			bgmDelay = 2,
+			bgm = "theme-thedevilXV",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			say = "然而，代行者舰队并没有如预期般陷入混乱，反倒是组织起了更加猛烈的防空火力。",
 			typewriter = {
 				speed = 0.05,
@@ -39,8 +39,8 @@ return {
 			expression = 2,
 			nameColor = "#ffa500",
 			side = 2,
-			actor = 9704010,
 			dir = 1,
+			actor = 9704010,
 			say = "那些代行者的状态……和之前不一样了。",
 			painting = {
 				alpha = 0.3,
@@ -55,8 +55,8 @@ return {
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 405050,
 			dir = 1,
+			actor = 405050,
 			say = "革律翁，回到舰队中来！",
 			painting = {
 				alpha = 0.3,
@@ -70,11 +70,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
+			soundeffect = "event:/battle/boom2",
 			actor = 9704010,
 			nameColor = "#ffa500",
-			dir = 1,
 			say = "我来掩护！",
-			soundeffect = "event:/battle/boom2",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -124,11 +124,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "革律翁",
+			side = 2,
 			nameColor = "#ffa500",
-			say = "▁▂▃▄▅▆▇███*愤怒地咆哮*██▌",
 			soundeffect = "event:/battle/boom2",
+			say = "▁▂▃▄▅▆▇███*愤怒地咆哮*██▌",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -182,10 +182,10 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			actor = 402100,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 402100,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "女灶神小姐，那些敌人怎么会……突然变成这种样子？",
 			painting = {
 				alpha = 0.3,
@@ -206,8 +206,8 @@ return {
 			expression = 2,
 			nameColor = "#a020f0",
 			side = 2,
-			actor = 9712010,
 			dir = 1,
+			actor = 9712010,
 			say = "我没有确切的证据。",
 			painting = {
 				alpha = 0.3,
@@ -236,9 +236,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 406030,
 			nameColor = "#A9F548FF",
-			dir = 1,
 			say = "{namecode:435}大人，我的舰载机损失惨重！",
 			painting = {
 				alpha = 0.3,
@@ -250,8 +250,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -263,8 +263,8 @@ return {
 			expression = 3,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 406030,
 			dir = 1,
+			actor = 406030,
 			say = "第一波派出去的飞机几乎无一返回。",
 			painting = {
 				alpha = 0.3,
@@ -279,8 +279,8 @@ return {
 			expression = 4,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 406030,
 			dir = 1,
+			actor = 406030,
 			say = "现在舰载机光是防御舰队上空就很吃力了，我没法组织第二波进攻。",
 			painting = {
 				alpha = 0.3,
@@ -315,8 +315,8 @@ return {
 			expression = 4,
 			nameColor = "#a020f0",
 			side = 2,
-			actor = 9712010,
 			dir = 1,
+			actor = 9712010,
 			say = "我知道方法，但，需要一个极其擅长电子战的人来实施。",
 			painting = {
 				alpha = 0.3,
@@ -388,8 +388,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -401,8 +401,8 @@ return {
 			expression = 3,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 405050,
 			dir = 1,
+			actor = 405050,
 			say = "用和之前一样的战术。",
 			painting = {
 				alpha = 0.3,
@@ -432,8 +432,8 @@ return {
 			expression = 1,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 405050,
 			dir = 1,
+			actor = 405050,
 			say = "我去瘫痪赫米忒的管理机。",
 			painting = {
 				alpha = 0.3,
@@ -463,8 +463,8 @@ return {
 			expression = 2,
 			nameColor = "#a020f0",
 			side = 2,
-			actor = 9712010,
 			dir = 1,
+			actor = 9712010,
 			say = "革律翁这一舰装的技术很特殊，仲裁机关也会对你相当有兴趣才对。",
 			painting = {
 				alpha = 0.3,
@@ -479,8 +479,8 @@ return {
 			expression = 4,
 			nameColor = "#a020f0",
 			side = 2,
-			actor = 9712010,
 			dir = 1,
+			actor = 9712010,
 			say = "万一这是一个诱捕你的陷阱呢？",
 			painting = {
 				alpha = 0.3,
@@ -495,8 +495,8 @@ return {
 			expression = 1,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 405050,
 			dir = 1,
+			actor = 405050,
 			say = "那这次事件中的陷阱也太多了一点。",
 			painting = {
 				alpha = 0.3,
@@ -511,8 +511,8 @@ return {
 			expression = 3,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 405050,
 			dir = 1,
+			actor = 405050,
 			say = "一路上的经历让我们出现了太多猜测、疑虑与对于未知的恐惧。",
 			painting = {
 				alpha = 0.3,
@@ -542,8 +542,8 @@ return {
 			expression = 1,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 405050,
 			dir = 1,
+			actor = 405050,
 			say = "既然看到了胜利的机会，就不能坐视其白白流逝。",
 			painting = {
 				alpha = 0.3,
@@ -558,8 +558,8 @@ return {
 			expression = 3,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 405050,
 			dir = 1,
+			actor = 405050,
 			say = "其中的风险，就由我来承受吧。",
 			painting = {
 				alpha = 0.3,
@@ -574,8 +574,8 @@ return {
 			expression = 1,
 			nameColor = "#a020f0",
 			side = 2,
-			actor = 9712010,
 			dir = 1,
+			actor = 9712010,
 			say = "……我明白了。虽然我并非战斗型，不过会尽可能为你们提供支援的。",
 			painting = {
 				alpha = 0.3,
@@ -590,8 +590,8 @@ return {
 			expression = 1,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 405050,
 			dir = 1,
+			actor = 405050,
 			say = "那么后方就交给你了，女灶神小姐。",
 			painting = {
 				alpha = 0.3,
@@ -606,8 +606,8 @@ return {
 			expression = 5,
 			side = 2,
 			nameColor = "#ffa500",
-			actor = 9708010,
 			dir = 1,
+			actor = 9708010,
 			actorName = "{namecode:515}？",
 			say = "{namecode:435}姐姐，让我跟你一起去吧！",
 			painting = {
@@ -620,8 +620,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -633,8 +633,8 @@ return {
 			expression = 1,
 			side = 2,
 			nameColor = "#ffa500",
-			actor = 9708010,
 			dir = 1,
+			actor = 9708010,
 			actorName = "{namecode:515}？",
 			say = "这一次我绝对不会离开你了！",
 			painting = {

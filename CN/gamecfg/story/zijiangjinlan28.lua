@@ -1,21 +1,21 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "ZIJIANGJINLAN28",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "ZIJIANGJINLAN28",
 	fadein = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_wuzang_bg13",
+			nameColor = "#A9F548FF",
+			bgm = "musashi-2",
 			stopbgm = true,
 			say = "大棋盘·{namecode:91}控制区 第九回合",
-			bgm = "musashi-2",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuzang_bg13",
 			say = "伴随着回合开始的提示，和煦的微风拂过了棋盘的每一个角落，也拂过了{namecode:91}队的各位侍从。",
 			typewriter = {
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuzang_bg13",
 			say = "触发的事件卡名为「神木之风」，在每一名侍从开始行动和结束时，会分别获得一次恢复效果。",
 			typewriter = {
@@ -75,8 +75,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 306070,
 			dir = 1,
+			actor = 306070,
 			nameColor = "#A9F548FF",
 			say = "可惜{namecode:5}没机会体验了……我还是不明白，{namecode:91}大人，{namecode:84}大人刚刚为什么会突然对{namecode:5}发动攻击啊？",
 			painting = {
@@ -108,8 +108,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			say = "嗯。既然，{namecode:74}和{namecode:82}铁了心要把她卡住，那除此之外就没有其他办法了。",
 			painting = {
@@ -141,8 +141,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			say = "呵呵，把{namecode:140}消灭掉确实也是可选项之一。",
 			painting = {
@@ -158,8 +158,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			say = "我还挺想看看如果{namecode:140}退场了，大前辈接下来要再选谁进去顶着呢~",
 			painting = {
@@ -191,8 +191,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 306070,
 			dir = 1,
+			actor = 306070,
 			nameColor = "#A9F548FF",
 			say = "前辈，舰载机飞过中心区域时会遭受干扰，{namecode:140}现在的状态还很好，我们不一定能将她一举拿下。",
 			painting = {
@@ -208,8 +208,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 307010,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
 			say = "无妨，反正大前辈也差不多能猜到我想做什么了，意思到了就行。",
 			painting = {
@@ -273,8 +273,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 306070,
 			dir = 1,
+			actor = 306070,
 			nameColor = "#A9F548FF",
 			say = "嗯，加油哦，{namecode:79}，之后中心据点的攻略还需要你呢！",
 			painting = {

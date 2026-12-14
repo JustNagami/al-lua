@@ -1,9 +1,9 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "LINGDONG01",
-	once = true,
 	fadeType = 1,
+	once = true,
+	id = "LINGDONG01",
 	fadein = 1.5,
 	scripts = {
 		{
@@ -103,14 +103,14 @@ return {
 			}
 		},
 		{
-			actor = 203050,
 			side = 2,
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 203050,
+			nameColor = "#a9f548",
 			say = "呜...这样一来就算完成物资船队的护航任务了，终于可以回家咯~",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

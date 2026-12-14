@@ -10,9 +10,9 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
+			hideType = 2,
 			say = "嗯~密实又匀称，是块上等的木料。",
-			characterId = 100700,
-			hideType = 2
+			characterId = 100700
 		}
 	}
 }

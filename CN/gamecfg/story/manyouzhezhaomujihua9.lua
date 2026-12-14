@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_494",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "回到安全屋，我暂时松了一口气。{namecode:209:云龙}和{namecode:311:名寄}尚未归来，基地内只有设备运转的低沉嗡鸣。",
+			bgName = "star_level_bg_494",
 			bgm = "story-nonightcity",
+			say = "回到安全屋，我暂时松了一口气。{namecode:209:云龙}和{namecode:311:名寄}尚未归来，基地内只有设备运转的低沉嗡鸣。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_494",
 			hidePaintObj = true,
 			say = "就在我专注于屏幕时，头顶的通风管道内，传来一阵阵极其细微的金属刮擦声——",
@@ -39,29 +39,29 @@ return {
 			}
 		},
 		{
-			actor = 302281,
 			side = 2,
-			nameColor = "#A9F548FF",
-			say = "我调出管道里的监控画面，镜头下，一个穿着黑色作战服的身影，正在管道里艰难前进。",
 			withoutActorName = true,
 			blackBg = true,
 			hideRecordIco = true,
+			actor = 302281,
+			nameColor = "#A9F548FF",
+			say = "我调出管道里的监控画面，镜头下，一个穿着黑色作战服的身影，正在管道里艰难前进。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -97,11 +97,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "她努力尝试调整姿势，小腿无意擦过管壁内侧——",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -111,11 +111,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "嗤——！",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -125,11 +125,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "一束红色激光自左上方骤然射出，擦过她的右肩，肩膀处的作战服瞬间被熔化，露出白皙的肌肤。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -165,11 +165,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "一束又一束激光射出，潜入者惊慌地左右躲避，很快，她的脊背撞上了管道尽头的金属挡板。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -179,11 +179,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "紧接着，更多的激光命中了退无可退的潜入者——",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -193,11 +193,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "潜入者的黑色战术长裤从大腿中部开始瓦解，露出修长的双腿，腰间的工具包和腿侧的枪套也接连汽化。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -220,11 +220,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "不给喘息的机会，远处一整片密集交错的激光网正向她的位置快速袭来——",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -247,11 +247,11 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_494",
-			actor = 302281,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 302281,
 			nameColor = "#A9F548FF",
 			say = "在最后一刻，她拼尽全力撞开了身后通风口的挡板，整个人滚落进了监控室，踉跄着倒在我面前。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -261,25 +261,25 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "此时她身上的作战服几乎已经支离破碎，仅靠残存的前襟和肩带勉强挂在身上，大片的肌肤在昏暗的光线下无处藏匿。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -290,10 +290,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302281,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼……呼……",
 			typewriter = {
 				speed = 0.05,
@@ -304,10 +304,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302281,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这、这激光到底是什么…衣服和装备都被溶解了，这还怎么执行任务啊……",
 			typewriter = {
 				speed = 0.05,
@@ -318,10 +318,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302281,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊——！你不、不可以看……！我、我现在这个样子……嘤！",
 			typewriter = {
 				speed = 0.05,
@@ -344,10 +344,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
+			portrait = "zhihuiguan",
 			actor = 0,
 			nameColor = "#A9F548FF",
-			portrait = "zhihuiguan",
+			hidePaintObj = true,
 			say = "{namecode:312:木津}？用这种方式见面，还真是……别出心裁。",
 			typewriter = {
 				speed = 0.05,
@@ -358,10 +358,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302281,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔……你、你可别想通过这种方式让我屈服！",
 			typewriter = {
 				speed = 0.05,
@@ -372,9 +372,9 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_494",
-			hidePaintObj = true,
-			important = true,
 			nameColor = "#A9F548FF",
+			important = true,
+			hidePaintObj = true,
 			say = "她似乎正在执行缉捕我的任务……要趁现在，招募她吗？",
 			typewriter = {
 				speed = 0.05,
@@ -385,18 +385,18 @@ return {
 					flag = 1,
 					content = "招募{namecode:312:木津}",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 5,
 						flagValue = 1,
-						flagIndex = 5
+						flagID = 1
 					}
 				},
 				{
 					flag = 2,
 					content = "不招募",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 5,
 						flagValue = 0,
-						flagIndex = 5
+						flagID = 1
 					}
 				}
 			}

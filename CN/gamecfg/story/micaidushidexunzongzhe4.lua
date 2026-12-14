@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_spycity_1",
-			asideType = 4,
 			bgm = "story-antarctica-serious",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -68,9 +68,9 @@ return {
 		},
 		{
 			side = 2,
-			bgName = "star_level_bg_169",
 			factiontag = "搜查二课 警部补",
 			dir = 1,
+			bgName = "star_level_bg_169",
 			bgm = "story-spycity-fashion",
 			actor = 401131,
 			nameColor = "#A9F548FF",
@@ -81,17 +81,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -118,10 +118,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "特别顾问",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "休息……是指开着电脑玩游戏？",
 			typewriter = {
@@ -134,10 +134,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "特别顾问",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "该不会你在港区平时办公的时候也……",
 			typewriter = {
@@ -191,11 +191,11 @@ return {
 			}
 		},
 		{
-			actor = 401131,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "搜查二课 警部补",
 			dir = 1,
+			actor = 401131,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "这可是伟大的帝国警视长允许过的哦~",
@@ -209,10 +209,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "特别顾问",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "……你们的警视长居然还能允许这种事？",
 			typewriter = {
@@ -241,10 +241,10 @@ return {
 			bgName = "star_level_bg_169",
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "真是看不出来……不对，真是显而易见的展开。",
 			typewriter = {
@@ -273,10 +273,10 @@ return {
 			bgName = "star_level_bg_169",
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "（……应该直球突破还是，继续迂回一下呢。）",
 			typewriter = {
@@ -317,10 +317,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "那你是怎么知道帝国警视长在工作时间亲自前往居酒屋……战略休息的呢？",
 			typewriter = {
@@ -335,10 +335,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "是从监控器里看到的吧。",
 			typewriter = {
@@ -353,10 +353,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "如果一个人一直用监控器盯着监察人员，那她不是卧底是什么？",
 			typewriter = {
@@ -385,11 +385,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "特别顾问",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "认真工作……么？",
 			typewriter = {
@@ -402,11 +402,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "特别顾问",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "那你知道警视厅的监控录像被人为修改过么？",
 			typewriter = {
@@ -437,10 +437,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "……是你删改的么？",
 			typewriter = {
@@ -471,10 +471,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "……那查出是谁改过你总会吧？",
 			typewriter = {
@@ -536,10 +536,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "……没事了，你把那天的监控调出来，我们一起再检查一遍吧。",
 			typewriter = {
@@ -568,11 +568,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "特别顾问",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "好啊，那么作为约会的一环，能把加密数据盘打开我看看么？",
 			typewriter = {
@@ -603,10 +603,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "“战略性约会”？",
 			typewriter = {
@@ -669,10 +669,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "我站着就好，来，把密码说一下？",
 			typewriter = {
@@ -703,10 +703,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "密码错误。",
 			typewriter = {
@@ -784,10 +784,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "……密码错误。",
 			typewriter = {
@@ -818,10 +818,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "啊……？",
 			typewriter = {
@@ -852,10 +852,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "那就试试最常用的……PASSWORD？",
 			typewriter = {
@@ -870,10 +870,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "……密码正确？",
 			typewriter = {
@@ -900,28 +900,28 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_169",
-			factiontag = "导演",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "{namecode:98:明石}",
+			factiontag = "导演",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_169",
 			say = "CUT~喵！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

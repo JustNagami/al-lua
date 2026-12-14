@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_FROM_TAG_2_Suzunami",
-				number = 0.01
+				number = 0.01,
+				attr = "DMG_FROM_TAG_2_Suzunami"
 			}
 		}
 	},
@@ -21,8 +21,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_Suzunami",
-					number = 0.01
+					number = 0.01,
+					attr = "DMG_FROM_TAG_2_Suzunami"
 				}
 			}
 		}
@@ -36,8 +36,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_Suzunami",
-					number = 0.02
+					number = 0.02,
+					attr = "DMG_FROM_TAG_2_Suzunami"
 				}
 			}
 		}
@@ -51,8 +51,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_Suzunami",
-					number = 0.03
+					number = 0.03,
+					attr = "DMG_FROM_TAG_2_Suzunami"
 				}
 			}
 		}
@@ -66,8 +66,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_Suzunami",
-					number = 0.04
+					number = 0.04,
+					attr = "DMG_FROM_TAG_2_Suzunami"
 				}
 			}
 		}
@@ -81,8 +81,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_Suzunami",
-					number = 0.05
+					number = 0.05,
+					attr = "DMG_FROM_TAG_2_Suzunami"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_Suzunami",
-					number = 0.06
+					number = 0.06,
+					attr = "DMG_FROM_TAG_2_Suzunami"
 				}
 			}
 		}
@@ -111,8 +111,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_Suzunami",
-					number = 0.07
+					number = 0.07,
+					attr = "DMG_FROM_TAG_2_Suzunami"
 				}
 			}
 		}
@@ -126,8 +126,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_Suzunami",
-					number = 0.08
+					number = 0.08,
+					attr = "DMG_FROM_TAG_2_Suzunami"
 				}
 			}
 		}
@@ -141,8 +141,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_Suzunami",
-					number = 0.09
+					number = 0.09,
+					attr = "DMG_FROM_TAG_2_Suzunami"
 				}
 			}
 		}
@@ -156,19 +156,19 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_FROM_TAG_2_Suzunami",
-					number = 0.1
+					number = 0.1,
+					attr = "DMG_FROM_TAG_2_Suzunami"
 				}
 			}
 		}
 	},
-	color = "red",
+	id = 150514,
 	name = "",
 	time = 8,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150514,
+	color = "red",
 	icon = 150510,
 	last_effect = ""
 }

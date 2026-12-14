@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "暴风雨2",
 	time = 0,
+	name = "暴风雨2",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -16,8 +16,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatioByBulletTorpedo",
-				number = 0.05
+				number = 0.05,
+				attr = "injureRatioByBulletTorpedo"
 			}
 		},
 		{

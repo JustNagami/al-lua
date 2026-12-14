@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			voice = "event:/educate/tb/educate-tb-story-31-10",
+			actorName = "领航员-TB",
 			side = 2,
 			bgName = "bg_project_tb_cg21",
-			nameColor = "#A9F548FF",
 			dir = 1,
 			bgm = "qe-ova-12",
-			actorName = "领航员-TB",
+			voice = "event:/educate/tb/educate-tb-story-31-10",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "欸、欸……？！",
 			painting = {
@@ -22,17 +22,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,14 +40,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg21",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "浴巾……滑下来了……",
 			voice = "event:/educate/tb/educate-tb-story-31-11",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "浴巾……滑下来了……",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg21",
 			hidePaintObj = true,
 			say = "不知是否是因为旁边注入的泉水让她身上的浴巾松动。",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg21",
 			hidePaintObj = true,
 			say = "原本对她而言就有些紧绷的浴巾此刻毫无征兆地散开滑落。",
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_tb_cg21",
 			hidePaintObj = true,
 			say = "虽然她在第一时间就抓住了滑落的浴巾进行了遮挡，但还是——",
@@ -91,14 +91,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg21",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "请、请您不要看……！",
 			voice = "event:/educate/tb/educate-tb-story-31-12",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "请、请您不要看……！",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -109,14 +109,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg21",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "总觉得，有些难为情……",
 			voice = "event:/educate/tb/educate-tb-story-31-13",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "总觉得，有些难为情……",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -139,14 +139,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "领航员-TB",
+			side = 2,
 			bgName = "bg_project_tb_cg21",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "嗯、嗯……",
 			voice = "event:/educate/tb/educate-tb-story-31-14",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "嗯、嗯……",
 			painting = {
 				alpha = 0.3,
 				time = 1

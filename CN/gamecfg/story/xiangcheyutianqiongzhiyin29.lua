@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_tianqiong_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "前往安克雷奇都市防御司令部的途中，我突然收到了孟菲斯·META发来的一条奇怪联络。",
+			bgName = "bg_tianqiong_1",
 			bgm = "story-weimu-link",
+			say = "前往安克雷奇都市防御司令部的途中，我突然收到了孟菲斯·META发来的一条奇怪联络。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -43,10 +43,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900390,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "定位显示，她似乎来到了你的身边……？",
 			typewriter = {
 				speed = 0.05,
@@ -69,8 +69,8 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "bg_tianqiong_1",
 			dir = 1,
+			bgName = "bg_tianqiong_1",
 			bgm = "theme-marcopolo",
 			actor = 107250,
 			nameColor = "#A9F548FF",
@@ -81,17 +81,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -106,10 +106,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tianqiong_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "呃……还真是，为什么有人要站在路灯上？",
 			typewriter = {
 				speed = 0.05,
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg4",
 			mode = 1,
+			bgName = "bg_tianqiong_cg4",
 			sequence = {
 				{
 					"",
@@ -139,17 +139,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -160,10 +160,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "马可波罗",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
+			hidePaintObj = true,
 			say = "啊哈哈哈哈……终于——本圣座终于回来了！",
 			typewriter = {
 				speed = 0.05,
@@ -179,10 +179,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "马可波罗",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
+			hidePaintObj = true,
 			say = "渺小的凡人们，在这绝对的力量面前颤抖吧~！",
 			typewriter = {
 				speed = 0.05,
@@ -190,8 +190,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg4",
 			hidePaintObj = true,
 			say = "不远处的路灯上，一个身披斗篷的人形身影正在叫嚣着如同经典反派般的宣言。",
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg4",
 			hidePaintObj = true,
 			say = "——不是马可波罗又是何人。",
@@ -225,10 +225,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			nameColor = "#A9F548FF",
+			actorName = "马可波罗",
 			dir = 1,
 			optionFlag = 1,
-			actorName = "马可波罗",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呵~怎么就不能是我了？",
 			typewriter = {
@@ -240,10 +240,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			nameColor = "#A9F548FF",
+			actorName = "马可波罗",
 			dir = 1,
 			optionFlag = 2,
-			actorName = "马可波罗",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "本圣座自己悟出来的，如何~霸气外露吧？",
 			typewriter = {
@@ -255,10 +255,10 @@ return {
 			portrait = 101550,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "克拉伦斯·K·布朗森",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "克拉伦斯·K·布朗森",
+			hidePaintObj = true,
 			say = "指挥官，你居然跟这个怪人认识吗……？",
 			typewriter = {
 				speed = 0.05,
@@ -269,10 +269,10 @@ return {
 			portrait = 101550,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "克拉伦斯·K·布朗森",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "克拉伦斯·K·布朗森",
+			hidePaintObj = true,
 			say = "也就是说……这位竟然也是我们的援军？",
 			typewriter = {
 				speed = 0.05,
@@ -306,12 +306,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "威廉·D·波特",
+			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哇——好帅好帅！我也要学这个登场方式！",
 			typewriter = {
 				speed = 0.05,
@@ -324,8 +324,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "帕萨迪纳",
+			side = 2,
 			bgName = "bg_tianqiong_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -344,10 +344,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "马可波罗",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
+			hidePaintObj = true,
 			say = "哼~指挥官，你看，还是有人是识货的呢~",
 			typewriter = {
 				speed = 0.05,
@@ -358,10 +358,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "马可波罗",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
+			hidePaintObj = true,
 			say = "无须担心，本圣座自然是来帮忙的。",
 			typewriter = {
 				speed = 0.05,
@@ -372,10 +372,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg4",
-			hidePaintObj = true,
+			actorName = "马可波罗",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
+			hidePaintObj = true,
 			say = "诸位且看——",
 			typewriter = {
 				speed = 0.05,
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg5",
 			mode = 1,
+			bgName = "bg_tianqiong_cg5",
 			sequence = {
 				{
 					"",
@@ -399,8 +399,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg5",
 			hidePaintObj = true,
 			say = "伴随着空间的抖动，一个巨大的银白色虚影在马可波罗的身后缓缓出现了。",
@@ -410,8 +410,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg5",
 			hidePaintObj = true,
 			say = "与其一同出现的还有一柄同样半透明的银白色法杖。",
@@ -421,12 +421,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "威廉·D·波特",
+			side = 2,
 			bgName = "bg_tianqiong_cg5",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哇啊——这是什么呀？！",
 			typewriter = {
 				speed = 0.05,
@@ -439,8 +439,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克拉伦斯·K·布朗森",
+			side = 2,
 			bgName = "bg_tianqiong_cg5",
 			hidePaintObj = true,
 			dir = 1,
@@ -455,10 +455,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg5",
-			hidePaintObj = true,
+			actorName = "马可波罗",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
+			hidePaintObj = true,
 			say = "错——！",
 			typewriter = {
 				speed = 0.05,
@@ -469,10 +469,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg5",
-			hidePaintObj = true,
+			actorName = "马可波罗",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
+			hidePaintObj = true,
 			say = "这是力量！！",
 			typewriter = {
 				speed = 0.05,
@@ -488,10 +488,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg5",
-			hidePaintObj = true,
+			actorName = "马可波罗",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
+			hidePaintObj = true,
 			say = "这是本圣座如今力量的象征啊！",
 			typewriter = {
 				speed = 0.05,
@@ -502,10 +502,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg5",
-			hidePaintObj = true,
+			actorName = "马可波罗",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
+			hidePaintObj = true,
 			say = "哼哼哼~还没完呢！",
 			typewriter = {
 				speed = 0.05,
@@ -513,8 +513,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg6",
 			mode = 1,
+			bgName = "bg_tianqiong_cg6",
 			sequence = {
 				{
 					"",
@@ -529,8 +529,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg6",
 			hidePaintObj = true,
 			say = "伴随着更大面积的空间抖动起来，一架又一架外表狰狞的舰载机出现了。",
@@ -543,10 +543,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg6",
-			hidePaintObj = true,
+			actorName = "马可波罗",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
+			hidePaintObj = true,
 			say = "桀桀桀……尽情仰视本座如今获得的力量吧！",
 			typewriter = {
 				speed = 0.05,
@@ -562,10 +562,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg6",
-			hidePaintObj = true,
+			actorName = "马可波罗",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
+			hidePaintObj = true,
 			say = "啊哈哈！",
 			typewriter = {
 				speed = 0.05,
@@ -581,10 +581,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg6",
-			hidePaintObj = true,
+			actorName = "马可波罗",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
+			hidePaintObj = true,
 			say = "啊哈哈哈！！",
 			typewriter = {
 				speed = 0.05,
@@ -606,10 +606,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg6",
-			hidePaintObj = true,
+			actorName = "马可波罗",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
+			hidePaintObj = true,
 			say = "啊哈哈哈……哈哈……？",
 			typewriter = {
 				speed = 0.05,
@@ -631,10 +631,10 @@ return {
 			portrait = 699010,
 			side = 2,
 			bgName = "bg_tianqiong_cg6",
-			hidePaintObj = true,
+			actorName = "马可波罗",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "马可波罗",
+			hidePaintObj = true,
 			say = "呃……本圣座该怎么从路灯上下来着……？",
 			typewriter = {
 				speed = 0.05,
@@ -655,8 +655,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg6",
 			hidePaintObj = true,
 			say = "很显然，出现在马可波罗身边的是海洛芬特的虚影和迪贝路的舰载机。",
@@ -666,8 +666,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg6",
 			hidePaintObj = true,
 			say = "我就觉得之前的海洛芬特有些问题……难道说，她想办法窥探到了完美未来中的一角？",
@@ -677,8 +677,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg6",
 			hidePaintObj = true,
 			say = "也罢，现在多一个人就多一份胜算。",
@@ -688,8 +688,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_cg6",
 			hidePaintObj = true,
 			say = "就算来支援的是马可波罗，也应该算一件好事……吧？",

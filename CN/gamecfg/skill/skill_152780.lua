@@ -1,13 +1,13 @@
 return {
-	id = 152780,
 	name = "",
 	cd = 0,
+	id = 152780,
 	desc = "",
 	effect_list = {
 		{
-			type = "BattleSkillAddBuff",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillAddBuff",
 			target_choise = {
 				"TargetAll",
 				"TargetShipTag"

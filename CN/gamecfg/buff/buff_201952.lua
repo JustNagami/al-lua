@@ -1,7 +1,7 @@
 return {
-	time = 2,
-	name = "2026二点五次元联动 剧情战 欧根登场技能",
 	init_effect = "",
+	name = "2026二点五次元联动 剧情战 欧根登场技能",
+	time = 2,
 	stack = 1,
 	id = 201952,
 	picture = "",

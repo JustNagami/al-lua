@@ -1,9 +1,9 @@
 local var_0_0 = class("MallActivity", import("model.vo.Activity"))
 
 var_0_0.POINT_TYPE = {
-	MAIN_STORY = 2,
-	BRANCH_STORY = 3,
 	SITE = 1,
+	BRANCH_STORY = 3,
+	MAIN_STORY = 2,
 	INTERACT_STORY = 4
 }
 var_0_0.MAX_GOLD = 999999999

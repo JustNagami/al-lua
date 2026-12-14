@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_jufengv2_2",
+			bgm = "story-temepest-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "伴随着飓风船团的战斗，海雾中的光点以肉眼可见的速度消散着。",
-			bgm = "story-temepest-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -107,28 +107,28 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
-			side = 2,
 			bgName = "bg_jufengv2_cg6",
-			hidePaintObj = true,
+			side = 2,
+			hidePainting = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "紫色的火焰凭空出现，如同液体一般在空气中流动着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg6",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -148,8 +148,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg6",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -160,12 +160,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "寂静之灵",
+			side = 2,
 			bgName = "bg_jufengv2_cg6",
-			hidePaintObj = true,
-			nameColor = "#FF9B93",
 			hidePainting = true,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "嘶——吼————",
 			typewriter = {
 				speed = 0.05,
@@ -178,8 +178,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg6",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -190,9 +190,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg6",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg6",
 			factiontag = "深海魔物",
 			dir = 1,
 			actor = 9600080,
@@ -205,9 +205,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_jufengv2_cg6",
-			side = 2,
 			hidePainting = true,
+			side = 2,
+			bgName = "bg_jufengv2_cg6",
 			factiontag = "深海魔物",
 			dir = 1,
 			actor = 9600080,
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv2_cg6",
 			hidePaintObj = true,
 			hidePainting = true,

@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_539",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "doa-az-story-1",
+			hideRecordIco = true,
 			actor = 10600101,
 			nameColor = "#A9F548FF",
 			say = "午后，我正沿着海岸线散步，忽然看见不远处有一道熟悉的身影。",
@@ -25,9 +25,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -35,14 +35,14 @@ return {
 			}
 		},
 		{
-			actor = 10600101,
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600101,
 			nameColor = "#A9F548FF",
 			say = "伊莉丝正靠在吊椅上，目光悠远地望向海平面。",
-			hideRecordIco = true,
 			spinePos = {
 				-250.5,
 				100
@@ -74,9 +74,9 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_539",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_539",
 			actor = 10600101,
 			nameColor = "#A9F548FF",
 			say = "指挥官？真巧呢。这个时间……工作不要紧吗？",
@@ -89,17 +89,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -111,11 +111,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
+			actorName = "{playername}",
 			expression = 8,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 10600101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "手头的事刚好告一段落。你这是……在休息？",
 			spinePos = {
 				-250.5,
@@ -240,11 +240,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
+			actorName = "{playername}",
 			expression = 8,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 10600101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "所以你现在是在……实践学习成果？",
 			spinePos = {
 				-250.5,
@@ -333,11 +333,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
+			actorName = "{playername}",
 			expression = 8,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 10600101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "她们说得没错，你看起来比平时放松多了",
 			spinePos = {
 				-250.5,
@@ -426,11 +426,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
+			actorName = "{playername}",
 			expression = 5,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 10600101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "有你在旁边，确实很放松。",
 			spinePos = {
 				-250.5,

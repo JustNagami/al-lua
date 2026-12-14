@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "FUYINGYINGHUARICHANG3",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "FUYINGYINGHUARICHANG3",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"各自的新年\n\n<size=45>三 新年对决！</size>",
@@ -17,17 +17,17 @@ return {
 			}
 		},
 		{
-			actor = 401351,
-			side = 2,
 			bgName = "star_level_bg_101",
-			nameColor = "#a9f548",
+			side = 2,
 			dir = 1,
 			bgmDelay = 2,
-			say = "克利夫兰加油啊~~！",
 			bgm = "newyear2",
+			actor = 401351,
+			nameColor = "#a9f548",
+			say = "克利夫兰加油啊~~！",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -52,8 +52,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -65,8 +65,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_101",
-			actor = 102094,
 			dir = 1,
+			actor = 102094,
 			nameColor = "#a9f548",
 			say = "看我的黄金扣杀！嘿！",
 			dialogShake = {
@@ -87,8 +87,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_101",
-			actor = 301101,
 			dir = 1,
+			actor = 301101,
 			nameColor = "#a9f548",
 			say = "哼哼~太天真了！看我的！",
 			typewriter = {
@@ -104,8 +104,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_101",
-			actor = 102094,
 			dir = 1,
+			actor = 102094,
 			nameColor = "#a9f548",
 			say = "呜哇？！",
 			typewriter = {
@@ -118,8 +118,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -163,8 +163,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_101",
-			actor = 301101,
 			dir = 1,
+			actor = 301101,
 			nameColor = "#a9f548",
 			say = "嘿嘿，这可是重樱新年的传统运动呢~而且一开始说“不要放水”的可是克利夫兰那边吧~",
 			typewriter = {
@@ -177,8 +177,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -190,8 +190,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_101",
-			actor = 302211,
 			dir = 1,
+			actor = 302211,
 			nameColor = "#a9f548",
 			say = "作战失误了呢，克利夫兰",
 			typewriter = {
@@ -207,8 +207,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_101",
-			actor = 401351,
 			dir = 1,
+			actor = 401351,
 			nameColor = "#a9f548",
 			say = "呜~本来对运动多少还有点自信的说~",
 			typewriter = {
@@ -224,8 +224,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_101",
-			actor = 102094,
 			dir = 1,
+			actor = 102094,
 			nameColor = "#a9f548",
 			say = "板子也好，球也好，都不太习惯…不过还是挺有趣的~重樱的活动，还真是都挺有意思的呢~",
 			typewriter = {
@@ -257,8 +257,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_101",
-			actor = 302211,
 			dir = 1,
+			actor = 302211,
 			nameColor = "#a9f548",
 			say = "能得到各位的赞赏是我们的荣幸，既然胜负已分，接下来就是…啊，{namecode:12}，你有跟 她们说过惩罚的事情吗？",
 			typewriter = {
@@ -274,8 +274,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_101",
-			actor = 301101,
 			dir = 1,
+			actor = 301101,
 			nameColor = "#a9f548",
 			say = "HOHOHO~当然说过啦~我早就准备好啦！做好心理准备吧！！",
 			typewriter = {
@@ -288,8 +288,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -298,10 +298,10 @@ return {
 			}
 		},
 		{
-			actor = 102094,
 			nameColor = "#a9f548",
-			bgName = "star_level_bg_101",
 			side = 0,
+			bgName = "star_level_bg_101",
+			actor = 102094,
 			dir = 1,
 			hideOther = true,
 			actorName = "克利夫兰&{namecode:410}",
@@ -340,14 +340,14 @@ return {
 			}
 		},
 		{
-			actor = 102094,
+			actorName = "克利夫兰&{namecode:410}",
 			side = 0,
 			bgName = "star_level_bg_101",
-			nameColor = "#a9f548",
+			hideOther = true,
 			dir = 1,
 			blackBg = true,
-			hideOther = true,
-			actorName = "克利夫兰&{namecode:410}",
+			actor = 102094,
+			nameColor = "#a9f548",
 			say = "啊！",
 			dialogShake = {
 				speed = 0.09,

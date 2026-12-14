@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026虎UR活动 异常空间 敌方强化",
 	init_effect = "",
+	name = "2026虎UR活动 异常空间 敌方强化",
+	time = 0,
 	stack = 1,
 	id = 201904,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.05
+				number = 0.05,
+				attr = "damageRatioBullet"
 			}
 		},
 		{
@@ -25,8 +25,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.05
+				number = -0.05,
+				attr = "injureRatio"
 			}
 		}
 	}

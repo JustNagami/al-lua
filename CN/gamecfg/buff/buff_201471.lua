@@ -1,12 +1,12 @@
 return {
-	time = 2,
-	name = "2025优米雅联动 EX困难 小怪发射器7",
 	init_effect = "",
+	name = "2025优米雅联动 EX困难 小怪发射器7",
+	time = 2,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201471,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffCastSkill",
@@ -15,8 +15,8 @@ return {
 			},
 			arg_list = {
 				quota = 10,
-				target = "TargetSelf",
 				time = 0.15,
+				target = "TargetSelf",
 				skill_id = 201471
 			}
 		},

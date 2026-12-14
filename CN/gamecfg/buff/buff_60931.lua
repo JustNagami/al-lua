@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 60931,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 60931,
+	color = "red",
 	icon = 60930,
 	last_effect = "",
 	effect_list = {
@@ -17,9 +17,9 @@ return {
 			},
 			arg_list = {
 				buff_id = 60932,
+				nationality = 3,
 				maxTargetNumber = 0,
 				target = "TargetSelf",
-				nationality = 3,
 				check_target = {
 					"TargetSelf",
 					"TargetNationality"

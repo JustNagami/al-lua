@@ -55,8 +55,8 @@ return {
 			}
 		}
 	},
-	id = 201741,
-	name = "2026DOA三期活动 运输船亡语弹幕",
 	cd = 0,
-	painting = 0
+	name = "2026DOA三期活动 运输船亡语弹幕",
+	painting = 0,
+	id = 201741
 }

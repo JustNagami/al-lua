@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024匹兹堡活动 剧情战 我方导弹船",
 	time = 3,
-	color = "yellow",
+	name = "2024匹兹堡活动 剧情战 我方导弹船",
+	init_effect = "",
+	id = 201018,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201018,
+	color = "yellow",
 	icon = 201018,
 	last_effect = "",
 	effect_list = {

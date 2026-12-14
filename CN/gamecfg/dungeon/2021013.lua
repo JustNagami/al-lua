@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-80,
 				20,
@@ -102,8 +102,8 @@ return {
 					spawn = {
 						{
 							deadFX = "youeryuan_bomb",
-							reinforceDelay = 6,
 							monsterTemplateID = 16841102,
+							reinforceDelay = 6,
 							delay = 0,
 							corrdinate = {
 								-5,
@@ -195,17 +195,17 @@ return {
 							},
 							phase = {
 								{
-									switchType = 1,
+									switchParam = 1,
 									dive = "STATE_RAID",
 									switchTo = 2,
 									index = 0,
-									switchParam = 1,
+									switchType = 1,
 									setAI = 10007
 								},
 								{
-									index = 2,
 									switchParam = 2.5,
 									switchTo = 3,
+									index = 2,
 									switchType = 1,
 									addWeapon = {
 										3381002
@@ -213,9 +213,9 @@ return {
 									removeWeapon = {}
 								},
 								{
-									index = 3,
 									switchParam = 2.5,
 									switchTo = 4,
+									index = 3,
 									switchType = 1,
 									addWeapon = {
 										3381001,
@@ -226,11 +226,11 @@ return {
 									}
 								},
 								{
-									switchParam = 0.5,
+									switchType = 1,
 									dive = "STATE_FLOAT",
 									switchTo = 11,
 									index = 4,
-									switchType = 1,
+									switchParam = 0.5,
 									removeWeapon = {
 										3381001,
 										3381003
@@ -240,10 +240,10 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 2,
 									switchTo = 12,
 									index = 11,
-									switchParam = 2,
+									switchType = 1,
 									setAI = 75016,
 									addWeapon = {
 										3381004,
@@ -252,9 +252,9 @@ return {
 									removeWeapon = {}
 								},
 								{
-									index = 12,
 									switchParam = 4,
 									switchTo = 13,
+									index = 12,
 									switchType = 1,
 									addWeapon = {
 										3381005
@@ -262,18 +262,18 @@ return {
 									removeWeapon = {}
 								},
 								{
-									switchType = 1,
+									switchParam = 2,
 									switchTo = 14,
 									index = 13,
-									switchParam = 2,
+									switchType = 1,
 									setAI = 70252,
 									addWeapon = {},
 									removeWeapon = {}
 								},
 								{
-									index = 14,
 									switchParam = 6,
 									switchTo = 15,
+									index = 14,
 									switchType = 1,
 									addWeapon = {
 										3381007,
@@ -285,9 +285,9 @@ return {
 									}
 								},
 								{
-									index = 15,
 									switchParam = 1.5,
 									switchTo = 11,
+									index = 15,
 									switchType = 1,
 									addWeapon = {},
 									removeWeapon = {

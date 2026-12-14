@@ -6,8 +6,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "antiAirPower",
-				number = 1000
+				number = 1000,
+				attr = "antiAirPower"
 			}
 		},
 		{
@@ -16,8 +16,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = 1000
+				number = 1000,
+				attr = "dodgeRate"
 			}
 		},
 		{
@@ -26,8 +26,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.1
+				number = 0.1,
+				attr = "damageRatioBullet"
 			}
 		},
 		{
@@ -37,8 +37,8 @@ return {
 			},
 			arg_list = {
 				rant = 1000,
-				time = 20,
-				skill_id = 1090500
+				skill_id = 1090500,
+				time = 20
 			}
 		}
 	},
@@ -50,8 +50,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1000
+					number = 1000,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -60,8 +60,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1000
+					number = 1000,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -70,8 +70,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.1
+					number = 0.1,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -81,8 +81,8 @@ return {
 				},
 				arg_list = {
 					rant = 1000,
-					time = 20,
-					skill_id = 1090500
+					skill_id = 1090500,
+					time = 20
 				}
 			}
 		}
@@ -95,8 +95,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1110
+					number = 1110,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -105,8 +105,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1110
+					number = 1110,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -115,8 +115,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.111
+					number = 0.111,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -126,8 +126,8 @@ return {
 				},
 				arg_list = {
 					rant = 1300,
-					time = 20,
-					skill_id = 1090500
+					skill_id = 1090500,
+					time = 20
 				}
 			}
 		}
@@ -140,8 +140,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1220
+					number = 1220,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -150,8 +150,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1220
+					number = 1220,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -160,8 +160,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.122
+					number = 0.122,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -171,8 +171,8 @@ return {
 				},
 				arg_list = {
 					rant = 1600,
-					time = 20,
-					skill_id = 1090500
+					skill_id = 1090500,
+					time = 20
 				}
 			}
 		}
@@ -185,8 +185,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1330
+					number = 1330,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -195,8 +195,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1330
+					number = 1330,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -205,8 +205,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.133
+					number = 0.133,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -216,8 +216,8 @@ return {
 				},
 				arg_list = {
 					rant = 2000,
-					time = 20,
-					skill_id = 1090500
+					skill_id = 1090500,
+					time = 20
 				}
 			}
 		}
@@ -230,8 +230,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1440
+					number = 1440,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -240,8 +240,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1440
+					number = 1440,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -250,8 +250,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.144
+					number = 0.144,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -261,8 +261,8 @@ return {
 				},
 				arg_list = {
 					rant = 2300,
-					time = 20,
-					skill_id = 1090500
+					skill_id = 1090500,
+					time = 20
 				}
 			}
 		}
@@ -275,8 +275,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1550
+					number = 1550,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -285,8 +285,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1550
+					number = 1550,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -295,8 +295,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.155
+					number = 0.155,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -306,8 +306,8 @@ return {
 				},
 				arg_list = {
 					rant = 2600,
-					time = 20,
-					skill_id = 1090500
+					skill_id = 1090500,
+					time = 20
 				}
 			}
 		}
@@ -320,8 +320,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1660
+					number = 1660,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -330,8 +330,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1660
+					number = 1660,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -340,8 +340,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.166
+					number = 0.166,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -351,8 +351,8 @@ return {
 				},
 				arg_list = {
 					rant = 3000,
-					time = 20,
-					skill_id = 1090500
+					skill_id = 1090500,
+					time = 20
 				}
 			}
 		}
@@ -365,8 +365,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1770
+					number = 1770,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -375,8 +375,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1770
+					number = 1770,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -385,8 +385,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.177
+					number = 0.177,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -396,8 +396,8 @@ return {
 				},
 				arg_list = {
 					rant = 3300,
-					time = 20,
-					skill_id = 1090500
+					skill_id = 1090500,
+					time = 20
 				}
 			}
 		}
@@ -410,8 +410,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 1880
+					number = 1880,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -420,8 +420,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1880
+					number = 1880,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -430,8 +430,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.188
+					number = 0.188,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -441,8 +441,8 @@ return {
 				},
 				arg_list = {
 					rant = 3600,
-					time = 20,
-					skill_id = 1090500
+					skill_id = 1090500,
+					time = 20
 				}
 			}
 		}
@@ -455,8 +455,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiAirPower",
-					number = 2000
+					number = 2000,
+					attr = "antiAirPower"
 				}
 			},
 			{
@@ -465,8 +465,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 2000
+					number = 2000,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -475,8 +475,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.2
+					number = 0.2,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -486,8 +486,8 @@ return {
 				},
 				arg_list = {
 					rant = 4000,
-					time = 20,
-					skill_id = 1090500
+					skill_id = 1090500,
+					time = 20
 				}
 			}
 		}
@@ -495,12 +495,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 1090501,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1090501,
+	color = "blue",
 	icon = 4040,
 	last_effect = ""
 }

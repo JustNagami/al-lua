@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "于是，优雅的女士独自行走在黑暗中。",
 			bgm = "theme-vichy-slaughter",
+			say = "于是，优雅的女士独自行走在黑暗中。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "远方的高塔下，由恶念构成的军团正在积聚，等待着倾巢而出的那一刻。",
 			typewriter = {
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "优雅的女士看向高塔，以及在塔下蠢蠢欲动的黑暗。",
 			typewriter = {
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_hrr_cg5",
 			mode = 1,
+			bgName = "bg_hrr_cg5",
 			sequence = {
 				{
 					"",
@@ -143,17 +143,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -161,8 +161,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克莱蒙梭",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -173,8 +173,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "金色的战马一跃而起，承载着她的主人发起了冲锋。",
 			typewriter = {
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克莱蒙梭",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "手持长弓的白马骑士出现，加入了冲锋的队伍。",
 			typewriter = {
@@ -205,8 +205,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克莱蒙梭",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -217,8 +217,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "手持大刀的红马骑士出现，加入了冲锋的队伍。",
 			typewriter = {
@@ -227,8 +227,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克莱蒙梭",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -239,8 +239,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "手持天平的黑马骑士出现，加入了冲锋的队伍。",
 			typewriter = {
@@ -249,8 +249,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克莱蒙梭",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "手持镰刀的绿色马骑士出现，加入了冲锋的队伍。",
 			typewriter = {
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克莱蒙梭",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -283,8 +283,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "空气中响起了回环增强的齐颂之音。",
 			typewriter = {
@@ -293,8 +293,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克莱蒙梭",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -305,8 +305,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg5",
 			say = "黑日凌空，点燃了漆黑的深渊。",
 			typewriter = {
@@ -315,8 +315,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克莱蒙梭",
+			side = 2,
 			bgName = "bg_hrr_cg5",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_hrr_cg6",
 			mode = 1,
+			bgName = "bg_hrr_cg6",
 			sequence = {
 				{
 					"",
@@ -336,17 +336,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -354,8 +354,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg6",
 			say = "恶念军团试图发起进攻，却被冰冷的光芒死死压制住，被骑士成片清理着。",
 			typewriter = {
@@ -364,8 +364,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克莱蒙梭",
+			side = 2,
 			bgName = "bg_hrr_cg6",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -376,8 +376,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克莱蒙梭",
+			side = 2,
 			bgName = "bg_hrr_cg6",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -388,8 +388,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_hrr_cg7",
 			mode = 1,
+			bgName = "bg_hrr_cg7",
 			sequence = {
 				{
 					"",
@@ -397,17 +397,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -415,8 +415,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg7",
 			say = "黑日褪去了黑色，散发出万丈光芒。",
 			typewriter = {
@@ -425,8 +425,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg7",
 			say = "光芒直冲天际，就算在帝国最遥远的边陲也清晰可见。",
 			typewriter = {
@@ -435,8 +435,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_cg7",
 			say = "而后光芒化为无数光矛洒下，将黑色通天塔的每一寸都涂上了光明。",
 			typewriter = {
@@ -456,17 +456,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

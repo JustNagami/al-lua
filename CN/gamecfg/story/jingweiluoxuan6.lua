@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "JINGWEILUOXUAN6",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "JINGWEILUOXUAN6",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "{namecode:199}舰队 数小时后",
 			side = 2,
 			bgName = "star_level_bg_1100",
-			hidePaintObj = true,
 			dir = 1,
 			bgmDelay = 1,
 			bgm = "blueocean-image",
+			hidePaintObj = true,
+			say = "{namecode:199}舰队 数小时后",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -33,14 +33,14 @@ return {
 			}
 		},
 		{
-			side = 1,
 			nameColor = "#a9f548",
+			side = 1,
 			bgName = "bg_luoxuan_3",
-			hidePaintObj = true,
 			dir = 1,
-			actorName = "{namecode:199}",
-			say = "哈？！！",
 			fontsize = 60,
+			actorName = "{namecode:199}",
+			hidePaintObj = true,
+			say = "哈？！！",
 			dialogShake = {
 				speed = 0.09,
 				x = 10,
@@ -56,14 +56,14 @@ return {
 			}
 		},
 		{
-			side = 1,
 			nameColor = "#a9f548",
+			side = 1,
 			bgName = "bg_luoxuan_3",
-			hidePaintObj = true,
 			dir = 1,
-			actorName = "{namecode:199}",
-			say = "指挥官也失联了？！！！！！！",
 			fontsize = 60,
+			actorName = "{namecode:199}",
+			hidePaintObj = true,
+			say = "指挥官也失联了？！！！！！！",
 			dialogShake = {
 				speed = 0.09,
 				x = 10,
@@ -79,8 +79,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -89,12 +89,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:194}",
+			side = 2,
 			bgName = "bg_luoxuan_3",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "嗯……指挥官的舰队在离开PH港后不久就彻底失去了联络。",
 			typewriter = {
 				speed = 0.05,
@@ -106,12 +106,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:194}",
+			side = 2,
 			bgName = "bg_luoxuan_3",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "不论是我们还是PH港，都无法与舰队中的任何一艘船只取得联系。",
 			typewriter = {
 				speed = 0.05,
@@ -123,12 +123,12 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "{namecode:199}",
+			side = 1,
 			bgName = "bg_luoxuan_3",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "是遭遇袭击了么！还是什么别的情况？",
 			typewriter = {
 				speed = 0.05,
@@ -140,12 +140,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:194}",
+			side = 2,
 			bgName = "bg_luoxuan_3",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "目前还没有得到任何相关报告。",
 			typewriter = {
 				speed = 0.05,
@@ -157,12 +157,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:194}",
+			side = 2,
 			bgName = "bg_luoxuan_3",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "失联海域貌似被大量海雾所覆盖，给侦察带来了很大困难。",
 			typewriter = {
 				speed = 0.05,
@@ -174,12 +174,12 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "{namecode:199}",
+			side = 1,
 			bgName = "bg_luoxuan_4",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "指挥官舰队的成员呢？",
 			typewriter = {
 				speed = 0.05,
@@ -191,12 +191,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:194}",
+			side = 2,
 			bgName = "bg_luoxuan_4",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "{namecode:195}、海伦娜、{namecode:196}。",
 			typewriter = {
 				speed = 0.05,
@@ -208,12 +208,12 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "{namecode:199}",
+			side = 1,
 			bgName = "bg_luoxuan_4",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "海伦娜也在是失踪名单里么……等等，之前她是不是遭遇过类似的情况……！",
 			typewriter = {
 				speed = 0.05,
@@ -225,12 +225,12 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "{namecode:199}",
+			side = 1,
 			bgName = "bg_luoxuan_4",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "让我想想。海伦娜……海雾……失联……",
 			typewriter = {
 				speed = 0.05,
@@ -242,12 +242,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:194}",
+			side = 2,
 			bgName = "bg_luoxuan_4",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "是增援巴拿马要塞的那次吧？当时海伦娜就在失联数日的巴尔的摩舰队中。",
 			typewriter = {
 				speed = 0.05,
@@ -259,12 +259,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:194}",
+			side = 2,
 			bgName = "bg_luoxuan_4",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "在后续作战时，甚至连企业前辈也一度在那诡异的海雾中迷航了…",
 			typewriter = {
 				speed = 0.05,
@@ -279,10 +279,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_luoxuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 105170,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "原来是那件事啊……那不就破案了嘛！这次事件是由塞壬引起的！",
 			typewriter = {
 				speed = 0.05,
@@ -297,10 +297,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_luoxuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 105170,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "{namecode:200}，把现在的情况火速发给企业和巴尔的摩，看看她们有什么好的应对方案！",
 			typewriter = {
 				speed = 0.05,
@@ -315,10 +315,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_luoxuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 107140,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "没问题。不过关于接下来的行动部署……",
 			typewriter = {
 				speed = 0.05,
@@ -333,10 +333,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_luoxuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 107140,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "虽然不是很想说这种事，不过在这种混乱的局面下，作战还是有一个最高指挥者比较好哦。",
 			typewriter = {
 				speed = 0.05,
@@ -351,10 +351,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_luoxuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 107140,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "不论是为了应对未知的威胁，还是展开对于失联指挥官舰队的搜救……",
 			typewriter = {
 				speed = 0.05,
@@ -369,10 +369,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_luoxuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 105170,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "我懂你的意思。不过正式交接已经完成，我现在没有接手帕克菲克洋内的防务的权限哦。",
 			typewriter = {
 				speed = 0.05,
@@ -441,8 +441,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -454,10 +454,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_luoxuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 105170,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "很好……这样一来就能名正言顺的大干一场了！没问题，放心包在我身上————",
 			typewriter = {
 				speed = 0.05,
@@ -472,10 +472,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_luoxuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 105170,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "不对！萨拉托加？！你的通讯怎么插入的这么巧？你在监听我么……！",
 			typewriter = {
 				speed = 0.05,
@@ -506,8 +506,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -519,10 +519,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_luoxuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 107140,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "咳……我觉得这样是最有效率的做法。",
 			typewriter = {
 				speed = 0.05,
@@ -537,10 +537,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_luoxuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 105170,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "原来如此，{namecode:200}……不愧是我的智囊！有你在真是太省心了！",
 			typewriter = {
 				speed = 0.05,
@@ -571,12 +571,12 @@ return {
 			}
 		},
 		{
-			actor = 105170,
 			side = 2,
 			bgName = "bg_luoxuan_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 105170,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "和当年的情况正好相反啊……体会到当时我无法前往前线时的焦急了吧！",
 			typewriter = {
 				speed = 0.05,
@@ -607,8 +607,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -639,10 +639,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_luoxuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 107030,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "抱歉，我突然想起了一些要调查的事，先挂断了！祝你们好运哦！",
 			typewriter = {
 				speed = 0.05,
@@ -657,10 +657,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_luoxuan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 105170,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "哎？！等等……啊，神神秘秘的挂掉了。",
 			typewriter = {
 				speed = 0.05,
@@ -672,12 +672,12 @@ return {
 			}
 		},
 		{
-			actor = 105170,
 			side = 2,
 			bgName = "bg_luoxuan_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 105170,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "真是的……算了算了，更复杂的事就交给她去调查啦，我们首先要应对眼前的局面才行。",
 			typewriter = {
 				speed = 0.05,
@@ -689,13 +689,13 @@ return {
 			}
 		},
 		{
-			actor = 105170,
 			side = 2,
 			bgName = "bg_luoxuan_1",
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 105170,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "指挥官身边的舰队应对常规塞壬绰绰有余，短时间内应该不用担心……嗯，总之先前往失踪海域调查一下吧！",
 			typewriter = {
 				speed = 0.05,

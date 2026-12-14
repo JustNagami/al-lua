@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 2,
-				target = "TargetSelf",
 				skill_id = 1013550,
+				target = "TargetSelf",
 				check_target = {
 					"TargetAllHelp",
 					"TargetShipType"
@@ -26,9 +26,9 @@ return {
 				"onSubmarineRaid"
 			},
 			arg_list = {
+				skill_id = 1013551,
 				maxTargetNumber = 1,
 				target = "TargetSelf",
-				skill_id = 1013551,
 				check_target = {
 					"TargetAllHelp",
 					"TargetShipType"
@@ -65,12 +65,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 1013550,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1013550,
+	color = "red",
 	icon = 13550,
 	last_effect = ""
 }

@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_111",
+			bgm = "story-newsakura",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "结束了与海伦娜·META的商谈后，我向重樱转达了决定接受邀请前往天岩户的决定。",
-			bgm = "story-newsakura",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_111",
 			hidePaintObj = true,
 			say = "于是经过一日准备，在抵达重樱的第五日清晨，我与海伦娜一同踏上了前往这处重樱秘境的旅程。",
@@ -47,28 +47,28 @@ return {
 			}
 		},
 		{
-			actor = 102059,
-			side = 2,
 			bgName = "star_level_bg_537",
-			hidePaintObj = true,
+			side = 2,
+			actor = 102059,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，我们要前往的地点是……港口？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -76,8 +76,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_537",
 			hidePaintObj = true,
 			say = "这趟路程从一开始就令人意外。",
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_537",
 			hidePaintObj = true,
 			say = "我们并没有如预想中那般前往重樱境内某处能够隐藏巨型设施的深山，而是径直来到了港口。",
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_537",
 			hidePaintObj = true,
 			say = "之后在重樱舰队的带领下，我们驶离了本岛。",
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_537",
 			hidePaintObj = true,
 			say = "就在我与海伦娜好奇地猜测着航线时，窗外的景色却在某个不经意间的时刻发生了改变。",
@@ -123,27 +123,27 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 102059,
-			say = "指挥官，我们是进入镜面海域了么？",
 			bgm = "map-longgong",
+			actor = 102059,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "指挥官，我们是进入镜面海域了么？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_2",
 			hidePaintObj = true,
 			say = "都市由东西向和南北向两条主干道贯穿，并由内向外分成了三道鲜明的圆环区域。",
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_2",
 			hidePaintObj = true,
 			say = "每一处大型区域也并非一个整体，而是被内部纵横的水网分割成了更多大小不一的区域。",
@@ -198,8 +198,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_2",
 			hidePaintObj = true,
 			say = "金碧辉煌的亭台楼阁位列其中，遵循着外侧低、内侧高的分布规则。",
@@ -209,8 +209,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_2",
 			hidePaintObj = true,
 			say = "最中心处，自然竖立着一座直入云端的高塔。",
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_2",
 			hidePaintObj = true,
 			say = "——「龙宫城」，重樱提供的资料中是如此称呼的。",
@@ -231,29 +231,29 @@ return {
 			}
 		},
 		{
-			actor = 305080,
-			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 305080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{playername}阁下，海伦娜小姐，前方的海上城市是前往天岩户的必经之路。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -277,10 +277,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "进入城内的水门已经开启，二位在进入后，将会由三位大人亲自安排的人护送两位继续前往天岩户。",
 			typewriter = {
 				speed = 0.05,
@@ -304,10 +304,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，我还没有获得进入城内的许可。",
 			typewriter = {
 				speed = 0.05,
@@ -357,10 +357,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "原本进入城中倒不是什么麻烦的事……不过此城在「奈落」事件期间受到了严重的损伤。",
 			typewriter = {
 				speed = 0.05,
@@ -371,10 +371,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "在{namecode:83:大和}大人对其进行紧急修复的时候，又因为执行仪式需要，对其进行了某些“特殊”的环境改造。",
 			typewriter = {
 				speed = 0.05,
@@ -385,10 +385,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "现在龙宫城已经在事实上相当于天岩户的外延部分了，管理上自然就麻烦了许多。",
 			typewriter = {
 				speed = 0.05,
@@ -422,27 +422,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_daofeng_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_daofeng_2",
 			say = "就这样，我乘坐指挥舰与海伦娜一同驶入了龙宫城开放的水门。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -450,8 +450,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_2",
 			hidePaintObj = true,
 			say = "在水门关闭的那一刻，周围的环境再次在无声中发生了翻天覆地的变化。",
@@ -464,27 +464,27 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 102059,
-			say = "指挥官，我们这是……来到水下了么？！",
 			bgm = "theme-longgong-another",
+			actor = 102059,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "指挥官，我们这是……来到水下了么？！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -492,8 +492,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -502,8 +502,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_3",
 			hidePaintObj = true,
 			say = "抬头望去，蔚蓝的天空已经被幽暗的海水所取代。",
@@ -513,8 +513,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_3",
 			hidePaintObj = true,
 			say = "无数海鱼被城市散发的光芒所吸引，集群在护盾屏障外游荡着。",
@@ -566,10 +566,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我是{namecode:299:大山}，旁边的这位是{namecode:292:四万十}，接下来的旅途就由我们二位负责引导。",
 			typewriter = {
 				speed = 0.05,
@@ -645,10 +645,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "您所看到的资料册上写得没错，只是——有些过时了。",
 			typewriter = {
 				speed = 0.05,
@@ -672,10 +672,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "因此在处理诸如上浮和下潜这种小事上，自然是须臾之间。",
 			typewriter = {
 				speed = 0.05,
@@ -764,10 +764,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不需要这么麻烦哦~现在龙宫城内有一道门，你只要穿过那道门，就可以抵达天岩户了。",
 			typewriter = {
 				speed = 0.05,
@@ -804,9 +804,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（等等……不对！）",
 			typewriter = {
 				speed = 0.05,
@@ -887,10 +887,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "毕竟天岩户在现实世界中并不存在，存在的唯一依据只有大门而已！",
 			typewriter = {
 				speed = 0.05,
@@ -901,10 +901,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "至于为什么将这道大门设置在龙宫城内……那就完全是{namecode:83:大和}大人的意思了，我也不知道原因。",
 			typewriter = {
 				speed = 0.05,
@@ -954,10 +954,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以，阁下可以通过大门，在转瞬间由此进入天岩户。也可以通过水门，在转瞬间来到水下。",
 			typewriter = {
 				speed = 0.05,
@@ -981,10 +981,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "并非如此，我们只有一座龙宫城，只是如今的龙宫城并非凡世之物，故而如此。",
 			typewriter = {
 				speed = 0.05,
@@ -1060,10 +1060,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "在过去……要比如今麻烦许多。",
 			typewriter = {
 				speed = 0.05,
@@ -1087,10 +1087,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "彼时，就连我也无法进入其中。",
 			typewriter = {
 				speed = 0.05,
@@ -1114,10 +1114,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "此处的入口，本是{namecode:83:大和}大人为了顺利进行返魂仪式专程设置的。",
 			typewriter = {
 				speed = 0.05,
@@ -1154,10 +1154,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哎呀，抱歉~稍微说得有些冗长了。",
 			typewriter = {
 				speed = 0.05,
@@ -1168,10 +1168,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_daofeng_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{playername}阁下，海伦娜小姐，请随我们来吧~",
 			typewriter = {
 				speed = 0.05,
@@ -1179,27 +1179,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_daofeng_4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_daofeng_4",
 			say = "重樱，多年以来与所有阵营都交往不深，本就是一处充满迷雾之地。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1207,8 +1207,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "而其中，任何事情只要一涉及到{namecode:83:大和}，更是空白到令人费解。",
@@ -1218,8 +1218,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "迄今为止，碧蓝航线指挥部除了知道她是战列舰，名字叫{namecode:83:大和}之外，拿不出任何有价值的资料。",
@@ -1229,8 +1229,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "甚至在她广为活跃的「奈落」事件期间，都没有人实际见过她。",
@@ -1240,8 +1240,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "“返魂仪式”，轻描淡写四个字，可做出了堪称奇迹的结果——死而复生。",
@@ -1251,8 +1251,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "这与舰船在战斗中身体受损沉没，经过打捞修复后重新加入战斗序列不同。",
@@ -1262,8 +1262,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "奈落事件中的重樱舰船多数损毁严重，甚至躯体无存。",
@@ -1273,8 +1273,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "在正常情况下，这些舰船绝无任何通过躯体修复再次苏醒的可能性……可是{namecode:83:大和}就是做到了。",
@@ -1284,8 +1284,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "仅仅依靠保存下来的“灵魂”——舰船本应该存储在自己心智魔方中的全部信息的总和，便实现了舰船的重生。",
@@ -1295,8 +1295,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "先不论她是怎么将这些舰船唤醒的，单纯是她如何分毫不漏地将这些本应立即消散的数据保存下来这一件事，都令人深思。",
@@ -1306,8 +1306,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "尤其是在我见证了蔷薇塔于最后时刻闪烁出的璀璨辉光之后……",
@@ -1317,8 +1317,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_daofeng_4",
 			hidePaintObj = true,
 			say = "{namecode:83:大和}可能正在做一件意义非凡的事，而我——对此很期待。",
@@ -1328,9 +1328,9 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			bgm = "story-amahara-stage1",
 			sequence = {
 				{
@@ -1388,8 +1388,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,

@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "story-shenguang-holy",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "此刻，达芬奇已经前往了佛罗伦萨共和国开始创造飞空艇舰队，拉斐尔则前往了神光之网的核心节点着手于设计审判型机甲。",
-			bgm = "story-shenguang-holy",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "在马可波罗圣座的英明指挥下，战局充满希望。",
@@ -63,11 +63,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "如果能利用神光之基重现陆上神国，让神真正降临的话……",
@@ -77,28 +77,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "与此同时，无垠的纯白之中。",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -119,8 +119,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "很显然，马可波罗突然做出的这一系列部署正是我此前才想到的。",
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "雕像依然沉默无声。",
@@ -284,27 +284,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "于是，我向着面前的雕像寻求答案。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -312,8 +312,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "而后在不远处，一扇门出现了。",
@@ -323,8 +323,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "伸手触碰门扉之后，眼前的世界随即改变——",
@@ -334,24 +334,24 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
-			asideType = 3,
-			say = "记录04800501-17",
 			blackBg = true,
 			bgm = "theme-thehierophantv",
+			stopbgm = true,
+			asideType = 3,
+			say = "记录04800501-17",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -367,9 +367,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			bgName = "bg_story_tower",
 			oldPhoto = true,
-			dir = 1,
 			actor = 900478,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -379,17 +379,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -592,13 +592,13 @@ return {
 			}
 		},
 		{
-			actor = 900478,
 			oldPhoto = true,
-			bgName = "bg_story_tower",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_story_tower",
+			dir = 1,
+			actor = 900478,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不知道你的这场实验最终会以什么结果收场呢，还真是令人期待啊~啊哈哈哈~",
 			typewriter = {
 				speed = 0.05,
@@ -606,28 +606,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "无垠的纯白之中，雕像依然无声。",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -661,27 +661,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_505",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_505",
 			say = "而后，是另一扇门。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -689,24 +689,24 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
-			asideType = 3,
-			say = "记录14531224-472",
 			blackBg = true,
 			bgm = "theme-thehierophantV",
+			stopbgm = true,
+			asideType = 3,
+			say = "记录14531224-472",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -722,9 +722,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_504",
 			factiontag = "两西西里王国",
 			dir = 1,
+			bgName = "star_level_bg_504",
 			oldPhoto = true,
 			actor = 605070,
 			nameColor = "#A9F548FF",
@@ -735,17 +735,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -753,8 +753,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "两西西里王国",
 			dir = 1,
@@ -784,8 +784,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "两西西里王国",
 			dir = 1,
@@ -799,8 +799,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "两西西里王国",
 			dir = 1,
@@ -846,8 +846,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "两西西里王国",
 			dir = 1,
@@ -893,8 +893,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "两西西里王国",
 			dir = 1,
@@ -908,28 +908,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "无垠的纯白之中，雕像依然无声。",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -976,8 +976,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "而后，是另一扇门。",
@@ -987,24 +987,24 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
-			asideType = 3,
-			say = "记录04800924-51",
 			blackBg = true,
 			bgm = "theme-thehierophantV",
+			stopbgm = true,
+			asideType = 3,
+			say = "记录04800924-51",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1018,30 +1018,30 @@ return {
 			}
 		},
 		{
-			actor = 900478,
-			side = 2,
 			bgName = "bg_story_tower",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
+			actor = 900478,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好了，安保系统也帮你重建完毕了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1064,13 +1064,13 @@ return {
 			}
 		},
 		{
-			actor = 900478,
 			oldPhoto = true,
-			bgName = "bg_story_tower",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_story_tower",
+			dir = 1,
+			actor = 900478,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "看到了么，就在这里，按键1~255，都给你封装好了，别的部分别乱动！",
 			typewriter = {
 				speed = 0.05,
@@ -1093,13 +1093,13 @@ return {
 			}
 		},
 		{
-			actor = 900478,
 			oldPhoto = true,
-			bgName = "bg_story_tower",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_story_tower",
+			dir = 1,
+			actor = 900478,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我专门留了一台审判机「战车」在这里呢。",
 			typewriter = {
 				speed = 0.05,
@@ -1152,13 +1152,13 @@ return {
 			}
 		},
 		{
-			actor = 900478,
 			oldPhoto = true,
-			bgName = "bg_story_tower",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_story_tower",
+			dir = 1,
+			actor = 900478,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等出了结果之后记得联系我哟~",
 			typewriter = {
 				speed = 0.05,
@@ -1166,28 +1166,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_499",
+			bgm = "theme-underheaven",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "无垠的纯白之中，雕像依然无声。",
-			bgm = "theme-underheaven",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1195,8 +1195,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "等了一段时间后，门也不再出现了。",
@@ -1336,8 +1336,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_499",
 			hidePaintObj = true,
 			say = "雕像依然沉默，无垠的纯白之中，唯有回声。",

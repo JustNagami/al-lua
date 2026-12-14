@@ -6,8 +6,8 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				skill_id = 30011,
 				minWeaponNumber = 1,
+				skill_id = 30011,
 				check_weapon = true,
 				label = {
 					"DD",
@@ -21,8 +21,8 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				skill_id = 30012,
 				minWeaponNumber = 1,
+				skill_id = 30012,
 				check_weapon = true,
 				label = {
 					"CL",
@@ -37,12 +37,12 @@ return {
 	desc_get = "",
 	name = "专属弹幕-奥托",
 	init_effect = "",
+	id = 30011,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 30011,
+	color = "red",
 	icon = 30000,
 	last_effect = ""
 }

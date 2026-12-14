@@ -400,9 +400,9 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 10,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "护盾",
 	stack = 1,

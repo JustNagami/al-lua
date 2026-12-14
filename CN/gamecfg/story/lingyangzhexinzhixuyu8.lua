@@ -10,12 +10,12 @@ return {
 		{
 			expression = 5,
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_project_oceana_room1",
+			dynamicBgType = -2,
+			bgm = "qe-ova-3",
 			actor = -2,
 			actorName = "娜比娅",
-			bgm = "qe-ova-3",
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "今天的作业有道好难的题哦……我完全不会做……",
 			typewriter = {
@@ -23,17 +23,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -44,10 +44,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_project_oceana_room1",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
 			actor = -2,
 			actorName = "娜比娅",
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			important = true,
 			hidePaintObj = true,
 			say = "{tb}，能帮我看看要怎么做吗？",
@@ -72,11 +72,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room1",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 1,
 			actor = -2,
 			actorName = "娜比娅",
-			optionFlag = 1,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "太好了~",
 			typewriter = {
@@ -88,11 +88,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_project_oceana_room1",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 1,
 			actor = -2,
 			actorName = "娜比娅",
-			optionFlag = 1,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "要是能搞懂解题思路的话，下次遇到难题也不怕啦。",
 			typewriter = {
@@ -104,11 +104,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_project_oceana_room1",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 2,
 			actor = -2,
 			actorName = "娜比娅",
-			optionFlag = 2,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "{tb}的意思是要放松一下大脑吗？",
 			typewriter = {
@@ -117,13 +117,13 @@ return {
 			}
 		},
 		{
-			actor = -2,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_project_oceana_room1",
-			actorName = "娜比娅",
-			optionFlag = 2,
 			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
+			optionFlag = 2,
+			actor = -2,
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "不过确实玩一会儿的话就不会那么烦躁了……",
 			typewriter = {
@@ -135,11 +135,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_project_oceana_room1",
+			nameColor = "#A9F548FF",
+			dynamicBgType = -2,
+			optionFlag = 2,
 			actor = -2,
 			actorName = "娜比娅",
-			optionFlag = 2,
-			dynamicBgType = -2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我等下再来做题吧~",
 			typewriter = {

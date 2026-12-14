@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10031",
 	mode = 9,
+	id = "ISLANDTALK10031",
 	map = {
 		{
 			100300,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			subName = "货运管理员",
 			animation = "nod",
 			characterId = 100300,
 			say = "建材、工具、补给品……港口能搞到的，斯蒂芬妮一定尽力帮你安排~",
-			subName = "货运管理员",
 			face2Face = {
 				{
 					0,

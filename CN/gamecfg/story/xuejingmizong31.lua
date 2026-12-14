@@ -4,23 +4,23 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
-			bgmDelay = 2,
 			blackBg = true,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -44,25 +44,25 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_504",
 			dir = 1,
+			bgName = "star_level_bg_504",
 			bgm = "battle-boss-3",
 			actor = 9702070,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "啧……有点意思，没想到审判庭还隐藏着这种程度的力量。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -81,10 +81,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "营救马可波罗的事，只能等后面再说了……",
 			painting = {
 				alpha = 0.3,
@@ -96,12 +96,12 @@ return {
 			}
 		},
 		{
-			actor = 9702070,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9702070,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "眼下——还是继续削弱这里的实验机关好了。",
 			painting = {
 				alpha = 0.3,
@@ -116,10 +116,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "净化者的主机……应该就在这附近才对。",
 			painting = {
 				alpha = 0.3,
@@ -134,10 +134,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "让我瞧瞧♪~让我看看♪~净化者的主机在~哪里呢♪~",
 			painting = {
 				alpha = 0.3,
@@ -149,13 +149,13 @@ return {
 			}
 		},
 		{
-			actor = 307040,
 			side = 2,
-			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			actorShadow = true,
-			actorName = "飞龙？",
+			bgName = "star_level_bg_504",
 			nameColor = "#FF9B93",
+			actor = 307040,
+			actorName = "飞龙？",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -166,10 +166,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……这是什么？",
 			painting = {
 				alpha = 0.3,
@@ -184,10 +184,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "棋子……？",
 			painting = {
 				alpha = 0.3,
@@ -202,10 +202,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "为什么在这里会有一个孤零零的棋子。",
 			painting = {
 				alpha = 0.3,
@@ -217,12 +217,12 @@ return {
 			}
 		},
 		{
-			actor = 9702070,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9702070,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "净化者就算再倾尽全力去支援安塔迪卡。",
 			painting = {
 				alpha = 0.3,
@@ -237,10 +237,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "留下来防御自己主机的也不至于就只有一个棋子吧……",
 			painting = {
 				alpha = 0.3,
@@ -252,13 +252,13 @@ return {
 			}
 		},
 		{
-			actor = 307040,
 			side = 2,
-			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			actorShadow = true,
-			actorName = "飞龙？",
+			bgName = "star_level_bg_504",
 			nameColor = "#FF9B93",
+			actor = 307040,
+			actorName = "飞龙？",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -269,10 +269,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "打一下好了……",
 			painting = {
 				alpha = 0.3,
@@ -284,12 +284,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -338,10 +338,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "欸~轻松搞定——哇啊啊啊！",
 			painting = {
 				alpha = 0.3,
@@ -353,12 +353,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -407,10 +407,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "敌、敌袭？！",
 			painting = {
 				alpha = 0.3,
@@ -425,10 +425,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "而且还是这种威力……什么人？！",
 			painting = {
 				alpha = 0.3,
@@ -440,13 +440,13 @@ return {
 			}
 		},
 		{
-			actor = 900314,
 			nameColor = "#FF9B93",
-			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "苍龙·META",
 			side = 2,
+			bgName = "star_level_bg_504",
+			dir = 1,
+			actor = 900314,
+			actorName = "苍龙·META",
+			hidePaintObj = true,
 			say = "……………………",
 			painting = {
 				alpha = 0.3,
@@ -461,10 +461,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "这……这又是什么东西？",
 			painting = {
 				alpha = 0.3,
@@ -479,10 +479,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "从哪儿冒出来的……？",
 			painting = {
 				alpha = 0.3,
@@ -497,10 +497,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "情报里从来没提到过啊……？",
 			painting = {
 				alpha = 0.3,
@@ -515,10 +515,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9702070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "…………实验场β，好可怕！",
 			painting = {
 				alpha = 0.3,
@@ -541,12 +541,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

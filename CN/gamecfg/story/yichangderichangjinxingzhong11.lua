@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
+			side = 2,
 			nameColor = "#A9F548FF",
-			say = "入夜后的海岸，潮声比白日里更近，也更低沉，悄无声息地逼近了正在岸边巡逻的我。",
+			bgName = "star_level_bg_598",
 			bgm = "story-richang-quiet",
+			say = "入夜后的海岸，潮声比白日里更近，也更低沉，悄无声息地逼近了正在岸边巡逻的我。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_598",
 			nameColor = "#A9F548FF",
 			say = "还没等我反应过来，脚踝忽然被什么东西缠住，将我从翻涌的浪潮前拉开。",
@@ -52,14 +52,14 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "借着提灯的光，我看清了站在潮水边的人影。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -69,11 +69,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_598",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201191,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "敌对？刚才是你拉住了我？",
 			typewriter = {
 				speed = 0.05,
@@ -95,14 +95,14 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "她的语气依旧平静，仿佛刚才那一下只是理所当然的安全措施。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -136,14 +136,14 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "敌对没有多作解释，只是提着灯，牵着我向地势较高的地方走去。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -153,11 +153,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_598",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201191,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你对这附近很熟？",
 			typewriter = {
 				speed = 0.05,
@@ -195,11 +195,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_598",
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 201191,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "礁石并不宽阔，提灯的暖光映在白纱上，像一小片停在夜色里的月光。",
 			typewriter = {
 				speed = 0.05,
@@ -210,11 +210,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_598",
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 201191,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "我正看得出神时，一阵浪花再次越过礁石边缘，冰凉的海水漫上脚边。",
 			typewriter = {
 				speed = 0.05,
@@ -235,14 +235,14 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "敌对伸手按住我的手腕，将我往她身边拉近了些。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -262,14 +262,14 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "她认真地看了看我和礁石边缘的距离，又摇了摇头。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -289,14 +289,14 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "这句话说得太过自然，以至于我一时没有立刻反应过来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -345,11 +345,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_598",
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 201191,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			say = "敌对停顿了一下，像是在想一个有说服力的理由。",
 			typewriter = {
 				speed = 0.05,
@@ -385,28 +385,28 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "在她毫无动摇的注视下，我伸手扶住她的肩，再顺势环住她。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "敌对低头看了一眼，又拉住我的手，让我抱得更紧了一些。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -427,28 +427,28 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "白纱被海风吹起，又轻轻落在我的手背上。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "潮水打湿后的纱面带着微凉的触感，在提灯的暖光下透着柔和的轮廓。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -497,14 +497,14 @@ return {
 			}
 		},
 		{
-			actor = 201191,
 			NextIcon = 1,
-			bgName = "star_level_bg_598",
 			side = 2,
+			bgName = "star_level_bg_598",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201191,
 			nameColor = "#A9F548FF",
 			say = "她刚说完，就又轻轻摇了摇头。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

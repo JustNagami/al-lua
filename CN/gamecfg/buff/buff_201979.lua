@@ -1,12 +1,12 @@
 return {
-	time = 5,
-	name = "2026信标BOSS 可怖meta 雷之奥秘 破甲",
 	init_effect = "",
+	name = "2026信标BOSS 可怖meta 雷之奥秘 破甲",
+	time = 5,
+	picture = "",
+	desc = "",
 	stack = 10,
 	id = 201979,
-	picture = "",
 	last_effect = "Pojia02",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffAddAttr",
@@ -16,8 +16,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.1
+				number = 0.1,
+				attr = "injureRatio"
 			}
 		}
 	}

@@ -330,14 +330,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "塔什干专武",
 	time = 0,
-	color = "red",
+	name = "塔什干专武",
+	init_effect = "",
+	id = 1012993,
 	picture = "",
 	desc = "装备效率提高",
 	stack = 1,
-	id = 1012993,
+	color = "red",
 	icon = 12990,
 	last_effect = ""
 }

@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "theme-vanguard",
 			side = 2,
 			bgName = "star_level_bg_596",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "轰————！",
 			soundeffect = "event:/battle/boom2",
+			bgm = "theme-vanguard",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -65,8 +65,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			hidePaintObj = true,
 			say = "在超级AI-TC陷入逻辑异常后，布里三姐妹与小小骑士抓住机会一举击溃了它的军团。",
@@ -76,11 +76,11 @@ return {
 			}
 		},
 		{
-			actor = 900480,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "the★contingency",
 			dir = 1,
+			actor = 900480,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "等等……",
@@ -90,11 +90,11 @@ return {
 			}
 		},
 		{
-			actor = 204040,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "little★knight",
 			dir = 1,
+			actor = 204040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……嗯？死到临头你还有什么想说的么？",
@@ -104,11 +104,11 @@ return {
 			}
 		},
 		{
-			actor = 900480,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "the★contingency",
 			dir = 1,
+			actor = 900480,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "42……",
@@ -118,11 +118,11 @@ return {
 			}
 		},
 		{
-			actor = 900480,
 			side = 2,
 			bgName = "star_level_bg_596",
 			factiontag = "the★contingency",
 			dir = 1,
+			actor = 900480,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "我知道我真正想要的答案了……是42……",
@@ -177,8 +177,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			hidePaintObj = true,
 			say = "超级AI-TC露出了心满意足的笑容，在一阵风中消散了。",

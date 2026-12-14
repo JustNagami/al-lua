@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DIEHAIMENGHUA9",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DIEHAIMENGHUA9",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 5,
 			side = 2,
 			bgName = "bg_mirror",
-			bgm = "battle-boss-4",
-			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			dir = 1,
+			bgm = "battle-boss-4",
 			actor = 307080,
 			nameColor = "#a9f548",
 			say = "还不够，这种程度还远远不够！……妾身的力量，应该远不止这种程度才对！",
@@ -63,11 +63,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#ff5c5c",
-			bgName = "bg_mirror",
 			side = 2,
+			bgName = "bg_mirror",
 			dir = 1,
+			actor = 900011,
 			actorName = "测试者",
 			say = "无趣……",
 			typewriter = {
@@ -80,11 +80,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#ff5c5c",
-			bgName = "bg_mirror",
 			side = 2,
+			bgName = "bg_mirror",
 			dir = 1,
+			actor = 900011,
 			actorName = "测试者",
 			say = "{namecode:83}级船体改，{namecode:182}号装甲航母。原本被视为重樱的希望而被建造出来，实际上的数据只是这种程度么。",
 			typewriter = {
@@ -100,8 +100,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_mirror",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "区区测试者而已……妾身已经与你进行过无数次对局了！",
 			typewriter = {
@@ -114,11 +114,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#ff5c5c",
-			bgName = "bg_mirror",
 			side = 2,
+			bgName = "bg_mirror",
 			dir = 1,
+			actor = 900011,
 			actorName = "测试者",
 			say = "进行过无数次的对局？这应该是我要说的台词才对。",
 			typewriter = {
@@ -131,11 +131,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#ff5c5c",
-			bgName = "bg_mirror",
 			side = 2,
+			bgName = "bg_mirror",
 			dir = 1,
+			actor = 900011,
 			actorName = "测试者",
 			say = "真正的实验，需要可靠的数据，严谨的建模，以及大量的计算。你所依靠的不过是虚无缥缈的幻想而已。",
 			typewriter = {
@@ -151,8 +151,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_mirror",
-			actor = 305120,
 			dir = 1,
+			actor = 305120,
 			nameColor = "#a9f548",
 			say = "{namecode:182}大人，您位置太靠前了！快退回来！",
 			typewriter = {
@@ -165,8 +165,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -178,8 +178,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_mirror",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "不……这样才是正确的，只有这样才能在测试者放松警惕的时候抵达它脆弱的部分！",
 			typewriter = {
@@ -192,14 +192,14 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			actorName = "测试者",
-			bgName = "bg_mirror",
 			side = 2,
+			bgName = "bg_mirror",
 			dir = 1,
+			soundeffect = "event:/battle/boom2",
+			actor = 900011,
 			nameColor = "#ff5c5c",
 			say = "嗯？居然直接攻击这个地方……",
-			soundeffect = "event:/battle/boom2",
 			flashN = {
 				color = {
 					1,
@@ -250,8 +250,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_mirror",
-			actor = 301840,
 			dir = 1,
+			actor = 301840,
 			nameColor = "#a9f548",
 			say = "观察到测试者的主炮受损，敌方攻击频率下降了！",
 			typewriter = {
@@ -267,8 +267,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_mirror",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "然后是能量的供应模块，妾身记得是在……",
 			typewriter = {
@@ -281,12 +281,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_mirror",
-			say = "轰————————————！",
 			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			say = "轰————————————！",
 			flashN = {
 				color = {
 					1,
@@ -337,8 +337,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_mirror",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "潜艇的袭击？！怎么可能…？究竟什么时候从哪里……",
 			typewriter = {
@@ -351,11 +351,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#ff5c5c",
-			bgName = "bg_mirror",
 			side = 2,
+			bgName = "bg_mirror",
 			dir = 1,
+			actor = 900011,
 			actorName = "测试者",
 			say = "战场需要的不是无纪律的匹夫之勇，重樱的命运也不会因为你一人的行动而改变。",
 			typewriter = {
@@ -368,11 +368,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#ff5c5c",
-			bgName = "bg_mirror",
 			side = 2,
+			bgName = "bg_mirror",
 			dir = 1,
+			actor = 900011,
 			actorName = "测试者",
 			say = "……测试结果录入，{namecode:182}的结局没有发生任何改变。",
 			typewriter = {
@@ -385,17 +385,17 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
-			bgName = "bg_underwater",
-			actorName = "{namecode:182}",
+			side = 2,
 			dir = 1,
 			bgmDelay = 2,
-			say = "什么…？就这么草率的？！",
+			bgName = "bg_underwater",
 			bgm = "bsm-2",
+			actorName = "{namecode:182}",
+			say = "什么…？就这么草率的？！",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -420,8 +420,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:182}",
+			side = 2,
 			bgName = "bg_underwater",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -436,8 +436,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:182}",
+			side = 2,
 			bgName = "bg_underwater",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -452,8 +452,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:182}",
+			side = 2,
 			bgName = "bg_underwater",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -468,9 +468,9 @@ return {
 			}
 		},
 		{
-			mode = 1,
-			stopbgm = true,
 			bgName = "bg_underwater",
+			stopbgm = true,
+			mode = 1,
 			blackBg = true,
 			soundeffect = "event:/ui/fengling",
 			flashout = {

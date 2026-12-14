@@ -27,9 +27,9 @@ return {
 				"onStack"
 			},
 			arg_list = {
+				skill_id = 115161,
 				maxTargetNumber = 0,
 				target = "TargetSelf",
-				skill_id = 115161,
 				check_target = {
 					"TargetEntityUnit",
 					"TargetAllHelp",
@@ -56,14 +56,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 115162,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 115162,
+	color = "yellow",
 	icon = 115160,
 	last_effect = ""
 }

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"奢华！享梦！浮金湾！\n\n<size=45>阁下，该醒咯~</size>",
@@ -14,21 +14,21 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
 			blackBg = true,
-			say = "阁下~阁下？该醒咯？",
 			bgm = "story-ghostnight-fascinsting",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "阁下~阁下？该醒咯？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			dir = 1,
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_fujinwan_cg1",
 			mode = 1,
+			bgName = "bg_fujinwan_cg1",
 			sequence = {
 				{
 					"",
@@ -58,9 +58,9 @@ return {
 				}
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg1",
 			hidePaintObj = true,
 			say = "黑暗中，魅惑的低语声化作湿软的触感爬上我的耳畔，细细舔舐着我的耳朵。",
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg1",
 			hidePaintObj = true,
 			say = "我缓缓睁眼，迎上{namecode:562:葛兹}俯近的眼眸，她微凉的指尖抚上了我的颈侧，轻轻游移。",
@@ -90,8 +90,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:557:葛兹·冯·伯利欣根}",
+			side = 2,
 			bgName = "bg_fujinwan_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -103,8 +103,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:557:葛兹·冯·伯利欣根}",
+			side = 2,
 			bgName = "bg_fujinwan_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:557:葛兹·冯·伯利欣根}",
+			side = 2,
 			bgName = "bg_fujinwan_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -129,8 +129,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg1",
 			hidePaintObj = true,
 			say = "{namecode:562:葛兹}凑得更近，暧昧的鼻息蹭过脸颊……随后顿了顿，从那的眼眸中透露出一丝危险的信息。",
@@ -140,8 +140,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:557:葛兹·冯·伯利欣根}",
+			side = 2,
 			bgName = "bg_fujinwan_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -153,8 +153,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg1",
 			hidePaintObj = true,
 			shakeTime = 3,
@@ -165,20 +165,20 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
-			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
 			blackBg = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "阁下~阁下？该醒咯？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			dir = 1,
@@ -199,20 +199,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_fujinwan_cg2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "在熟悉的话语声中，我的意识终于逐渐变得清明。",
+			bgName = "bg_fujinwan_cg2",
 			bgm = "theme-goldensea",
+			say = "在熟悉的话语声中，我的意识终于逐渐变得清明。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg2",
 			hidePaintObj = true,
 			say = "缓缓睁眼后，最先撞入眼底的，仍是那双俯近的眼眸。",
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg2",
 			hidePaintObj = true,
 			say = "这双眼眸不像刚才的梦境那般魅惑，而是多了些许从容。",
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:557:葛兹·冯·伯利欣根}",
+			side = 2,
 			bgName = "bg_fujinwan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg2",
 			hidePaintObj = true,
 			say = "她微凉的指尖依旧轻搭在我的颈侧，没有了方才的暧昧游移，只剩几分轻柔的安抚。",
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg2",
 			hidePaintObj = true,
 			say = "透过她身后的舷窗，我们本次航行的目的地终于初次露面——",
@@ -277,8 +277,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_cg2",
 			hidePaintObj = true,
 			say = "无垠黄沙与蔚蓝大海之间，繁华的都市森林傲然矗立，显得奢丽非凡。",
@@ -288,8 +288,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:557:葛兹·冯·伯利欣根}",
+			side = 2,
 			bgName = "bg_fujinwan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -301,8 +301,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:557:葛兹·冯·伯利欣根}",
+			side = 2,
 			bgName = "bg_fujinwan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -314,8 +314,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:557:葛兹·冯·伯利欣根}",
+			side = 2,
 			bgName = "bg_fujinwan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:557:葛兹·冯·伯利欣根}",
+			side = 2,
 			bgName = "bg_fujinwan_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -340,27 +340,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_662",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_662",
 			say = "飞机平稳降落后，大家换乘车辆入住预定的酒店。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -368,8 +368,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_662",
 			hidePaintObj = true,
 			say = "简单休息后，{namecode:98:明石}站在我的酒店套房内，向我们介绍起城市的情况。",
@@ -379,29 +379,29 @@ return {
 			}
 		},
 		{
-			actor = 312010,
-			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
+			side = 0,
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "喵~指挥官！欢迎来到浮金湾喵！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -412,10 +412,10 @@ return {
 			expression = 3,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这里可是度假胜地中最最最豪华的那一档！而且气候舒适，风景绝美，还有超多好吃的好玩的喵！",
 			typewriter = {
 				speed = 0.05,
@@ -426,10 +426,10 @@ return {
 			expression = 3,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "尤其是咱们不远处的浮金大厦，可是这座城市的地标建筑喵！",
 			typewriter = {
 				speed = 0.05,
@@ -453,10 +453,10 @@ return {
 			expression = 3,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那当然喵~！这可是{namecode:98:明石}我千挑万选的度假地喵~！",
 			typewriter = {
 				speed = 0.05,
@@ -467,10 +467,10 @@ return {
 			expression = 3,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "浮金大厦上，还有一颗镶嵌在顶上的“浮金珍宝”！入夜后会发出璀璨的光芒，也是浮金湾的财富象……",
 			typewriter = {
 				speed = 0.05,
@@ -481,10 +481,10 @@ return {
 			expression = 4,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "象……象征……财富象征……换句话说……就是昂贵到把{namecode:98:明石}卖了都不一定买得起……",
 			typewriter = {
 				speed = 0.05,
@@ -495,10 +495,10 @@ return {
 			expression = 4,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以这这这是怎么回事喵？！“浮金珍宝”不见了喵？！！",
 			typewriter = {
 				speed = 0.05,
@@ -520,10 +520,10 @@ return {
 			expression = 4,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么大一颗镶嵌在顶部、能折射阳光的宝石，怎么会凭空消失了喵？！！",
 			typewriter = {
 				speed = 0.05,
@@ -531,8 +531,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -541,10 +541,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_fujinwan_1",
 			hidePaintObj = true,
+			side = 2,
 			say = "顺着{namecode:98:明石}的目光望去，浮金大厦的顶端果然并无任何装饰。",
 			typewriter = {
 				speed = 0.05,
@@ -561,10 +561,10 @@ return {
 			expression = 4,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "喵——！！{namecode:98:明石}的保证金！！{namecode:98:明石}的保证金！！",
 			typewriter = {
 				speed = 0.05,
@@ -575,10 +575,10 @@ return {
 			expression = 4,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我之前为了租下这座城市的专属度假权，付了超大额的保证金喵！！！",
 			typewriter = {
 				speed = 0.05,
@@ -589,10 +589,10 @@ return {
 			expression = 4,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "条款里写得清清楚楚，如果城市里的重要物品损坏或者丢失，就要支付巨额赔偿喵！！",
 			typewriter = {
 				speed = 0.05,
@@ -603,10 +603,10 @@ return {
 			expression = 4,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呜喵……如果保证金收不回来……那指挥官作为{namecode:98:明石}的合伙人，可以……分点利润给我喵？！",
 			typewriter = {
 				speed = 0.05,
@@ -627,10 +627,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可以是可以，但我们还需要准备一条长远之计。",
 			typewriter = {
 				speed = 0.05,
@@ -641,10 +641,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们可以在试营业期间完善好相关服务，这样正式开业后就不用担心利润了。",
 			typewriter = {
 				speed = 0.05,
@@ -655,10 +655,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "比起这样，我还有个长远之计划。",
 			typewriter = {
 				speed = 0.05,
@@ -669,10 +669,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们可以在试营业期间完善好相关服务，这样正式开业后就不用担心利润了。",
 			typewriter = {
 				speed = 0.05,
@@ -696,10 +696,10 @@ return {
 			expression = 2,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官说得有道理，完全把{namecode:98:明石}说服了喵……虽然很想这么说！",
 			typewriter = {
 				speed = 0.05,
@@ -710,10 +710,10 @@ return {
 			expression = 4,
 			side = 0,
 			bgName = "bg_fujinwan_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "又要想办法找宝石，又要提升服务质量，明明是假期，为什么最忙碌的却是我喵~！！",
 			typewriter = {
 				speed = 0.05,
@@ -721,8 +721,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			effects = {
 				{
 					active = true,
@@ -736,8 +736,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1

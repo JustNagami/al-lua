@@ -33,8 +33,8 @@ return {
 			},
 			arg_list = {
 				attrCompare = "antiAirPower>antiAirPower",
-				maxTargetNumber = 0,
 				skill_id = 152570,
+				maxTargetNumber = 0,
 				check_target = {
 					"TargetAllHelp",
 					"TargetPlayerVanguardFleet",
@@ -49,8 +49,8 @@ return {
 			},
 			arg_list = {
 				attrCompare = "antiAirPower>antiAirPower",
-				minTargetNumber = 1,
 				skill_id = 152571,
+				minTargetNumber = 1,
 				check_target = {
 					"TargetAllHelp",
 					"TargetPlayerVanguardFleet",
@@ -69,14 +69,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "blue",
+	name = "",
+	init_effect = "",
+	id = 152570,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152570,
+	color = "blue",
 	icon = 152570,
 	last_effect = ""
 }

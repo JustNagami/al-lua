@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DANFO1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DANFO1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"丹佛的港区委托！\n\n<size=45>一 接受委托！</size>",
@@ -17,17 +17,17 @@ return {
 			}
 		},
 		{
-			actor = 102150,
-			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
+			side = 2,
 			dir = 1,
 			bgmDelay = 2,
-			say = "指挥官，这几天大家都在讨论可不可以设立一个能够委托他人进行港区内日常工作的机制。",
 			bgm = "story-1",
+			actor = 102150,
+			nameColor = "#a9f548",
+			say = "指挥官，这几天大家都在讨论可不可以设立一个能够委托他人进行港区内日常工作的机制。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -84,13 +84,13 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
 			bgName = "bg_story_school",
+			side = 2,
+			dir = 1,
 			say = "……基于以上原因，港区内设立了可以委托别人帮忙工作的渠道——任务布告栏。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -115,9 +115,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "然后……布告栏上就被来自大家的委托书订满了。",
 			typewriter = {
 				speed = 0.05,
@@ -161,9 +161,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "我站在丹佛身旁看着上面的委托书，发现里面有几张已经盖上了『任务完成』的印章。",
 			typewriter = {
 				speed = 0.05,
@@ -175,9 +175,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "明明这个布告栏还没设立多久，就已经有不少委托被完成了。到底是谁的速度这么快……",
 			typewriter = {
 				speed = 0.05,
@@ -189,9 +189,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "我看了看接受委托者的名字——里面竟然发现了丹佛的大姐，克利夫兰的名字。",
 			typewriter = {
 				speed = 0.05,
@@ -203,11 +203,11 @@ return {
 			}
 		},
 		{
-			actor = 102150,
 			side = 2,
 			bgName = "bg_story_school",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 102150,
+			nameColor = "#a9f548",
 			say = "……真不愧是克利夫兰姐姐啊。同为海上骑士，我也要向大姐头看齐才行！",
 			typewriter = {
 				speed = 0.05,
@@ -219,8 +219,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -261,9 +261,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_school",
+			dir = 1,
 			say = "正如丹佛所说，除了这张之外，几乎所有其他已完成的委托书上都写着克利夫兰的名字……！",
 			typewriter = {
 				speed = 0.05,

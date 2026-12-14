@@ -7,29 +7,29 @@ return {
 	},
 	scripts = {
 		{
-			actor = 206040,
-			side = 2,
 			bgName = "star_level_bg_187",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
-			say = "——弓箭手预备！",
 			bgm = "battle-tulipa",
+			actor = 206040,
+			nameColor = "#A9F548FF",
+			say = "——弓箭手预备！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,13 +37,13 @@ return {
 			}
 		},
 		{
-			actor = 206040,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_187",
 			side = 2,
+			bgName = "star_level_bg_187",
 			dir = 1,
-			say = "——放箭！！",
 			soundeffect = "event:/battle/boom2",
+			actor = 206040,
+			say = "——放箭！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -89,8 +89,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_187",
 			say = "箭雨从城垛倾泻而下，却未能阻碍敌人的进军。",
 			typewriter = {
@@ -154,8 +154,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_187",
-			actor = 206040,
 			dir = 1,
+			actor = 206040,
 			nameColor = "#A9F548FF",
 			say = "糟糕……！",
 			typewriter = {
@@ -170,27 +170,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_187",
-			say = "整齐划一的炮弹划亮夜空，瞬间将准备涌入城中的敌人尽数消灭。",
+			nameColor = "#A9F548FF",
 			soundeffect = "event:/battle/boom2",
+			say = "整齐划一的炮弹划亮夜空，瞬间将准备涌入城中的敌人尽数消灭。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -288,8 +288,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "地狱恶魔啾莱姆",
+			side = 2,
 			bgName = "star_level_bg_187",
 			nameColor = "#FF9B93",
 			say = "Demon啾~Demon啾~",
@@ -299,8 +299,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3.7,
 					name = "jiulaimu_emo",
+					time = 3.7,
 					spine = {
 						action = "move",
 						scale = 1
@@ -317,8 +317,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "jiulaimu_emo",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -335,8 +335,8 @@ return {
 					}
 				},
 				{
-					time = 3.5,
 					name = "jiulaimu_emo",
+					time = 3.5,
 					spine = {
 						action = "move",
 						scale = 1
@@ -353,8 +353,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "jiulaimu_emo",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1

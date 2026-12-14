@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 900011,
 			nameColor = "#FF9B93",
-			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			actorName = "测试者",
 			side = 2,
-			say = "——通告：东煌舰队，你们正在进行严重的越界行为。",
+			bgName = "star_level_bg_504",
 			bgm = "battle-donghuang-static",
+			actor = 900011,
+			actorName = "测试者",
+			hidePaintObj = true,
+			say = "——通告：东煌舰队，你们正在进行严重的越界行为。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -73,12 +73,12 @@ return {
 			}
 		},
 		{
-			actor = 501030,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "痴心妄想，白日做梦~！",
 			typewriter = {
 				speed = 0.05,
@@ -86,8 +86,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -109,12 +109,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错没错，就是就是！",
 			typewriter = {
 				speed = 0.05,
@@ -122,8 +122,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -159,13 +159,13 @@ return {
 			}
 		},
 		{
-			actor = 501010,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 501010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "要战便战，要降便降，我军优待俘虏。",
 			typewriter = {
 				speed = 0.05,
@@ -186,13 +186,13 @@ return {
 			}
 		},
 		{
-			actor = 502090,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 502090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "姐姐劝你乖乖听话比较好哟~",
 			typewriter = {
 				speed = 0.05,

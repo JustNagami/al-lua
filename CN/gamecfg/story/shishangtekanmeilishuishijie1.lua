@@ -9,9 +9,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_663",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_663",
 			bgm = "story-richang-5",
 			actor = 705101,
 			nameColor = "#A9F548FF",
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -65,10 +65,10 @@ return {
 			bgName = "star_level_bg_663",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你之前不是说，很期待来这里么？",
 			typewriter = {
 				speed = 0.05,
@@ -104,14 +104,14 @@ return {
 			}
 		},
 		{
-			actor = 705101,
 			side = 2,
 			bgName = "star_level_bg_663",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705101,
 			nameColor = "#A9F548FF",
 			say = "月光落在水面上，随着涟漪轻轻晃动。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -179,10 +179,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_663",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你来水上乐园，关注点居然是牵引绳？",
 			typewriter = {
 				speed = 0.05,
@@ -251,10 +251,10 @@ return {
 			bgName = "star_level_bg_663",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "我们好像还什么都没有玩……",
 			typewriter = {
 				speed = 0.05,
@@ -397,10 +397,10 @@ return {
 			bgName = "star_level_bg_663",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（虽然不可能……但这个反应未免也太真实了。）",
 			typewriter = {
 				speed = 0.05,
@@ -413,10 +413,10 @@ return {
 			bgName = "star_level_bg_663",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "锡诺普……你没事吧？",
 			typewriter = {
 				speed = 0.05,
@@ -544,10 +544,10 @@ return {
 			bgName = "star_level_bg_663",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你还好么？",
 			typewriter = {
 				speed = 0.05,
@@ -632,10 +632,10 @@ return {
 			bgName = "star_level_bg_663",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705101,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "这是防止泳衣再散开。",
 			typewriter = {
 				speed = 0.05,

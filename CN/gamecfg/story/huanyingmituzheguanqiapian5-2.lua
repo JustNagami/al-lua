@@ -25,28 +25,28 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_650",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "扫描数据已分析完毕。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "TB所描述为“核心”的巨型机械，原本应该是某种调节虚像塔内环境的计算节点。",
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_650",
 			hidePaintObj = true,
 			say = "然而现在，它被某种蠕动的“东西”缠附着，一边报错一边持续不断地输出着异形的数据。",
@@ -135,10 +135,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "解析：除去缠附在其装甲上的侵蚀性附着物外，其机体构造与塞壬所使用的量产型机一致。",
 			typewriter = {
 				speed = 0.05,
@@ -190,10 +190,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "也就是说，我们只要把前面那台明显有问题的机器拆了，一切就能解决啦～！",
 			typewriter = {
 				speed = 0.05,
@@ -201,8 +201,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -214,10 +214,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_650",
-			actorName = "净化亲",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 900233,
-			nameColor = "#A9F548FF",
+			actorName = "净化亲",
 			hidePaintObj = true,
 			say = "……说得倒是简单，那片测试者机体构成的汪洋，你打得过吗？",
 			typewriter = {
@@ -229,10 +229,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不是还有你么？",
 			typewriter = {
 				speed = 0.05,
@@ -240,13 +240,13 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "净化亲",
 			side = 2,
+			bgName = "star_level_bg_650",
+			dir = 1,
+			actor = 900233,
+			actorName = "净化亲",
+			hidePaintObj = true,
 			say = "我打不过哦！",
 			typewriter = {
 				speed = 0.05,
@@ -257,10 +257,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			actorName = "净化亲",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 900233,
-			nameColor = "#A9F548FF",
+			actorName = "净化亲",
 			hidePaintObj = true,
 			say = "之前不都说了，这里的机体就是……不知道因为什么程序错误随便从周围的破烂里拼起来的。",
 			typewriter = {
@@ -272,10 +272,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_650",
-			actorName = "净化亲",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 900233,
-			nameColor = "#A9F548FF",
+			actorName = "净化亲",
 			hidePaintObj = true,
 			say = "要是当当肉盾还行……去解决掉那么多测试者机体，我可做不到！",
 			typewriter = {
@@ -287,10 +287,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啧……",
 			typewriter = {
 				speed = 0.05,
@@ -298,13 +298,13 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "净化亲",
 			side = 2,
+			bgName = "star_level_bg_650",
+			dir = 1,
+			actor = 900233,
+			actorName = "净化亲",
+			hidePaintObj = true,
 			say = "先别说“真没用，净化亲！”，我其实有个别的方案，不过先考考你们的领航员小姐。",
 			typewriter = {
 				speed = 0.05,
@@ -312,13 +312,13 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "净化亲",
 			side = 2,
+			bgName = "star_level_bg_650",
+			dir = 1,
+			actor = 900233,
+			actorName = "净化亲",
+			hidePaintObj = true,
 			say = "你想到了么？",
 			typewriter = {
 				speed = 0.05,
@@ -341,13 +341,13 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_650",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "净化亲",
 			side = 2,
+			bgName = "star_level_bg_650",
+			dir = 1,
+			actor = 900233,
+			actorName = "净化亲",
+			hidePaintObj = true,
 			say = "没错~这只是个独立的小机器，而你有整个港区的资源可用，那就交给你咯？",
 			typewriter = {
 				speed = 0.05,
@@ -358,10 +358,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "稍等，我正在向指挥官提出申请。",
 			typewriter = {
 				speed = 0.05,
@@ -412,10 +412,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_650",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "全员，集中火力，先清理出一片安全区来！",
 			typewriter = {
 				speed = 0.05,

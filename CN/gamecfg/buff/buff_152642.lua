@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				rant = 2000,
-				skill_id = 152641,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				skill_id = 152641
 			}
 		}
 	},
@@ -22,14 +22,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "烟雾弹",
 	time = 1,
-	color = "blue",
+	name = "烟雾弹",
+	init_effect = "",
+	id = 152642,
 	picture = "",
 	desc = "概率发动",
 	stack = 1,
-	id = 152642,
+	color = "blue",
 	icon = 4100,
 	last_effect = ""
 }

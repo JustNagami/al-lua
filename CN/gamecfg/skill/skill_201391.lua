@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "2025狮UR活动 塞壬支援 D图",
 	cd = 0,
-	painting = 0,
-	id = 201391,
 	picture = "0",
 	aniEffect = "",
 	desc = "",
+	painting = 0,
+	id = 201391,
 	effect_list = {
 		{
 			target_choise = "TargetNil",

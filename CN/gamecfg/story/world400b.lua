@@ -1,18 +1,18 @@
 return {
-	id = "WORLD400B",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD400B",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 8,
 			side = 2,
+			dir = 1,
+			bgm = "story-italy",
 			actor = 605020,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "美丽的女士们，欢迎来到陆间海。我是撒丁帝国的利托里奥，诸位一路长途奔波辛苦了~",
-			bgm = "story-italy",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -71,8 +71,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			say = "这可能就是来自陆间海的独特魅力吧~",
 			typewriter = {
 				speed = 0.05,
@@ -102,8 +102,8 @@ return {
 			expression = 8,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			say = "正经的说，碧蓝航线那边对于停火协议也很看重，所以最近主动降低了冲突的烈度，陆间海的局势也因此平和了很多。",
 			typewriter = {
 				speed = 0.05,
@@ -208,8 +208,8 @@ return {
 			expression = 7,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			say = "取得陆间海的完全控制权，就是我们撒丁帝国的追求啊~",
 			typewriter = {
 				speed = 0.05,
@@ -284,8 +284,8 @@ return {
 			expression = 7,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			say = "陆间海是一片相对封闭的海洋，只要牢牢守住两端的出入口，塞壬就很难派遣大部队进入，这也是过去陆间海中塞壬较少的原因。",
 			typewriter = {
 				speed = 0.05,
@@ -300,8 +300,8 @@ return {
 			expression = 5,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			say = "不过现在嘛，一头的苏彝士运河如你们所见，因为公约的关系谁也不能带领舰队进行直接封锁。",
 			typewriter = {
 				speed = 0.05,
@@ -316,8 +316,8 @@ return {
 			expression = 6,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			say = "至于另一头，皇家原本建立了一条严密的封锁线，除了试图阻止我们出去之外，也间接阻挡了塞壬的进攻。",
 			typewriter = {
 				speed = 0.05,
@@ -332,8 +332,8 @@ return {
 			expression = 5,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			say = "现在为了显示出签订停火协议的诚意，皇家主动撤销了封锁线，自然也就没人替我们守门咯。",
 			typewriter = {
 				speed = 0.05,
@@ -363,8 +363,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			say = "接下来舰队将会直接前往塔兰托港，我在塔兰托准备了美酒佳肴为各位接风，其他话就让我们留到宴会上畅谈吧~",
 			typewriter = {
 				speed = 0.05,

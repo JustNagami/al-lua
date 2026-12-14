@@ -1,15 +1,15 @@
 return {
-	id = "W2012",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W2012",
+	skipTip = false,
 	scripts = {
 		{
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 900284,
 			dir = 1,
+			actor = 900284,
 			say = "分析模块同步中：指挥官，开启设施被激活了。",
 			typewriter = {
 				speed = 0.05,

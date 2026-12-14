@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "WANSHENGYEDEQIYU5",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "WANSHENGYEDEQIYU5",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"万圣夜的「奇遇」\n\n<size=45>五　不速之客</size>",
@@ -17,14 +17,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
-			say = "远离主题公园的海岸边，一个黑色的身影独自站在那里。",
 			bgm = "battle-highseasfleet-reborn",
+			say = "远离主题公园的海岸边，一个黑色的身影独自站在那里。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
 			say = "请问……",
 			typewriter = {
@@ -55,13 +55,13 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_162",
 			dir = 1,
 			hidePaintEquip = true,
 			actor = 9600010,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "嘘——",
 			painting = {
@@ -74,13 +74,13 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_162",
 			dir = 1,
 			hidePaintEquip = true,
 			actor = 9600010,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "你听见了么，来自大海的悲鸣。",
 			painting = {
@@ -93,8 +93,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
 			say = "你是指海浪的声音……？",
 			typewriter = {
@@ -106,11 +106,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_162",
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			hidePaintEquip = true,
 			actor = 9600010,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "是大海的悲鸣啊，悲鸣！",
 			painting = {
@@ -123,8 +123,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
 			say = "海盗打扮的少女走进灯光下，有些不满地盯着我看。",
 			typewriter = {
@@ -143,13 +143,13 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_162",
 			dir = 1,
 			hidePaintEquip = true,
 			actor = 9600010,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "话说，你哪位啊？",
 			painting = {
@@ -171,12 +171,12 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_162",
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 1,
 			hidePaintEquip = true,
 			actor = 9600010,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "哦~你就是这里的姑娘们都在谈论的指挥官啊。",
 			painting = {
@@ -189,14 +189,14 @@ return {
 			}
 		},
 		{
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_162",
 			dir = 1,
 			optionFlag = 1,
 			hidePaintEquip = true,
 			actor = 9600010,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "初次见面，我就是乘风破浪而来，为了寻找世间所有美好之物而游历四方的，充满谜团的，可爱又迷人的——",
 			painting = {
@@ -266,8 +266,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
 			optionFlag = 1,
 			say = "……没人拦截的原因，恐怕是你这身海盗的衣服恰好隐藏在了万圣节的鬼怪之中了吧。",
@@ -316,8 +316,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -326,8 +326,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
 			optionFlag = 1,
 			say = "在这之前，首先应该解释一下你的身份问题吧？",
@@ -416,8 +416,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
 			optionFlag = 1,
 			say = "……看来也没有更好的办法了。如果只是想玩的话，欢迎你，海盗小姐。",
@@ -427,8 +427,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
 			optionFlag = 1,
 			say = "不过隐藏在会场中的宝藏……这里恐怕没有这样的东西吧。",
@@ -457,8 +457,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
 			optionFlag = 1,
 			say = "接过传单，上面写着「最先找到会场内宝藏之人，将会获得一周的甜品免费畅饮券喵~」",
@@ -513,9 +513,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
+			side = 2,
 			optionFlag = 1,
 			say = "皇家财富突然抽出腰间的佩刀，高举过头顶，一边喊着口号一边跑远了。",
 			typewriter = {
@@ -530,8 +530,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_162",
 			optionFlag = 1,
 			say = "…………绝对不能放着她不管，还是赶紧跟上去吧。",

@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "EX小怪超出范围时死亡",
 	time = 0,
-	color = "yellow",
+	name = "EX小怪超出范围时死亡",
+	init_effect = "",
+	id = 295013,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 295013,
+	color = "yellow",
 	icon = 295013,
 	last_effect = "",
 	effect_list = {

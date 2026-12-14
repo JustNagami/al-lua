@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_605",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "story-richang-quiet",
+			hideRecordIco = true,
 			actor = 807023,
 			nameColor = "#A9F548FF",
 			say = "推开天台的铁门，微咸的海风扑面而来，层层床单如船帆般鼓荡。",
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -31,14 +31,14 @@ return {
 			}
 		},
 		{
-			actor = 807023,
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 807023,
 			nameColor = "#A9F548FF",
 			say = "白影深处，伴尔维的身影在阳光中浮动。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -71,28 +71,28 @@ return {
 			}
 		},
 		{
-			actor = 807023,
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 807023,
 			nameColor = "#A9F548FF",
 			say = "话音刚落，一阵更强的风掠过天台。尚未夹好的床单被吹得鼓起，挣脱衣绳，朝我的方向飞来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 807023,
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 807023,
 			nameColor = "#A9F548FF",
 			say = "伴尔维急忙伸手去抓，却被风带得身形一晃，轻薄的裙摆也随之翻飞起来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -112,14 +112,14 @@ return {
 			}
 		},
 		{
-			actor = 807023,
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 807023,
 			nameColor = "#A9F548FF",
 			say = "我连忙上前，一手抓住即将飞走的床单，一手顺势扶住了她的肩膀。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -156,10 +156,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 807023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "是需要我帮忙么？",
 			typewriter = {
 				speed = 0.05,
@@ -258,10 +258,10 @@ return {
 			bgName = "star_level_bg_605",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 807023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "晾床单也有幸运顺序吗？",
 			typewriter = {
 				speed = 0.05,
@@ -297,11 +297,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			withoutActorName = true,
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
-			withoutActorName = true,
+			dir = 1,
 			hideRecordIco = true,
 			actor = 807023,
 			nameColor = "#A9F548FF",
@@ -325,14 +325,14 @@ return {
 			}
 		},
 		{
-			actor = 807023,
 			side = 2,
 			bgName = "star_level_bg_605",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 807023,
 			nameColor = "#A9F548FF",
 			say = "猝不及防之下，起身想扶住她的我也没能站稳，一同被卷入了这片纯白的空间。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -358,10 +358,10 @@ return {
 			bgName = "star_level_bg_605",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 807023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "没什么大碍……这种被床单困住的体验，还挺少见的。",
 			typewriter = {
 				speed = 0.05,
@@ -446,10 +446,10 @@ return {
 			bgName = "star_level_bg_605",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 807023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "是占卜的结果么？",
 			typewriter = {
 				speed = 0.05,
@@ -490,10 +490,10 @@ return {
 			bgName = "star_level_bg_605",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 807023,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "不用，我相信你的判断。",
 			typewriter = {
 				speed = 0.05,

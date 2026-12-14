@@ -8,8 +8,8 @@ return {
 			},
 			arg_list = {
 				group = 190000,
-				attr = "damageReduceFromAmmoType_2",
-				number = -0.05
+				number = -0.05,
+				attr = "damageReduceFromAmmoType_2"
 			}
 		},
 		{
@@ -33,14 +33,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 5,
-	color = "blue",
+	name = "",
+	init_effect = "",
+	id = 190007,
 	picture = "",
 	desc = "穿甲弹易伤",
 	stack = 1,
-	id = 190007,
+	color = "blue",
 	icon = 190000,
 	last_effect = "Darkness"
 }

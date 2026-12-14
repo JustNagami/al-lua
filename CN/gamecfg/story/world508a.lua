@@ -1,18 +1,18 @@
 return {
-	id = "WORLD508A",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD508A",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
+			bgm = "main-arbitrationsystem-theme",
 			actor = 102160,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "等等，前方有舰队正在对峙……一边看起来是塞壬，另一边雷达上完全没显示，大概是余烬吧。",
-			bgm = "main-arbitrationsystem-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -205,9 +205,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 107090,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "救了我们科研舰队的……？等等，那不是我们之前正在追踪的不明目标么？！",
 			typewriter = {
 				speed = 0.05,
@@ -219,8 +219,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -262,8 +262,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			say = "趁她们没发现，我们先躲起来看看情况会不会比较好……",
 			typewriter = {
 				speed = 0.05,
@@ -278,8 +278,8 @@ return {
 			expression = 3,
 			side = 2,
 			paintingNoise = true,
-			actor = 9707010,
 			dir = 1,
+			actor = 9707010,
 			nameColor = "#ffa500",
 			say = "是个好想法，可惜已经太迟了哦。",
 			typewriter = {
@@ -294,14 +294,14 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
+			bgm = "battle-ashes-theme",
 			actor = 9707010,
 			nameColor = "#ffa500",
-			dir = 1,
 			say = "哟，来的刚刚好。我就知道你们一定会赶上的。",
-			bgm = "battle-ashes-theme",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -329,8 +329,8 @@ return {
 			expression = 3,
 			nameColor = "#ffa500",
 			side = 2,
-			actor = 9707020,
 			dir = 1,
+			actor = 9707020,
 			say = "到底是怎么回事，{namecode:94}？这段时间你一个人神出鬼没的就是在弄的这些事么……",
 			typewriter = {
 				speed = 0.05,
@@ -360,8 +360,8 @@ return {
 			expression = 3,
 			nameColor = "#ffa500",
 			side = 2,
-			actor = 9707010,
 			dir = 1,
+			actor = 9707010,
 			say = "现在突然要和它们打阵地战了，稍微来点智慧不是挺好~",
 			typewriter = {
 				speed = 0.05,
@@ -376,8 +376,8 @@ return {
 			expression = 3,
 			nameColor = "#ffa500",
 			side = 2,
-			actor = 9707020,
 			dir = 1,
+			actor = 9707020,
 			say = "{namecode:66}不是说尽量不要产生交集……",
 			typewriter = {
 				speed = 0.05,
@@ -392,8 +392,8 @@ return {
 			expression = 3,
 			nameColor = "#ffa500",
 			side = 2,
-			actor = 9707010,
 			dir = 1,
+			actor = 9707010,
 			say = "计划赶不上变化嘛。",
 			typewriter = {
 				speed = 0.05,
@@ -423,8 +423,8 @@ return {
 			expression = 3,
 			nameColor = "#ffa500",
 			side = 2,
-			actor = 9707020,
 			dir = 1,
+			actor = 9707020,
 			say = "随便你了…………",
 			typewriter = {
 				speed = 0.05,
@@ -436,8 +436,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "看到舰队的出现，两名余烬成员之间似乎发生了轻微的争执。",
 			typewriter = {
 				speed = 0.05,
@@ -449,8 +449,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "不过片刻之后，共识就被达成了。放弃争执的皇家方舟转而看向指挥舰的方向。",
 			typewriter = {
 				speed = 0.05,
@@ -464,9 +464,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			actor = 9707020,
 			nameColor = "#ffa500",
-			dir = 1,
 			say = "………………你就是G很在意的指挥官？",
 			typewriter = {
 				speed = 0.05,
@@ -488,8 +488,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			optionFlag = 1,
 			say = "……………………",
 			typewriter = {
@@ -504,10 +504,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 9707020,
-			nameColor = "#ffa500",
 			dir = 1,
 			optionFlag = 1,
+			actor = 9707020,
+			nameColor = "#ffa500",
 			say = "沉默不言么，哼。",
 			typewriter = {
 				speed = 0.05,
@@ -519,8 +519,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			optionFlag = 2,
 			say = "初次见面，你是余烬那边的皇家方舟吧？",
 			typewriter = {
@@ -535,10 +535,10 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 9707020,
-			nameColor = "#ffa500",
 			dir = 1,
 			optionFlag = 2,
+			actor = 9707020,
+			nameColor = "#ffa500",
 			say = "不错。",
 			typewriter = {
 				speed = 0.05,
@@ -553,8 +553,8 @@ return {
 			expression = 1,
 			nameColor = "#ffa500",
 			side = 2,
-			actor = 9707020,
 			dir = 1,
+			actor = 9707020,
 			say = "指挥官，原来是这种感觉的存在么。",
 			typewriter = {
 				speed = 0.05,
@@ -584,8 +584,8 @@ return {
 			expression = 2,
 			nameColor = "#ffa500",
 			side = 2,
-			actor = 9707020,
 			dir = 1,
+			actor = 9707020,
 			say = "陛————",
 			typewriter = {
 				speed = 0.05,
@@ -600,8 +600,8 @@ return {
 			expression = 3,
 			nameColor = "#ffa500",
 			side = 2,
-			actor = 9707020,
 			dir = 1,
+			actor = 9707020,
 			say = "………………是的。别会错意了！对于我来说，我是皇家方舟，但是对于你来说，我就未必是了。",
 			typewriter = {
 				speed = 0.05,
@@ -616,8 +616,8 @@ return {
 			expression = 2,
 			nameColor = "#ffa500",
 			side = 2,
-			actor = 9707020,
 			dir = 1,
+			actor = 9707020,
 			say = "……………………就这样，我不想再继续谈下去了。",
 			typewriter = {
 				speed = 0.05,
@@ -647,8 +647,8 @@ return {
 			expression = 3,
 			nameColor = "#ffa500",
 			side = 2,
-			actor = 9707010,
 			dir = 1,
+			actor = 9707010,
 			say = "别在意，她一直都是这种风格。虽说像她这样才是最正确的选择吧……",
 			typewriter = {
 				speed = 0.05,
@@ -663,8 +663,8 @@ return {
 			expression = 2,
 			nameColor = "#ffa500",
 			side = 2,
-			actor = 9707010,
 			dir = 1,
+			actor = 9707010,
 			say = "言归正传。经过这段时间的观察，我觉得你们也不是什么安蒂克丝的牢固盟友。",
 			typewriter = {
 				speed = 0.05,
@@ -678,9 +678,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			actor = 9707010,
 			nameColor = "#ffa500",
-			dir = 1,
 			say = "这次既然来了这么多人，怎么样，有兴趣一起来打一场么？",
 			typewriter = {
 				speed = 0.05,
@@ -776,8 +776,8 @@ return {
 			expression = 6,
 			nameColor = "#ffa500",
 			side = 2,
-			actor = 9707010,
 			dir = 1,
+			actor = 9707010,
 			say = "喂喂喂，当着我们的面说这种话真的合适么？",
 			typewriter = {
 				speed = 0.05,
@@ -792,8 +792,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			say = "本来也没隐藏的打算，我们已经尝试与你们对话很久了吧！",
 			typewriter = {
 				speed = 0.05,
@@ -808,8 +808,8 @@ return {
 			expression = 3,
 			nameColor = "#ffa500",
 			side = 2,
-			actor = 9707010,
 			dir = 1,
+			actor = 9707010,
 			say = "呵，你们可远没有你们自我认知中的那样可信哟。",
 			typewriter = {
 				speed = 0.05,
@@ -824,8 +824,8 @@ return {
 			expression = 2,
 			nameColor = "#ffa500",
 			side = 2,
-			actor = 9707010,
 			dir = 1,
+			actor = 9707010,
 			say = "不过当然，只是偶尔一起打打安蒂克丝倒也挺不错的。你们觉得呢，对面的仲裁机关？",
 			typewriter = {
 				speed = 0.05,
@@ -837,8 +837,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "仲裁者·天帕岚斯·XIV",
+			side = 2,
 			bgName = "bg_nacorearea_1",
 			nameColor = "#ff5c5c",
 			dir = 1,
@@ -853,8 +853,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "仲裁者·赫米忒·IX",
+			side = 2,
 			bgName = "bg_nacorearea_1",
 			nameColor = "#ff5c5c",
 			dir = 1,
@@ -869,8 +869,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "仲裁者·司特莲库斯·VIII",
+			side = 2,
 			bgName = "bg_nacorearea_1",
 			nameColor = "#ff5c5c",
 			dir = 1,
@@ -885,8 +885,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "仲裁者·赫米忒·IX",
+			side = 2,
 			bgName = "bg_nacorearea_1",
 			nameColor = "#ff5c5c",
 			dir = 1,
@@ -901,9 +901,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_nacorearea_1",
+			dir = 1,
 			say = "全员注意，现在开始与余烬联合行动————",
 			typewriter = {
 				speed = 0.05,
@@ -915,9 +915,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_nacorearea_1",
+			dir = 1,
 			say = "目标，塞壬仲裁机关，自由开火！",
 			typewriter = {
 				speed = 0.05,

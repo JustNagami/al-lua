@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				skill_id = 10150642,
 				target = "TargetSelf",
+				skill_id = 10150642,
 				check_target = {
 					"TargetAllHelp",
 					"TargetShipTag"
@@ -32,12 +32,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 10150644,
 	time = 2,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 10150644,
+	color = "blue",
 	icon = 150640,
 	last_effect = ""
 }

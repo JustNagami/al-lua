@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 6,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 19823,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 19823,
+	color = "red",
 	icon = 19820,
 	last_effect = "Darkness",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "antiAirPower",
-				number = -500
+				number = -500,
+				attr = "antiAirPower"
 			}
 		},
 		{
@@ -38,8 +38,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = -500
+				number = -500,
+				attr = "dodgeRate"
 			}
 		},
 		{
@@ -49,8 +49,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.05
+				number = 0.05,
+				attr = "injureRatio"
 			}
 		}
 	}

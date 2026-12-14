@@ -37,14 +37,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 1090045,
 	picture = "",
 	desc = "一阶段弹幕触发器",
 	stack = 1,
-	id = 1090045,
+	color = "red",
 	icon = 1090040,
 	last_effect = ""
 }

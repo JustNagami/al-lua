@@ -1,17 +1,17 @@
 return {
-	id = "FUYINGYINGHUA28",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "FUYINGYINGHUA28",
 	fadein = 1.5,
 	scripts = {
 		{
-			bgm = "story-1",
+			say = "数日后·天岩岛",
 			side = 2,
 			bgName = "bg_xinnong_cg1",
 			dir = 1,
 			bgmDelay = 1,
-			say = "数日后·天岩岛",
+			bgm = "story-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,9 +22,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
+			dir = 1,
 			say = "庭院中央，{namecode:96}、{namecode:158}、{namecode:50}、{namecode:181}正在互相交流剑法",
 			typewriter = {
 				speed = 0.05,
@@ -36,11 +36,11 @@ return {
 			}
 		},
 		{
-			soundeffect = "event:/ui/minigame_sword",
+			say = "竹剑之间不断地发出碰撞的打击声",
 			side = 2,
 			bgName = "bg_xinnong_cg1",
 			dir = 1,
-			say = "竹剑之间不断地发出碰撞的打击声",
+			soundeffect = "event:/ui/minigame_sword",
 			dialogShake = {
 				speed = 0.09,
 				x = 8.5,
@@ -59,8 +59,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			actor = 306070,
 			dir = 1,
+			actor = 306070,
 			nameColor = "#a9f548",
 			say = "{namecode:82}大人，早！又在看着她们修行啊~",
 			typewriter = {
@@ -73,8 +73,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -83,12 +83,12 @@ return {
 			}
 		},
 		{
-			actor = 305110,
+			say = "是啊，这次事件虽然对我们来说损失惨重，甚至还让那个神秘人给逃脱了...",
 			side = 0,
 			bgName = "bg_xinnong_cg1",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "是啊，这次事件虽然对我们来说损失惨重，甚至还让那个神秘人给逃脱了...",
+			actor = 305110,
+			nameColor = "#a9f548",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -121,8 +121,8 @@ return {
 		{
 			say = "……",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -139,11 +139,11 @@ return {
 			}
 		},
 		{
-			soundeffect = "event:/ui/minigame_sword",
+			say = "哐—— 哐——",
 			side = 2,
 			bgName = "bg_xinnong_cg1",
 			dir = 1,
-			say = "哐—— 哐——",
+			soundeffect = "event:/ui/minigame_sword",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -170,12 +170,12 @@ return {
 			}
 		},
 		{
-			actor = 307060,
+			say = "承让了，不过那什么重樱第一高手的称号还是算了吧，在面对神秘人的时候我这剑法根本扛不下几招",
 			side = 0,
 			bgName = "bg_xinnong_cg1",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "承让了，不过那什么重樱第一高手的称号还是算了吧，在面对神秘人的时候我这剑法根本扛不下几招",
+			actor = 307060,
+			nameColor = "#a9f548",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -190,11 +190,11 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 0,
 			bgName = "bg_xinnong_cg1",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 307060,
+			nameColor = "#a9f548",
 			say = "除此之外，海对面还有灰色幽灵、蓝色幽灵之类的家伙存在…这个世界，真是太太太有趣了！",
 			typewriter = {
 				speed = 0.05,
@@ -206,8 +206,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -216,15 +216,15 @@ return {
 			}
 		},
 		{
-			actor = 307050,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 307050,
+			nameColor = "#a9f548",
 			say = "大家修行辛苦了，来吃点点心吧~",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -249,9 +249,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
+			dir = 1,
 			say = "{namecode:95}提着一篮海军馒头从里屋走了出来，刚才还在修行的人们一下子就围了上去——",
 			typewriter = {
 				speed = 0.05,
@@ -279,13 +279,13 @@ return {
 			}
 		},
 		{
-			actor = 307050,
+			say = "{namecode:96}向{namecode:95}摆出深深的鞠躬道歉状",
 			side = 1,
 			bgName = "bg_xinnong_cg1",
-			dir = 1,
 			withoutActorName = true,
+			dir = 1,
+			actor = 307050,
 			nameColor = "#a9f548",
-			say = "{namecode:96}向{namecode:95}摆出深深的鞠躬道歉状",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -300,8 +300,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -310,11 +310,11 @@ return {
 			}
 		},
 		{
-			actor = 307050,
 			side = 1,
 			bgName = "bg_xinnong_cg1",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 307050,
+			nameColor = "#a9f548",
 			say = "啊啦啦，这不怪{namecode:96}哦，毕竟是对手太强了嘛，你倒是应该要感谢对方没有对我们下死手哦",
 			typewriter = {
 				speed = 0.05,
@@ -326,8 +326,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 30,
@@ -336,11 +336,11 @@ return {
 			}
 		},
 		{
-			actor = 307050,
 			side = 1,
 			bgName = "bg_xinnong_cg1",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 307050,
+			nameColor = "#a9f548",
 			say = "而且，受伤什么的~人家早就习惯了嘛呵呵呵~",
 			typewriter = {
 				speed = 0.05,
@@ -352,8 +352,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -410,11 +410,11 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 0,
 			bgName = "bg_xinnong_cg1",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 307060,
+			nameColor = "#a9f548",
 			say = "{namecode:95}姐，不要立这种Flag啊！！",
 			typewriter = {
 				speed = 0.05,
@@ -426,8 +426,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -436,15 +436,15 @@ return {
 			}
 		},
 		{
-			say = "{namecode:158}看了一眼坐在玄关边上喝着麦茶的{namecode:74}",
 			side = 2,
 			bgName = "bg_xinnong_cg1",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "main-newyear",
+			say = "{namecode:158}看了一眼坐在玄关边上喝着麦茶的{namecode:74}",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -501,11 +501,11 @@ return {
 			}
 		},
 		{
-			actor = 301490,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 301490,
+			nameColor = "#a9f548",
 			say = "在下自知将来无法胜任侍卫这一职责，希望请辞，望{namecode:74}大人——",
 			typewriter = {
 				speed = 0.05,
@@ -517,18 +517,18 @@ return {
 			},
 			action = {
 				{
+					y = -2500,
+					type = "move",
 					delay = 1.5,
 					dur = 1,
-					type = "move",
-					y = -2500,
 					x = -0
 				}
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
+			dir = 1,
 			say = "{namecode:158}向{namecode:74}行了跪礼，用尽力气说道",
 			typewriter = {
 				speed = 0.05,
@@ -620,11 +620,11 @@ return {
 			}
 		},
 		{
-			actor = 305050,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 305050,
+			nameColor = "#a9f548",
 			say = "驳回你的请辞！",
 			typewriter = {
 				speed = 0.05,
@@ -636,8 +636,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -662,9 +662,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
+			dir = 1,
 			say = "{namecode:158}默默低下头，擦了下眼角的泪水，不想让人看见",
 			typewriter = {
 				speed = 0.05,
@@ -676,11 +676,11 @@ return {
 			}
 		},
 		{
-			actor = 301490,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 301490,
+			nameColor = "#a9f548",
 			say = "在下…在下定会精进武艺，不辜负{namecode:74}大人的期待的！",
 			typewriter = {
 				speed = 0.05,
@@ -692,8 +692,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -702,13 +702,13 @@ return {
 			}
 		},
 		{
-			actor = 305050,
+			say = "{namecode:74}笑着摸了摸{namecode:158}的头顶~",
 			side = 0,
 			bgName = "bg_xinnong_cg1",
-			dir = 1,
 			withoutActorName = true,
+			dir = 1,
+			actor = 305050,
 			nameColor = "#a9f548",
-			say = "{namecode:74}笑着摸了摸{namecode:158}的头顶~",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -723,8 +723,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 30,
@@ -735,14 +735,14 @@ return {
 		{
 			expression = 6,
 			side = 2,
+			dir = 1,
 			bgName = "bg_xinnong_cg1",
 			actor = 306070,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "哇…这样的气氛…一下子变得好厉害啊",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -767,11 +767,11 @@ return {
 			}
 		},
 		{
-			actor = 305110,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 305110,
+			nameColor = "#a9f548",
 			say = "啊哈哈哈，这就是青春的气息啊~真好啊真好",
 			typewriter = {
 				speed = 0.05,
@@ -783,8 +783,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -828,8 +828,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			actor = 306070,
 			dir = 1,
+			actor = 306070,
 			nameColor = "#a9f548",
 			say = "神秘人的事暂且不说，在神石找回来之前，天宇启户祭看来暂时是得停办了",
 			typewriter = {
@@ -845,8 +845,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			actor = 306070,
 			dir = 1,
+			actor = 306070,
 			nameColor = "#a9f548",
 			say = "有一点我一直想不明白，神石究竟是在什么时候被调包了",
 			typewriter = {
@@ -910,8 +910,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			actor = 306070,
 			dir = 1,
+			actor = 306070,
 			nameColor = "#a9f548",
 			say = "！！{namecode:91}大人？可是…为什么不在现场揭穿她？",
 			typewriter = {
@@ -924,8 +924,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -953,8 +953,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			actor = 306070,
 			dir = 1,
+			actor = 306070,
 			nameColor = "#a9f548",
 			say = "{namecode:82}大人居然想到了这个份上…真是令在下敬佩",
 			typewriter = {
@@ -967,8 +967,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -980,8 +980,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			actor = 306070,
 			dir = 1,
+			actor = 306070,
 			nameColor = "#a9f548",
 			say = "原来如此，怪不得神秘人一走，{namecode:91}她们就立刻急着离开",
 			typewriter = {
@@ -1013,8 +1013,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			actor = 301810,
 			dir = 1,
+			actor = 301810,
 			nameColor = "#a9f548",
 			say = "啊啊啊！！",
 			dialogShake = {
@@ -1032,8 +1032,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 60,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -1045,8 +1045,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			actor = 302210,
 			dir = 1,
+			actor = 302210,
 			nameColor = "#a9f548",
 			say = "{namecode:180}..怎么了？突然从楼梯上大惊小叫地跑下来？",
 			typewriter = {
@@ -1059,8 +1059,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1072,8 +1072,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			actor = 301810,
 			dir = 1,
+			actor = 301810,
 			nameColor = "#a9f548",
 			say = "{namecode:182}...{namecode:182}..{namecode:182}大人…",
 			typewriter = {
@@ -1086,8 +1086,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1099,8 +1099,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			actor = 301810,
 			dir = 1,
+			actor = 301810,
 			nameColor = "#a9f548",
 			say = "醒来了！！",
 			effects = {
@@ -1119,8 +1119,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			effects = {
 				{
 					active = false,
@@ -1147,8 +1147,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			blackBg = true,
 			effects = {
 				{

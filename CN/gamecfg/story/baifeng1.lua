@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_509",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "港区·重樱庭院",
+			bgName = "star_level_bg_509",
 			bgm = "story-richang-7",
+			say = "港区·重樱庭院",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "难得有片刻闲暇，我受{namecode:302:白凤}之约，与她并肩漫步在庭院深处。",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "微风穿过回廊，带来一阵若有若无的清雅香气，让人不自觉地放松下来。",
@@ -134,10 +134,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "至于别处那只大呼小叫，总喜欢往指挥官身边凑的“宠物”……",
 			typewriter = {
 				speed = 0.05,
@@ -148,10 +148,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，自然是不懂这些的。",
 			typewriter = {
 				speed = 0.05,
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "{namecode:302:白凤}的语气中带着一丝不易察觉的自得，但很快被她脸上温雅从容的笑意掩去。",
@@ -173,10 +173,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "落英逐流水，浮世芳华本如梦，幽香伴长眠。",
 			typewriter = {
 				speed = 0.05,
@@ -184,12 +184,12 @@ return {
 			}
 		},
 		{
-			actor = 307160,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307160,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官大人觉得这句与眼前的景色，是否相称？",
 			typewriter = {
 				speed = 0.05,
@@ -210,10 +210,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "浮世芳华，如梦幽香……的确很相配。",
 			typewriter = {
 				speed = 0.05,
@@ -221,13 +221,13 @@ return {
 			}
 		},
 		{
-			actor = 307160,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 307160,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "看来，指挥官大人已经读懂了{namecode:302:白凤}的心境。",
 			typewriter = {
 				speed = 0.05,
@@ -238,10 +238,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "落英流水，芳华如梦……听起来似乎有些悲伤。",
 			typewriter = {
 				speed = 0.05,
@@ -249,13 +249,13 @@ return {
 			}
 		},
 		{
-			actor = 307160,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 307160,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "连这般细微的情绪都能察觉，指挥官大人的心思，果然比流水中的花瓣还要细腻。",
 			typewriter = {
 				speed = 0.05,
@@ -276,8 +276,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "{namecode:302:白凤}轻轻挽住我的手臂，领我继续向前漫步。",
@@ -287,8 +287,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "一片枯黄的落叶打着旋飘落，最终落入庭院的流水之中，顺流而下。",
@@ -327,10 +327,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可惜么？呵呵……",
 			typewriter = {
 				speed = 0.05,
@@ -341,10 +341,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么，指挥官大人觉得，在这短暂如朝露的浮生之中，万物于何时最为动人呢？",
 			typewriter = {
 				speed = 0.05,
@@ -355,10 +355,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是含苞待放的娇嫩，郁郁葱葱的繁盛，还是这般随风零落的凄绝？",
 			typewriter = {
 				speed = 0.05,
@@ -382,10 +382,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "若要说“物哀”……对{namecode:302:白凤}而言，当一切喧嚣沉入寂静、生机被彻底收束的那一瞬，反而最美。",
 			typewriter = {
 				speed = 0.05,
@@ -396,10 +396,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那种美，安静得令人移不开视线。",
 			typewriter = {
 				speed = 0.05,
@@ -436,10 +436,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "既然您如此不舍，那{namecode:302:白凤}自然也有办法，将它们留存下来。",
 			typewriter = {
 				speed = 0.05,
@@ -447,8 +447,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "{namecode:302:白凤}微微倾身靠近，唇边挂着一抹幽然而神秘的微笑。",
@@ -461,10 +461,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官大人，请再把时间借给{namecode:302:白凤}一会儿吧。",
 			typewriter = {
 				speed = 0.05,

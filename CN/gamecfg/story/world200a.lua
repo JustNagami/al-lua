@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "WORLD200A",
-	once = true,
 	fadeType = 1,
+	once = true,
+	id = "WORLD200A",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "利维浦港·司令部会议室",
 			side = 2,
 			bgName = "bg_guild_blue",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-richang",
+			say = "利维浦港·司令部会议室",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -35,8 +35,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_guild_blue",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "那么指挥官，企业，胡德，我也要先返回司令部了，希望我们所有人的作战都能顺利进行！",
 			typewriter = {
@@ -52,8 +52,8 @@ return {
 			paintingNoise = false,
 			side = 2,
 			bgName = "bg_guild_blue",
-			actor = 204030,
 			dir = 1,
+			actor = 204030,
 			nameColor = "#a9f548",
 			say = "皇家舰队也将在几小时后开始正式作战，胡德通话结束。",
 			typewriter = {
@@ -66,15 +66,15 @@ return {
 			}
 		},
 		{
-			actor = 204030,
 			side = 2,
 			bgName = "bg_guild_blue",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 204030,
+			nameColor = "#a9f548",
 			say = "呼......战役终于要正式开始了么。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -99,11 +99,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "bg_guild_blue",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 205010,
+			nameColor = "#a9f548",
 			say = "真是激动人心的演讲，胡德，做得很好！",
 			typewriter = {
 				speed = 0.05,
@@ -115,8 +115,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -301,10 +301,10 @@ return {
 			}
 		},
 		{
-			hideOther = true,
 			nameColor = "#a9f548",
-			bgName = "bg_guild_blue",
 			side = 0,
+			bgName = "bg_guild_blue",
+			hideOther = true,
 			dir = 1,
 			actor = 205020,
 			actorName = "厌战&胡德",
@@ -362,8 +362,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue",
-			actor = 205060,
 			dir = 1,
+			actor = 205060,
 			nameColor = "#a9f548",
 			say = "陛下，我还有一个疑问。关于指挥部最新研发的领航员系统，指挥官与白鹰舰队都已经开始使用了吧，为什么我们没有使用呢？",
 			typewriter = {
@@ -456,12 +456,12 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "bg_guild_blue",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 205010,
+			nameColor = "#a9f548",
 			say = "在此预祝你们作战顺利。胡德，带领舰队向世界展现皇家的威严吧！可不许让本王失望哦！",
 			typewriter = {
 				speed = 0.05,

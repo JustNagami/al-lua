@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_493",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "我接受了海伦娜的提案。",
+			bgName = "star_level_bg_493",
 			bgm = "theme-helena",
+			say = "我接受了海伦娜的提案。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			hidePaintObj = true,
 			say = "她先是愣神了一下，而后纵身扑入我的怀中。",
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_493",
 			hidePaintObj = true,
 			say = "我们在夺目的光芒中融为一体——",
@@ -46,22 +46,22 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			bgName = "bg_tianqiong_4",
+			mode = 1,
+			asideType = 4,
 			spacing = 30,
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -93,9 +93,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_port_NY_future",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_port_NY_future",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -127,9 +127,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_545",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_545",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -161,9 +161,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_493",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_493",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -203,9 +203,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_594",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_594",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -237,14 +237,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			rectAlpha = 0,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -264,12 +264,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -295,11 +295,11 @@ return {
 			}
 		},
 		{
-			bgName = "bg_port_NY_future",
 			mode = 1,
+			bgName = "bg_port_NY_future",
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0

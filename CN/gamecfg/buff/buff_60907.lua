@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "地狱立方体",
 	time = 0,
-	color = "red",
+	name = "地狱立方体",
+	init_effect = "",
+	id = 60907,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 60907,
+	color = "red",
 	icon = 60900,
 	last_effect = "",
 	effect_list = {

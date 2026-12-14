@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_559",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "后山·林间空地",
+			bgName = "star_level_bg_559",
 			bgm = "story-richang-7",
+			say = "后山·林间空地",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_559",
 			hidePaintObj = true,
 			say = "跟着阿尔比恩穿过一片茂密的树丛，眼前忽然明亮起来——",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_559",
 			hidePaintObj = true,
 			say = "一片浇着阳光的草坪展现在眼前，细碎的野花点缀在青草间，像是自然铺就的地毯。",
@@ -61,10 +61,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们到啦。这里就是我说的……最适合享受午后阳光的地方。",
 			typewriter = {
 				speed = 0.05,
@@ -101,10 +101,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，请稍等一下，让我把“茶会场地”布置起来~",
 			typewriter = {
 				speed = 0.05,
@@ -125,8 +125,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_559",
 			hidePaintObj = true,
 			say = "她跪坐在草地中央，从篮中取出一块米白色的亚麻餐布。风轻轻吹过，布料像波浪般起伏。",
@@ -139,10 +139,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，可以请您帮忙按住那个角吗？今天的风……好像特别活泼呢。",
 			typewriter = {
 				speed = 0.05,
@@ -163,8 +163,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_559",
 			hidePaintObj = true,
 			say = "我帮她稳住餐布一角，她熟练地摆出茶具和几个精巧的食盒，掀开盒盖时，清甜的气息飘散开来。",
@@ -190,10 +190,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "比如这个莓果塔，用的就是森林里摘的野莓和接骨木花蜜……我想试着做出花瓣上晨露的那种清甜感。",
 			typewriter = {
 				speed = 0.05,
@@ -204,10 +204,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "还有这个司康，我加了一点薄荷碎，尝起来会有走过薄荷丛时那种凉丝丝的感觉……",
 			typewriter = {
 				speed = 0.05,
@@ -257,10 +257,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这大概是我能想到的……最直接的分享方式了，呵呵。",
 			typewriter = {
 				speed = 0.05,
@@ -268,8 +268,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_559",
 			hidePaintObj = true,
 			say = "她双手捧起茶杯递给我，眼神发亮，等待着我的评价。",
@@ -282,10 +282,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "请用茶~我试着用了一点柠檬草和甘菊……",
 			typewriter = {
 				speed = 0.05,
@@ -309,10 +309,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那、那点心呢？",
 			typewriter = {
 				speed = 0.05,
@@ -336,10 +336,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "有没有一点点……像阳光透过树叶，落在手心的那种暖洋洋的感觉？",
 			typewriter = {
 				speed = 0.05,
@@ -347,8 +347,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_559",
 			hidePaintObj = true,
 			say = "我试着认真感受了一下。",
@@ -374,10 +374,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "太好了……",
 			typewriter = {
 				speed = 0.05,
@@ -401,10 +401,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我只是……想和您分享我所看到的、听到的、尝到的这片森林的样子。",
 			typewriter = {
 				speed = 0.05,
@@ -415,10 +415,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "就算只有一点点能传达到，我也会很开心的。",
 			typewriter = {
 				speed = 0.05,
@@ -439,8 +439,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_559",
 			hidePaintObj = true,
 			say = "阿尔比恩的脸更红了，手指无意识地摩挲着茶杯边缘。",
@@ -453,10 +453,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "谢谢您……",
 			typewriter = {
 				speed = 0.05,
@@ -467,10 +467,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过，等我们到了“治愈之风”所在的地方，那种被自然温柔包围的感觉，一定会更清晰的。",
 			typewriter = {
 				speed = 0.05,
@@ -478,8 +478,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_559",
 			hidePaintObj = true,
 			say = "她说完，有些不好意思地笑了笑，将一缕被风吹乱的发丝别到耳后。",
@@ -505,10 +505,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当然……因为那种感觉是真实存在的哦，呵呵。",
 			typewriter = {
 				speed = 0.05,
@@ -529,8 +529,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_559",
 			hidePaintObj = true,
 			say = "阿尔比恩脸上绽开一个有些羞涩的笑容。",
@@ -543,10 +543,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么，茶会差不多该结束了……我们出发吧？",
 			typewriter = {
 				speed = 0.05,
@@ -557,10 +557,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我想在光线最好的时候，带您到那个地方去。",
 			typewriter = {
 				speed = 0.05,

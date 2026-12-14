@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "2024大凤meta 领域",
 	init_effect = "",
+	name = "2024大凤meta 领域",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201176,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffCleanse",

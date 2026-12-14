@@ -243,9 +243,9 @@ var_0_0.game_equip_round = {
 var_0_0.max_equip_count = 8
 var_0_0.game_round = {
 	{
-		id = 1,
 		equip_count = 2,
 		progress = 120,
+		id = 1,
 		item_rule = {
 			1,
 			2,
@@ -281,9 +281,9 @@ var_0_0.game_round = {
 		}
 	},
 	{
-		id = 2,
 		equip_count = 2,
 		progress = 120,
+		id = 2,
 		item_rule = {
 			1,
 			2,
@@ -327,9 +327,9 @@ var_0_0.game_round = {
 		}
 	},
 	{
-		id = 3,
 		equip_count = 5,
 		progress = 120,
+		id = 3,
 		item_rule = {
 			1,
 			2,
@@ -376,9 +376,9 @@ var_0_0.game_round = {
 		}
 	},
 	{
-		id = 4,
 		equip_count = 5,
 		progress = 120,
+		id = 4,
 		item_rule = {
 			1,
 			2,
@@ -425,9 +425,9 @@ var_0_0.game_round = {
 		}
 	},
 	{
-		id = 5,
 		equip_count = 5,
 		progress = 120,
+		id = 5,
 		item_rule = {
 			1,
 			2,
@@ -474,9 +474,9 @@ var_0_0.game_round = {
 		}
 	},
 	{
-		id = 6,
 		equip_count = 8,
 		progress = 120,
+		id = 6,
 		item_rule = {
 			1,
 			2,
@@ -523,9 +523,9 @@ var_0_0.game_round = {
 		}
 	},
 	{
-		id = 7,
 		equip_count = 8,
 		progress = 120,
+		id = 7,
 		item_rule = {
 			1,
 			2,
@@ -574,9 +574,9 @@ var_0_0.game_round = {
 		}
 	},
 	{
-		id = 8,
 		equip_count = 8,
 		progress = 90,
+		id = 8,
 		item_rule = {
 			1,
 			2,
@@ -606,8 +606,8 @@ var_0_0.game_round = {
 }
 var_0_0.game_char = {
 	{
-		id = 1,
 		hp = 100,
+		id = 1,
 		tpl = "players/char_1",
 		speed = Vector2(300, 200),
 		group = var_0_0.player_group,
@@ -620,9 +620,9 @@ var_0_0.game_char = {
 var_0_0.game_item = {
 	{
 		score = 0,
-		hp = 50,
 		skill = false,
 		id = 1,
+		hp = 50,
 		tpl = "items/Aid",
 		type = var_0_0.item_used,
 		speed = Vector2(0, 0),
@@ -630,9 +630,9 @@ var_0_0.game_item = {
 	},
 	{
 		score = 0,
-		hp = 0,
 		skill = true,
 		id = 2,
+		hp = 0,
 		tpl = "items/Buff",
 		type = var_0_0.item_used,
 		speed = Vector2(0, 0),
@@ -640,9 +640,9 @@ var_0_0.game_item = {
 	},
 	{
 		score = 1000,
-		hp = 0,
 		skill = false,
 		id = 3,
+		hp = 0,
 		tpl = "items/Treasure",
 		type = var_0_0.item_used,
 		speed = Vector2(0, 0),
@@ -686,22 +686,22 @@ var_0_0.game_item = {
 }
 var_0_0.bg_rule = {
 	{
-		width = 3072,
 		height = 1536,
-		id = 1,
 		move_rate = 1,
 		content = "bg_1",
+		id = 1,
+		width = 3072,
 		tpl = "bgs/bg_base",
 		layer = var_0_0.bg_layer_back,
 		show = var_0_0.bg_show_circle,
 		remove_bound = Vector2(3100, 1600)
 	},
 	{
-		width = 3072,
 		height = 1536,
-		id = 2,
 		move_rate = 1,
 		content = "bg_5",
+		id = 2,
+		width = 3072,
 		tpl = "bgs/bg_wave",
 		layer = var_0_0.bg_layer_back,
 		show = var_0_0.bg_show_circle,
@@ -8844,8 +8844,8 @@ var_0_0.game_enemy = {
 	[101] = {
 		score = 100,
 		dead_type = 0,
-		hp = 10,
 		remove_time = 1,
+		hp = 10,
 		id = 101,
 		tpl = "Enemys/Enemy_SS",
 		weapons = {
@@ -8866,8 +8866,8 @@ var_0_0.game_enemy = {
 	[102] = {
 		score = 100,
 		dead_type = 0,
-		hp = 10,
 		remove_time = 1,
+		hp = 10,
 		id = 102,
 		tpl = "Enemys/Enemy_SS",
 		weapons = {
@@ -8888,8 +8888,8 @@ var_0_0.game_enemy = {
 	[103] = {
 		score = 100,
 		dead_type = 0,
-		hp = 10,
 		remove_time = 1,
+		hp = 10,
 		id = 103,
 		tpl = "Enemys/Enemy_SS",
 		weapons = {
@@ -8910,8 +8910,8 @@ var_0_0.game_enemy = {
 	[104] = {
 		score = 100,
 		dead_type = 0,
-		hp = 10,
 		remove_time = 1,
+		hp = 10,
 		id = 104,
 		tpl = "Enemys/Enemy_SS",
 		weapons = {
@@ -8932,8 +8932,8 @@ var_0_0.game_enemy = {
 	[105] = {
 		score = 100,
 		dead_type = 0,
-		hp = 10,
 		remove_time = 1,
+		hp = 10,
 		id = 105,
 		tpl = "Enemys/Enemy_SS",
 		weapons = {
@@ -8954,8 +8954,8 @@ var_0_0.game_enemy = {
 	[106] = {
 		score = 100,
 		dead_type = 0,
-		hp = 5,
 		remove_time = 1,
+		hp = 5,
 		id = 106,
 		boom = 40,
 		tpl = "Enemys/Enemy_Bomb",
@@ -8973,8 +8973,8 @@ var_0_0.game_enemy = {
 	[107] = {
 		score = 500,
 		dead_type = 0,
-		hp = 10,
 		remove_time = 1,
+		hp = 10,
 		id = 107,
 		tpl = "Enemys/Enemy_Bonus",
 		weapons = {
@@ -8991,8 +8991,8 @@ var_0_0.game_enemy = {
 	[108] = {
 		score = 200,
 		dead_type = 0,
-		hp = 20,
 		remove_time = 1,
+		hp = 20,
 		id = 108,
 		tpl = "Enemys/Enemy_S",
 		weapons = {
@@ -9015,8 +9015,8 @@ var_0_0.game_enemy = {
 	[109] = {
 		score = 100,
 		dead_type = 0,
-		hp = 10,
 		remove_time = 1,
+		hp = 10,
 		id = 109,
 		tpl = "Enemys/Enemy_SS",
 		weapons = {
@@ -9037,8 +9037,8 @@ var_0_0.game_enemy = {
 	[110] = {
 		score = 100,
 		dead_type = 0,
-		hp = 10,
 		remove_time = 1,
+		hp = 10,
 		id = 110,
 		tpl = "Enemys/Enemy_SS",
 		weapons = {
@@ -9059,8 +9059,8 @@ var_0_0.game_enemy = {
 	[111] = {
 		score = 100,
 		dead_type = 0,
-		hp = 10,
 		remove_time = 1,
+		hp = 10,
 		id = 111,
 		tpl = "Enemys/Enemy_SS",
 		weapons = {
@@ -9081,8 +9081,8 @@ var_0_0.game_enemy = {
 	[201] = {
 		score = 100,
 		dead_type = 0,
-		hp = 20,
 		remove_time = 1,
+		hp = 20,
 		id = 201,
 		tpl = "Enemys/Enemy_SS",
 		weapons = {
@@ -9103,8 +9103,8 @@ var_0_0.game_enemy = {
 	[202] = {
 		score = 100,
 		dead_type = 0,
-		hp = 20,
 		remove_time = 1,
+		hp = 20,
 		id = 202,
 		tpl = "Enemys/Enemy_SS",
 		weapons = {
@@ -9125,8 +9125,8 @@ var_0_0.game_enemy = {
 	[203] = {
 		score = 100,
 		dead_type = 0,
-		hp = 20,
 		remove_time = 1,
+		hp = 20,
 		id = 203,
 		tpl = "Enemys/Enemy_SS",
 		weapons = {
@@ -9147,8 +9147,8 @@ var_0_0.game_enemy = {
 	[204] = {
 		score = 100,
 		dead_type = 0,
-		hp = 20,
 		remove_time = 1,
+		hp = 20,
 		id = 204,
 		tpl = "Enemys/Enemy_SS",
 		weapons = {
@@ -9169,8 +9169,8 @@ var_0_0.game_enemy = {
 	[205] = {
 		score = 100,
 		dead_type = 0,
-		hp = 20,
 		remove_time = 1,
+		hp = 20,
 		id = 205,
 		tpl = "Enemys/Enemy_SS",
 		weapons = {
@@ -9191,8 +9191,8 @@ var_0_0.game_enemy = {
 	[806] = {
 		score = 100,
 		dead_type = 0,
-		hp = 5,
 		remove_time = 1,
+		hp = 5,
 		id = 806,
 		boom = 40,
 		tpl = "Enemys/Enemy_Bomb",
@@ -9210,8 +9210,8 @@ var_0_0.game_enemy = {
 	[807] = {
 		score = 500,
 		dead_type = 0,
-		hp = 20,
 		remove_time = 1,
+		hp = 20,
 		id = 807,
 		tpl = "Enemys/Enemy_Bonus",
 		weapons = {
@@ -9228,8 +9228,8 @@ var_0_0.game_enemy = {
 	[208] = {
 		score = 200,
 		dead_type = 0,
-		hp = 40,
 		remove_time = 1,
+		hp = 40,
 		id = 208,
 		tpl = "Enemys/Enemy_S",
 		weapons = {
@@ -9252,8 +9252,8 @@ var_0_0.game_enemy = {
 	[209] = {
 		score = 100,
 		dead_type = 0,
-		hp = 20,
 		remove_time = 1,
+		hp = 20,
 		id = 209,
 		tpl = "Enemys/Enemy_SS",
 		weapons = {
@@ -9274,8 +9274,8 @@ var_0_0.game_enemy = {
 	[210] = {
 		score = 100,
 		dead_type = 0,
-		hp = 20,
 		remove_time = 1,
+		hp = 20,
 		id = 210,
 		tpl = "Enemys/Enemy_SS",
 		weapons = {
@@ -9296,8 +9296,8 @@ var_0_0.game_enemy = {
 	[211] = {
 		score = 100,
 		dead_type = 0,
-		hp = 20,
 		remove_time = 1,
+		hp = 20,
 		id = 211,
 		tpl = "Enemys/Enemy_SS",
 		weapons = {
@@ -9318,8 +9318,8 @@ var_0_0.game_enemy = {
 	[212] = {
 		score = 200,
 		dead_type = 0,
-		hp = 40,
 		remove_time = 1,
+		hp = 40,
 		id = 212,
 		tpl = "Enemys/Enemy_S",
 		weapons = {
@@ -9342,8 +9342,8 @@ var_0_0.game_enemy = {
 	[213] = {
 		score = 200,
 		dead_type = 0,
-		hp = 40,
 		remove_time = 1,
+		hp = 40,
 		id = 213,
 		tpl = "Enemys/Enemy_S",
 		weapons = {
@@ -9366,8 +9366,8 @@ var_0_0.game_enemy = {
 	[214] = {
 		score = 200,
 		dead_type = 0,
-		hp = 40,
 		remove_time = 1,
+		hp = 40,
 		id = 214,
 		tpl = "Enemys/Enemy_S",
 		weapons = {
@@ -9487,9 +9487,9 @@ var_0_0.game_enemy = {
 var_0_0.game_weapon = {
 	[101] = {
 		speed = 650,
-		life = 2,
-		cd = 4,
 		angel = 30,
+		cd = 4,
+		life = 2,
 		id = 101,
 		distance = 900,
 		bullet_id = 3,
@@ -9497,9 +9497,9 @@ var_0_0.game_weapon = {
 	},
 	[102] = {
 		speed = 450,
-		life = 3,
-		cd = 6,
 		angel = 40,
+		cd = 6,
+		life = 3,
 		id = 102,
 		distance = 900,
 		bullet_id = 2,
@@ -9507,9 +9507,9 @@ var_0_0.game_weapon = {
 	},
 	[103] = {
 		speed = 300,
-		life = 3,
-		cd = 6,
 		angel = 40,
+		cd = 6,
+		life = 3,
 		id = 103,
 		distance = 900,
 		bullet_id = 1,
@@ -9517,9 +9517,9 @@ var_0_0.game_weapon = {
 	},
 	[104] = {
 		speed = 550,
-		life = 2,
-		cd = 1.5,
 		angel = 40,
+		cd = 1.5,
+		life = 2,
 		id = 104,
 		distance = 900,
 		bullet_id = 3,
@@ -9527,9 +9527,9 @@ var_0_0.game_weapon = {
 	},
 	[105] = {
 		speed = 600,
-		life = 2,
-		cd = 2,
 		angel = 40,
+		cd = 2,
+		life = 2,
 		id = 105,
 		distance = 900,
 		bullet_id = 3,
@@ -9537,9 +9537,9 @@ var_0_0.game_weapon = {
 	},
 	[106] = {
 		speed = 450,
-		life = 3,
-		cd = 4,
 		angel = 40,
+		cd = 4,
+		life = 3,
 		id = 106,
 		distance = 900,
 		bullet_id = 2,
@@ -9547,9 +9547,9 @@ var_0_0.game_weapon = {
 	},
 	[107] = {
 		speed = 300,
-		life = 3,
-		cd = 6,
 		angel = 40,
+		cd = 6,
+		life = 3,
 		id = 107,
 		distance = 900,
 		bullet_id = 1,
@@ -9557,9 +9557,9 @@ var_0_0.game_weapon = {
 	},
 	{
 		speed = 400,
-		life = 3,
-		cd = 1,
 		angel = 15,
+		cd = 1,
+		life = 3,
 		id = 1,
 		distance = 900,
 		bullet_id = 1,
@@ -9567,9 +9567,9 @@ var_0_0.game_weapon = {
 	},
 	{
 		speed = 500,
-		life = 3,
-		cd = 1,
 		angel = 15,
+		cd = 1,
+		life = 3,
 		id = 2,
 		distance = 900,
 		bullet_id = 2,
@@ -9577,9 +9577,9 @@ var_0_0.game_weapon = {
 	},
 	{
 		speed = 600,
-		life = 2,
-		cd = 4,
 		angel = 30,
+		cd = 4,
+		life = 2,
 		id = 3,
 		distance = 900,
 		bullet_id = 3,
@@ -9587,9 +9587,9 @@ var_0_0.game_weapon = {
 	},
 	{
 		speed = 600,
-		life = 2,
-		cd = 5,
 		angel = 25,
+		cd = 5,
+		life = 2,
 		id = 4,
 		distance = 1500,
 		bullet_id = 4,
@@ -9597,9 +9597,9 @@ var_0_0.game_weapon = {
 	},
 	{
 		speed = 750,
-		life = 2,
-		cd = 3,
 		angel = 25,
+		cd = 3,
+		life = 2,
 		id = 5,
 		distance = 1200,
 		bullet_id = 5,
@@ -9607,9 +9607,9 @@ var_0_0.game_weapon = {
 	},
 	{
 		speed = 900,
-		life = 2,
-		cd = 1.2,
 		angel = 25,
+		cd = 1.2,
+		life = 2,
 		id = 6,
 		distance = 1000,
 		bullet_id = 6,

@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DIEHAIMENGHUA22",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DIEHAIMENGHUA22",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 301610,
 			side = 2,
 			bgName = "bg_xinnong_cg3",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "{namecode:182}大人，您醒过来了啊，晚上好。",
 			bgm = "xinnong-3",
+			actor = 301610,
+			nameColor = "#a9f548",
+			say = "{namecode:182}大人，您醒过来了啊，晚上好。",
 			flashin = {
 				delay = 0.5,
 				dur = 0.5,
@@ -36,8 +36,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xinnong_cg3",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "妾身，在路上睡着了么…？",
 			typewriter = {
@@ -101,8 +101,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xinnong_cg3",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "（无力感，浑身上下都使不出力气。）",
 			typewriter = {
@@ -147,11 +147,11 @@ return {
 			}
 		},
 		{
-			actor = 301600,
 			side = 2,
 			bgName = "bg_xinnong_cg3",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 301600,
+			nameColor = "#a9f548",
 			say = "等您到了吴港编入战斗部队以后，就能好好教训一下白鹰的那些家伙了~！",
 			typewriter = {
 				speed = 0.05,
@@ -163,8 +163,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -176,8 +176,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xinnong_cg3",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "深陷与白鹰的战争啊…这里也一样么……",
 			typewriter = {
@@ -193,8 +193,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_xinnong_cg3",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "（明明不久之前还在并肩战斗呢，梦境这种存在啊…）",
 			typewriter = {
@@ -207,12 +207,12 @@ return {
 			}
 		},
 		{
-			actor = 307080,
 			side = 2,
 			bgName = "bg_xinnong_cg3",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 307080,
+			nameColor = "#a9f548",
 			say = "（情报还在不停涌出，过去的梦中从未发生过这种事……算了，且行且看吧）",
 			typewriter = {
 				speed = 0.05,

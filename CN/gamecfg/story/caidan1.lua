@@ -7,29 +7,29 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "再次睁开眼时，映入眼帘的是一尘不染的天花板。",
 			bgm = "story-hospital-light",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "再次睁开眼时，映入眼帘的是一尘不染的天花板。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_308",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_308",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -67,13 +67,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
+			actorName = "？？",
 			dir = 1,
 			NextIcon = 1,
-			actorName = "？？",
+			hidePaintObj = true,
 			say = "呀，指挥官这么快就醒啦！",
 			typewriter = {
 				speed = 0.05,
@@ -81,13 +81,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
+			actorName = "？？",
 			dir = 1,
 			NextIcon = 1,
-			actorName = "？？",
+			hidePaintObj = true,
 			say = "你想吃浪漫觉醒成人套餐，还是想吃趣味永存儿童套餐？",
 			typewriter = {
 				speed = 0.05,
@@ -98,10 +98,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……成人餐吧。",
 			typewriter = {
 				speed = 0.05,
@@ -112,10 +112,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过，如果有附送玩具，感觉也不错。",
 			typewriter = {
 				speed = 0.05,

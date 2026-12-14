@@ -1,15 +1,15 @@
 return {
-	id = "WORLD203A",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD203A",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
-			side = 2,
-			bgm = "story-french1",
 			say = "NA海域东北·事故海域周边",
+			side = 2,
+			dir = 1,
+			bgm = "story-french1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -38,8 +38,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 801040,
 			dir = 1,
+			actor = 801040,
 			say = "远远看上去没什么特别的，和周围一样平静又阴森......",
 			typewriter = {
 				speed = 0.05,
@@ -54,8 +54,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 201130,
 			dir = 1,
+			actor = 201130,
 			say = "可畏小姐和威尔士亲王正在赶来的路上，与她们汇合之前我们不要冒进，首先侦察一下附近的情况吧。",
 			typewriter = {
 				speed = 0.05,
@@ -70,8 +70,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 801030,
 			dir = 1,
+			actor = 801030,
 			say = "侦察任务是么！了解~！驱逐舰鲁莽，全速出发！",
 			typewriter = {
 				speed = 0.05,

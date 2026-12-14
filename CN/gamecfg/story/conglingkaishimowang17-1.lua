@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
-			say = "乐歌城，曾经因为城市中飘扬着永不消散的乐声而得名。",
 			bgm = "story-temepest-2",
+			say = "乐歌城，曾经因为城市中飘扬着永不消散的乐声而得名。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			say = "作为昔日人类王国的心脏，纵使已然成为遗迹，也依旧能使人感受到曾经的辉煌。",
 			typewriter = {
@@ -80,11 +80,11 @@ return {
 			}
 		},
 		{
-			actor = 202084,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "吸血鬼猎人",
 			dir = 1,
+			actor = 202084,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "过去的吸血鬼大贵族都住在王宫里，只要顺着这条大道继续向前……",
@@ -136,11 +136,11 @@ return {
 			}
 		},
 		{
-			actor = 9600050,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "飓风海盗团",
 			dir = 1,
+			actor = 9600050,
 			nameColor = "#A9F548FF",
 			say = "……什么人，竟敢擅闯我们飓风海盗团的地盘。",
 			painting = {
@@ -153,11 +153,11 @@ return {
 			}
 		},
 		{
-			actor = 202341,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "神官",
 			dir = 1,
+			actor = 202341,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……飓风海盗团？",
@@ -171,11 +171,11 @@ return {
 			}
 		},
 		{
-			actor = 9600030,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "飓风海盗团",
 			dir = 1,
+			actor = 9600030,
 			nameColor = "#A9F548FF",
 			say = "哎呀哎呀，原来是些不知死活的冒险者呀。",
 			painting = {
@@ -224,11 +224,11 @@ return {
 			}
 		},
 		{
-			actor = 201371,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "药剂师",
 			dir = 1,
+			actor = 201371,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……原来是一群强盗啊。",
@@ -351,11 +351,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "区区海盗，竟敢来打劫勇者小队……",
@@ -369,11 +369,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "看我出手好好教训一下你们！",

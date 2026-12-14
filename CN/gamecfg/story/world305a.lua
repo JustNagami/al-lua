@@ -1,18 +1,18 @@
 return {
-	id = "WORLD305A",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD305A",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
+			bgm = "xinnong-3",
 			actor = 107090,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "这里就是预定里建立前哨站的海域啊，距离海域核心区域居然这么近.....",
-			bgm = "xinnong-3",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -41,8 +41,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			say = "而且预计建立的前哨站不止一处。根据规划，整片NA海域围绕核心区域将会建立合计六处前哨站。",
 			typewriter = {
 				speed = 0.05,
@@ -57,8 +57,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			say = "将塞壬从四面压缩到中心点然后一起发动总攻.....这种规模浩大的战役我还是第一次参加呢。",
 			typewriter = {
 				speed = 0.05,
@@ -73,8 +73,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			say = "等到总攻的时候场面一定会很壮观吧......！",
 			typewriter = {
 				speed = 0.05,
@@ -89,8 +89,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			say = "如果不是陷入了与赤色中轴的战争，我们早就可以小规模的对塞壬控制的大洋发动反击了。",
 			typewriter = {
 				speed = 0.05,
@@ -135,8 +135,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107380,
 			dir = 1,
+			actor = 107380,
 			say = "听说指挥官的舰队在A战区发现了新的余烬成员，余烬看来也在向着NA海域集结兵力。",
 			typewriter = {
 				speed = 0.05,
@@ -181,8 +181,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			say = "估计很快除了塞壬三问之后，在舰队中也要出现余烬三问了吧，哈哈.......",
 			typewriter = {
 				speed = 0.05,
@@ -197,8 +197,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			say = "唔......大家注意到了么，在击退了那个名字很长的仲裁机关之后，我们一路上再也没遭遇到任何干扰了。",
 			typewriter = {
 				speed = 0.05,
@@ -243,8 +243,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			say = "而且不是之前像清理陈旧库存一样敷衍的舰队，刚刚袭来的敌人都是有一定战斗能力的。",
 			typewriter = {
 				speed = 0.05,
@@ -274,8 +274,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			say = "究竟是哪种情况我还不太确定，不过鉴于它们的指挥系统从开始大型作战之后就没正常运转过，也许是那个仲裁机关做了什么事吧。",
 			typewriter = {
 				speed = 0.05,

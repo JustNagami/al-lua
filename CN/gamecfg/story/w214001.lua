@@ -1,12 +1,12 @@
 return {
-	id = "W214001",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W214001",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "将能源矩阵归位后，可以解除区域封锁。",
 			typewriter = {
 				speed = 0.05,

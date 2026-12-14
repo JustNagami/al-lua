@@ -24,12 +24,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151190,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "每20秒碰瓷",
 	stack = 1,
-	id = 151190,
+	color = "yellow",
 	icon = 151190,
 	last_effect = ""
 }

@@ -1,21 +1,21 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DIEHAIMENGHUA42",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DIEHAIMENGHUA42",
 	fadein = 1.5,
 	scripts = {
 		{
-			bgmDelay = 1,
-			side = 2,
-			bgName = "bg_mirror",
-			nameColor = "#ff5c5c",
-			dir = 1,
 			blackBg = true,
+			side = 2,
+			actorName = "净化者",
+			dir = 1,
+			bgmDelay = 1,
+			bgName = "bg_mirror",
 			bgm = "story-5",
 			actor = 900233,
-			actorName = "净化者",
+			nameColor = "#ff5c5c",
 			say = "来到这里之后，这种事还是第一次发生，感觉已经紧张起来了……",
 			flashin = {
 				delay = 1,
@@ -36,11 +36,11 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			nameColor = "#ff5c5c",
-			bgName = "bg_mirror",
 			side = 2,
+			bgName = "bg_mirror",
 			dir = 1,
+			actor = 900232,
 			actorName = "观察者",
 			say = "……各节点注意，目标即将抵达。",
 			typewriter = {
@@ -53,11 +53,11 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			nameColor = "#ff5c5c",
-			bgName = "bg_mirror",
 			side = 2,
+			bgName = "bg_mirror",
 			dir = 1,
+			actor = 900232,
 			actorName = "观察者",
 			say = "三……二……一……",
 			typewriter = {
@@ -70,11 +70,11 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			nameColor = "#ff5c5c",
-			bgName = "bg_mirror",
 			side = 2,
+			bgName = "bg_mirror",
 			dir = 1,
+			actor = 900232,
 			actorName = "观察者",
 			say = "零。",
 			typewriter = {
@@ -87,11 +87,11 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			nameColor = "#ff5c5c",
-			bgName = "bg_mirror",
 			side = 2,
+			bgName = "bg_mirror",
 			dir = 1,
+			actor = 900230,
 			actorName = "构建者",
 			say = "抵达行为已确认，目标数量三，识别码均匹配，能量参数已记录。",
 			typewriter = {
@@ -104,11 +104,11 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			nameColor = "#ff5c5c",
-			bgName = "bg_mirror",
 			side = 2,
+			bgName = "bg_mirror",
 			dir = 1,
+			actor = 900232,
 			actorName = "观察者",
 			say = "看来顺利成功了呢~",
 			typewriter = {
@@ -121,11 +121,11 @@ return {
 			}
 		},
 		{
-			actor = 900219,
 			nameColor = "#ff5c5c",
-			bgName = "bg_mirror",
 			side = 2,
+			bgName = "bg_mirror",
 			dir = 1,
+			actor = 900219,
 			actorName = "清除者",
 			say = "…哎？这就结束了么！我什么都没感觉出来啊……！",
 			typewriter = {
@@ -138,8 +138,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -148,11 +148,11 @@ return {
 			}
 		},
 		{
-			actor = 900230,
 			nameColor = "#ff5c5c",
-			bgName = "bg_mirror",
 			side = 2,
+			bgName = "bg_mirror",
 			dir = 1,
+			actor = 900230,
 			actorName = "构建者",
 			say = "你想感觉什么，风暴还是洪水？",
 			typewriter = {
@@ -165,11 +165,11 @@ return {
 			}
 		},
 		{
-			actor = 900219,
 			nameColor = "#ff5c5c",
-			bgName = "bg_mirror",
 			side = 2,
+			bgName = "bg_mirror",
 			dir = 1,
+			actor = 900219,
 			actorName = "清除者",
 			say = "至少是些差不多的感觉嘛…有压迫感一些的……",
 			typewriter = {
@@ -254,11 +254,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#ff5c5c",
-			bgName = "bg_mirror",
 			side = 2,
+			bgName = "bg_mirror",
 			dir = 1,
+			actor = 900011,
 			actorName = "测试者",
 			say = "仲裁机关与我们分属不同体系，流程上无需与我们共享情报。不过……",
 			typewriter = {
@@ -271,11 +271,11 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#ff5c5c",
-			bgName = "bg_mirror",
 			side = 2,
+			bgName = "bg_mirror",
 			dir = 1,
+			actor = 900011,
 			actorName = "测试者",
 			say = "它们的行动都是围绕「关键点G」展开的，应该不会对我们造成干扰吧。",
 			typewriter = {
@@ -306,11 +306,11 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			nameColor = "#ff5c5c",
-			bgName = "bg_mirror",
 			side = 2,
+			bgName = "bg_mirror",
 			dir = 1,
+			actor = 900232,
 			actorName = "观察者",
 			say = "你们知道，为什么零会禁止各个实验场的观察者彼此之间交换情报么？",
 			typewriter = {
@@ -323,11 +323,11 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			nameColor = "#ff5c5c",
-			bgName = "bg_mirror",
 			side = 2,
+			bgName = "bg_mirror",
 			dir = 1,
+			actor = 900232,
 			actorName = "观察者",
 			say = "汇聚于此的变量越来越多，零的目光也紧紧盯着这里…",
 			typewriter = {
@@ -340,12 +340,12 @@ return {
 			}
 		},
 		{
-			actor = 900232,
 			nameColor = "#ff5c5c",
-			bgName = "bg_mirror",
 			side = 2,
+			bgName = "bg_mirror",
 			dir = 1,
 			blackBg = true,
+			actor = 900232,
 			actorName = "观察者",
 			say = "呵呵呵，也许终于，两位大人的布局以及我们长久以来的努力…就快到见证变革的时刻了。",
 			typewriter = {

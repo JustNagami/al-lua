@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioByCannon",
-				number = 0.045
+				number = 0.045,
+				attr = "damageRatioByCannon"
 			}
 		}
 	},
@@ -28,8 +28,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.045
+					number = 0.045,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -43,8 +43,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.052
+					number = 0.052,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -58,8 +58,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.06
+					number = 0.06,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -73,8 +73,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.07
+					number = 0.07,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -88,8 +88,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.077
+					number = 0.077,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -103,8 +103,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.085
+					number = 0.085,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -118,8 +118,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.095
+					number = 0.095,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -133,8 +133,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.102
+					number = 0.102,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -148,8 +148,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.11
+					number = 0.11,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -163,20 +163,20 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.12
+					number = 0.12,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
 	},
-	time = 60,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 106363,
+	time = 60,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 106363,
+	color = "red",
 	icon = 106070,
 	last_effect = ""
 }

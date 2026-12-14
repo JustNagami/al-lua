@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
-			say = "结束了一天的工作后，我沿着山路漫步，松针的气息混着某种潮湿的暖意，流水声自远处传来。",
 			bgm = "bar-soft",
+			say = "结束了一天的工作后，我沿着山路漫步，松针的气息混着某种潮湿的暖意，流水声自远处传来。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			bgName = "star_level_bg_142",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "循着水声穿过弥漫的山雾后，水气氤氲间出现了一个朦胧的身影——",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -79,8 +79,8 @@ return {
 			bgName = "star_level_bg_142",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "贝劳森林浸在温泉的氤氲雾气中，水波在她腰际晃动，雾气攀着肩膀流连。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -90,10 +90,10 @@ return {
 			actor = 806011,
 			actorName = "{playername}",
 			bgName = "star_level_bg_142",
+			say = "我只是路过听见了水声，就想过来看看。",
 			side = 2,
 			portrait = "zhihuiguan",
 			hideRecordIco = true,
-			say = "我只是路过听见了水声，就想过来看看。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -155,11 +155,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 806011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 806011,
 			nameColor = "#A9F548FF",
 			say = "贝劳森林向我伸出手，示意我进入温泉池。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -169,11 +169,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 806011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 806011,
 			nameColor = "#A9F548FF",
 			say = "虽说是邀请，但那温柔而关切的目光让人完全无法拒绝。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -184,10 +184,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_142",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 806011,
 			actorName = "{playername}",
 			say = "……好，我陪你一起。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -223,11 +223,11 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 806011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 806011,
 			nameColor = "#A9F548FF",
 			say = "说着，她双手轻盈地舀起一捧温泉水，一点点地浇在我的肩上。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -291,8 +291,8 @@ return {
 			bgName = "star_level_bg_142",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "水波随着她调整姿势的动作轻轻荡漾，带着令人酥麻的热度。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -302,11 +302,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 806011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 806011,
 			nameColor = "#A9F548FF",
 			say = "清洗完毕后，贝劳森林重新坐回到我的身边，若有若无的呼吸拂过我的耳旁。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -330,10 +330,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_142",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 806011,
 			actorName = "{playername}",
 			say = "身体轻松了许多……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -382,11 +382,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 806011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 806011,
 			nameColor = "#A9F548FF",
 			say = "贝劳森林握住了我的手腕，湿润发丝带来淡淡的馨香。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -461,11 +461,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 806011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 806011,
 			nameColor = "#A9F548FF",
 			say = "贝劳森林的声音渐渐变轻，最后化作一阵困倦的呓语。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -475,11 +475,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 806011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 806011,
 			nameColor = "#A9F548FF",
 			say = "一股温热的触感轻轻依偎而来，带着湿润的暖意。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -490,10 +490,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_142",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 806011,
 			actorName = "{playername}",
 			say = "贝劳森林……？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -503,11 +503,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 806011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 806011,
 			nameColor = "#A9F548FF",
 			say = "轻轻摇晃身旁的少女，得到的回应只有平缓的气息和平稳的心跳——她已然沉入梦乡。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -543,11 +543,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 806011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 806011,
 			nameColor = "#A9F548FF",
 			say = "贝劳森林的身体已经完全放松了下来，那些含糊不清的呓语，让温香气流拂过我的耳畔。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -557,11 +557,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 806011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 806011,
 			nameColor = "#A9F548FF",
 			say = "远处的山峦在雾气中若隐若现，她的睡颜近在咫尺。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -571,11 +571,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 806011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 806011,
 			nameColor = "#A9F548FF",
 			say = "就这样静静地陪伴着她，享受这难得的休憩时光。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

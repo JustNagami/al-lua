@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			sequence = {
@@ -19,29 +19,29 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
 			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "意识在片刻的模糊后，突然进入了一个无比浩瀚的空间中。",
+			hidePainting = true,
 			bgm = "bsm-2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "意识在片刻的模糊后，突然进入了一个无比浩瀚的空间中。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg1",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -61,8 +61,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_cg1",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -73,13 +73,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "观察者，协助指挥官复活{namecode:161:天城}。而后，我会确保你的存在。",
 			typewriter = {
 				speed = 0.05,
@@ -87,13 +87,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "否则，今日等待你的只有死亡。",
 			typewriter = {
 				speed = 0.05,
@@ -116,13 +116,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "哎呀，一上来就咄咄逼人，这是求人合作的态度么？",
 			typewriter = {
 				speed = 0.05,
@@ -145,13 +145,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "但是都没有与我合作的方案来得好，不然你费劲来和我谈什么？",
 			typewriter = {
 				speed = 0.05,
@@ -159,13 +159,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "噢~也算不上是你来和我谈。",
 			typewriter = {
 				speed = 0.05,
@@ -173,13 +173,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "不知道你的指挥官有没有什么其他看法呢？",
 			typewriter = {
 				speed = 0.05,
@@ -293,13 +293,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "哟~你真的能代替你的“指挥官”做这么重要的决定？",
 			typewriter = {
 				speed = 0.05,
@@ -322,13 +322,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "……",
 			typewriter = {
 				speed = 0.05,
@@ -336,13 +336,13 @@ return {
 			}
 		},
 		{
-			actor = 900230,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900230,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……",
 			typewriter = {
 				speed = 0.05,
@@ -378,13 +378,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "而且，你真的不明白我为什么带{playername}来作为这场会谈的见证者么？",
 			typewriter = {
 				speed = 0.05,
@@ -392,13 +392,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "……特殊的“指挥官”，特殊的“实验场”，特殊的……“我“。",
 			typewriter = {
 				speed = 0.05,
@@ -406,13 +406,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "……你真的能做到？",
 			typewriter = {
 				speed = 0.05,
@@ -435,13 +435,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "不一样。我一旦连接主机，主机马上就能察觉到我当前的异常状况，而后开始对我进行“数据修复”。",
 			typewriter = {
 				speed = 0.05,
@@ -449,13 +449,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "在“数据修复”完成之前，我是不可能调用自然进化演算系统的。",
 			typewriter = {
 				speed = 0.05,
@@ -463,13 +463,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "主机不会察觉到你的异常状况的。",
 			typewriter = {
 				speed = 0.05,
@@ -477,13 +477,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "理由。",
 			typewriter = {
 				speed = 0.05,
@@ -506,13 +506,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "……原来如此。",
 			typewriter = {
 				speed = 0.05,
@@ -520,13 +520,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "原来如此……原来如此~！",
 			typewriter = {
 				speed = 0.05,
@@ -539,13 +539,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "啊哈哈……啊哈哈哈哈——啊哈哈哈哈哈！",
 			typewriter = {
 				speed = 0.05,
@@ -573,13 +573,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "不光是我，还有所有实验机关一起，这是我的条件。",
 			typewriter = {
 				speed = 0.05,
@@ -587,13 +587,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "可以。",
 			typewriter = {
 				speed = 0.05,
@@ -601,13 +601,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "呵呵，奈落已经出现，要做准备确实得尽快了~",
 			typewriter = {
 				speed = 0.05,
@@ -615,13 +615,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "不过，你确定你的指挥官能把“东西”带回来么？",
 			typewriter = {
 				speed = 0.05,
@@ -629,13 +629,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "如果做不到，一切都是空谈。",
 			typewriter = {
 				speed = 0.05,
@@ -643,13 +643,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "能。",
 			typewriter = {
 				speed = 0.05,
@@ -683,13 +683,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "很好~那么，我同意与你进行合作。",
 			typewriter = {
 				speed = 0.05,
@@ -751,13 +751,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "「世界切片」要调用哪一段？",
 			typewriter = {
 				speed = 0.05,
@@ -765,13 +765,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "你来决定吧，要最稳定的。",
 			typewriter = {
 				speed = 0.05,
@@ -779,13 +779,13 @@ return {
 			}
 		},
 		{
-			actor = 900232,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FEF15E",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg1",
+			dir = 1,
+			actor = 900232,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
 			say = "好，你先去做接收其他实验机关的准备吧，连接主机之前我会来找你的。",
 			typewriter = {
 				speed = 0.05,
@@ -907,21 +907,21 @@ return {
 			}
 		},
 		{
-			blackbg = true,
 			stopbgm = true,
+			blackbg = true,
 			mode = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

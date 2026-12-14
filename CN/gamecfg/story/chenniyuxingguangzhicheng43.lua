@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 3,
+			blackBg = true,
 			bgm = "theme-lightheven",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -32,19 +32,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_xingguangcheng_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_xingguangcheng_2",
 			say = "战斗已经结束多时。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			hidePaintObj = true,
 			say = "雷鸣停下了，巨人消失了，纯白不见了踪迹，黑雾亦四散无存。",
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			hidePaintObj = true,
 			say = "留下的，只有一地狼藉。",
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			hidePaintObj = true,
 			say = "以及，在狼藉中独自演唱的少女。",
@@ -85,8 +85,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_xingguangcheng_cg3",
 			mode = 1,
+			bgName = "bg_xingguangcheng_cg3",
 			sequence = {
 				{
 					"",
@@ -94,17 +94,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -112,9 +112,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_xingguangcheng_cg3",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_xingguangcheng_cg3",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -138,9 +138,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_xingguangcheng_cg3",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_xingguangcheng_cg3",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -164,9 +164,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_xingguangcheng_cg3",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_xingguangcheng_cg3",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -194,9 +194,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_xingguangcheng_cg3",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_xingguangcheng_cg3",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -224,30 +224,30 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			side = 2,
 			bgName = "bg_xingguangcheng_2",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#BDBDBD",
-			say = "很遗憾，老师……你失败了。",
 			bgm = "theme-undead",
+			actor = 900322,
+			nameColor = "#BDBDBD",
+			hidePaintObj = true,
+			say = "很遗憾，老师……你失败了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			hidePaintObj = true,
 			say = "少女轻轻挥手，从空气中凭空抓出了一个物体——俨然是本应被夺走的母带数据盘。",
@@ -318,8 +318,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			hidePaintObj = true,
 			say = "少女打了个清脆的响指。",
@@ -329,27 +329,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_xingguangcheng_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_xingguangcheng_1",
 			say = "——世界随之改变。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

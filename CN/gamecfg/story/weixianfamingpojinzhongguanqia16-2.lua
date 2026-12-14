@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "tl-story-richang-6",
 			side = 2,
 			bgName = "bg_tolove_2",
+			soundeffect = "event:/battle/boom2",
+			bgm = "tl-story-richang-6",
 			nameColor = "#A9F548FF",
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "最终星耀·LALA",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#FF9B93",
 			say = "……“可”……“恶”……",
@@ -83,8 +83,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "tolove_boss01",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -128,9 +128,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
+			side = 2,
 			say = "一股不祥的红色光芒自复制体菈菈的身上迸发而来。",
 			typewriter = {
 				speed = 0.05,
@@ -168,8 +168,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "耀眼的光芒化做巨大的火球，伴随着巨大的冲击波，周围的一切都被火焰吞噬殆尽——",
 			typewriter = {
@@ -178,28 +178,28 @@ return {
 			}
 		},
 		{
-			actor = 205010,
-			side = 2,
 			bgName = "bg_tolove_2",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
+			actor = 205010,
+			nameColor = "#A9F548FF",
 			say = "呼……所有人，都没受伤吧？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "最终星耀·LALA",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#FF9B93",
 			say = "……“……“……”……",
@@ -257,8 +257,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "tolove_boss01",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -277,8 +277,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "原本已经化作火球的复制体菈菈，居然又重新出现在众人面前。",
 			typewriter = {
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "超级游戏制作机",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#A9F548FF",
 			say = "警告！警告！最终防御系统启动！",
@@ -311,8 +311,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "超级游戏制作机",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#A9F548FF",
 			say = "即将进入最终试炼关卡——",
@@ -334,8 +334,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_2",
 			say = "只见超级游戏制作机的屏幕上，显示出一个巨大的红色倒计时——",
 			typewriter = {
@@ -344,8 +344,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "超级游戏制作机",
+			side = 2,
 			bgName = "bg_tolove_2",
 			nameColor = "#A9F548FF",
 			say = "“10、9、8……”",
@@ -481,11 +481,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "bg_tolove_2",
-			nameColor = "#A9F548FF",
 			dir = 1,
+			actor = 205010,
+			nameColor = "#A9F548FF",
 			say = "联合舰队，出击！",
 			typewriter = {
 				speed = 0.05,

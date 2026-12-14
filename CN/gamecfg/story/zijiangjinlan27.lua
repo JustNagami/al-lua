@@ -1,21 +1,21 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "ZIJIANGJINLAN27",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "ZIJIANGJINLAN27",
 	fadein = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_wuzang_bg13",
+			nameColor = "#A9F548FF",
+			bgm = "musashi-2",
 			stopbgm = true,
 			say = "大棋盘·{namecode:84}控制区 第八回合",
-			bgm = "musashi-2",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -39,8 +39,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 302230,
 			dir = 1,
+			actor = 302230,
 			nameColor = "#A9F548FF",
 			say = "大前辈在见到那种攻击之后完全没动摇啊，明明已经损失了{namecode:73}了……",
 			painting = {
@@ -72,8 +72,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 306080,
 			dir = 1,
+			actor = 306080,
 			nameColor = "#A9F548FF",
 			say = "就损失而言我们才是最大的一方哦……{namecode:27}和{namecode:104}都退场了，我的「千之羽」也没法使用了。",
 			painting = {
@@ -89,8 +89,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 301880,
 			dir = 1,
+			actor = 301880,
 			nameColor = "#A9F548FF",
 			say = "没错……更糟糕的是{namecode:74}大人似乎想对我们的后方乘虚而入，局势非常不妙。",
 			painting = {
@@ -106,8 +106,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 301880,
 			dir = 1,
+			actor = 301880,
 			nameColor = "#A9F548FF",
 			say = "不知道{namecode:84}大人是怎么考虑的……{namecode:226}，你觉得{namecode:84}大人会下来帮我们么？",
 			painting = {
@@ -139,8 +139,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 302230,
 			dir = 1,
+			actor = 302230,
 			nameColor = "#A9F548FF",
 			say = "{namecode:74}大人登场的时候带来了樱花雨构成的结界，{namecode:91}大人登场的时候散发着燃烧的彼岸花。",
 			painting = {
@@ -156,8 +156,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 302230,
 			dir = 1,
+			actor = 302230,
 			nameColor = "#A9F548FF",
 			say = "大前辈登场的时候则是创造了一道无法攻击的屏障，不知道{namecode:84}大人登场时会是什么样子呢……",
 			painting = {
@@ -221,8 +221,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 302230,
 			dir = 1,
+			actor = 302230,
 			nameColor = "#A9F548FF",
 			say = "我这边的命令…………稍微有些看不懂啊。",
 			painting = {
@@ -238,8 +238,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 302230,
 			dir = 1,
+			actor = 302230,
 			nameColor = "#A9F548FF",
 			say = "…………{namecode:5}。",
 			painting = {
@@ -271,8 +271,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 302230,
 			dir = 1,
+			actor = 302230,
 			nameColor = "#A9F548FF",
 			say = "两回合的止戈状态已经消除，这片区域又可以相互战斗了。",
 			painting = {
@@ -288,8 +288,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 301040,
 			dir = 1,
+			actor = 301040,
 			nameColor = "#A9F548FF",
 			say = "好像是这样呢……",
 			painting = {
@@ -305,8 +305,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 302230,
 			dir = 1,
+			actor = 302230,
 			nameColor = "#A9F548FF",
 			say = "对不住啦，{namecode:84}大人有令，命令我跟{namecode:103}对你展开攻击。",
 			painting = {
@@ -322,8 +322,8 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 301040,
 			dir = 1,
+			actor = 301040,
 			nameColor = "#A9F548FF",
 			say = "欸……？我们不是盟友么？",
 			painting = {
@@ -355,8 +355,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 302230,
 			dir = 1,
+			actor = 302230,
 			nameColor = "#A9F548FF",
 			say = "作为交换，我会堂堂正正吃下你的反击的！",
 			painting = {
@@ -372,8 +372,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 301040,
 			dir = 1,
+			actor = 301040,
 			nameColor = "#A9F548FF",
 			say = "这样啊……我明白了。{namecode:5}会作为{namecode:91}大人的侍从全力以赴的，尽管攻过来吧！",
 			painting = {
@@ -386,11 +386,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_wuzang_bg13",
-			soundeffect = "event:/battle/boom2",
+			side = 2,
 			say = "轰——————————！",
+			soundeffect = "event:/battle/boom2",
 			flashN = {
 				color = {
 					1,
@@ -436,8 +436,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuzang_bg13",
 			say = "爆炸声过后，一直被困在{namecode:74}与{namecode:82}队伍之间的{namecode:5}因为耐久归零消失在棋盘上。",
 			typewriter = {
@@ -449,8 +449,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 303100,
 			dir = 1,
+			actor = 303100,
 			nameColor = "#A9F548FF",
 			say = "什么？！{namecode:84}大人的侍从居然攻击了{namecode:91}大人的侍从？！",
 			painting = {
@@ -466,8 +466,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 303100,
 			dir = 1,
+			actor = 303100,
 			nameColor = "#A9F548FF",
 			say = "她们不是一家的么……不行，我已经完全搞不清状况了。",
 			painting = {
@@ -483,8 +483,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 304010,
 			dir = 1,
+			actor = 304010,
 			nameColor = "#A9F548FF",
 			say = "我也……有些看不懂了，{namecode:82}前辈，{namecode:84}大人的行动究竟是什么意思？",
 			painting = {
@@ -500,8 +500,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 305110,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
 			say = "唔…………我也没想到会发生如此出人预料的事态……",
 			painting = {
@@ -517,8 +517,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 305110,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
 			say = "（{namecode:84}与{namecode:91}之间产生不和了？）",
 			painting = {
@@ -534,8 +534,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 305110,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
 			say = "（不，不可能。只是一盘棋而已，{namecode:84}在这时候与{namecode:91}产生不和的概率无限接近于零。）",
 			painting = {
@@ -551,8 +551,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 305110,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
 			say = "（所以……这项特殊的举动肯定也是二人商量过的结果。）",
 			painting = {
@@ -568,8 +568,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 305110,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
 			say = "（以此可以反推，这项举动所带来的结果就是二人这么做的目的。）",
 			painting = {
@@ -585,8 +585,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 305110,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
 			say = "（结果上来说，{namecode:226}受伤，{namecode:5}退场……侍从数减少……也就是说减少侍从就是这么做的目的。）",
 			painting = {
@@ -602,8 +602,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 305110,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
 			say = "不好，{namecode:84}正在协助{namecode:91}减少场上的侍从人数！",
 			painting = {
@@ -619,8 +619,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 303100,
 			dir = 1,
+			actor = 303100,
 			nameColor = "#A9F548FF",
 			say = "欸？{namecode:84}大人为什么要这么做啊？！",
 			painting = {
@@ -636,8 +636,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 305110,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
 			say = "恐怕，{namecode:91}{namecode:92}一直没有使用过的技能就与此有关，她们的技能肯定能从中获得增益！",
 			painting = {
@@ -653,8 +653,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 304010,
 			dir = 1,
+			actor = 304010,
 			nameColor = "#A9F548FF",
 			say = "原来如此……如果这样的话上回合{namecode:84}极其不合理的行动也能解释的通了……",
 			painting = {
@@ -702,8 +702,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 301790,
 			dir = 1,
+			actor = 301790,
 			nameColor = "#A9F548FF",
 			say = "根据规则书的感觉来看，设定通过减少人数作为发动前提的技能，一定拥有很强力的效果……",
 			painting = {
@@ -719,8 +719,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 303100,
 			dir = 1,
+			actor = 303100,
 			nameColor = "#A9F548FF",
 			say = "靠牺牲同伴获得收益的设计思路，本身就很恐怖吧！",
 			painting = {
@@ -752,8 +752,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 305110,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
 			say = "不过让{namecode:225}转头进攻小据点的理由我也暂时没想明白，靠{namecode:225}自己是阻止不了{namecode:74}那边得分的……得观察一下后续情况。",
 			painting = {
@@ -801,8 +801,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 305110,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
 			say = "本来以为{namecode:84}会借助这回合「天晴浪高」的效果入场做点事呢……",
 			painting = {
@@ -818,8 +818,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 305110,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
 			say = "没想到在她打出那张「见机行事」之后，就进行了一些我都没能完全看懂的部署。",
 			painting = {
@@ -835,8 +835,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_wuzang_bg13",
-			actor = 305110,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
 			say = "有趣啊……有趣。",
 			painting = {

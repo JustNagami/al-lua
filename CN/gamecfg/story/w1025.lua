@@ -1,12 +1,12 @@
 return {
-	id = "W1025",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W1025",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "设备能量耗尽，这里已经没有任何有价值的东西了。",
 			typewriter = {
 				speed = 0.05,
@@ -18,8 +18,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,

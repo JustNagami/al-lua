@@ -29,9 +29,9 @@ return {
 				"onTorpedoWeaponFire"
 			},
 			arg_list = {
+				target = "TargetSelf",
 				minTargetNumber = 1,
 				skill_id = 802444,
-				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -52,14 +52,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 802440,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 802440,
+	color = "red",
 	icon = 802440,
 	last_effect = ""
 }

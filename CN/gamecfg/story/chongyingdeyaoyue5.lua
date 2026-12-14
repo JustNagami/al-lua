@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"重樱的邀约\n\n<size=45>谜团</size>",
@@ -17,28 +17,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_111",
+			side = 2,
+			bgm = "story-newsakura",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "本日，重樱将会议地点定在了一处园林中的精致阁楼上。",
-			bgm = "story-newsakura",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_111",
 			hidePaintObj = true,
 			say = "内容也同出发前孟菲斯判断的一样，都是一些早有公示的大而粗的内容。",
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_111",
 			hidePaintObj = true,
 			say = "在不到半小时的会议结束后，重樱就开始准备午餐，以及下午的游览行程安排了。",
@@ -145,27 +145,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_509",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_509",
 			say = "我与海伦娜跟随着地图，在园中的景点漫步着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -202,10 +202,10 @@ return {
 			portrait = 305110,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
+			actorName = "{namecode:82:三笠}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:82:三笠}",
+			hidePaintObj = true,
 			say = "啊哈哈，这座园林，当年原本就是{namecode:74:长门}送给{namecode:161:天城}疗养用的。",
 			typewriter = {
 				speed = 0.05,
@@ -216,10 +216,10 @@ return {
 			portrait = 305110,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
+			actorName = "{namecode:82:三笠}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:82:三笠}",
+			hidePaintObj = true,
 			say = "之后被{namecode:91:赤城}所继承，现在也算是物归原主了。",
 			typewriter = {
 				speed = 0.05,
@@ -227,8 +227,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_509",
 			hidePaintObj = true,
 			say = "正说着没什么其他人，道路的拐角处就遇到了一位同样在欣赏园林之人。",
@@ -267,10 +267,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯——真是百闻不如一见，果真是人中龙凤。",
 			typewriter = {
 				speed = 0.05,
@@ -294,10 +294,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "此地风景秀美，作为同游之所再合适不过了，不是么？",
 			typewriter = {
 				speed = 0.05,
@@ -347,10 +347,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只是我已经再次卸下了职务，不论是宴会还是会议，都和我无缘咯~",
 			typewriter = {
 				speed = 0.05,
@@ -387,10 +387,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_509",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "世界终究是属于你们年轻人的——况且我没了职务同时也没了许多烦心事，反而乐得清静。",
 			typewriter = {
 				speed = 0.05,
@@ -437,28 +437,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_191",
+			bgm = "theme-misaka",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我与海伦娜跟随{namecode:82:三笠}，来到了一处独立院落中。",
-			bgm = "theme-misaka",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -534,10 +534,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "还要更靠后一些，我指的是正在死亡到彻底失去意识之间的那段时刻。",
 			typewriter = {
 				speed = 0.05,
@@ -574,10 +574,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我在临死之前……有过很短的一瞬间，进入了一种或许可以成为濒死体验的“奇妙状态”。",
 			typewriter = {
 				speed = 0.05,
@@ -601,10 +601,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "最后，整片世界变为了无垠的纯白。",
 			typewriter = {
 				speed = 0.05,
@@ -641,10 +641,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而后的下一瞬间，我在病房中醒来。",
 			typewriter = {
 				speed = 0.05,
@@ -668,10 +668,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "心中的千头万绪再次纷乱如麻，原本理解的一切也衰退为无法解读的思维残渣。",
 			typewriter = {
 				speed = 0.05,
@@ -682,10 +682,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{playername}阁下，你可听说过如此有趣的濒死体验？",
 			typewriter = {
 				speed = 0.05,
@@ -761,10 +761,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没有，这也是令人可惜之处。",
 			typewriter = {
 				speed = 0.05,
@@ -775,10 +775,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "也不怕你笑话，我向来对于这些事情是一窍不通的。",
 			typewriter = {
 				speed = 0.05,
@@ -789,10 +789,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如果是{namecode:84:武藏}经历了这种事，她一定能描述的更加细致，记住的东西也会更多。",
 			typewriter = {
 				speed = 0.05,
@@ -829,10 +829,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_191",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过我一向对于自己的记忆是很有信心的，濒死时那一瞬间的独特体验就是在我身上「确实」发生过。",
 			typewriter = {
 				speed = 0.05,
@@ -879,30 +879,30 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:82:三笠}",
-			bgName = "bg_story_mikasa",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "碧蓝航线的指挥官，{playername}阁下，你——就是一个巨大的谜团。",
+			bgName = "bg_story_mikasa",
 			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "碧蓝航线的指挥官，{playername}阁下，你——就是一个巨大的谜团。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -910,8 +910,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:82:三笠}",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -923,8 +923,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:82:三笠}",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -949,8 +949,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:82:三笠}",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -962,8 +962,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:82:三笠}",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -975,8 +975,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:82:三笠}",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -988,8 +988,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:82:三笠}",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -1001,8 +1001,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:82:三笠}",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -1014,8 +1014,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:82:三笠}",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -1118,8 +1118,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:82:三笠}",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -1131,8 +1131,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:82:三笠}",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -1183,8 +1183,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:82:三笠}",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -1196,8 +1196,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:82:三笠}",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,
@@ -1209,8 +1209,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:82:三笠}",
+			side = 2,
 			bgName = "bg_story_mikasa",
 			hidePaintObj = true,
 			dir = 1,

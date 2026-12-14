@@ -27,8 +27,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 
 ;(function()
 	pg.base.dorm3d_camera_photo_frame[1001] = {
-		rarity = 2,
 		name = "默认",
+		rarity = 2,
 		farme_path = "photo_frame_default",
 		frameTfName = "DefaultFrame",
 		desc = "获得后可以在相机功能中解锁默认相框",
@@ -47,8 +47,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1002] = {
-		rarity = 2,
 		name = "视频",
+		rarity = 2,
 		farme_path = "photo_frame_vcr",
 		frameTfName = "VcrFrame",
 		desc = "获得后可以在相机功能中解锁视频相框",
@@ -67,8 +67,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1003] = {
-		rarity = 2,
 		name = "票根",
+		rarity = 2,
 		farme_path = "photo_frame_counterfoil",
 		frameTfName = "CounterfoilFrame",
 		desc = "获得后可以在相机功能中解锁票根相框",
@@ -87,8 +87,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1004] = {
-		rarity = 3,
 		name = "拍立得",
+		rarity = 3,
 		farme_path = "photo_frame_polaroid",
 		frameTfName = "InstantFrame",
 		desc = "获得后可以在相机功能中解锁拍立得相框",
@@ -107,8 +107,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1005] = {
-		rarity = 3,
 		name = "卡片",
+		rarity = 3,
 		farme_path = "photo_frame_card",
 		frameTfName = "CardInstantFrame",
 		desc = "获得后可以在相机功能中解锁卡片相框",
@@ -127,8 +127,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1006] = {
-		rarity = 3,
 		name = "格调风向",
+		rarity = 3,
 		farme_path = "photo_frame_ins",
 		frameTfName = "InsFrame",
 		desc = "获得后可以在相机功能中解锁格调风向相框",
@@ -147,8 +147,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1007] = {
-		rarity = 3,
 		name = "胶片质感",
+		rarity = 3,
 		farme_path = "photo_frame_film",
 		frameTfName = "FilmFrame",
 		desc = "获得后可以在相机功能中解锁胶片质感相框",
@@ -167,8 +167,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1008] = {
-		rarity = 3,
 		name = "雅致胡桃",
+		rarity = 3,
 		farme_path = "photo_frame_Wood",
 		frameTfName = "WoodFrame",
 		desc = "获得后可以在相机功能中解锁雅致胡桃相框",
@@ -187,8 +187,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1009] = {
-		rarity = 3,
 		name = "镜头感",
+		rarity = 3,
 		farme_path = "photo_frame_Focus",
 		frameTfName = "FocusFrame",
 		desc = "获得后可以在相机功能中解锁镜头感相框",
@@ -207,8 +207,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1010] = {
-		rarity = 3,
 		name = "影音之窗",
+		rarity = 3,
 		farme_path = "photo_frame_player",
 		frameTfName = "PlayerFrame",
 		desc = "获得后可以在相机功能中解锁影音之窗相框",
@@ -227,8 +227,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1011] = {
-		rarity = 3,
 		name = "言说之间",
+		rarity = 3,
 		farme_path = "photo_frame_phone",
 		frameTfName = "PhoneFrame",
 		desc = "获得后可以在相机功能中解锁言说之间相框",
@@ -247,8 +247,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1012] = {
-		rarity = 3,
 		name = "奢金印象",
+		rarity = 3,
 		farme_path = "photo_frame_picture",
 		frameTfName = "PictureFrame",
 		desc = "获得后可以在相机功能中解锁奢金印象相框",
@@ -267,8 +267,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1013] = {
-		rarity = 3,
 		name = "厢庭旧忆 ",
+		rarity = 3,
 		farme_path = "photo_frame_train",
 		frameTfName = "TrainFrame",
 		desc = "获得后可以在相机功能中解锁厢庭旧忆相框",
@@ -287,8 +287,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1014] = {
-		rarity = 3,
 		name = "显像旧梦",
+		rarity = 3,
 		farme_path = "photo_frame_tv",
 		frameTfName = "TVFrame",
 		desc = "获得后可以在相机功能中解锁显像旧梦相框",
@@ -307,8 +307,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1015] = {
-		rarity = 3,
 		name = "全息留影",
+		rarity = 3,
 		farme_path = "photo_frame_projection",
 		frameTfName = "ProjectionFrame",
 		desc = "获得后可以在相机功能中解锁全息留影相框",
@@ -327,8 +327,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1016] = {
-		rarity = 3,
 		name = "旧日门扉",
+		rarity = 3,
 		farme_path = "photo_drawframe",
 		frameTfName = "DrawFrame",
 		desc = "获得后可以在相机功能中解锁旧日门扉相框",
@@ -347,8 +347,8 @@ pg.base.dorm3d_camera_photo_frame = {}
 		}
 	}
 	pg.base.dorm3d_camera_photo_frame[1017] = {
-		rarity = 3,
 		name = "未显之卷",
+		rarity = 3,
 		farme_path = "photo_Film2Frame",
 		frameTfName = "Film2Frame",
 		desc = "获得后可以在相机功能中解锁未显之卷相框",

@@ -1,8 +1,8 @@
 return {
-	id = 201879,
-	name = "2026本宁顿活动 剧情战4 伊丽莎白meta支援",
 	cd = 0,
+	name = "2026本宁顿活动 剧情战4 伊丽莎白meta支援",
 	painting = "yilishabai_alter",
+	id = 201879,
 	effect_list = {
 		{
 			target_choise = "TargetNil",

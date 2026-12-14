@@ -80,14 +80,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "烟雾-清除效果",
 	time = 0,
-	color = "blue",
+	name = "烟雾-清除效果",
+	init_effect = "",
+	id = 1090453,
 	picture = "",
 	desc = "提高闪避",
 	stack = 1,
-	id = 1090453,
+	color = "blue",
 	icon = 2120,
 	last_effect = ""
 }

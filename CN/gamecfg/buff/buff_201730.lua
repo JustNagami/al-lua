@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026信标BOSS 雷根斯堡meta 角色多层叠伤",
 	init_effect = "",
+	name = "2026信标BOSS 雷根斯堡meta 角色多层叠伤",
+	time = 0,
 	stack = 99,
 	id = 201730,
 	picture = "",
@@ -15,8 +15,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 2
+				number = 2,
+				attr = "injureRatio"
 			}
 		}
 	}

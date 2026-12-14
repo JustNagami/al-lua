@@ -1,19 +1,19 @@
 return {
-	id = "MAOZIHUODONG21",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "MAOZIHUODONG21",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 2,
 			side = 2,
+			bgm = "bgm-cccp",
+			dir = 1,
 			soundeffect = "event:/battle/boom2",
 			actor = 705010,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "啊哈哈哈哈！全都成为我等революция(革命)的基石吧！",
-			bgm = "bgm-cccp",
 			flashN = {
 				color = {
 					1,
@@ -79,8 +79,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 705010,
 			dir = 1,
+			actor = 705010,
 			say = "哼，又是塞壬的棋子吗？吃我一炮！",
 			typewriter = {
 				speed = 0.05,
@@ -107,10 +107,10 @@ return {
 			}
 		},
 		{
+			say = "轰——！",
 			dir = 1,
 			side = 2,
 			soundeffect = "event:/battle/boom2",
-			say = "轰——！",
 			flashN = {
 				color = {
 					1,
@@ -161,8 +161,8 @@ return {
 			expression = 5,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 705010,
 			dir = 1,
+			actor = 705010,
 			say = "哦？还挺敏捷的，直接躲开了炮弹，那就再来一炮——",
 			typewriter = {
 				speed = 0.05,
@@ -189,8 +189,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -216,15 +216,15 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 107030,
-			nameColor = "#a9f548",
 			dir = 1,
 			bgmDelay = 2,
-			say = "我！说！干嘛突然向我们开火啊！万一误伤了怎么办啊！",
 			bgm = "xinnong-3",
+			actor = 107030,
+			nameColor = "#a9f548",
+			say = "我！说！干嘛突然向我们开火啊！万一误伤了怎么办啊！",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -252,8 +252,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 705010,
 			dir = 1,
+			actor = 705010,
 			say = "啊哈哈哈！早就听说白鹰的损管装置世界第一，就算不小心命中了，也不会有太大问题吧！",
 			typewriter = {
 				speed = 0.05,
@@ -267,9 +267,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			actor = 107030,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "你这个逻辑本身就很有问题啊！",
 			typewriter = {
 				speed = 0.05,
@@ -281,8 +281,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -324,8 +324,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			say = "就算是为了确认身份…难道北方联合相互之间确认相互身份的时候，都是用这种方式的吗？！",
 			typewriter = {
 				speed = 0.05,
@@ -340,8 +340,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 701030,
 			dir = 1,
+			actor = 701030,
 			say = "啊，那倒是不会，我们一般都用通讯联络…",
 			typewriter = {
 				speed = 0.05,
@@ -355,9 +355,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			actor = 107030,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "啊啊啊啊！气死我了！！",
 			typewriter = {
 				speed = 0.05,
@@ -369,8 +369,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					x = 0,
@@ -427,8 +427,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 701030,
 			dir = 1,
+			actor = 701030,
 			say = "对了，在指挥官同志不在的时候是你在指挥作战么，白鹰的…驱逐舰？",
 			typewriter = {
 				speed = 0.05,
@@ -442,9 +442,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 107070,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "…噗！",
 			typewriter = {
 				speed = 0.05,
@@ -456,8 +456,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -469,8 +469,8 @@ return {
 			expression = 4,
 			side = 2,
 			actor = 107030,
-			nameColor = "#a9f548",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "你·说·谁·是·驱·逐·舰啊啊啊啊啊啊啊啊！！！",
 			effects = {
 				{
@@ -495,9 +495,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			actor = 107030,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "也许你们在北方联合的时候没见过，这个是航空甲板，看到了么！我可是名副其实的航空母舰啊！",
 			effects = {
 				{
@@ -515,8 +515,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -528,8 +528,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 701030,
 			dir = 1,
+			actor = 701030,
 			say = "欸？！竟然是航空母舰吗？！感觉和驱逐舰差不多呢，跟传闻中的不太一样，看上去也不怎么强",
 			typewriter = {
 				speed = 0.05,
@@ -543,9 +543,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			actor = 107030,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "气死我了啊啊啊啊！！！！！！要不比比看这波塞壬舰队哪边消灭得更多？让你们亲眼见识下白鹰正规航母的实力！！！！",
 			typewriter = {
 				speed = 0.05,
@@ -557,8 +557,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -582,10 +582,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
-			actorName = "北方联合众人",
+			side = 2,
 			dir = 1,
+			actorName = "北方联合众人",
 			say = "Ура!",
 			effects = {
 				{

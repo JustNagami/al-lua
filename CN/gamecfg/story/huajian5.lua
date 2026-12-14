@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"花与剑的魔术师\n\n<size=45>五 二人的暗箱</size>",
@@ -14,28 +14,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "狭小的黑暗空间里，空气似乎变得粘稠而温热。",
-			hidePaintObj = true,
 			blackBg = true,
 			bgm = "story-richang-8",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "狭小的黑暗空间里，空气似乎变得粘稠而温热。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "花剑几乎整个被我拢在怀里，刚才的惊慌稍稍平息，取而代之的是一种无处可逃的羞赧。",
@@ -56,11 +56,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 901050,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 901050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔……指挥官……明明说好了要让你看最棒的魔术……结果……却变成这样……",
 			typewriter = {
 				speed = 0.05,
@@ -83,11 +83,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 901050,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 901050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指、指挥官……你……你在取笑我么……",
 			typewriter = {
 				speed = 0.05,
@@ -97,11 +97,11 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 901050,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 901050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……不过好像也没说错……我都没想到居然能被自己做的箱子关起来……还是和你一起……呜……",
 			typewriter = {
 				speed = 0.05,
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "证据就是，花剑自从掉进魔术箱后就一直抱着我的手不放。",
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "我犹豫了一下，在黑暗中摸索着反握住了她的手。",
@@ -172,11 +172,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 901050,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 901050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不是的……指挥官你知道吗？我刚才是有点害怕的……但不是因为怕黑……",
 			typewriter = {
 				speed = 0.05,
@@ -186,11 +186,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 901050,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 901050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我只是怕……怕我们之前的认真和努力……都被我不小心白费掉……",
 			typewriter = {
 				speed = 0.05,
@@ -210,11 +210,11 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			blackBg = true,
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
+			blackBg = true,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不会白费的……我们想办法出去就好了。",
 			typewriter = {
 				speed = 0.05,
@@ -224,11 +224,11 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			blackBg = true,
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
+			blackBg = true,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "安心……我会想办法出去的。",
 			typewriter = {
 				speed = 0.05,
@@ -238,11 +238,11 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			actor = 901050,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 901050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……突然有点明白为什么魔术师需要有强大的心理了呢~",
 			typewriter = {
 				speed = 0.05,
@@ -252,11 +252,11 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 901050,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 901050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当幕布打开，灯光落下，所有目光都聚焦于你时……那份被期待的压力和对未知的恐惧……本身就是最大的牢笼……",
 			typewriter = {
 				speed = 0.05,
@@ -266,11 +266,11 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			actor = 901050,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 901050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "......但像这样握着指挥官的手，就知道自己不是一个人了，感觉很安心。",
 			typewriter = {
 				speed = 0.05,
@@ -306,11 +306,11 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 901050,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 901050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "分担啊……没想到指挥官竟然会说出这样的话……这也太……狡猾了……",
 			typewriter = {
 				speed = 0.05,
@@ -318,8 +318,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "黑暗中，无人看见花剑那扬起的嘴角上，带着羞涩和幸福的弧度。",
@@ -344,11 +344,11 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 901050,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 901050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……这个箱子原本是设计给逃脱魔术用的……",
 			typewriter = {
 				speed = 0.05,
@@ -369,8 +369,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "她的声音里找回了一丝熟悉的活力，但依旧带着点害羞的颤音。",
@@ -382,11 +382,11 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			actor = 901050,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 901050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但是呢~真正的逃脱魔术师……才不会把路完全堵死呢！指挥官还记得我提到过的小机关吗？",
 			typewriter = {
 				speed = 0.05,
@@ -409,11 +409,11 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 901050,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 901050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "打开暗门的机关，就在我身下……有个很小的活板……不过需要一把特制的钥匙才能打开……",
 			typewriter = {
 				speed = 0.05,
@@ -423,11 +423,11 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 901050,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 901050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而钥匙……钥匙被我放在了内衬的一个小口袋里……",
 			typewriter = {
 				speed = 0.05,
@@ -435,8 +435,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "过了好一会儿，花剑才像是带着点不舍，摸索着从内衬口袋里掏出一把温热的小钥匙。",
@@ -448,11 +448,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 901050,
-			hidePaintObj = true,
 			dir = 1,
 			blackBg = true,
+			actor = 901050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官……那个……锁孔应该在你身后……",
 			typewriter = {
 				speed = 0.05,
@@ -460,8 +460,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "黑暗中，花剑突然凑得更近了些，温热的呼吸拂过耳畔，带着蛊惑般的甜腻。",

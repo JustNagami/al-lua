@@ -4,8 +4,8 @@ return {
 	map = {},
 	scripts = {
 		{
-			characterId = 0,
 			say = "这里面……好像有什么声音？",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -21,9 +21,9 @@ return {
 			}
 		},
 		{
+			say = "……你好？",
 			animation = "hi",
 			characterId = 0,
-			say = "……你好？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

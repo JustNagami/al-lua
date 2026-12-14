@@ -312,14 +312,14 @@ return {
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "",
-	color = "red",
+	id = 151281,
+	time = 0,
 	picture = "",
 	desc = "装备效率调整",
 	stack = 1,
-	id = 151281,
+	color = "red",
 	icon = 151280,
 	last_effect = ""
 }

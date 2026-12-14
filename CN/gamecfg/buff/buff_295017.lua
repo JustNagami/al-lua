@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "EX使我方后排不受触底伤害",
 	init_effect = "",
+	name = "EX使我方后排不受触底伤害",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 295017,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffAddAttr",
@@ -15,8 +15,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "immuneDirectHit",
-				number = 1
+				number = 1,
+				attr = "immuneDirectHit"
 			}
 		}
 	}

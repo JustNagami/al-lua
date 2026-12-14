@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "接收到危险预警后，皇家财富号将全部动力都转移到了座舰的动力系统上。",
 			bgm = "theme-fogsea",
+			say = "接收到危险预警后，皇家财富号将全部动力都转移到了座舰的动力系统上。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -24,8 +24,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "海水在耳畔飞溅而过，雾霭中的幽灵船散发的光芒仿佛连成了一条条线。",
 			typewriter = {
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "随着星轨航标逐渐远去，雾霭重新聚集，判断航线也重新变得困难起来。",
 			typewriter = {
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "塞利米耶号也只能全身心投入航标的观测与导航中。",
 			typewriter = {

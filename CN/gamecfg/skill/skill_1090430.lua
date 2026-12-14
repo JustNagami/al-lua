@@ -2,9 +2,9 @@ return {
 	uiEffect = "",
 	name = "吸引火力·妙高",
 	cd = 0,
+	picture = "0",
 	painting = 1,
 	id = 1090430,
-	picture = "0",
 	castCV = "skill",
 	aniEffect = {
 		effect = "jineng",
@@ -16,10 +16,10 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillAddBuff",
-			casterAniEffect = "",
-			target_choise = "TargetSelf",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillAddBuff",
+			target_choise = "TargetSelf",
 			arg_list = {
 				buff_id = 1090432
 			}

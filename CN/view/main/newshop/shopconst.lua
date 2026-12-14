@@ -9,8 +9,8 @@ var_0_0.CATEGORY_MONTH = 2
 var_0_0.CATEGORY_SUPPLY = 3
 var_0_0.SHOP_TYPE = {
 	SUPPLY = "supply",
-	CHARGE = "charge",
-	SKIN = "skin"
+	SKIN = "skin",
+	CHARGE = "charge"
 }
 var_0_0.SHOP_ID = {
 	GIFT = 2,

@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "敌方自我识别护甲",
 	time = 1,
+	name = "敌方自我识别护甲",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 2,
@@ -18,8 +18,8 @@ return {
 				minTargetNumber = 1,
 				armor_type = 1,
 				quota = 1,
-				skill_id = 150053,
 				target = "TargetSelf",
+				skill_id = 150053,
 				check_target = {
 					"TargetSelf",
 					"TargetShipArmor"
@@ -35,8 +35,8 @@ return {
 				minTargetNumber = 1,
 				armor_type = 2,
 				quota = 1,
-				skill_id = 150054,
 				target = "TargetSelf",
+				skill_id = 150054,
 				check_target = {
 					"TargetSelf",
 					"TargetShipArmor"
@@ -52,8 +52,8 @@ return {
 				minTargetNumber = 1,
 				armor_type = 3,
 				quota = 1,
-				skill_id = 150055,
 				target = "TargetSelf",
+				skill_id = 150055,
 				check_target = {
 					"TargetSelf",
 					"TargetShipArmor"

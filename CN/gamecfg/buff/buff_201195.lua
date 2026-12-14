@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024鲁梅活动 飞剑龙支援",
 	time = 3,
-	color = "yellow",
+	name = "2024鲁梅活动 飞剑龙支援",
+	init_effect = "",
+	id = 201195,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201195,
+	color = "yellow",
 	icon = 201195,
 	last_effect = "",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 201191,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -35,8 +35,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 201192,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -53,8 +53,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 201193,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"

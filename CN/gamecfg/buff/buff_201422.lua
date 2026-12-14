@@ -1,7 +1,7 @@
 return {
-	time = 3,
-	name = "2025信标BOSS 江风meta 斩击命中",
 	init_effect = "",
+	name = "2025信标BOSS 江风meta 斩击命中",
+	time = 3,
 	stack = 10,
 	id = 201422,
 	picture = "",

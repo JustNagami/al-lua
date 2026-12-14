@@ -143,11 +143,11 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[1] = {
 		param = "0",
 		name = "event_all",
-		type = 3,
 		text_pic = "text_event_all",
+		type = 3,
+		pic = "event_all",
 		id = 1,
 		group_id = 1,
-		pic = "event_all",
 		order = 1,
 		time = {
 			"default",
@@ -179,11 +179,11 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[10] = {
 		param = "",
 		name = "event_map",
-		type = 0,
 		text_pic = "text_event_map",
+		type = 0,
+		pic = "event_map",
 		id = 10,
 		group_id = 2,
-		pic = "event_map",
 		order = 1,
 		time = {
 			"default",
@@ -191,25 +191,25 @@ pg.base.activity_link_button = {}
 		}
 	}
 	pg.base.activity_link_button[11] = {
-		type = 2,
 		name = "event_map_sub",
 		time = "stop",
 		text_pic = "text_event_map_sub",
+		type = 2,
+		pic = "event_map_sub",
 		id = 11,
 		group_id = 3,
-		pic = "event_map_sub",
 		order = 1,
 		param = {
 			"LiquorFloor"
 		}
 	}
 	pg.base.activity_link_button[12] = {
-		type = 2,
 		name = "event_sub_act",
 		text_pic = "text_event_map_sub",
+		type = 2,
+		pic = "event_map_sub",
 		id = 12,
 		group_id = 3,
-		pic = "event_map_sub",
 		order = 1,
 		time = {
 			"default",
@@ -220,12 +220,12 @@ pg.base.activity_link_button = {}
 		}
 	}
 	pg.base.activity_link_button[13] = {
-		type = 2,
 		name = "event_old_act",
 		text_pic = "",
+		type = 2,
+		pic = "",
 		id = 13,
 		group_id = 3,
-		pic = "",
 		order = 1,
 		time = {
 			"default",
@@ -236,26 +236,26 @@ pg.base.activity_link_button = {}
 		}
 	}
 	pg.base.activity_link_button[20] = {
-		type = 2,
 		name = "event_minigame",
 		time = "stop",
 		text_pic = "text_event_minigame",
+		type = 2,
+		pic = "event_minigame",
 		id = 20,
 		group_id = 5,
-		pic = "event_minigame",
 		order = 1,
 		param = {
 			"holiday villa map"
 		}
 	}
 	pg.base.activity_link_button[21] = {
-		type = 0,
 		name = "event_holidayVilla",
 		time = "stop",
 		text_pic = "text_event_minigame",
+		type = 0,
+		pic = "event_minigame",
 		id = 21,
 		group_id = 5,
-		pic = "event_minigame",
 		order = 1,
 		param = {
 			"holiday villa map",
@@ -276,11 +276,11 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[40] = {
 		param = "0",
 		name = "event_escort",
-		type = 0,
 		text_pic = "text_event_escort",
+		type = 0,
+		pic = "event_escort",
 		id = 40,
 		group_id = 6,
-		pic = "event_escort",
 		order = 1,
 		time = {
 			"default"
@@ -289,11 +289,11 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[60] = {
 		param = "0",
 		name = "event_LanternFestival",
-		type = 0,
 		text_pic = "text_event_LanternFestival",
+		type = 0,
+		pic = "event_LanternFestival",
 		id = 60,
 		group_id = 7,
-		pic = "event_LanternFestival",
 		order = 1,
 		time = {
 			"default",
@@ -303,11 +303,11 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[70] = {
 		param = "0",
 		name = "event_aprilFool",
-		type = 0,
 		text_pic = "text_event_aprilFool",
+		type = 0,
+		pic = "event_aprilFool",
 		id = 70,
 		group_id = 8,
-		pic = "event_aprilFool",
 		order = 1,
 		time = {
 			"default",
@@ -315,12 +315,12 @@ pg.base.activity_link_button = {}
 		}
 	}
 	pg.base.activity_link_button[80] = {
-		type = 2,
 		name = "event_Atelier",
 		text_pic = "text_event_Atelier",
+		type = 2,
+		pic = "event_Atelier",
 		id = 80,
 		group_id = 9,
-		pic = "event_Atelier",
 		order = 1,
 		time = {
 			"default",
@@ -342,12 +342,12 @@ pg.base.activity_link_button = {}
 		order = 1
 	}
 	pg.base.activity_link_button[100] = {
-		type = 2,
 		name = "event_medal",
 		text_pic = "text_event_medal",
+		type = 2,
+		pic = "event_medal",
 		id = 100,
 		group_id = 10,
-		pic = "event_medal",
 		order = 1,
 		time = {
 			"default",
@@ -358,12 +358,12 @@ pg.base.activity_link_button = {}
 		}
 	}
 	pg.base.activity_link_button[101] = {
-		type = 2,
 		name = "event_senran",
 		text_pic = "text_event_senran",
+		type = 2,
+		pic = "event_senran",
 		id = 101,
 		group_id = 100,
-		pic = "event_senran",
 		order = 1,
 		time = {
 			"default",
@@ -385,25 +385,25 @@ pg.base.activity_link_button = {}
 		order = 1
 	}
 	pg.base.activity_link_button[103] = {
-		type = 2,
 		name = "event_dreamland",
 		time = "stop",
 		text_pic = "text_event_minigame",
+		type = 2,
+		pic = "event_minigame",
 		id = 103,
 		group_id = 9,
-		pic = "event_minigame",
 		order = 1,
 		param = {
 			"DREAMLAND"
 		}
 	}
 	pg.base.activity_link_button[104] = {
-		type = 14,
 		name = "event_layer",
 		text_pic = "text_event_layer",
+		type = 14,
+		pic = "event_layer",
 		id = 104,
 		group_id = 1,
-		pic = "event_layer",
 		order = 1,
 		time = {
 			"default",
@@ -415,12 +415,12 @@ pg.base.activity_link_button = {}
 		}
 	}
 	pg.base.activity_link_button[105] = {
-		type = 7,
 		name = "event_boat_ad_game",
 		text_pic = "text_event_boat_ad_game",
+		type = 7,
+		pic = "event_boat_ad_game",
 		id = 105,
 		group_id = 10,
-		pic = "event_boat_ad_game",
 		order = 1,
 		time = {
 			"default",
@@ -431,12 +431,12 @@ pg.base.activity_link_button = {}
 		}
 	}
 	pg.base.activity_link_button[106] = {
-		type = 2,
 		name = "event_blackFriday",
 		text_pic = "text_event_blackfriday",
+		type = 2,
+		pic = "event_blackfriday",
 		id = 106,
 		group_id = 11,
-		pic = "event_blackfriday",
 		order = 1,
 		time = {
 			"default",
@@ -447,12 +447,12 @@ pg.base.activity_link_button = {}
 		}
 	}
 	pg.base.activity_link_button[107] = {
-		type = 2,
 		name = "event_tolove",
 		text_pic = "text_event_minigame",
+		type = 2,
+		pic = "event_minigame",
 		id = 107,
 		group_id = 12,
-		pic = "event_minigame",
 		order = 1,
 		time = {
 			"default",
@@ -463,12 +463,12 @@ pg.base.activity_link_button = {}
 		}
 	}
 	pg.base.activity_link_button[108] = {
-		type = 2,
 		name = "event_minigame",
 		text_pic = "text_event_minigame",
+		type = 2,
+		pic = "event_minigame",
 		id = 108,
 		group_id = 13,
-		pic = "event_minigame",
 		order = 1,
 		time = {
 			"default",
@@ -481,11 +481,11 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[109] = {
 		param = "BlackSunCoreActivityUI",
 		name = "event_core",
-		type = 16,
 		text_pic = "text_event_core",
+		type = 16,
+		pic = "event_core",
 		id = 109,
 		group_id = 1,
-		pic = "event_core",
 		order = 1,
 		time = {
 			"default",
@@ -495,11 +495,11 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[110] = {
 		param = "HurricaneTreasureCoreActivityUI",
 		name = "event_core_2",
-		type = 16,
 		text_pic = "text_event_core3",
+		type = 16,
+		pic = "event_core3",
 		id = 110,
 		group_id = 1,
-		pic = "event_core3",
 		order = 1,
 		time = {
 			"default",
@@ -509,11 +509,11 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[111] = {
 		param = "ALYCoreActivityUI",
 		name = "event_map_2",
-		type = 16,
 		text_pic = "text_event_ryzaAtelierRe",
+		type = 16,
+		pic = "event_ryzaAtelierRe",
 		id = 111,
 		group_id = 1,
-		pic = "event_ryzaAtelierRe",
 		order = 1,
 		time = {
 			"default",
@@ -523,11 +523,11 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[112] = {
 		param = "0",
 		name = "event_second_map",
-		type = 0,
 		text_pic = "text_event_ryza_map",
+		type = 0,
+		pic = "event_ryza_map",
 		id = 112,
 		group_id = 1,
-		pic = "event_ryza_map",
 		order = 1,
 		time = {
 			"default",
@@ -537,11 +537,11 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[113] = {
 		param = "EighthAnniversaryJpCoreActivityUI",
 		name = "event_core_2",
-		type = 16,
 		text_pic = "text_event_special",
+		type = 16,
+		pic = "event_special",
 		id = 113,
 		group_id = 1,
-		pic = "event_special",
 		order = 1,
 		time = {
 			"default",
@@ -551,11 +551,11 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[114] = {
 		param = "WinterFestival2025CoreActivityUI",
 		name = "event_core",
-		type = 16,
 		text_pic = "text_event_core3",
+		type = 16,
+		pic = "event_core3",
 		id = 114,
 		group_id = 1,
-		pic = "event_core3",
 		order = 1,
 		time = {
 			"default",
@@ -565,11 +565,11 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[115] = {
 		param = "ShadowCityCoreActivityUI",
 		name = "event_core_2",
-		type = 16,
 		text_pic = "text_event_core2",
+		type = 16,
+		pic = "event_core2",
 		id = 115,
 		group_id = 1,
-		pic = "event_core2",
 		order = 1,
 		time = {
 			"default",
@@ -579,11 +579,11 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[116] = {
 		param = "ShiningMagicCoreActivityUI",
 		name = "event_core",
-		type = 16,
 		text_pic = "text_event_core3",
+		type = 16,
+		pic = "event_core3",
 		id = 116,
 		group_id = 1,
-		pic = "event_core3",
 		order = 1,
 		time = {
 			"default",
@@ -593,11 +593,11 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[121] = {
 		param = "",
 		name = "event_map",
-		type = 0,
 		text_pic = "text_event_map",
+		type = 0,
+		pic = "event_map",
 		id = 121,
 		group_id = 2,
-		pic = "event_map",
 		order = 2,
 		time = {
 			"default",
@@ -607,11 +607,11 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[122] = {
 		param = "ShadowCityCoreActivityUI",
 		name = "event_core",
-		type = 16,
 		text_pic = "text_event_core3",
+		type = 16,
+		pic = "event_core3",
 		id = 122,
 		group_id = 1,
-		pic = "event_core3",
 		order = 1,
 		time = {
 			"default",
@@ -621,11 +621,11 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[123] = {
 		param = "51166",
 		name = "event_core",
-		type = 3,
 		text_pic = "text_event_core3",
+		type = 3,
+		pic = "event_core3",
 		id = 123,
 		group_id = 1,
-		pic = "event_core3",
 		order = 1,
 		time = {
 			"default",
@@ -635,11 +635,11 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[125] = {
 		param = "VeritasAcademyCoreActivityUI",
 		name = "event_core_2",
-		type = 16,
 		text_pic = "text_event_core2",
+		type = 16,
+		pic = "event_core2",
 		id = 125,
 		group_id = 1,
-		pic = "event_core2",
 		order = 1,
 		time = {
 			"default",
@@ -649,11 +649,11 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[129] = {
 		param = "BlackFriday2026CoreActivityUI",
 		name = "event_minigame",
-		type = 16,
 		text_pic = "text_event_core2",
+		type = 16,
+		pic = "event_20261119",
 		id = 129,
 		group_id = 1,
-		pic = "event_20261119",
 		order = 1,
 		time = {
 			"default",
@@ -663,11 +663,11 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[130] = {
 		param = "BlackSunBCoreActivityUI",
 		name = "event_core_3",
-		type = 16,
 		text_pic = "text_event_core2",
+		type = 16,
+		pic = "event_blackfriday2026",
 		id = 130,
 		group_id = 2,
-		pic = "event_blackfriday2026",
 		order = 1,
 		time = {
 			"default",
@@ -677,11 +677,11 @@ pg.base.activity_link_button = {}
 	pg.base.activity_link_button[135] = {
 		param = "0",
 		name = "event_map_sub",
-		type = 0,
 		text_pic = "text_event_map_sub",
+		type = 0,
+		pic = "event_map_sub",
 		id = 135,
 		group_id = 3,
-		pic = "event_map_sub",
 		order = 1,
 		time = {
 			"default",

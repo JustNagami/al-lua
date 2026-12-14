@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,28 +15,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_529",
+			bgm = "story-dailyfuture-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "下了车，标枪透过车站的玻璃穹顶向上看去，镜面楼宇如水晶森林刺入云端，悬浮的全息广告牌斑斓闪烁。",
-			bgm = "story-dailyfuture-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_529",
 			hidePaintObj = true,
 			say = "而在玻璃穹顶之下，滚动的全息电子导视和巨型屏幕交相辉映，行人的脚步快得像被什么无形的东西驱赶着。",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_529",
 			hidePaintObj = true,
 			say = "一台精密运转的都市机器就这么运转起来了。",
@@ -66,11 +66,11 @@ return {
 			}
 		},
 		{
-			actor = 301892,
 			side = 2,
 			bgName = "star_level_bg_529",
 			factiontag = "房产中介",
 			dir = 1,
+			actor = 301892,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哈喽！您就是标枪？我是{namecode:189:初月}~很高兴为你服务！",
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_529",
 			hidePaintObj = true,
 			say = "看起来热情十足的少女一个精准滑步移动到标枪眼前，打断了她准备到处看看的想法。",
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			actor = 301892,
 			side = 2,
-			bgName = "star_level_bg_570",
 			factiontag = "房产中介",
 			dir = 1,
+			bgName = "star_level_bg_570",
+			actor = 301892,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这间房的地理位置很好！步行即可抵达市政厅，每天早上醒来都能看到美妙的能量气流~",
@@ -145,17 +145,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -176,11 +176,11 @@ return {
 			}
 		},
 		{
-			actor = 301892,
 			side = 2,
 			bgName = "star_level_bg_570",
 			factiontag = "房产中介",
 			dir = 1,
+			actor = 301892,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "价位大概是……",
@@ -205,9 +205,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_109",
 			factiontag = "房产中介",
 			dir = 1,
+			bgName = "star_level_bg_109",
 			actor = 301892,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -217,17 +217,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -278,9 +278,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_154",
 			factiontag = "房产中介",
 			dir = 1,
+			bgName = "star_level_bg_154",
 			actor = 301892,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -290,17 +290,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -351,11 +351,11 @@ return {
 			}
 		},
 		{
-			actor = 301892,
 			side = 2,
 			bgName = "star_level_bg_154",
 			factiontag = "房产中介",
 			dir = 1,
+			actor = 301892,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "独享天台！视野开阔！通风采光一条龙！每天早上还能享受自然风叫醒服务！",
@@ -378,11 +378,11 @@ return {
 			}
 		},
 		{
-			actor = 301892,
 			side = 2,
 			bgName = "star_level_bg_154",
 			factiontag = "房产中介",
 			dir = 1,
+			actor = 301892,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这叫与自然零距离接触~您再往好处想，夏天连空调费都省了。",
@@ -420,8 +420,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "标枪欲言又止，{namecode:189:初月}乘胜追击。",
@@ -431,11 +431,11 @@ return {
 			}
 		},
 		{
-			actor = 301892,
 			side = 2,
 			bgName = "star_level_bg_154",
 			factiontag = "房产中介",
 			dir = 1,
+			actor = 301892,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "而且，这可是顶层！说出去也是住在顶楼的人，听着就高端大气。",
@@ -486,11 +486,11 @@ return {
 			}
 		},
 		{
-			actor = 301892,
 			side = 2,
 			bgName = "star_level_bg_154",
 			factiontag = "房产中介",
 			dir = 1,
+			actor = 301892,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那不就更好了……啊，稍等我看眼消息……",

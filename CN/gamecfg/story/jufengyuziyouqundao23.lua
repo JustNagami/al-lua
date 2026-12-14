@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_598",
+			bgm = "story-tempest-marching",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "当天夜里，在金属岩洞中忙碌了一天后，皇家财富号手握木质罗盘，在期望中进入了梦乡——",
-			bgm = "story-tempest-marching",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,28 +33,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_538",
+			bgm = "theme-unknown-undefined",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一望无际的海面上，铺满了密密麻麻的残响舰队。",
-			bgm = "theme-unknown-undefined",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_538",
 			hidePaintObj = true,
 			say = "只是，这支本该世间无敌的舰队，如今似乎被逼至了绝境。",
@@ -76,10 +76,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900234,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我是……栞佩拉……",
 			typewriter = {
 				speed = 0.05,
@@ -103,10 +103,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900234,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你能够侵入▇ ▇ ▇的系统，篡改▇ ▇ ▇的记录……",
 			typewriter = {
 				speed = 0.05,
@@ -117,10 +117,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900234,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你到底是什么东西……！",
 			typewriter = {
 				speed = 0.05,
@@ -128,28 +128,28 @@ return {
 			}
 		},
 		{
-			actor = 900530,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "天穹之上，漂浮着一个比太阳更耀眼的光团。",
 			hideRecordIco = true,
+			actor = 900530,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "天穹之上，漂浮着一个比太阳更耀眼的光团。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 900530,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "光团之中似乎有无数只巨眼，不含感情地扫视着下方的每一个威胁。",
 			hideRecordIco = true,
+			actor = 900530,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "光团之中似乎有无数只巨眼，不含感情地扫视着下方的每一个威胁。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -159,10 +159,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_538",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900234,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你这是在把▇ ▇的▇ ▇ ▇改造为▇ ▇ ▇ ▇ ▇ ▇ ，▇ ▇ ▇ ▇ ▇ ▇ ▇ ？！",
 			typewriter = {
 				speed = 0.05,
@@ -202,9 +202,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_525",
 			factiontag = "飓风船团",
 			dir = 1,
+			bgName = "star_level_bg_525",
 			bgm = "story-tempest-marching",
 			actor = 9600010,
 			nameColor = "#A9F548FF",
@@ -215,17 +215,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -233,8 +233,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_525",
 			hidePaintObj = true,
 			say = "皇家财富号有些惊恐地想要丢掉手中的木质罗盘，但还是犹豫了一下，没舍得。",
@@ -244,11 +244,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那个小不点称自己是栞佩拉……？",
@@ -273,11 +273,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "还有那个大光团又是什么东西……",
@@ -287,11 +287,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_525",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "为什么和城邦联盟的守卫者赐福用到的符文有几分相似……",

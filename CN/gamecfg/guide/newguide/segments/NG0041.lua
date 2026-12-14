@@ -6,8 +6,8 @@ return {
 			style = {
 				text = "在本章战斗中，可以使用\n「支援舰队」功能",
 				mode = 1,
-				posY = 214,
 				dir = 1,
+				posY = 214,
 				posX = 433
 			}
 		},
@@ -16,8 +16,8 @@ return {
 			style = {
 				text = "在「支援舰队」栏位中设置需要编入支援舰队的角色吧",
 				mode = 1,
-				posY = 3,
 				dir = 1,
+				posY = 3,
 				posX = 197
 			},
 			ui = {
@@ -32,13 +32,13 @@ return {
 			style = {
 				text = "选择任意一名角色编入「支援舰队」",
 				mode = 1,
-				posY = 289.2,
 				dir = -1,
+				posY = 289.2,
 				posX = -13.7
 			},
 			ui = {
-				path = "/UICamera/Canvas/UIMain/DockyardUI(Clone)/main/ship_container/ships",
-				pathIndex = 0
+				pathIndex = 0,
+				path = "/UICamera/Canvas/UIMain/DockyardUI(Clone)/main/ship_container/ships"
 			}
 		},
 		{
@@ -46,8 +46,8 @@ return {
 			style = {
 				text = "点击确认",
 				mode = 1,
-				posY = -134,
 				dir = 1,
+				posY = -134,
 				posX = 403
 			},
 			ui = {
@@ -59,8 +59,8 @@ return {
 			style = {
 				text = "有关支援舰队的机制说明可以随时在本界面点击问号查看哦",
 				mode = 1,
-				posY = 93.5,
 				dir = 1,
+				posY = 93.5,
 				posX = -408.7
 			},
 			ui = {

@@ -51,12 +51,12 @@ pg.base.dorm3d_ik_touch = {}
 
 ;(function()
 	pg.base.dorm3d_ik_touch[1002101] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "Chest",
 		tip_offset = "",
 		scene_item = "",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 20220,
 		action_emote = "",
 		id = 1002101,
@@ -68,12 +68,12 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[1003101] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "Head",
 		tip_offset = "",
 		scene_item = "",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 20220,
 		action_emote = "",
 		id = 1003101,
@@ -85,12 +85,12 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[1001301] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "Head",
 		tip_offset = "",
 		scene_item = "",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 20220,
 		action_emote = "",
 		id = 1001301,
@@ -102,12 +102,12 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[1001302] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "Chest",
 		tip_offset = "",
 		scene_item = "",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 20220,
 		action_emote = "",
 		id = 1001302,
@@ -119,12 +119,12 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[1004101] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "LeftHand",
 		tip_offset = "",
 		scene_item = "",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 20220,
 		action_emote = "",
 		id = 1004101,
@@ -136,12 +136,12 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[1007101] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "LeftFoot",
 		tip_offset = "",
 		scene_item = "",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 20220,
 		action_emote = "",
 		id = 1007101,
@@ -153,48 +153,48 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[1002801] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "",
 		tip_offset = "",
 		scene_item = "FurnitureSlots/100301/pre_db_sp_sh_xmas01(Clone)/pre_db_sp_sh_xmas_decoration02",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 20220,
 		vibrate = "",
 		action_emote = "",
 		id = 1002801
 	}
 	pg.base.dorm3d_ik_touch[2002501] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "",
 		tip_offset = "",
 		scene_item = "FurnitureSlots/120303/pre_db_nh_sp_nyd_livingroom01(Clone)/pre_db_nh_sp_nyd_decoration02",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 30221,
 		vibrate = "",
 		action_emote = "",
 		id = 2002501
 	}
 	pg.base.dorm3d_ik_touch[2002502] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "",
 		tip_offset = "",
 		scene_item = "FurnitureSlots/120303/pre_db_nh_sp_nyd_livingroom01(Clone)/pre_db_nh_sp_nyd_table/all/pre_db_nh_sp_nyd_food01a",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 30221,
 		vibrate = "",
 		action_emote = "",
 		id = 2002502
 	}
 	pg.base.dorm3d_ik_touch[3003321] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "Butt",
 		tip_offset = "",
 		scene_item = "",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 19903,
 		action_emote = "",
 		id = 3003321,
@@ -206,12 +206,12 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[3003322] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "Chest",
 		tip_offset = "",
 		scene_item = "",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 19903,
 		action_emote = "",
 		id = 3003322,
@@ -223,12 +223,12 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[3003323] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "RightThigh",
 		tip_offset = "",
 		scene_item = "",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 19903,
 		action_emote = "",
 		id = 3003323,
@@ -240,11 +240,11 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[3003324] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "",
 		scene_item = "FurnitureSlots/130302/pre_db_ah_livingroom01(Clone)/all/pre_db_ah_toy06",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 19903,
 		vibrate = "",
 		action_emote = "",
@@ -255,11 +255,11 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[3004000] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "Back",
 		scene_item = "",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 19903,
 		vibrate = "",
 		action_emote = "",
@@ -270,11 +270,11 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[3004001] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "",
 		scene_item = "FurnitureSlots/130103/pre_db_aklq_sp_vd01(Clone)/pre_db_aklq_decoration01/all/xiong",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 19903,
 		vibrate = "",
 		action_emote = "",
@@ -285,12 +285,12 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[3999991] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "LeftFoot",
 		tip_offset = "",
 		scene_item = "",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 19903,
 		action_emote = "",
 		id = 3999991,
@@ -302,12 +302,12 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[3999992] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "RightThigh",
 		tip_offset = "",
 		scene_item = "",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 19903,
 		action_emote = "",
 		id = 3999992,
@@ -319,12 +319,12 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[3999993] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "RightThigh",
 		tip_offset = "",
 		scene_item = "",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 19903,
 		action_emote = "",
 		id = 3999993,
@@ -336,12 +336,12 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[3999994] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "LeftThigh",
 		tip_offset = "",
 		scene_item = "",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 19903,
 		action_emote = "",
 		id = 3999994,
@@ -353,11 +353,11 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[4000001] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "",
 		scene_item = "FurnitureSlots/1110204/pre_db_njh_kitchen01(Clone)/pre_db_njh_refrigerator01/all/fbx_db_food03",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 10517,
 		vibrate = "",
 		action_emote = "",
@@ -368,11 +368,11 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[4000002] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "",
 		scene_item = "FurnitureSlots/1110204/pre_db_njh_kitchen01(Clone)/pre_db_njh_refrigerator01/all/BX/BX_men",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 10517,
 		vibrate = "",
 		action_emote = "",
@@ -383,11 +383,11 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[5004001] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "",
 		scene_item = "FurnitureSlots/1120103/pre_db_df_bedroom_01(Clone)/pre_db_tool01_1",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 30707,
 		vibrate = "",
 		action_emote = "",
@@ -398,11 +398,11 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[5004002] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "",
 		scene_item = "FurnitureSlots/1120103/pre_db_df_bedroom_01(Clone)/pre_db_df_handcuffs_01",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 30707,
 		vibrate = "",
 		action_emote = "",
@@ -413,12 +413,12 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[5005001] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "RightThigh",
 		tip_offset = "",
 		scene_item = "",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 30707,
 		action_emote = "",
 		id = 5005001,
@@ -430,12 +430,12 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[5005002] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "LeftThigh",
 		tip_offset = "",
 		scene_item = "",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 30707,
 		action_emote = "",
 		id = 5005002,
@@ -447,12 +447,12 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[5005003] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "LeftThigh",
 		tip_offset = "",
 		scene_item = "",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 30707,
 		action_emote = "",
 		id = 5005003,
@@ -464,11 +464,11 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[5005004] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "",
 		scene_item = "FurnitureSlots/1120303/pre_db_df_livingroom_01(Clone)/all/ZZ/1/fbx_db_df_food01",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 30707,
 		vibrate = "",
 		action_emote = "",
@@ -479,24 +479,24 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[6004001] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "",
 		tip_offset = "",
 		scene_item = "FurnitureSlots/1140101/pre_db_aijier_bed01(Clone)/all/mesh/fbx_db_aje_bed01_1",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 49905,
 		vibrate = "",
 		action_emote = "",
 		id = 6004001
 	}
 	pg.base.dorm3d_ik_touch[6004002] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "RightHand",
 		tip_offset = "",
 		scene_item = "",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 49905,
 		action_emote = "",
 		id = 6004002,
@@ -508,12 +508,12 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[6004003] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "",
 		tip_offset = "",
 		scene_item = "FurnitureSlots/1140301/pre_db_aijier_living01(Clone)/pre_db_aje_table02/all/ZZ/fbx_db_ceram28b3",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 49905,
 		vibrate = "",
 		action_emote = "",
@@ -521,13 +521,13 @@ pg.base.dorm3d_ik_touch = {}
 	}
 	pg.base.dorm3d_ik_touch[6004004] = {
 		hold_time = 0,
-		char_id = 49905,
 		body = "LeftFoot",
+		scene_item = "",
+		trigger_type = 1,
+		ik_move = "",
+		char_id = 49905,
 		action_emote = "",
 		id = 6004004,
-		scene_item = "",
-		ik_move = "",
-		trigger_type = 1,
 		vibrate = {
 			{
 				100,
@@ -541,13 +541,13 @@ pg.base.dorm3d_ik_touch = {}
 	}
 	pg.base.dorm3d_ik_touch[6004005] = {
 		hold_time = 0,
-		char_id = 49905,
 		body = "RightHand",
+		scene_item = "",
+		trigger_type = 1,
+		ik_move = "",
+		char_id = 49905,
 		action_emote = "",
 		id = 6004005,
-		scene_item = "",
-		ik_move = "",
-		trigger_type = 1,
 		vibrate = {
 			{
 				100,
@@ -561,13 +561,13 @@ pg.base.dorm3d_ik_touch = {}
 	}
 	pg.base.dorm3d_ik_touch[6004006] = {
 		hold_time = 0,
-		char_id = 49905,
 		body = "LeftHand",
+		scene_item = "",
+		trigger_type = 1,
+		ik_move = "",
+		char_id = 49905,
 		action_emote = "",
 		id = 6004006,
-		scene_item = "",
-		ik_move = "",
-		trigger_type = 1,
 		vibrate = {
 			{
 				100,
@@ -581,13 +581,13 @@ pg.base.dorm3d_ik_touch = {}
 	}
 	pg.base.dorm3d_ik_touch[6004007] = {
 		hold_time = 0,
-		char_id = 49905,
 		body = "LeftThigh",
+		scene_item = "",
+		trigger_type = 1,
+		ik_move = "",
+		char_id = 49905,
 		action_emote = "",
 		id = 6004007,
-		scene_item = "",
-		ik_move = "",
-		trigger_type = 1,
 		vibrate = {
 			{
 				100,
@@ -600,60 +600,60 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[7001001] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "",
 		tip_offset = "",
 		scene_item = "FurnitureSlots/2210201/pre_db_naximofu_basement01(Clone)/all/Bone_MFJC_1/Bone_MFJC_2/Bone_MFJC_3",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 79902,
 		vibrate = "",
 		action_emote = "",
 		id = 7001001
 	}
 	pg.base.dorm3d_ik_touch[7001002] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "",
 		tip_offset = "",
 		scene_item = "FurnitureSlots/2210201/pre_db_naximofu_basement01(Clone)/all/Bone_MFJC_1/Bone_MFJC_2/Bone_MFJC_3",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 79902,
 		vibrate = "",
 		action_emote = "",
 		id = 7001002
 	}
 	pg.base.dorm3d_ik_touch[7001003] = {
-		ik_move = "",
+		hold_time = 2,
 		body = "",
 		tip_offset = "",
 		scene_item = "FurnitureSlots/2210201/pre_db_naximofu_basement01(Clone)/all/Bone_MFJC_1/Bone_MFJC_2/Bone_MFJC_3",
 		trigger_type = 2,
-		hold_time = 2,
+		ik_move = "",
 		char_id = 79902,
 		vibrate = "",
 		action_emote = "",
 		id = 7001003
 	}
 	pg.base.dorm3d_ik_touch[7001004] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "",
 		tip_offset = "",
 		scene_item = "FurnitureSlots/2210101/pre_db_naximofu_bed01(Clone)/pre_db_nxmf_bed01/all/DMB000",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 79902,
 		vibrate = "",
 		action_emote = "",
 		id = 7001004
 	}
 	pg.base.dorm3d_ik_touch[7001005] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "Back",
 		tip_offset = "",
 		scene_item = "",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 79902,
 		action_emote = "",
 		id = 7001005,
@@ -665,12 +665,12 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[7001006] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "RightThigh",
 		tip_offset = "",
 		scene_item = "",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 79902,
 		action_emote = "",
 		id = 7001006,
@@ -683,13 +683,13 @@ pg.base.dorm3d_ik_touch = {}
 	}
 	pg.base.dorm3d_ik_touch[8001001] = {
 		hold_time = 0,
-		char_id = 20707,
 		body = "Chest",
+		scene_item = "",
+		trigger_type = 1,
+		ik_move = "",
+		char_id = 20707,
 		action_emote = "",
 		id = 8001001,
-		scene_item = "",
-		ik_move = "",
-		trigger_type = 1,
 		vibrate = {
 			{
 				100,
@@ -702,12 +702,12 @@ pg.base.dorm3d_ik_touch = {}
 		}
 	}
 	pg.base.dorm3d_ik_touch[8001002] = {
-		ik_move = "",
+		hold_time = 0,
 		body = "",
 		tip_offset = "",
 		scene_item = "FurnitureSlots/2220202/pre_db_yuanchou01_chamber02(Clone)/pre_db_yc_table01/all/fbx_db_yc_cup01",
 		trigger_type = 1,
-		hold_time = 0,
+		ik_move = "",
 		char_id = 20707,
 		vibrate = "",
 		action_emote = "",

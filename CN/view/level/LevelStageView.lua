@@ -408,8 +408,8 @@ function var_0_0.AddListener(arg_13_0)
 				local var_28_1 = {
 					disableScroll = true,
 					pageMode = true,
-					ImageMode = true,
 					defaultpage = 1,
+					ImageMode = true,
 					windowSize = {
 						x = 1263,
 						y = 873
@@ -788,9 +788,9 @@ function var_0_0.updateFleetBuffAfterDownload(arg_51_0)
 
 				onButton(arg_51_0, arg_56_2, function()
 					arg_51_0:HandleShowMsgBox({
+						yesText = "text_confirm",
 						hideNo = true,
 						content = "",
-						yesText = "text_confirm",
 						type = MSGBOX_TYPE_SINGLE_ITEM,
 						drop = {
 							type = DROP_TYPE_STRATEGY,
@@ -837,9 +837,9 @@ function var_0_0.updateFleetBuffAfterDownload(arg_51_0)
 				setText(findTF(arg_56_2, "times"), var_56_6.count)
 				onButton(arg_51_0, arg_56_2, function()
 					arg_51_0:HandleShowMsgBox({
+						yesText = "text_confirm",
 						hideNo = true,
 						content = "",
-						yesText = "text_confirm",
 						type = MSGBOX_TYPE_SINGLE_ITEM,
 						drop = {
 							type = DROP_TYPE_STRATEGY,
@@ -859,8 +859,8 @@ function var_0_0.updateFleetBuffAfterDownload(arg_51_0)
 				GetImageSpriteFromAtlasAsync("strategyicon/submarine_approach", "", arg_56_2)
 				onButton(arg_51_0, arg_56_2, function()
 					arg_51_0:HandleShowMsgBox({
-						hideNo = true,
 						yesText = "text_confirm",
+						hideNo = true,
 						type = MSGBOX_TYPE_DROP_ITEM,
 						name = i18n("submarine_approach"),
 						content = i18n("submarine_approach_desc"),

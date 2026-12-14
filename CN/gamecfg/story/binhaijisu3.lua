@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_186",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "试车首圈，我并未急于试探极限，而是将节奏放缓，在熟悉赛道之余感受车辆的质感。",
+			bgName = "star_level_bg_186",
 			bgm = "story-cardrive-racing",
+			say = "试车首圈，我并未急于试探极限，而是将节奏放缓，在熟悉赛道之余感受车辆的质感。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "未经改装和调校的基础赛车各项性能都偏保守。试跑结束后，我将车重新开回了维修区。",
@@ -53,10 +53,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101571,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "很漂亮的试车呢！指挥官辛苦了，先喝点水吧~",
 			typewriter = {
 				speed = 0.05,
@@ -67,10 +67,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101581,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怎么样？能跑吗？",
 			typewriter = {
 				speed = 0.05,
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "我接过水，一边回忆着刚才试跑时的手感，一边列举了一些直观的反馈。",
@@ -105,10 +105,10 @@ return {
 			expression = 12,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……指挥官，你像是在形容一辆红色拖拉机！",
 			typewriter = {
 				speed = 0.05,
@@ -132,10 +132,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101571,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "听起来比预想中还要麻烦呢……",
 			typewriter = {
 				speed = 0.05,
@@ -146,10 +146,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101581,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，已经不是外行能应对的了……",
 			typewriter = {
 				speed = 0.05,
@@ -160,10 +160,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以，我们要想继续跑下去的话，就缺一个能看懂这些问题、也知道该怎么调整的人？",
 			typewriter = {
 				speed = 0.05,
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_186",
 			hidePaintObj = true,
 			say = "约翰·罗杰斯皱着眉，像是想起了什么似的，表情变得有些微妙。",
@@ -198,10 +198,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "喔哦——经典展开！你是不是准备说，“其实我认识一个说不定能派上用场的人”？",
 			typewriter = {
 				speed = 0.05,
@@ -212,10 +212,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101581,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……虽然不想承认你说的话，但好像真有一个人选。",
 			typewriter = {
 				speed = 0.05,
@@ -226,10 +226,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101571,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "真的吗？那太好了！",
 			typewriter = {
 				speed = 0.05,
@@ -240,10 +240,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101581,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "先、先说好，我也不是百分之百确定！",
 			typewriter = {
 				speed = 0.05,
@@ -254,10 +254,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101581,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "就是之前偶然听她提过一些改装啊、调校啊之类的东西，讲得头头是道……应该，算是很懂吧？",
 			typewriter = {
 				speed = 0.05,
@@ -268,10 +268,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900555,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "应该？",
 			typewriter = {
 				speed = 0.05,
@@ -282,10 +282,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101571,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "算是？",
 			typewriter = {
 				speed = 0.05,
@@ -309,10 +309,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101581,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你们那是什么反应啊！我都说了不能确定的！",
 			typewriter = {
 				speed = 0.05,
@@ -336,10 +336,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_186",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101571,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "对对对，万一真的能帮上忙呢~",
 			typewriter = {
 				speed = 0.05,

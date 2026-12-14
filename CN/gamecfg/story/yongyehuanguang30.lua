@@ -1,20 +1,20 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YONGYEHUANGUANG30",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YONGYEHUANGUANG30",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 206060,
-			side = 2,
 			bgName = "bg_hms_9",
-			nameColor = "#a9f548",
+			side = 2,
 			dir = 1,
 			bgmDelay = 1,
-			say = "战斗结束，呼…稍微有些棘手呢。",
 			bgm = "bgm-royalnavy",
+			actor = 206060,
+			nameColor = "#a9f548",
+			say = "战斗结束，呼…稍微有些棘手呢。",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -37,8 +37,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_hms_9",
-			actor = 206060,
 			dir = 1,
+			actor = 206060,
 			nameColor = "#a9f548",
 			say = "敌人和北方联合资料中的新型号吻合，但是没有发现类似人型的指挥单位存在。",
 			typewriter = {
@@ -70,8 +70,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_hms_9",
-			actor = 206060,
 			dir = 1,
+			actor = 206060,
 			nameColor = "#a9f548",
 			say = "新型塞壬上次也只是在冰雪要塞的最深处少量出现而已，这么快已经有这种规模了啊…",
 			typewriter = {
@@ -135,8 +135,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_hms_9",
-			actor = 206060,
 			dir = 1,
+			actor = 206060,
 			nameColor = "#a9f548",
 			say = "啊，远处还有部分残存敌舰正在向护航舰队的方向逃跑…！",
 			typewriter = {
@@ -168,8 +168,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_hms_9",
-			actor = 206060,
 			dir = 1,
+			actor = 206060,
 			nameColor = "#a9f548",
 			say = "漏网之鱼中的漏网之鱼……好…让我们去消灭这些漏网之虾吧…！",
 			typewriter = {
@@ -230,12 +230,12 @@ return {
 			}
 		},
 		{
-			actor = 202080,
 			side = 2,
 			bgName = "bg_hms_9",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 202080,
+			nameColor = "#a9f548",
 			say = "(真是的，真想尽快向陛下汇报这些重要情报啊......)",
 			typewriter = {
 				speed = 0.05,

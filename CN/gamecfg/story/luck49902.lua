@@ -1,8 +1,8 @@
 return {
-	id = "LUCK49902",
 	mode = 2,
-	fadein = 1.5,
 	once = true,
+	id = "LUCK49902",
+	fadein = 1.5,
 	scripts = {
 		{
 			actor = 499020,
@@ -23,8 +23,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 499020,
 			dir = 1,
+			actor = 499020,
 			say = "喜悦与悲伤，振奋与失落，坚定与迷惘，都在此刻归于寂静",
 			typewriter = {
 				speed = 0.05,
@@ -54,8 +54,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 499020,
 			dir = 1,
+			actor = 499020,
 			say = "为了奏响新的乐谱所需的必要调弦，你会全部为我做好的，对吧？我的孩子～",
 			typewriter = {
 				speed = 0.05,

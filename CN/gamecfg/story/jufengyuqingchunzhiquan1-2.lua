@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "JUFENGYUQINGCHUNZHIQUAN1-2",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "JUFENGYUQINGCHUNZHIQUAN1-2",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
+			nameColor = "#A9F548FF",
 			side = 2,
 			factiontag = "蓝洋新星",
 			dir = 1,
 			bgm = "story-temepest-1",
 			actor = 9600010,
-			nameColor = "#A9F548FF",
+			stopbgm = true,
 			hidePaintObj = true,
 			say = "开炮开炮！",
 			painting = {
@@ -28,9 +28,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 9600010,
 			factiontag = "蓝洋新星",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "新世界的宝藏可不分先来后到——",
@@ -44,20 +44,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "——轰！",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "——轰！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "在隆隆的炮声中，对手调转方向，逃向了远方。",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "在隆隆的炮声中，对手调转方向，逃向了远方。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -66,9 +66,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 9600010,
 			factiontag = "蓝洋新星",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嘻嘻~这样就是我的胜利呢！",
@@ -82,11 +82,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
-			nameColor = "#A9F548FF",
 			factiontag = "蓝洋新星",
 			dir = 1,
+			actor = 9600010,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "伟大的皇家财富的又一次辉煌胜利……",
 			painting = {
@@ -99,11 +99,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "啪嚓——！",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			soundeffect = "event:/ui/dalei",
+			hidePaintObj = true,
+			say = "啪嚓——！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -112,9 +112,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 9600010,
 			factiontag = "蓝洋新星",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "咿？！",
@@ -127,17 +127,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -147,9 +147,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 9600010,
 			factiontag = "蓝洋新星",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呜哇！好大的风暴！怎么回事？！",
@@ -165,9 +165,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 9600010,
 			factiontag = "蓝洋新星",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "要快点收帆！",
@@ -183,9 +183,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 9600010,
 			factiontag = "蓝洋新星",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "来、来不及了！！",
@@ -199,8 +199,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -211,9 +211,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 9600010,
 			factiontag = "蓝洋新星",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "作为一场冒险而言也太过刺激了呀啊啊啊——",
@@ -227,18 +227,18 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "鼓满了帆的战舰，义无反顾地撞进了风暴中。",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "鼓满了帆的战舰，义无反顾地撞进了风暴中。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "……",
@@ -247,17 +247,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -265,8 +265,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "…………",
@@ -276,8 +276,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			blackBg = true,
 			effects = {
 				{

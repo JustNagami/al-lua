@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_117",
+			bgm = "story-fantasyland-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "从水上乐园区域离开后，回到了休息区。",
-			bgm = "story-fantasyland-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "而完美且潇洒的女仆长早已在休息区中等候。",
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "正在贝尔法斯特优雅地将一缕鬓发别至耳后，拿出冰汽水正要打开时。",
@@ -85,8 +85,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "那张无论何时都浮现着游刃有余的笑容面庞上，浮现出了少见的、有些苦恼的神情。",
@@ -195,11 +195,11 @@ return {
 			}
 		},
 		{
-			actor = 202127,
 			side = 2,
 			bgName = "star_level_bg_117",
 			spine = true,
 			dir = 1,
+			actor = 202127,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "主人，请您退后一些。",
@@ -209,8 +209,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "依言与贝尔法斯特拉开了距离。",
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "一阵行云流水的动作过后——",
@@ -231,8 +231,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "咔——",
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "瓶盖被拨开，甜美的气味随之弥漫在空气中。",
@@ -253,8 +253,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "飞溅的汽水落在了她白皙的肌肤上，留下淡淡的橙色水渍。",
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "重新靠近贝尔法斯特接过汽水时，注意到了她面颊上浮起的红晕。",
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "阳光透过透明的穹顶直接照射在少女白皙的肌肤上，能清晰地看到沁出的薄薄一层汗珠。",
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "不等少女回答，将手中的汽水倒入了一旁的玻璃杯中，推向了她的方向。",
@@ -436,8 +436,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "贝尔法斯特拿起桌上装着冰饮的玻璃杯，与我手中的汽水瓶轻轻相碰。",
@@ -477,8 +477,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "完美且潇洒的女仆长突然止住了言语，随即冲我露出了一个略带深意的笑容。",

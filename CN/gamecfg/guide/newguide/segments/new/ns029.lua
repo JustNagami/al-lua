@@ -10,8 +10,8 @@ return {
 		{
 			alpha = 0.17,
 			style = {
-				dir = -1,
 				mode = 2,
+				dir = -1,
 				posY = 0,
 				posX = 0,
 				text = var_0_0[1]
@@ -19,8 +19,8 @@ return {
 		},
 		{
 			style = {
-				dir = -1,
 				mode = 2,
+				dir = -1,
 				posY = 0,
 				posX = 0,
 				text = var_0_0[2]
@@ -31,8 +31,8 @@ return {
 		},
 		{
 			style = {
-				dir = -1,
 				mode = 2,
+				dir = -1,
 				posY = 0,
 				posX = 0,
 				text = var_0_0[3]

@@ -4,24 +4,24 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_501",
+			bgm = "story-theme-sardinia",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "自从结束了九号神之军械库的视察后，马可波罗就将自己关在大教堂的圣座办公室中，用全部精力开始思考起对策来。",
-			bgm = "story-theme-sardinia",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "与此同时，原本属于圣座的工作她也没有丝毫落下。",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "就这样，一周时间转瞬即逝。",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "虽然马可波罗的应对计划还没写出个所以然，但是教廷所积压的所有工作都已经被一扫而空了。",
@@ -70,12 +70,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
-			say = "咚咚咚——（敲门声）",
 			soundeffect = "event:/ui/knockdoor1",
+			say = "咚咚咚——（敲门声）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -96,11 +96,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "啊……卡尔杜齐啊，我手头的工作都处理完了，有新的么？",
@@ -124,11 +124,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "唉……还不够，远远不够。我需要更多的工作，更多的数据，更多的表格……",
@@ -153,11 +153,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这样下去，伟大的反制计划什么时候才能做出来啊！",
@@ -183,14 +183,14 @@ return {
 			}
 		},
 		{
-			actor = 601110,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "佛罗伦萨共和国",
+			fontsize = 24,
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嘘……别乱说话！（小声）",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -213,14 +213,14 @@ return {
 			}
 		},
 		{
-			actor = 601110,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "佛罗伦萨共和国",
+			fontsize = 24,
+			actor = 601110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "胡说，我对如此勤奋工作的圣座冕下心中只有无尽的敬佩……（小声）",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -318,11 +318,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_501",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（嗯……于情于理，都得去看一下了！）",
@@ -361,23 +361,23 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_546",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "列车有规律的振动声中，马可波罗一行人踏上了前往佛罗伦萨的旅程。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -393,8 +393,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "此刻，焦苏埃·卡尔杜齐一个人在隔壁车厢静静地构思着诗句。",
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "在一旁的拉斐尔则正对着窗外驶过的景色出神，似是构思着下一幅伟大的作品。",
@@ -415,8 +415,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "在更远处的车厢中，负责护卫工作的巴拉卡少校正与不请自来的大记者阿尔弗雷多·奥里亚尼和蹭顺风车的大发明家达芬奇闹成一团。",
@@ -426,8 +426,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "马可波罗听着这些或陌生或熟悉的声音，连日来紧绷的心神不知不觉放松下来。",
@@ -437,8 +437,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "再次成为受选者的兴奋、来到陌生世界的孤独、发现塞壬阴谋的紧张，连日工作的疲惫，复杂的感情如潮水般袭来。",
@@ -448,8 +448,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_546",
 			hidePaintObj = true,
 			say = "终于——她沉沉地进入了梦乡。",
@@ -459,28 +459,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_545",
+			bgm = "theme-marcopolo",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "晨光下，一支整装待发的军队正等待着接受领袖的检阅。",
-			bgm = "theme-marcopolo",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -504,10 +504,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们为这场您圣座一百周年纪念阅兵式已经筹备了很久，一定不会让您失望的！",
 			typewriter = {
 				speed = 0.05,
@@ -518,10 +518,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "伟大的马可波罗",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "很好，做得不错。",
 			typewriter = {
 				speed = 0.05,
@@ -558,10 +558,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "伟大的马可波罗",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "很好，很好~本圣座的权杖呢？",
 			typewriter = {
 				speed = 0.05,
@@ -585,10 +585,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "伟大的马可波罗",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊哈哈哈哈哈哈——",
 			typewriter = {
 				speed = 0.05,
@@ -601,12 +601,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_545",
+			side = 2,
+			soundeffect = "event:/ui/kuaimen",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "咔嚓——",
-			soundeffect = "event:/ui/kuaimen",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -631,10 +631,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "伟大的马可波罗",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "阿尔弗雷多，刚才那张本圣座还没摆好姿势，重来重来。",
 			typewriter = {
 				speed = 0.05,
@@ -642,12 +642,12 @@ return {
 			}
 		},
 		{
-			actor = 601080,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 601080,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好的，一切听您的吩咐！",
 			typewriter = {
 				speed = 0.05,
@@ -655,8 +655,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -668,10 +668,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "伟大的马可波罗",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "还有拉斐尔和达芬奇，画的构图也要好好选一选哦！",
 			typewriter = {
 				speed = 0.05,
@@ -692,12 +692,12 @@ return {
 			}
 		},
 		{
-			actor = 608020,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 608020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我办事，您放心！",
 			typewriter = {
 				speed = 0.05,
@@ -705,8 +705,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -756,10 +756,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "伟大的马可波罗",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵呵~不错，后面几个方阵呢？你再念给我听一遍~",
 			typewriter = {
 				speed = 0.05,
@@ -846,10 +846,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "伟大的马可波罗",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……啊？观察者、测试者、净化者、清除者和构建者？！",
 			typewriter = {
 				speed = 0.05,
@@ -865,10 +865,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "伟大的马可波罗",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "它们也听我号令了？",
 			typewriter = {
 				speed = 0.05,
@@ -892,10 +892,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "伟大的马可波罗",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那我呢？！",
 			typewriter = {
 				speed = 0.05,
@@ -924,10 +924,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "伟大的马可波罗",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不、不——我不是傀儡！",
 			typewriter = {
 				speed = 0.05,
@@ -935,8 +935,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -948,10 +948,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "伟大的马可波罗",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这些塞壬的神是假的！受选者的身份也是假的！",
 			typewriter = {
 				speed = 0.05,
@@ -973,9 +973,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 601110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "圣座冕下，大天使能听到您说话的，您冷静一点！",
 			typewriter = {
 				speed = 0.05,
@@ -992,10 +992,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "伟大的马可波罗",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我才是神的使者！我才是被祂选中之人！",
 			typewriter = {
 				speed = 0.05,
@@ -1035,10 +1035,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 699010,
 			actorName = "伟大的马可波罗",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "神啊——请赐予我消灭敌人的力量吧！",
 			typewriter = {
 				speed = 0.05,
@@ -1088,11 +1088,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_546",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "噩、噩梦么……明明最开始是个好梦呢……",
@@ -1117,11 +1117,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_546",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "车怎么停了？",
@@ -1177,11 +1177,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_546",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "她们不用等安全检查么？",
@@ -1262,11 +1262,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_546",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯，在我讲排场的时候，敌人正在行动，我也应该行动起来了。",
@@ -1276,11 +1276,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_546",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "正好在刚才的梦中我得到了一点破局的思路……",

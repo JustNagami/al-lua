@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "RUOYESHENGDAN4",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "RUOYESHENGDAN4",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"平安夜的姜饼物语\n\n<size=45>四 甜食的俘虏</size>",
@@ -17,17 +17,17 @@ return {
 			}
 		},
 		{
-			actor = 102182,
-			side = 2,
 			bgName = "star_level_bg_100",
-			nameColor = "#a9f548",
+			side = 2,
 			dir = 1,
 			bgmDelay = 2,
-			say = "呼呼呼…果然寒冷的冬天，就是要靠糖分补充卡路里熬过去呀~杜威你也再来一块蛋糕如何？",
 			bgm = "story-1",
+			actor = 102182,
+			nameColor = "#a9f548",
+			say = "呼呼呼…果然寒冷的冬天，就是要靠糖分补充卡路里熬过去呀~杜威你也再来一块蛋糕如何？",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -52,8 +52,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -81,8 +81,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_100",
-			actor = 102182,
 			dir = 1,
+			actor = 102182,
 			nameColor = "#a9f548",
 			say = "哎呀，杜威真是个认真的好孩子呀~放心吧，已经准备好啦，等我吃完这块蛋糕再开始动手也不迟~",
 			typewriter = {
@@ -95,11 +95,11 @@ return {
 			}
 		},
 		{
-			actor = 199012,
 			side = 2,
 			bgName = "star_level_bg_100",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 199012,
+			nameColor = "#a9f548",
 			say = "嘿~两位好呀~",
 			typewriter = {
 				speed = 0.05,
@@ -111,8 +111,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -153,11 +153,11 @@ return {
 			}
 		},
 		{
-			actor = 102182,
 			side = 2,
 			bgName = "star_level_bg_100",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 102182,
+			nameColor = "#a9f548",
 			say = "嘻嘻，过来都过来了，一起来吃点甜品吧~要什锦圣代，还是来块小蛋糕吗~?",
 			typewriter = {
 				speed = 0.05,
@@ -169,8 +169,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -197,14 +197,14 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_100",
 			actor = 102182,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "原来如此，怎么让姜饼变得更美味吗？",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -248,8 +248,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_100",
-			actor = 102182,
 			dir = 1,
+			actor = 102182,
 			nameColor = "#a9f548",
 			say = "嘻嘻~那还用问吗，当然是甜度加倍，美味程度也能加倍啦！",
 			typewriter = {
@@ -262,8 +262,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -275,8 +275,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_100",
-			actor = 101022,
 			dir = 1,
+			actor = 101022,
 			nameColor = "#a9f548",
 			say = "康克德小姐真的是甜食控呢",
 			typewriter = {
@@ -292,8 +292,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_100",
-			actor = 102182,
 			dir = 1,
+			actor = 102182,
 			nameColor = "#a9f548",
 			say = "糖分、美味、甜食~这就是圣诞的真谛呀！让所有人一起沉溺到这糖分的天堂里，这样才是最好的圣诞派对哦？",
 			typewriter = {
@@ -306,8 +306,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -319,8 +319,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_100",
-			actor = 199012,
 			dir = 1,
+			actor = 199012,
 			nameColor = "#a9f548",
 			say = "回归甜食的本质…嗯嗯，似乎又找到一点感觉了！",
 			typewriter = {
@@ -333,11 +333,11 @@ return {
 			}
 		},
 		{
-			actor = 199012,
 			side = 2,
 			bgName = "star_level_bg_100",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 199012,
+			nameColor = "#a9f548",
 			say = "两位，我来帮忙一起把蛋糕送到派对会场去，你们再来帮我试试新做的姜饼的味道吧！",
 			typewriter = {
 				speed = 0.05,
@@ -349,8 +349,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -362,8 +362,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_100",
-			actor = 102182,
 			dir = 1,
+			actor = 102182,
 			nameColor = "#a9f548",
 			say = "呵呵，关于甜食的事情，我都很乐意帮忙哦~",
 			typewriter = {
@@ -376,11 +376,11 @@ return {
 			}
 		},
 		{
-			actor = 199012,
 			side = 2,
 			bgName = "star_level_bg_100",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 199012,
+			nameColor = "#a9f548",
 			say = "好~这次一定要做出最棒的姜饼，准备一个最棒的圣诞派对！",
 			typewriter = {
 				speed = 0.05,
@@ -392,8 +392,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -405,9 +405,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_100",
-			actor = 101022,
 			dir = 1,
 			blackBg = true,
+			actor = 101022,
 			nameColor = "#a9f548",
 			say = "杜威也会加油帮忙的——",
 			typewriter = {

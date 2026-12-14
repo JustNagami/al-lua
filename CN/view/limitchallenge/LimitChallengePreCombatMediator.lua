@@ -81,9 +81,9 @@ function var_0_0.bindEvent(arg_3_0)
 		local var_10_1, var_10_2, var_10_3 = var_0_0.getDockCallbackFuncs(arg_10_1, arg_10_2, arg_10_3, var_10_0, arg_3_0.contextData.actId)
 
 		arg_3_0:sendNotification(GAME.GO_SCENE, SCENE.DOCKYARD, {
-			useBlackBlock = true,
 			selectedMin = 0,
 			skipSelect = true,
+			useBlackBlock = true,
 			selectedMax = 1,
 			energyDisplay = false,
 			leastLimitMsg = i18n("battle_preCombatMediator_leastLimit"),

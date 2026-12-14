@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DUJIACUNSHENMISHIJIANDIAOCHA12",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DUJIACUNSHENMISHIJIANDIAOCHA12",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"度假村神秘事件调查\n\n<size=45>番外篇：动如脱兔！</size>",
@@ -17,47 +17,47 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
-			say = "这是在正式演出开始前发生的，某一幕故事的后续——",
-			hidePaintObj = true,
-			blackBg = true,
 			bgm = "stopbgm",
+			hidePaintObj = true,
+			side = 2,
+			blackBg = true,
+			say = "这是在正式演出开始前发生的，某一幕故事的后续——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_01",
-					center = true
+					active = true
 				}
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_village_in",
+			bgm = "cw-level",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "温泉度假村·？？？",
-			bgm = "cw-level",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -84,11 +84,11 @@ return {
 			}
 		},
 		{
-			actor = 301290,
 			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "其疾如风！",
 			dir = 1,
+			actor = 301290,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……{namecode:175}阁下你快看前面！",
@@ -121,8 +121,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_village_in",
 			hidePaintObj = true,
 			say = "少女环顾四周，可并没有发现{namecode:175}的身影。",
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "灯笼鬼",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "在温泉开party！",
 			nameColor = "#A9F548FF",
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "灯笼鬼",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "在温泉开party！",
 			nameColor = "#A9F548FF",
@@ -193,11 +193,11 @@ return {
 			}
 		},
 		{
-			actor = 301290,
 			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "其疾如风！",
 			dir = 1,
+			actor = 301290,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……咦？是在喊{namecode:18}么？",
@@ -211,8 +211,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "灯笼鬼",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "在温泉开party！",
 			nameColor = "#A9F548FF",
@@ -232,8 +232,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "灯笼鬼",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "在温泉开party！",
 			nameColor = "#A9F548FF",
@@ -253,8 +253,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "灯笼鬼",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "在温泉开party！",
 			nameColor = "#A9F548FF",
@@ -278,8 +278,8 @@ return {
 			mode = 1,
 			movableNode = {
 				{
-					time = 2,
 					name = "story_denglonggui",
+					time = 2,
 					spine = {
 						action = "move",
 						scale = 8
@@ -361,8 +361,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.5,
 					dur = 0.4,
 					x = 2500
@@ -370,10 +370,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "河童",
-			bgName = "bg_village_in",
+			side = 2,
 			factiontag = "为了不再怕人……",
+			bgName = "bg_village_in",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……演出时间……收到……",
@@ -390,17 +390,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -408,8 +408,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "河童",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "为了不再怕人……",
 			nameColor = "#A9F548FF",
@@ -467,8 +467,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -477,10 +477,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "雪女",
-			bgName = "bg_village_in",
+			side = 2,
 			factiontag = "雪女作战中",
+			bgName = "bg_village_in",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哎呀，真是可爱的小兔子~多谢你来通知我。",
@@ -497,17 +497,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -515,8 +515,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "雪女",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "雪女作战中",
 			nameColor = "#A9F548FF",
@@ -555,10 +555,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "鸦天狗",
-			bgName = "bg_village_in",
+			side = 2,
 			factiontag = "自称小生的老者",
+			bgName = "bg_village_in",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "多谢你赶来通知，接下来是————",
@@ -575,17 +575,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -612,8 +612,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -622,8 +622,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "鸦天狗",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "自称小生的老者",
 			nameColor = "#A9F548FF",
@@ -643,11 +643,11 @@ return {
 			}
 		},
 		{
-			actor = 301290,
 			side = 2,
-			bgName = "bg_village_in",
 			factiontag = "其疾如风！",
 			dir = 1,
+			bgName = "bg_village_in",
+			actor = 301290,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呼……呼……呼…………终于全部通知完了！",
@@ -660,17 +660,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -735,8 +735,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -745,8 +745,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "经常坏的通讯器",
 			hidePaintObj = true,
@@ -796,8 +796,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1003,11 +1003,11 @@ return {
 			}
 		},
 		{
-			actor = 301290,
 			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "其疾如风！",
 			dir = 1,
+			actor = 301290,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官和其他同伴们一定会喜欢的！！",
@@ -1040,8 +1040,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.5,
 					dur = 0.4,
 					x = 2500
@@ -1049,10 +1049,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			blackBg = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "此时的少女们并不知道——",
 			effects = {
 				{
@@ -1065,17 +1065,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1083,8 +1083,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "她们所准备的惊喜，在不久的将来会变成一份“惊吓”，狠狠地砸在同伴们的身上——！",

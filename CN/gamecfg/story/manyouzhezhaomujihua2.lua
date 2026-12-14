@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
+			bgm = "story-wanderingcity-future",
 			side = 2,
 			spine = true,
 			withoutActorName = true,
 			blackBg = true,
-			bgm = "story-wanderingcity-future",
+			hideRecordIco = true,
 			actor = 307171,
 			nameColor = "#A9F548FF",
 			say = "{namecode:209:云龙}向后轻盈地仰倒，城市的霓虹穿过透明的水流，折出斑斓的光影。",
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -35,14 +35,14 @@ return {
 			}
 		},
 		{
-			actor = 307171,
 			side = 2,
 			bgName = "star_level_bg_154",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 307171,
 			nameColor = "#A9F548FF",
 			say = "一朵巨大的透明之花在城市的夜空中绽放，而后溶于重重夜色之中。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -53,10 +53,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 307171,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "{namecode:209:云龙}，报告情况。",
 			typewriter = {
 				speed = 0.05,
@@ -64,14 +64,14 @@ return {
 			}
 		},
 		{
-			actor = 307171,
 			side = 2,
 			bgName = "star_level_bg_154",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 307171,
 			nameColor = "#A9F548FF",
 			say = "{namecode:209:云龙}如水般滑过门缝、渗入通风管道，没有任何东西能阻挡她的渗入……目标房间近在咫尺。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -95,10 +95,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 307171,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "保持警惕，取回物品后立刻撤离。",
 			typewriter = {
 				speed = 0.05,
@@ -140,10 +140,10 @@ return {
 			bgName = "star_level_bg_154",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 307171,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "陷阱？",
 			typewriter = {
 				speed = 0.05,
@@ -170,10 +170,10 @@ return {
 			bgName = "star_level_bg_154",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 307171,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "先撤出来！快！",
 			typewriter = {
 				speed = 0.05,
@@ -201,10 +201,10 @@ return {
 			bgName = "star_level_bg_154",
 			spine = true,
 			withoutActorName = true,
-			soundeffect = "event:/battle/boom2",
 			hideRecordIco = true,
 			actor = 307171,
 			nameColor = "#A9F548FF",
+			soundeffect = "event:/battle/boom2",
 			say = "轰——————！！！",
 			typewriter = {
 				speed = 0.05,
@@ -280,8 +280,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "我冲到了天台边，楼下火光冲天，通讯频道里也只有刺耳的杂波。",
@@ -291,9 +291,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_154",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_154",
 			spacing = 30,
 			soundeffect = "event:/ui/didi",
 			rectMargin = {
@@ -326,8 +326,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "猩红的系统警告覆盖了视野。就在我试图理清状况时，一个声音在我身边响起。",
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			dir = 1,
@@ -350,8 +350,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			dir = 1,
@@ -363,8 +363,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "嗡——眼前的世界剧烈闪烁，红色的灯光自霓虹的深渊中亮起。",
@@ -387,8 +387,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			dir = 1,
@@ -400,8 +400,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			dir = 1,
@@ -413,9 +413,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_154",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_154",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -443,9 +443,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_154",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_154",
 			spacing = 30,
 			rectMargin = {
 				100,

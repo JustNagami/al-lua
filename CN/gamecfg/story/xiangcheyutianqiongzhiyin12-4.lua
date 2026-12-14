@@ -8,8 +8,8 @@ return {
 			bgName = "star_level_bg_596",
 			soundeffect = "event:/battle/boom2",
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -66,19 +66,19 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_596",
-			actor = 9705040,
 			dir = 1,
+			bgm = "story-commander-up",
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "……啊？！",
-			bgm = "story-commander-up",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "埃塞克斯·META以一种破坏空间稳定性的攻击方式强行瓦解了噩兆天象的逻辑结构。",
 			typewriter = {
@@ -87,8 +87,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "眼前的威胁顷刻间烟消云散，而后众人陷入了更大的危机中。",
 			typewriter = {
@@ -160,9 +160,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
+			side = 2,
 			say = "企业的舰装似乎以某种方式一直与其储存空间内部的无数设备连接着。",
 			typewriter = {
 				speed = 0.05,
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_596",
 			say = "她调用了某个设备，而后轻轻挥了挥手，整片区域的空间异常就开始渐渐平息了。",
 			typewriter = {

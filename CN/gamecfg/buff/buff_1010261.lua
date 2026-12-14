@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 3000
+				number = 3000,
+				attr = "cannonPower"
 			}
 		},
 		{
@@ -25,8 +25,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "cri",
-				number = 0.15
+				number = 0.15,
+				attr = "cri"
 			}
 		},
 		{
@@ -49,8 +49,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 3000
+					number = 3000,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -59,8 +59,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.15
+					number = 0.15,
+					attr = "cri"
 				}
 			},
 			{
@@ -84,8 +84,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 3330
+					number = 3330,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -94,8 +94,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.166
+					number = 0.166,
+					attr = "cri"
 				}
 			},
 			{
@@ -119,8 +119,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 3660
+					number = 3660,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -129,8 +129,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.182
+					number = 0.182,
+					attr = "cri"
 				}
 			},
 			{
@@ -154,8 +154,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 3990
+					number = 3990,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -164,8 +164,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.198
+					number = 0.198,
+					attr = "cri"
 				}
 			},
 			{
@@ -189,8 +189,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 4320
+					number = 4320,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -199,8 +199,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.214
+					number = 0.214,
+					attr = "cri"
 				}
 			},
 			{
@@ -224,8 +224,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 4650
+					number = 4650,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -234,8 +234,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.23
+					number = 0.23,
+					attr = "cri"
 				}
 			},
 			{
@@ -259,8 +259,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 4980
+					number = 4980,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -269,8 +269,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.246
+					number = 0.246,
+					attr = "cri"
 				}
 			},
 			{
@@ -294,8 +294,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 5310
+					number = 5310,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -304,8 +304,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.264
+					number = 0.264,
+					attr = "cri"
 				}
 			},
 			{
@@ -329,8 +329,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 5640
+					number = 5640,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -339,8 +339,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.282
+					number = 0.282,
+					attr = "cri"
 				}
 			},
 			{
@@ -364,8 +364,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 6000
+					number = 6000,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -374,8 +374,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "cri",
-					number = 0.3
+					number = 0.3,
+					attr = "cri"
 				}
 			},
 			{
@@ -390,9 +390,9 @@ return {
 			}
 		}
 	},
-	time = 8,
 	name = "",
 	init_effect = "jinengchufared",
+	time = 8,
 	picture = "",
 	desc = "",
 	stack = 1,

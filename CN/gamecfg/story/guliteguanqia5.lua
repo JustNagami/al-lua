@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "GULITEGUANQIA5",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "GULITEGUANQIA5",
 	fadein = 1.5,
 	scripts = {
 		{
-			bgm = "ssss-az-pv",
+			hidePaintEquip = true,
 			side = 2,
-			bgName = "bg_ssss_1",
 			dir = 1,
 			bgmDelay = 2,
-			hidePaintEquip = true,
+			bgName = "bg_ssss_1",
+			bgm = "ssss-az-pv",
 			actor = 10800010,
 			nameColor = "#a9f548",
 			say = "——啊，接通了。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -46,11 +46,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_ssss_1",
-			actor = 10800010,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10800010,
 			nameColor = "#a9f548",
 			say = "喂，茜，你现在在哪里？",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -64,11 +64,11 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_ssss_1",
-			actor = 10800020,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10800020,
 			nameColor = "#a9f548",
 			say = "六花？不用担心，怪兽已经被我们好好拦下来了哦。",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -79,12 +79,12 @@ return {
 			}
 		},
 		{
-			actor = 202111,
 			side = 2,
 			bgName = "bg_ssss_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202111,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "拦下来了……什么展开？",
 			typewriter = {
 				speed = 0.05,
@@ -99,11 +99,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_ssss_1",
-			actor = 10800010,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10800010,
 			nameColor = "#a9f548",
 			say = "你现在在哪儿？到底什么情况。",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -136,11 +136,11 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_ssss_1",
-			actor = 10800020,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10800020,
 			nameColor = "#a9f548",
 			say = "你们知道么，{namecode:439}舰装上的龙超厉害哦？！",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -154,10 +154,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_ssss_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102163,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "{namecode:439}、舰装……？",
 			typewriter = {
 				speed = 0.05,
@@ -188,8 +188,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -198,13 +198,13 @@ return {
 			}
 		},
 		{
-			actor = 10800010,
 			side = 2,
 			bgName = "bg_ssss_1",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "诶，什么————",
 			hidePaintEquip = true,
+			actor = 10800010,
+			nameColor = "#a9f548",
+			say = "诶，什么————",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -215,11 +215,11 @@ return {
 			}
 		},
 		{
-			say = "轰————————！",
 			side = 2,
 			bgName = "bg_ssss_1",
 			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			say = "轰————————！",
 			flashN = {
 				color = {
 					1,
@@ -272,11 +272,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_ssss_1",
-			actor = 10800010,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10800010,
 			nameColor = "#a9f548",
 			say = "好吵！",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -287,8 +287,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -319,10 +319,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_ssss_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 102163,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "不会吧……怪兽真的停止移动了，刚刚的炮击是真的？！",
 			typewriter = {
 				speed = 0.05,
@@ -334,8 +334,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -347,9 +347,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_ssss_1",
-			paintingNoise = true,
-			dir = 1,
 			actor = 900318,
+			dir = 1,
+			paintingNoise = true,
 			nameColor = "#a9f548",
 			hidePaintObj = true,
 			say = "碍事的敌人，在此毁灭吧！",
@@ -372,11 +372,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_ssss_1",
-			actor = 10800010,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10800010,
 			nameColor = "#a9f548",
 			say = "那是……{namecode:439}的声音？真的是{namecode:439}做的么。",
-			hidePaintEquip = true,
 			effects = {
 				{
 					active = false,
@@ -396,11 +396,11 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_ssss_1",
-			actor = 10800020,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10800020,
 			nameColor = "#a9f548",
 			say = "没错！{namecode:439}身上突然出现了像怪兽一样名叫“舰装”的装甲，不止破坏力超强，而且还会动哦！",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -411,8 +411,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -462,11 +462,11 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_ssss_1",
-			actor = 10800020,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10800020,
 			nameColor = "#a9f548",
 			say = "你们就在安全的位置待着就好哦~",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-70,
 				20,
@@ -144,8 +144,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16790104,
-							reinforceDelay = 6,
 							delay = 0,
+							reinforceDelay = 6,
 							corrdinate = {
 								-5,
 								0,
@@ -234,8 +234,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16790105,
-							reinforceDelay = 6,
 							delay = 0,
+							reinforceDelay = 6,
 							corrdinate = {
 								-5,
 								0,
@@ -339,26 +339,26 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 0.5,
+									switchType = 1,
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 0.5,
 									setAI = 10001
 								},
 								{
-									index = 1,
 									switchType = 1,
 									switchTo = 2,
+									index = 1,
 									switchParam = 7,
 									addWeapon = {
 										3330101
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 5,
 									switchTo = 3,
 									index = 2,
-									switchParam = 5,
+									switchType = 1,
 									setAI = 10001,
 									addWeapon = {
 										3330102,
@@ -369,10 +369,10 @@ return {
 									}
 								},
 								{
-									switchType = 1,
+									switchParam = 1.5,
 									switchTo = 4,
 									index = 3,
-									switchParam = 1.5,
+									switchType = 1,
 									setAI = 75016,
 									removeWeapon = {
 										3330102,
@@ -380,9 +380,9 @@ return {
 									}
 								},
 								{
-									index = 4,
 									switchType = 1,
 									switchTo = 5,
+									index = 4,
 									switchParam = 10,
 									addWeapon = {
 										3330104,
@@ -391,9 +391,9 @@ return {
 									}
 								},
 								{
-									index = 5,
 									switchType = 1,
 									switchTo = 1,
+									index = 5,
 									switchParam = 2,
 									removeWeapon = {
 										3330104,
@@ -456,11 +456,11 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 180,
+									switchType = 1,
 									dive = "STATE_RAID",
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 180,
 									setAI = 20009
 								}
 							}

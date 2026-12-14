@@ -1,21 +1,21 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "OUXIANGDASHIGUANQIA8",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "OUXIANGDASHIGUANQIA8",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "港区·演出海域",
 			side = 2,
 			bgName = "bg_map_idom",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "idom-Appeal",
+			say = "港区·演出海域",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -43,8 +43,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_map_idom",
-			actor = 201216,
 			dir = 1,
+			actor = 201216,
 			nameColor = "#a9f548",
 			say = "我回来了！{namecode:408}、大家，都没事吧？！",
 			typewriter = {
@@ -57,8 +57,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -67,13 +67,13 @@ return {
 			}
 		},
 		{
+			side = 2,
+			bgName = "bg_map_idom",
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700020,
-			side = 2,
-			bgName = "bg_map_idom",
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "非常感谢，大家都没事。",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -84,13 +84,13 @@ return {
 			}
 		},
 		{
+			side = 2,
+			bgName = "bg_map_idom",
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 10700010,
-			side = 2,
-			bgName = "bg_map_idom",
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "虽然有点被吓到…不过，多亏各位及时营救所以没什么事……",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -101,11 +101,11 @@ return {
 			}
 		},
 		{
-			actor = 10700060,
 			side = 2,
 			bgName = "bg_map_idom",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 10700060,
+			nameColor = "#a9f548",
 			say = "嗯哼哼！说明亚美们的支援时机非常完美！",
 			typewriter = {
 				speed = 0.05,
@@ -117,8 +117,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -130,8 +130,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_map_idom",
-			actor = 10700070,
 			dir = 1,
+			actor = 10700070,
 			nameColor = "#a9f548",
 			say = "嗯嗯！也刚好展示了真美们的μ兵装！",
 			typewriter = {
@@ -147,8 +147,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_map_idom",
-			actor = 301057,
 			dir = 1,
+			actor = 301057,
 			nameColor = "#a9f548",
 			say = "必败事件之后驰援而来的新伙伴，是神演出的说。",
 			typewriter = {
@@ -164,8 +164,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_map_idom",
-			actor = 401236,
 			dir = 1,
+			actor = 401236,
 			nameColor = "#a9f548",
 			say = "真是的，刚才状况还是挺危险的呢……",
 			typewriter = {
@@ -197,8 +197,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_map_idom",
-			actor = 103250,
 			dir = 1,
+			actor = 103250,
 			nameColor = "#a9f548",
 			say = "所以才能在状况变危险之前赶来支援。",
 			typewriter = {
@@ -214,8 +214,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_map_idom",
-			actor = 10700060,
 			dir = 1,
+			actor = 10700060,
 			nameColor = "#a9f548",
 			say = "没错！这个μ兵装是潜艇型！也就是说…",
 			typewriter = {
@@ -228,11 +228,11 @@ return {
 			}
 		},
 		{
-			actor = 10700070,
 			side = 2,
 			bgName = "bg_map_idom",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 10700070,
+			nameColor = "#a9f548",
 			say = "在春香她们不知道的情况下，我们一直跟在舰队后面哦！",
 			typewriter = {
 				speed = 0.05,
@@ -244,8 +244,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -254,13 +254,13 @@ return {
 			}
 		},
 		{
-			actor = 10700050,
 			side = 2,
 			bgName = "bg_map_idom",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "真的能够潜水吗…？！真是超乎想象的技术力…",
 			hidePaintEquip = true,
+			actor = 10700050,
+			nameColor = "#a9f548",
+			say = "真的能够潜水吗…？！真是超乎想象的技术力…",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -306,8 +306,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_map_idom",
-			actor = 10700060,
 			dir = 1,
+			actor = 10700060,
 			nameColor = "#a9f548",
 			say = "律子的也很让人期待呢~♪",
 			typewriter = {
@@ -323,11 +323,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_map_idom",
-			actor = 10700040,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10700040,
 			nameColor = "#a9f548",
 			say = "哎呀…这究竟是…？",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -357,8 +357,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_map_idom",
-			actor = 10700030,
 			dir = 1,
+			actor = 10700030,
 			nameColor = "#a9f548",
 			say = "按{namecode:98}所说，那个似乎是“跟这边的舰船们装备的『μ兵装』相似”的东西呢。",
 			typewriter = {
@@ -387,13 +387,13 @@ return {
 			}
 		},
 		{
-			actor = 10700050,
 			side = 2,
 			bgName = "bg_map_idom",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "本来只是顺口问问，没想到居然真的帮我们做出来了……",
 			hidePaintEquip = true,
+			actor = 10700050,
+			nameColor = "#a9f548",
+			say = "本来只是顺口问问，没想到居然真的帮我们做出来了……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -407,8 +407,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_map_idom",
-			actor = 10700070,
 			dir = 1,
+			actor = 10700070,
 			nameColor = "#a9f548",
 			say = "我们也能“战斗”啦！这样不是很好嘛？",
 			typewriter = {
@@ -421,11 +421,11 @@ return {
 			}
 		},
 		{
-			actor = 10700060,
 			side = 2,
 			bgName = "bg_map_idom",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 10700060,
+			nameColor = "#a9f548",
 			say = "没错！接下来亚美们会打倒很多敌人的！",
 			typewriter = {
 				speed = 0.05,
@@ -437,8 +437,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -450,11 +450,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_map_idom",
-			actor = 10700040,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10700040,
 			nameColor = "#a9f548",
 			say = "原来如此~",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -484,8 +484,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_map_idom",
-			actor = 103250,
 			dir = 1,
+			actor = 103250,
 			nameColor = "#a9f548",
 			say = "刚才看到{namecode:6}、亚美和真美一起冲出去支援的时候，真是吓了一跳啊。别忘了是大家要“互相帮助”的哦？",
 			typewriter = {
@@ -501,14 +501,14 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_map_idom",
-			actor = 301057,
 			dir = 1,
+			actor = 301057,
 			nameColor = "#a9f548",
 			say = "非常抱歉…的说。",
 			action = {
 				{
-					type = "shake",
 					y = -30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -544,8 +544,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_map_idom",
-			actor = 108050,
 			dir = 1,
+			actor = 108050,
 			nameColor = "#a9f548",
 			say = "就算发生了紧急事态，还有大青花鱼在呢！嘻嘻~",
 			typewriter = {
@@ -558,12 +558,12 @@ return {
 			}
 		},
 		{
-			actor = 103250,
 			side = 2,
 			bgName = "bg_map_idom",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 103250,
+			nameColor = "#a9f548",
 			say = "那就先继续前进，看看舞台的状况再回去吧！",
 			typewriter = {
 				speed = 0.05,

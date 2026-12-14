@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DIEHAIMENGHUA3",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DIEHAIMENGHUA3",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 301840,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "如同太阳的光晕一样，环绕着本岛的数个离岛…看来没错，这里就是天岩岛了！",
 			bgm = "story-4",
+			actor = 301840,
+			nameColor = "#a9f548",
+			say = "如同太阳的光晕一样，环绕着本岛的数个离岛…看来没错，这里就是天岩岛了！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -59,8 +59,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			actor = 303180,
 			dir = 1,
+			actor = 303180,
 			nameColor = "#a9f548",
 			say = "通过上层部卖力的宣传，现在所有地方都对这件事讨论的沸沸扬扬的。",
 			typewriter = {
@@ -92,8 +92,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			actor = 305120,
 			dir = 1,
+			actor = 305120,
 			nameColor = "#a9f548",
 			say = "{namecode:60}！",
 			dialogShake = {
@@ -114,8 +114,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			actor = 303180,
 			dir = 1,
+			actor = 303180,
 			nameColor = "#a9f548",
 			say = "啊，抱歉，是我失言了……",
 			typewriter = {
@@ -128,8 +128,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -157,8 +157,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			actor = 305120,
 			dir = 1,
+			actor = 305120,
 			nameColor = "#a9f548",
 			say = "{namecode:84}大人也是有许多考虑在，才选择让我们护送{namecode:182}大人离开吧。",
 			typewriter = {
@@ -187,11 +187,11 @@ return {
 			}
 		},
 		{
-			actor = 303180,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 303180,
+			nameColor = "#a9f548",
 			say = "如果回到本岛之后{namecode:182}大人能恢复力量就好了呢！",
 			typewriter = {
 				speed = 0.05,
@@ -203,8 +203,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -264,8 +264,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			actor = 305120,
 			dir = 1,
+			actor = 305120,
 			nameColor = "#a9f548",
 			say = "嗯？{namecode:182}大人身旁的是{namecode:50}么。计划里应该只有{namecode:182}大人一人出航才对…",
 			typewriter = {
@@ -281,8 +281,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			actor = 301840,
 			dir = 1,
+			actor = 301840,
 			nameColor = "#a9f548",
 			say = "我倒觉得原本只让{namecode:182}大人一人动身的计划才有问题…既然是大将出行，身旁有一两个近侍陪伴是理所当然的吧。",
 			typewriter = {
@@ -314,9 +314,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_xinnong_cg1",
-			actor = 305120,
 			dir = 1,
 			blackBg = true,
+			actor = 305120,
 			nameColor = "#a9f548",
 			say = "好了，不能让她们等太久，我们也加快速度吧！",
 			typewriter = {

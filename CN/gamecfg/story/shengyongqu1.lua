@@ -1,13 +1,13 @@
 return {
-	id = "SHENGYONGQU1",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "SHENGYONGQU1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			side = 2,
+			stopbgm = true,
 			dir = 1,
 			blackBg = true,
 			say = "我还有意识。",
@@ -30,8 +30,8 @@ return {
 			}
 		},
 		{
-			actor = 900055,
 			side = 2,
+			actor = 900055,
 			dir = 1,
 			blackBg = true,
 			say = "维希教廷第一旗舰——{namecode:523}号通告陆间海全军舰队。",
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "面对无可挽回的失败，为了维持最后的尊严，我已经自沉了。",
 			effects = {
@@ -215,8 +215,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "对，已经自沉了才对。",
 			typewriter = {
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "在进行自沉的那一刻，{namecode:523}就已经结束了。",
 			typewriter = {
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "但是，我还有意识。",
 			typewriter = {
@@ -257,8 +257,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "我思故我在，说的就是这样的情况么…",
 			typewriter = {
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "漆黑、冰冷、死寂，真是凄凉啊。",
 			typewriter = {
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "虽然原本也不觉得能上天堂，不过这片空间和记载中的地狱差别也太大了。",
 			typewriter = {
@@ -299,8 +299,8 @@ return {
 			}
 		},
 		{
-			actor = 900055,
 			side = 2,
+			actor = 900055,
 			dir = 1,
 			blackBg = true,
 			say = "生终将死，灵终将灭，然而，汝无需痛苦和哀伤，此为生命的循环，并无丝毫掩盖、虚伪和黑暗。",
@@ -395,8 +395,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "没能进入天国，也没有前往地狱。仅存的意识飘荡在虚无之中，甚至连永眠也不被允许。",
 			effects = {
@@ -424,8 +424,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "凡事皆有定期，万物皆有定时。这就是黎塞留级战列舰{namecode:523}的最终结局么。",
 			typewriter = {
@@ -438,8 +438,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "维希教廷、自由鸢尾、黎塞留姐姐……",
 			typewriter = {
@@ -452,8 +452,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "哈、哈哈哈哈。真是没出息啊，这种时候反而遗憾起来了。",
 			dialogShake = {
@@ -471,8 +471,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "……这些都已经和我无关了，永远和我无关了。",
 			typewriter = {
@@ -485,12 +485,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
-			bgm = "bsm-2",
+			side = 2,
+			say = "死亡是这个世界上最公平的事情。强壮也好、弱小也好，富裕也好、贫穷也好，谁也无法在死亡面前回头。",
 			dir = 1,
 			blackBg = true,
-			say = "死亡是这个世界上最公平的事情。强壮也好、弱小也好，富裕也好、贫穷也好，谁也无法在死亡面前回头。",
+			bgm = "bsm-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -501,8 +501,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "哦？没想到在这里还能遇到聊天的人。你是谁，你也同路的人么？",
 			typewriter = {
@@ -515,8 +515,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "我是谁并不重要，重要的是你，{namecode:523}。",
@@ -530,8 +530,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "重要的是我…？",
 			typewriter = {
@@ -544,8 +544,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "众所周知，死亡也是一种逃避方式，是应对一切困难的万能药。",
@@ -559,8 +559,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "{namecode:523}，回答我。这样的结局真的是你所追求的么？",
@@ -574,8 +574,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "在现在这种情况下，你这个提问有些奇怪啊…",
 			typewriter = {
@@ -588,8 +588,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "为了保持所谓的尊严，为了维护所谓的约定，为了承担所谓的责任。除了自沉之外，你已经没有第二种选择了，对么？",
@@ -603,8 +603,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "你倒是知道的很清楚嘛……",
 			typewriter = {
@@ -617,8 +617,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "但是这样的选择只是逃避。你的自沉改变不了教廷的懦弱，改变不了皇家的背叛，改变不了鸢尾的分裂。",
@@ -632,8 +632,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "你们的牺牲，带来不了任何荣耀。你们的名字，也不会成为后辈们的荣光。",
@@ -647,8 +647,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "或许后辈在提到你们时，只会用“遗憾”，或者“惋惜”来形容你们的这次选择吧。",
@@ -662,8 +662,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "这种事，像你这样聪明的人，在放下一切之后回头看，难道真的看不出来么？",
@@ -677,8 +677,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "………………",
 			typewriter = {
@@ -691,8 +691,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "……那你说我还能怎么做！",
 			dialogShake = {
@@ -710,8 +710,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "听从教廷司令部的命令立刻停火，就地向背叛我们的皇家投降么？！",
 			typewriter = {
@@ -724,8 +724,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "还是说，和侵占我们国土的铁血同流合污，违背誓言向昔日的盟友甚至同胞开战么？！",
 			typewriter = {
@@ -738,8 +738,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "也许当时，你能做出的最好选择就是自沉了吧。",
@@ -753,8 +753,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "也是幸好，你在当时选择了自沉。",
@@ -768,8 +768,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "{namecode:523}，我问你，你真的身处死亡之中了么？",
@@ -783,8 +783,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "…我选择了自沉。身躯早已沉入海底，仅存意识在此游荡。毫无疑问，我已经迎来了生命的终结。",
 			typewriter = {
@@ -797,8 +797,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "对于舰船来说，沉没一定等于生命的终结么？",
@@ -812,8 +812,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "……你，这是什么意思？",
 			typewriter = {
@@ -826,8 +826,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "呵呵呵……",
@@ -841,8 +841,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "回想起你的不甘，回想起你的愤怒。",
@@ -856,8 +856,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "回想起你的信仰，回想起你的力量。",
@@ -871,8 +871,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "该起床了，“睡美人”。",
@@ -886,8 +886,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			sequence = {
 				{
 					"<size=51>「我们在天上的父，愿人都尊你的名为圣」</size>",
@@ -920,8 +920,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			blackBg = true,
 			effects = {
 				{

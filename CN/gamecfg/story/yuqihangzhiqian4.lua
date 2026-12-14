@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"于启航之前\n\n<size=45>四　犒劳努力的自己</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
-			say = "本日，我再次来到了那扇门前。",
 			bgm = "story-richang-11",
+			say = "本日，我再次来到了那扇门前。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "这一次屋内没有传来任何动静。",
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "透过门缝向屋内看，只见办公桌上堆满了零食。",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "接待员小姐正趴在零食堆里享受着美妙梦境。",
@@ -107,29 +107,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "办公电话",
+			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "叮铃铃——",
 			soundeffect = "event:/ui/bell",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "叮铃铃——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -140,10 +140,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……ZZZ",
 			painting = {
 				alpha = 0.3,
@@ -155,26 +155,26 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "办公电话",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "叮铃铃叮铃铃——",
 			soundeffect = "event:/ui/bell",
+			say = "叮铃铃叮铃铃——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			actorName = "办公电话",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "叮铃铃叮铃铃叮铃铃——！",
 			soundeffect = "event:/ui/bell",
+			say = "叮铃铃叮铃铃叮铃铃——！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -184,10 +184,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼啊……糟糕！吃完零食太舒服就直接睡着了……！",
 			painting = {
 				alpha = 0.3,
@@ -202,10 +202,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "喂——这里是行政部的长岛，请问有什么可以帮你的？",
 			painting = {
 				alpha = 0.3,
@@ -220,10 +220,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……嗯？物资调度委员会啊……嗯，关于你们之前的问题我这边已经得到回复了哦。",
 			painting = {
 				alpha = 0.3,
@@ -238,10 +238,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "“反正货仓空间足够大，所有想带的食材都可以尽管带上，不需要有所取舍。”长岛得到的回复是这样的。",
 			painting = {
 				alpha = 0.3,
@@ -256,10 +256,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯嗯嗯，全部带上都可以哦。",
 			painting = {
 				alpha = 0.3,
@@ -274,10 +274,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "对的对的，包括撒丁菜的食材、白鹰菜的食材、鸢尾菜的食材、东煌菜的食材、北方联合菜的食材、重樱菜的食材、铁血菜的食材……",
 			painting = {
 				alpha = 0.3,
@@ -292,10 +292,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……嗯？皇家菜的食材？",
 			painting = {
 				alpha = 0.3,
@@ -310,10 +310,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊……皇家菜的食材只用带上甜点的部分就可以哦！",
 			painting = {
 				alpha = 0.3,
@@ -328,10 +328,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯嗯，全局统筹委员会是这么跟我说的哦！",
 			painting = {
 				alpha = 0.3,
@@ -346,10 +346,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "总之除了这部分之外，想带什么想带多少都可以啦~",
 			painting = {
 				alpha = 0.3,
@@ -364,10 +364,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么拜拜~有问题随时来电哦~",
 			painting = {
 				alpha = 0.3,
@@ -379,13 +379,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "办公电话",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "叮铃铃——",
 			soundeffect = "event:/ui/bell",
+			say = "叮铃铃——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -395,10 +395,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "喂——这里是行政部的长岛，请问有什么可以帮你的？",
 			painting = {
 				alpha = 0.3,
@@ -410,12 +410,12 @@ return {
 			}
 		},
 		{
-			actor = 106014,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 106014,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……指挥官船舱的安保？",
 			painting = {
 				alpha = 0.3,
@@ -430,10 +430,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……真的有必要做么？",
 			painting = {
 				alpha = 0.3,
@@ -445,12 +445,12 @@ return {
 			}
 		},
 		{
-			actor = 106014,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 106014,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊……我的意思是，我们一船人，难道还保护不了指挥官的安全么？",
 			painting = {
 				alpha = 0.3,
@@ -462,12 +462,12 @@ return {
 			}
 		},
 		{
-			actor = 106014,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 106014,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呃……什么叫“正因如此才更有必要”……？",
 			painting = {
 				alpha = 0.3,
@@ -482,10 +482,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那我觉得……不，全局统筹委员会觉得，你们的观点十分有道理。",
 			painting = {
 				alpha = 0.3,
@@ -500,10 +500,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "请为指挥官的船舱设置最高等级的安保系统吧！",
 			painting = {
 				alpha = 0.3,
@@ -518,10 +518,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……防爆门？嗯嗯嗯，当然需要了。为了支持最高等级的安保系统，必须要有一个独立的防爆门！",
 			painting = {
 				alpha = 0.3,
@@ -536,10 +536,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……警卫室？嗯嗯嗯，当然需要了。为了支持最高等级的安保系统，必须要有一个独立的警卫室！",
 			painting = {
 				alpha = 0.3,
@@ -554,10 +554,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……弹药库？嗯嗯嗯，当然需要了。为了支持最高等级的安保系统，必须要有一个独立的弹药库！",
 			painting = {
 				alpha = 0.3,
@@ -572,10 +572,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "总之为了指挥官的安全，你们想修什么都可以啦~",
 			painting = {
 				alpha = 0.3,
@@ -590,10 +590,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么拜拜~有问题随时来电哦~",
 			painting = {
 				alpha = 0.3,
@@ -605,8 +605,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "办公电话",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -620,10 +620,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼，今天的工作还真是多啊，不过依然轻松解决~",
 			painting = {
 				alpha = 0.3,
@@ -638,10 +638,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 106014,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "已经没什么困意了……继续吃零食吧~",
 			painting = {
 				alpha = 0.3,
@@ -653,28 +653,28 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
+			side = 2,
+			actor = 0,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "前言收回！大方向已经偏离到没边了！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -706,8 +706,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "这场邮轮之旅虽然在有条不紊地筹备中，但你内心的疑云正在变得愈发厚重。",
@@ -717,8 +717,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "纵使你之前和所有人约好了在邮轮建造完成之前既不打听也不干涉。",
@@ -728,8 +728,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "但是看到现在的情况，你依然决定在返回指挥室工作前做点什么。",
@@ -779,8 +779,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -791,28 +791,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			optionFlag = 1,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一段时间后——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -923,8 +923,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -948,8 +948,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -960,28 +960,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			optionFlag = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一段时间后——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1118,28 +1118,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			optionFlag = 3,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一段时间后——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

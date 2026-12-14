@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "damageRatioByCannon",
-				number = 0.05
+				number = 0.05,
+				attr = "damageRatioByCannon"
 			}
 		}
 	},
@@ -26,8 +26,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.05
+					number = 0.05,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -40,8 +40,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.061
+					number = 0.061,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -54,8 +54,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.072
+					number = 0.072,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -68,8 +68,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.083
+					number = 0.083,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -82,8 +82,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.094
+					number = 0.094,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.105
+					number = 0.105,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -110,8 +110,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.116
+					number = 0.116,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -124,8 +124,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.127
+					number = 0.127,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -138,8 +138,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.138
+					number = 0.138,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
@@ -152,20 +152,20 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "damageRatioByCannon",
-					number = 0.15
+					number = 0.15,
+					attr = "damageRatioByCannon"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 151492,
+	time = 0,
 	picture = "",
 	desc = "炮击伤害提高",
 	stack = 1,
-	id = 151492,
+	color = "red",
 	icon = 151490,
 	last_effect = ""
 }

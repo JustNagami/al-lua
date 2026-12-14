@@ -1,12 +1,12 @@
 return {
-	id = "W826021",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W826021",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "该区域的海水中充斥着腐蚀性液体，还是不要靠近比较好……",
 			typewriter = {
 				speed = 0.05,

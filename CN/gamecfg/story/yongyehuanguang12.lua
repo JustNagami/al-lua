@@ -1,18 +1,18 @@
 return {
-	id = "YONGYEHUANGUANG12",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "YONGYEHUANGUANG12",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
+			bgm = "bgm-royalnavy",
 			actor = 206060,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "这是…一支由巡洋舰和驱逐舰组成的前锋舰队，正在{namecode:426}的带领下脱离铁血主力舰队向我们高速驶来…！",
-			bgm = "bgm-royalnavy",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -56,8 +56,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 206060,
 			dir = 1,
+			actor = 206060,
 			say = "…作战方针不变，舰队边战边退，将铁血舰队往我们主力舰队的方向诱导——",
 			typewriter = {
 				speed = 0.05,
@@ -72,8 +72,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 206060,
 			dir = 1,
+			actor = 206060,
 			say = "几只脱离了集团的鬣狗而已…让我们轻松解决吧。",
 			typewriter = {
 				speed = 0.05,

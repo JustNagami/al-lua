@@ -2,10 +2,10 @@ return {
 	uiEffect = "",
 	name = "主炮连射",
 	cd = 0,
-	painting = 1,
-	id = 1090356,
 	picture = "0",
 	desc = "主炮额外1轮攻击",
+	painting = 1,
+	id = 1090356,
 	aniEffect = {
 		effect = "jineng",
 		offset = {
@@ -16,20 +16,20 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillWeaponFire",
-			casterAniEffect = "",
-			target_choise = "TargetHarmRandomByWeight",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillWeaponFire",
+			target_choise = "TargetHarmRandomByWeight",
 			arg_list = {
 				delay = 1,
 				weaponType = "OtherWeapon"
 			}
 		},
 		{
-			type = "BattleSkillWeaponFire",
-			casterAniEffect = "",
-			target_choise = "TargetHarmRandomByWeight",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillWeaponFire",
+			target_choise = "TargetHarmRandomByWeight",
 			arg_list = {
 				delay = 1.5,
 				weaponType = "OtherWeapon"

@@ -7,29 +7,29 @@ return {
 	},
 	scripts = {
 		{
-			actor = 307161,
-			side = 2,
 			bgName = "star_level_bg_190",
-			live2d = "main3",
-			nameColor = "#A9F548FF",
-			say = "主公大人……您的茶凉了，请让{namecode:302:白凤}为您更换。",
+			side = 2,
 			bgm = "sk-az-pv2",
+			actor = 307161,
+			nameColor = "#A9F548FF",
+			live2d = "main3",
+			say = "主公大人……您的茶凉了，请让{namecode:302:白凤}为您更换。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			say = "设定上，为了妥善存放宝物，我曾在天守阁内打造了一间自带密室的茶室。",
 			typewriter = {
@@ -86,17 +86,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			say = "结果在茶室修复完成的当天，前去检查宝物状况的我，遭遇了埋伏已久的{namecode:302:白凤}的袭击。",
 			typewriter = {
@@ -114,8 +114,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_190",
 			say = "在顺利俘虏对方之后，就出现了如今的情况……",
 			typewriter = {
@@ -127,26 +127,26 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_190",
-			live2d = "expedition",
-			nameColor = "#A9F548FF",
 			actor = 307161,
+			nameColor = "#A9F548FF",
+			live2d = "expedition",
 			say = "主公大人，您知道吗……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -250,10 +250,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_190",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 307161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "……没记错的话，我已经签署过释放你的条令了。",
 			typewriter = {
@@ -462,10 +462,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_190",
-			live2d = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 307161,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "头也有些晕了……{namecode:302:白凤}要坐不稳了呢……",
 			typewriter = {
 				speed = 0.05,
@@ -489,10 +489,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_190",
-			live2d = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 307161,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "主公大人果然不忍心看到{namecode:302:白凤}再次受伤呢……",
 			typewriter = {
 				speed = 0.05,
@@ -503,10 +503,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_190",
-			live2d = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 307161,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "既然如此，就请您成为{namecode:302:白凤}的依靠吧~",
 			typewriter = {
 				speed = 0.05,

@@ -1,12 +1,12 @@
 return {
-	id = "W826020",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W826020",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "无法向该方向继续移动了！",
 			typewriter = {
 				speed = 0.05,

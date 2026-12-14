@@ -1,12 +1,12 @@
 return {
-	time = 3,
-	name = "EX部分小怪初始位置随机3",
 	init_effect = "",
+	name = "EX部分小怪初始位置随机3",
+	time = 3,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 295020,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffCastSkill",

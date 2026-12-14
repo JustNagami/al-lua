@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"受选者之路\n\n<size=45>永夜的序幕</size>",
@@ -14,8 +14,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			say = "撒丁教国·首都",
@@ -31,28 +31,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_506",
+			bgm = "story-theme-sardinia",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "午后，和煦的阳光下，一场聚会正在某个宁静的庭院中进行着。",
-			bgm = "story-theme-sardinia",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -60,11 +60,11 @@ return {
 			}
 		},
 		{
-			actor = 9703010,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "威尼斯共和国",
 			dir = 1,
+			actor = 9703010,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "根据我的情报，枢机主教团将会在今日宣布最终结果。",
@@ -131,11 +131,11 @@ return {
 			}
 		},
 		{
-			actor = 9703060,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "威尼斯共和国",
 			dir = 1,
+			actor = 9703060,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "世俗与宗教，王权与神权，人类与舰船，太多平衡，太多算计了。",
@@ -215,11 +215,11 @@ return {
 			}
 		},
 		{
-			actor = 9703010,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "威尼斯共和国",
 			dir = 1,
+			actor = 9703010,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "如果只是某种信仰也罢，然而我们都已经知道了……神不光是信仰。",
@@ -244,11 +244,11 @@ return {
 			}
 		},
 		{
-			actor = 9703010,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "威尼斯共和国",
 			dir = 1,
+			actor = 9703010,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "……我自从知道这件事后，就没睡过一个好觉。",
@@ -329,11 +329,11 @@ return {
 			}
 		},
 		{
-			actor = 9703060,
 			side = 2,
 			bgName = "star_level_bg_506",
 			factiontag = "威尼斯共和国",
 			dir = 1,
+			actor = 9703060,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "不过，我终究是撒丁尼亚联盟的骑士，效忠对象是联盟本身。",

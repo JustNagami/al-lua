@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -22,12 +22,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_guild_blue_n",
+			bgm = "battle-newwind",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "终于，到了这万众瞩目的一天。",
-			bgm = "battle-newwind",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -37,8 +37,8 @@ return {
 				3
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "大会堂中，今日座无虚席。",
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "无尽的会议迎来了终结。",
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "一切的争执，一切的试探，一切的妥协都迎来了终结。",
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "没有在碧蓝航线指挥部，而是在此地，在「联盟合并」会议开启的地方，迎来了其自身的终结——",
@@ -90,8 +90,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg1",
 			mode = 1,
+			bgName = "bg_tianqiong_cg1",
 			sequence = {
 				{
 					"",
@@ -99,17 +99,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -117,8 +117,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -143,8 +143,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -156,8 +156,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -169,8 +169,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -182,8 +182,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -195,8 +195,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -221,8 +221,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -234,8 +234,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg2",
 			mode = 1,
+			bgName = "bg_tianqiong_cg2",
 			sequence = {
 				{
 					"",
@@ -243,17 +243,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:435:俾斯麦}",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -274,8 +274,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:435:俾斯麦}",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -287,8 +287,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:435:俾斯麦}",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:435:俾斯麦}",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -313,8 +313,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:435:俾斯麦}",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -326,8 +326,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:435:俾斯麦}",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -339,8 +339,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:435:俾斯麦}",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -352,8 +352,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:435:俾斯麦}",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -365,8 +365,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:435:俾斯麦}",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -378,8 +378,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:435:俾斯麦}",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -391,8 +391,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:435:俾斯麦}",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:435:俾斯麦}",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -417,8 +417,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:435:俾斯麦}",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -430,8 +430,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:435:俾斯麦}",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -443,8 +443,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:435:俾斯麦}",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -456,8 +456,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:435:俾斯麦}",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -469,8 +469,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:435:俾斯麦}",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -482,8 +482,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:435:俾斯麦}",
+			side = 2,
 			bgName = "bg_tianqiong_cg2",
 			hidePaintObj = true,
 			dir = 1,
@@ -495,8 +495,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_tianqiong_cg1",
 			mode = 1,
+			bgName = "bg_tianqiong_cg1",
 			sequence = {
 				{
 					"",
@@ -504,17 +504,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -522,8 +522,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -548,8 +548,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -561,8 +561,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -574,8 +574,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -587,8 +587,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -600,8 +600,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -613,8 +613,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -626,8 +626,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "列克星敦",
+			side = 2,
 			bgName = "bg_tianqiong_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -639,27 +639,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_guild_blue_n",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_guild_blue_n",
 			say = "列克星敦和{namecode:435:俾斯麦}的演讲结束了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -667,8 +667,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "世界在此刻陷入沉默，世界正等待着我的发言。",
@@ -678,8 +678,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "美好的世界就在前方，只需再向前踏出一步。",
@@ -689,8 +689,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "踏上主席台，以推动联盟重新合并之人、以带领人类文明取得胜利之人、以碧蓝航线的指挥官……",
@@ -700,8 +700,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "为这个美好的故事画上一个完美的句号——",
@@ -711,13 +711,13 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 1,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -731,19 +731,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			side = 2,
+			nameColor = "#A9F548FF",
 			important = true,
+			hidePaintObj = true,
 			say = "",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -760,19 +760,19 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "一定有哪里不对……",
 			bgm = "story-commander-up",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "一定有哪里不对……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "我没有沉浸于美好的氛围中，而是径直离开了会场，遵循心中的那最后一丝违和感展开了调查。",
@@ -782,28 +782,28 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			side = 2,
+			oldPhoto = true,
 			bgName = "star_level_bg_507",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "鸢尾教国是因何而统一，联盟合并会议是因何而召开？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -814,27 +814,27 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_underheaven_cg11",
-			hidePaintObj = true,
+			oldPhoto = true,
 			actor = 0,
 			nameColor = "#A9F548FF",
-			oldPhoto = true,
+			hidePaintObj = true,
 			say = "……加冕式。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -845,27 +845,27 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
+			oldPhoto = true,
 			actor = 0,
 			nameColor = "#A9F548FF",
-			oldPhoto = true,
+			hidePaintObj = true,
 			say = "……陆上神国。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -876,10 +876,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
+			oldPhoto = true,
 			actor = 0,
 			nameColor = "#A9F548FF",
-			oldPhoto = true,
+			hidePaintObj = true,
 			say = "……马可波罗？",
 			typewriter = {
 				speed = 0.05,
@@ -887,28 +887,28 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
+			oldPhoto = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "星海基地为何如此重要，星海主机究竟是什么？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -919,27 +919,27 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_starsea_core_1",
-			hidePaintObj = true,
+			oldPhoto = true,
 			actor = 0,
 			nameColor = "#A9F548FF",
-			oldPhoto = true,
+			hidePaintObj = true,
 			say = "……银河之心。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -950,10 +950,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_starsea_core_1",
-			hidePaintObj = true,
+			oldPhoto = true,
 			actor = 0,
 			nameColor = "#A9F548FF",
-			oldPhoto = true,
+			hidePaintObj = true,
 			say = "……领航员-TB！",
 			typewriter = {
 				speed = 0.05,
@@ -961,28 +961,28 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
+			oldPhoto = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "天域天原因何而故障，{namecode:91:赤城}为何在天原之中？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -990,8 +990,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_492",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -1005,27 +1005,27 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
+			oldPhoto = true,
 			actor = 0,
 			nameColor = "#A9F548FF",
-			oldPhoto = true,
+			hidePaintObj = true,
 			say = "奈落……奇异点……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1036,27 +1036,27 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_amahara_cg11",
-			hidePaintObj = true,
+			oldPhoto = true,
 			actor = 0,
 			nameColor = "#A9F548FF",
-			oldPhoto = true,
+			hidePaintObj = true,
 			say = "牢笼……X……海伦娜。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1067,10 +1067,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_amahara_cg11",
-			hidePaintObj = true,
+			oldPhoto = true,
 			actor = 0,
 			nameColor = "#A9F548FF",
-			oldPhoto = true,
+			hidePaintObj = true,
 			say = "我好像都想起来了……",
 			typewriter = {
 				speed = 0.05,
@@ -1081,10 +1081,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_amahara_cg11",
-			hidePaintObj = true,
+			oldPhoto = true,
 			actor = 0,
 			nameColor = "#A9F548FF",
-			oldPhoto = true,
+			hidePaintObj = true,
 			say = "果然，这是一起影响全球的异常事件。而其源头……",
 			typewriter = {
 				speed = 0.05,
@@ -1095,26 +1095,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_endingsong_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "皇家，斯卡帕湾锚地。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1190,9 +1190,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_endingsong_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……",
 			typewriter = {
 				speed = 0.05,
@@ -1206,28 +1206,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_burningsea_1",
+			bgm = "theme-shallowoftheworld",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "周围的空间在顷刻间改变了——",
-			bgm = "theme-shallowoftheworld",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1238,10 +1238,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "你的呼唤，本王听到了。",
 			typewriter = {
 				speed = 0.05,
@@ -1252,10 +1252,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "好久不见，指挥官。",
 			typewriter = {
 				speed = 0.05,
@@ -1266,10 +1266,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "这么多年过去了，外面的变化还真是大……",
 			typewriter = {
 				speed = 0.05,
@@ -1384,9 +1384,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以这么多年以来，你原来一直在冷眼旁观么？！",
 			typewriter = {
 				speed = 0.05,
@@ -1402,10 +1402,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……抱歉，本王实在是有心无力。",
 			typewriter = {
 				speed = 0.05,
@@ -1416,10 +1416,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "其实，我在「蔷薇塔」战役中受了很严重的伤……只是我没让伊丽莎白告诉任何人。",
 			typewriter = {
 				speed = 0.05,
@@ -1430,10 +1430,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "自然，你也好，海伦娜·META也好都不知道这个情报。",
 			typewriter = {
 				speed = 0.05,
@@ -1444,10 +1444,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "说实话，本王一直是有些怀疑海伦娜·META的。",
 			typewriter = {
 				speed = 0.05,
@@ -1458,10 +1458,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "她……偶尔有些太偏执了。",
 			typewriter = {
 				speed = 0.05,
@@ -1472,10 +1472,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "本王担心，她在知晓本王失去了制衡她的力量后，会对实验场β做些极端的事。",
 			typewriter = {
 				speed = 0.05,
@@ -1486,10 +1486,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "没想到她会做出这种选择……居然将你的安危完全托付给了本王。",
 			typewriter = {
 				speed = 0.05,
@@ -1500,10 +1500,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "这次是我做了狭隘的判断……险些坏了大事。",
 			typewriter = {
 				speed = 0.05,
@@ -1514,10 +1514,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "当你第一次来阿瓦隆的时候，彼时的世界虽然一切正常，但我那时正处于深度昏迷的状态中。",
 			typewriter = {
 				speed = 0.05,
@@ -1528,10 +1528,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "而随着时间推移，本王的身体逐渐恢复，意识逐渐清醒，直到意识到这场正在发生的异常事件后……",
 			typewriter = {
 				speed = 0.05,
@@ -1542,10 +1542,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "本王却发现，实验场β已经被双重屏障所保护，变得几乎无法从外部介入了。",
 			typewriter = {
 				speed = 0.05,
@@ -1556,10 +1556,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "多亏了你刚才意图明确地直接呼唤了本王之名，本王才终于找到介入的机会。",
 			typewriter = {
 				speed = 0.05,
@@ -1609,10 +1609,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "当然了，这些年你所经历的一切可不是幻境，而是「可能性」。",
 			typewriter = {
 				speed = 0.05,
@@ -1623,10 +1623,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "彼此相互叠加，一念之间就能转变为真正现实的可能性。",
 			typewriter = {
 				speed = 0.05,
@@ -1637,10 +1637,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "不然你以为为什么那么多能够凭自身意志从幻境中醒来的人，这次都无一例外地中招了。",
 			typewriter = {
 				speed = 0.05,
@@ -1651,10 +1651,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "本王本来也拿不准你最后会做出何种选择……",
 			typewriter = {
 				speed = 0.05,
@@ -1678,10 +1678,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "因此，我们都算是因祸得福了。",
 			typewriter = {
 				speed = 0.05,
@@ -1705,10 +1705,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "你拒绝了这份可能性，世界将重回发生分歧的那一刻。",
 			typewriter = {
 				speed = 0.05,
@@ -1719,10 +1719,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "但这么多年来的经历、知识和情报可都是切实存在于你的脑海中了。",
 			typewriter = {
 				speed = 0.05,
@@ -1733,10 +1733,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "你因此获得了对于可预见未来的情报优势。",
 			typewriter = {
 				speed = 0.05,
@@ -1747,10 +1747,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "而本王呢，则是利用这段额外时间把伤养好了，顺便还有了一个重要发现。",
 			typewriter = {
 				speed = 0.05,
@@ -1761,10 +1761,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_burningsea_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "——指挥官，要不要去跟幕后黑手亲自对峙一下？",
 			typewriter = {
 				speed = 0.05,
@@ -1772,11 +1772,11 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -1790,19 +1790,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_port_chongdong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "光芒消散后，映入眼帘的是一片璀璨星空。",
+			bgName = "bg_port_chongdong",
 			bgm = "theme-thetowerxvi",
+			say = "光芒消散后，映入眼帘的是一片璀璨星空。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -1810,8 +1810,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			hidePaintObj = true,
 			say = "就像每次与海伦娜聊天时所看到的景色一样。",
@@ -1821,8 +1821,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			hidePaintObj = true,
 			say = "只不过这次，星空之中漂浮着一个陌生人。",
@@ -1858,8 +1858,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_port_chongdong",
 			say = "面对眼前这个如同人偶般的陌生少女，我的心中不知为何产生了一种熟悉的感觉。",
 			typewriter = {
@@ -2608,12 +2608,12 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
 			asideType = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

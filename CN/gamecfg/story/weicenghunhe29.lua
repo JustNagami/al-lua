@@ -1,17 +1,17 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "WEICENGHUNHE29",
-	once = true,
 	fadeType = 1,
+	once = true,
+	id = "WEICENGHUNHE29",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_banama_6",
-			bgm = "hunhe-battle",
 			say = "巴拿马要塞西侧？东侧？·迷雾中",
+			bgm = "hunhe-battle",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,9 +22,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_banama_6",
+			dir = 1,
 			say = "联合舰队依然在迷雾中战斗着。",
 			typewriter = {
 				speed = 0.05,
@@ -36,9 +36,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_banama_6",
+			dir = 1,
 			say = "已经持续了多久了呢…迷雾中的敌人仿佛无穷无尽一般，前赴后继的涌来。",
 			typewriter = {
 				speed = 0.05,
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "邦克山",
+			side = 2,
 			bgName = "bg_banama_6",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "埃塞克斯",
+			side = 2,
 			bgName = "bg_banama_6",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "埃塞克斯",
+			side = 2,
 			bgName = "bg_banama_6",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "无畏",
+			side = 2,
 			bgName = "bg_banama_6",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -114,8 +114,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "埃塞克斯",
+			side = 2,
 			bgName = "bg_banama_6",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "埃塞克斯",
+			side = 2,
 			bgName = "bg_banama_6",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "无畏",
+			side = 2,
 			bgName = "bg_banama_6",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -162,8 +162,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "埃塞克斯",
+			side = 2,
 			bgName = "bg_banama_6",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -178,8 +178,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "邦克山",
+			side = 2,
 			bgName = "bg_banama_6",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -194,8 +194,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "邦克山",
+			side = 2,
 			bgName = "bg_banama_6",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "无畏",
+			side = 2,
 			bgName = "bg_banama_6",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -226,8 +226,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "邦克山",
+			side = 2,
 			bgName = "bg_banama_6",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "无畏",
+			side = 2,
 			bgName = "bg_banama_6",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -258,8 +258,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "无畏",
+			side = 2,
 			bgName = "bg_banama_6",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -276,15 +276,15 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 107110,
-			nameColor = "#a9f548",
 			dir = 1,
 			bgmDelay = 1,
-			say = "唔…你们发现了么，从刚才开始，雾气有点点变淡了。",
 			bgm = "hunhe-eagle",
+			actor = 107110,
+			nameColor = "#a9f548",
+			say = "唔…你们发现了么，从刚才开始，雾气有点点变淡了。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -301,9 +301,9 @@ return {
 			},
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_01",
-					center = true
+					active = true
 				}
 			},
 			typewriter = {
@@ -334,8 +334,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			say = "邦克山，你能用舰载机侦查一下周围雾气的密度变化么？不需要特别精确，只要有变化趋势就可以！",
 			typewriter = {
 				speed = 0.05,
@@ -365,8 +365,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107090,
 			dir = 1,
+			actor = 107090,
 			say = "如果海雾是从同一处地方产生的话，消散的时候浓度的变化也不会是均匀的！",
 			typewriter = {
 				speed = 0.05,
@@ -381,8 +381,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			say = "没错，可以通过这一特性定位到真正的发生源！",
 			typewriter = {
 				speed = 0.05,
@@ -412,8 +412,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			say = "接下来就是决定进攻战术…",
 			typewriter = {
 				speed = 0.05,
@@ -425,11 +425,11 @@ return {
 			}
 		},
 		{
-			actor = 107170,
 			nameColor = "#a9f548",
 			side = 0,
-			hideOther = true,
+			actor = 107170,
 			dir = 1,
+			hideOther = true,
 			actorName = "邦克山&埃塞克斯",
 			say = "没时间迂回了，从正面突破吧！\n从正面强攻！",
 			subActors = {
@@ -448,9 +448,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			actor = 107110,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "噗…大家都说没有两艘完全一样的埃塞克斯级。",
 			typewriter = {
 				speed = 0.05,
@@ -462,8 +462,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -475,8 +475,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			say = "不过在面对的敌人时候，我们的选择完全一致呢！",
 			typewriter = {
 				speed = 0.05,
@@ -490,11 +490,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
+			soundeffect = "event:/battle/plane",
 			actor = 107110,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "大家都做好挂更多彩的准备~机会难得，就用这些新型塞壬展示一下埃塞克斯级编队的力量吧！",
-			soundeffect = "event:/battle/plane",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

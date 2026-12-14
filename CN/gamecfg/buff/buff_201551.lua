@@ -1,7 +1,7 @@
 return {
-	time = 7,
-	name = "2025风帆三期 群岛遗迹支援",
 	init_effect = "",
+	name = "2025风帆三期 群岛遗迹支援",
+	time = 7,
 	stack = 1,
 	id = 201551,
 	picture = "",

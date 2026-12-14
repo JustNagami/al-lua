@@ -1,15 +1,15 @@
 return {
-	id = "WORLD105A",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD105A",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
-			side = 2,
-			bgm = "story-richang",
 			say = "企业、巴尔的摩、北卡罗来纳.......这次攻略百慕大海域的舰队总有种似曾相识的感觉啊。",
+			side = 2,
+			dir = 1,
+			bgm = "story-richang",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -50,8 +50,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

@@ -1,21 +1,21 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "LIMINGZHIAN4",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "LIMINGZHIAN4",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "北方联合·？？？ ",
 			side = 2,
 			bgName = "bg_story_italy",
 			dir = 1,
 			bgmDelay = 1,
 			bgm = "bsm-6",
+			say = "北方联合·？？？ ",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -40,9 +40,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_italy",
+			dir = 1,
 			say = "一处地点不明所属机构不明的昏暗房间中，{namecode:529:苏维埃同盟}正仔细阅读着行动报告。",
 			typewriter = {
 				speed = 0.05,
@@ -73,8 +73,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_italy",
-			actor = 900218,
 			dir = 1,
+			actor = 900218,
 			nameColor = "#a9f548",
 			say = "这还真是，出乎意料的收获……",
 			typewriter = {
@@ -104,9 +104,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_italy",
+			dir = 1,
 			say = "从不知道摆放在某处的通讯中传来了经过处理的声音。",
 			typewriter = {
 				speed = 0.05,
@@ -138,8 +138,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_italy",
-			actor = 900218,
 			dir = 1,
+			actor = 900218,
 			nameColor = "#a9f548",
 			say = "她们现在是什么状态？",
 			typewriter = {
@@ -189,8 +189,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_italy",
-			actor = 900218,
 			dir = 1,
+			actor = 900218,
 			nameColor = "#a9f548",
 			say = "……你们的“诚意”我收到了。",
 			typewriter = {
@@ -222,8 +222,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_italy",
-			actor = 900218,
 			dir = 1,
+			actor = 900218,
 			nameColor = "#a9f548",
 			say = "运输航线的长期损失，边境的侵扰。",
 			typewriter = {
@@ -252,8 +252,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "bg_story_italy",
 			nameColor = "#ffff4d",
 			dir = 1,
@@ -288,8 +288,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_italy",
-			actor = 900218,
 			dir = 1,
+			actor = 900218,
 			nameColor = "#a9f548",
 			say = "就算继续走下去，最终的输家也会是你们就是了。",
 			typewriter = {
@@ -305,8 +305,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_italy",
-			actor = 900218,
 			dir = 1,
+			actor = 900218,
 			nameColor = "#a9f548",
 			say = "正如你我所知，曾经的铁血毫无未来。",
 			typewriter = {
@@ -319,8 +319,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "bg_story_italy",
 			nameColor = "#ffff4d",
 			dir = 1,
@@ -338,8 +338,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_italy",
-			actor = 900218,
 			dir = 1,
+			actor = 900218,
 			nameColor = "#a9f548",
 			say = "请当成夸奖吧，{namecode:435}确实是一位值得尊重的领袖。",
 			typewriter = {
@@ -369,8 +369,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "bg_story_italy",
 			nameColor = "#ffff4d",
 			dir = 1,
@@ -402,9 +402,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_italy",
+			dir = 1,
 			say = "通讯中断了，但是{namecode:529:苏维埃同盟}并没有做出反应。",
 			typewriter = {
 				speed = 0.05,
@@ -416,9 +416,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_italy",
+			dir = 1,
 			say = "多年的悔恨、多年的等待与多年的期盼仿佛都在此刻汇聚而来。",
 			typewriter = {
 				speed = 0.05,
@@ -430,9 +430,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_italy",
+			dir = 1,
 			say = "她仿佛在寂静的空间中聆听，在凝视，又仿佛是在沉思。",
 			typewriter = {
 				speed = 0.05,
@@ -444,9 +444,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_italy",
+			dir = 1,
 			say = "终于，她点亮了一个屏幕，耳边响起了专属线路独有的提示音。",
 			typewriter = {
 				speed = 0.05,
@@ -461,8 +461,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_italy",
-			actor = 900218,
 			dir = 1,
+			actor = 900218,
 			nameColor = "#a9f548",
 			say = "……鉴于“杂波”事件的情报分析与最新行动所收获的证据……",
 			typewriter = {
@@ -494,8 +494,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_italy",
-			actor = 900218,
 			dir = 1,
+			actor = 900218,
 			nameColor = "#a9f548",
 			say = "……我已取得确切的行动坐标，也许我们还有挽回曾经失败的机会……",
 			typewriter = {
@@ -511,9 +511,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_italy",
-			actor = 900218,
 			dir = 1,
 			blackBg = true,
+			actor = 900218,
 			nameColor = "#a9f548",
 			say = "——最高联合主席团，我希望立刻组建救援队展开营救行动！",
 			typewriter = {

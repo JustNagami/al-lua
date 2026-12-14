@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_childschool",
+			bgm = "story-richang-11",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "经过一番波折，众人终于成功离开了理性办公楼。",
-			bgm = "story-richang-11",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,10 +36,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，校园内的主要建筑我们都调查一遍了。接下来——",
 			painting = {
 				alpha = 0.3,
@@ -73,10 +73,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101480,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们已经确认，「校园陪伴系统」的系统终端就位于校园总控室中。",
 			painting = {
 				alpha = 0.3,
@@ -135,10 +135,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_childschool",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "明白~",
 			painting = {
 				alpha = 0.3,
@@ -150,28 +150,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_503",
+			bgm = "votefes-up",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "童心学院·总控室",
-			bgm = "votefes-up",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "总控室中，巨大的屏幕上闪烁着的彩色噪点，拼凑成了同校园门口相同的标语。",
@@ -190,8 +190,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "——“童真，可爱的乐园”。",
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "操作面板前，站着一只巨大的异常石膏喵，眼中闪烁着危险的蓝光。",
@@ -212,8 +212,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "而正在与它对峙的人——",
@@ -226,10 +226,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是{namecode:37:夕张}！指挥官，我们找到{namecode:37:夕张}了！",
 			painting = {
 				alpha = 0.3,
@@ -241,12 +241,12 @@ return {
 			}
 		},
 		{
-			actor = 302019,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 302019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "太好了……你们的支援终于到了。",
 			painting = {
 				alpha = 0.3,
@@ -274,10 +274,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302019,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "陷入了僵局……不过有了你们的帮助，这场危机一定能得到化解。",
 			painting = {
 				alpha = 0.3,
@@ -289,8 +289,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "{namecode:37:夕张}一边警惕异常石膏喵，一边简单快速地说明了情况。",
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "原来，{namecode:37:夕张}今天本应该对陪伴系统进行常规的检查维护，可就在她将系统关停的瞬间，异常事态发生了。",
@@ -311,8 +311,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "本该被关停的系统陷入了某种异常启动模式，大量石膏喵源源不断走下了生产线。",
@@ -322,8 +322,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "而就在{namecode:37:夕张}转而处理生产线问题的时候，一个巨大的身影突袭了{namecode:37:夕张}，抢走了她的工具箱。",
@@ -333,8 +333,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "再之后，就出现了那个笼罩整片学院的特殊空间。",
@@ -357,12 +357,12 @@ return {
 			}
 		},
 		{
-			actor = 302019,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 302019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯。等我再次醒来的时候，一切都晚了……",
 			painting = {
 				alpha = 0.3,
@@ -377,10 +377,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302019,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "还好，整个陪伴系统还有最后一道保险。",
 			painting = {
 				alpha = 0.3,
@@ -392,8 +392,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			say = "{namecode:37:夕张}指了指自己手中紧握的操纵杆。",
@@ -403,12 +403,12 @@ return {
 			}
 		},
 		{
-			actor = 302019,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 302019,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当我拉下操纵杆后，它必须在五秒内摁下控制台上的正确按钮，无效我的指令，否则陪伴系统的电源将被强制切断。",
 			painting = {
 				alpha = 0.3,
@@ -423,10 +423,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302019,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而当它要过载陪伴系统将影响进一步扩大时，我也必须拉下操纵杆无效它的指令。",
 			painting = {
 				alpha = 0.3,
@@ -441,10 +441,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302019,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以……如各位所见，此处就变成了这幅陷入僵持的景象……",
 			painting = {
 				alpha = 0.3,
@@ -456,8 +456,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "永葆童心·石膏喵",
+			side = 2,
 			bgName = "star_level_bg_503",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -479,10 +479,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "原来如此~原来如此~",
 			painting = {
 				alpha = 0.3,
@@ -494,12 +494,12 @@ return {
 			}
 		},
 		{
-			actor = 408131,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 408131,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可是现在我们来了，平衡就该打破了吧？",
 			painting = {
 				alpha = 0.3,
@@ -511,12 +511,12 @@ return {
 			}
 		},
 		{
-			actor = 405060,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 405060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "行动目标，击败异常石膏喵！",
 			painting = {
 				alpha = 0.3,
@@ -531,10 +531,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102200,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只要打败它，我们就可以回去了！",
 			painting = {
 				alpha = 0.3,
@@ -549,10 +549,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "回去……有软软的、舒服的床，还有指挥官……",
 			painting = {
 				alpha = 0.3,
@@ -567,10 +567,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_503",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大家，冲鸭——！！",
 			painting = {
 				alpha = 0.3,
@@ -582,8 +582,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

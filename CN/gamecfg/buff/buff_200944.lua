@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 200945,
-				target = "TargetSelf",
-				time = 38
+				time = 38,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -27,14 +27,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "2024阿尔萨斯活动 死神之影精英 定期刷新浮游炮",
 	time = 0,
-	color = "yellow",
+	name = "2024阿尔萨斯活动 死神之影精英 定期刷新浮游炮",
+	init_effect = "",
+	id = 200944,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 200944,
+	color = "yellow",
 	icon = 200944,
 	last_effect = ""
 }

@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
-			bgmDelay = 2,
 			blackBg = true,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -45,24 +45,24 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_545",
+			bgm = "story-commander-up",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "此刻，象征敌方目标的红光遍布整个屏幕。",
-			bgm = "story-commander-up",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_545",
 			hidePaintObj = true,
 			say = "一直以来平稳又安定的安塔迪卡局势正在急转直下。",
@@ -150,10 +150,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可海洛芬特要降临到我们的世界，至少也得有“接应者”才行吧？",
 			painting = {
 				alpha = 0.3,
@@ -187,10 +187,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "难道是……{namecode:529:苏维埃同盟}？",
 			painting = {
 				alpha = 0.3,
@@ -260,10 +260,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "虽然速度有所减慢，但她们依然在向着“融雪区”前进。",
 			painting = {
 				alpha = 0.3,
@@ -316,10 +316,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，这样太危险了，我们快阻止她吧。",
 			painting = {
 				alpha = 0.3,
@@ -355,28 +355,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_xuejing_2",
+			bgm = "theme-sovietunion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "安塔迪卡大陆·融雪区",
-			bgm = "theme-sovietunion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -384,12 +384,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_xuejing_2",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -437,9 +437,9 @@ return {
 		{
 			actor = 705020,
 			side = 2,
-			bgName = "bg_xuejing_2",
 			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "bg_xuejing_2",
 			say = "缺口已经打开，同志们，随我突击！",
 			painting = {
 				alpha = 0.3,
@@ -454,8 +454,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xuejing_2",
-			actor = 705020,
 			dir = 1,
+			actor = 705020,
 			nameColor = "#A9F548FF",
 			say = "就算受伤了也不要停，我们径直前往潜航舰！",
 			painting = {
@@ -468,8 +468,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "众人",
+			side = 2,
 			bgName = "bg_xuejing_2",
 			nameColor = "#A9F548FF",
 			say = "遵命！",
@@ -484,8 +484,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_xuejing_2",
 			nameColor = "#A9F548FF",
 			say = "滴——滴滴——",
@@ -497,9 +497,9 @@ return {
 		{
 			actor = 705020,
 			side = 2,
-			bgName = "bg_xuejing_2",
 			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "bg_xuejing_2",
 			say = "……通讯联络？",
 			painting = {
 				alpha = 0.3,
@@ -514,8 +514,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xuejing_2",
-			actor = 705020,
 			dir = 1,
+			actor = 705020,
 			nameColor = "#A9F548FF",
 			say = "发信人署名是……{playername}？！",
 			painting = {
@@ -531,8 +531,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_xuejing_2",
-			actor = 705080,
 			dir = 1,
+			actor = 705080,
 			nameColor = "#A9F548FF",
 			say = "咦？！指挥官同志发来的？！",
 			painting = {
@@ -547,9 +547,9 @@ return {
 		{
 			actor = 705080,
 			side = 2,
-			bgName = "bg_xuejing_2",
 			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "bg_xuejing_2",
 			say = "{namecode:421:柯尼斯堡}不是说安塔迪卡的对外通讯都被干扰了么？",
 			painting = {
 				alpha = 0.3,
@@ -563,9 +563,9 @@ return {
 		{
 			actor = 705020,
 			side = 2,
-			bgName = "bg_xuejing_2",
 			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "bg_xuejing_2",
 			say = "而且在这种紧急时刻发来……难道说……",
 			painting = {
 				alpha = 0.3,
@@ -580,8 +580,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xuejing_2",
-			actor = 705020,
 			dir = 1,
+			actor = 705020,
 			nameColor = "#A9F548FF",
 			say = "没错，看来指挥官同志正在远方观察着安塔迪卡的局势，并准备采取应对措施了。",
 			painting = {
@@ -597,8 +597,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_xuejing_2",
-			actor = 705020,
 			dir = 1,
+			actor = 705020,
 			nameColor = "#A9F548FF",
 			say = "现在发来联络……应该是要获取战场一线的情报吧。",
 			painting = {
@@ -614,8 +614,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_xuejing_2",
-			actor = 705020,
 			dir = 1,
+			actor = 705020,
 			nameColor = "#A9F548FF",
 			say = "呵呵——那就让我们并肩作战吧，指挥官同志。",
 			painting = {
@@ -628,23 +628,23 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
-			bgmDelay = 2,
 			blackBg = true,
+			bgmDelay = 2,
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -666,25 +666,25 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "……虚假的矿物结晶……观察者的求救计划。",
+			side = 2,
 			bgm = "story-commander-up",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "……虚假的矿物结晶……观察者的求救计划。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -936,8 +936,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "star_level_bg_545",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -951,10 +951,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，您那边已经聊完了么，接下来我们应该怎么做？",
 			painting = {
 				alpha = 0.3,
@@ -1017,10 +1017,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咦……？哎？等等……您的意思是说……欸？",
 			painting = {
 				alpha = 0.3,
@@ -1066,10 +1066,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我立刻去办，孟菲斯通讯结束。",
 			painting = {
 				alpha = 0.3,
@@ -1081,28 +1081,28 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "star_level_bg_545",
-			hidePaintObj = true,
+			side = 2,
+			actor = 0,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

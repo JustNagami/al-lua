@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_175",
-			say = "节庆前夕，我正在港区里巡视着。",
 			bgm = "story-china",
+			say = "节庆前夕，我正在港区里巡视着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_175",
 			say = "突然，一阵响动从不远处的房间传来，引起了我的兴趣。",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_175",
 			say = "推开半掩的门，眼前的景象让我愣在原地。",
 			typewriter = {
@@ -54,17 +54,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,28 +72,28 @@ return {
 			}
 		},
 		{
-			actor = 305055,
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305055,
 			nameColor = "#A9F548FF",
 			say = "{namecode:74:长门}身穿一件旗袍，头发松散地垂在脑后。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 305055,
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305055,
 			nameColor = "#A9F548FF",
 			say = "此刻她正坐在桌子上，身上被一团红绳缠得动弹不得。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -113,14 +113,14 @@ return {
 			}
 		},
 		{
-			actor = 305055,
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305055,
 			nameColor = "#A9F548FF",
 			say = "{namecode:74:长门}看到我，脸上浮现出些许羞红。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -159,10 +159,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 305055,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "{namecode:74:长门}……你这是怎么了？",
 			typewriter = {
 				speed = 0.05,
@@ -170,14 +170,14 @@ return {
 			}
 		},
 		{
-			actor = 305055,
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305055,
 			nameColor = "#A9F548FF",
 			say = "虽然大概也能猜到{namecode:74:长门}在做什么，但还是忍不住想逗逗她。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -225,25 +225,25 @@ return {
 			}
 		},
 		{
-			actor = 305055,
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305055,
 			nameColor = "#A9F548FF",
 			say = "说着{namecode:74:长门}的手脚又在轻轻挣扎，但还是没能挣脱红绳。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 305055,
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
 			dir = 1,
+			actor = 305055,
 			nameColor = "#A9F548FF",
 			say = "指挥官，汝能否……助吾一臂之力？",
 			typewriter = {
@@ -266,11 +266,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 305055,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "当然，我来帮你解开吧。",
 			typewriter = {
 				speed = 0.05,
@@ -297,11 +297,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 305055,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "要不要先找把剪刀？",
 			typewriter = {
 				speed = 0.05,
@@ -328,11 +328,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 305055,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "嗯？你难道还想留着红绳继续做装饰品吗？",
 			typewriter = {
 				speed = 0.05,
@@ -355,14 +355,14 @@ return {
 			}
 		},
 		{
-			actor = 305055,
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305055,
 			nameColor = "#A9F548FF",
 			say = "我蹲下身子，开始尝试帮{namecode:74:长门}解开缠绕的红绳。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -373,10 +373,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 305055,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "嗯……是该从脚开始呢，还是从手开始呢……",
 			typewriter = {
 				speed = 0.05,
@@ -384,14 +384,14 @@ return {
 			}
 		},
 		{
-			actor = 305055,
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305055,
 			nameColor = "#A9F548FF",
 			say = "而{namecode:74:长门}却像是害羞一样扭过头，不敢看我尝试解开红绳的样子。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -425,28 +425,28 @@ return {
 			}
 		},
 		{
-			actor = 305055,
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305055,
 			nameColor = "#A9F548FF",
 			say = "似乎像是想打破无声的尴尬，{namecode:74:长门}又在小声碎碎念着。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 305055,
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305055,
 			nameColor = "#A9F548FF",
 			say = "继续试了半天……却发现好像把手和{namecode:74:长门}的脚缠在一起了。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -494,28 +494,28 @@ return {
 			}
 		},
 		{
-			actor = 305055,
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305055,
 			nameColor = "#A9F548FF",
 			say = "还没等抬头想看看{namecode:74:长门}的反应，她已经涨的满脸通红。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 305055,
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305055,
 			nameColor = "#A9F548FF",
 			say = "像是试图掩饰，她羞赧地挣扎起来，反而让红绳越缠越乱。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -526,10 +526,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 305055,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "{namecode:74:长门}，别动！我们慢慢来……",
 			typewriter = {
 				speed = 0.05,
@@ -551,14 +551,14 @@ return {
 			}
 		},
 		{
-			actor = 305055,
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305055,
 			nameColor = "#A9F548FF",
 			say = "解开了{namecode:74:长门}脚腕处的红绳，我继续尝试着帮她解开别处的红绳。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -578,42 +578,42 @@ return {
 			}
 		},
 		{
-			actor = 305055,
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305055,
 			nameColor = "#A9F548FF",
 			say = "{namecode:74:长门}身体微微颤抖，脸上也泛起淡淡的红晕。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 305055,
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305055,
 			nameColor = "#A9F548FF",
 			say = "随着红绳逐渐被解开，我与{namecode:74:长门}之间的距离也变得近在咫尺。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 305055,
 			side = 2,
 			bgName = "star_level_bg_175",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305055,
 			nameColor = "#A9F548FF",
 			say = "{namecode:74:长门}抬起头看向我，眼神中带着一丝羞涩，又像是带着一丝期待。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

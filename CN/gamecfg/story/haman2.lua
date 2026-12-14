@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "HAMAN2",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "HAMAN2",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"哈曼观察日志\n\n<size=45>二 不高兴的理由·上</size>",
@@ -17,11 +17,11 @@ return {
 			}
 		},
 		{
-			bgm = "story-1",
+			say = "被哈曼赶出指挥室一分钟后——",
 			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
-			say = "被哈曼赶出指挥室一分钟后——",
+			bgm = "story-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -38,14 +38,14 @@ return {
 			}
 		},
 		{
-			actor = 101250,
 			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
+			actor = 101250,
 			say = "那个大笨蛋！难得哈曼开口说要帮他，居然说什么“太努力过头了不好啊—”！？",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -70,10 +70,10 @@ return {
 			},
 			action = {
 				{
-					number = 1,
+					y = 30,
 					dur = 0.2,
-					type = "shake",
-					y = 30
+					number = 1,
+					type = "shake"
 				}
 			}
 		},
@@ -108,14 +108,14 @@ return {
 			},
 			action = {
 				{
-					number = 1,
+					y = -15,
 					dur = 0.6,
-					type = "shake",
-					y = -15
+					number = 1,
+					type = "shake"
 				},
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 1.2,
 					dur = 0.1,
 					number = 3
@@ -159,10 +159,10 @@ return {
 			},
 			action = {
 				{
-					number = 2,
+					y = 30,
 					dur = 0.1,
-					type = "shake",
-					y = 30
+					number = 2,
+					type = "shake"
 				}
 			}
 		},
@@ -182,14 +182,14 @@ return {
 			},
 			action = {
 				{
-					number = 1,
+					y = -15,
 					dur = 0.6,
-					type = "shake",
-					y = -15
+					number = 1,
+					type = "shake"
 				},
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 1.2,
 					dur = 0.1,
 					number = 3
@@ -212,14 +212,14 @@ return {
 			},
 			action = {
 				{
-					number = 1,
+					y = -15,
 					dur = 0.6,
-					type = "shake",
-					y = -15
+					number = 1,
+					type = "shake"
 				},
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 1.2,
 					dur = 0.1,
 					number = 3
@@ -242,10 +242,10 @@ return {
 			},
 			action = {
 				{
-					number = 1,
+					y = -30,
 					dur = 1,
-					type = "shake",
-					y = -30
+					number = 1,
+					type = "shake"
 				}
 			}
 		},
@@ -316,8 +316,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					dur = 0.6,
 					x = 15,
 					number = 1
@@ -340,11 +340,11 @@ return {
 			}
 		},
 		{
-			actor = 101250,
 			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			blackBg = true,
+			actor = 101250,
 			say = "哈曼为什么把指挥官赶出去了啊！！",
 			typewriter = {
 				speed = 0.05,
@@ -356,10 +356,10 @@ return {
 			},
 			action = {
 				{
-					number = 3,
+					y = 30,
 					dur = 0.15,
-					type = "shake",
-					y = 30
+					number = 3,
+					type = "shake"
 				}
 			}
 		}

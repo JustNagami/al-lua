@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_304",
+			bgm = "theme-fushun-adventure",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "抵达秘径尽头后，汹涌的睡意如潮水般袭来。",
-			bgm = "theme-fushun-adventure",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,10 +39,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_304",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 804010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哈啊~好累哦……直觉告诉马塞纳，现在应该睡一觉了才对……",
 			typewriter = {
 				speed = 0.05,
@@ -53,10 +53,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_304",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 801050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大胆也是，怎么突然就开始犯困了呢……",
 			typewriter = {
 				speed = 0.05,
@@ -64,12 +64,12 @@ return {
 			}
 		},
 		{
-			actor = 403041,
 			side = 2,
 			bgName = "star_level_bg_304",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403041,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼，那就和你们一起……稍微眯一会儿好了……",
 			typewriter = {
 				speed = 0.05,
@@ -105,10 +105,10 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_304",
-			actorName = "魔法圣典",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
-			nameColor = "#A9F548FF",
+			actorName = "魔法圣典",
 			hidePaintObj = true,
 			say = "【特别备注】保持清醒，静待事态发展。",
 			typewriter = {
@@ -130,27 +130,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_304",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_304",
 			say = "就这样过去了十分钟。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -158,27 +158,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_304",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_304",
 			say = "二十分钟。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -189,10 +189,10 @@ return {
 			portrait = 301123,
 			side = 2,
 			bgName = "star_level_bg_304",
-			hidePaintObj = true,
+			actorName = "{namecode:14:电}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:14:电}",
+			hidePaintObj = true,
 			say = "{namecode:13:雷}，指挥官快要睡着了呢……",
 			typewriter = {
 				speed = 0.05,
@@ -203,10 +203,10 @@ return {
 			portrait = 301113,
 			side = 2,
 			bgName = "star_level_bg_304",
-			hidePaintObj = true,
+			actorName = "{namecode:13:雷}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:13:雷}",
+			hidePaintObj = true,
 			say = "可以了哦，指挥官想见我们的心情已经足够虔诚，可以解锁隐藏条件了……",
 			typewriter = {
 				speed = 0.05,
@@ -214,8 +214,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_304",
 			hidePaintObj = true,
 			say = "恍惚间，似乎听到从高空传来的窃窃私语，紧接着一座神庙凭空出现在了荒凉的大地上。",
@@ -228,10 +228,10 @@ return {
 			portrait = 301123,
 			side = 2,
 			bgName = "star_level_bg_304",
-			hidePaintObj = true,
+			actorName = "{namecode:14:电}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:14:电}",
+			hidePaintObj = true,
 			say = "恭喜指挥官触发了奇遇事件……现在，进来找我们玩吧~",
 			typewriter = {
 				speed = 0.05,
@@ -239,28 +239,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_303",
+			bgm = "story-mmorpg",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "奇渊第三平台·？？神庙",
-			bgm = "story-mmorpg",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -310,11 +310,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
-			actorName = "魔法圣典",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "魔法圣典",
+			hidePaintObj = true,
 			say = "【人物】{namecode:13:雷}，身份？？？的天降系美少女，聪明又强大。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -324,11 +324,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
-			actorName = "魔法圣典",
 			nameColor = "#A9F548FF",
+			hideRecordIco = true,
+			actorName = "魔法圣典",
+			hidePaintObj = true,
 			say = "【人物】{namecode:14:电}，身份？？？的天降系美少女，强大又聪明。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -338,11 +338,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
-			actorName = "魔法圣典",
 			nameColor = "#A9F548FF",
-			say = "【特别备注】她们知道本圣典的存在。",
 			hideRecordIco = true,
+			actorName = "魔法圣典",
+			hidePaintObj = true,
+			say = "【特别备注】她们知道本圣典的存在。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -365,10 +365,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301113,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怎么办，{namecode:14:电}，要不要假装听不懂指挥官那些打破世界观的话呢。",
 			typewriter = {
 				speed = 0.05,
@@ -418,10 +418,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301123,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（无视。）",
 			typewriter = {
 				speed = 0.05,
@@ -471,10 +471,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301123,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "为了对抗突然出现的灾厄之子，古精灵王国中的绝大部分精灵死守恩泽城和各方要塞，直至陨落。",
 			typewriter = {
 				speed = 0.05,
@@ -524,10 +524,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301113,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔……按照上一版剧本的设计，指挥官确实只需要打倒阿尔比恩就可以了。",
 			typewriter = {
 				speed = 0.05,
@@ -551,10 +551,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301123,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "隐藏小目标是——该目标暂时被隐藏。",
 			typewriter = {
 				speed = 0.05,
@@ -578,11 +578,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
-			actorName = "魔法圣典",
 			nameColor = "#A9F548FF",
-			say = "【当前任务】当前任务目标已被隐藏，请在调查中收集更多线索。",
 			hideRecordIco = true,
+			actorName = "魔法圣典",
+			hidePaintObj = true,
+			say = "【当前任务】当前任务目标已被隐藏，请在调查中收集更多线索。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -618,10 +618,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301123,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这会是一件至关重要的宝物，请好好斟酌它的用途吧。",
 			typewriter = {
 				speed = 0.05,
@@ -632,10 +632,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_303",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301123,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么，希望指挥官此行，能够为大家带来圆满幸福的结局——",
 			typewriter = {
 				speed = 0.05,

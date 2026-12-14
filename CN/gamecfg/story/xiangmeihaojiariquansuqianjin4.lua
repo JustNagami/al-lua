@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "华灯初上，审批完最后一批文件后，我终于获得片刻空闲，再次点开了征集邮箱。",
+			bgName = "bg_story_task_2",
 			bgm = "story-richang-10",
+			say = "华灯初上，审批完最后一批文件后，我终于获得片刻空闲，再次点开了征集邮箱。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "其中，一封主题栏标着荧光粉的邮件格外显眼。",
@@ -62,11 +62,11 @@ return {
 		{
 			portrait = 499100,
 			side = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{namecode:550:梅克伦堡}",
 			dir = 1,
 			blackBg = true,
 			bgm = "story-dazy-style",
-			actorName = "{namecode:550:梅克伦堡}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "本小姐的共鸣者……寻常的度假构想，于夜之魔女而言，无异于凡俗之低语！",
 			typewriter = {
@@ -74,8 +74,8 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -85,11 +85,11 @@ return {
 		{
 			expression = 8,
 			side = 2,
+			nameColor = "#A9F548FF",
 			portrait = 499100,
-			actorName = "{namecode:550:梅克伦堡}",
 			dir = 1,
 			blackBg = true,
-			nameColor = "#A9F548FF",
+			actorName = "{namecode:550:梅克伦堡}",
 			hidePaintObj = true,
 			say = "吾等所需，乃是撕裂寂静夜空之——派对！舞会！极致盛宴！！",
 			typewriter = {
@@ -100,11 +100,11 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			nameColor = "#A9F548FF",
 			portrait = 499100,
-			actorName = "{namecode:550:梅克伦堡}",
 			dir = 1,
 			blackBg = true,
-			nameColor = "#A9F548FF",
+			actorName = "{namecode:550:梅克伦堡}",
 			hidePaintObj = true,
 			say = "让电吉他嘶鸣，让鼓点撼动大地，让魔女之力与狂欢之音响彻浮金湾的每一寸角落吧！",
 			typewriter = {
@@ -116,18 +116,18 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "派对……舞会……综合娱乐……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "我靠在椅背上，将几天来收集到的心愿在脑中反复排列组合。",
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "冰淇淋的清凉、美酒的醇香、购物的乐趣、派对的狂欢……这些画面交织闪烁。",
@@ -198,9 +198,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			bgName = "bg_story_task_2",
 			paintingNoise = true,
-			dir = 1,
 			actor = 601090,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -210,17 +210,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -329,8 +329,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "砰——！哐当——！",
@@ -340,8 +340,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "指挥室的门被撞开，{namecode:540:Z52}裹挟着夜风、一脸笃定和急切地冲了进来。",
@@ -383,10 +383,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "都不是！这次我什么都没忘，还想明白了一件事！",
 			typewriter = {
 				speed = 0.05,
@@ -394,8 +394,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "她上前一步，紧紧握住我的双手，眼神是前所未有的认真。",
@@ -408,10 +408,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "之前一次次迷路、折返，不是导航不好，也不是肚子饿！",
 			typewriter = {
 				speed = 0.05,
@@ -422,10 +422,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是因为我最最重要的宝贝，还留在港区啊！",
 			typewriter = {
 				speed = 0.05,
@@ -449,10 +449,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错！就是指挥官你呀！",
 			typewriter = {
 				speed = 0.05,
@@ -460,8 +460,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "她绽放出灿烂无比的笑容，活力满满地看着我。",
@@ -474,10 +474,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以——和我一起出发吧，指挥官！我们一起往浮金湾出发！",
 			typewriter = {
 				speed = 0.05,
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "面对她闪闪发亮、充满期待的双眼，我虽然十分感动，但还是坚定地按住了她蠢蠢欲动的肩膀。",
@@ -496,8 +496,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "——大家一起飞往浮金湾的航班，将在24小时内起飞。",

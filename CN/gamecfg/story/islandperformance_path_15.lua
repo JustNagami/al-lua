@@ -5,14 +5,14 @@ return {
 		type = 3
 	},
 	{
-		type = 4,
 		show = false,
+		type = 4,
 		unitIdList = {
 			10070037
 		}
 	},
 	{
-		type = 3,
-		name = "ISLAND1001045_1"
+		name = "ISLAND1001045_1",
+		type = 3
 	}
 }

@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				rant = 4000,
-				target = "TargetSelf",
 				skill_id = 111160,
+				target = "TargetSelf",
 				time = 20
 			}
 		}
@@ -22,8 +22,8 @@ return {
 				},
 				arg_list = {
 					rant = 4000,
-					target = "TargetSelf",
 					skill_id = 111160,
+					target = "TargetSelf",
 					time = 20
 				}
 			}
@@ -38,8 +38,8 @@ return {
 				},
 				arg_list = {
 					rant = 4330,
-					target = "TargetSelf",
 					skill_id = 111160,
+					target = "TargetSelf",
 					time = 19
 				}
 			}
@@ -54,8 +54,8 @@ return {
 				},
 				arg_list = {
 					rant = 4660,
-					target = "TargetSelf",
 					skill_id = 111160,
+					target = "TargetSelf",
 					time = 18
 				}
 			}
@@ -70,8 +70,8 @@ return {
 				},
 				arg_list = {
 					rant = 4990,
-					target = "TargetSelf",
 					skill_id = 111160,
+					target = "TargetSelf",
 					time = 17
 				}
 			}
@@ -86,8 +86,8 @@ return {
 				},
 				arg_list = {
 					rant = 5320,
-					target = "TargetSelf",
 					skill_id = 111160,
+					target = "TargetSelf",
 					time = 16
 				}
 			}
@@ -102,8 +102,8 @@ return {
 				},
 				arg_list = {
 					rant = 5650,
-					target = "TargetSelf",
 					skill_id = 111160,
+					target = "TargetSelf",
 					time = 15
 				}
 			}
@@ -118,8 +118,8 @@ return {
 				},
 				arg_list = {
 					rant = 5980,
-					target = "TargetSelf",
 					skill_id = 111160,
+					target = "TargetSelf",
 					time = 14
 				}
 			}
@@ -134,8 +134,8 @@ return {
 				},
 				arg_list = {
 					rant = 6310,
-					target = "TargetSelf",
 					skill_id = 111160,
+					target = "TargetSelf",
 					time = 13
 				}
 			}
@@ -150,8 +150,8 @@ return {
 				},
 				arg_list = {
 					rant = 6640,
-					target = "TargetSelf",
 					skill_id = 111160,
+					target = "TargetSelf",
 					time = 12
 				}
 			}
@@ -166,8 +166,8 @@ return {
 				},
 				arg_list = {
 					rant = 7000,
-					target = "TargetSelf",
 					skill_id = 111160,
+					target = "TargetSelf",
 					time = 10
 				}
 			}
@@ -176,12 +176,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 111160,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 111160,
+	color = "red",
 	icon = 111160,
 	last_effect = ""
 }

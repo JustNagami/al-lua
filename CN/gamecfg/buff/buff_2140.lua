@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "accuracyToShipType_1",
-				number = 0.05
+				number = 0.05,
+				attr = "accuracyToShipType_1"
 			}
 		},
 		{
@@ -23,8 +23,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "accuracyToShipType_20",
-				number = 0.05
+				number = 0.05,
+				attr = "accuracyToShipType_20"
 			}
 		},
 		{
@@ -33,8 +33,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "accuracyToShipType_21",
-				number = 0.05
+				number = 0.05,
+				attr = "accuracyToShipType_21"
 			}
 		},
 		{
@@ -43,8 +43,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "injureRatioByBulletTorpedo",
-				number = -0.05
+				number = -0.05,
+				attr = "injureRatioByBulletTorpedo"
 			}
 		}
 	},
@@ -56,8 +56,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_1",
-					number = 0.05
+					number = 0.05,
+					attr = "accuracyToShipType_1"
 				}
 			},
 			{
@@ -66,8 +66,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_20",
-					number = 0.05
+					number = 0.05,
+					attr = "accuracyToShipType_20"
 				}
 			},
 			{
@@ -76,8 +76,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_21",
-					number = 0.05
+					number = 0.05,
+					attr = "accuracyToShipType_21"
 				}
 			},
 			{
@@ -86,52 +86,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = -0.05
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "accuracyToShipType_1",
-					number = 0.066
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "accuracyToShipType_20",
-					number = 0.066
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "accuracyToShipType_21",
-					number = 0.066
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = -0.066
+					number = -0.05,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -144,8 +100,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_1",
-					number = 0.082
+					number = 0.066,
+					attr = "accuracyToShipType_1"
 				}
 			},
 			{
@@ -154,8 +110,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_20",
-					number = 0.082
+					number = 0.066,
+					attr = "accuracyToShipType_20"
 				}
 			},
 			{
@@ -164,8 +120,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_21",
-					number = 0.082
+					number = 0.066,
+					attr = "accuracyToShipType_21"
 				}
 			},
 			{
@@ -174,8 +130,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = -0.082
+					number = -0.066,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -188,8 +144,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_1",
-					number = 0.1
+					number = 0.082,
+					attr = "accuracyToShipType_1"
 				}
 			},
 			{
@@ -198,8 +154,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_20",
-					number = 0.1
+					number = 0.082,
+					attr = "accuracyToShipType_20"
 				}
 			},
 			{
@@ -208,8 +164,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_21",
-					number = 0.1
+					number = 0.082,
+					attr = "accuracyToShipType_21"
 				}
 			},
 			{
@@ -218,8 +174,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = -0.1
+					number = -0.082,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -232,8 +188,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_1",
-					number = 0.116
+					number = 0.1,
+					attr = "accuracyToShipType_1"
 				}
 			},
 			{
@@ -242,8 +198,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_20",
-					number = 0.116
+					number = 0.1,
+					attr = "accuracyToShipType_20"
 				}
 			},
 			{
@@ -252,8 +208,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_21",
-					number = 0.116
+					number = 0.1,
+					attr = "accuracyToShipType_21"
 				}
 			},
 			{
@@ -262,8 +218,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = -0.116
+					number = -0.1,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -276,8 +232,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_1",
-					number = 0.132
+					number = 0.116,
+					attr = "accuracyToShipType_1"
 				}
 			},
 			{
@@ -286,8 +242,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_20",
-					number = 0.132
+					number = 0.116,
+					attr = "accuracyToShipType_20"
 				}
 			},
 			{
@@ -296,8 +252,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_21",
-					number = 0.132
+					number = 0.116,
+					attr = "accuracyToShipType_21"
 				}
 			},
 			{
@@ -306,8 +262,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = -0.132
+					number = -0.116,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -320,8 +276,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_1",
-					number = 0.15
+					number = 0.132,
+					attr = "accuracyToShipType_1"
 				}
 			},
 			{
@@ -330,8 +286,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_20",
-					number = 0.15
+					number = 0.132,
+					attr = "accuracyToShipType_20"
 				}
 			},
 			{
@@ -340,8 +296,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_21",
-					number = 0.15
+					number = 0.132,
+					attr = "accuracyToShipType_21"
 				}
 			},
 			{
@@ -350,8 +306,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = -0.15
+					number = -0.132,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -364,8 +320,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_1",
-					number = 0.166
+					number = 0.15,
+					attr = "accuracyToShipType_1"
 				}
 			},
 			{
@@ -374,8 +330,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_20",
-					number = 0.166
+					number = 0.15,
+					attr = "accuracyToShipType_20"
 				}
 			},
 			{
@@ -384,8 +340,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_21",
-					number = 0.166
+					number = 0.15,
+					attr = "accuracyToShipType_21"
 				}
 			},
 			{
@@ -394,8 +350,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = -0.166
+					number = -0.15,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -408,8 +364,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_1",
-					number = 0.182
+					number = 0.166,
+					attr = "accuracyToShipType_1"
 				}
 			},
 			{
@@ -418,8 +374,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_20",
-					number = 0.182
+					number = 0.166,
+					attr = "accuracyToShipType_20"
 				}
 			},
 			{
@@ -428,8 +384,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_21",
-					number = 0.182
+					number = 0.166,
+					attr = "accuracyToShipType_21"
 				}
 			},
 			{
@@ -438,8 +394,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = -0.182
+					number = -0.166,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -452,8 +408,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_1",
-					number = 0.2
+					number = 0.182,
+					attr = "accuracyToShipType_1"
 				}
 			},
 			{
@@ -462,8 +418,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_20",
-					number = 0.2
+					number = 0.182,
+					attr = "accuracyToShipType_20"
 				}
 			},
 			{
@@ -472,8 +428,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "accuracyToShipType_21",
-					number = 0.2
+					number = 0.182,
+					attr = "accuracyToShipType_21"
 				}
 			},
 			{
@@ -482,20 +438,64 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByBulletTorpedo",
-					number = -0.2
+					number = -0.182,
+					attr = "injureRatioByBulletTorpedo"
 				}
 			}
 		}
 	},
-	time = 0,
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 0.2,
+					attr = "accuracyToShipType_1"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 0.2,
+					attr = "accuracyToShipType_20"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 0.2,
+					attr = "accuracyToShipType_21"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = -0.2,
+					attr = "injureRatioByBulletTorpedo"
+				}
+			}
+		}
+	},
 	name = "驱逐战强化",
 	init_effect = "jinengchufablue",
-	color = "red",
+	id = 2140,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 2140,
+	color = "red",
 	icon = 2140,
 	last_effect = ""
 }

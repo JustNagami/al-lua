@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN26",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN26",
 	fadein = 1.5,
 	scripts = {
 		{
 			portrait = 107090,
 			side = 2,
+			actorName = "一本正经的后辈KP",
 			bgName = "star_level_bg_515",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
 			bgm = "xinnong-3",
-			actorName = "一本正经的后辈KP",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "女仆长带着决绝的背影离开了。门外嘈杂的响声更盛，但是你很清楚她拖延不了多久。",
 			typewriter = {
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -67,9 +67,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_515",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "一本正经的后辈KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "时间紧迫，你当机立断决定离开这个房间躲避危险。你伸手握上了门把，但你的大脑突然警铃大作。",
 			typewriter = {
@@ -82,9 +82,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_515",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "一本正经的后辈KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "很显然，直接从大门逃出去的办法并不明智，或许你该找找其它出口。",
 			typewriter = {
@@ -97,9 +97,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_515",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
 			actorName = "一本正经的后辈KP",
+			optionFlag = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "房间只有一个出口，但是你很确定一旦你选择开门就会被守在外面的敌人捕获。",
 			typewriter = {
@@ -264,28 +264,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_521",
+			bgm = "theme-shallowoftheworld",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一段时间后——",
-			bgm = "theme-shallowoftheworld",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -675,11 +675,11 @@ return {
 		{
 			portrait = 107090,
 			side = 2,
+			actorName = "一本正经的后辈KP",
 			bgName = "star_level_bg_506",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
 			bgm = "story-oldcastle-carnival",
-			actorName = "一本正经的后辈KP",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那天清晨，你驱赶了那不可名状之神的化身，然后迅速离开了莱顿城堡。",
 			typewriter = {
@@ -687,17 +687,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -873,8 +873,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -884,8 +884,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			effects = {
 				{
 					active = true,

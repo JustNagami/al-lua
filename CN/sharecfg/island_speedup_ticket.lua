@@ -65,15 +65,15 @@ pg.base.island_speedup_ticket = {}
 
 ;(function()
 	pg.base.island_speedup_ticket[10001] = {
-		rarity = 2,
 		name = "1分钟加速券",
-		expiration_type = 2,
+		rarity = 2,
 		type = 1,
-		icon = "islandprops/item_speedup_ticket1",
-		desc = "使用后，能加速1分钟的时间，让发展快人一步。（在岛屿开发季I期活动内有效）",
-		speedup_time = 60,
-		id = 10001,
 		duration = 0,
+		speedup_time = 60,
+		desc = "使用后，能加速1分钟的时间，让发展快人一步。（在岛屿开发季I期活动内有效）",
+		expiration_type = 2,
+		id = 10001,
+		icon = "islandprops/item_speedup_ticket1",
 		icon_normal = "props/item_speedup_ticket1",
 		expiration_time = {
 			{
@@ -89,54 +89,54 @@ pg.base.island_speedup_ticket = {}
 		}
 	}
 	pg.base.island_speedup_ticket[10002] = {
-		rarity = 2,
 		name = "1分钟加速券",
+		rarity = 2,
 		expiration_time = "",
 		type = 1,
-		expiration_type = 1,
-		icon = "islandprops/item_speedup_ticket1",
-		desc = "使用后，能加速1分钟的时间，让发展快人一步。（该加速券有效期为7天）",
-		speedup_time = 60,
-		id = 10002,
 		duration = 7,
+		speedup_time = 60,
+		desc = "使用后，能加速1分钟的时间，让发展快人一步。（该加速券有效期为7天）",
+		expiration_type = 1,
+		id = 10002,
+		icon = "islandprops/item_speedup_ticket1",
 		icon_normal = "props/item_speedup_ticket1"
 	}
 	pg.base.island_speedup_ticket[10003] = {
-		rarity = 2,
 		name = "1分钟加速券",
+		rarity = 2,
 		expiration_time = "",
 		type = 1,
-		expiration_type = 1,
-		icon = "islandprops/item_speedup_ticket1",
-		desc = "使用后，能加速1分钟的时间，让发展快人一步。（该加速券有效期为3天）",
-		speedup_time = 60,
-		id = 10003,
 		duration = 3,
+		speedup_time = 60,
+		desc = "使用后，能加速1分钟的时间，让发展快人一步。（该加速券有效期为3天）",
+		expiration_type = 1,
+		id = 10003,
+		icon = "islandprops/item_speedup_ticket1",
 		icon_normal = "props/item_speedup_ticket1"
 	}
 	pg.base.island_speedup_ticket[10004] = {
-		rarity = 2,
 		name = "1分钟加速券",
+		rarity = 2,
 		expiration_time = "",
 		type = 1,
-		expiration_type = 1,
-		icon = "islandprops/item_speedup_ticket1",
-		desc = "使用后，能加速1分钟的时间，让发展快人一步。（该加速券有效期为2天）",
-		speedup_time = 60,
-		id = 10004,
 		duration = 2,
+		speedup_time = 60,
+		desc = "使用后，能加速1分钟的时间，让发展快人一步。（该加速券有效期为2天）",
+		expiration_type = 1,
+		id = 10004,
+		icon = "islandprops/item_speedup_ticket1",
 		icon_normal = "props/item_speedup_ticket1"
 	}
 	pg.base.island_speedup_ticket[10005] = {
-		rarity = 2,
 		name = "1分钟加速券",
-		expiration_type = 2,
+		rarity = 2,
 		type = 1,
-		icon = "islandprops/item_speedup_ticket1",
-		desc = "使用后，能加速1分钟的时间，让发展快人一步。（在岛屿开发季II期活动内有效）",
-		speedup_time = 60,
-		id = 10005,
 		duration = 0,
+		speedup_time = 60,
+		desc = "使用后，能加速1分钟的时间，让发展快人一步。（在岛屿开发季II期活动内有效）",
+		expiration_type = 2,
+		id = 10005,
+		icon = "islandprops/item_speedup_ticket1",
 		icon_normal = "props/item_speedup_ticket1",
 		expiration_time = {
 			{
@@ -152,15 +152,15 @@ pg.base.island_speedup_ticket = {}
 		}
 	}
 	pg.base.island_speedup_ticket[10006] = {
-		rarity = 2,
 		name = "1分钟加速券",
-		expiration_type = 2,
+		rarity = 2,
 		type = 1,
-		icon = "islandprops/item_speedup_ticket1",
-		desc = "使用后，能加速1分钟的时间，让发展快人一步。（在岛屿开发季III期活动内有效）",
-		speedup_time = 60,
-		id = 10006,
 		duration = 0,
+		speedup_time = 60,
+		desc = "使用后，能加速1分钟的时间，让发展快人一步。（在岛屿开发季III期活动内有效）",
+		expiration_type = 2,
+		id = 10006,
+		icon = "islandprops/item_speedup_ticket1",
 		icon_normal = "props/item_speedup_ticket1",
 		expiration_time = {
 			{
@@ -176,15 +176,15 @@ pg.base.island_speedup_ticket = {}
 		}
 	}
 	pg.base.island_speedup_ticket[10007] = {
-		rarity = 2,
 		name = "1分钟加速券",
-		expiration_type = 2,
+		rarity = 2,
 		type = 1,
-		icon = "islandprops/item_speedup_ticket1",
-		desc = "使用后，能加速1分钟的时间，让发展快人一步。（在岛屿开发季IV期活动内有效）",
-		speedup_time = 60,
-		id = 10007,
 		duration = 0,
+		speedup_time = 60,
+		desc = "使用后，能加速1分钟的时间，让发展快人一步。（在岛屿开发季IV期活动内有效）",
+		expiration_type = 2,
+		id = 10007,
+		icon = "islandprops/item_speedup_ticket1",
 		icon_normal = "props/item_speedup_ticket1",
 		expiration_time = {
 			{
@@ -200,15 +200,15 @@ pg.base.island_speedup_ticket = {}
 		}
 	}
 	pg.base.island_speedup_ticket[10008] = {
-		rarity = 2,
 		name = "1分钟加速券",
-		expiration_type = 2,
+		rarity = 2,
 		type = 1,
-		icon = "islandprops/item_speedup_ticket1",
-		desc = "使用后，能加速1分钟的时间，让发展快人一步。（在岛屿开发季V期活动内有效）",
-		speedup_time = 60,
-		id = 10008,
 		duration = 0,
+		speedup_time = 60,
+		desc = "使用后，能加速1分钟的时间，让发展快人一步。（在岛屿开发季V期活动内有效）",
+		expiration_type = 2,
+		id = 10008,
+		icon = "islandprops/item_speedup_ticket1",
 		icon_normal = "props/item_speedup_ticket1",
 		expiration_time = {
 			{
@@ -224,15 +224,15 @@ pg.base.island_speedup_ticket = {}
 		}
 	}
 	pg.base.island_speedup_ticket[20001] = {
-		rarity = 3,
 		name = "10分钟加速券",
-		expiration_type = 2,
+		rarity = 3,
 		type = 2,
-		icon = "islandprops/item_speedup_ticket2",
-		desc = "使用后，能加速10分钟的时间，让发展快人一步。（在岛屿开发季I期活动内有效）",
-		speedup_time = 600,
-		id = 20001,
 		duration = 0,
+		speedup_time = 600,
+		desc = "使用后，能加速10分钟的时间，让发展快人一步。（在岛屿开发季I期活动内有效）",
+		expiration_type = 2,
+		id = 20001,
+		icon = "islandprops/item_speedup_ticket2",
 		icon_normal = "props/item_speedup_ticket2",
 		expiration_time = {
 			{
@@ -248,54 +248,54 @@ pg.base.island_speedup_ticket = {}
 		}
 	}
 	pg.base.island_speedup_ticket[20002] = {
-		rarity = 3,
 		name = "10分钟加速券",
+		rarity = 3,
 		expiration_time = "",
 		type = 2,
-		expiration_type = 1,
-		icon = "islandprops/item_speedup_ticket2",
-		desc = "使用后，能加速10分钟的时间，让发展快人一步。（该加速券有效期为7天）",
-		speedup_time = 600,
-		id = 20002,
 		duration = 7,
+		speedup_time = 600,
+		desc = "使用后，能加速10分钟的时间，让发展快人一步。（该加速券有效期为7天）",
+		expiration_type = 1,
+		id = 20002,
+		icon = "islandprops/item_speedup_ticket2",
 		icon_normal = "props/item_speedup_ticket2"
 	}
 	pg.base.island_speedup_ticket[20003] = {
-		rarity = 3,
 		name = "10分钟加速券",
+		rarity = 3,
 		expiration_time = "",
 		type = 2,
-		expiration_type = 1,
-		icon = "islandprops/item_speedup_ticket2",
-		desc = "使用后，能加速10分钟的时间，让发展快人一步。（该加速券有效期为3天）",
-		speedup_time = 600,
-		id = 20003,
 		duration = 3,
+		speedup_time = 600,
+		desc = "使用后，能加速10分钟的时间，让发展快人一步。（该加速券有效期为3天）",
+		expiration_type = 1,
+		id = 20003,
+		icon = "islandprops/item_speedup_ticket2",
 		icon_normal = "props/item_speedup_ticket2"
 	}
 	pg.base.island_speedup_ticket[20004] = {
-		rarity = 3,
 		name = "10分钟加速券",
+		rarity = 3,
 		expiration_time = "",
 		type = 2,
-		expiration_type = 1,
-		icon = "islandprops/item_speedup_ticket2",
-		desc = "使用后，能加速10分钟的时间，让发展快人一步。（该加速券有效期为2天）",
-		speedup_time = 600,
-		id = 20004,
 		duration = 2,
+		speedup_time = 600,
+		desc = "使用后，能加速10分钟的时间，让发展快人一步。（该加速券有效期为2天）",
+		expiration_type = 1,
+		id = 20004,
+		icon = "islandprops/item_speedup_ticket2",
 		icon_normal = "props/item_speedup_ticket2"
 	}
 	pg.base.island_speedup_ticket[20005] = {
-		rarity = 3,
 		name = "10分钟加速券",
-		expiration_type = 2,
+		rarity = 3,
 		type = 2,
-		icon = "islandprops/item_speedup_ticket2",
-		desc = "使用后，能加速10分钟的时间，让发展快人一步。（在岛屿开发季II期活动内有效）",
-		speedup_time = 600,
-		id = 20005,
 		duration = 0,
+		speedup_time = 600,
+		desc = "使用后，能加速10分钟的时间，让发展快人一步。（在岛屿开发季II期活动内有效）",
+		expiration_type = 2,
+		id = 20005,
+		icon = "islandprops/item_speedup_ticket2",
 		icon_normal = "props/item_speedup_ticket2",
 		expiration_time = {
 			{
@@ -311,15 +311,15 @@ pg.base.island_speedup_ticket = {}
 		}
 	}
 	pg.base.island_speedup_ticket[20006] = {
-		rarity = 3,
 		name = "10分钟加速券",
-		expiration_type = 2,
+		rarity = 3,
 		type = 2,
-		icon = "islandprops/item_speedup_ticket2",
-		desc = "使用后，能加速10分钟的时间，让发展快人一步。（在岛屿开发季II期活动内有效）",
-		speedup_time = 600,
-		id = 20006,
 		duration = 0,
+		speedup_time = 600,
+		desc = "使用后，能加速10分钟的时间，让发展快人一步。（在岛屿开发季II期活动内有效）",
+		expiration_type = 2,
+		id = 20006,
+		icon = "islandprops/item_speedup_ticket2",
 		icon_normal = "props/item_speedup_ticket2",
 		expiration_time = {
 			{
@@ -335,15 +335,15 @@ pg.base.island_speedup_ticket = {}
 		}
 	}
 	pg.base.island_speedup_ticket[20007] = {
-		rarity = 3,
 		name = "10分钟加速券",
-		expiration_type = 2,
+		rarity = 3,
 		type = 2,
-		icon = "islandprops/item_speedup_ticket2",
-		desc = "使用后，能加速10分钟的时间，让发展快人一步。（在岛屿开发季IV期活动内有效）",
-		speedup_time = 600,
-		id = 20007,
 		duration = 0,
+		speedup_time = 600,
+		desc = "使用后，能加速10分钟的时间，让发展快人一步。（在岛屿开发季IV期活动内有效）",
+		expiration_type = 2,
+		id = 20007,
+		icon = "islandprops/item_speedup_ticket2",
 		icon_normal = "props/item_speedup_ticket2",
 		expiration_time = {
 			{
@@ -359,15 +359,15 @@ pg.base.island_speedup_ticket = {}
 		}
 	}
 	pg.base.island_speedup_ticket[20008] = {
-		rarity = 3,
 		name = "10分钟加速券",
-		expiration_type = 2,
+		rarity = 3,
 		type = 2,
-		icon = "islandprops/item_speedup_ticket2",
-		desc = "使用后，能加速10分钟的时间，让发展快人一步。（在岛屿开发季V期活动内有效）",
-		speedup_time = 600,
-		id = 20008,
 		duration = 0,
+		speedup_time = 600,
+		desc = "使用后，能加速10分钟的时间，让发展快人一步。（在岛屿开发季V期活动内有效）",
+		expiration_type = 2,
+		id = 20008,
+		icon = "islandprops/item_speedup_ticket2",
 		icon_normal = "props/item_speedup_ticket2",
 		expiration_time = {
 			{
@@ -383,15 +383,15 @@ pg.base.island_speedup_ticket = {}
 		}
 	}
 	pg.base.island_speedup_ticket[30001] = {
-		rarity = 4,
 		name = "60分钟加速券",
-		expiration_type = 2,
+		rarity = 4,
 		type = 3,
-		icon = "islandprops/item_speedup_ticket3",
-		desc = "使用后，能加速60分钟的时间，让发展快人一步。（在岛屿开发季I期活动内有效）",
-		speedup_time = 3600,
-		id = 30001,
 		duration = 0,
+		speedup_time = 3600,
+		desc = "使用后，能加速60分钟的时间，让发展快人一步。（在岛屿开发季I期活动内有效）",
+		expiration_type = 2,
+		id = 30001,
+		icon = "islandprops/item_speedup_ticket3",
 		icon_normal = "props/item_speedup_ticket3",
 		expiration_time = {
 			{
@@ -407,54 +407,54 @@ pg.base.island_speedup_ticket = {}
 		}
 	}
 	pg.base.island_speedup_ticket[30002] = {
-		rarity = 4,
 		name = "60分钟加速券",
+		rarity = 4,
 		expiration_time = "",
 		type = 3,
-		expiration_type = 1,
-		icon = "islandprops/item_speedup_ticket3",
-		desc = "使用后，能加速60分钟的时间，让发展快人一步。（该加速券有效期为7天）",
-		speedup_time = 3600,
-		id = 30002,
 		duration = 7,
+		speedup_time = 3600,
+		desc = "使用后，能加速60分钟的时间，让发展快人一步。（该加速券有效期为7天）",
+		expiration_type = 1,
+		id = 30002,
+		icon = "islandprops/item_speedup_ticket3",
 		icon_normal = "props/item_speedup_ticket3"
 	}
 	pg.base.island_speedup_ticket[30003] = {
-		rarity = 4,
 		name = "60分钟加速券",
+		rarity = 4,
 		expiration_time = "",
 		type = 3,
-		expiration_type = 1,
-		icon = "islandprops/item_speedup_ticket3",
-		desc = "使用后，能加速60分钟的时间，让发展快人一步。（该加速券有效期为3天）",
-		speedup_time = 3600,
-		id = 30003,
 		duration = 3,
+		speedup_time = 3600,
+		desc = "使用后，能加速60分钟的时间，让发展快人一步。（该加速券有效期为3天）",
+		expiration_type = 1,
+		id = 30003,
+		icon = "islandprops/item_speedup_ticket3",
 		icon_normal = "props/item_speedup_ticket3"
 	}
 	pg.base.island_speedup_ticket[30004] = {
-		rarity = 4,
 		name = "60分钟加速券",
+		rarity = 4,
 		expiration_time = "",
 		type = 3,
-		expiration_type = 1,
-		icon = "islandprops/item_speedup_ticket3",
-		desc = "使用后，能加速60分钟的时间，让发展快人一步。（该加速券有效期为2天）",
-		speedup_time = 3600,
-		id = 30004,
 		duration = 2,
+		speedup_time = 3600,
+		desc = "使用后，能加速60分钟的时间，让发展快人一步。（该加速券有效期为2天）",
+		expiration_type = 1,
+		id = 30004,
+		icon = "islandprops/item_speedup_ticket3",
 		icon_normal = "props/item_speedup_ticket3"
 	}
 	pg.base.island_speedup_ticket[30005] = {
-		rarity = 4,
 		name = "60分钟加速券",
-		expiration_type = 2,
+		rarity = 4,
 		type = 3,
-		icon = "islandprops/item_speedup_ticket3",
-		desc = "使用后，能加速60分钟的时间，让发展快人一步。（在岛屿开发季II期活动内有效）",
-		speedup_time = 3600,
-		id = 30005,
 		duration = 0,
+		speedup_time = 3600,
+		desc = "使用后，能加速60分钟的时间，让发展快人一步。（在岛屿开发季II期活动内有效）",
+		expiration_type = 2,
+		id = 30005,
+		icon = "islandprops/item_speedup_ticket3",
 		icon_normal = "props/item_speedup_ticket3",
 		expiration_time = {
 			{
@@ -470,15 +470,15 @@ pg.base.island_speedup_ticket = {}
 		}
 	}
 	pg.base.island_speedup_ticket[30006] = {
-		rarity = 4,
 		name = "60分钟加速券",
-		expiration_type = 2,
+		rarity = 4,
 		type = 3,
-		icon = "islandprops/item_speedup_ticket3",
-		desc = "使用后，能加速60分钟的时间，让发展快人一步。（在岛屿开发季II期活动内有效）",
-		speedup_time = 3600,
-		id = 30006,
 		duration = 0,
+		speedup_time = 3600,
+		desc = "使用后，能加速60分钟的时间，让发展快人一步。（在岛屿开发季II期活动内有效）",
+		expiration_type = 2,
+		id = 30006,
+		icon = "islandprops/item_speedup_ticket3",
 		icon_normal = "props/item_speedup_ticket3",
 		expiration_time = {
 			{
@@ -494,15 +494,15 @@ pg.base.island_speedup_ticket = {}
 		}
 	}
 	pg.base.island_speedup_ticket[30007] = {
-		rarity = 4,
 		name = "60分钟加速券",
-		expiration_type = 2,
+		rarity = 4,
 		type = 3,
-		icon = "islandprops/item_speedup_ticket3",
-		desc = "使用后，能加速60分钟的时间，让发展快人一步。（在岛屿开发季IV期活动内有效）",
-		speedup_time = 3600,
-		id = 30007,
 		duration = 0,
+		speedup_time = 3600,
+		desc = "使用后，能加速60分钟的时间，让发展快人一步。（在岛屿开发季IV期活动内有效）",
+		expiration_type = 2,
+		id = 30007,
+		icon = "islandprops/item_speedup_ticket3",
 		icon_normal = "props/item_speedup_ticket3",
 		expiration_time = {
 			{
@@ -518,15 +518,15 @@ pg.base.island_speedup_ticket = {}
 		}
 	}
 	pg.base.island_speedup_ticket[30008] = {
-		rarity = 4,
 		name = "60分钟加速券",
-		expiration_type = 2,
+		rarity = 4,
 		type = 3,
-		icon = "islandprops/item_speedup_ticket3",
-		desc = "使用后，能加速60分钟的时间，让发展快人一步。（在岛屿开发季V期活动内有效）",
-		speedup_time = 3600,
-		id = 30008,
 		duration = 0,
+		speedup_time = 3600,
+		desc = "使用后，能加速60分钟的时间，让发展快人一步。（在岛屿开发季V期活动内有效）",
+		expiration_type = 2,
+		id = 30008,
+		icon = "islandprops/item_speedup_ticket3",
 		icon_normal = "props/item_speedup_ticket3",
 		expiration_time = {
 			{

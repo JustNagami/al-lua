@@ -67,16 +67,16 @@ pg.base.dorm3d_gift = {}
 
 ;(function()
 	pg.base.dorm3d_gift[1021001] = {
-		name = "绒兔布偶",
 		display = "粉色的兔子布偶，采用柔软织物填充。抱在怀中十分舒适。",
-		time = "always",
+		name = "绒兔布偶",
 		unlock_dialogue_id = 0,
 		rarity = 2,
-		id = 1021001,
 		shop_id = "",
 		ship_group_id = 0,
-		favor_trigger_id = 1009,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1009,
+		id = 1021001,
 		icon = "dorm3dicon/3Ddrom_everyone_CommonGift3",
 		reply_dialogue_id = {
 			{
@@ -165,15 +165,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[1021002] = {
-		name = "浪漫满分",
 		display = "花束散发着迷人的香气。玫瑰与其它红色为主的花卉彰显着它所代表的热烈与浪漫。",
-		time = "always",
+		name = "浪漫满分",
 		unlock_dialogue_id = 0,
 		rarity = 3,
-		id = 1021002,
 		ship_group_id = 0,
-		favor_trigger_id = 1010,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1010,
+		id = 1021002,
 		icon = "dorm3dicon/3Ddrom_everyone_CommonGift2",
 		reply_dialogue_id = {
 			{
@@ -269,15 +269,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[1021003] = {
-		name = "蛋糕礼盒",
 		display = "礼盒采用精致的包装，内含各种美味的蛋糕。无论是自己享用还是作为礼物，都是非常不错的选择。",
-		time = "always",
+		name = "蛋糕礼盒",
 		unlock_dialogue_id = 0,
 		rarity = 4,
-		id = 1021003,
 		ship_group_id = 0,
-		favor_trigger_id = 1019,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1019,
+		id = 1021003,
 		icon = "dorm3dicon/3Ddrom_everyone_CommonGift1",
 		reply_dialogue_id = {
 			{
@@ -370,15 +370,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[2022001] = {
-		name = "清扫工具箱",
 		display = "整理家居及办公室的必备良品。结实耐用的箱体可保护内部的工具免受损伤。",
-		time = "always",
+		name = "清扫工具箱",
 		unlock_dialogue_id = 10060,
 		rarity = 4,
-		id = 2022001,
 		ship_group_id = 20220,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 2022001,
 		icon = "dorm3dicon/3Ddrom_tianlangxing_FancyGift2",
 		reply_dialogue_id = {
 			{
@@ -402,15 +402,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[2022002] = {
-		name = "茶享套装",
 		display = "经典优雅的皇家茶具套组，清新的蓝白色调令人心旷神怡。\n让每一次品茶都成为一场雅致的享受。",
-		time = "always",
+		name = "茶享套装",
 		unlock_dialogue_id = 10070,
 		rarity = 4,
-		id = 2022002,
 		ship_group_id = 20220,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 2022002,
 		icon = "dorm3dicon/3Ddrom_tianlangxing_FancyGift1",
 		reply_dialogue_id = {
 			{
@@ -434,15 +434,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[2022003] = {
-		name = "《完美女仆守则》 ",
 		display = "作者通过深刻的洞察和生动的案例，详细阐述了成为一名完美女仆所需要具备的修养、技能和心态。\n教导读者如何在日常生活中充分发挥女仆的服侍精神。",
-		time = "always",
+		name = "《完美女仆守则》 ",
 		unlock_dialogue_id = 10080,
 		rarity = 4,
-		id = 2022003,
 		ship_group_id = 20220,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 2022003,
 		icon = "dorm3dicon/3Ddrom_tianlangxing_FancyGift4",
 		reply_dialogue_id = {
 			{
@@ -466,15 +466,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[3022101] = {
-		name = "素色物语 ",
 		display = "纯色设计的制服鞋，鞋型舒适轻盈。\n舒适贴合足底弧度，陪你走过每段时光。",
-		time = "always",
+		name = "素色物语 ",
 		unlock_dialogue_id = 29991,
 		rarity = 4,
-		id = 3022101,
 		ship_group_id = 30221,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 3022101,
 		icon = "dorm3dicon/3Ddrom_nengdai_FancyGift1",
 		reply_dialogue_id = {
 			{
@@ -498,15 +498,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[3022102] = {
-		name = "能量修复仪",
 		display = "修复心灵共振回忆， 探索能量注入动力。",
-		time = "always",
+		name = "能量修复仪",
 		unlock_dialogue_id = 20530,
 		rarity = 4,
-		id = 3022102,
 		ship_group_id = 30221,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 3022102,
 		icon = "dorm3dicon/3Ddrom_nengdai_FancyGift2",
 		reply_dialogue_id = {
 			{
@@ -530,15 +530,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[1990301] = {
-		name = "彩虹心语",
 		display = "绽放着绚丽色彩的可爱画板，仿佛将整个世界浓缩其中，用它绘制的每一笔都交织着纯洁与童真。",
-		time = "always",
+		name = "彩虹心语",
 		unlock_dialogue_id = 30510,
 		rarity = 4,
-		id = 1990301,
 		ship_group_id = 19903,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 1990301,
 		icon = "dorm3dicon/3Ddrom_ankeleiqi_FancyGift1",
 		reply_dialogue_id = {
 			{
@@ -562,15 +562,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[1990302] = {
-		name = "精致画框",
 		display = "波浪般的丝带缠绕上原木画框，色彩与灵感即将在此交汇，让属于她的创作将在此间快乐绽放。 ",
-		time = "always",
+		name = "精致画框",
 		unlock_dialogue_id = 30550,
 		rarity = 4,
-		id = 1990302,
 		ship_group_id = 19903,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 1990302,
 		icon = "dorm3dicon/3Ddrom_ankeleiqi_FancyGift2",
 		reply_dialogue_id = {
 			{
@@ -594,15 +594,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[1051701] = {
-		name = "水晶糖",
 		display = "透明的玻璃罐里，装满了晶莹剔透的彩色糖果。打开罐子，甜蜜的香气扑鼻而来，那是幸福的味道~",
-		time = "always",
+		name = "水晶糖",
 		unlock_dialogue_id = 110541,
 		rarity = 4,
-		id = 1051701,
 		ship_group_id = 10517,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 1051701,
 		icon = "dorm3dicon/3Ddrom_xinzexi_CommonFurniture4",
 		reply_dialogue_id = {
 			{
@@ -626,15 +626,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[1051702] = {
-		name = "炫彩游戏手柄",
 		display = "灵敏的触觉反馈，鲜亮的炫动光芒！\n无论是日常休闲还是激烈对战，都能畅快到底~",
-		time = "always",
+		name = "炫彩游戏手柄",
 		unlock_dialogue_id = 110551,
 		rarity = 4,
-		id = 1051702,
 		ship_group_id = 10517,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 1051702,
 		icon = "dorm3dicon/3Ddrom_xinzexi_PremiumGift2",
 		reply_dialogue_id = {
 			{
@@ -658,15 +658,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[3070701] = {
-		name = "相连的爱意",
 		display = "与心形挂饰相扣的锁链，是简约却蕴含深意的设计。轻轻触摸，那冰凉的金属触感传递来的，是紧扣相连的爱~",
-		time = "always",
+		name = "相连的爱意",
 		unlock_dialogue_id = 120541,
 		rarity = 4,
-		id = 3070701,
 		ship_group_id = 30707,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 3070701,
 		icon = "dorm3dicon/3Ddrom_dafeng_FancyGift1",
 		reply_dialogue_id = {
 			{
@@ -690,15 +690,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[3070702] = {
-		name = "绯红邀约",
 		display = "绯红裙摆如晚霞铺展，黑色蝴蝶已系成心结。期待你指尖抚过，感受那颤动的温热下，藏不住的爱与心意~",
-		time = "always",
+		name = "绯红邀约",
 		unlock_dialogue_id = 120551,
 		rarity = 4,
-		id = 3070702,
 		ship_group_id = 30707,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 3070702,
 		icon = "dorm3dicon/3Ddrom_dafeng_FancyGift2",
 		reply_dialogue_id = {
 			{
@@ -722,15 +722,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[4990501] = {
-		name = "郁金香杯",
 		display = "优雅如晨光中的花苞，郁金香杯的弧度温柔地环绕双手。\n杯身的曲线承载着两个人共享的每一滴记忆，让其都凝结在这份细腻与温柔里。",
-		time = "always",
+		name = "郁金香杯",
 		unlock_dialogue_id = 140541,
 		rarity = 4,
-		id = 4990501,
 		ship_group_id = 49905,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 4990501,
 		icon = "dorm3dicon/3Ddrom_aijier_FancyGift1",
 		reply_dialogue_id = {
 			{
@@ -754,15 +754,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[7990201] = {
-		name = "本能训练器",
 		display = "名为本能训练器的玩具，用一尾布鱼勾住所有的视线。\n每当它如活物般在空中划出弧线，都是在诱惑着被训练者显露出最纯粹的本能。",
-		time = "always",
+		name = "本能训练器",
 		unlock_dialogue_id = 210541,
 		rarity = 4,
-		id = 7990201,
 		ship_group_id = 79902,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 7990201,
 		icon = "dorm3dicon/3Ddrom_naximofu_FancyGift1",
 		reply_dialogue_id = {
 			{
@@ -786,14 +786,14 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[7990261] = {
-		name = "极地渔获抱枕",
 		display = "极地渔获造型的抱枕，手感柔软，抱在怀里十分暖和。\n不管是用来消磨闲暇时光，还是在休息时充当依靠，都很实用。",
-		rarity = 4,
+		name = "极地渔获抱枕",
 		unlock_dialogue_id = 0,
-		id = 7990261,
+		rarity = 4,
 		ship_group_id = 79902,
-		favor_trigger_id = 1099,
 		hide_if_not_owned = 1,
+		favor_trigger_id = 1099,
+		id = 7990261,
 		icon = "dorm3dicon/3Ddrom_naximofu_FancyGift9",
 		reply_dialogue_id = {
 			{
@@ -839,15 +839,15 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[2070701] = {
-		name = "眷恋手记",
 		display = "夹着羽毛笔的手记，每一页都记载着名为“忏悔”的爱意。\n翻开它时，那些被指控为诱惑的行为，其实都是她另类而虔诚的告白。 ",
-		time = "always",
+		name = "眷恋手记",
 		unlock_dialogue_id = 220541,
 		rarity = 4,
-		id = 2070701,
 		ship_group_id = 20707,
-		favor_trigger_id = 1004,
+		time = "always",
 		hide_if_not_owned = 0,
+		favor_trigger_id = 1004,
+		id = 2070701,
 		icon = "dorm3dicon/3Ddrom_yuanchou_FancyGift1",
 		reply_dialogue_id = {
 			{
@@ -871,14 +871,14 @@ pg.base.dorm3d_gift = {}
 		}
 	}
 	pg.base.dorm3d_gift[2070761] = {
-		name = "精致烛台",
 		display = "造型华丽的复古烛台，点亮后烛光温暖柔和，营造出宁静的氛围。\n不管是用来装点房间，还是在夜晚照明，都十分实用。 ",
-		rarity = 4,
+		name = "精致烛台",
 		unlock_dialogue_id = 0,
-		id = 2070761,
+		rarity = 4,
 		ship_group_id = 20707,
-		favor_trigger_id = 1099,
 		hide_if_not_owned = 1,
+		favor_trigger_id = 1099,
+		id = 2070761,
 		icon = "dorm3dicon/3Ddrom_yuanchou_FancyGift9",
 		reply_dialogue_id = {
 			{

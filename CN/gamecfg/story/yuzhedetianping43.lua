@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUZHEDETIANPING43",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUZHEDETIANPING43",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -53,10 +53,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_underheaven_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所有阵营已经一致决定，将本次事件定性为马可波罗在受到仲裁机关影响后而做出的非理性独断行为。",
 			painting = {
 				alpha = 0.3,
@@ -68,12 +68,12 @@ return {
 			}
 		},
 		{
-			actor = 605020,
 			side = 2,
 			bgName = "bg_underheaven_14",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 605020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们的祖国平安无事，重新召开的闭幕式也成功结束。",
 			painting = {
 				alpha = 0.3,
@@ -88,10 +88,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_underheaven_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "总的来说，算是皆大欢喜吧？",
 			painting = {
 				alpha = 0.3,
@@ -145,10 +145,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "维内托，搜寻还是一无所获。",
 			painting = {
 				alpha = 0.3,
@@ -163,10 +163,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……已经这么多天了，要能找到早就该找到了吧？",
 			painting = {
 				alpha = 0.3,
@@ -205,10 +205,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 607020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是——",
 			painting = {
 				alpha = 0.3,
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_14",
 			hidePaintObj = true,
 			say = "通讯结束后，维内托深深叹了一口气。",
@@ -234,10 +234,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_underheaven_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你是在担心找不到她，还是担心真的找到她之后怎么办？",
 			painting = {
 				alpha = 0.3,
@@ -286,8 +286,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_underheaven_14",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -301,10 +301,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_underheaven_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "维内托，有人在找你。",
 			painting = {
 				alpha = 0.3,
@@ -392,8 +392,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_14",
 			hidePaintObj = true,
 			say = "维内托挂断了通讯，然后向着海域中正在执行搜索任务的撒丁舰队下达了命令。",
@@ -441,8 +441,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_14",
 			hidePaintObj = true,
 			say = "维内托如释负重般切断了通讯器，开始进行返航准备。",
@@ -455,10 +455,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_underheaven_14",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……等等，我明明依稀听到了“昏迷”和“保护”之类的词啊？",
 			painting = {
 				alpha = 0.3,

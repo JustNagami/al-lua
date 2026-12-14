@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_161",
-			say = "不夜城·？？？·「女王」的总部大楼",
 			bgm = "story-antarctica-serious",
+			say = "不夜城·？？？·「女王」的总部大楼",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_161",
 			say = "跟随着这位沉默寡言的联络人，抵达了一幢气派的大楼前。",
 			typewriter = {
@@ -25,8 +25,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_161",
 			say = "传说中的黑道的总部，竟然位于城市最繁华的地段之一。",
 			typewriter = {
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_161",
 			say = "然而——",
 			typewriter = {
@@ -69,11 +69,11 @@ return {
 			}
 		},
 		{
-			actor = 701121,
 			side = 2,
 			bgName = "star_level_bg_161",
 			factiontag = "艺术家",
 			dir = 1,
+			actor = 701121,
 			nameColor = "#A9F548FF",
 			say = "什么？",
 			painting = {
@@ -86,11 +86,11 @@ return {
 			}
 		},
 		{
-			actor = 701121,
 			side = 2,
 			bgName = "star_level_bg_161",
 			factiontag = "艺术家",
 			dir = 1,
+			actor = 701121,
 			nameColor = "#A9F548FF",
 			say = "这和说好的不一样吧？",
 			painting = {
@@ -115,11 +115,11 @@ return {
 			}
 		},
 		{
-			actor = 701121,
 			side = 2,
 			bgName = "star_level_bg_161",
 			factiontag = "艺术家",
 			dir = 1,
+			actor = 701121,
 			nameColor = "#A9F548FF",
 			say = "喂！我可以怀疑你们不怀好意么？",
 			painting = {
@@ -166,8 +166,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
 			say = "跟随着联络人，抵达了女王的办公室。",
 			typewriter = {
@@ -175,17 +175,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -193,8 +193,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
 			say = "推开门，同女王的视线对上的瞬间，便感觉到了一股熟悉的战栗。",
 			typewriter = {
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
 			say = "安眠的记忆仿佛即将苏醒般，情不自禁吐露出那个本该熟悉的名字。",
 			typewriter = {
@@ -219,11 +219,11 @@ return {
 			}
 		},
 		{
-			actor = 705081,
 			side = 2,
 			bgName = "star_level_bg_146",
 			factiontag = "女王",
 			dir = 1,
+			actor = 705081,
 			nameColor = "#FEF15E",
 			say = "很好、很好，想不到你还记得我。",
 			painting = {
@@ -254,11 +254,11 @@ return {
 			}
 		},
 		{
-			actor = 705081,
 			side = 2,
 			bgName = "star_level_bg_146",
 			factiontag = "女王",
 			dir = 1,
+			actor = 705081,
 			nameColor = "#FEF15E",
 			say = "还有几分当年的风采，看来你也没那么容易被打垮，治安者的指挥官。",
 			painting = {
@@ -319,11 +319,11 @@ return {
 			}
 		},
 		{
-			actor = 705081,
 			side = 2,
 			bgName = "star_level_bg_146",
 			factiontag = "女王",
 			dir = 1,
+			actor = 705081,
 			nameColor = "#FEF15E",
 			say = "而且……现在不是还有更伟大的事业在等着我们么？",
 			painting = {
@@ -348,11 +348,11 @@ return {
 			}
 		},
 		{
-			actor = 705081,
 			side = 2,
 			bgName = "star_level_bg_146",
 			factiontag = "女王",
 			dir = 1,
+			actor = 705081,
 			nameColor = "#FEF15E",
 			say = "是的，“我们”。",
 			painting = {
@@ -411,11 +411,11 @@ return {
 			}
 		},
 		{
-			actor = 705081,
 			side = 2,
 			bgName = "star_level_bg_146",
 			factiontag = "女王",
 			dir = 1,
+			actor = 705081,
 			nameColor = "#FEF15E",
 			say = "呵呵……在这座城市，敢于袭击那位“大人物”的势力，可不止有银翼啊，指挥官。",
 			painting = {
@@ -440,11 +440,11 @@ return {
 			}
 		},
 		{
-			actor = 705081,
 			side = 2,
 			bgName = "star_level_bg_146",
 			factiontag = "女王",
 			dir = 1,
+			actor = 705081,
 			nameColor = "#FEF15E",
 			say = "哼哼，谁知道呢。",
 			painting = {
@@ -529,11 +529,11 @@ return {
 			}
 		},
 		{
-			actor = 705081,
 			side = 2,
 			bgName = "star_level_bg_146",
 			factiontag = "女王",
 			dir = 1,
+			actor = 705081,
 			nameColor = "#FEF15E",
 			say = "你做你的不夜城领袖，我继续当我的暗面女王，不是挺好？",
 			painting = {
@@ -570,11 +570,11 @@ return {
 			}
 		},
 		{
-			actor = 705081,
 			side = 2,
 			bgName = "star_level_bg_146",
 			factiontag = "女王",
 			dir = 1,
+			actor = 705081,
 			nameColor = "#FEF15E",
 			say = "……你明白的吧，只有这样，这座不夜城的权力才能平衡，那座宏伟的巨塔才不至于被自重压倒。",
 			painting = {
@@ -689,9 +689,9 @@ return {
 			}
 		},
 		{
-			actorName = "？？？？？",
 			side = 2,
 			bgName = "star_level_bg_146",
+			actorName = "？？？？？",
 			nameColor = "#A9F548FF",
 			say = "指挥官，趴下——！",
 			typewriter = {
@@ -699,17 +699,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -722,11 +722,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
-			say = "密集的枪声响了起来，巨大的落地窗上，猛然间布满了蛛网般的裂纹。",
 			soundeffect = "event:/battle/boom2",
+			say = "密集的枪声响了起来，巨大的落地窗上，猛然间布满了蛛网般的裂纹。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -772,8 +772,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_146",
 			say = "紧接着，一枚闪光震撼弹被丢进了“女王”的办公室里。",
 			typewriter = {
@@ -794,8 +794,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "身体似乎被套上了绑带。",
 			typewriter = {
@@ -803,17 +803,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -821,8 +821,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "随之而来的是一股强烈的失重感。",
 			typewriter = {

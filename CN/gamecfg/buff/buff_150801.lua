@@ -6,8 +6,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.015
+				number = -0.015,
+				attr = "injureRatio"
 			}
 		},
 		{
@@ -16,8 +16,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "igniteShorten",
-				number = 2
+				number = 2,
+				attr = "igniteShorten"
 			}
 		}
 	},
@@ -29,8 +29,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.015
+					number = -0.015,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -39,32 +39,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteShorten",
-					number = 2
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "injureRatio",
-					number = -0.018
-				}
-			},
-			{
-				type = "BattleBuffAddAttr",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "igniteShorten",
-					number = 2
+					number = 2,
+					attr = "igniteShorten"
 				}
 			}
 		}
@@ -77,8 +53,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.021
+					number = -0.018,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -87,8 +63,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteShorten",
-					number = 2
+					number = 2,
+					attr = "igniteShorten"
 				}
 			}
 		}
@@ -101,8 +77,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.025
+					number = -0.021,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -111,8 +87,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteShorten",
-					number = 2
+					number = 2,
+					attr = "igniteShorten"
 				}
 			}
 		}
@@ -125,8 +101,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.028
+					number = -0.025,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -135,8 +111,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteShorten",
-					number = 2
+					number = 2,
+					attr = "igniteShorten"
 				}
 			}
 		}
@@ -149,8 +125,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.031
+					number = -0.028,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -159,8 +135,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteShorten",
-					number = 2
+					number = 2,
+					attr = "igniteShorten"
 				}
 			}
 		}
@@ -173,8 +149,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.035
+					number = -0.031,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -183,8 +159,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteShorten",
-					number = 2
+					number = 2,
+					attr = "igniteShorten"
 				}
 			}
 		}
@@ -197,8 +173,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.039
+					number = -0.035,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -207,8 +183,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteShorten",
-					number = 2
+					number = 2,
+					attr = "igniteShorten"
 				}
 			}
 		}
@@ -221,8 +197,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.043
+					number = -0.039,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -231,8 +207,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteShorten",
-					number = 2
+					number = 2,
+					attr = "igniteShorten"
 				}
 			}
 		}
@@ -245,8 +221,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.05
+					number = -0.043,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -255,20 +231,44 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "igniteShorten",
-					number = 2
+					number = 2,
+					attr = "igniteShorten"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = -0.05,
+					attr = "injureRatio"
+				}
+			},
+			{
+				type = "BattleBuffAddAttr",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 2,
+					attr = "igniteShorten"
+				}
+			}
+		}
+	},
 	time = 0,
-	color = "blue",
+	name = "",
+	init_effect = "",
+	id = 150801,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150801,
+	color = "blue",
 	icon = 150800,
 	last_effect = ""
 }

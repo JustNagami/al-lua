@@ -822,10 +822,10 @@ local function var_0_65(arg_26_0, arg_26_1)
 	end)
 
 	local var_26_2 = {
+		b = true,
 		i = true,
-		t = true,
 		m = true,
-		b = true
+		t = true
 	}
 
 	if arg_26_0 and arg_26_0 ~= "" then

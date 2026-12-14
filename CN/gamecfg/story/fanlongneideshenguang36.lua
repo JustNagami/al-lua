@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_147",
+			bgm = "theme-dailyfuture",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "光芒消散后，映入眼帘的是一间明亮的教室。",
-			bgm = "theme-dailyfuture",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "环顾四周，室外的天气一如既往，和煦的微风，晴好的阳光。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "不过室内就——",
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "我在教室内随意走了走，动了动桌椅，敲了敲讲台，可是M女士始终没有出现。",
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
 			say = "终于，我下定决心打算推门离开教室，探索一下教室外面的空间时——",
@@ -142,25 +142,25 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
-			say = "咚咚咚——（敲门声）",
 			soundeffect = "event:/ui/knockdoor1",
+			say = "咚咚咚——（敲门声）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 900479,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_147",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "？？？",
 			side = 2,
+			bgName = "star_level_bg_147",
+			dir = 1,
+			actor = 900479,
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "你好，请问……",
 			typewriter = {
 				speed = 0.05,
@@ -171,10 +171,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_147",
-			actorName = "？？？",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 900479,
-			nameColor = "#A9F548FF",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "……今天是在这里上课么？",
 			typewriter = {
@@ -186,11 +186,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "……？！！！",
 			fontsize = 60,
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "……？！！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -208,10 +208,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_147",
 			hidePaintObj = true,
+			side = 2,
 			say = "眼前推门而入的身影迅速与脑海中的某个印象重叠了起来。",
 			typewriter = {
 				speed = 0.05,
@@ -225,25 +225,25 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_zhedie_1",
-			hidePaintObj = true,
-			actorName = "好人理查德的影像",
-			say = "大家好，我是好人理查德，我所主演的电影《魔方航母遇险记》正在上映中",
 			bgm = "battle-starsea-elec",
+			actorName = "好人理查德的影像",
+			hidePaintObj = true,
+			say = "大家好，我是好人理查德，我所主演的电影《魔方航母遇险记》正在上映中",
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "好人理查德的影像",
+			side = 2,
 			bgName = "bg_zhedie_1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -273,8 +273,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "大厦的广告屏",
+			side = 2,
 			bgName = "bg_zhedie_1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "大厦的广告屏",
+			side = 2,
 			bgName = "bg_zhedie_1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -297,30 +297,30 @@ return {
 			}
 		},
 		{
-			actor = 900327,
-			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#FFC960",
-			say = "老姐，外面的那个该不会是……好人理查德？！",
 			bgm = "theme-camelot",
+			actor = 900327,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
+			say = "老姐，外面的那个该不会是……好人理查德？！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -331,10 +331,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "恐怕是…………可怎么会是她呢………………",
 			typewriter = {
 				speed = 0.05,
@@ -358,10 +358,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "在余烬还在配合安蒂克丝进行实验的时候，零曾经跟我们说过。",
 			typewriter = {
 				speed = 0.05,
@@ -372,10 +372,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "不论如何构建，安蒂克丝都无法准确还原出好人理查德的信息。",
 			typewriter = {
 				speed = 0.05,
@@ -386,10 +386,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "在各个实验场的历史推进中好人理查德也从来没有自然生成过，就好像其存在本身被彻底抹除了一样。",
 			typewriter = {
 				speed = 0.05,
@@ -400,10 +400,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "因此，在理查德事件之后……我们还是第一次见到活着的她……",
 			typewriter = {
 				speed = 0.05,
@@ -414,10 +414,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900326,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "你们是从哪里找到的……？",
 			typewriter = {
 				speed = 0.05,
@@ -428,8 +428,8 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_147",
-			bgm = "theme-dailyfuture",
 			fontsize = 60,
+			bgm = "theme-dailyfuture",
 			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -439,17 +439,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -486,10 +486,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			blackBg = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "眼见的景色在迅速破碎着。",
 			effects = {
 				{
@@ -502,17 +502,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -520,8 +520,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "在彻底陷入黑暗前，我似乎从那个身影的眼中看到了一抹茫然。",
@@ -531,22 +531,22 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 8,
+			blackBg = true,
 			nextBgName = "star_level_bg_542",
 			close = 0,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -558,12 +558,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
-			say = "夜色寂静，熟悉的床面，熟悉的天花板。",
 			bgm = "story-richang-light",
+			say = "夜色寂静，熟悉的床面，熟悉的天花板。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

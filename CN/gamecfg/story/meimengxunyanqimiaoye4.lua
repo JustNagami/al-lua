@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,19 +18,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_665",
-			say = "走进色彩明亮的马戏帐篷，我看到了舞台中央那个巨大的魔术箱。",
 			bgm = "theme-magicalnight-mystic",
+			say = "走进色彩明亮的马戏帐篷，我看到了舞台中央那个巨大的魔术箱。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -166,10 +166,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			factiontag = "普通上班族",
 			say = "好，我试试看。",
 			typewriter = {
@@ -199,10 +199,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			factiontag = "普通上班族",
 			say = "总觉得有陷阱……",
 			typewriter = {
@@ -256,28 +256,28 @@ return {
 			}
 		},
 		{
-			actor = 699012,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 699012,
 			nameColor = "#A9F548FF",
 			say = "咔哒——",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 699012,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 699012,
 			nameColor = "#A9F548FF",
 			say = "霎时间，我的视野便被黑暗所笼罩。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -290,18 +290,18 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "普通上班族",
-			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
 			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			say = "这就是你的魔术？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -329,10 +329,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "普通上班族",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "不如说是把我们俩都困在这里了……",
 			typewriter = {
 				speed = 0.05,
@@ -389,10 +389,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "普通上班族",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "但我们总要抵达明天的。",
 			typewriter = {
 				speed = 0.05,
@@ -417,9 +417,9 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_665",
 			hideRecordIco = true,
 			actor = 699012,
 			nameColor = "#A9F548FF",
@@ -429,9 +429,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = false,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -473,10 +473,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "普通上班族",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（又是这种熟稔的语气……）",
 			typewriter = {
 				speed = 0.05,
@@ -490,10 +490,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "普通上班族",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "算算时间也差不多了，明天还要上班，我也该回家睡觉了。能告诉我马戏团的出口在哪里吗？",
 			typewriter = {
 				speed = 0.05,
@@ -514,28 +514,28 @@ return {
 			}
 		},
 		{
-			actor = 699012,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 699012,
 			nameColor = "#A9F548FF",
 			say = "她牵着我的手带我走到帐篷入口，原先敞开的马戏团大门不知何时已紧紧闭上。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 699012,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 699012,
 			nameColor = "#A9F548FF",
 			say = "紧闭的大门两侧，还分别立着一尊身披重甲的骑士半身像，和一头沉睡着的巨狮。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -562,10 +562,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "普通上班族",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "等等……所以我其实是被你们给关在这里了？",
 			typewriter = {
 				speed = 0.05,
@@ -621,10 +621,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "普通上班族",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "但是征服世界什么的，听起来比加班还累——",
 			typewriter = {
 				speed = 0.05,
@@ -638,10 +638,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "普通上班族",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 699012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "还是此刻比较开心，不是么？",
 			typewriter = {
 				speed = 0.05,
@@ -692,14 +692,14 @@ return {
 			}
 		},
 		{
-			actor = 699012,
 			side = 2,
 			bgName = "star_level_bg_665",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 699012,
 			nameColor = "#A9F548FF",
 			say = "她别过头，小声嘟囔了一句，随即又迅速挺直腰板，恢复了那副神气活现的模样。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -24,12 +24,12 @@ return {
 	desc_get = "",
 	name = "风纪整肃",
 	init_effect = "",
+	id = 111270,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 111270,
+	color = "yellow",
 	icon = 111270,
 	last_effect = ""
 }

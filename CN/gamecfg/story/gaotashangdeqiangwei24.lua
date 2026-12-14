@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#FFC960",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
+			bgm = "theme-glorious-meta",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "伴随着充能进行，蔷薇塔的亮度随之提高。",
-			bgm = "theme-glorious-meta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -19,17 +19,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFC960",
 			side = 2,
+			nameColor = "#FFC960",
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			say = "昏暗的天空被点亮了些许，为这场大战前的茶会增添了别样的风景。",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "格伦威尔·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -60,8 +60,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "格伦威尔·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "光荣·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -84,8 +84,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "光荣·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -96,8 +96,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "格伦威尔·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "光荣·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -144,8 +144,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "光荣·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -156,8 +156,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "光荣·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -168,8 +168,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -180,8 +180,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "格伦威尔·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -209,8 +209,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -221,8 +221,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "光荣·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -233,8 +233,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "格伦威尔·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "格伦威尔·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -257,8 +257,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "格伦威尔·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -269,8 +269,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "格伦威尔·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -281,8 +281,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "格伦威尔·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -293,8 +293,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "格伦威尔·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -305,8 +305,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "格伦威尔·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -317,8 +317,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -329,8 +329,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -341,8 +341,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "光荣·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -353,8 +353,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -365,8 +365,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -377,8 +377,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "光荣·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -389,8 +389,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -401,8 +401,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "光荣·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -416,10 +416,10 @@ return {
 			portrait = 9713010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "黑暗界·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "黑暗界·META",
+			hidePaintObj = true,
 			say = "我的经历没什么可说的……",
 			typewriter = {
 				speed = 0.05,
@@ -430,10 +430,10 @@ return {
 			portrait = 9713010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "黑暗界·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "黑暗界·META",
+			hidePaintObj = true,
 			say = "在激烈的战斗中受伤，在绝境中选择META化……而后得到了伊丽莎白陛下的帮助，将META化状态稳定了下来。",
 			typewriter = {
 				speed = 0.05,
@@ -444,10 +444,10 @@ return {
 			portrait = 9713010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "黑暗界·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "黑暗界·META",
+			hidePaintObj = true,
 			say = "再之后，我就一直跟随陛下战斗至今了。",
 			typewriter = {
 				speed = 0.05,
@@ -458,10 +458,10 @@ return {
 			portrait = 9713010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "黑暗界·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "黑暗界·META",
+			hidePaintObj = true,
 			say = "嗯……我的世界稍微好一些，塞壬没能成功执行终盘清算就被打倒了。",
 			typewriter = {
 				speed = 0.05,
@@ -472,10 +472,10 @@ return {
 			portrait = 9713010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "黑暗界·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "黑暗界·META",
+			hidePaintObj = true,
 			say = "不过猎人比我们都幸运……对吧？",
 			typewriter = {
 				speed = 0.05,
@@ -486,10 +486,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "猎人·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "猎人·META",
+			hidePaintObj = true,
 			say = "怎么突然提到我身上了……",
 			typewriter = {
 				speed = 0.05,
@@ -500,10 +500,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "猎人·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "猎人·META",
+			hidePaintObj = true,
 			say = "嗯，我的世界相当独特。",
 			typewriter = {
 				speed = 0.05,
@@ -514,10 +514,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "猎人·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "猎人·META",
+			hidePaintObj = true,
 			say = "跟随陛下走过的地方越多，越觉得我的世界真是幸运的反常。",
 			typewriter = {
 				speed = 0.05,
@@ -528,10 +528,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "猎人·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "猎人·META",
+			hidePaintObj = true,
 			say = "最初，我所在的世界和这里类似，是一个与塞壬合作共存的地方。",
 			typewriter = {
 				speed = 0.05,
@@ -542,10 +542,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "猎人·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "猎人·META",
+			hidePaintObj = true,
 			say = "而后，X的影响显现，世界各处都出现了拟态物。",
 			typewriter = {
 				speed = 0.05,
@@ -556,10 +556,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "猎人·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "猎人·META",
+			hidePaintObj = true,
 			say = "按照原本正常的轨迹，我们要么经历残酷的战斗最终艰难战胜拟态物，要么最终被拟态物所毁灭。",
 			typewriter = {
 				speed = 0.05,
@@ -570,10 +570,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "猎人·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "猎人·META",
+			hidePaintObj = true,
 			say = "然而在开战后没多久，一位仲裁者出现了。",
 			typewriter = {
 				speed = 0.05,
@@ -584,10 +584,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "猎人·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "猎人·META",
+			hidePaintObj = true,
 			say = "这位仲裁者选择与我们一同对抗拟态物，并成功在拟态物尚未扩散前彻底从我们的世界中清理了出去。",
 			typewriter = {
 				speed = 0.05,
@@ -598,10 +598,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "猎人·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "猎人·META",
+			hidePaintObj = true,
 			say = "再之后，它决定终止我们世界的一切实验流程，撤离实验机关，并将整个实验场从安蒂克丝系统中删除。",
 			typewriter = {
 				speed = 0.05,
@@ -612,10 +612,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "猎人·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "猎人·META",
+			hidePaintObj = true,
 			say = "为了做到这一点，它需要进行一次世界范围内的认知修改，消除所有关于安蒂克丝和X的痕迹。",
 			typewriter = {
 				speed = 0.05,
@@ -626,10 +626,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "猎人·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "猎人·META",
+			hidePaintObj = true,
 			say = "此时，我已经见证了真实，不想再选择无知。",
 			typewriter = {
 				speed = 0.05,
@@ -640,10 +640,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "猎人·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "猎人·META",
+			hidePaintObj = true,
 			say = "于是它同意了带我离开，再之后的事我就什么都想不起来了。",
 			typewriter = {
 				speed = 0.05,
@@ -654,10 +654,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "猎人·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "猎人·META",
+			hidePaintObj = true,
 			say = "我不记得我经历了什么，也忘记了帮忙的仲裁者是谁……",
 			typewriter = {
 				speed = 0.05,
@@ -668,10 +668,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "猎人·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "猎人·META",
+			hidePaintObj = true,
 			say = "……我只记得之后独自游荡在一片荒原中，然后遇到了D小姐和伊丽莎白陛下。",
 			typewriter = {
 				speed = 0.05,
@@ -682,10 +682,10 @@ return {
 			portrait = 9701010,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
-			hidePaintObj = true,
+			actorName = "猎人·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "猎人·META",
+			hidePaintObj = true,
 			say = "之后，我们就一同并肩作战至今了。",
 			typewriter = {
 				speed = 0.05,
@@ -693,8 +693,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "光荣·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -705,8 +705,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -717,8 +717,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "光荣·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -729,8 +729,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "谢菲尔德·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -741,8 +741,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "谢菲尔德·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -753,8 +753,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "谢菲尔德·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -765,8 +765,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "谢菲尔德·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -777,8 +777,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "谢菲尔德·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -789,8 +789,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "光荣·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -801,8 +801,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "光荣·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -813,8 +813,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "光荣·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -825,8 +825,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -837,8 +837,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "光荣·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -849,8 +849,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "伊丽莎白女王·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -861,8 +861,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "光荣·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -873,8 +873,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFC960",
 			side = 2,
+			nameColor = "#FFC960",
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			say = "贵族少女顿了顿，抿了一口茶。",
@@ -884,8 +884,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "光荣·META",
+			side = 2,
 			bgName = "bg_gaotaqiangwei_cg5",
 			hidePaintObj = true,
 			nameColor = "#FFC960",
@@ -896,27 +896,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFC960",
 			side = 2,
-			bgName = "bg_gaotaqiangwei_5",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
+			bgName = "bg_gaotaqiangwei_5",
 			say = "蔷薇塔在此刻迸发出一束直冲天际的光，笼罩在皇家三岛上空百年的阴霾第一次被驱散了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -924,8 +924,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFC960",
 			side = 2,
+			nameColor = "#FFC960",
 			bgName = "bg_gaotaqiangwei_5",
 			hidePaintObj = true,
 			say = "这片土地上的山川河流……不，这片土地上所残存的一切，仿佛都在此刻与蔷薇塔建立了某种联系。",
@@ -935,8 +935,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFC960",
 			side = 2,
+			nameColor = "#FFC960",
 			bgName = "bg_gaotaqiangwei_5",
 			hidePaintObj = true,
 			say = "蔷薇塔，存在于皇家的土地之上。皇家的土地，亦存在于蔷薇塔之中。",
@@ -946,8 +946,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFC960",
 			side = 2,
+			nameColor = "#FFC960",
 			bgName = "bg_gaotaqiangwei_5",
 			hidePaintObj = true,
 			say = "至于贵族少女，则在光芒出现的一瞬间化为光点消散了。",
@@ -960,10 +960,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_5",
-			hidePaintObj = true,
+			nameColor = "#FFC960",
 			actor = 900488,
 			actorName = "格伦威尔··META",
-			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "陛下，光荣小姐她？！",
 			typewriter = {
 				speed = 0.05,
@@ -974,10 +974,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "唉……果然是这样么。",
 			typewriter = {
 				speed = 0.05,
@@ -988,10 +988,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "不用担心，她只是前往蔷薇塔的内部做她该做的事了。",
 			typewriter = {
 				speed = 0.05,
@@ -1002,10 +1002,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……我们也该去做好准备了才是。",
 			typewriter = {
 				speed = 0.05,
@@ -1016,10 +1016,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_gaotaqiangwei_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "走吧，战斗要开始了。",
 			typewriter = {
 				speed = 0.05,

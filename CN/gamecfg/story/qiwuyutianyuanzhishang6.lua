@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_492",
+			bgm = "story-mayrain",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不知不觉间，云朵停在了一处散发着酒香的院落中。",
-			bgm = "story-mayrain",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,17 +22,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -56,10 +56,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "为了完成本日的天原拓展工作，我们还有些准备要做。",
 			typewriter = {
 				speed = 0.05,
@@ -70,10 +70,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:304:近江}——{namecode:304:近江}，指挥官阁已经到了，本次的幻梦石准备好了么？",
 			typewriter = {
 				speed = 0.05,
@@ -84,10 +84,10 @@ return {
 			portrait = 305160,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
+			actorName = "{namecode:304:近江}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:304:近江}",
+			hidePaintObj = true,
 			say = "唔……已经这个时间了么，请诸位稍候哦。",
 			typewriter = {
 				speed = 0.05,
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_492",
 			hidePaintObj = true,
 			say = "片刻之后，一位衣着华丽但神态慵懒的少女乘坐着造型别致的舰装悄然而至。",
@@ -105,17 +105,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -152,10 +152,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，您看上去对我身边的大酒葫芦很感兴趣？",
 			typewriter = {
 				speed = 0.05,
@@ -192,10 +192,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "自然，已全部调试妥当了。诸位请看——",
 			typewriter = {
 				speed = 0.05,
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_492",
 			hidePaintObj = true,
 			say = "名为{namecode:304:近江}的少女轻挥衣袖，一颗台球大小灰色圆球出现在了半空中。",
@@ -230,10 +230,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "既然您能察觉出天域天原与天岩户的不同，那不妨仔细看看这幻梦石，或许能有不一样的发现哦？",
 			typewriter = {
 				speed = 0.05,
@@ -247,9 +247,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_492",
+			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我仔细观察着幻梦石，不知不觉间，原本灰色实心的球体仿佛变为了透明的气泡。",
 			typewriter = {
@@ -265,17 +265,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -283,8 +283,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_492",
 			hidePaintObj = true,
 			say = "气泡之中包裹着云朵，云朵之中又仿佛分布着更加微小的山石与楼阁，就像内含了一小片天原一样。",
@@ -305,10 +305,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官阁下，您所察觉到的就是幻梦石的本质。",
 			typewriter = {
 				speed = 0.05,
@@ -319,10 +319,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这是一种将更高层次的空间经过压缩、提纯与调频后得到的珍贵之物。",
 			typewriter = {
 				speed = 0.05,
@@ -333,10 +333,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_492",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "使用者可以凭自己的想象力将其激发，而后如同筑梦那般尽情雕琢出一片全新的空间。",
 			typewriter = {
 				speed = 0.05,
@@ -383,12 +383,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_492",
 			hidePaintObj = true,
-			say = "滴滴——",
 			soundeffect = "event:/ui/didi",
+			say = "滴滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -398,10 +398,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "海伦娜·META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "海伦娜·META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（为了不被察觉，同步频率花了些时间，现在应该通讯通畅了。）",
 			typewriter = {
@@ -413,10 +413,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "海伦娜·META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "海伦娜·META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（你现在在哪里，宴会结束了么？）",
 			typewriter = {
@@ -454,10 +454,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "海伦娜·META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "海伦娜·META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（天域天原啊，嗯，我知道这片空间的存在，这边的{namecode:83:大和}已经暗戳戳弄了很久了。）",
 			typewriter = {
@@ -482,10 +482,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "海伦娜·META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "海伦娜·META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（你还是没有忘掉那个梦。别担心，实验场β的天域天原，本质上是{namecode:83:大和}所构建的一套精神防护系统。）",
 			typewriter = {
@@ -497,10 +497,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "海伦娜·META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "海伦娜·META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（与你梦到的那个天原之间虽然有些渊源，但技术路线是不同的，你当成只是撞名字了就好。）",
 			typewriter = {
@@ -525,10 +525,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "海伦娜·META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "海伦娜·META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（……幻梦石，那是什么？）",
 			typewriter = {
@@ -537,8 +537,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_492",
 			hidePaintObj = true,
 			say = "我将刚刚从{namecode:302:白凤}那里听到的原理转述给了海伦娜·META，并加上了些许自己的理解。",
@@ -564,10 +564,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "海伦娜·META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "海伦娜·META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（没错，而且要更加高级。）",
 			typewriter = {
@@ -579,10 +579,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "海伦娜·META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "海伦娜·META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（它不光利用了概念，还创造出了一个隶属于“天域天原”的概念集合。）",
 			typewriter = {
@@ -607,10 +607,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "海伦娜·META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "海伦娜·META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（……她不应该有这么厉害。）",
 			typewriter = {
@@ -622,10 +622,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "海伦娜·META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "海伦娜·META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（之前在我调查的时候，{namecode:83:大和}并不是用这种方法修建的天域天原。）",
 			typewriter = {
@@ -663,10 +663,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "海伦娜·META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "海伦娜·META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（……所谓的幻梦石，或许真的与陨石样本有关。）",
 			typewriter = {
@@ -678,10 +678,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_492",
-			nameColor = "#FFC960",
+			actorName = "海伦娜·META",
 			dir = 1,
 			portraitNoise = true,
-			actorName = "海伦娜·META",
+			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（我要去问一下{namecode:39:神通}，稍后联系。）",
 			typewriter = {
@@ -690,8 +690,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_492",
 			hidePaintObj = true,
 			say = "于是，海伦娜·META在短暂连线之后再次离开，我也与{namecode:302:白凤}等人一同前往了下一处区域，正式开始了拓展天域天原的体验之旅。",
@@ -700,17 +700,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

@@ -1,20 +1,20 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "JIDIFENGBAO2",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "JIDIFENGBAO2",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
-			stopbgm = true,
 			bgmDelay = 0.5,
-			say = "远离战场的办公室中，厚厚的墙壁隔绝了外面的风雪。",
 			bgm = "battle-deepecho",
+			stopbgm = true,
+			hidePaintObj = true,
+			say = "远离战场的办公室中，厚厚的墙壁隔绝了外面的风雪。",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -30,8 +30,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			say = "通讯器的灯熄灭了，不过另一端的屏幕此时亮了起来。",
 			typewriter = {
@@ -43,8 +43,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_guild_blue",
-			actor = 702010,
 			dir = 1,
+			actor = 702010,
 			nameColor = "#A9F548FF",
 			say = "在积蓄了这么久的力量之后，行动终于要开始了……",
 			painting = {
@@ -72,8 +72,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_guild_blue",
-			actor = 702010,
 			dir = 1,
+			actor = 702010,
 			nameColor = "#A9F548FF",
 			say = "最后还是没有执行让指挥官同志来指挥的方案？",
 			painting = {
@@ -137,8 +137,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_guild_blue",
-			actor = 702010,
 			dir = 1,
+			actor = 702010,
 			nameColor = "#A9F548FF",
 			say = "一切正常。会场这边维持着日复一日和平与悠闲，没有什么波澜。",
 			painting = {
@@ -154,8 +154,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_guild_blue",
-			actor = 702010,
 			dir = 1,
+			actor = 702010,
 			nameColor = "#A9F548FF",
 			say = "硬要说的话，指挥官同志会来参加闭幕式的消息倒是引发了一阵“小小的骚动“？",
 			painting = {
@@ -195,8 +195,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_guild_blue",
-			actor = 702010,
 			dir = 1,
+			actor = 702010,
 			nameColor = "#A9F548FF",
 			say = "那边的话……貌似在消息传来之前就已经离开博览会会场了。",
 			painting = {
@@ -212,8 +212,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_guild_blue",
-			actor = 702010,
 			dir = 1,
+			actor = 702010,
 			nameColor = "#A9F548FF",
 			say = "事到如今也不可能再折回来，只能说是……非常遗憾。",
 			painting = {
@@ -229,8 +229,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_guild_blue",
-			actor = 702010,
 			dir = 1,
+			actor = 702010,
 			nameColor = "#A9F548FF",
 			say = "不过，现在还是多关心一下眼前的作战吧，{namecode:529:苏维埃同盟}。",
 			painting = {
@@ -258,8 +258,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_guild_blue",
-			actor = 702010,
 			dir = 1,
+			actor = 702010,
 			nameColor = "#A9F548FF",
 			say = "那么，虽然现在我远在撒丁帝国，但还是祝你们旗开得胜，同志。",
 			painting = {
@@ -272,8 +272,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			say = "屏幕闪烁了一下，暗了下去。",
 			typewriter = {
@@ -282,8 +282,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			say = "{namecode:529:苏维埃同盟}在略微沉思之后，接入了战役指挥系统。",
 			typewriter = {
@@ -292,8 +292,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_guild_blue",
 			blackBg = true,
 			say = "而墙外的风雪，仍在呼啸——",

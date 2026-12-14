@@ -23,9 +23,9 @@ function var_0_0.register(arg_1_0)
 		local var_3_2, var_3_3, var_3_4 = arg_1_0:getDockCallbackFuncs(arg_3_1)
 
 		arg_1_0:sendNotification(GAME.GO_SCENE, SCENE.DOCKYARD, {
-			selectedMax = 6,
-			useBlackBlock = true,
 			selectedMin = 1,
+			useBlackBlock = true,
+			selectedMax = 6,
 			ignoredIds = var_3_1,
 			selectedIds = arg_3_1 and arg_3_1.shipIds or {},
 			onShip = var_3_2,

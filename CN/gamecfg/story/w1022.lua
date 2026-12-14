@@ -1,15 +1,15 @@
 return {
-	id = "W1022",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W1022",
+	skipTip = false,
 	scripts = {
 		{
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 900284,
 			dir = 1,
+			actor = 900284,
 			say = "能源模块已就位，设备启动成功，正在分析中……",
 			typewriter = {
 				speed = 0.05,
@@ -24,8 +24,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 900284,
 			dir = 1,
+			actor = 900284,
 			say = "分析成功。已解析的情报能够为舰队的后续作战提供帮助。",
 			typewriter = {
 				speed = 0.05,
@@ -39,9 +39,9 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
+			dir = 1,
 			actor = 900284,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "请选择需要提升的适应性类型：",
 			typewriter = {
 				speed = 0.05,

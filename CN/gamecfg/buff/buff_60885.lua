@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "航空向破甲",
 	time = 5,
+	name = "航空向破甲",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -16,8 +16,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatioByAir",
-				number = 0.1
+				number = 0.1,
+				attr = "injureRatioByAir"
 			}
 		}
 	}

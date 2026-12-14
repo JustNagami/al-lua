@@ -30,12 +30,12 @@ return {
 			}
 		},
 		{
-			actor = 299035,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299035,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "不陪我玩个尽兴的话，可是没法离开的哦？",
 			typewriter = {
 				speed = 0.05,
@@ -53,13 +53,13 @@ return {
 			}
 		},
 		{
-			actor = 299035,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 299035,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "嘿嘿，太好啦！亲爱的果然最宠我了~",
 			typewriter = {
 				speed = 0.05,
@@ -69,11 +69,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 2,
 			actor = 299035,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "工作？哼！",
 			typewriter = {
@@ -84,11 +84,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 2,
 			actor = 299035,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "现在难道还有比“让柴郡开心”更重要的工作吗？",
 			typewriter = {

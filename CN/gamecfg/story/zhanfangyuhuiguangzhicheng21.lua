@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
-			say = "光芒消散后，映入眼帘的是一片惨淡夜色。",
 			bgm = "theme-objectx-spread",
+			say = "光芒消散后，映入眼帘的是一片惨淡夜色。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "空气中弥漫着鲜血与浓烟的气息，耳边传来引擎运转的轰鸣。",
 			typewriter = {
@@ -56,8 +56,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "呜啊啊！你、你这人是从哪儿冒出来的？！鬼魂吗！",
 			painting = {
@@ -70,8 +70,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -94,8 +94,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "什么女王之光号啊？！贝、贝法……快把这个可疑的人从本王的指挥室里赶走！",
 			painting = {
@@ -108,8 +108,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -121,8 +121,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 202120,
 			dir = 1,
+			actor = 202120,
 			nameColor = "#FFC960",
 			say = "遵命，陛下……咳咳。",
 			painting = {
@@ -138,8 +138,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "啊，等等！本王忘了，你原地休息疗伤，不用过来了！本王这边自己能解决！",
 			painting = {
@@ -196,12 +196,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "star_level_bg_504",
 			nameColor = "#5CE6FF",
-			say = "滴——",
 			soundeffect = "event:/ui/noice",
+			say = "滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -229,8 +229,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "……规模与类型。",
 			painting = {
@@ -264,8 +264,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "区区几只V级……这种程度，要是本王的舰队状态良好的话……",
 			painting = {
@@ -281,8 +281,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "……寻找绕行航线，避免无意义的消耗战。",
 			painting = {
@@ -298,8 +298,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 205040,
 			dir = 1,
+			actor = 205040,
 			nameColor = "#5CE6FF",
 			say = "……遵命。",
 			painting = {
@@ -333,8 +333,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9707040,
 			dir = 1,
+			actor = 9707040,
 			nameColor = "#FFC960",
 			say = "V级拟态兽带领的巡逻队我这边也能应付。刚才的战斗中，你的舰队损耗太大，不如交给我好了。",
 			painting = {
@@ -350,8 +350,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "……就算能打穿，也会出现大量死伤者。",
 			painting = {
@@ -367,8 +367,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "……这样好了，本王为你们殿后，其他人利用本王拖延的时间，绕路走。",
 			painting = {
@@ -402,8 +402,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "对于这场大败，本王有无可推卸之责任。",
 			painting = {
@@ -419,8 +419,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "所以至少……让本王做些弥补吧。",
 			painting = {
@@ -472,8 +472,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "………………",
 			painting = {
@@ -489,8 +489,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "两百余艘军舰，一百余艘舰船从港口出发……如今只剩不到三成。",
 			painting = {
@@ -506,8 +506,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "其他战线也大差不差……",
 			painting = {
@@ -523,8 +523,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "这是我们……这么多年来积攒的家底啊……",
 			painting = {
@@ -540,8 +540,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "……本王已经不想再命令任何人去死了。",
 			painting = {
@@ -557,8 +557,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 202120,
 			dir = 1,
+			actor = 202120,
 			nameColor = "#FFC960",
 			say = "……陛下，不可以。",
 			painting = {
@@ -574,8 +574,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 205030,
 			dir = 1,
+			actor = 205030,
 			nameColor = "#5CE6FF",
 			say = "从古至今，皇家海军什么时候有过弃女王于不顾的事？",
 			painting = {
@@ -591,8 +591,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 205030,
 			dir = 1,
+			actor = 205030,
 			nameColor = "#5CE6FF",
 			say = "陛下，您刚才的命令，恕我们无法接受。",
 			painting = {
@@ -734,8 +734,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "………………",
 			painting = {
@@ -748,20 +748,20 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "star_level_bg_504",
 			nameColor = "#5CE6FF",
-			say = "滴——",
 			soundeffect = "event:/ui/noice",
+			say = "滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "通讯器再次响起了，不过这次响起的，不是伊丽莎白的通讯器。",
 			typewriter = {
@@ -773,8 +773,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "助手，太好了，终于联系上你了。",
 			painting = {
@@ -806,8 +806,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "安洁？！！",
 			painting = {
@@ -820,8 +820,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -833,8 +833,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "咦，伊丽莎白你怎么会和助手在一起？",
 			painting = {
@@ -850,8 +850,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "突然出现在本王指挥室内的是你的……助手？",
 			painting = {
@@ -867,8 +867,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "没错哦。",
 			painting = {
@@ -884,8 +884,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "……那就当是这样吧。安洁，理事会情况怎么样？",
 			painting = {
@@ -901,8 +901,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "放心，我们都还安全。一些失散的舰队也陆续返回了撤离点。",
 			painting = {
@@ -918,8 +918,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "如此甚好……",
 			painting = {
@@ -935,8 +935,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "所以，你们也赶紧回来吧。",
 			painting = {
@@ -952,8 +952,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "我们……正在准备进行下一场突围作战。",
 			painting = {
@@ -969,8 +969,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "但是鉴于我们的位置距离后方实在太远，恐怕是凶多吉少了。",
 			painting = {
@@ -986,8 +986,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "……不要放弃，伊丽莎白，希望就在我们身边。",
 			painting = {
@@ -1003,8 +1003,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "接下来的战斗，你可以将舰队指挥权交给助手么？",
 			painting = {
@@ -1020,8 +1020,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "交给这个人……？你确定么？",
 			painting = {
@@ -1037,8 +1037,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "我十分确定，助手一定会带你们脱离困境的。",
 			painting = {
@@ -1054,8 +1054,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "……好吧，我相信你。况且……我本来也必须要听你的命令就是了……",
 			painting = {
@@ -1071,8 +1071,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "呵呵。助手，后续还有一支强力援军在路上，按照你的想法放手去做吧。",
 			painting = {
@@ -1088,8 +1088,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "我等你平安回来。",
 			painting = {
@@ -1116,8 +1116,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "嗯？我怎么了？",
 			painting = {
@@ -1144,8 +1144,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "嗯，不用担心我，我很安全。",
 			painting = {
@@ -1161,8 +1161,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "对了，别忘了，你绝对不能离开浮空舰与X有任何形式的直接接触哦。",
 			painting = {
@@ -1178,8 +1178,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900332,
 			dir = 1,
+			actor = 900332,
 			nameColor = "#5CE6FF",
 			say = "安洁通讯结束。",
 			painting = {
@@ -1228,8 +1228,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 9705040,
 			dir = 1,
+			actor = 9705040,
 			nameColor = "#FFC960",
 			say = "没想到你居然是安洁那么看重的人啊……也好，那就让本王看看你的本事吧。",
 			painting = {
@@ -1340,8 +1340,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "收到命令后，各舰都快速行动起来。",
 			typewriter = {
@@ -1349,17 +1349,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1367,8 +1367,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "我来到甲板上，于半空中眺望着这片阴沉的海域。",
 			typewriter = {
@@ -1377,8 +1377,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "远方，风暴正在凝聚。",
 			typewriter = {
@@ -1387,8 +1387,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "风暴之下，散发着幽蓝色光芒的流体物质漂浮在海中，如同水面上的浮萍。",
 			typewriter = {
@@ -1397,8 +1397,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1415,9 +1415,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1434,9 +1434,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1453,9 +1453,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1472,8 +1472,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1490,9 +1490,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1509,9 +1509,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1528,9 +1528,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1547,9 +1547,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1566,9 +1566,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1585,9 +1585,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1606,8 +1606,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "浮萍之中，更多无法辨认的独立个体爬动着、喧嚣着。",
 			typewriter = {
@@ -1616,8 +1616,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1634,9 +1634,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1653,9 +1653,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1672,9 +1672,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1691,8 +1691,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1709,9 +1709,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1728,9 +1728,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1747,9 +1747,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1766,9 +1766,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1785,9 +1785,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -1804,9 +1804,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1.3

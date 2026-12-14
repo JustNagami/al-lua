@@ -1,18 +1,18 @@
 return {
-	id = "FUYINGYINGHUA25",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "FUYINGYINGHUA25",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
-			say = "拖得太久了，不妙…时间就快到了",
 			bgm = "xinnong-4",
+			actor = 900192,
+			actorName = "？？？",
+			say = "拖得太久了，不妙…时间就快到了",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -23,8 +23,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "“不速之客”转身想要迂回，{namecode:96}一个迅步挡在了她的面前",
 			typewriter = {
 				speed = 0.05,
@@ -54,8 +54,8 @@ return {
 			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actorName = "？？？",
 			say = "明镜止水——",
 			typewriter = {
 				speed = 0.05,
@@ -67,8 +67,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "就在{namecode:96}想要抬手阻拦的一瞬间，一股强烈的寒意让她本能地停下了动作",
 			typewriter = {
 				speed = 0.05,
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "下一瞬，眼前的敌人已经从自己的侧身闪过",
 			typewriter = {
 				speed = 0.05,
@@ -93,8 +93,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "只留下驻足在原地彷徨的{namecode:96}",
 			typewriter = {
 				speed = 0.05,

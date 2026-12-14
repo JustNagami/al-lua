@@ -1,17 +1,17 @@
 return {
-	id = "WORLD508G",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD508G",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 900287,
 			nameColor = "#ff5c5c",
 			side = 2,
-			bgm = "battle-arbitrator-type1",
 			dir = 1,
 			say = "XIV立刻压制实验品的后勤舰队。VIII阵型变换。不要给余烬喘息的机会。",
+			bgm = "battle-arbitrator-type1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

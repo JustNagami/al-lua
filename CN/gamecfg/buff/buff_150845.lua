@@ -151,9 +151,9 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 15,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

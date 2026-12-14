@@ -1,20 +1,20 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "WORLD401A",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "WORLD401A",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_talantuo",
-			actor = 605020,
 			dir = 1,
+			bgm = "story-italy",
+			actor = 605020,
 			nameColor = "#a9f548",
 			say = "前方就是塔兰托港了，嗯？这些在港口里飘荡的旗帜......皇家的舰队居然已经先到了么。",
-			bgm = "story-italy",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -27,14 +27,14 @@ return {
 		{
 			expression = 8,
 			side = 2,
+			dir = 1,
 			bgName = "bg_port_talantuo",
 			actor = 605020,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "这还真是...没想到女王陛下已经先到了，接待不周还请恕罪。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -78,8 +78,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_talantuo",
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			nameColor = "#a9f548",
 			say = "陛下您的心情好像不是很好啊，路上发生什么不愉快的事了么？",
 			typewriter = {
@@ -92,11 +92,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "bg_port_talantuo",
-			nameColor = "#ffff4d",
 			dir = 1,
+			actor = 205010,
+			nameColor = "#ffff4d",
 			say = "发生了什么不愉快的事么...........？！你还真问得出来啊！我可是从皇家本岛出发之后，一路先到了圣彼得伯格，然后到了霍尔斯坦，然后到了土伦港，最后才来到你们塔兰托港的！",
 			typewriter = {
 				speed = 0.05,
@@ -108,8 +108,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -230,11 +230,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "bg_port_talantuo",
-			nameColor = "#ffff4d",
 			dir = 1,
+			actor = 205010,
+			nameColor = "#ffff4d",
 			say = "你......！",
 			typewriter = {
 				speed = 0.05,
@@ -246,8 +246,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -259,8 +259,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_talantuo",
-			actor = 205050,
 			dir = 1,
+			actor = 205050,
 			nameColor = "#ffff4d",
 			say = "感谢{namecode:91}阁下指出我们的不足之处，我们一定会着手进行改进，争取让类似白鹰获悉AF详情那样精彩的情报战再发生几次。",
 			typewriter = {
@@ -292,8 +292,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_talantuo",
-			actor = 605020,
 			dir = 1,
+			actor = 605020,
 			nameColor = "#a9f548",
 			say = "唉...你们都冷静一点~这次大家不是都抱有和平的意愿才会齐聚塔兰托的嘛，就不要像这样针锋相对了。",
 			typewriter = {
@@ -309,9 +309,9 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_port_talantuo",
-			actor = 605020,
 			dir = 1,
 			blackBg = true,
+			actor = 605020,
 			nameColor = "#a9f548",
 			say = "{namecode:440}的也在赶来这里的路上，在那之前请各位放宽身心，尽情享受一下撒丁风情吧~",
 			typewriter = {

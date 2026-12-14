@@ -1,35 +1,35 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUZHEDETIANPING38",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUZHEDETIANPING38",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			stopbgm = true,
+			side = 2,
 			bgName = "bg_cccpv2_9",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "？？？·？？？",
 			bgm = "theme-dailyfuture",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "？？？·？？？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_9",
 			hidePaintObj = true,
 			say = "睁开双眼后，面前是一个昏暗的大厅。",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_9",
 			hidePaintObj = true,
 			say = "大厅的布局有些……似曾相识。",
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_9",
 			hidePaintObj = true,
 			say = "海洛芬特站在一旁，轻轻举起权杖。",
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_9",
 			hidePaintObj = true,
 			say = "不过在祂决定发动攻击前，从远方的昏暗中，由远及近传来了两个声音。",
@@ -93,8 +93,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_9",
 			hidePaintObj = true,
 			say = "大厅之中似乎……还有其他人？",
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_9",
 			hidePaintObj = true,
 			say = "海洛芬特放下了权杖，转头看向远方。",
@@ -127,29 +127,29 @@ return {
 			}
 		},
 		{
-			actor = 900307,
 			side = 2,
 			bgName = "bg_cccpv2_9",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900307,
 			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "……鉴于战局日渐僵持的现状，我已经得到了加速研发的命令。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -221,12 +221,12 @@ return {
 			}
 		},
 		{
-			actor = 900308,
+			say = "……第一个？",
 			side = 1,
 			bgName = "bg_cccpv2_9",
-			hidePaintObj = true,
+			actor = 900308,
 			nameColor = "#ffff4d",
-			say = "……第一个？",
+			hidePaintObj = true,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -769,8 +769,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_9",
 			hidePaintObj = true,
 			say = "（…………我怎么看？！）",
@@ -785,8 +785,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_9",
 			hidePaintObj = true,
 			say = "（这里难道不是单纯的……播放记录么？）",
@@ -808,8 +808,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_9",
 			hidePaintObj = true,
 			say = "一旁的海洛芬特也看了过来，似乎在等待着答案。",
@@ -819,8 +819,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_9",
 			hidePaintObj = true,
 			say = "……………………",
@@ -840,8 +840,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_9",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -852,29 +852,29 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
+			actor = 900332,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼哼~我就知道助手和我想的一样。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -882,8 +882,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -920,8 +920,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -932,8 +932,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -944,29 +944,29 @@ return {
 			}
 		},
 		{
-			actor = 900333,
 			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
+			actor = 900333,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不错，真是理性的看法。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1000,8 +1000,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -1025,8 +1025,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_cccpv2_7",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -1037,8 +1037,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "光芒之中，安洁、奥斯塔、海洛芬特与整个空间都消散了。",
@@ -1047,17 +1047,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1065,8 +1065,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "远方出现了一道门。",
@@ -1076,8 +1076,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "一道，似曾相识的门……",
@@ -1087,8 +1087,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_505",
 			hidePaintObj = true,
 			say = "看来，离开的时间到了——",
@@ -1098,13 +1098,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			stopbgm = true,
+			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "眼前，是博览会会场。",
 			bgm = "story-expo-lastday",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "眼前，是博览会会场。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1126,8 +1126,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_13",
 			hidePaintObj = true,
 			say = "准确来说，是笼罩在静谧月色下的博览会会场。",
@@ -1137,8 +1137,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_13",
 			hidePaintObj = true,
 			say = "天空与大地恢复了正常，神的国度，那片承载着马可波罗虚妄的世界消散了。",
@@ -1148,8 +1148,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_13",
 			hidePaintObj = true,
 			say = "此刻是如此宁静，如同无数夜晚中的平凡一夜，如同什么事都未曾发生过一般。",
@@ -1159,8 +1159,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_13",
 			hidePaintObj = true,
 			say = "然而手中传来的重量似乎在无言诉说着，刚才所经历的一切都是真实的。",
@@ -1170,8 +1170,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_13",
 			hidePaintObj = true,
 			say = "鸢尾教国的圣物——圣座冠冕，此刻正静静躺在我的怀中。",
@@ -1181,8 +1181,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_13",
 			hidePaintObj = true,
 			say = "在最后关头所看到的一切以及海洛芬特的突然消失……都与圣座冠冕有关么？",
@@ -1192,8 +1192,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_13",
 			hidePaintObj = true,
 			say = "我无法确定，也没有足够的证据支持我得出任何结论。",
@@ -1203,8 +1203,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_13",
 			hidePaintObj = true,
 			say = "不过通讯器中一次性接入的大量通讯请求似乎宣示着，有另一件迫在眉睫的事需要处理。",
@@ -1214,8 +1214,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_13",
 			hidePaintObj = true,
 			say = "也是……毕竟突然消失了好一阵子。",
@@ -1225,8 +1225,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_13",
 			hidePaintObj = true,
 			say = "博览会的闭幕式……过几天再好好开一次吧。",
@@ -1236,9 +1236,9 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "star_level_bg_1104",
+			stopbgm = true,
 			effects = {
 				{
 					active = true,

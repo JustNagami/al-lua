@@ -1,15 +1,15 @@
 return {
-	id = "WORLD204A",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD204A",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
-			side = 2,
-			bgm = "story-french1",
 			say = "NA海域核心区域外围·皇家主力舰队",
+			side = 2,
+			dir = 1,
+			bgm = "story-french1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -20,10 +20,10 @@ return {
 			}
 		},
 		{
+			say = "轰——————————！",
 			dir = 1,
 			side = 2,
 			soundeffect = "event:/battle/boom2",
-			say = "轰——————————！",
 			flashN = {
 				color = {
 					1,
@@ -86,8 +86,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -189,8 +189,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205010,
 			dir = 1,
+			actor = 205010,
 			say = "哼哼哼，没想到这么快就推进到塞壬家门口了啊，甚至比白鹰舰队还要快一点点，很好，你们做得很出色！",
 			typewriter = {
 				speed = 0.05,
@@ -205,8 +205,8 @@ return {
 			paintingNoise = false,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 204030,
 			dir = 1,
+			actor = 204030,
 			say = "多谢夸奖，陛下。您的工作也已经完成了么？",
 			typewriter = {
 				speed = 0.05,
@@ -221,8 +221,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205010,
 			dir = 1,
+			actor = 205010,
 			say = "虽然经历了点波折吧......不过总算结束了！我们与赤色中轴的NA海域临时停火协议已经签订，协议将于本日下午正式生效。稍后指挥部就会将这个消息告诉每一个人吧。",
 			typewriter = {
 				speed = 0.05,
@@ -236,9 +236,9 @@ return {
 		{
 			paintingNoise = false,
 			side = 2,
+			dir = 1,
 			actor = 204030,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "太好了！因为停火协议的生效，我们可以调动更多的舰队来支持下一步行动了。",
 			typewriter = {
 				speed = 0.05,
@@ -250,8 +250,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -263,8 +263,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205010,
 			dir = 1,
+			actor = 205010,
 			say = "对于海域中乱跑的铁血舰队也暂时不用担心了哦。",
 			typewriter = {
 				speed = 0.05,
@@ -279,8 +279,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205010,
 			dir = 1,
+			actor = 205010,
 			say = "哼，铁血那边也算幸运，还好协议签订的够快，不然那支铁血舰队就要被白鹰主力逮个正着了，算啦算啦~",
 			typewriter = {
 				speed = 0.05,
@@ -295,8 +295,8 @@ return {
 			paintingNoise = false,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205020,
 			dir = 1,
+			actor = 205020,
 			say = "居然完成了这么艰巨的任务，不愧是陛下！",
 			typewriter = {
 				speed = 0.05,
@@ -310,9 +310,9 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
+			dir = 1,
 			actor = 205010,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "哼哼，对于其他人来说也许是不可能完成的任务，对于本王来说小菜一碟啦！",
 			typewriter = {
 				speed = 0.05,
@@ -324,8 +324,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -337,8 +337,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205010,
 			dir = 1,
+			actor = 205010,
 			say = "而且趁着这个机会，本王也对赤色中轴那边的情况好好侦察了一下。",
 			typewriter = {
 				speed = 0.05,
@@ -353,8 +353,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205010,
 			dir = 1,
+			actor = 205010,
 			say = "真没想到重樱真的千里迢迢派遣舰队来NA海域凑热闹了，详细情报之后让谢菲之后发给你们......嗯？",
 			typewriter = {
 				speed = 0.05,
@@ -369,8 +369,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205010,
 			dir = 1,
+			actor = 205010,
 			say = "威尔士呢？",
 			typewriter = {
 				speed = 0.05,
@@ -385,8 +385,8 @@ return {
 			paintingNoise = false,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 204030,
 			dir = 1,
+			actor = 204030,
 			say = "在之前的作战中我们收到了一个白鹰科研舰队的求救信号。威尔士亲王已经同遇难舰队成功汇合，目前正在护送她们返回本岛港口。",
 			typewriter = {
 				speed = 0.05,
@@ -401,8 +401,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205010,
 			dir = 1,
+			actor = 205010,
 			say = "科研舰队......？嗯......？嗯............",
 			typewriter = {
 				speed = 0.05,
@@ -417,8 +417,8 @@ return {
 			paintingNoise = false,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205020,
 			dir = 1,
+			actor = 205020,
 			say = "陛下...？",
 			typewriter = {
 				speed = 0.05,
@@ -433,8 +433,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205010,
 			dir = 1,
+			actor = 205010,
 			say = "没事，本王会调查清楚的，临近决战怎么能这么胡乱分散兵力...你们务必恪守职责，本王现在正带领舰队赶来，之后在前线与你们汇合。",
 			typewriter = {
 				speed = 0.05,
@@ -449,8 +449,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205010,
 			dir = 1,
+			actor = 205010,
 			say = "伊丽莎白通话结束。",
 			typewriter = {
 				speed = 0.05,
@@ -465,8 +465,8 @@ return {
 			paintingNoise = false,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 204030,
 			dir = 1,
+			actor = 204030,
 			say = "陛下的心情好像突然变差了......",
 			typewriter = {
 				speed = 0.05,

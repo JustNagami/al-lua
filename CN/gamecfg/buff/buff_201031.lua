@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024瑞凤活动 我方支援弹幕 天晴浪高",
 	time = 0,
+	name = "2024瑞凤活动 我方支援弹幕 天晴浪高",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -16,8 +16,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = 500
+				number = 500,
+				attr = "attackRating"
 			}
 		},
 		{
@@ -27,8 +27,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = 500
+				number = 500,
+				attr = "dodgeRate"
 			}
 		}
 	}

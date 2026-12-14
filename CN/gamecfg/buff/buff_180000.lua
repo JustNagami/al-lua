@@ -6,8 +6,8 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				skill_id = 180000,
 				minWeaponNumber = 1,
+				skill_id = 180000,
 				check_weapon = true,
 				label = {
 					"CL",
@@ -42,8 +42,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				skill_id = 180003,
 				target = "TargetSelf",
+				skill_id = 180003,
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -74,14 +74,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 180000,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 180000,
+	color = "red",
 	icon = 190000,
 	last_effect = ""
 }

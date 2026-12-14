@@ -9,10 +9,10 @@ var_0_0.TRIGGER_TYPE = {
 	STORY_BRANCH = 5
 }
 var_0_0.NODE_TYPE = {
-	NORMAL = 1,
-	EVENT = 2,
+	BATTLE = 3,
 	LOCATION = 4,
-	BATTLE = 3
+	NORMAL = 1,
+	EVENT = 2
 }
 var_0_0.REPEATABLE_KEY = "repeatable"
 

@@ -1,35 +1,35 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUZHEDETIANPING24",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUZHEDETIANPING24",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			stopbgm = true,
+			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "伴随着马可波罗王座的坠落，世界也在转瞬间发生了巨变。",
 			bgm = "theme-thehierophantV",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "伴随着马可波罗王座的坠落，世界也在转瞬间发生了巨变。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_6",
 			hidePaintObj = true,
 			say = "在紫色光幕的笼罩下，目所能及的每一张面庞上写满了震惊与不安。",
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_6",
 			hidePaintObj = true,
 			say = "很明显，马可波罗突如其来的落败并不代表着事件的结束。",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_6",
 			hidePaintObj = true,
 			say = "黑暗之中，正在孕育着某种更大的危险。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_underheaven_6",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -120,12 +120,12 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你是……维希教廷的克莱蒙梭？",
 			painting = {
 				alpha = 0.3,
@@ -178,10 +178,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "真没想到会发生这种事，实在是太令人遗憾了。",
 			painting = {
 				alpha = 0.3,
@@ -193,12 +193,12 @@ return {
 			}
 		},
 		{
-			actor = 702020,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "说得像事不关己一样。",
 			painting = {
 				alpha = 0.3,
@@ -210,12 +210,12 @@ return {
 			}
 		},
 		{
-			actor = 702020,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不光是马可波罗，你跟这件事也脱不开关系哦。",
 			painting = {
 				alpha = 0.3,
@@ -227,12 +227,12 @@ return {
 			}
 		},
 		{
-			actor = 702020,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "之前我们被迪洛伊袭击的时候，你可是直接把舰队调走了。",
 			painting = {
 				alpha = 0.3,
@@ -244,12 +244,12 @@ return {
 			}
 		},
 		{
-			actor = 702020,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "更何况那些来袭的敌人里，也包括不少隶属于你审判庭的量产型呢！",
 			painting = {
 				alpha = 0.3,
@@ -261,12 +261,12 @@ return {
 			}
 		},
 		{
-			actor = 107090,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "水星纪念小姐的质疑很合理，请向我们给出一个合理解释，克莱蒙梭。",
 			painting = {
 				alpha = 0.3,
@@ -300,10 +300,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯~倒是个不错的名字。",
 			painting = {
 				alpha = 0.3,
@@ -361,10 +361,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "临时调离舰队是因为形势所迫。",
 			painting = {
 				alpha = 0.3,
@@ -398,10 +398,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "其实她们是被我派去执行摧毁马可波罗王座的任务了。",
 			painting = {
 				alpha = 0.3,
@@ -451,12 +451,12 @@ return {
 			}
 		},
 		{
-			actor = 107090,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "也就是说……你之前就知道马可波罗的计划，然后一直在演戏配合她……",
 			painting = {
 				alpha = 0.3,
@@ -468,12 +468,12 @@ return {
 			}
 		},
 		{
-			actor = 107090,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "直到最后时刻打出反戈一击？",
 			painting = {
 				alpha = 0.3,
@@ -488,10 +488,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是啊，我一直在用演技配合她，直到不必再演戏的那一刻到来为止。",
 			painting = {
 				alpha = 0.3,
@@ -506,10 +506,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "击落王座的那一下难道不漂亮么？",
 			painting = {
 				alpha = 0.3,
@@ -524,10 +524,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "漂亮倒是漂亮……只是那台金色机甲究竟什么？",
 			painting = {
 				alpha = 0.3,
@@ -542,10 +542,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "和那些迪洛伊有什么关系？",
 			painting = {
 				alpha = 0.3,
@@ -560,10 +560,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那个啊，我称之为审判型机甲。",
 			painting = {
 				alpha = 0.3,
@@ -578,10 +578,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "虽然是利用马可波罗的力量诞生的，不过不用担心，我对它有绝对的控制权哦。",
 			painting = {
 				alpha = 0.3,
@@ -663,10 +663,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "就算我比诸位早一些知道马可波罗的计划，你们也已经看到了，拥有力量的她能做到多么夸张的事。",
 			painting = {
 				alpha = 0.3,
@@ -681,10 +681,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "在她小心防范的状态下，我又能做什么事呢？",
 			painting = {
 				alpha = 0.3,
@@ -718,10 +718,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……三言两语讲不清楚。",
 			painting = {
 				alpha = 0.3,
@@ -736,10 +736,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这些等我们见面之后当面谈吧，我已经在赶去会场的路上了。",
 			painting = {
 				alpha = 0.3,
@@ -757,8 +757,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_6",
 			hidePaintObj = true,
 			say = "侦察情报显示，土伦港的维希教廷舰队依然在苦战中。",
@@ -768,8 +768,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_6",
 			hidePaintObj = true,
 			say = "前往营救的皇家直布罗陀舰队则因为路上遭遇到的敌军阻碍行进迟缓。",
@@ -779,8 +779,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_6",
 			hidePaintObj = true,
 			say = "既然克莱蒙梭已经决定加入作战，不知道她那边有没有别的救援方法。",
@@ -812,10 +812,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过请放心，既然早就已经做好了粉碎马可波罗阴谋的决定，我也不可能在本土毫无准备。",
 			painting = {
 				alpha = 0.3,
@@ -849,10 +849,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "至于皇家的直布罗陀舰队，接下来不如让她们……这个也一会当面聊好了。",
 			painting = {
 				alpha = 0.3,
@@ -883,8 +883,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_underheaven_6",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -898,10 +898,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "自顾自挂了……真是个我行我素的人。",
 			painting = {
 				alpha = 0.3,
@@ -913,12 +913,12 @@ return {
 			}
 		},
 		{
-			actor = 107090,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是啊……比{namecode:427}还要我行我素的人实在少见。",
 			painting = {
 				alpha = 0.3,
@@ -930,8 +930,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_underheaven_6",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -942,12 +942,12 @@ return {
 			}
 		},
 		{
-			actor = 102160,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "通讯器又响了……难道是忘了什么事要说？",
 			painting = {
 				alpha = 0.3,
@@ -959,12 +959,12 @@ return {
 			}
 		},
 		{
-			actor = 107090,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 107090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不太像，之前她将通讯接入的时候可没有礼貌征求过我们的播放许可。",
 			painting = {
 				alpha = 0.3,
@@ -985,10 +985,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这里是黎塞留。",
 			painting = {
 				alpha = 0.3,
@@ -1022,10 +1022,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不用担心，我刚刚已经带领自由鸢尾主力舰队抵达土伦。",
 			painting = {
 				alpha = 0.3,
@@ -1056,8 +1056,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_6",
 			hidePaintObj = true,
 			say = "发来通讯的……居然是黎塞留？",
@@ -1080,10 +1080,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这个说来有些话长。",
 			painting = {
 				alpha = 0.3,
@@ -1117,10 +1117,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "在清点要塞的资源时，我们发现此处是一处审判庭的秘密研究所，主要负责对于塞壬科技的研究。",
 			painting = {
 				alpha = 0.3,
@@ -1154,10 +1154,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "审判庭将这个设备称为“门扉”，而将这个网络称为「门扉网络」。",
 			painting = {
 				alpha = 0.3,
@@ -1210,10 +1210,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这也就是塞壬与塞壬的舰队能够一直神出鬼没发起攻击的原因。",
 			painting = {
 				alpha = 0.3,
@@ -1247,10 +1247,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过，门扉网络本身是中性的。",
 			painting = {
 				alpha = 0.3,
@@ -1284,10 +1284,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "然后我们收到了土伦港中正在激战，陆间海中出现重大变故的消息。",
 			painting = {
 				alpha = 0.3,
@@ -1318,8 +1318,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_6",
 			hidePaintObj = true,
 			say = "（既然黎塞留能在圣赫勒拿完好无损的接管审判庭要塞，也就意味着……）",
@@ -1329,8 +1329,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_6",
 			hidePaintObj = true,
 			say = "（黎塞留与审判庭的实权掌控人克莱蒙梭早已在众人的视线之外走到一起了……）",
@@ -1340,8 +1340,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_6",
 			hidePaintObj = true,
 			say = "……如此说来",
@@ -1351,8 +1351,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_6",
 			hidePaintObj = true,
 			say = "克莱蒙梭先是假意配合马可波罗，然后在关键时刻打出反戈一击的行动也是与你提前商量好的？",
@@ -1384,10 +1384,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "噢……我想起来了。",
 			painting = {
 				alpha = 0.3,
@@ -1402,10 +1402,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "对的，没错。克莱蒙梭在行动之前向我告知了计划，并得到了我的同意。",
 			painting = {
 				alpha = 0.3,
@@ -1439,10 +1439,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "在面对威胁欧罗巴，甚至威胁整个世界安全的危机面前，自然会选择齐心协力。",
 			painting = {
 				alpha = 0.3,
@@ -1466,12 +1466,12 @@ return {
 			}
 		},
 		{
-			actor = 207030,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 207030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔……",
 			painting = {
 				alpha = 0.3,
@@ -1483,12 +1483,12 @@ return {
 			}
 		},
 		{
-			actor = 702010,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官同志，还有各位集结在此的战友们。",
 			painting = {
 				alpha = 0.3,
@@ -1500,12 +1500,12 @@ return {
 			}
 		},
 		{
-			actor = 702010,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不论是克莱蒙梭带领审判庭在关键时刻的反戈一击，还是黎塞留带来的鸢尾主力舰队。",
 			painting = {
 				alpha = 0.3,
@@ -1517,12 +1517,12 @@ return {
 			}
 		},
 		{
-			actor = 702010,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "对于陆间海此刻的战局来说都是宝贵又及时的支援。",
 			painting = {
 				alpha = 0.3,
@@ -1534,12 +1534,12 @@ return {
 			}
 		},
 		{
-			actor = 702010,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "两鸢尾加起来的舰队实力依然强大，她们对于现状也有着比我们更清楚的了解。",
 			painting = {
 				alpha = 0.3,
@@ -1551,12 +1551,12 @@ return {
 			}
 		},
 		{
-			actor = 702010,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我认为，我们应该抓住这一战局的有利变化，而不是因为不切实际的猜忌耽误时间，让局势恶化下去。",
 			painting = {
 				alpha = 0.3,
@@ -1568,8 +1568,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_6",
 			hidePaintObj = true,
 			say = "阿芙乐尔说的不错。",
@@ -1607,10 +1607,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不好……敌人的增援到了。",
 			painting = {
 				alpha = 0.3,
@@ -1644,10 +1644,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不用担心，指挥官。会场这边我已经全权委托给克莱蒙梭负责了。",
 			painting = {
 				alpha = 0.3,
@@ -1662,10 +1662,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我相信，她一定有一个计划的——",
 			painting = {
 				alpha = 0.3,

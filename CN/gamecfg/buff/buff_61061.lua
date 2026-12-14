@@ -1,7 +1,7 @@
 return {
-	time = 20,
 	name = "",
 	init_effect = "jinengchufared",
+	time = 20,
 	picture = "",
 	desc = "伤害、受伤提高",
 	stack = 1,
@@ -23,8 +23,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.01
+				number = 0.01,
+				attr = "injureRatio"
 			}
 		},
 		{
@@ -34,8 +34,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.03
+				number = 0.03,
+				attr = "damageRatioBullet"
 			}
 		}
 	}

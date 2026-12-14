@@ -1,23 +1,23 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "FUXIANGXIANZUOZHAN24",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "FUXIANGXIANZUOZHAN24",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 403030,
-			side = 2,
 			bgName = "bg_fuxiangxian_2",
-			nameColor = "#a9f548",
+			side = 2,
 			dir = 1,
 			bgmDelay = 1,
-			say = "终于来了么………………",
 			bgm = "xinnong-2",
+			actor = 403030,
+			nameColor = "#a9f548",
+			say = "终于来了么………………",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -42,9 +42,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_fuxiangxian_2",
+			dir = 1,
 			say = "伴随着轰鸣声，遮天蔽日的机群从远方出现了。在机群之中，除了铁血飞机之外，更多的是散发着诡异光芒的塞壬飞机。",
 			typewriter = {
 				speed = 0.05,
@@ -88,9 +88,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_fuxiangxian_2",
+			dir = 1,
 			say = "不过，机群之内正在发生连续不断的爆炸。虽然一分一秒的逼近着目标区域，但是爆炸声也变得愈发密集。",
 			typewriter = {
 				speed = 0.05,
@@ -150,11 +150,11 @@ return {
 			}
 		},
 		{
-			actor = 403030,
 			side = 2,
 			bgName = "bg_fuxiangxian_2",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 403030,
+			nameColor = "#a9f548",
 			say = "这里是…铁血的主场！如果是这样的话你要怎么办！",
 			effects = {
 				{
@@ -172,11 +172,11 @@ return {
 			}
 		},
 		{
-			actor = 403030,
 			side = 2,
 			bgName = "bg_fuxiangxian_2",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 403030,
+			nameColor = "#a9f548",
 			say = "{namecode:474}，你还在指定位置吧！",
 			dialogShake = {
 				speed = 0.09,
@@ -196,8 +196,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_fuxiangxian_2",
-			actor = 408100,
 			dir = 1,
+			actor = 408100,
 			nameColor = "#a9f548",
 			say = "这里是{namecode:474}~目前仍然在指定位置待机中，要重启控制设备么？",
 			effects = {
@@ -219,8 +219,8 @@ return {
 			paintingNoise = false,
 			side = 2,
 			bgName = "bg_fuxiangxian_2",
-			actor = 403030,
 			dir = 1,
+			actor = 403030,
 			nameColor = "#a9f548",
 			say = "入侵塞壬是电子战特化型，应该已经对于中央控制设备采取对策了。计划变更，你立刻把面前的控制设备给炸了！",
 			typewriter = {
@@ -236,8 +236,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_fuxiangxian_2",
-			actor = 408100,
 			dir = 1,
+			actor = 408100,
 			nameColor = "#a9f548",
 			say = "哎、哎？！！炸……炸了？！！！要是炸了以后怎么办啊！",
 			typewriter = {
@@ -250,8 +250,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -263,8 +263,8 @@ return {
 			paintingNoise = false,
 			side = 2,
 			bgName = "bg_fuxiangxian_2",
-			actor = 403030,
 			dir = 1,
+			actor = 403030,
 			nameColor = "#a9f548",
 			say = "情况紧急，炸了再说。",
 			typewriter = {
@@ -328,8 +328,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_fuxiangxian_2",
-			actor = 408100,
 			dir = 1,
+			actor = 408100,
 			nameColor = "#a9f548",
 			say = "是！我明白了！现在开始进行攻击准备，{namecode:474}通讯结束！",
 			typewriter = {
@@ -345,9 +345,9 @@ return {
 			paintingNoise = false,
 			side = 2,
 			bgName = "bg_fuxiangxian_2",
-			actor = 403030,
 			dir = 1,
 			blackBg = true,
+			actor = 403030,
 			nameColor = "#a9f548",
 			say = "就当是迟来多时的回应，至少让我为这边的事情画上句号吧……",
 			typewriter = {

@@ -2,8 +2,8 @@ local var_0_0 = class("TargetItem", import("view.miniGame.gameView.RyzaMiniGame.
 local var_0_1 = {
 	hp1 = "4",
 	speed = "3",
-	power = "2",
 	spirit = "6",
+	power = "2",
 	bomb = "1",
 	hp2 = "5"
 }

@@ -1,8 +1,8 @@
 return {
-	id = 201496,
-	name = "2025马塞纳活动 剧情战 舰炮齐射",
 	cd = 0,
+	name = "2025马塞纳活动 剧情战 舰炮齐射",
 	painting = "gangqu",
+	id = 201496,
 	effect_list = {
 		{
 			target_choise = "TargetNil",
@@ -11,8 +11,8 @@ return {
 				emitter = "BattleBulletEmitter",
 				weapon_id = 3306001,
 				attack_attribute_convert = {
-					attr_type = "fleetGS",
 					A = 200,
+					attr_type = "fleetGS",
 					B = 200
 				}
 			}

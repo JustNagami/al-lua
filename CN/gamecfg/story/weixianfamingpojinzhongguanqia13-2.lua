@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "story-richang-refreshing",
 			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
+			bgm = "story-richang-refreshing",
 			nameColor = "#A9F548FF",
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "激烈交火的战场上，菈菈正不断灵巧地闪躲着敌人的攻击，向着敌人腹地冲去。",
 			typewriter = {
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "虽然菈菈有着超凡的身体素质，再加上性能强大的舰装，但还是逐渐陷入被动之中。",
 			typewriter = {
@@ -95,8 +95,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 11100040,
 			dir = 1,
+			actor = 11100040,
 			nameColor = "#A9F548FF",
 			say = "菈菈公主！",
 			typewriter = {
@@ -105,8 +105,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "虽然金色暗影等众人紧随菈菈身后掩护着，但是菈菈还是在敌方火力的压制下停了下来。",
 			typewriter = {
@@ -175,11 +175,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "轰——————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -225,8 +225,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "就在这时，远处的海上又传来了新的密集炮火声——援军加入了战场。",
 			typewriter = {
@@ -260,8 +260,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "钢铁护卫·HARUNA",
+			side = 2,
 			bgName = "star_level_bg_504",
 			nameColor = "#FF9B93",
 			say = "……",
@@ -271,8 +271,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "tolove_renxing04",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -291,8 +291,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "天翼先锋·YUI",
+			side = 2,
 			bgName = "star_level_bg_504",
 			nameColor = "#FF9B93",
 			say = "……",
@@ -302,8 +302,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 1000,
 					name = "tolove_renxing02",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -322,8 +322,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "面对增援，春菜与唯的复制体缓缓出现了。",
 			typewriter = {
@@ -332,8 +332,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "它们的身上与舰装，散发着令人胆寒的强大能量波动。",
 			typewriter = {
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "就在这时，菈菈像是突然想到了什么，连忙查看起超级游戏制作机的状态。",
 			typewriter = {
@@ -465,8 +465,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "话音刚落，菈菈等人身上的舰装突然输出功率大幅减少了。",
 			typewriter = {
@@ -490,8 +490,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 11100020,
 			dir = 1,
+			actor = 11100020,
 			nameColor = "#A9F548FF",
 			say = "这也是超级游戏制作机搞的鬼吗？也太过分了吧——！",
 			typewriter = {
@@ -500,8 +500,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -536,11 +536,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "轰——————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -625,8 +625,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 11100040,
 			dir = 1,
+			actor = 11100040,
 			nameColor = "#A9F548FF",
 			say = "菈菈公主，快走……",
 			typewriter = {
@@ -635,8 +635,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 1,
 					dur = 1,
 					x = 2500
@@ -644,8 +644,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			say = "金色暗影也冲向了战斗一线。",
 			typewriter = {
@@ -654,11 +654,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
-			say = "轰——————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -707,8 +707,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 11100010,
 			dir = 1,
+			actor = 11100010,
 			nameColor = "#A9F548FF",
 			say = "小暗……！",
 			typewriter = {
@@ -717,8 +717,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -739,13 +739,13 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_504",
 			side = 2,
+			bgName = "star_level_bg_504",
 			dir = 1,
-			say = "皇家海军，迎敌——！",
 			soundeffect = "event:/battle/boom2",
+			actor = 205010,
+			say = "皇家海军，迎敌——！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

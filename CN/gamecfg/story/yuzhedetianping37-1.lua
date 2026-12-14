@@ -1,28 +1,28 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUZHEDETIANPING37-1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUZHEDETIANPING37-1",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			stopbgm = true,
+			side = 2,
 			bgName = "bg_underheaven_cg9",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			dialogueBgAlpha = 0.6,
-			say = "透过指挥舰中的作战显示屏，矗立在远方水面上的巨大机甲清晰可见。",
 			bgm = "story-thehierophantV",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "透过指挥舰中的作战显示屏，矗立在远方水面上的巨大机甲清晰可见。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_cg9",
 			hidePaintObj = true,
 			dialogueBgAlpha = 0.6,
@@ -36,11 +36,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_underheaven_cg9",
-			dialogueBgAlpha = 0.6,
+			nameColor = "#a020f0",
 			dir = 1,
+			dialogueBgAlpha = 0.6,
 			paintingNoise = true,
 			actorName = "孟菲斯·META",
-			nameColor = "#a020f0",
 			hidePaintObj = true,
 			say = "抱歉……指挥官，我们所有攻击都破除不了它的防御。",
 			painting = {
@@ -53,8 +53,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_cg9",
 			hidePaintObj = true,
 			dialogueBgAlpha = 0.6,
@@ -70,8 +70,8 @@ return {
 			bgName = "bg_underheaven_cg9",
 			dialogueBgAlpha = 0.6,
 			dir = 1,
-			nameColor = "#a020f0",
 			actorName = "孟菲斯·META",
+			nameColor = "#a020f0",
 			hidePaintObj = true,
 			say = "倒是确实有一些……不过也很奇怪。",
 			painting = {
@@ -89,8 +89,8 @@ return {
 			bgName = "bg_underheaven_cg9",
 			dialogueBgAlpha = 0.6,
 			dir = 1,
-			nameColor = "#a020f0",
 			actorName = "孟菲斯·META",
+			nameColor = "#a020f0",
 			hidePaintObj = true,
 			say = "在资料比对后，与伪神最接近的塞壬机体是仲裁者·海洛芬特·V。",
 			painting = {
@@ -106,11 +106,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_underheaven_cg9",
-			dialogueBgAlpha = 0.6,
+			nameColor = "#a020f0",
 			dir = 1,
+			dialogueBgAlpha = 0.6,
 			paintingNoise = true,
 			actorName = "孟菲斯·META",
-			nameColor = "#a020f0",
 			hidePaintObj = true,
 			say = "不过就算在输入了正确的参数后，我的设备依然不能将其识别为海洛芬特。",
 			painting = {
@@ -128,8 +128,8 @@ return {
 			bgName = "bg_underheaven_cg9",
 			dialogueBgAlpha = 0.6,
 			dir = 1,
-			nameColor = "#a020f0",
 			actorName = "孟菲斯·META",
+			nameColor = "#a020f0",
 			hidePaintObj = true,
 			say = "我怀疑，或许有什么东西正在操控海洛芬特的机体进行行动……",
 			painting = {
@@ -145,11 +145,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_underheaven_cg9",
-			dialogueBgAlpha = 0.6,
+			nameColor = "#a020f0",
 			dir = 1,
+			dialogueBgAlpha = 0.6,
 			paintingNoise = true,
 			actorName = "孟菲斯·META",
-			nameColor = "#a020f0",
 			hidePaintObj = true,
 			say = "也就是有力量产生这些异像的，马可波罗真正想要降临的“神”。",
 			painting = {
@@ -167,8 +167,8 @@ return {
 			bgName = "bg_underheaven_cg9",
 			dialogueBgAlpha = 0.6,
 			dir = 1,
-			nameColor = "#ffa500",
 			actorName = "{namecode:191}",
+			nameColor = "#ffa500",
 			hidePaintObj = true,
 			say = "我也有同感！",
 			painting = {
@@ -186,8 +186,8 @@ return {
 			bgName = "bg_underheaven_cg9",
 			dialogueBgAlpha = 0.6,
 			dir = 1,
-			nameColor = "#ffa500",
 			actorName = "{namecode:191}",
+			nameColor = "#ffa500",
 			hidePaintObj = true,
 			say = "以前我是跟海洛芬特打过不少交道的，它可是仲裁机关里为数不多真正讲道理的温和派。",
 			painting = {
@@ -203,11 +203,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_underheaven_cg9",
-			dialogueBgAlpha = 0.6,
+			nameColor = "#ffa500",
 			dir = 1,
+			dialogueBgAlpha = 0.6,
 			paintingNoise = true,
 			actorName = "{namecode:191}",
-			nameColor = "#ffa500",
 			hidePaintObj = true,
 			say = "我也倾向于有某些存在正在利用它的量产型机体进行行动。",
 			painting = {
@@ -225,8 +225,8 @@ return {
 			bgName = "bg_underheaven_cg9",
 			dialogueBgAlpha = 0.6,
 			dir = 1,
-			nameColor = "#ffa500",
 			actorName = "{namecode:191}",
+			nameColor = "#ffa500",
 			hidePaintObj = true,
 			say = "而且这些存在……让我有很不好的感觉。",
 			painting = {
@@ -244,8 +244,8 @@ return {
 			bgName = "bg_underheaven_cg9",
 			dialogueBgAlpha = 0.6,
 			dir = 1,
-			nameColor = "#ffa500",
 			actorName = "{namecode:191}",
+			nameColor = "#ffa500",
 			hidePaintObj = true,
 			say = "现在的这些现象，白色的不明物质就像某种「预兆」一样……",
 			painting = {
@@ -263,8 +263,8 @@ return {
 			bgName = "bg_underheaven_cg9",
 			dialogueBgAlpha = 0.6,
 			dir = 1,
-			nameColor = "#ffa500",
 			actorName = "{namecode:191}",
+			nameColor = "#ffa500",
 			hidePaintObj = true,
 			say = "预兆每次各不相同，所以在现阶段我还不好确定。",
 			painting = {
@@ -280,11 +280,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_underheaven_cg9",
-			dialogueBgAlpha = 0.6,
+			nameColor = "#ffa500",
 			dir = 1,
+			dialogueBgAlpha = 0.6,
 			paintingNoise = true,
 			actorName = "{namecode:191}",
-			nameColor = "#ffa500",
 			hidePaintObj = true,
 			say = "如果真的是预兆……你们可就真的惹到不该招惹的东西了哦……",
 			painting = {
@@ -297,8 +297,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_cg9",
 			hidePaintObj = true,
 			dialogueBgAlpha = 0.6,
@@ -309,8 +309,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_cg9",
 			hidePaintObj = true,
 			dialogueBgAlpha = 0.6,
@@ -321,8 +321,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_cg9",
 			hidePaintObj = true,
 			dialogueBgAlpha = 0.6,
@@ -336,11 +336,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_underheaven_cg9",
-			dialogueBgAlpha = 0.6,
+			nameColor = "#A9F548FF",
 			dir = 1,
+			dialogueBgAlpha = 0.6,
 			paintingNoise = true,
 			actorName = "马赛曲",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "碧蓝航线的指挥官，什么时候展开总攻？",
 			painting = {
@@ -356,11 +356,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_underheaven_cg9",
-			dialogueBgAlpha = 0.6,
+			nameColor = "#A9F548FF",
 			dir = 1,
+			dialogueBgAlpha = 0.6,
 			paintingNoise = true,
 			actorName = "马赛曲",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那个怪物手里，有我们必须夺回的东西。",
 			painting = {
@@ -373,8 +373,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_cg9",
 			hidePaintObj = true,
 			dialogueBgAlpha = 0.6,
@@ -390,8 +390,8 @@ return {
 			bgName = "bg_underheaven_cg9",
 			dialogueBgAlpha = 0.6,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "{namecode:523}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "啊……圣座冠冕，那个怪物手里拿着的是圣座冠冕！",
 			painting = {
@@ -407,11 +407,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_underheaven_cg9",
-			dialogueBgAlpha = 0.6,
+			nameColor = "#A9F548FF",
 			dir = 1,
+			dialogueBgAlpha = 0.6,
 			paintingNoise = true,
 			actorName = "马赛曲",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没错，所以我们必须要停止此等亵渎行为，将圣物夺回来。",
 			painting = {
@@ -424,8 +424,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_cg9",
 			hidePaintObj = true,
 			dialogueBgAlpha = 0.6,
@@ -442,8 +442,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_cg9",
 			hidePaintObj = true,
 			dialogueBgAlpha = 0.6,
@@ -454,8 +454,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_cg9",
 			hidePaintObj = true,
 			dialogueBgAlpha = 0.6,
@@ -466,8 +466,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_cg9",
 			hidePaintObj = true,
 			dialogueBgAlpha = 0.6,
@@ -493,10 +493,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_underheaven_cg9",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dialogueBgAlpha = 0.6,
 			say = "原来是她……那个无数次在噩梦中出现的身影。",
 			effects = {
@@ -514,11 +514,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_underheaven_cg9",
-			dialogueBgAlpha = 0.6,
+			nameColor = "#A9F548FF",
 			dir = 1,
+			dialogueBgAlpha = 0.6,
 			paintingNoise = true,
 			actorName = "孟菲斯",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官，您……额头出汗了。还好么？",
 			painting = {
@@ -531,8 +531,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_underheaven_cg9",
 			hidePaintObj = true,
 			dialogueBgAlpha = 0.6,

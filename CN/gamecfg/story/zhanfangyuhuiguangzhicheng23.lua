@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#5CE6FF",
+			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "theme-undead",
 			soundeffect = "event:/battle/boom2",
 			say = "轰——————！",
-			bgm = "theme-undead",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "海域中的战斗还在持续着。这一次，敌方出动了更多类型的单位，包括此前没有见过的潜航单位和空中单位。",
 			typewriter = {
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "这些被称为X的敌人，如同奇幻作品里的金属史莱姆一般，柔软又坚固。",
 			typewriter = {
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "柔软到宛如流动的液体，又坚固到火炮也无法将其轻易撕裂。",
 			typewriter = {
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "同时，其又有着及其多变的外形。似乎X的类型，是根据其体积与外貌来区分的。",
 			typewriter = {
@@ -112,8 +112,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "小一些的叫拟态物，大一些的叫拟态兽，而拟态兽根据战斗能力和大小又被分为若干个级别。",
 			typewriter = {
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "值得注意的是，在天空的云层之中也有大量被称为附着区的部分，使得我们的航线除了要考虑水面之外，还要注意天空。",
 			typewriter = {
@@ -132,8 +132,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "或许这就是浮空战舰没有飞得太高，以及利用空中优势全速飞离的原因。",
 			typewriter = {
@@ -142,8 +142,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "除此之外，战场中被其击破的残骸也会成为X附着的载体，并以肉眼可见的速度被其分解重组。",
 			typewriter = {
@@ -152,8 +152,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "因此合理猜测，其在陆地上也可以做出相同的行为。",
 			typewriter = {
@@ -162,8 +162,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "不过X虽然坚固，但并非不可击破。",
 			typewriter = {
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "只是……大型的X拟态被击破后，碎片会根据大小自动变换为大小不一的小型X拟态。",
 			typewriter = {
@@ -182,8 +182,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "就这样越打越散，越分越小，直至变为附着区的一部分。",
 			typewriter = {
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "而随着附着区慢慢变厚，新的X又会从中缓缓成型，然后再次发起进攻。",
 			typewriter = {
@@ -224,11 +224,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
-			say = "轰——————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -274,8 +274,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "伴随着撞击声，船体发生了一阵晃动，系统显示这是攻击擦过护盾所导致的抖动。",
 			typewriter = {
@@ -284,8 +284,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "而不远处的另一艘战舰则被攻击直接命中击穿，开始了紧急降落。",
 			typewriter = {
@@ -297,8 +297,8 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "这个气息是……IX级拟态兽？！现在？在这里？！",
 			painting = {
@@ -311,8 +311,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -324,8 +324,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "糟了糟了！IX级拟态兽光靠余烬那两个笨蛋应付不来的！",
 			painting = {
@@ -341,8 +341,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "这下完蛋了！！！",
 			painting = {
@@ -355,8 +355,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -365,8 +365,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "透过战场监控，可以看见不远处的附着区中，凭空出现了一个幽蓝色的水龙卷。",
 			typewriter = {
@@ -375,8 +375,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "水幕之中，有某个巨大的东西正在浮动着。",
 			typewriter = {
@@ -399,8 +399,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "呼~好险好险！咱们运气真好，躲过了它的第一次偷袭！",
 			painting = {
@@ -413,8 +413,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -426,8 +426,8 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "要是被正面击中可就全完啦！",
 			painting = {
@@ -454,8 +454,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "仅仅是不会死而已！",
 			painting = {
@@ -468,8 +468,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -481,8 +481,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "除了死亡之外，解决掉一个人的方式多的是！",
 			painting = {
@@ -498,8 +498,8 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "看到那些成片的X了么？你以为那些东西只是空间记录模拟出来的么？！",
 			painting = {
@@ -512,8 +512,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -536,8 +536,8 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "错错错错错错！X就是X，不存在真的X还是假的X！",
 			painting = {
@@ -553,8 +553,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "当它出现的那一刻，这片空间就完了！",
 			painting = {
@@ -567,8 +567,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -580,8 +580,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "如果你被X覆盖了，你也完了！懂了么？！",
 			painting = {
@@ -597,8 +597,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "真是的！助手你快抓紧我，我要带你逃跑了！",
 			painting = {
@@ -611,8 +611,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -635,8 +635,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "……那好吧，我替你拦几下！",
 			painting = {
@@ -649,8 +649,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -662,8 +662,8 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "但是只能拦几下哦！",
 			painting = {
@@ -679,8 +679,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "等到真撑不住了，就算用强硬手段我也要把你带走哦！",
 			painting = {
@@ -693,8 +693,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -703,27 +703,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "star_level_bg_504",
-			say = "轰——————！",
+			nameColor = "#5CE6FF",
 			soundeffect = "event:/battle/boom2",
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -770,8 +770,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "一次、两次、三次……我所乘坐的指挥舰在IX级拟态兽接连不断的打击下摇摇欲坠。",
 			typewriter = {
@@ -849,8 +849,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "喂！助手，我要撑不住了！",
 			painting = {
@@ -866,8 +866,8 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "你快来我这里，再不跑死翘翘了啊！",
 			painting = {
@@ -880,8 +880,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -904,8 +904,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "消灭IX级拟态兽？我？",
 			painting = {
@@ -921,8 +921,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "没有鲸鱼的话做不到！！！！！！！！！",
 			painting = {
@@ -935,8 +935,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -948,8 +948,8 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "哎呀，对面又在蓄力了，你快点过来啊，磨蹭什么呢！",
 			painting = {
@@ -962,11 +962,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
-			say = "轰——————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1015,8 +1015,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "糟糕，要来不及了！",
 			painting = {
@@ -1029,8 +1029,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1042,8 +1042,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "啊啊啊啊！我跟它拼了就好了吧，你个不愿意走的大笨蛋！",
 			painting = {
@@ -1065,8 +1065,8 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "助手！大笨蛋！！",
 			painting = {
@@ -1084,27 +1084,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "star_level_bg_504",
-			say = "在D小姐急切的叫喊中，攻击如期而至。",
 			bgm = "story-startravel",
+			nameColor = "#5CE6FF",
+			say = "在D小姐急切的叫喊中，攻击如期而至。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1122,8 +1122,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "不过，指挥舰并没有被洞穿，前去阻拦的D小姐也没有受到伤害。",
 			typewriter = {
@@ -1132,8 +1132,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
 			say = "攻击在抵达D小姐前，就在一阵扭曲中四散了，",
 			typewriter = {
@@ -1182,11 +1182,11 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
-			bgName = "star_level_bg_504",
 			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_504",
+			actor = 9705050,
 			actorName = "罗德尼",
 			say = "没错。",
 			painting = {
@@ -1198,17 +1198,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1281,11 +1281,11 @@ return {
 			}
 		},
 		{
-			actor = 9705050,
 			nameColor = "#BDBDBD",
-			bgName = "star_level_bg_504",
 			side = 2,
+			bgName = "star_level_bg_504",
 			dir = 1,
+			actor = 9705050,
 			actorName = "罗德尼",
 			say = "经过观察与思考，「罗德尼」做出了选择。",
 			painting = {
@@ -1334,27 +1334,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "star_level_bg_1104",
-			say = "伴随着失重感，我的视野急剧上升。",
 			bgm = "story-commander-up",
+			nameColor = "#5CE6FF",
+			say = "伴随着失重感，我的视野急剧上升。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1368,8 +1368,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_white",
 			say = "此时此刻，战场的全貌展现在我的眼前。",
 			typewriter = {
@@ -1378,8 +1378,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_white",
 			say = "伊丽莎白、威奇塔、还有阿尔萨斯一行人均在苦苦支撑着。",
 			typewriter = {
@@ -1388,8 +1388,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_white",
 			say = "而在远方，还有一抹金色。",
 			typewriter = {
@@ -1398,8 +1398,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_white",
 			say = "金色之中，也有一队正在苦苦支撑的人。",
 			typewriter = {
@@ -1410,9 +1410,9 @@ return {
 		{
 			expression = 8,
 			side = 2,
+			dir = 1,
 			bgName = "bg_huiguangzhicheng_2",
 			actor = 901060,
-			dir = 1,
 			nameColor = "#5CE6FF",
 			say = "嘿，吃我一剑————！",
 			painting = {
@@ -1424,17 +1424,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1442,11 +1442,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_2",
-			say = "轰——————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1492,11 +1492,11 @@ return {
 			}
 		},
 		{
-			actor = 900428,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			nameColor = "#FF9B93",
 			dir = 1,
+			actor = 900428,
+			nameColor = "#FF9B93",
 			say = "……「抹杀程序」……准备执行。",
 			painting = {
 				alpha = 0.3,
@@ -1508,8 +1508,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 30,
@@ -1520,9 +1520,9 @@ return {
 		{
 			actor = 900428,
 			side = 2,
-			bgName = "bg_huiguangzhicheng_2",
 			nameColor = "#FF9B93",
 			dir = 1,
+			bgName = "bg_huiguangzhicheng_2",
 			say = "执行准备：0%……10%……20%",
 			painting = {
 				alpha = 0.3,
@@ -1537,8 +1537,8 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			actor = 901050,
 			dir = 1,
+			actor = 901050,
 			nameColor = "#5CE6FF",
 			say = "抹杀程序……听上去不太妙啊。",
 			painting = {
@@ -1554,8 +1554,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			actor = 901070,
 			dir = 1,
+			actor = 901070,
 			nameColor = "#5CE6FF",
 			say = "不要让它完成准备，打断它——！",
 			painting = {
@@ -1568,11 +1568,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_2",
-			say = "轰——————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1621,8 +1621,8 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			actor = 901060,
 			dir = 1,
+			actor = 901060,
 			nameColor = "#5CE6FF",
 			say = "又、又躲开了……",
 			painting = {
@@ -1638,8 +1638,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			actor = 805030,
 			dir = 1,
+			actor = 805030,
 			nameColor = "#5CE6FF",
 			say = "阿尔萨斯发动追加攻击——！",
 			painting = {
@@ -1652,11 +1652,11 @@ return {
 			}
 		},
 		{
-			actor = 900428,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			nameColor = "#FF9B93",
 			dir = 1,
+			actor = 900428,
+			nameColor = "#FF9B93",
 			say = "……30%……40%……50%",
 			painting = {
 				alpha = 0.3,
@@ -1668,8 +1668,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 30,
@@ -1681,8 +1681,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			actor = 805030,
 			dir = 1,
+			actor = 805030,
 			nameColor = "#5CE6FF",
 			say = "欸~~~~！你别躲！",
 			painting = {
@@ -1698,8 +1698,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			actor = 803020,
 			dir = 1,
+			actor = 803020,
 			nameColor = "#5CE6FF",
 			say = "它要反击了，快退——",
 			painting = {
@@ -1712,11 +1712,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_2",
-			say = "轰——————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1765,8 +1765,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			actor = 803020,
 			dir = 1,
+			actor = 803020,
 			nameColor = "#5CE6FF",
 			say = "真难缠……仅凭我们是没法战胜它的。",
 			painting = {
@@ -1782,8 +1782,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			actor = 901070,
 			dir = 1,
+			actor = 901070,
 			nameColor = "#5CE6FF",
 			say = "真没想到会在这里遇见它……指挥官和D小姐到现在都联系不上，可没时间跟它纠缠。",
 			painting = {
@@ -1799,8 +1799,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			actor = 901050,
 			dir = 1,
+			actor = 901050,
 			nameColor = "#5CE6FF",
 			say = "但是它好像缠上我们了……打又打不过，甩又甩不掉。",
 			painting = {
@@ -1816,8 +1816,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			actor = 901050,
 			dir = 1,
+			actor = 901050,
 			nameColor = "#5CE6FF",
 			say = "而且还把我们卷到鲸鱼背上了……我们该怎么办啊！",
 			painting = {
@@ -1833,8 +1833,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			actor = 805030,
 			dir = 1,
+			actor = 805030,
 			nameColor = "#5CE6FF",
 			say = "嘘……你们感受到了么……指挥官正在某处看着我们呢。",
 			painting = {
@@ -1850,8 +1850,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			actor = 901050,
 			dir = 1,
+			actor = 901050,
 			nameColor = "#5CE6FF",
 			say = "阿尔萨斯你突然说什么呢……？",
 			painting = {
@@ -1867,8 +1867,8 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			actor = 901050,
 			dir = 1,
+			actor = 901050,
 			nameColor = "#5CE6FF",
 			say = "你别吓我哦……我什么都没感觉到啊？",
 			painting = {
@@ -1884,8 +1884,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			actor = 805030,
 			dir = 1,
+			actor = 805030,
 			nameColor = "#5CE6FF",
 			say = "阿尔萨斯感受到了……指挥官，就在辉光之城中一个很远很远的地方看着我们。",
 			painting = {
@@ -1901,8 +1901,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_2",
-			actor = 805030,
 			dir = 1,
+			actor = 805030,
 			nameColor = "#5CE6FF",
 			say = "指挥官——阿尔萨斯在这里哦！",
 			painting = {
@@ -1915,27 +1915,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_1104",
-			say = "金色之中，阿尔萨斯向前努力伸出了一只手。",
 			bgm = "story-lightheven-up",
+			say = "金色之中，阿尔萨斯向前努力伸出了一只手。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1943,9 +1943,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#5CE6FF",
 			bgName = "bg_white",
+			side = 2,
 			say = "受其吸引，我也不自禁抬起手来，用手轻轻触碰那缕金色。",
 			typewriter = {
 				speed = 0.05,
@@ -1959,9 +1959,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#5CE6FF",
 			bgName = "bg_white",
+			side = 2,
 			say = "在感受到指尖相碰的触感前，重力回到了它应在的位置。",
 			typewriter = {
 				speed = 0.05,
@@ -1979,8 +1979,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_white",
 			say = "我正从高空急速下坠，视野也在急速缩小。",
 			typewriter = {
@@ -1989,8 +1989,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_white",
 			say = "很快，我回到了指挥舰之中。",
 			typewriter = {
@@ -1999,8 +1999,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_white",
 			say = "但是我能感觉出，某些改变已经在这片充斥着绝望的海域中出现了。",
 			typewriter = {
@@ -2009,27 +2009,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_504",
-			say = "与此同时，指挥舰外——",
 			bgm = "story-worldα-grief",
+			say = "与此同时，指挥舰外——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -2040,8 +2040,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 901050,
 			dir = 1,
+			actor = 901050,
 			nameColor = "#5CFFC0",
 			say = "……这里是，哪里？欸？！我们怎么突然跑来这里了！",
 			painting = {
@@ -2057,8 +2057,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 901070,
 			dir = 1,
+			actor = 901070,
 			nameColor = "#5CFFC0",
 			say = "死神之影……没有追来。这片海域究竟是……",
 			painting = {
@@ -2074,8 +2074,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 901070,
 			dir = 1,
+			actor = 901070,
 			nameColor = "#5CFFC0",
 			say = "还有这些敌人，和在我们身后的这支舰队……",
 			painting = {
@@ -2091,8 +2091,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 901070,
 			dir = 1,
+			actor = 901070,
 			nameColor = "#5CFFC0",
 			say = "明明应是素未谋面……为什么我的心中会涌现出如此悲伤之情呢。",
 			painting = {
@@ -2108,8 +2108,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 901050,
 			dir = 1,
+			actor = 901050,
 			nameColor = "#5CFFC0",
 			say = "我也是……不知道为什么好想哭啊。",
 			painting = {
@@ -2125,8 +2125,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 803020,
 			dir = 1,
+			actor = 803020,
 			nameColor = "#5CFFC0",
 			say = "我也感受到了……从内心之中涌现的愤怒与悲伤……",
 			painting = {
@@ -2142,8 +2142,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 901060,
 			dir = 1,
+			actor = 901060,
 			nameColor = "#5CFFC0",
 			say = "呜……呜呜呜……",
 			painting = {
@@ -2159,8 +2159,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 805030,
 			dir = 1,
+			actor = 805030,
 			nameColor = "#5CFFC0",
 			say = "阿尔萨斯也不明白……但是，阿尔萨斯听到了……那股在内心之中的呐喊声。",
 			painting = {
@@ -2176,8 +2176,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 805030,
 			dir = 1,
+			actor = 805030,
 			nameColor = "#5CFFC0",
 			say = "嗯……阿尔萨斯明白接下来要做的事了，阿尔萨斯会全力以赴的！",
 			painting = {
@@ -2227,8 +2227,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 805030,
 			dir = 1,
+			actor = 805030,
 			nameColor = "#5CFFC0",
 			say = "不用担心，贝亚恩，阿尔萨斯已经完全明白了。",
 			painting = {
@@ -2244,8 +2244,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 805030,
 			dir = 1,
+			actor = 805030,
 			nameColor = "#5CFFC0",
 			say = "属于鸢尾的圣迹、人类难以企及之幻梦、圣座守护、战列舰阿尔萨斯，在此重回旧日！",
 			painting = {
@@ -2261,8 +2261,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 805030,
 			dir = 1,
+			actor = 805030,
 			nameColor = "#5CFFC0",
 			say = "邪恶之物，准备接受圣裁吧————！",
 			painting = {
@@ -2275,8 +2275,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CFFC0",
 			side = 2,
+			nameColor = "#5CFFC0",
 			bgName = "star_level_bg_504",
 			say = "远方，还有一组身影正向着战场方向疾驰着。",
 			typewriter = {
@@ -2284,17 +2284,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -2305,8 +2305,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900326,
 			dir = 1,
+			actor = 900326,
 			nameColor = "#FFC960",
 			say = "咳……反击，你还好么？",
 			painting = {
@@ -2322,8 +2322,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900327,
 			dir = 1,
+			actor = 900327,
 			nameColor = "#FFC960",
 			say = "突破了临界点之后……似乎也没那么糟糕嘛……咳咳。",
 			painting = {
@@ -2339,8 +2339,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900326,
 			dir = 1,
+			actor = 900326,
 			nameColor = "#FFC960",
 			say = "……求救信标依然在发出信号，陛下还在战斗。",
 			painting = {
@@ -2356,8 +2356,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900326,
 			dir = 1,
+			actor = 900326,
 			nameColor = "#FFC960",
 			say = "还能坚持么？",
 			painting = {
@@ -2373,8 +2373,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900327,
 			dir = 1,
+			actor = 900327,
 			nameColor = "#FFC960",
 			say = "当然！姐姐，我们再快些……再快些！",
 			painting = {
@@ -2390,8 +2390,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			actor = 900327,
 			dir = 1,
+			actor = 900327,
 			nameColor = "#FFC960",
 			say = "陛下还在等着我们……我们一定来得及的！",
 			painting = {

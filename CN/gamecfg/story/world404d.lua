@@ -1,22 +1,22 @@
 return {
-	id = "WORLD404D",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD404D",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 305070,
 			side = 2,
-			nameColor = "#a9f548",
-			say = "喂————{namecode:91}、{namecode:37}！{namecode:39}、{namecode:22}！你们都去哪儿了？！",
 			dir = 1,
 			bgm = "battle-boss-italy",
+			nameColor = "#a9f548",
+			say = "喂————{namecode:91}、{namecode:37}！{namecode:39}、{namecode:22}！你们都去哪儿了？！",
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_01",
-					center = true
+					active = true
 				}
 			},
 			typewriter = {
@@ -32,8 +32,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 305070,
 			dir = 1,
+			actor = 305070,
 			say = "奇怪.......怎么突然所有人都消失了。",
 			typewriter = {
 				speed = 0.05,
@@ -48,8 +48,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 305070,
 			dir = 1,
+			actor = 305070,
 			say = "没有塞壬趁机袭击过来总算是万幸，不过.......仪器大半失灵，海雾又这么浓厚，这是要迷航了啊。",
 			typewriter = {
 				speed = 0.05,
@@ -63,9 +63,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 305070,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "嗯？等等，我的舰装怎么变回战列舰了.......？",
 			typewriter = {
 				speed = 0.05,
@@ -77,8 +77,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -87,11 +87,11 @@ return {
 			}
 		},
 		{
-			actor = 900298,
 			actorShadow = true,
-			nameColor = "#a9f548",
 			side = 2,
+			nameColor = "#a9f548",
 			dir = 1,
+			actor = 900298,
 			actorName = "{namecode:161}？",
 			say = "好久不见啊，{namecode:92}。看来你现在过得不错，已经能带领舰队前往远海作战了么？",
 			typewriter = {
@@ -107,8 +107,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 305070,
 			dir = 1,
+			actor = 305070,
 			say = "{namecode:161}....？",
 			typewriter = {
 				speed = 0.05,
@@ -120,11 +120,11 @@ return {
 			}
 		},
 		{
-			actor = 900298,
 			actorShadow = true,
-			nameColor = "#a9f548",
 			side = 2,
+			nameColor = "#a9f548",
 			dir = 1,
+			actor = 900298,
 			actorName = "{namecode:161}？",
 			say = "我的妹妹怎么样了，我曾经拜托你替我照顾好她，她现在还好么？",
 			typewriter = {
@@ -152,11 +152,11 @@ return {
 			}
 		},
 		{
-			actor = 900298,
 			actorShadow = true,
-			nameColor = "#a9f548",
 			side = 2,
+			nameColor = "#a9f548",
 			dir = 1,
+			actor = 900298,
 			actorName = "{namecode:161}？",
 			say = "原本能有机会继续服役，与妹妹在一起的人是我，而不是你，{namecode:92}。",
 			typewriter = {
@@ -169,11 +169,11 @@ return {
 			}
 		},
 		{
-			actor = 900298,
 			actorShadow = true,
-			nameColor = "#a9f548",
 			side = 2,
+			nameColor = "#a9f548",
 			dir = 1,
+			actor = 900298,
 			actorName = "{namecode:161}？",
 			say = "变成今天这个样子并非我的本意。如果现在带领舰队的人是我而不是你，我的妹妹，以及整个重樱都会变得截然不同吧。",
 			typewriter = {
@@ -189,8 +189,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 305070,
 			dir = 1,
+			actor = 305070,
 			say = "我.........",
 			typewriter = {
 				speed = 0.05,
@@ -202,11 +202,11 @@ return {
 			}
 		},
 		{
-			actor = 900298,
 			actorShadow = true,
-			nameColor = "#a9f548",
 			side = 2,
+			nameColor = "#a9f548",
 			dir = 1,
+			actor = 900298,
 			actorName = "{namecode:161}？",
 			say = "你真是太令我失望了，{namecode:92}。",
 			typewriter = {
@@ -219,10 +219,10 @@ return {
 			}
 		},
 		{
+			say = "轰————————！",
 			dir = 1,
 			side = 2,
 			soundeffect = "event:/battle/boom2",
-			say = "轰————————！",
 			flashN = {
 				color = {
 					1,
@@ -272,9 +272,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 305070,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "唔........！",
 			typewriter = {
 				speed = 0.05,
@@ -286,8 +286,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -296,11 +296,11 @@ return {
 			}
 		},
 		{
-			actor = 900298,
 			actorShadow = true,
-			nameColor = "#ff5c5c",
 			side = 2,
+			nameColor = "#ff5c5c",
 			dir = 1,
+			actor = 900298,
 			actorName = "{namecode:161}？",
 			say = "我要在这里消灭你，然后与我的妹妹团聚。",
 			typewriter = {
@@ -313,11 +313,11 @@ return {
 			}
 		},
 		{
-			actor = 900298,
 			actorShadow = true,
-			nameColor = "#ff5c5c",
 			side = 2,
+			nameColor = "#ff5c5c",
 			dir = 1,
+			actor = 900298,
 			actorName = "{namecode:161}？",
 			say = "曾经那个不可一世实力至上的{namecode:92}怎么不见了，你在舰装上的主炮都是装饰物么？",
 			typewriter = {
@@ -332,9 +332,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 305070,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = ".........不要太过分了！真正的{namecode:161}是不可能说出这种话来的！虽然不知道你是什么东西，但是我要在这里轰碎你！",
 			typewriter = {
 				speed = 0.05,
@@ -346,8 +346,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -356,12 +356,12 @@ return {
 			}
 		},
 		{
-			actor = 305070,
 			side = 2,
-			nameColor = "#a9f548",
-			say = "啊啊啊啊啊啊啊啊啊啊！",
 			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			actor = 305070,
+			nameColor = "#a9f548",
+			say = "啊啊啊啊啊啊啊啊啊啊！",
 			flashN = {
 				color = {
 					1,
@@ -409,10 +409,10 @@ return {
 			}
 		},
 		{
+			say = "轰————————！",
 			dir = 1,
 			side = 2,
 			soundeffect = "event:/battle/boom2",
-			say = "轰————————！",
 			flashN = {
 				color = {
 					1,
@@ -475,8 +475,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -503,8 +503,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 307020,
 			dir = 1,
+			actor = 307020,
 			say = "哎？五航战......？",
 			typewriter = {
 				speed = 0.05,
@@ -561,8 +561,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -706,8 +706,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -764,8 +764,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 304010,
 			dir = 1,
+			actor = 304010,
 			say = "刚才看到你一个人在海面上游荡，本来想去和你打个招呼，结果你就突然对我们发动攻击了哦。",
 			typewriter = {
 				speed = 0.05,
@@ -810,8 +810,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 304010,
 			dir = 1,
+			actor = 304010,
 			say = "而且还连带有干扰电子效果......绝对不是单纯的自然现象呢。",
 			typewriter = {
 				speed = 0.05,
@@ -853,8 +853,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

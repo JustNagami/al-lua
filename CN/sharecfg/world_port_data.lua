@@ -22,10 +22,10 @@ pg.base.world_port_data = {}
 ;(function()
 	pg.base.world_port_data[1] = {
 		port_bg = "port_niuyue",
+		id = 1,
 		name = "NY",
 		port_camp = 1,
 		port_entrance_icon = "port_niuyue",
-		id = 1,
 		scan_desc = "一处白鹰所属的重要港口。",
 		open_condition = {
 			{
@@ -40,10 +40,10 @@ pg.base.world_port_data = {}
 	}
 	pg.base.world_port_data[2] = {
 		port_bg = "port_liwupu",
+		id = 2,
 		name = "利维浦",
 		port_camp = 1,
 		port_entrance_icon = "port_liwupu",
-		id = 2,
 		scan_desc = "一处皇家所属的重要港口。",
 		open_condition = {
 			{
@@ -58,10 +58,10 @@ pg.base.world_port_data = {}
 	}
 	pg.base.world_port_data[3] = {
 		port_bg = "port_zhibuluotuo",
+		id = 3,
 		name = "直布罗特",
 		port_camp = 1,
 		port_entrance_icon = "port_zhibuluotuo",
-		id = 3,
 		scan_desc = "一处皇家所属的重要港口。",
 		open_condition = {
 			{
@@ -76,10 +76,10 @@ pg.base.world_port_data = {}
 	}
 	pg.base.world_port_data[4] = {
 		port_bg = "port_shenbidebao",
+		id = 4,
 		name = "圣彼得伯格",
 		port_camp = 1,
 		port_entrance_icon = "port_shenbidebao",
-		id = 4,
 		scan_desc = "一处北方联合所属的重要港口。",
 		open_condition = {
 			{
@@ -94,10 +94,10 @@ pg.base.world_port_data = {}
 	}
 	pg.base.world_port_data[5] = {
 		port_bg = "port_jier",
+		id = 5,
 		name = "霍尔斯坦",
 		port_camp = 2,
 		port_entrance_icon = "port_jier",
-		id = 5,
 		scan_desc = "一处铁血所属的重要港口。",
 		open_condition = {
 			{
@@ -112,10 +112,10 @@ pg.base.world_port_data = {}
 	}
 	pg.base.world_port_data[6] = {
 		port_bg = "port_talantuo",
+		id = 6,
 		name = "塔伦托",
 		port_camp = 2,
 		port_entrance_icon = "port_talantuo",
-		id = 6,
 		scan_desc = "一处撒丁帝国所属的重要港口。",
 		open_condition = {
 			{
@@ -130,10 +130,10 @@ pg.base.world_port_data = {}
 	}
 	pg.base.world_port_data[7] = {
 		port_bg = "port_buleisite",
+		id = 7,
 		name = "布勒斯特",
 		port_camp = 2,
 		port_entrance_icon = "port_buleisite",
-		id = 7,
 		scan_desc = "一处维希教廷所属的重要港口。",
 		open_condition = {
 			{
@@ -148,10 +148,10 @@ pg.base.world_port_data = {}
 	}
 	pg.base.world_port_data[8] = {
 		port_bg = "port_dakaer",
+		id = 8,
 		name = "达咯尔",
 		port_camp = 2,
 		port_entrance_icon = "port_dakaer",
-		id = 8,
 		scan_desc = "一处维希教廷所属的重要港口。",
 		open_condition = {
 			{
@@ -166,10 +166,10 @@ pg.base.world_port_data = {}
 	}
 	pg.base.world_port_data[20] = {
 		port_bg = "port_zuozhangangkou",
+		id = 20,
 		name = "作战港口",
 		port_camp = 1,
 		port_entrance_icon = "",
-		id = 20,
 		scan_desc = "参与作战的舰队在此集结",
 		open_condition = {
 			{
@@ -184,10 +184,10 @@ pg.base.world_port_data = {}
 	}
 	pg.base.world_port_data[30] = {
 		port_bg = "port_zuozhangangkou",
+		id = 30,
 		name = "核心区前哨站",
 		port_camp = 1,
 		port_entrance_icon = "",
-		id = 30,
 		scan_desc = "参与作战的舰队在此集结",
 		open_condition = {
 			{
@@ -202,10 +202,10 @@ pg.base.world_port_data = {}
 	}
 	pg.base.world_port_data[100] = {
 		port_bg = "port_chuanwu1",
+		id = 100,
 		name = "海域补给商店",
 		port_camp = 0,
 		port_entrance_icon = "",
-		id = 100,
 		scan_desc = "",
 		open_condition = {
 			{
@@ -220,10 +220,10 @@ pg.base.world_port_data = {}
 	}
 	pg.base.world_port_data[301] = {
 		port_bg = "port_chongdong",
+		id = 301,
 		name = "虫洞商店",
 		port_camp = 0,
 		port_entrance_icon = "",
-		id = 301,
 		scan_desc = "",
 		open_condition = {
 			{

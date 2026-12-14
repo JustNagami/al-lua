@@ -1,9 +1,9 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "LUCK19902",
-	once = true,
 	fadeType = 1,
+	once = true,
+	id = "LUCK19902",
 	fadein = 1.5,
 	scripts = {
 		{
@@ -25,8 +25,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 199020,
 			dir = 1,
+			actor = 199020,
 			say = "就让我们干杯可乐庆祝下这一时的成果吧～",
 			typewriter = {
 				speed = 0.05,
@@ -56,8 +56,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 199020,
 			dir = 1,
+			actor = 199020,
 			say = "我会一如既往地用巨炮为你粉碎一切敌人，所以，再和我一起，努力一下吧？",
 			typewriter = {
 				speed = 0.05,

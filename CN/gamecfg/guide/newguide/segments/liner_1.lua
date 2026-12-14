@@ -10,15 +10,15 @@ return {
 				},
 				fingerPos = {
 					posY = -30,
-					posX = 90,
-					rotateY = 0
+					rotateY = 0,
+					posX = 90
 				}
 			},
 			style = {
 				text = "在自由探索时间，可以点击任意未探索的房间进行探索",
 				mode = 1,
-				posY = 350,
 				dir = -1,
+				posY = 350,
 				posX = 500
 			}
 		}

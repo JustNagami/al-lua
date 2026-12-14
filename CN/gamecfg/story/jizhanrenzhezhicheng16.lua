@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
-			say = "正当我为应对各地肆虐的妖魔鬼怪焦头烂额时，{namecode:18:岛风}带回了一个令人振奋的好消息——",
 			bgm = "sk-az-pv2",
+			say = "正当我为应对各地肆虐的妖魔鬼怪焦头烂额时，{namecode:18:岛风}带回了一个令人振奋的好消息——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			say = "临近的兔兔城主响应了我们的召集请求，并邀请我前往城外的林间商谈具体事宜，形势一片大好。",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			say = "我早早抵达了约定的地点，温暖的阳光透过林地层层叠翠，洒下斑驳光影，空气中浮动着淡淡的松香。",
 			typewriter = {
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			say = "片刻之后，我就以一种未曾设想的方式见到了这位盟友……",
 			typewriter = {
@@ -213,10 +213,10 @@ return {
 			bgName = "star_level_bg_520",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 101512,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "那城里肆虐的妖魔鬼怪要怎么办？",
 			typewriter = {
 				speed = 0.05,
@@ -349,10 +349,10 @@ return {
 			bgName = "star_level_bg_520",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 101512,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "Zzzz……",
 			typewriter = {
 				speed = 0.05,

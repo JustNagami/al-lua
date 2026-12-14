@@ -173,14 +173,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 151409,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151409,
+	color = "yellow",
 	icon = 151400,
 	last_effect = ""
 }

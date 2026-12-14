@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "RONGXUEDEYAOYUE1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "RONGXUEDEYAOYUE1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"融雪的邀约\n\n<size=45>月下的晚风</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_167",
-			say = "一轮新月高悬夜空。松林之中的温泉，此刻正蒸腾着水汽。",
+			side = 2,
 			bgmDelay = 1.5,
 			bgm = "theme-warmwinter-daily",
+			nameColor = "#A9F548FF",
+			say = "一轮新月高悬夜空。松林之中的温泉，此刻正蒸腾着水汽。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_167",
 			say = "但是氤氲在清朗的夜空之中的，或许不只是水汽而已？",
 			typewriter = {
@@ -56,11 +56,11 @@ return {
 			}
 		},
 		{
-			actor = 603042,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			dir = 1,
+			actor = 603042,
 			nameColor = "#A9F548FF",
 			say = "水温好热……指挥官，我先出水吹一下冷风好了。感觉泡久了的话，头会有点晕。",
 			painting = {
@@ -177,12 +177,12 @@ return {
 			}
 		},
 		{
-			actor = 603042,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 603042,
 			actorName = "特伦托",
 			say = "呵呵~真的是因为温泉么？还是说，因为指挥官也在这里，所以才……？",
 			painting = {
@@ -213,12 +213,12 @@ return {
 			}
 		},
 		{
-			actor = 603042,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 603042,
 			actorName = "特伦托",
 			say = "嗯哼哼~",
 			painting = {
@@ -267,11 +267,11 @@ return {
 			}
 		},
 		{
-			actor = 603042,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			dir = 1,
+			actor = 603042,
 			nameColor = "#A9F548FF",
 			say = "一直都对指挥官挺严厉的，像现在这样能和对指挥官说些真心话的机会也不太多……",
 			painting = {

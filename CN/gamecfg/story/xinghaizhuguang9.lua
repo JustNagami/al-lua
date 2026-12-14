@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_zhuguang_2",
+			bgm = "theme-ucnf-beacon",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "模拟世界「珊瑚海」-任务海域",
-			bgm = "theme-ucnf-beacon",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,11 +52,11 @@ return {
 			}
 		},
 		{
-			actor = 118020,
 			side = 2,
 			bgName = "bg_zhuguang_2",
 			factiontag = "战术行动局",
 			dir = 1,
+			actor = 118020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "松鲷，打捞还没结束么？",
@@ -165,8 +165,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_zhuguang_2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -182,8 +182,8 @@ return {
 			bgName = "bg_zhuguang_2",
 			factiontag = "深海数据解析局",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "星座",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "听得到么，从现在起解除关岛舰队的无线电静默管制，收到请回复。",
 			painting = {
@@ -881,8 +881,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_zhuguang_2",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -931,11 +931,11 @@ return {
 			}
 		},
 		{
-			actor = 118020,
 			side = 2,
 			bgName = "bg_zhuguang_2",
 			factiontag = "战术行动局",
 			dir = 1,
+			actor = 118020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯，我知道……",

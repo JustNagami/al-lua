@@ -14,9 +14,9 @@ pg.base.activity_ninja_city = {}
 
 ;(function()
 	pg.base.activity_ninja_city[1] = {
+		story = "JIZHANRENZHEZHICHENG1",
 		id = 1,
 		level = 1,
-		story = "JIZHANRENZHEZHICHENG1",
 		include = {
 			1,
 			2,
@@ -40,9 +40,9 @@ pg.base.activity_ninja_city = {}
 		}
 	}
 	pg.base.activity_ninja_city[2] = {
+		story = "JIZHANRENZHEZHICHENG2",
 		id = 2,
 		level = 2,
-		story = "JIZHANRENZHEZHICHENG2",
 		include = {
 			7,
 			8,
@@ -65,9 +65,9 @@ pg.base.activity_ninja_city = {}
 		}
 	}
 	pg.base.activity_ninja_city[3] = {
+		story = "JIZHANRENZHEZHICHENG3",
 		id = 3,
 		level = 3,
-		story = "JIZHANRENZHEZHICHENG3",
 		include = {
 			12,
 			13,
@@ -90,9 +90,9 @@ pg.base.activity_ninja_city = {}
 		}
 	}
 	pg.base.activity_ninja_city[4] = {
+		story = "JIZHANRENZHEZHICHENG4",
 		id = 4,
 		level = 4,
-		story = "JIZHANRENZHEZHICHENG4",
 		include = {
 			16,
 			17,
@@ -114,9 +114,9 @@ pg.base.activity_ninja_city = {}
 		}
 	}
 	pg.base.activity_ninja_city[5] = {
+		story = "JIZHANRENZHEZHICHENG5",
 		id = 5,
 		level = 5,
-		story = "JIZHANRENZHEZHICHENG5",
 		include = {},
 		buff = {
 			120,

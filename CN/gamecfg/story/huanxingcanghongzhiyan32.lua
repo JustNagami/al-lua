@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -23,12 +23,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_6",
 			hidePaintObj = true,
-			say = "在约定的撤离时间前夕——",
 			bgm = "story-newsakura",
+			say = "在约定的撤离时间前夕——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -38,10 +38,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "姐姐，我们终于要回家了。",
 			typewriter = {
 				speed = 0.05,
@@ -52,10 +52,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等你回家之后，看到现在世界的诸多变化，肯定会大吃一惊的~",
 			typewriter = {
 				speed = 0.05,
@@ -79,10 +79,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:92:加贺}，你残缺的灵魂信息已经找到了，是否恢复的选择权还是在你。",
 			typewriter = {
 				speed = 0.05,
@@ -156,10 +156,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是啊~又一次成功的行动！",
 			typewriter = {
 				speed = 0.05,
@@ -170,10 +170,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "到底是指挥官亲自出手，不论听上去多不可思议的任务，都能取得圆满成功呢。",
 			typewriter = {
 				speed = 0.05,
@@ -184,10 +184,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……感觉这次，没能帮上太多忙。",
 			typewriter = {
 				speed = 0.05,
@@ -210,10 +210,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咳……",
 			typewriter = {
 				speed = 0.05,
@@ -224,10 +224,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "本次……多谢你了，{playername}阁下。",
 			typewriter = {
 				speed = 0.05,
@@ -238,10 +238,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "在我们回去，一切尘埃落地之后……",
 			typewriter = {
 				speed = 0.05,
@@ -249,12 +249,12 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你我私下一谈，可好？",
 			typewriter = {
 				speed = 0.05,
@@ -291,13 +291,13 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 307010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我一定会创造出谈话的机会的。",
 			typewriter = {
 				speed = 0.05,
@@ -333,33 +333,33 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			hidePainting = true,
-			portraitNoise = true,
 			dir = 1,
 			optionFlag = 1,
-			portrait = 900315,
+			hidePainting = true,
 			bgm = "theme-thetowerxvi",
 			actor = 900315,
 			nameColor = "#FFC960",
-			bgName = "bg_canghongzhiyan_6",
+			portraitNoise = true,
 			hidePaintObj = true,
+			portrait = 900315,
+			bgName = "bg_canghongzhiyan_6",
 			say = "（指挥官，出问题了。）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -408,13 +408,13 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
 			bgName = "bg_canghongzhiyan_6",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 307010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那是自然……我不会忘记的。",
 			typewriter = {
 				speed = 0.05,
@@ -437,32 +437,32 @@ return {
 		{
 			portrait = 900315,
 			side = 2,
-			bgName = "bg_canghongzhiyan_6",
-			actor = 900315,
 			dir = 1,
 			optionFlag = 2,
-			hidePainting = true,
-			bgm = "theme-thetowerxvi",
 			portraitNoise = true,
+			bgm = "theme-thetowerxvi",
+			actor = 900315,
 			nameColor = "#FFC960",
+			bgName = "bg_canghongzhiyan_6",
 			hidePaintObj = true,
+			hidePainting = true,
 			say = "（指挥官，出问题了。）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -588,9 +588,9 @@ return {
 			hidePainting = true,
 			dir = 1,
 			optionFlag = 3,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（不——有问题了。）",
@@ -620,9 +620,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（坏消息。抑制奇异点奈落扩张的重樱大结界即将崩溃，战局将会在一小时后失控。",
@@ -637,9 +637,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（而从现状来看，我们不论如何都不可能在一小时之内成功返回。）",
@@ -680,9 +680,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（也有办法。）",
@@ -697,9 +697,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（记得么，奈落出现后，世界上的每个奇异点都有失控风险。）",
@@ -714,9 +714,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（那是因为在奈落在出现后，同一个世界的所有奇异点都会与之相连。）",
@@ -744,9 +744,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（嗯，除了奇异点奈落之外，NA海域中心的那个奇异点是目前的最优解。）",
@@ -761,9 +761,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（我之前做过备案计划，路线调整起来并不复杂。））",
@@ -791,9 +791,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（那边的话，因为来了点“好心人”，再坚持几个月没问题吧？）",
@@ -886,9 +886,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（没错。但是既然源头不存在了，后续我自有办法，不用担心。）",
@@ -916,9 +916,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（倒是能说，不过你确定现在要花上半天时间来听么？）",
@@ -946,9 +946,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（命令都记下了~还有吩咐么，指挥官？）",
@@ -976,9 +976,9 @@ return {
 			bgName = "bg_canghongzhiyan_6",
 			hidePainting = true,
 			dir = 1,
+			portraitNoise = true,
 			portrait = 900315,
 			actor = 900315,
-			portraitNoise = true,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "（好~稍等片刻，我来接你回家。）",
@@ -988,23 +988,23 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "theme-designfleet-vii",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1038,22 +1038,22 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 1,
+			mode = 1,
+			blackBg = true,
 			soundeffect = "event:/ui/fengling",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

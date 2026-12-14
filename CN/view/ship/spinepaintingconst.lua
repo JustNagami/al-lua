@@ -2,8 +2,8 @@ local var_0_0 = class("SpinePaintingConst")
 
 var_0_0.painting_lit_data = {
 	qisheng_3 = {
-		classes = "QiShengLitUI",
 		lit_ui = "qishenglitui",
+		classes = "QiShengLitUI",
 		part_num = {
 			0,
 			0.7,
@@ -198,12 +198,12 @@ var_0_0.ship_drag_datas = {
 					hit = "touch_head"
 				},
 				{
-					fold = true,
+					is_default = true,
 					click = true,
 					action = "touch_special",
-					event = "TouchSpecial",
-					is_default = true,
 					idle = "normal",
+					event = "TouchSpecial",
+					fold = true,
 					change_idle = "touch_special_normal",
 					hit = "touch_special",
 					effect_hide = {
@@ -318,8 +318,8 @@ var_0_0.ship_drag_datas = {
 					fold = true,
 					click = true,
 					idle = "normal",
-					change_idle = "normal",
 					is_default = true,
+					change_idle = "normal",
 					hit = "random",
 					action = {
 						"touch_random1",
@@ -383,12 +383,12 @@ var_0_0.ship_drag_datas = {
 					hit = "touch_head"
 				},
 				{
-					fold = true,
+					is_default = true,
 					click = true,
 					action = "touch_special",
-					event = "TouchSpecial",
-					is_default = true,
 					idle = "normal",
+					event = "TouchSpecial",
+					fold = true,
 					change_idle = "touch_special_normal",
 					hit = "touch_special",
 					effect_hide = {
@@ -585,12 +585,12 @@ var_0_0.ship_drag_datas = {
 					hit = "touch_head"
 				},
 				{
-					fold = true,
+					is_default = true,
 					click = true,
 					action = "touch_special",
-					event = "TouchSpecial",
-					is_default = true,
 					idle = "normal",
+					event = "TouchSpecial",
+					fold = true,
 					change_idle = "touch_special_normal",
 					hit = "touch_special",
 					effect_hide = {
@@ -598,10 +598,10 @@ var_0_0.ship_drag_datas = {
 					}
 				},
 				{
-					event = "TouchSpecial",
+					is_default = false,
 					click = true,
 					idle = "touch_special_normal",
-					is_default = false,
+					event = "TouchSpecial",
 					hit = "touch_special_2"
 				},
 				{
@@ -660,8 +660,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_001",
+					is_default = true,
 					action = "asmr_001",
 					hit = "asmr_001"
 				},
@@ -669,8 +669,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_002",
+					is_default = true,
 					action = "asmr_002",
 					hit = "asmr_002"
 				},
@@ -678,8 +678,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_003",
+					is_default = true,
 					action = "asmr_003",
 					hit = "asmr_003"
 				},
@@ -687,8 +687,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_004",
+					is_default = true,
 					action = "asmr_004",
 					hit = "asmr_004"
 				},
@@ -696,8 +696,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_005",
+					is_default = true,
 					action = "asmr_005",
 					hit = "asmr_005"
 				},
@@ -705,8 +705,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_006",
+					is_default = true,
 					action = "asmr_006",
 					hit = "asmr_006"
 				},
@@ -714,8 +714,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_007",
+					is_default = true,
 					action = "asmr_007",
 					hit = "asmr_007"
 				},
@@ -723,8 +723,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_007",
+					is_default = true,
 					action = "asmr_007",
 					hit = "asmr_007_1"
 				},
@@ -732,8 +732,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_008",
+					is_default = true,
 					action = "asmr_008",
 					hit = "asmr_008"
 				},
@@ -741,8 +741,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_009",
+					is_default = true,
 					action = "asmr_009",
 					hit = "asmr_009"
 				},
@@ -750,8 +750,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_010",
+					is_default = true,
 					action = "asmr_010",
 					hit = "asmr_010"
 				}
@@ -978,8 +978,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "ex",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_001",
+					is_default = true,
 					action = "asmr_001",
 					active = true,
 					hit = "drag"
@@ -988,8 +988,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "ex",
 					click = true,
 					idle = "normal",
-					is_default = false,
 					event = "asmr_001",
+					is_default = false,
 					action = "asmr_001",
 					hit = "asmr_001"
 				},
@@ -1007,8 +1007,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "ex",
 					click = true,
 					idle = "ex",
-					is_default = false,
 					event = "asmr_002",
+					is_default = false,
 					action = "asmr_002",
 					hit = "asmr_002"
 				},
@@ -1016,8 +1016,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "ex",
 					click = true,
 					idle = "ex",
-					is_default = false,
 					event = "asmr_003",
+					is_default = false,
 					action = "asmr_003",
 					hit = "asmr_003"
 				},
@@ -1025,8 +1025,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "ex",
 					click = true,
 					idle = "ex",
-					is_default = false,
 					event = "asmr_004",
+					is_default = false,
 					action = "asmr_004",
 					hit = "asmr_004"
 				},
@@ -1034,8 +1034,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "ex",
 					click = true,
 					idle = "ex",
-					is_default = false,
 					event = "asmr_005",
+					is_default = false,
 					action = "asmr_005",
 					hit = "asmr_005"
 				},
@@ -1043,8 +1043,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "ex",
 					click = true,
 					idle = "ex",
-					is_default = false,
 					event = "asmr_006",
+					is_default = false,
 					action = "asmr_006",
 					hit = "asmr_006"
 				},
@@ -1052,8 +1052,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "ex",
 					click = true,
 					idle = "ex",
-					is_default = false,
 					event = "asmr_007",
+					is_default = false,
 					action = "asmr_007",
 					hit = "asmr_007"
 				},
@@ -1061,8 +1061,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "ex",
 					click = true,
 					idle = "ex",
-					is_default = false,
 					event = "asmr_007",
+					is_default = false,
 					action = "asmr_007",
 					hit = "asmr_007_1"
 				},
@@ -1070,8 +1070,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "ex",
 					click = true,
 					idle = "ex",
-					is_default = false,
 					event = "asmr_008",
+					is_default = false,
 					action = "asmr_008",
 					hit = "asmr_008"
 				},
@@ -1079,8 +1079,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "ex",
 					click = true,
 					idle = "ex",
-					is_default = false,
 					event = "asmr_009",
+					is_default = false,
 					action = "asmr_009",
 					hit = "asmr_009"
 				},
@@ -1088,8 +1088,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "ex",
 					click = true,
 					idle = "ex",
-					is_default = false,
 					event = "asmr_010",
+					is_default = false,
 					action = "asmr_010",
 					hit = "asmr_010"
 				}
@@ -1243,9 +1243,9 @@ var_0_0.ship_drag_datas = {
 			type = var_0_0.drag_type_normal,
 			config_client = {
 				{
-					action = "drag",
-					click = true,
 					idle = "normal",
+					click = true,
+					action = "drag",
 					is_default = true,
 					skin = "1",
 					change_idle = "ex",
@@ -1254,9 +1254,9 @@ var_0_0.ship_drag_datas = {
 					hit = "drag"
 				},
 				{
-					action = "drag_ex",
-					click = true,
 					idle = "ex",
+					click = true,
+					action = "drag_ex",
 					is_default = false,
 					skin = "2",
 					change_idle = "normal",
@@ -1268,8 +1268,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					event = "TouchBody",
 					is_default = false,
+					event = "TouchBody",
 					skin = "1",
 					action = "touch_body",
 					hit = "touch_1"
@@ -1278,8 +1278,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					event = "TouchSpecial",
 					is_default = false,
+					event = "TouchSpecial",
 					skin = "1",
 					action = "touch_special",
 					hit = "1"
@@ -1294,15 +1294,15 @@ var_0_0.ship_drag_datas = {
 					hit = "detail"
 				},
 				{
-					idle = "normal",
+					event = "feeling5",
 					click = true,
 					action = "feeling5",
+					idle = "normal",
 					is_default = false,
-					event = "feeling5",
 					skin = "1",
-					favor = 100,
+					hit = "touch_feeling_5",
 					change_idle = "normal",
-					hit = "touch_feeling_5"
+					favor = 100
 				}
 			}
 		}
@@ -1319,8 +1319,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					action = "touch_special",
 					is_default = false,
+					action = "touch_special",
 					hit = "touch_random_voice",
 					event = {
 						"TouchBody",
@@ -1566,8 +1566,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "touch_special_normal",
 					click = true,
 					idle = "normal",
-					event = "TouchSpecial",
 					is_default = true,
+					event = "TouchSpecial",
 					action = "touch_special",
 					hit = "touch_special"
 				},
@@ -1591,8 +1591,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					event = "TouchHead",
 					is_default = false,
+					event = "TouchHead",
 					action = "touch_head",
 					hit = "touch_head"
 				}
@@ -1689,8 +1689,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_001",
+					is_default = true,
 					action = "asmr_001",
 					hit = "asmr_001"
 				},
@@ -1698,8 +1698,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_002",
+					is_default = true,
 					action = "asmr_002",
 					hit = "asmr_002"
 				},
@@ -1707,8 +1707,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_003",
+					is_default = true,
 					action = "asmr_003",
 					hit = "asmr_003"
 				},
@@ -1716,8 +1716,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_004",
+					is_default = true,
 					action = "asmr_004",
 					hit = "asmr_004"
 				},
@@ -1725,8 +1725,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_005",
+					is_default = true,
 					action = "asmr_005",
 					hit = "asmr_005"
 				},
@@ -1734,8 +1734,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_006",
+					is_default = true,
 					action = "asmr_006",
 					hit = "asmr_006"
 				},
@@ -1743,8 +1743,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_007",
+					is_default = true,
 					action = "asmr_007",
 					hit = "asmr_007"
 				},
@@ -1752,8 +1752,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_008",
+					is_default = true,
 					action = "asmr_008",
 					hit = "asmr_008"
 				},
@@ -1761,8 +1761,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_009",
+					is_default = true,
 					action = "asmr_009",
 					hit = "asmr_009"
 				},
@@ -1770,8 +1770,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_010",
+					is_default = true,
 					action = "asmr_010",
 					hit = "asmr_010"
 				}
@@ -1789,9 +1789,9 @@ var_0_0.ship_drag_datas = {
 			type = var_0_0.drag_type_normal,
 			config_client = {
 				{
-					active = true,
 					click = true,
 					idle = "normal",
+					active = true,
 					hit = "random",
 					action = {
 						"drag1",
@@ -1821,8 +1821,8 @@ var_0_0.ship_drag_datas = {
 					}
 				},
 				{
-					skin_change = "2",
 					click = true,
+					skin_change = "2",
 					skin = "1",
 					hit = "skin_1",
 					idle = {
@@ -1833,8 +1833,8 @@ var_0_0.ship_drag_datas = {
 					}
 				},
 				{
-					skin_change = "1",
 					click = true,
+					skin_change = "1",
 					skin = "2",
 					hit = "skin_2",
 					idle = {
@@ -1998,8 +1998,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_001",
+					is_default = true,
 					action = "asmr_001",
 					hit = "asmr_001"
 				},
@@ -2007,8 +2007,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_002",
+					is_default = true,
 					action = "asmr_002",
 					hit = "asmr_002"
 				},
@@ -2016,8 +2016,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_003",
+					is_default = true,
 					action = "asmr_003",
 					hit = "asmr_003"
 				},
@@ -2025,8 +2025,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_004",
+					is_default = true,
 					action = "asmr_004",
 					hit = "asmr_004"
 				},
@@ -2034,8 +2034,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_005",
+					is_default = true,
 					action = "asmr_005",
 					hit = "asmr_005"
 				},
@@ -2043,8 +2043,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_006",
+					is_default = true,
 					action = "asmr_006",
 					hit = "asmr_006"
 				},
@@ -2052,8 +2052,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_007",
+					is_default = true,
 					action = "asmr_007",
 					hit = "asmr_007"
 				},
@@ -2061,8 +2061,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_008",
+					is_default = true,
 					action = "asmr_008",
 					hit = "asmr_008"
 				},
@@ -2070,8 +2070,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_009",
+					is_default = true,
 					action = "asmr_009",
 					hit = "asmr_009"
 				},
@@ -2079,8 +2079,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "normal",
 					click = true,
 					idle = "normal",
-					is_default = true,
 					event = "asmr_010",
+					is_default = true,
 					action = "asmr_010",
 					hit = "asmr_010"
 				}
@@ -2123,9 +2123,9 @@ var_0_0.ship_drag_datas = {
 					action = "touch_special",
 					idle = "normal",
 					is_default = true,
+					change_idle = "normal",
 					event = "TouchSpecial",
 					fold = true,
-					change_idle = "normal",
 					hit = "touch_special"
 				},
 				{
@@ -2209,9 +2209,9 @@ var_0_0.ship_drag_datas = {
 					action = "touch_special",
 					idle = "normal",
 					is_default = true,
+					change_idle = "touch_special_normal",
 					event = "TouchSpecial",
 					fold = true,
-					change_idle = "touch_special_normal",
 					hit = "touch_special"
 				},
 				{
@@ -2334,12 +2334,12 @@ var_0_0.ship_drag_datas = {
 			type = var_0_0.drag_type_normal,
 			config_client = {
 				{
-					change_idle = "normal2",
+					is_default = true,
 					click = true,
 					action = "drag2",
-					event = "main_3",
-					is_default = true,
 					idle = "normal",
+					event = "main_3",
+					change_idle = "normal2",
 					lit_start = 0,
 					hit = "drag2",
 					lit = {
@@ -2348,12 +2348,12 @@ var_0_0.ship_drag_datas = {
 					}
 				},
 				{
-					change_idle = "ex",
+					is_default = true,
 					click = true,
 					action = "drag",
-					event = "main_1",
-					is_default = true,
 					idle = "normal2",
+					event = "main_1",
+					change_idle = "ex",
 					lit_start = 0.7,
 					hit = "drag",
 					lit = {
@@ -2365,8 +2365,8 @@ var_0_0.ship_drag_datas = {
 					change_idle = "ex2",
 					click = true,
 					idle = "ex",
-					action = "drag2_ex",
 					is_default = true,
+					action = "drag2_ex",
 					lit_start = 1,
 					hit = "drag2_ex",
 					lit = {
@@ -2375,12 +2375,12 @@ var_0_0.ship_drag_datas = {
 					}
 				},
 				{
-					change_idle = "normal",
+					is_default = true,
 					click = true,
 					action = "drag_ex",
-					event = "TouchBody",
-					is_default = true,
 					idle = "ex2",
+					event = "TouchBody",
+					change_idle = "normal",
 					lit_start = 0.7,
 					hit = "drag_ex",
 					lit = {

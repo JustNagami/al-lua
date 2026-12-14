@@ -1,8 +1,8 @@
 return {
-	id = "DAFUWENGEVENT5-1",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "DAFUWENGEVENT5-1",
+	skipTip = false,
 	scripts = {
 		{
 			say = "捡到了掉在草丛中的零件，获得了【强化部件T3*2】"

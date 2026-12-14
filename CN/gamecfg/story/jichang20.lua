@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "JICHANG20",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "JICHANG20",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "港区・演出会场",
 			side = 2,
 			bgName = "bg_jichang_1",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "song08",
+			say = "港区・演出会场",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -99,8 +99,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_jichang_1",
-			actor = 206035,
 			dir = 1,
+			actor = 206035,
 			nameColor = "#a9f548",
 			say = "独角兽…要去给光辉姐姐加油…！",
 			typewriter = {
@@ -116,8 +116,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_jichang_1",
-			actor = 201234,
 			dir = 1,
+			actor = 201234,
 			nameColor = "#a9f548",
 			say = "好啊～我也想近距离看光辉跳舞呢♪",
 			typewriter = {
@@ -130,15 +130,15 @@ return {
 			}
 		},
 		{
-			actor = 401463,
 			side = 2,
 			bgName = "bg_jichang_1",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 401463,
+			nameColor = "#a9f548",
 			say = "已经与吾友联系好了。让我们进入下一个战场吧——被称为「舞台」的战场。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -198,8 +198,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_jichang_1",
-			actor = 401360,
 			dir = 1,
+			actor = 401360,
 			nameColor = "#a9f548",
 			say = "对不起，对不起！刚刚被{namecode:408}抓住了……",
 			typewriter = {
@@ -215,8 +215,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_jichang_1",
-			actor = 401463,
 			dir = 1,
+			actor = 401463,
 			nameColor = "#a9f548",
 			say = "魔眼使用者是否也能被蛊惑魔眼的魅力所吸引？",
 			typewriter = {
@@ -232,8 +232,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_jichang_1",
-			actor = 401360,
 			dir = 1,
+			actor = 401360,
 			nameColor = "#a9f548",
 			say = "欸？",
 			typewriter = {
@@ -246,15 +246,15 @@ return {
 			}
 		},
 		{
-			actor = 801010,
 			side = 2,
 			bgName = "bg_jichang_1",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 801010,
+			nameColor = "#a9f548",
 			say = "我们感谢女王陛下的厚意。还有，厌战大人，谢谢你为我们在准备工作上的协助。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -282,8 +282,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_jichang_1",
-			actor = 205022,
 			dir = 1,
+			actor = 205022,
 			nameColor = "#a9f548",
 			say = "不用谢。不过，我也没想到恶毒会愿意再次登台。",
 			typewriter = {
@@ -299,8 +299,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_jichang_1",
-			actor = 903020,
 			dir = 1,
+			actor = 903020,
 			nameColor = "#a9f548",
 			say = "呼呼，她也有守规矩的一面啦。",
 			typewriter = {
@@ -345,15 +345,15 @@ return {
 			}
 		},
 		{
-			actor = 201099,
 			side = 2,
 			bgName = "bg_jichang_1",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 201099,
+			nameColor = "#a9f548",
 			say = "不要…大家都准备了超厉害的服装，而我们却……",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -445,8 +445,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_jichang_1",
-			actor = 101264,
 			dir = 1,
+			actor = 101264,
 			nameColor = "#a9f548",
 			say = "彗星她们的服装，也很可爱。",
 			typewriter = {
@@ -475,15 +475,15 @@ return {
 			}
 		},
 		{
-			nameColor = "#a9f548",
 			side = 2,
 			bgName = "bg_jichang_5",
-			actorName = "塔什干（μ兵装）",
 			dir = 1,
+			nameColor = "#a9f548",
+			actorName = "塔什干（μ兵装）",
 			say = "结果大家都聚集过来了……",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -508,8 +508,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "大青花鱼（μ兵装）",
+			side = 2,
 			bgName = "bg_jichang_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -524,8 +524,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:439}（μ兵装）",
+			side = 2,
 			bgName = "bg_jichang_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -540,8 +540,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "鹩（μ兵装）",
+			side = 2,
 			bgName = "bg_jichang_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -556,8 +556,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:439}（μ兵装）",
+			side = 2,
 			bgName = "bg_jichang_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -572,8 +572,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "光辉（μ兵装）",
+			side = 2,
 			bgName = "bg_jichang_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -588,12 +588,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "众人",
+			side = 2,
 			bgName = "bg_jichang_5",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			nameColor = "#a9f548",
 			say = "哦哦哦！！",
 			dialogShake = {
 				speed = 0.09,

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			bgm = "logo-amagi",
 			sequence = {
@@ -28,17 +28,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			sequence = {
 				{
 					"「虽有执念，亦是执着。」",
@@ -65,17 +65,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			sequence = {
 				{
 					"「狐鸣凤影，烈火浴心。」",
@@ -102,17 +102,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -120,8 +120,8 @@ return {
 			}
 		},
 		{
-			asideType = 1,
 			mode = 1,
+			asideType = 1,
 			sequence = {
 				{
 					"「苍红之炎，于此新生。」",
@@ -139,17 +139,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -159,28 +159,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 307150,
-			hidePaintObj = false,
-			nameColor = "#A9F548FF",
 			blackBg = true,
-			say = "航空母舰，{namecode:161:天城}，携新生之力与重塑之躯、浴火重生而来。",
 			bgm = "story-amagi-up",
+			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = false,
+			say = "航空母舰，{namecode:161:天城}，携新生之力与重塑之躯、浴火重生而来。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -218,28 +218,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
+			bgm = "theme-akagi-meta",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "远方，一处阁楼之上，两个身影静静凝视着前方。",
-			bgm = "theme-akagi-meta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -247,8 +247,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "半空中，微尘凝聚的云团上，此刻正投射着一幅画面。",
@@ -258,8 +258,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_4",
 			hidePaintObj = true,
 			say = "那幅画面代表着逆转命运，代表着重获新生，亦代表着执念消散，心愿了结。",
@@ -272,10 +272,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（姐姐不但挣脱了宿命的桎梏，还获得了新的力量……）",
 			typewriter = {
 				speed = 0.05,
@@ -286,10 +286,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（这份现实比曾经梦境中最好的画面，还要美好百倍……）",
 			typewriter = {
 				speed = 0.05,
@@ -300,10 +300,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（{playername}阁下……真是一个信守承诺，又能带来奇迹的人……）",
 			typewriter = {
 				speed = 0.05,
@@ -314,10 +314,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（这样一来，就只剩下最后一件事需要了结了……）",
 			typewriter = {
 				speed = 0.05,
@@ -340,10 +340,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "看完了，准备翻脸了？",
 			typewriter = {
 				speed = 0.05,
@@ -380,10 +380,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "因为只有这样，才可以救下姐姐。",
 			typewriter = {
 				speed = 0.05,
@@ -394,10 +394,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "自欺欺人。",
 			typewriter = {
 				speed = 0.05,
@@ -408,10 +408,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "你的偏执、你的执着创造了我，你会没有其他办法对付我？",
 			typewriter = {
 				speed = 0.05,
@@ -422,10 +422,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "为什么选择自己出来挡？",
 			typewriter = {
 				speed = 0.05,
@@ -436,10 +436,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……我不需要和你解释什么。",
 			typewriter = {
 				speed = 0.05,
@@ -450,10 +450,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "呵，不就是不想活了，想要潇潇洒洒的死？",
 			typewriter = {
 				speed = 0.05,
@@ -464,10 +464,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "想在姐姐发现你这些年做过的“好事”之前，抢先在她心底刻下一个不可磨灭的印象？",
 			typewriter = {
 				speed = 0.05,
@@ -478,10 +478,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -492,10 +492,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "哈，真是可笑。",
 			typewriter = {
 				speed = 0.05,
@@ -506,10 +506,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "你这么多年来，活着的唯一目标就是要复活姐姐。现在姐姐终于复活了，你首先想做的事居然是去死？",
 			typewriter = {
 				speed = 0.05,
@@ -520,10 +520,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "让我猜猜看，那接下来，是不是又该上演一场姐姐千辛万苦复活妹妹的戏码了？",
 			typewriter = {
 				speed = 0.05,
@@ -573,10 +573,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "怎么？一见到姐姐回来了，就像变回那个总缩在姐姐身后的小女孩了？",
 			typewriter = {
 				speed = 0.05,
@@ -587,10 +587,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "还是说，因为遇到了更多可以依靠的人，所以懦弱了？",
 			typewriter = {
 				speed = 0.05,
@@ -614,10 +614,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "这个世界不是没有仁慈，但是现在的你，只配得到残酷。",
 			typewriter = {
 				speed = 0.05,
@@ -628,10 +628,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "我因你的执念而生，本就是你的一部分——你那原本肆意展现在外，如今却想极力抹杀的那一部分。",
 			typewriter = {
 				speed = 0.05,
@@ -642,10 +642,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900451,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "因此，我岂能让你如愿？",
 			typewriter = {
 				speed = 0.05,
@@ -668,25 +668,25 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			actorName = "{namecode:91}·META",
 			bgName = "bg_canghongzhiyan_4",
 			paintingNoise = true,
-			nameColor = "#FFC960",
 			actor = 900448,
-			actorName = "{namecode:91}·META",
+			nameColor = "#FFC960",
 			hidePaintObj = false,
 			say = "我由你心生，也终将归于你心。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -698,9 +698,9 @@ return {
 			},
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = true
 				}
 			}
 		},
@@ -708,10 +708,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			paintingNoise = true,
-			actorName = "{namecode:91}·META",
-			actor = 900448,
 			nameColor = "#FFC960",
+			paintingNoise = true,
+			actor = 900448,
+			actorName = "{namecode:91}·META",
 			hidePaintObj = false,
 			say = "连带着你那些想要抛弃的过去，你想要抛弃的执念，和你想要抛弃的力量一起！",
 			typewriter = {
@@ -728,10 +728,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			paintingNoise = true,
-			actorName = "{namecode:91}·META",
-			actor = 900448,
 			nameColor = "#FFC960",
+			paintingNoise = true,
+			actor = 900448,
+			actorName = "{namecode:91}·META",
 			hidePaintObj = false,
 			say = "不久后，我会消失。而你，将会成为我，成为这副你本就应该变成的模样！",
 			typewriter = {
@@ -748,10 +748,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = false,
+			nameColor = "#FFC960",
 			actor = 900448,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "前来“营救”你的人已经在路上了，真期待你们相见的那一刻啊。",
 			typewriter = {
 				speed = 0.05,
@@ -762,10 +762,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			paintingNoise = true,
-			actorName = "{namecode:91}·META",
-			actor = 900448,
 			nameColor = "#FFC960",
+			paintingNoise = true,
+			actor = 900448,
+			actorName = "{namecode:91}·META",
 			hidePaintObj = false,
 			say = "也不知道，到时候你的姐姐、以及你的那些视为同伴的人——还能认出你来么？",
 			typewriter = {
@@ -777,10 +777,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			paintingNoise = true,
-			actorName = "{namecode:91}·META",
-			actor = 900448,
 			nameColor = "#FFC960",
+			paintingNoise = true,
+			actor = 900448,
+			actorName = "{namecode:91}·META",
 			hidePaintObj = false,
 			say = "啊哈哈哈哈哈哈哈哈————",
 			typewriter = {
@@ -789,9 +789,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "笑声消失后，阁楼之上，如今只剩下一人。",
 			typewriter = {
@@ -799,17 +799,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -826,10 +826,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = false,
+			nameColor = "#FF9B93",
 			actor = 900451,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FF9B93",
+			hidePaintObj = false,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -840,10 +840,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = false,
+			nameColor = "#FF9B93",
 			actor = 900450,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FF9B93",
+			hidePaintObj = false,
 			say = "……姐姐。",
 			typewriter = {
 				speed = 0.05,
@@ -854,10 +854,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = false,
+			nameColor = "#FF9B93",
 			actor = 900448,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FF9B93",
+			hidePaintObj = false,
 			say = "……{namecode:92:加贺}。",
 			typewriter = {
 				speed = 0.05,
@@ -868,10 +868,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = false,
+			nameColor = "#FF9B93",
 			actor = 900448,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FF9B93",
+			hidePaintObj = false,
 			say = "哈哈……哈哈哈……哈哈哈哈哈……",
 			typewriter = {
 				speed = 0.05,
@@ -887,10 +887,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_canghongzhiyan_4",
-			hidePaintObj = false,
+			nameColor = "#FF9B93",
 			actor = 900448,
 			actorName = "{namecode:91}·META",
-			nameColor = "#FF9B93",
+			hidePaintObj = false,
 			say = "啊哈哈哈哈哈哈哈哈————",
 			typewriter = {
 				speed = 0.05,

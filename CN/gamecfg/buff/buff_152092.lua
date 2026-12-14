@@ -22,8 +22,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				skill_id = 152091,
 				target = "TargetSelf",
+				skill_id = 152091,
 				check_target = {
 					"TargetAllHelp",
 					"TargetShipTag"
@@ -40,8 +40,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 2,
-				skill_id = 152092,
 				target = "TargetSelf",
+				skill_id = 152092,
 				check_target = {
 					"TargetAllHelp",
 					"TargetShipTag"
@@ -58,8 +58,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 3,
-				skill_id = 152093,
 				target = "TargetSelf",
+				skill_id = 152093,
 				check_target = {
 					"TargetAllHelp",
 					"TargetShipTag"
@@ -76,8 +76,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 4,
-				skill_id = 152094,
 				target = "TargetSelf",
+				skill_id = 152094,
 				check_target = {
 					"TargetAllHelp",
 					"TargetShipTag"
@@ -94,8 +94,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 5,
-				skill_id = 152095,
 				target = "TargetSelf",
+				skill_id = 152095,
 				check_target = {
 					"TargetAllHelp",
 					"TargetShipTag"
@@ -112,8 +112,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 6,
-				skill_id = 152096,
 				target = "TargetSelf",
+				skill_id = 152096,
 				check_target = {
 					"TargetAllHelp",
 					"TargetShipTag"
@@ -137,12 +137,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 152092,
 	time = 2,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152092,
+	color = "red",
 	icon = 152090,
 	last_effect = ""
 }

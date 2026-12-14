@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024天城航母活动 苍红之炎 支援弹幕 灼烧效果",
 	time = 1,
-	color = "yellow",
+	name = "2024天城航母活动 苍红之炎 支援弹幕 灼烧效果",
+	init_effect = "",
+	id = 201102,
 	picture = "",
 	desc = "",
 	stack = 99,
-	id = 201102,
+	color = "yellow",
 	icon = 201102,
 	last_effect = "",
 	effect_list = {

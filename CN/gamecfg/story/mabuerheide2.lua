@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "MABUERHEIDE2",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "MABUERHEIDE2",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"太阳般的辣妹\n\n<size=45>二　好，茄子☆</size>",
@@ -17,16 +17,16 @@ return {
 			}
 		},
 		{
-			nameColor = "#a9f548",
-			side = 2,
 			bgName = "star_level_bg_113",
-			say = "来到室外之后，阳光和煦，微风清爽，比想象中的要舒适许多。",
+			side = 2,
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
+			nameColor = "#a9f548",
+			say = "来到室外之后，阳光和煦，微风清爽，比想象中的要舒适许多。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -70,8 +70,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_113",
-			actor = 102270,
 			dir = 1,
+			actor = 102270,
 			nameColor = "#a9f548",
 			say = "哦？从那边走过来的难道是——",
 			typewriter = {
@@ -87,8 +87,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_113",
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#a9f548",
 			say = "上午好，这不是指挥官和马布尔黑德么，你们在这里做什么？",
 			typewriter = {
@@ -120,8 +120,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_113",
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#a9f548",
 			say = "与其说是散步，不如说是正在向着目的地移动的过程中。今天天气合适，所以想着用相机去拍拍港区景色优美的地方。",
 			typewriter = {
@@ -134,11 +134,11 @@ return {
 			}
 		},
 		{
-			actor = 102270,
 			side = 2,
 			bgName = "star_level_bg_113",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 102270,
+			nameColor = "#a9f548",
 			say = "哦哦！那我可以一个很值得拍的风景哦！",
 			typewriter = {
 				speed = 0.05,
@@ -150,8 +150,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -179,8 +179,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_113",
-			actor = 102270,
 			dir = 1,
+			actor = 102270,
 			nameColor = "#a9f548",
 			say = "当然我 and 指挥官啦！指挥官指挥官，快过来这边对着镜头一起笑一个~",
 			typewriter = {
@@ -196,8 +196,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_113",
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#a9f548",
 			say = "我就知道……好吧，两位再靠近一些我才好拍哦。",
 			typewriter = {
@@ -210,11 +210,11 @@ return {
 			}
 		},
 		{
-			actor = 102270,
 			side = 2,
 			bgName = "star_level_bg_113",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 102270,
+			nameColor = "#a9f548",
 			say = "既然孟菲斯都这么说，指挥官就再靠过来点……OK！那就，茄子☆",
 			typewriter = {
 				speed = 0.05,
@@ -226,8 +226,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -236,9 +236,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#a9f548",
 			side = 2,
 			bgName = "star_level_bg_113",
+			nameColor = "#a9f548",
 			dir = 1,
 			say = "咔嚓！",
 			flashN = {
@@ -276,8 +276,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_113",
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#a9f548",
 			say = "幸好今天带着的是拍立得。稍等一下，马上就好。",
 			typewriter = {
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "star_level_bg_113",
 			dir = 1,
 			say = "不长时间，孟菲斯就把显影后的照片递给了马布尔黑德。",
@@ -324,8 +324,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_113",
-			actor = 102270,
 			dir = 1,
+			actor = 102270,
 			nameColor = "#a9f548",
 			say = "用荧光笔这么一画……嘿！怎么样指挥官？稍微涂了几下之后是不是有稍微有点感觉了？",
 			typewriter = {
@@ -338,8 +338,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "star_level_bg_113",
 			dir = 1,
 			say = "在被她用荧光笔添上涂鸦后，照片确实变得像华丽的大头贴一样了。",
@@ -388,8 +388,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_113",
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#a9f548",
 			say = "啊，马布尔黑德，等一下——真是的……一直被那孩子牵着鼻子走，指挥官你也不容易呢。",
 			typewriter = {
@@ -405,8 +405,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_113",
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#a9f548",
 			say = "不过要是能因此转换下心情，我也就不说什么了。",
 			typewriter = {
@@ -422,9 +422,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_113",
-			actor = 102160,
 			dir = 1,
 			blackBg = true,
+			actor = 102160,
 			nameColor = "#a9f548",
 			say = "我差不多也该走了。难得的休息日，不要太勉强哦。",
 			typewriter = {

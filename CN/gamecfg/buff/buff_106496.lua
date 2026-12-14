@@ -9,8 +9,8 @@ return {
 				quota = 3,
 				initialCD = true,
 				time = 0.5,
-				skill_id = 106492,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				skill_id = 106492
 			}
 		}
 	},
@@ -27,12 +27,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 106496,
 	time = 3,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 106496,
+	color = "red",
 	icon = 106496,
 	last_effect = ""
 }

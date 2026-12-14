@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,20 +18,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_583",
+			bgm = "theme-hospitalnight-mystic",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "十分钟前——",
-			bgm = "theme-hospitalnight-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -61,10 +61,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呜哇……这不是等于又白忙一场嘛！到底怎么才能逃出去啊……",
 			typewriter = {
 				speed = 0.05,
@@ -178,8 +178,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "star_level_bg_583",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -195,9 +195,9 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "怪谈调查局局长",
 			dir = 1,
+			actorName = "{namecode:498:Z13}",
 			portrait = 401130,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:498:Z13}",
 			hidePaintObj = true,
 			say = "欢迎致电怪谈调查局，怪谈调查局局长{namecode:498:Z13}~请问各位遇到了什么超自然困扰呢~？",
 			typewriter = {
@@ -209,10 +209,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "太好了！对方一听就很专业！",
 			typewriter = {
 				speed = 0.05,
@@ -223,10 +223,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_583",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102341,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "救命！我们被困在白夜山庄了！这里到处都是可怕的护士和怪物！请快来救我们！",
 			typewriter = {
 				speed = 0.05,
@@ -239,9 +239,9 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "怪谈调查局局长",
 			dir = 1,
+			actorName = "{namecode:498:Z13}",
 			portrait = 401130,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:498:Z13}",
 			hidePaintObj = true,
 			say = "好的~你们的求助，本局已经正式受理~",
 			typewriter = {
@@ -268,9 +268,9 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "怪谈调查局局长",
 			dir = 1,
+			actorName = "{namecode:498:Z13}",
 			portrait = 401130,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:498:Z13}",
 			hidePaintObj = true,
 			say = "直升机……？那、那当然！像这种紧急事件，出动直升机也是最基本的配置~",
 			typewriter = {
@@ -284,9 +284,9 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "怪谈调查局局长",
 			dir = 1,
+			actorName = "{namecode:498:Z13}",
 			portrait = 401130,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:498:Z13}",
 			hidePaintObj = true,
 			say = "请各位立刻前往隔壁住院大楼的楼顶天台，我们在那里接应你们！",
 			typewriter = {
@@ -313,9 +313,9 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "怪谈调查局局长",
 			dir = 1,
+			actorName = "{namecode:498:Z13}",
 			portrait = 401130,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:498:Z13}",
 			hidePaintObj = true,
 			say = "喂——全体工作人员立刻前往服装间换装，准备上场！大结局必须要来点惊心动魄的追逐战才够刺激……",
 			typewriter = {
@@ -329,11 +329,11 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "场务",
 			dir = 1,
-			paintingNoise = true,
-			portrait = 201150,
-			fontsize = 24,
-			actorName = "格里芬",
 			nameColor = "#A9F548FF",
+			paintingNoise = true,
+			fontsize = 24,
+			portrait = 201150,
+			actorName = "格里芬",
 			hidePaintObj = true,
 			say = "嘘！通讯还没挂断呢！",
 			typewriter = {
@@ -347,9 +347,9 @@ return {
 			bgName = "star_level_bg_583",
 			factiontag = "怪谈调查局局长",
 			dir = 1,
+			actorName = "{namecode:498:Z13}",
 			portrait = 401130,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:498:Z13}",
 			hidePaintObj = true,
 			say = "啊？啊啊！对、对哦——嘟……嘟……嘟……",
 			typewriter = {

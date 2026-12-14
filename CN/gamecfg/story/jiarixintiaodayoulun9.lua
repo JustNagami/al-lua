@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_136",
+			bgm = "story-niceship-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "房间内的电话响个不停。",
-			bgm = "story-niceship-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
 			say = "扣好衬衫的扣子后，我接通了电话。",
@@ -182,8 +182,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_136",
 			hidePaintObj = true,
 			say = "电话挂断了。",
@@ -205,27 +205,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_179",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_179",
 			say = "离开了舱室，踏上甲板时，理所应当地看见了北方联合的众人。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_179",
 			hidePaintObj = true,
 			say = "阿芙乐尔、基洛夫和水星纪念身边已经有了很多的空瓶，库尔斯克一个人靠在栏杆上看着冰原。",
@@ -259,10 +259,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "别喝太多，免得晚上参与不了活动。",
 			painting = {
 				alpha = 0.3,
@@ -277,10 +277,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊、啊嚏——也快点给我倒一杯啦！",
 			painting = {
 				alpha = 0.3,
@@ -292,8 +292,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -305,10 +305,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可恶，明明已经裹上了最厚的毯子……怎么还是这么……啊、啊嚏！",
 			painting = {
 				alpha = 0.3,
@@ -320,8 +320,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -333,10 +333,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唉，你还是先回居住舱室暖和暖和吧。",
 			painting = {
 				alpha = 0.3,
@@ -351,10 +351,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "才不要！我没问题的啦！啊、啊嚏——",
 			painting = {
 				alpha = 0.3,
@@ -366,8 +366,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -379,10 +379,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你不听我的话，那指挥官的话你总该听了吧~？",
 			painting = {
 				alpha = 0.3,
@@ -449,8 +449,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -462,10 +462,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "算了！我、我还是回房间里取暖吧！",
 			painting = {
 				alpha = 0.3,
@@ -477,8 +477,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_179",
 			hidePaintObj = true,
 			say = "凶猛裹着毯子回房间后，我重新看向聚集在甲板上的众人。",
@@ -503,10 +503,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "算是吧。其实也有另一重原因——说不定可以看见新的动物……咳嗯，指挥官难道不会因此感到兴奋吗？",
 			painting = {
 				alpha = 0.3,
@@ -521,10 +521,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官同志，北方联合虽然也处于极地，但是南方的极地区域对我们来说还算是很新鲜的。",
 			painting = {
 				alpha = 0.3,
@@ -539,10 +539,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且，在这样的地方也还有生命顽强地存在着……但或许这就是不屈的精神吧。",
 			painting = {
 				alpha = 0.3,
@@ -557,10 +557,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……而且这里还有圆滚滚的、看起来很胖但是腿却很细的企鹅。",
 			painting = {
 				alpha = 0.3,
@@ -575,10 +575,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "像这样奇妙的可爱生物，真是让人充满期待！",
 			painting = {
 				alpha = 0.3,
@@ -593,10 +593,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过，我们大家能像今天这样聚在一起，当然不光是我们，还有邮轮上的其他同伴。",
 			painting = {
 				alpha = 0.3,
@@ -611,10 +611,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们之所以能享受这样美妙的时光，都是因为你。",
 			painting = {
 				alpha = 0.3,
@@ -629,10 +629,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 701020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错，是因为指挥官同志的存在！",
 			painting = {
 				alpha = 0.3,
@@ -647,10 +647,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这一杯就敬指挥官同志吧！",
 			painting = {
 				alpha = 0.3,
@@ -665,10 +665,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官同志，你的杯子呢？我给你倒上一杯！",
 			painting = {
 				alpha = 0.3,
@@ -695,10 +695,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_179",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "也行。同志们！让我们为指挥官干杯，Ура！",
 			painting = {
 				alpha = 0.3,
@@ -710,8 +710,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -720,8 +720,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "北联众人",
+			side = 2,
 			bgName = "star_level_bg_179",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -737,27 +737,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_179",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_179",
 			say = "被这股热闹的气氛所感染，随后又有不少人加入了这场临时的“聚会”。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -765,8 +765,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_179",
 			hidePaintObj = true,
 			say = "大家一起畅谈着对目的地和极光的期待，不知不觉中便度过了这个平凡又不平凡的清晨。",

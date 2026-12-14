@@ -33,10 +33,10 @@ return {
 			expression = 9,
 			side = 2,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			dir = 1,
-			NextIcon = 1,
 			actor = 205162,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "要是选了不合适的工具，可是很容易伤到人的啊~",
 			typewriter = {
 				speed = 0.05,
@@ -56,11 +56,11 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 1,
 			actor = 205162,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "指挥官还真是体贴呢~",
 			typewriter = {
@@ -69,13 +69,13 @@ return {
 			}
 		},
 		{
-			actor = 205162,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 205162,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "不过，你究竟是担心我受伤……还是担心我伤到别人？",
 			typewriter = {
 				speed = 0.05,
@@ -85,11 +85,11 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 1,
 			actor = 205162,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "呵呵……不管是哪一种，我接受你的陪同了~",
 			typewriter = {
@@ -98,13 +98,13 @@ return {
 			}
 		},
 		{
-			actor = 205162,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 205162,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "嗯……说得也是。",
 			typewriter = {
 				speed = 0.05,
@@ -112,13 +112,13 @@ return {
 			}
 		},
 		{
-			actor = 205162,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 205162,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "明明有更省力的办法，我却偏偏把事情想复杂了呢~",
 			typewriter = {
 				speed = 0.05,

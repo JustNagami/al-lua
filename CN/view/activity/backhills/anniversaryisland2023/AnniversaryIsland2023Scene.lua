@@ -197,8 +197,8 @@ function var_0_0.RegisterDataResponse(arg_19_0)
 			end
 
 			local var_23_0 = {
-				huanzhuangshangdian = "skinshop",
 				xianshijianzao = "buildship",
+				huanzhuangshangdian = "skinshop",
 				taskboard = "taskboard"
 			}
 			local var_23_1 = var_22_1["map_" .. arg_23_0]:Find(tostring(var_22_0))

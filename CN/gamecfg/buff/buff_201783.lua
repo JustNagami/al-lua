@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2026伯利欣根活动 EX 治疗窃取",
 	init_effect = "",
+	name = "2026伯利欣根活动 EX 治疗窃取",
+	time = 0,
 	stack = 1,
 	id = 201783,
 	picture = "",
@@ -13,8 +13,8 @@ return {
 				"onTakeHealing"
 			},
 			arg_list = {
-				corruptRate = 1,
-				damageRate = 0
+				damageRate = 0,
+				corruptRate = 1
 			}
 		},
 		{

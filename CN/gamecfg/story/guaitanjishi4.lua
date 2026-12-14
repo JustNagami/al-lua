@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -20,9 +20,9 @@ return {
 		{
 			expression = 12,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "场务",
 			dir = 1,
+			bgName = "star_level_bg_306",
 			bgm = "story-richang-13",
 			actor = 501070,
 			nameColor = "#A9F548FF",
@@ -33,9 +33,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -77,11 +77,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "场务",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "所以说嘛，让场务临时顶班来叠罗汉扮演瘦长鬼影什么的……根本就做不到啦！",
@@ -106,11 +106,11 @@ return {
 			}
 		},
 		{
-			actor = 201150,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "场务",
 			dir = 1,
+			actor = 201150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "原本这个怪物应该是由一个演员配合无人机投影来完成的，效果可好了……",
@@ -120,11 +120,11 @@ return {
 			}
 		},
 		{
-			actor = 102330,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "技术总监",
 			dir = 1,
+			actor = 102330,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "但现在，所有无人机都被{namecode:559:莫里茨亲王}征用去做“超超超终极恐怖怪谈”了。",
@@ -166,11 +166,11 @@ return {
 		{
 			portrait = 403170,
 			side = 2,
-			bgName = "star_level_bg_138",
 			factiontag = "导演&编剧&制作人",
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_138",
 			actorName = "{namecode:559:莫里茨亲王}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嘻嘻嘻，真叫人期待呢~“超超超终极恐怖怪谈”的机关，全部准备就绪~",
 			typewriter = {
@@ -178,17 +178,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -205,8 +205,8 @@ return {
 			bgName = "star_level_bg_138",
 			factiontag = "导演&编剧&制作人",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "{namecode:559:莫里茨亲王}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "接下来就等指挥官把游戏流程推进到ICU病房这关了~",
 			typewriter = {
@@ -217,9 +217,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "场务",
 			dir = 1,
+			bgName = "star_level_bg_306",
 			actor = 201150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -229,17 +229,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -251,11 +251,11 @@ return {
 			}
 		},
 		{
-			actor = 401130,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "场务组长",
 			dir = 1,
+			actor = 401130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "别灰心嘛~重新想起来吧！我们白夜山庄逃生游戏工作人员的终极目标，到底是什么？",
@@ -265,11 +265,11 @@ return {
 			}
 		},
 		{
-			actor = 201150,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "场务",
 			dir = 1,
+			actor = 201150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "唔……拼尽全力吓坏所有玩家？",
@@ -399,11 +399,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "场务",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那些细枝末节根本不重要啦~",
@@ -428,10 +428,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actorName = "众人",
 			say = "加油！！！",
 			typewriter = {
@@ -467,11 +467,11 @@ return {
 			}
 		},
 		{
-			actor = 401130,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "场务组长",
 			dir = 1,
+			actor = 401130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "根据剧本，接下来玩家们需要在病院内部找到大门的钥匙……",
@@ -532,8 +532,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

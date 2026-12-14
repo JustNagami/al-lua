@@ -494,8 +494,8 @@ return {
 			y = 15
 		}
 	},
-	MOVE_ACTION = "walk",
 	SCALE = 0.5,
+	MOVE_ACTION = "walk",
 	SPEED = 15,
 	IDLE_ACTION = "stand"
 }

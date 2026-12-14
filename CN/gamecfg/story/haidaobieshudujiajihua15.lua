@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 202110,
 			side = 2,
-			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "哇啊啊！！指挥官小心！！",
+			bgName = "star_level_bg_570",
 			bgm = "story-villaisland-light",
+			actor = 202110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "哇啊啊！！指挥官小心！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "路过室外娱乐区的连廊时，在拐角处与小跑着的爱丁堡撞了个满怀。",
@@ -56,12 +56,12 @@ return {
 			}
 		},
 		{
-			actor = 202110,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202110,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呜啊啊……晕……晕乎乎的……",
 			typewriter = {
 				speed = 0.05,
@@ -79,8 +79,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -180,27 +180,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_572",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_572",
 			say = "和爱丁堡一起把餐车推到凉亭时，参加诗会的人都已经来齐了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -237,10 +237,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那就请指挥官和爱丁堡小姐一起坐下吧~",
 			typewriter = {
 				speed = 0.05,
@@ -264,10 +264,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没关系，这次诗会是不会限制参加人数的，这里也没有人多到牵裙连袖。",
 			typewriter = {
 				speed = 0.05,
@@ -278,10 +278,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "爱丁堡小姐作为皇家女仆，诗集的积累量想必不少，不妨一起参加试试呢？",
 			typewriter = {
 				speed = 0.05,
@@ -383,10 +383,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不如……我先作半首诗，剩下半首由另一人续写如何？",
 			typewriter = {
 				speed = 0.05,
@@ -423,10 +423,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这个提议不错呢，我之前最担心的问题似乎也迎刃而解了~",
 			typewriter = {
 				speed = 0.05,
@@ -437,10 +437,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "刚好我这里备了一些书签，那就……由抽到这张红色书签的人续写吧~",
 			typewriter = {
 				speed = 0.05,
@@ -448,29 +448,29 @@ return {
 			}
 		},
 		{
-			actor = 899030,
-			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 899030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我抽到了这张——金色书签。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -543,22 +543,22 @@ return {
 			}
 		},
 		{
-			actor = 202110,
-			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "指、指、指挥官，是我啊！！我抽到了红色的书签啊！！",
 			fontsize = 24,
+			actor = 202110,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "指、指、指挥官，是我啊！！我抽到了红色的书签啊！！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -580,10 +580,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊，爱丁堡小姐抽中了红签呢！那就请您好好准备一下吧~",
 			typewriter = {
 				speed = 0.05,
@@ -685,10 +685,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "爱丁堡小姐~我的诗已经作好了，接下来就麻烦你了哦……",
 			typewriter = {
 				speed = 0.05,
@@ -696,29 +696,29 @@ return {
 			}
 		},
 		{
-			actor = 401460,
-			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 401460,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -742,10 +742,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 899030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………很努力地接满了十四行诗句呢……爱丁堡小姐，已经很厉害了哦。",
 			typewriter = {
 				speed = 0.05,
@@ -756,10 +756,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_572",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…………皇家的诗歌，果然和传闻中一样非同凡响！",
 			typewriter = {
 				speed = 0.05,
@@ -793,8 +793,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_572",
 			hidePaintObj = true,
 			say = "诗会结束后，惭愧不已的爱丁堡在贝尔法斯特的带领下，深入学习起十四行诗的本质……",

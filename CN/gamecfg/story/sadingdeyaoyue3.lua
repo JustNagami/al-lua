@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "SADINGDEYAOYUE3",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "SADINGDEYAOYUE3",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"撒丁的邀约\n\n<size=45>三　事难巨细</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "白鹰·？？？",
 			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "main-arbitrationsystem-theme",
+			say = "白鹰·？？？",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -356,9 +356,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "虽然对不住北方联合的一番好意，不过这件事就代我拒绝了吧。",
 			typewriter = {
 				speed = 0.05,
@@ -461,12 +461,12 @@ return {
 			}
 		},
 		{
-			actor = 101260,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101260,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "指挥官……新一轮设备调试即将开始……",
 			typewriter = {
 				speed = 0.05,
@@ -478,12 +478,12 @@ return {
 			}
 		},
 		{
-			actor = 101260,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101260,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "领航员小姐已经在等你了……",
 			typewriter = {
 				speed = 0.05,
@@ -551,10 +551,10 @@ return {
 			paintingNoise = false,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 101260,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "……指挥官，累了么？",
 			typewriter = {
 				speed = 0.05,
@@ -566,12 +566,12 @@ return {
 			}
 		},
 		{
-			actor = 101260,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101260,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "累的话，就睡一觉……我去让领航员小姐……换个时间。",
 			typewriter = {
 				speed = 0.05,

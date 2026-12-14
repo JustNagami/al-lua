@@ -11,15 +11,15 @@ return {
 			style = {
 				text = "已选择的天赋可在此处查看",
 				mode = 2,
-				dir = -1,
 				char = 1,
 				posY = 0,
+				dir = -1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 1,
-						path = "OverlayCamera/Overlay/UIMain/NewEducateInfoPanel(Clone)/show_panel/content/talent/talents/content",
-						pathIndex = -1
+						path = "OverlayCamera/Overlay/UIMain/NewEducateInfoPanel(Clone)/show_panel/content/talent/talents/content"
 					}
 				}
 			}
@@ -34,15 +34,15 @@ return {
 			style = {
 				text = "在这里可以随时查看刚刚选择的天赋和释义",
 				mode = 2,
-				dir = -1,
 				char = 1,
 				posY = 0,
+				dir = -1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 1,
-						path = "OverlayCamera/Overlay/UIMain/NewEducateInfoPanel(Clone)/show_panel/content/talent/talents/content",
-						pathIndex = -1
+						path = "OverlayCamera/Overlay/UIMain/NewEducateInfoPanel(Clone)/show_panel/content/talent/talents/content"
 					}
 				}
 			}

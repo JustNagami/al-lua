@@ -9,18 +9,18 @@ return {
 		{
 			actor = 602041,
 			side = 2,
-			bgName = "star_level_bg_193",
 			nameColor = "#A9F548FF",
-			say = "哦呵呵呵~亲爱的指挥官，你终于来啦！",
+			bgName = "star_level_bg_193",
 			bgm = "theme-richang-fashion",
+			say = "哦呵呵呵~亲爱的指挥官，你终于来啦！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,8 +44,8 @@ return {
 			bgName = "star_level_bg_193",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "阿尔贝托像一只翩然飞过的蝴蝶，轻巧地将我带入这片属于她的天地。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -103,11 +103,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_193",
-			actor = 602041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "我顺着她手指的方向看去，衣架上依次悬挂着各式织物。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -117,11 +117,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_193",
-			actor = 602041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "细腻的蕾丝勾勒出雅致的轮廓，性感的薄纱则透出几分恰到好处的曼妙。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -178,10 +178,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_193",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "那你要是输了？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -203,10 +203,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_193",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "……这好像没什么区别？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -227,11 +227,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_193",
-			actor = 602041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "她轻盈地转了个圈，拾起两件衣物在身前比划，目光狡黠地望着我。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -289,11 +289,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_193",
-			actor = 602041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "她笑意盈盈地注视着我，或许她自己都没有注意到，这笑容是多么明媚和可爱。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -303,11 +303,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_193",
-			actor = 602041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "我不由自主地举起相机，将这一刻的她——连同此刻的心动——一同收进取景框中。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -317,9 +317,9 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_193",
-			hideRecordIco = true,
-			withoutActorName = true,
 			soundeffect = "event:/ui/kuaimen",
+			withoutActorName = true,
+			hideRecordIco = true,
 			actor = 602041,
 			nameColor = "#A9F548FF",
 			say = "咔嚓——！",
@@ -360,12 +360,12 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_193",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 602041,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你的每一件衣服我都很喜欢。",
 			typewriter = {
 				speed = 0.05,
@@ -376,12 +376,12 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_193",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 602041,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "比起这些衣服，我更喜欢你刚才的笑容。",
 			typewriter = {
 				speed = 0.05,
@@ -473,8 +473,8 @@ return {
 			bgName = "star_level_bg_193",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "她凑近一步，带着一丝甜美的诱惑。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

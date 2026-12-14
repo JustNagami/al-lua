@@ -1,17 +1,17 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "KONGXIANGJIAOHUIDIAN31-3",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "KONGXIANGJIAOHUIDIAN31-3",
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
+			soundeffect = "event:/battle/boom2",
 			side = 2,
+			nameColor = "#A9F548FF",
 			stopbgm = true,
 			bgm = "story-bismark-determination",
 			say = "轰————————————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -60,8 +60,8 @@ return {
 			actor = 900355,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actorName = "仲裁者·赫米忒·IX？",
 			dir = 1,
+			actorName = "仲裁者·赫米忒·IX？",
 			say = ">目标强度超出预期，正在更改为预设方案F。",
 			painting = {
 				alpha = 0.3,
@@ -76,8 +76,8 @@ return {
 			actor = 900355,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actorName = "仲裁者·赫米忒·IX？",
 			dir = 1,
+			actorName = "仲裁者·赫米忒·IX？",
 			say = ">机关系统IX=XV连协支援接入-「迪贝路引擎」，输入功率5%。",
 			painting = {
 				alpha = 0.3,
@@ -92,8 +92,8 @@ return {
 			actor = 900355,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actorName = "仲裁者·赫米忒·IX？",
 			dir = 1,
+			actorName = "仲裁者·赫米忒·IX？",
 			say = ">调整为空间机动模式。",
 			painting = {
 				alpha = 0.3,
@@ -108,8 +108,8 @@ return {
 			expression = 5,
 			side = 2,
 			paintingNoise = true,
-			actor = 401990,
 			dir = 1,
+			actor = 401990,
 			nameColor = "#A9F548FF",
 			say = "居……居然还能变强啊。",
 			painting = {
@@ -125,8 +125,8 @@ return {
 			actor = 405030,
 			side = 2,
 			nameColor = "#A9F548FF",
-			paintingNoise = true,
 			dir = 1,
+			paintingNoise = true,
 			say = "不对，管理机更改为飞行模式了。",
 			painting = {
 				alpha = 0.3,
@@ -140,10 +140,10 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			actor = 402100,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 402100,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "糟糕，敌人想要逃跑……目标是那座倒悬在天上的城市么？！",
 			painting = {
 				alpha = 0.3,
@@ -158,8 +158,8 @@ return {
 			expression = 4,
 			side = 2,
 			paintingNoise = true,
-			actor = 406030,
 			dir = 1,
+			actor = 406030,
 			nameColor = "#A9F548FF",
 			say = "舰载机无法突破敌方火力网，来不及去拦截了！",
 			painting = {
@@ -190,8 +190,8 @@ return {
 			expression = 3,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 405050,
 			dir = 1,
+			actor = 405050,
 			say = "……想逃么。",
 			painting = {
 				alpha = 0.3,
@@ -206,8 +206,8 @@ return {
 			expression = 1,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 405050,
 			dir = 1,
+			actor = 405050,
 			say = "{namecode:416}，想做世界上第一个……飞上天的潜艇么？",
 			painting = {
 				alpha = 0.3,
@@ -222,8 +222,8 @@ return {
 			expression = 1,
 			side = 2,
 			nameColor = "#ffa500",
-			actor = 9708010,
 			dir = 1,
+			actor = 9708010,
 			actorName = "{namecode:515}？",
 			say = "欸……？！想！",
 			painting = {
@@ -236,8 +236,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -249,8 +249,8 @@ return {
 			expression = 1,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 405050,
 			dir = 1,
+			actor = 405050,
 			say = "上浮来我身边。",
 			painting = {
 				alpha = 0.3,
@@ -280,8 +280,8 @@ return {
 			expression = 1,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 405050,
 			dir = 1,
+			actor = 405050,
 			say = "尽情飞吧————",
 			painting = {
 				alpha = 0.3,

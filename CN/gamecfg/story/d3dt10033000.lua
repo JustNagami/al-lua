@@ -2,14 +2,14 @@ return {
 	hideRecord = true,
 	dialogbox = 2,
 	mode = 2,
-	alpha = 0,
 	id = "D3DT10033000",
+	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
 	scripts = {
 		{
-			actorName = "天狼星",
 			nameColor = "#FFFFFF",
+			actorName = "天狼星",
 			say = "D3DT10033000",
 			typewriter = {
 				speed = 0.05,

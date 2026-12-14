@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"不可思议的“大危机”\n\n<size=45>五　不可思议的真相！</size>",
@@ -14,24 +14,24 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			hidePaintObj = true,
-			say = "和抚顺一起走入了密道，在其中行走了一段时间后——",
 			bgm = "story-richang-9",
+			say = "和抚顺一起走入了密道，在其中行走了一段时间后——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咦，感觉这里的温度和湿度都有些变化……",
 			painting = {
 				alpha = 0.3,
@@ -43,12 +43,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，我们好像一直在往地下走？",
 			painting = {
 				alpha = 0.3,
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			hidePaintObj = true,
 			say = "——滴滴滴。",
@@ -83,12 +83,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，你有没有听见什么奇怪的响声？",
 			painting = {
 				alpha = 0.3,
@@ -100,8 +100,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			hidePaintObj = true,
 			say = "抚顺压低了声音讲话，不知不觉间气氛变得有些紧张。",
@@ -123,12 +123,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咳咳，那是因为这里是真正的密道嘛……就算是我，也会稍微紧张一下下……",
 			painting = {
 				alpha = 0.3,
@@ -140,12 +140,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等等！不，不好……前，前面有什么东西冲过来了……！",
 			painting = {
 				alpha = 0.3,
@@ -157,12 +157,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "绿色的！是眼睛？！啊啊……莫非是神秘生物出现了？！",
 			painting = {
 				alpha = 0.3,
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			hidePaintObj = true,
 			say = "黑暗中传来颤抖的声音——是{namecode:525:英格拉罕}。",
@@ -198,12 +198,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "什么嘛……仔细一看这个绿色的东西原来是{namecode:525:英格拉罕}的小机器人……",
 			painting = {
 				alpha = 0.3,
@@ -218,10 +218,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101480,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼……原来是指挥官和抚顺啊……我还以为遇到了别的东西……",
 			painting = {
 				alpha = 0.3,
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			hidePaintObj = true,
 			say = "在平复了一下情绪后，{namecode:525:英格拉罕}开始发问。",
@@ -259,10 +259,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101480,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，你和抚顺为什么会来工厂的地下仓库啊？",
 			painting = {
 				alpha = 0.3,
@@ -277,10 +277,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101480,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且还是在这种深夜……",
 			painting = {
 				alpha = 0.3,
@@ -292,12 +292,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "比起我们，你一个人半夜三更出现在废弃工厂才更奇怪吧？",
 			painting = {
 				alpha = 0.3,
@@ -309,12 +309,12 @@ return {
 			}
 		},
 		{
-			actor = 101480,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101480,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我只是来找找有没有忘记转移的材料，毕竟工厂要拆了嘛……",
 			painting = {
 				alpha = 0.3,
@@ -329,10 +329,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101480,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这个时间过来做资产盘点也不会影响到其他人。",
 			painting = {
 				alpha = 0.3,
@@ -356,12 +356,12 @@ return {
 			}
 		},
 		{
-			actor = 101480,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101480,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是哦，明天我就会来负责监督工厂的爆破工作。",
 			painting = {
 				alpha = 0.3,
@@ -373,12 +373,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "原来如此……因为{namecode:525:英格拉罕}最近总是晚上在这里盘点，所以才被长春当做了“废弃工厂的不可思议”啊……",
 			painting = {
 				alpha = 0.3,
@@ -393,10 +393,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101480,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "废弃工厂的不可思议……？那是什么？",
 			painting = {
 				alpha = 0.3,
@@ -408,12 +408,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没什么，别在意……嘿嘿。",
 			painting = {
 				alpha = 0.3,
@@ -425,12 +425,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "总之，本次探险宣告结束。所谓的“不可思议”的正体——就是{namecode:525:英格拉罕}啦！",
 			painting = {
 				alpha = 0.3,
@@ -454,12 +454,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不会呀！我今天反而超~开心的哦！",
 			painting = {
 				alpha = 0.3,
@@ -471,12 +471,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所谓的探险，就是享受探索的过程哦！结果是什么反而不重要~",
 			painting = {
 				alpha = 0.3,
@@ -488,12 +488,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "被遗忘的废弃工厂，不可思议的传说，只依靠手电筒在黑暗中前行——这件事情本身就超好玩啦！",
 			painting = {
 				alpha = 0.3,
@@ -520,10 +520,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101480,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "说起来，我差不多已经检查完了，你们还有什么事吗？",
 			painting = {
 				alpha = 0.3,
@@ -538,10 +538,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101480,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "要是没有的话，就一起回去吧。",
 			painting = {
 				alpha = 0.3,
@@ -553,12 +553,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好呀好呀，啊~现在这个时间，是最适合讲故事的时间啊！",
 			painting = {
 				alpha = 0.3,
@@ -570,12 +570,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘿嘿嘿，要不要我讲给你们听？我收集到的那些港区怪奇故事。",
 			painting = {
 				alpha = 0.3,
@@ -590,10 +590,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101480,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不，不要！一个字都不准讲……！认真走路就好……",
 			painting = {
 				alpha = 0.3,
@@ -605,8 +605,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			hidePaintObj = true,
 			say = "空旷的密道中，回荡着我们的脚步声。",
@@ -616,8 +616,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			hidePaintObj = true,
 			say = "就在这时，传来了一阵奇怪的响动。",
@@ -639,12 +639,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你也听见了吗？“啪叽”一声……然后又消失了……？",
 			painting = {
 				alpha = 0.3,
@@ -659,10 +659,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101480,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "难道是我的机器人出故障了？不对，不是我熟悉的声音……",
 			painting = {
 				alpha = 0.3,
@@ -677,10 +677,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101480,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "难，难道真的是你们说的什么……“不可思议事件”……？！",
 			painting = {
 				alpha = 0.3,
@@ -704,8 +704,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			hidePaintObj = true,
 			say = "她没有听到我的话，只是低着头自顾自地摆弄着手机。",
@@ -718,10 +718,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101480,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "抚顺，你在干嘛……发信息？",
 			painting = {
 				alpha = 0.3,
@@ -733,12 +733,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊？欸？原来在叫我啊……",
 			painting = {
 				alpha = 0.3,
@@ -750,12 +750,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一点小动静而已，有什么好在意的。",
 			painting = {
 				alpha = 0.3,
@@ -767,12 +767,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "回去吧回去吧，没什么好追查的~",
 			painting = {
 				alpha = 0.3,
@@ -784,12 +784,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_517",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "走啦走啦！指挥官，{namecode:525:英格拉罕}！",
 			painting = {
 				alpha = 0.3,
@@ -825,8 +825,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			hidePaintObj = true,
 			say = "“废弃工厂的不可思议”探险之旅，在困惑中落下帷幕。",
@@ -836,8 +836,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			hidePaintObj = true,
 			say = "不过所谓的“不可思议”，就是会充满各式各样的谜团……吧？",

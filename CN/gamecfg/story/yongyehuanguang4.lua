@@ -1,15 +1,15 @@
 return {
-	id = "YONGYEHUANGUANG4",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "YONGYEHUANGUANG4",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
-			side = 2,
-			bgm = "bgm-cccp2",
 			say = "不断变换着色彩的光带将本应一片漆黑的海面点亮，如同一道帷幔，在璀璨的星空下舞动着奇妙的轨迹。",
+			side = 2,
+			dir = 1,
+			bgm = "bgm-cccp2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -23,8 +23,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202270,
 			dir = 1,
+			actor = 202270,
 			say = "这就是只有在极地上空才能观测到的特殊天文现象…极光吗？真是…压倒性的美丽啊…",
 			typewriter = {
 				speed = 0.05,
@@ -54,8 +54,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202270,
 			dir = 1,
+			actor = 202270,
 			say = "呵呵，牙买加小姐…说话还是一如既往地有趣呢~要是我也能……",
 			typewriter = {
 				speed = 0.05,
@@ -70,8 +70,8 @@ return {
 			expression = 5,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 207010,
 			dir = 1,
+			actor = 207010,
 			say = "这可不是值得学习的对象哦，赫敏。唔，听说极光一般会持续数分钟或者数小时，看来一段时间内我们的索敌压力可以减轻不少，不过…",
 			typewriter = {
 				speed = 0.05,
@@ -86,8 +86,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202270,
 			dir = 1,
+			actor = 202270,
 			say = "这样一来，敌人的视野也同样变好了呢…——",
 			typewriter = {
 				speed = 0.05,
@@ -101,9 +101,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			actor = 202270,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "！？不好...护卫舰发来消息，在编队侧后方的天空上发现了铁血侦察机！",
 			typewriter = {
 				speed = 0.05,
@@ -115,8 +115,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -128,8 +128,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 207010,
 			dir = 1,
+			actor = 207010,
 			say = "嘁，到底还是被发现了…",
 			typewriter = {
 				speed = 0.05,
@@ -174,8 +174,8 @@ return {
 			expression = 5,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202270,
 			dir = 1,
+			actor = 202270,
 			say = "牙买加小姐！现在正是你发挥“眼中压抑的力量”的时候了！",
 			typewriter = {
 				speed = 0.05,
@@ -202,8 +202,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -215,8 +215,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 207010,
 			dir = 1,
+			actor = 207010,
 			say = "…有时候真搞不清你是认真的还是开玩笑的啊…",
 			typewriter = {
 				speed = 0.05,
@@ -245,11 +245,11 @@ return {
 		{
 			expression = 5,
 			side = 2,
+			dir = 1,
+			soundeffect = "event:/battle/plane",
 			actor = 207010,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "说的没错！铁血在空中的飞机交给我，各舰专注于反潜作战，维持护航阵型前进，保护运输船队！",
-			soundeffect = "event:/battle/plane",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

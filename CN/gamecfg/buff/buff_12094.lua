@@ -29,8 +29,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 12091,
-				time = 4,
 				target = "TargetSelf",
+				time = 4,
 				quota = 1
 			}
 		}
@@ -45,14 +45,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "小齐柏林1",
 	time = 10,
-	color = "red",
+	name = "小齐柏林1",
+	init_effect = "",
+	id = 12094,
 	picture = "",
 	desc = "重置",
 	stack = 1,
-	id = 12094,
+	color = "red",
 	icon = 12090,
 	last_effect = ""
 }

@@ -6,8 +6,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "antiSubPower",
-				number = 100
+				number = 100,
+				attr = "antiSubPower"
 			}
 		},
 		{
@@ -16,8 +16,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "cannonPower",
-				number = 100
+				number = 100,
+				attr = "cannonPower"
 			}
 		}
 	},
@@ -29,8 +29,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 100
+					number = 100,
+					attr = "antiSubPower"
 				}
 			},
 			{
@@ -39,32 +39,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 100
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "antiSubPower",
-					number = 200
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "cannonPower",
-					number = 200
+					number = 100,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -77,8 +53,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 300
+					number = 200,
+					attr = "antiSubPower"
 				}
 			},
 			{
@@ -87,8 +63,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 300
+					number = 200,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -101,8 +77,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 400
+					number = 300,
+					attr = "antiSubPower"
 				}
 			},
 			{
@@ -111,8 +87,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 400
+					number = 300,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -125,8 +101,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 500
+					number = 400,
+					attr = "antiSubPower"
 				}
 			},
 			{
@@ -135,8 +111,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 500
+					number = 400,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -149,8 +125,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 600
+					number = 500,
+					attr = "antiSubPower"
 				}
 			},
 			{
@@ -159,8 +135,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 600
+					number = 500,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -173,8 +149,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 700
+					number = 600,
+					attr = "antiSubPower"
 				}
 			},
 			{
@@ -183,8 +159,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 700
+					number = 600,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -197,8 +173,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 800
+					number = 700,
+					attr = "antiSubPower"
 				}
 			},
 			{
@@ -207,8 +183,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 800
+					number = 700,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -221,8 +197,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 900
+					number = 800,
+					attr = "antiSubPower"
 				}
 			},
 			{
@@ -231,8 +207,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 900
+					number = 800,
+					attr = "cannonPower"
 				}
 			}
 		}
@@ -245,8 +221,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "antiSubPower",
-					number = 1000
+					number = 900,
+					attr = "antiSubPower"
 				}
 			},
 			{
@@ -255,15 +231,39 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 1000
+					number = 900,
+					attr = "cannonPower"
 				}
 			}
 		}
 	},
-	init_effect = "jinengchufablue",
-	name = "属性变更",
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 1000,
+					attr = "antiSubPower"
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 1000,
+					attr = "cannonPower"
+				}
+			}
+		}
+	},
 	time = 0,
+	name = "属性变更",
+	init_effect = "jinengchufablue",
 	picture = "",
 	desc = "属性提升",
 	stack = 1,

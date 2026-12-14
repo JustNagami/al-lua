@@ -20,8 +20,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.2
+				number = -0.2,
+				attr = "injureRatio"
 			}
 		}
 	},
@@ -35,14 +35,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 151691,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151691,
+	color = "red",
 	icon = 151690,
 	last_effect = ""
 }

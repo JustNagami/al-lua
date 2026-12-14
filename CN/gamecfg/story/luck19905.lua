@@ -1,15 +1,15 @@
 return {
-	id = "LUCK19905",
 	mode = 2,
-	fadein = 1.5,
 	once = true,
+	id = "LUCK19905",
+	fadein = 1.5,
 	scripts = {
 		{
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 199050,
 			dir = 1,
+			actor = 199050,
 			say = "哦哦……诅咒的力量被吸收了！这比血液更甜美的滋味~",
 			painting = {
 				alpha = 0.3,
@@ -39,8 +39,8 @@ return {
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 199050,
 			dir = 1,
+			actor = 199050,
 			say = "吾决定了，吾将赐予汝一次行使特权的机会。",
 			painting = {
 				alpha = 0.3,

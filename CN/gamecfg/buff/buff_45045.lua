@@ -1,7 +1,7 @@
 return {
-	init_effect = "jinengchufared",
-	name = "指挥喵天赋-碧海亲和",
 	time = 0,
+	name = "指挥喵天赋-碧海亲和",
+	init_effect = "jinengchufared",
 	picture = "",
 	desc = "",
 	stack = 1,

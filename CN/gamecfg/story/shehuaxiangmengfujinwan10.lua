@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"奢华！享梦！浮金湾！\n\n<size=45>神灯小姐的愿望游戏</size>",
@@ -19,11 +19,11 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_661",
 			spine = true,
 			withoutActorName = true,
-			hideRecordIco = true,
+			bgName = "star_level_bg_661",
 			bgm = "story-richang-wavelight",
+			hideRecordIco = true,
 			actor = 403171,
 			nameColor = "#A9F548FF",
 			say = "受{namecode:559:莫里茨亲王}的邀请，我来到了天台泳池寻找传说中的怪谈神灯。",
@@ -32,9 +32,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -77,10 +77,10 @@ return {
 			bgName = "star_level_bg_661",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 403171,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你已经找到神灯了？",
 			typewriter = {
 				speed = 0.05,
@@ -350,10 +350,10 @@ return {
 			bgName = "star_level_bg_661",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 403171,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "比如……这样？",
 			typewriter = {
 				speed = 0.05,

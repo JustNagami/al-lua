@@ -3,8 +3,8 @@ return {
 	stages = {
 		{
 			stageIndex = 1,
-			backGroundStageID = 1,
 			timeCount = 180,
+			backGroundStageID = 1,
 			totalArea = {
 				-70,
 				20,
@@ -95,8 +95,8 @@ return {
 							interval = 4,
 							onceNumber = 5,
 							formation = 10006,
-							delay = 0,
 							templateID = 3218187,
+							delay = 0,
 							totalNumber = 10,
 							weaponID = {
 								3218192
@@ -165,8 +165,8 @@ return {
 					}
 				},
 				{
-					triggerType = 0,
 					key = true,
+					triggerType = 0,
 					waveIndex = 103,
 					conditionType = 0,
 					preWaves = {
@@ -249,8 +249,8 @@ return {
 							interval = 4,
 							onceNumber = 5,
 							formation = 10006,
-							delay = 0,
 							templateID = 3218187,
+							delay = 0,
 							totalNumber = 15,
 							weaponID = {
 								3218192

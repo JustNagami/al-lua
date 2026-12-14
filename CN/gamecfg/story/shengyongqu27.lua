@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "SHENGYONGQU27",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "SHENGYONGQU27",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 207030,
 			nameColor = "#a9f548",
 			side = 2,
-			bgm = "level-french2",
 			dir = 1,
 			say = "维希教廷，不，曾经鸢尾教国的各位盟友，请听我说……",
+			bgm = "level-french2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -143,8 +143,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = -30,
+					type = "shake",
 					delay = 0,
 					dur = 0.25,
 					x = 0,
@@ -153,8 +153,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "光辉用接近哽咽的声音，颤抖而又坚定地从口中说出了道歉的话语，然后向着维希舰队的方向深深的弯下了腰。",
 			typewriter = {
 				speed = 0.05,
@@ -169,8 +169,8 @@ return {
 			expression = 3,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			say = "这还真是…意外的展开啊。",
 			typewriter = {
 				speed = 0.05,
@@ -200,8 +200,8 @@ return {
 			expression = 3,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			say = "“不为铁血和帝国所用，不成为赤色中轴的獠牙”面对铁血的侵略与控制，能把这条誓言坚持多久老实说其实我们心里也没底。",
 			typewriter = {
 				speed = 0.05,
@@ -216,8 +216,8 @@ return {
 			expression = 2,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			say = "我们也不是不懂道理的人。只不过……",
 			typewriter = {
 				speed = 0.05,
@@ -247,8 +247,8 @@ return {
 			expression = 1,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			say = "我们不会接受你的道歉，因为这样就代表{namecode:523}等人的牺牲毫无意义。",
 			typewriter = {
 				speed = 0.05,
@@ -263,8 +263,8 @@ return {
 			expression = 2,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			say = "不过我们接受你对我们进行道歉的心意，这份心意我们收到了。",
 			typewriter = {
 				speed = 0.05,
@@ -294,8 +294,8 @@ return {
 			expression = 3,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			say = "哎？阿尔及利亚你怎么了，样子有些奇怪哦…！",
 			typewriter = {
 				speed = 0.05,
@@ -325,8 +325,8 @@ return {
 			expression = 3,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			say = "阿尔及利亚，现在就别祈祷了，先管眼前的事！一会儿我们就要去见主了，你有什么话到时候直接说！",
 			typewriter = {
 				speed = 0.05,
@@ -338,8 +338,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "无视了拉.加利索尼埃的调侃，阿尔及利亚垂首合掌，将主祷文念了下去。",
 			typewriter = {
 				speed = 0.05,
@@ -366,8 +366,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "伴随着阿尔及利亚的祈祷，她的身上开始逐渐透出了金黄色的光芒，并且越来越耀眼，越来越耀眼。",
 			typewriter = {
 				speed = 0.05,
@@ -381,9 +381,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			actor = 802020,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "这是怎么回事……！",
 			typewriter = {
 				speed = 0.05,
@@ -395,8 +395,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -420,8 +420,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "所有人的目光都被阿尔及利亚身上闪烁的金色光芒吸引了，原本喧嚣的战场突然变得寂静起来。",
 			typewriter = {
 				speed = 0.05,
@@ -433,8 +433,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "众人之中，只有黎塞留注意到了阿尔及利亚的双手中紧握的方形盒子。",
 			typewriter = {
 				speed = 0.05,
@@ -463,9 +463,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 805010,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "？！！那个是……怎么会在这里？！",
 			typewriter = {
 				speed = 0.05,
@@ -477,8 +477,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -489,9 +489,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			actor = 805010,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "不好，阿尔及利亚，快停下来！快放开那个盒子，不要再继续操弄圣堂的力量了！",
 			effects = {
 				{
@@ -509,8 +509,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "阿尔及利亚没有理会黎塞留的呼喊，只是静静地祈祷着。",
 			effects = {
 				{
@@ -545,9 +545,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			actor = 805010,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "沃克兰，拉.加利索尼埃，快阻止她！快把阿尔及利亚手里的盒子夺下来！",
 			effects = {
 				{
@@ -567,9 +567,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			actor = 902010,
 			nameColor = "#ff5c5c",
-			dir = 1,
 			say = "哎？盒子？什么东西……？",
 			effects = {
 				{
@@ -587,8 +587,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "阿尔及利亚已经完全被金光所包裹，如同漂浮在海面之上的金色太阳。",
 			typewriter = {
 				speed = 0.05,
@@ -617,9 +617,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			actor = 805010,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "所有人准备迎接冲击！可恶…来不及了么！！！",
 			typewriter = {
 				speed = 0.05,
@@ -631,8 +631,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -644,8 +644,8 @@ return {
 			actor = 903020,
 			nameColor = "#ffff4d",
 			side = 2,
-			stopbgm = true,
 			dir = 1,
+			stopbgm = true,
 			say = "阿门。",
 			typewriter = {
 				speed = 0.05,
@@ -657,13 +657,13 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			side = 2,
 			bgName = "bg_qiongding_5",
-			say = "金色的光芒爆裂开来，将所有人的视野都染成了金色。",
 			dir = 1,
 			bgmDelay = 1,
 			bgm = "bsm-2",
+			stopbgm = true,
+			say = "金色的光芒爆裂开来，将所有人的视野都染成了金色。",
 			flashout = {
 				dur = 0.5,
 				alpha = {
@@ -689,9 +689,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_qiongding_5",
+			dir = 1,
 			say = "然后就像混入了一滴墨水一样，金光之中出现了一个黑点。",
 			typewriter = {
 				speed = 0.05,
@@ -703,9 +703,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_qiongding_5",
+			dir = 1,
 			say = "黑点逐渐扩大，将金色的光芒覆盖为了黑色的光芒。",
 			typewriter = {
 				speed = 0.05,
@@ -717,9 +717,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_qiongding_5",
+			dir = 1,
 			say = "接下来是冲击波。黑色的光芒化为黑色的冲击波，以阿尔及利亚为中心向周围的海面扩散着。",
 			typewriter = {
 				speed = 0.05,
@@ -731,9 +731,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_qiongding_5",
+			dir = 1,
 			say = "皇家舰队、自由鸢尾舰队、维希教廷舰队，甚至圣堂本身都被卷入了黑色的冲击之中。",
 			typewriter = {
 				speed = 0.05,

@@ -1,8 +1,8 @@
 return {
-	id = 201156,
-	name = "2024风帆二期活动 光明女神的怜悯",
 	cd = 0,
+	name = "2024风帆二期活动 光明女神的怜悯",
 	painting = 0,
+	id = 201156,
 	effect_list = {
 		{
 			target_choise = "TargetAllHelp",

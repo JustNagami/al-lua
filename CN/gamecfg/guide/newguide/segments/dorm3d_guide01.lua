@@ -12,9 +12,9 @@ return {
 			style = {
 				text = "先前往生活区吧喵~",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = -221,
+				dir = 1,
 				posX = -318,
 				uiset = {}
 			},
@@ -34,15 +34,15 @@ return {
 			style = {
 				text = "点击这里进入喵~",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = -114,
+				dir = 1,
 				posX = 226,
 				uiset = {}
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/MainLiveAreaUI(Clone)/dorm_btn",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "OverlayCamera/Overlay/UIMain/MainLiveAreaUI(Clone)/dorm_btn"
 			}
 		},
 		{
@@ -50,15 +50,15 @@ return {
 			style = {
 				text = "先去天狼星的房间看看吧喵~！",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 232,
+				dir = 1,
 				posX = -150,
 				uiset = {}
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/BlurPanel/window/container/20220/base",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "OverlayCamera/Overlay/UIMain/BlurPanel/window/container/20220/base"
 			}
 		}
 	}

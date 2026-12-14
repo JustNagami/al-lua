@@ -1,18 +1,18 @@
 return {
-	id = "XIAWANJIANDEFANJI7",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "XIAWANJIANDEFANJI7",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 5,
 			side = 2,
+			dir = 1,
+			bgm = "battle-boss-1",
 			actor = 201320,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "铁血的驱逐舰，追上了…哎？！数量变多了！",
-			bgm = "battle-boss-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -23,8 +23,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -33,10 +33,10 @@ return {
 			}
 		},
 		{
+			say = "轰-------------！",
 			dir = 1,
 			side = 2,
 			soundeffect = "event:/battle/boom2",
-			say = "轰-------------！",
 			flashN = {
 				color = {
 					1,
@@ -86,9 +86,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			actor = 201320,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "哇啊啊，一声不吭的打过来了！",
 			typewriter = {
 				speed = 0.05,
@@ -100,8 +100,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					x = 0,
@@ -113,8 +113,8 @@ return {
 			expression = 5,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 201320,
 			dir = 1,
+			actor = 201320,
 			say = "爱、爱斯基摩人，准备进行战斗！",
 			typewriter = {
 				speed = 0.05,

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
-			say = "感受着地砖冰凉的触感，我缓缓睁开双眼。",
 			bgm = "story-ghostnight-fascinsting",
+			say = "感受着地砖冰凉的触感，我缓缓睁开双眼。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "大厅中央的王座上，端坐着一位美丽的少女。",
@@ -41,10 +41,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哦？这位客人，你醒了吗？",
 			typewriter = {
 				speed = 0.05,
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "虽然语气和笑容都称得上是甜美可人，但是少女周身散发出的气场形成了一股巨大的压迫力。",
@@ -79,10 +79,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我是看到你晕倒在路边，所以就把你捡回来了~",
 			typewriter = {
 				speed = 0.05,
@@ -93,10 +93,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "对了，你是从哪里来的呢？捡到你的时候，你可是把自己搞得乱七八糟的哦。",
 			typewriter = {
 				speed = 0.05,
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "少女角上的装饰随着说话摇晃着，真诚的语气中还带着几分关切。",
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "尽管明确地知晓她并非人类，但这样还是让人很难不对她产生好感。",
@@ -168,10 +168,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以就顺手帮你治好了哦~我超厉害的对吧！",
 			typewriter = {
 				speed = 0.05,
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "她露出了明媚的笑容，得意地冲我点了点头，像是等着人夸奖一样。",
@@ -206,10 +206,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过呢，我捡你回来，也不是白捡的哦？",
 			typewriter = {
 				speed = 0.05,
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "脑海之中，不禁浮现起那些关于恶魔会诱骗人类进行“等价交换”的传言。",
@@ -270,10 +270,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸？你在说什么？",
 			typewriter = {
 				speed = 0.05,
@@ -281,8 +281,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "恶魔少女露出了不解的神色，甚至有点手足无措的扯了扯自己的衣服。",
@@ -321,10 +321,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咳咳，我可是救了你的命，你该不会以为这种程度的代价就可以吧？",
 			typewriter = {
 				speed = 0.05,
@@ -345,8 +345,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "恶魔少女从王座后面掏出了一把金锄头，丢在我面前。",
@@ -356,8 +356,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "而后少女又调整了一下坐姿，使自己看起来更是威严。",
@@ -370,10 +370,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你懂我的意思了吧，客人~？",
 			typewriter = {
 				speed = 0.05,
@@ -384,9 +384,9 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……我懂了。",
 			typewriter = {
 				speed = 0.05,
@@ -407,10 +407,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "以农具击败敌人，同时带给敌人无穷的羞辱，不愧是恶魔！",
 			typewriter = {
 				speed = 0.05,
@@ -421,10 +421,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "用这个来挖掘坑洞，埋葬敌人……不愧是恶魔！",
 			typewriter = {
 				speed = 0.05,
@@ -448,10 +448,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不对不对，不可以把宝贵的农具用来做那种事哦！",
 			typewriter = {
 				speed = 0.05,
@@ -459,8 +459,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "少女稍微鼓起脸颊，好像在生气，同时也伸出食指左右摇晃。",
@@ -473,10 +473,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好好听我说！你要付出的代价就是——和我一起去种菜啦！",
 			typewriter = {
 				speed = 0.05,
@@ -484,8 +484,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "她说话的同时挺起胸膛，看上去是对自己的决定非常满意。",
@@ -511,10 +511,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你刚刚来的时候浑身都在流血，我可是用了好多恶魔胡萝卜作为草药才给你止住了血呢。",
 			typewriter = {
 				speed = 0.05,
@@ -522,8 +522,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "少女从王座上站起，缓缓向我走来。",
@@ -558,8 +558,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "少女的指尖温暖而柔软，眼神中更是充满了温柔和对生命的渴望。",
@@ -572,10 +572,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘿嘿~走吧客人~！",
 			typewriter = {
 				speed = 0.05,
@@ -586,10 +586,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900464,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "让我们一起去制造新生命吧~！",
 			typewriter = {
 				speed = 0.05,

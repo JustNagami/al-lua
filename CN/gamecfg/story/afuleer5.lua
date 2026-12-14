@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "AFULEER5",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "AFULEER5",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"阿芙乐尔和愉快的伙伴们\n\n<size=45>五、刹车带</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "这是港区里发生的一次小小的冲突。",
 			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
+			say = "这是港区里发生的一次小小的冲突。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -50,15 +50,15 @@ return {
 			}
 		},
 		{
-			actor = 702010,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 702010,
+			nameColor = "#a9f548",
 			say = "今天好像没有我的任务呢。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -102,8 +102,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 701030,
 			dir = 1,
+			actor = 701030,
 			nameColor = "#a9f548",
 			say = "阿芙乐尔同志！那个……不，不好了！北方联合要和白鹰打起来了！",
 			typewriter = {
@@ -116,8 +116,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -145,8 +145,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 701030,
 			dir = 1,
+			actor = 701030,
 			nameColor = "#a9f548",
 			say = "是，是这样的！其实……",
 			typewriter = {
@@ -159,15 +159,15 @@ return {
 			}
 		},
 		{
-			actor = 702010,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 702010,
+			nameColor = "#a9f548",
 			say = "也就是说，苏维埃罗西亚和白鹰的萨拉托加在共同演习的时候发生了意见不合……",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -195,8 +195,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 701030,
 			dir = 1,
+			actor = 701030,
 			nameColor = "#a9f548",
 			say = "对，就是这样！虽然不知道原因是什么，不过两边看起来都很不高兴。",
 			typewriter = {
@@ -227,14 +227,14 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			bgName = "bg_story_task",
 			actor = 701030,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "到了！你看，她们还在吵架呢！",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -262,8 +262,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "听好了！航母编队在作战的时候，战列舰要伴随在航母旁边进行护卫才对！一个人冲在前面的话，要是航母们遭到袭击了怎么办！",
 			dialogShake = {
@@ -284,8 +284,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 705050,
 			dir = 1,
+			actor = 705050,
 			nameColor = "#a9f548",
 			say = "以航母作为作战中心的话还好，但是如果需要最大限度活用战舰的性能的话，不是应该再独立编成一个舰队吗",
 			typewriter = {
@@ -301,8 +301,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 705050,
 			dir = 1,
+			actor = 705050,
 			nameColor = "#a9f548",
 			say = "把我们战列舰当做一个防空哨艇，这种运用方式恕我无法接受！",
 			typewriter = {
@@ -318,8 +318,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "那是因为你们北方联合根本就没有多少航空母舰，所以也不知道航母的战术是怎么样的啦！",
 			typewriter = {
@@ -335,8 +335,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 705050,
 			dir = 1,
+			actor = 705050,
 			nameColor = "#a9f548",
 			say = "你这——",
 			dialogShake = {
@@ -389,8 +389,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 705050,
 			dir = 1,
+			actor = 705050,
 			nameColor = "#a9f548",
 			say = "阿芙乐尔同志……",
 			typewriter = {
@@ -406,8 +406,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 705050,
 			dir = 1,
+			actor = 705050,
 			nameColor = "#a9f548",
 			say = "我们北方联合的舰队运用趋向于对抗塞壬。作为舰船的我们的战斗方式在其他阵营眼中并没有充分的认知，这一点亦不能否定",
 			typewriter = {
@@ -423,8 +423,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "唔…………",
 			typewriter = {
@@ -485,14 +485,14 @@ return {
 			}
 		},
 		{
-			actor = 705050,
+			actorName = "苏维埃罗西亚&萨拉托加",
 			side = 0,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
+			hideOther = true,
 			dir = 1,
 			blackBg = true,
-			hideOther = true,
-			actorName = "苏维埃罗西亚&萨拉托加",
+			actor = 705050,
+			nameColor = "#a9f548",
 			say = "正合我意！！！",
 			effects = {
 				{

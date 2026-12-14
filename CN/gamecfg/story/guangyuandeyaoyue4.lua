@@ -9,11 +9,11 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_507",
 			spine = true,
 			withoutActorName = true,
-			hideRecordIco = true,
+			bgName = "star_level_bg_507",
 			bgm = "story-tempest-daily-light",
+			hideRecordIco = true,
 			actor = 9600181,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
@@ -23,9 +23,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -116,10 +116,10 @@ return {
 			bgName = "star_level_bg_507",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600181,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "铁角号，看着我……还能听见我的声音么？",
 			typewriter = {
@@ -210,10 +210,10 @@ return {
 			bgName = "star_level_bg_507",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600181,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "什么？",
 			typewriter = {
@@ -238,11 +238,11 @@ return {
 			}
 		},
 		{
-			actor = 9600181,
 			side = 2,
 			bgName = "star_level_bg_507",
 			spine = true,
 			dir = 1,
+			actor = 9600181,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "那股躁动的感觉，消退了一些……",
@@ -252,11 +252,11 @@ return {
 			}
 		},
 		{
-			actor = 9600181,
 			side = 2,
 			bgName = "star_level_bg_507",
 			spine = true,
 			dir = 1,
+			actor = 9600181,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "指挥官……再靠近一点。你的碰触，比祈祷更能让我平静。",
@@ -270,10 +270,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_507",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600181,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "如果这样能减轻你的痛苦，我会一直陪着你。",
 			typewriter = {
@@ -359,10 +359,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600181,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "别怕，我在这里。",
 			typewriter = {
@@ -409,10 +409,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600181,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "别慌，我想想别的办法……",
 			typewriter = {
@@ -473,10 +473,10 @@ return {
 			bgName = "star_level_bg_507",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600181,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "铁角号，保持清醒。",
 			typewriter = {

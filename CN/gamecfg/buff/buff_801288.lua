@@ -6,9 +6,9 @@ return {
 				"onFire"
 			},
 			arg_list = {
-				rant = 5000,
-				time = 1,
 				skill_id = 801280,
+				time = 1,
+				rant = 5000,
 				target = "TargetSelf",
 				index = {
 					1
@@ -48,9 +48,9 @@ return {
 					"onFire"
 				},
 				arg_list = {
-					rant = 5000,
-					time = 1,
 					skill_id = 801280,
+					time = 1,
+					rant = 5000,
 					target = "TargetSelf",
 					index = {
 						1
@@ -91,9 +91,9 @@ return {
 					"onFire"
 				},
 				arg_list = {
-					rant = 5110,
-					time = 1,
 					skill_id = 801280,
+					time = 1,
+					rant = 5110,
 					target = "TargetSelf",
 					index = {
 						1
@@ -134,9 +134,9 @@ return {
 					"onFire"
 				},
 				arg_list = {
-					rant = 5220,
-					time = 1,
 					skill_id = 801280,
+					time = 1,
+					rant = 5220,
 					target = "TargetSelf",
 					index = {
 						1
@@ -177,9 +177,9 @@ return {
 					"onFire"
 				},
 				arg_list = {
-					rant = 5330,
-					time = 1,
 					skill_id = 801280,
+					time = 1,
+					rant = 5330,
 					target = "TargetSelf",
 					index = {
 						1
@@ -220,9 +220,9 @@ return {
 					"onFire"
 				},
 				arg_list = {
-					rant = 5440,
-					time = 1,
 					skill_id = 801280,
+					time = 1,
+					rant = 5440,
 					target = "TargetSelf",
 					index = {
 						1
@@ -263,9 +263,9 @@ return {
 					"onFire"
 				},
 				arg_list = {
-					rant = 5550,
-					time = 1,
 					skill_id = 801280,
+					time = 1,
+					rant = 5550,
 					target = "TargetSelf",
 					index = {
 						1
@@ -306,9 +306,9 @@ return {
 					"onFire"
 				},
 				arg_list = {
-					rant = 5660,
-					time = 1,
 					skill_id = 801280,
+					time = 1,
+					rant = 5660,
 					target = "TargetSelf",
 					index = {
 						1
@@ -349,9 +349,9 @@ return {
 					"onFire"
 				},
 				arg_list = {
-					rant = 5770,
-					time = 1,
 					skill_id = 801280,
+					time = 1,
+					rant = 5770,
 					target = "TargetSelf",
 					index = {
 						1
@@ -392,9 +392,9 @@ return {
 					"onFire"
 				},
 				arg_list = {
-					rant = 5880,
-					time = 1,
 					skill_id = 801280,
+					time = 1,
+					rant = 5880,
 					target = "TargetSelf",
 					index = {
 						1
@@ -435,9 +435,9 @@ return {
 					"onFire"
 				},
 				arg_list = {
-					rant = 6000,
-					time = 1,
 					skill_id = 801280,
+					time = 1,
+					rant = 6000,
 					target = "TargetSelf",
 					index = {
 						1
@@ -469,12 +469,12 @@ return {
 	desc_get = "主炮攻击时有15.0%(满级25.0%)的概率额外发射1组炮弹",
 	name = "主炮连射",
 	init_effect = "",
+	id = 801288,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "主炮攻击时有$1的概率额外发射1组炮弹",
 	stack = 1,
-	id = 801288,
+	color = "red",
 	icon = 801280,
 	last_effect = ""
 }

@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
-			say = "按照不屈提供的名单，我来到了临海工业区的厂房。",
 			bgm = "story-nonightcity",
+			say = "按照不屈提供的名单，我来到了临海工业区的厂房。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -39,8 +39,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			say = "正当我打算到里面去看看时，旁边的角落传来微弱的窸窣声。",
 			typewriter = {
@@ -49,8 +49,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_310",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -61,30 +61,30 @@ return {
 			}
 		},
 		{
-			actor = 603062,
 			side = 2,
-			nameColor = "#A9F548FF",
 			spine = true,
 			withoutActorName = true,
 			blackBg = true,
-			say = "循声望去，厂房角落里，一个身影被绳索缠绕，狼狈地躺在废弃的厂房里。",
 			hideRecordIco = true,
+			actor = 603062,
+			nameColor = "#A9F548FF",
+			say = "循声望去，厂房角落里，一个身影被绳索缠绕，狼狈地躺在废弃的厂房里。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -100,10 +100,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 603062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "戈里齐亚？",
 			typewriter = {
 				speed = 0.05,
@@ -111,14 +111,14 @@ return {
 			}
 		},
 		{
-			actor = 603062,
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 603062,
 			nameColor = "#A9F548FF",
 			say = "听到我的声音，那人影艰难地抬起头来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -144,10 +144,10 @@ return {
 			bgName = "star_level_bg_310",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 603062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "这是什么情况？",
 			typewriter = {
 				speed = 0.05,
@@ -168,14 +168,14 @@ return {
 			}
 		},
 		{
-			actor = 603062,
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 603062,
 			nameColor = "#A9F548FF",
 			say = "她努力想表现出无助，但紧绷的皮衣和刻意摆出的姿势，反而让这场面更像某种……笨拙的表演。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -201,10 +201,10 @@ return {
 			bgName = "star_level_bg_310",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 603062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "救你？看绳子的打结方式，应该是自己缠上的。",
 			typewriter = {
 				speed = 0.05,
@@ -268,14 +268,14 @@ return {
 			}
 		},
 		{
-			actor = 603062,
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 603062,
 			nameColor = "#A9F548FF",
 			say = "她在地上徒劳地扭动了几下，不仅没能触及绳结，反而让绳子缠绕得更紧了一些。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -286,10 +286,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 603062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "所以这是？",
 			typewriter = {
 				speed = 0.05,
@@ -399,10 +399,10 @@ return {
 			bgName = "star_level_bg_310",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 603062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "所以，你现在是真的被困住了？那你打算用什么来交换你的自由？",
 			typewriter = {
 				speed = 0.05,
@@ -452,28 +452,28 @@ return {
 			}
 		},
 		{
-			actor = 603062,
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 603062,
 			nameColor = "#A9F548FF",
 			say = "我走上前，用指尖捏住芯片露出的部分。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 603062,
 			side = 2,
 			bgName = "star_level_bg_310",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 603062,
 			nameColor = "#A9F548FF",
 			say = "戈里齐亚身体瞬间僵住，连带着呼吸声都有点发颤。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -508,8 +508,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			say = "我将芯片接入一台终端，里面存有一些工业区数据的残片，但没有什么用处。",
 			typewriter = {
@@ -517,17 +517,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			say = "就在我准备退出时，终端的屏幕突然闪烁起来，一个名为“零号协议密钥”的加密文件悄然出现在目录末尾。",
 			typewriter = {
@@ -571,8 +571,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			say = "{namecode:98:明石}还没说完，她的影像就因为干扰太强，消失不见了。",
 			typewriter = {
@@ -593,8 +593,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			say = "我将戈里齐亚身上的绳索解开，她揉着手腕站起来，却没离开，只是用一种期待的眼神看着我。",
 			typewriter = {
@@ -619,10 +619,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_310",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 603062,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "戈里齐亚不仅任务失败了……身份也没恢复……",
 			typewriter = {
 				speed = 0.05,
@@ -630,8 +630,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			important = true,
 			bgName = "star_level_bg_310",
 			say = "是带上她，多一个或许有用的帮手；还是独自离开，保持隐蔽，但也失去了一个潜在的同伴？",
@@ -644,18 +644,18 @@ return {
 					flag = 1,
 					content = "招募戈里齐亚",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 1,
 						flagValue = 1,
-						flagIndex = 1
+						flagID = 1
 					}
 				},
 				{
 					flag = 2,
 					content = "不招募",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 1,
 						flagValue = 0,
-						flagIndex = 1
+						flagID = 1
 					}
 				}
 			}
@@ -689,8 +689,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			optionFlag = 1,
 			say = "话音未落，厂房外传来刺耳声响，紧接着杂乱而急促的脚步声正在快速逼近。",
@@ -728,8 +728,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			optionFlag = 1,
 			say = "戈里齐亚拉起我的手，快速向厂房深处跑去，动作意外地流畅。",
@@ -739,8 +739,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			optionFlag = 2,
 			say = "没有多做停留，我按照原定路线撤退，漆黑的身影逐渐消失在夜色中。",
@@ -750,8 +750,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_310",
 			optionFlag = 2,
 			say = "戈里齐亚独自站在空旷的厂房里，直到脚步声彻底消失，才转身隐入一条隐藏的通道。",

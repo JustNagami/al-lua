@@ -6,12 +6,12 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			actor = 100011,
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "根据情报，大海中甜品突然冒出的地方，就是铁爪恶魔的据点purin……",
 			bgm = "story-battle-16bit-sfc",
+			actor = 100011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "根据情报，大海中甜品突然冒出的地方，就是铁爪恶魔的据点purin……",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -30,10 +30,10 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			actor = 100011,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100011,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这个香甜的味道……Purin！已经距离目标很近了！",
 			painting = {
 				alpha = 0.3,
@@ -45,11 +45,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "轰——————！",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			soundeffect = "event:/battle/boom2",
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -97,10 +97,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 100011,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100011,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "敌袭？！看本大人轻松挡住purin！",
 			painting = {
 				alpha = 0.3,
@@ -139,10 +139,10 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			actor = 100011,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100011,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼哼哼，本大人乃是黄金（Golden）的化身，试作型布里MKII！",
 			painting = {
 				alpha = 0.3,
@@ -219,10 +219,10 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 100011,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100011,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "黄金（Golden），是光明、希望与正义的化身啊purin！",
 			painting = {
 				alpha = 0.3,
@@ -236,10 +236,10 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 100011,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100011,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且你才是反派吧purin！",
 			painting = {
 				alpha = 0.3,
@@ -266,10 +266,10 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			actor = 100011,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100011,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼，这就是你获得的力量？",
 			painting = {
 				alpha = 0.3,
@@ -283,10 +283,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 100011,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 100011,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我的超级钻头MKII也不会输的！",
 			painting = {
 				alpha = 0.3,
@@ -298,12 +298,12 @@ return {
 			}
 		},
 		{
-			hideOther = true,
 			nameColor = "#A9F548FF",
 			side = 0,
-			hidePaintObj = true,
-			actorName = "试作型布里MKII&铁爪恶魔",
+			hideOther = true,
 			actor = 403130,
+			actorName = "试作型布里MKII&铁爪恶魔",
+			hidePaintObj = true,
 			say = "冲击吧，试作型超级钻头MKII！\n咆哮吧，巨龙机甲·铁爪！",
 			subActors = {
 				{
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "巨龙机甲·铁爪",
+			side = 2,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "▁▂▃▄▅▆▇███*猛烈的咆哮*██▌██▌██▌██▌",

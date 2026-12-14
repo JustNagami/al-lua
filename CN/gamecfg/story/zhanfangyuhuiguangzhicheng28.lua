@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_5",
-			say = "战场的角落中，凡人正用自己的方式努力着。",
 			bgm = "story-finalbattle-unity",
+			say = "战场的角落中，凡人正用自己的方式努力着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,11 +32,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_huiguangzhicheng_5",
-			say = "轰——————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -247,25 +247,25 @@ return {
 		{
 			actor = 0,
 			side = 2,
-			bgName = "bg_huiguangzhicheng_5",
 			nameColor = "#5CE6FF",
+			bgName = "bg_huiguangzhicheng_5",
 			say = "（……天空中的罗德尼在夹击之下已经颓势尽显。）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -320,8 +320,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "看上去很威风，但其实已经快解体了哦！",
 			painting = {
@@ -334,8 +334,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -358,8 +358,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "我不知道！",
 			painting = {
@@ -372,8 +372,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -393,12 +393,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
 			nameColor = "#5CE6FF",
-			say = "滴——",
 			soundeffect = "event:/ui/noice",
+			say = "滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -477,8 +477,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900315,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
 			say = "好，你问吧。",
 			painting = {
@@ -581,8 +581,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900315,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
 			say = "而受到你的影响，原本只会静待一切结束的「罗德尼」选择主动击碎了茧。",
 			painting = {
@@ -627,8 +627,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900315,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
 			say = "没错。",
 			painting = {
@@ -742,8 +742,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900315,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
 			say = "明白了。D，帮我接近罗德尼。我要到贴身的距离才能进行下一步处理。",
 			painting = {
@@ -759,8 +759,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_huiguangzhicheng_5",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "这种事情没拿到鲸鱼做不到！",
 			painting = {
@@ -773,8 +773,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -819,27 +819,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_589",
-			say = "蓝色碎片构成的洪流凭空自通讯器中冲出，覆盖了D小姐。",
 			bgm = "theme-thetowerxvi",
+			say = "蓝色碎片构成的洪流凭空自通讯器中冲出，覆盖了D小姐。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -847,8 +847,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_589",
 			say = "下一秒，D小姐与海伦娜·META一同出现在了罗德尼的双翼之后。",
 			typewriter = {
@@ -878,8 +878,8 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 900430,
 			dir = 1,
+			actor = 900430,
 			nameColor = "#5CE6FF",
 			say = "欸？！！这是怎么回事？！呜哇哇哇——",
 			painting = {
@@ -892,8 +892,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -905,8 +905,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 900315,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
 			say = "侵入开始————————完成。",
 			painting = {
@@ -922,8 +922,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 900315,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
 			say = "覆写模式调用——————结束。",
 			painting = {
@@ -939,8 +939,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 900315,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
 			say = "「罗德尼」，于此处重塑自身，作为罗德尼·META归来吧。",
 			painting = {
@@ -953,8 +953,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_589",
 			say = "柔和的蓝色清流逐渐包裹住罗德尼的全身，濒临崩溃的身躯正以肉眼可见的速度修复着。",
 			typewriter = {
@@ -962,17 +962,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -980,8 +980,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_589",
 			say = "侵蚀的气息，也在清流的冲刷中消失殆尽。",
 			typewriter = {
@@ -990,8 +990,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_589",
 			say = "当清流消散后——",
 			typewriter = {
@@ -1003,8 +1003,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 9705050,
 			dir = 1,
+			actor = 9705050,
 			nameColor = "#C3ABFF",
 			say = "……你竟然，将我呼唤至此。",
 			painting = {
@@ -1020,8 +1020,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 900315,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
 			say = "不然任你在漂泊中消散么？不用谢我，要谢就谢指挥官吧。",
 			painting = {
@@ -1037,8 +1037,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 9705050,
 			dir = 1,
+			actor = 9705050,
 			nameColor = "#C3ABFF",
 			say = "…………",
 			painting = {
@@ -1054,8 +1054,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 9705050,
 			dir = 1,
+			actor = 9705050,
 			nameColor = "#C3ABFF",
 			say = "好。",
 			painting = {
@@ -1068,8 +1068,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "star_level_bg_589",
 			say = "这一刻，天空中的战斗以一个所有人都没想到的方式结束了。",
 			typewriter = {

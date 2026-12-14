@@ -4,9 +4,9 @@ local var_0_2 = 11
 local var_0_3 = 100
 local var_0_4 = 53996
 local var_0_5 = {
-	RESOLVE = 2,
-	USE_RE_MAP = 4,
 	USE = 3,
+	USE_RE_MAP = 4,
+	RESOLVE = 2,
 	COMPOSE = 1
 }
 

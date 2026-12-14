@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUZHEDETIANPING41",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUZHEDETIANPING41",
 	fadein = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			sequence = {
@@ -35,11 +35,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			stopbgm = true,
+			nameColor = "#ffa500",
 			dir = 1,
 			bgm = "battle-ashes-theme",
 			actor = 9707010,
-			nameColor = "#ffa500",
+			stopbgm = true,
 			hidePaintObj = true,
 			say = "孟菲斯，等等！你就要回去了么？",
 			painting = {
@@ -55,10 +55,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a020f0",
 			actor = 9702020,
+			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "嗯。海洛芬特已经确认消失，这里已经不需要我了。",
 			painting = {
 				alpha = 0.3,
@@ -73,10 +73,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a020f0",
 			actor = 9702020,
+			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "非常感谢你能响应指挥官的号召前来支援作战。",
 			painting = {
 				alpha = 0.3,
@@ -91,10 +91,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a020f0",
 			actor = 9702020,
+			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "余烬中，似乎也有通情达理的人呢……",
 			painting = {
 				alpha = 0.3,
@@ -109,10 +109,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffa500",
 			actor = 9707010,
+			nameColor = "#ffa500",
+			hidePaintObj = true,
 			say = "你……真的不记得我了？",
 			painting = {
 				alpha = 0.3,
@@ -127,10 +127,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a020f0",
 			actor = 9702020,
+			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "嗯……？我并没有加入过余烬，确实没有见过你。",
 			painting = {
 				alpha = 0.3,
@@ -145,10 +145,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a020f0",
 			actor = 9702020,
+			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "你不会是把我跟其他什么人弄混了吧？",
 			painting = {
 				alpha = 0.3,
@@ -163,10 +163,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffa500",
 			actor = 9707010,
+			nameColor = "#ffa500",
+			hidePaintObj = true,
 			say = "提问一，你对指挥官有熟悉的感觉，也感觉十分亲近？",
 			painting = {
 				alpha = 0.3,
@@ -181,10 +181,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffa500",
 			actor = 9707010,
+			nameColor = "#ffa500",
+			hidePaintObj = true,
 			say = "或者说，你确信指挥官是你熟悉的某个人，对么？",
 			painting = {
 				alpha = 0.3,
@@ -196,12 +196,12 @@ return {
 			}
 		},
 		{
-			actor = 9702020,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9702020,
 			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "这部分属于机密内容，我不便透露。",
 			painting = {
 				alpha = 0.3,
@@ -213,12 +213,12 @@ return {
 			}
 		},
 		{
-			actor = 9707010,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9707010,
 			nameColor = "#ffa500",
+			hidePaintObj = true,
 			say = "你有没有思考过，为什么能确信？",
 			painting = {
 				alpha = 0.3,
@@ -230,12 +230,12 @@ return {
 			}
 		},
 		{
-			actor = 9702020,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9702020,
 			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "……我不是很明白你的意思。",
 			painting = {
 				alpha = 0.3,
@@ -250,10 +250,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffa500",
 			actor = 9707010,
+			nameColor = "#ffa500",
+			hidePaintObj = true,
 			say = "好好~那提问二，你知道安洁和奥斯塔，对么？",
 			painting = {
 				alpha = 0.3,
@@ -265,12 +265,12 @@ return {
 			}
 		},
 		{
-			actor = 9702020,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9702020,
 			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "……这部分属于机密内容，我不便透露。",
 			painting = {
 				alpha = 0.3,
@@ -282,12 +282,12 @@ return {
 			}
 		},
 		{
-			actor = 9702020,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9702020,
 			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "我还是不明白你提问的目的，也不想与你继续讨论了。",
 			painting = {
 				alpha = 0.3,
@@ -299,12 +299,12 @@ return {
 			}
 		},
 		{
-			actor = 9702020,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9702020,
 			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "请恕我失陪。",
 			painting = {
 				alpha = 0.3,
@@ -316,12 +316,12 @@ return {
 			}
 		},
 		{
-			actor = 9707010,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9707010,
 			nameColor = "#ffa500",
+			hidePaintObj = true,
 			say = "稍等，还有最后一个问题！其实也是最初的问题。",
 			painting = {
 				alpha = 0.3,
@@ -336,10 +336,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffa500",
 			actor = 9707010,
+			nameColor = "#ffa500",
+			hidePaintObj = true,
 			say = "你再仔细回忆一下，你……真的不记得我么？",
 			painting = {
 				alpha = 0.3,
@@ -351,12 +351,12 @@ return {
 			}
 		},
 		{
-			actor = 9702020,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9702020,
 			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "我……",
 			painting = {
 				alpha = 0.3,
@@ -371,10 +371,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffa500",
 			actor = 9702010,
+			nameColor = "#ffa500",
+			hidePaintObj = true,
 			say = "孟菲斯，发生什么事了么？",
 			painting = {
 				alpha = 0.3,
@@ -389,10 +389,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffa500",
 			actor = 9702010,
+			nameColor = "#ffa500",
+			hidePaintObj = true,
 			say = "读数有些混乱，你还好么？",
 			painting = {
 				alpha = 0.3,
@@ -404,12 +404,12 @@ return {
 			}
 		},
 		{
-			actor = 9702020,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9702020,
 			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "我很好。只是……",
 			painting = {
 				alpha = 0.3,
@@ -421,12 +421,12 @@ return {
 			}
 		},
 		{
-			actor = 9702020,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9702020,
 			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "稍微被追问了一些问题……没关系，已经处理好了。",
 			painting = {
 				alpha = 0.3,
@@ -457,12 +457,12 @@ return {
 			}
 		},
 		{
-			actor = 9707010,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 9707010,
 			nameColor = "#ffa500",
+			hidePaintObj = true,
 			say = "这就去……这就去，那你们忙？回见啦，孟菲斯小姐~",
 			painting = {
 				alpha = 0.3,
@@ -477,10 +477,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a020f0",
 			actor = 9702020,
+			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "嗯……祝你一路顺风。",
 			painting = {
 				alpha = 0.3,
@@ -495,10 +495,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_underheaven_13",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a020f0",
 			actor = 9702020,
+			nameColor = "#a020f0",
+			hidePaintObj = true,
 			say = "海伦娜稍等哦，我这就回来——",
 			painting = {
 				alpha = 0.3,

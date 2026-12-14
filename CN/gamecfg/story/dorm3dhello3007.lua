@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DHELLO3007",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DHELLO3007",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 19903,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_Anchorage_other/drom3d_Anchorage_hello7",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "嘿嘿……是{dorm3d}！{dorm3d}，有没有……想安克雷奇？安克雷奇……很想……{dorm3d}！大概是……卡瓦卡瓦（意义不明的象声词）……一样想！",
-			voice = "event:/dorm/drom3d_Anchorage_other/drom3d_Anchorage_hello7",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

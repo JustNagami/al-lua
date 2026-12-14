@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024鲁梅活动 BOSS入场无敌",
 	time = 0.3,
+	name = "2024鲁梅活动 BOSS入场无敌",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

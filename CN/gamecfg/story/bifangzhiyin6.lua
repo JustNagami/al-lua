@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_camelot_4",
+			bgm = "theme-shallowoftheworld",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一片漆黑中，仅有仪表盘散发的微弱荧光。",
-			bgm = "theme-shallowoftheworld",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			say = "游离在四周的电流音与滴答声表明，这里似乎是一处控制室。",
@@ -44,11 +44,11 @@ return {
 			}
 		},
 		{
-			actor = 900428,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = "“死神”",
-			side = 2,
+			actor = 900428,
 			actorName = "？？？·XIII",
 			hidePaintObj = true,
 			say = "……检索……开始。",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			say = "漂浮在半空中的苍白色身影从黑暗中悄然浮现。",
@@ -69,11 +69,11 @@ return {
 			}
 		},
 		{
-			actor = 900428,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = "“死神”",
-			side = 2,
+			actor = 900428,
 			actorName = "？？？·XIII",
 			hidePaintObj = true,
 			say = "……验证完成，启动「死神之桥」。",
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			say = "完成了必要的认证后，苍白色身影再次隐入黑暗。",
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "交换机「死神之桥」",
+			side = 2,
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			say = "与氛围有些格格不入的夸张提示音响起，投影虚像出现在半空中。",
@@ -121,9 +121,9 @@ return {
 			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = "“恶魔”",
-			nameColor = "#A9F548FF",
-			portraitNoise = true,
 			actorName = "仲裁者·迪贝路·XV",
+			portraitNoise = true,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "…[杂音]…噗哈哈哈哈…[杂音]…没忍住帮了个忙…[杂音]…",
 			typewriter = {
@@ -132,11 +132,11 @@ return {
 			}
 		},
 		{
-			actor = 900428,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = "“死神”",
-			side = 2,
+			actor = 900428,
 			actorName = "？？？·XIII",
 			hidePaintObj = true,
 			say = "…………“恶魔”。",
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "交换机「死神之桥」",
+			side = 2,
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -162,9 +162,9 @@ return {
 			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = "“力量”",
-			nameColor = "#A9F548FF",
-			portraitNoise = true,
 			actorName = "仲裁者·司特莲库斯·VIII",
+			portraitNoise = true,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "…[杂音]…检测到空间冲击事件…[杂音]…调整任务列表优先级…[杂音]…",
 			typewriter = {
@@ -173,11 +173,11 @@ return {
 			}
 		},
 		{
-			actor = 900428,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = "“死神”",
-			side = 2,
+			actor = 900428,
 			actorName = "？？？·XIII",
 			hidePaintObj = true,
 			say = "…………“力量”。",
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "交换机「死神之桥」",
+			side = 2,
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -203,9 +203,9 @@ return {
 			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = "“恋人”",
-			nameColor = "#A9F548FF",
-			portraitNoise = true,
 			actorName = "仲裁者·拉沃斯·VI",
+			portraitNoise = true,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "…[杂音]…仅凭这样…[杂音]…远远不够…[杂音]…你的战场在这里…[杂音]…",
 			typewriter = {
@@ -214,11 +214,11 @@ return {
 			}
 		},
 		{
-			actor = 900428,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = "“死神”",
-			side = 2,
+			actor = 900428,
 			actorName = "？？？·XIII",
 			hidePaintObj = true,
 			say = "…………“恋人”。",
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "交换机「死神之桥」",
+			side = 2,
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -244,9 +244,9 @@ return {
 			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = "“月亮”",
-			nameColor = "#A9F548FF",
-			portraitNoise = true,
 			actorName = "仲裁者·沐恩·XVIII",
+			portraitNoise = true,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "…[杂音]…坐标过于遥远…[杂音]…无法提供援助…[杂音]…",
 			typewriter = {
@@ -255,11 +255,11 @@ return {
 			}
 		},
 		{
-			actor = 900428,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = "“死神”",
-			side = 2,
+			actor = 900428,
 			actorName = "？？？·XIII",
 			hidePaintObj = true,
 			say = "…………“月亮”。",
@@ -269,8 +269,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "交换机「死神之桥」",
+			side = 2,
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -285,9 +285,9 @@ return {
 			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = "“女皇”",
-			nameColor = "#A9F548FF",
-			portraitNoise = true,
 			actorName = "仲裁者·恩普雷斯·III",
+			portraitNoise = true,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "—[警告]—监听权限不足—[警告]—",
 			typewriter = {
@@ -296,11 +296,11 @@ return {
 			}
 		},
 		{
-			actor = 900428,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = "“死神”",
-			side = 2,
+			actor = 900428,
 			actorName = "？？？·XIII",
 			hidePaintObj = true,
 			say = "…………“女皇”。",
@@ -310,8 +310,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "交换机「死神之桥」",
+			side = 2,
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -326,9 +326,9 @@ return {
 			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = "“塔”",
-			nameColor = "#A9F548FF",
-			portraitNoise = true,
 			actorName = "仲裁者·托瓦·XVI",
+			portraitNoise = true,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "—[警告]………滴————",
 			typewriter = {
@@ -341,9 +341,9 @@ return {
 			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = "“塔”",
-			nameColor = "#A9F548FF",
-			portraitNoise = true,
 			actorName = "仲裁者·托瓦·XVI",
+			portraitNoise = true,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "——您所监听的用户已不在服务区，请在滴声后留言——",
 			typewriter = {
@@ -352,11 +352,11 @@ return {
 			}
 		},
 		{
-			actor = 900428,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = "“死神”",
-			side = 2,
+			actor = 900428,
 			actorName = "？？？·XIII",
 			hidePaintObj = true,
 			say = "…………“塔”。",
@@ -366,8 +366,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "交换机「死神之桥」",
+			side = 2,
 			bgName = "bg_camelot_4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -382,9 +382,9 @@ return {
 			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = "“？”",
-			nameColor = "#FF9B93",
-			portraitNoise = true,
 			actorName = "？？？",
+			portraitNoise = true,
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "…[杂音]…喂…[杂音]…快发车快发车…[杂音]…快发车…[杂音]…",
 			typewriter = {
@@ -393,11 +393,11 @@ return {
 			}
 		},
 		{
-			actor = 900428,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_camelot_4",
 			factiontag = "“死神”",
-			side = 2,
+			actor = 900428,
 			actorName = "？？？·XIII",
 			hidePaintObj = true,
 			say = "…………找到你了。",

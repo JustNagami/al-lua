@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"提升棋力的妙手\n\n<size=45>一　茶与咖啡</size>",
@@ -14,25 +14,25 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
-			say = "深夜的指挥室内。",
 			bgm = "story-richang-7",
+			say = "深夜的指挥室内。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			actorShadow = true,
+			side = 2,
 			bgName = "bg_story_task",
-			actorName = "？？",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 502070,
-			nameColor = "#A9F548FF",
+			actorName = "？？",
 			hidePaintObj = true,
 			say = "想、想不到您会在这么晚的时间约我到指挥室……",
 			painting = {
@@ -45,13 +45,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorShadow = true,
+			side = 2,
 			bgName = "bg_story_task",
-			actorName = "？？",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 502070,
-			nameColor = "#A9F548FF",
+			actorName = "？？",
 			hidePaintObj = true,
 			say = "这种热闹非凡的夜晚……指挥官居然单独把我约到这被朦胧月色笼罩的静谧之处……！",
 			painting = {
@@ -64,13 +64,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorShadow = true,
+			side = 2,
 			bgName = "bg_story_task",
-			actorName = "？？",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 502070,
-			nameColor = "#A9F548FF",
+			actorName = "？？",
 			hidePaintObj = true,
 			say = "请、请稍等片刻，我的心绪还躁动不安，恐怕没办法立刻回应您的期待……！",
 			painting = {
@@ -93,13 +93,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorShadow = true,
+			side = 2,
 			bgName = "bg_story_task",
-			actorName = "？？",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 502070,
-			nameColor = "#A9F548FF",
+			actorName = "？？",
 			hidePaintObj = true,
 			say = "抱、抱歉，是我失态了！",
 			painting = {
@@ -124,13 +124,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorShadow = true,
-			bgName = "bg_story_task",
-			actorName = "？？",
+			side = 2,
 			dir = 1,
-			actor = 502070,
 			nameColor = "#A9F548FF",
+			bgName = "bg_story_task",
+			actor = 502070,
+			actorName = "？？",
 			hidePaintObj = true,
 			say = "原来如此……我会努力帮上忙的。",
 			painting = {
@@ -142,17 +142,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -172,28 +172,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task_2",
+			bgm = "story-richang-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "翌日中午，处理完其它工作后回到指挥室。",
-			bgm = "story-richang-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -204,10 +204,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欢迎回来，指挥官，工作辛苦了。",
 			painting = {
 				alpha = 0.3,
@@ -222,10 +222,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵~你的脸上流露出了一丝倦意呢，要坐下来喝点东西休息一下吗？",
 			painting = {
 				alpha = 0.3,
@@ -240,10 +240,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "放心，在你不在的这段时间，其它需要秘书舰处理的文书工作我已经处理好了。",
 			painting = {
 				alpha = 0.3,
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "镇海边说着，边放下手中的咖啡杯和一本印刷精美的诗集。",
@@ -281,10 +281,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哎呀，在指挥官的脑袋里，难道形成了我必须品茗下棋的刻板印象？",
 			painting = {
 				alpha = 0.3,
@@ -309,10 +309,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "会有这样的想法并不奇怪，因为包括我在内的东煌的大家，都很喜欢喝茶。",
 			painting = {
 				alpha = 0.3,
@@ -327,10 +327,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过像这样偶尔一试咖啡……指挥官是不是立刻就感到新鲜，由此便对我产生了更多关注呢？",
 			painting = {
 				alpha = 0.3,
@@ -357,10 +357,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不要急于相信，也许我是想通过食物来了解其他同伴的想法……以便在战时更好地出谋划策呢？",
 			painting = {
 				alpha = 0.3,
@@ -387,10 +387,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以究竟哪番才是我的真实意图呢？指挥官有兴趣的话，不妨猜猜看。",
 			painting = {
 				alpha = 0.3,
@@ -441,10 +441,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯？当然没有别的安排，不过……学了几手是指……？",
 			painting = {
 				alpha = 0.3,

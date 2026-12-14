@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_aircraft_future",
+			bgm = "battle-shenguang-freely",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "马可波罗成功了。",
-			bgm = "battle-shenguang-freely",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "她用最令人瞩目的方式，用无可辩驳的“神迹”震撼了所有人。",
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "这个实验场中，不会再有任何人质疑其身为圣座的地位了。",
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			hidePaintObj = true,
 			say = "至此，世界接驳仪式完成，皇帝召唤仪式的前置条件满足，该推进下一步行动了——",
@@ -62,22 +62,22 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 3,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -95,20 +95,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_542",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "连日的赶路令所有人都十分疲惫，只有马可波罗依然维持着高昂的热情。",
+			bgName = "star_level_bg_542",
 			bgm = "battle-shenguang-holy",
+			say = "连日的赶路令所有人都十分疲惫，只有马可波罗依然维持着高昂的热情。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "纵使已是深夜，她依然在细致查验着明日仪式的每一项准备工作。",
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			hidePaintObj = true,
 			say = "——还干劲高昂地拉着所有有关人员陪她一起准备。",
@@ -141,10 +141,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_542",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这个马可波罗……！",
 			typewriter = {
 				speed = 0.05,
@@ -177,11 +177,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
-			bgName = "star_level_bg_542",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			bgName = "star_level_bg_542",
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "马可波罗阁下，明日的仪式上，七大选侯都会到场，一同念诵祈祷词。",
@@ -190,17 +190,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -268,11 +268,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_542",
 			factiontag = "「圣座」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一个小点，祷词里的这个半句删了吧~",
@@ -312,11 +312,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_542",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "明白了。除了祈祷词之外，其他部分还有问题吗？",
@@ -356,28 +356,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_177",
+			bgm = "story-shenguang-holy",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "就这样，时间来到了第二天。",
-			bgm = "story-shenguang-holy",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -389,8 +389,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "如同昨日定好的流程，在念完祈祷词后，其他所有人都离开了，大殿中只剩下了我与马可波罗两个人。",
@@ -413,11 +413,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「圣座」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没事没事，你不一样，你可是“久经考验”的人类了~",
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "马可波罗突然正襟危坐，表情肃穆，整个人的气质旋即发生了变化。",
@@ -496,8 +496,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "她的口中赞颂着什么，身上也开始迸发出光芒。",
@@ -507,8 +507,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "就这样，大殿逐渐被光芒覆盖——",
@@ -518,27 +518,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_499",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_499",
 			say = "无垠的纯白中，有一个清晰的身影。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -629,28 +629,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_177",
+			bgm = "theme-frederick",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不等我发问，身影就在光芒中消散了。",
-			bgm = "theme-frederick",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -658,8 +658,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "我依然身处大殿之中，马可波罗依然在低语赞颂，而光芒——就这样在皇帝的宝座上凝聚，逐渐形成了一个人影。",
@@ -669,8 +669,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "一个和记忆中完全一致的人影——{namecode:440:腓特烈大帝}。",
@@ -769,11 +769,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「圣座」",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "啊哈哈……",
@@ -783,11 +783,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「皇帝」",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "但是执行好了，我不追究。",
@@ -868,11 +868,11 @@ return {
 			}
 		},
 		{
-			actor = 499020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "「皇帝」",
 			dir = 1,
+			actor = 499020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你们需要我，我便回应了，如此简单理解就好。",
@@ -912,27 +912,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_hrr_3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_hrr_3",
 			say = "{namecode:440:腓特烈大帝}于宝座上端坐，马可波罗则小心翼翼的手端起皇冠，轻轻地戴在她的头上。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -940,8 +940,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_3",
 			hidePaintObj = true,
 			say = "无尽的光芒在皇冠的引导下直冲天际，而后散落在帝国的每一寸土地上。",
@@ -951,8 +951,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_3",
 			hidePaintObj = true,
 			say = "这一刻起，主导着神圣联合帝国全境的某种氛围改变了。",
@@ -962,8 +962,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_3",
 			hidePaintObj = true,
 			say = "怀疑与迷惘正在消失，决心与希望正在回归。",
@@ -973,8 +973,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_hrr_3",
 			hidePaintObj = true,
 			say = "“圣座”为“皇帝”加冕，神圣联合帝国的加冕仪式结束了——",

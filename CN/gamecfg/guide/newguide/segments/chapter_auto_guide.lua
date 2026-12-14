@@ -7,9 +7,9 @@ return {
 			style = {
 				text = "作战委托系统已开放！",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -20,9 +20,9 @@ return {
 			style = {
 				text = "指挥官可通过自动委托的方式通关已攻略关卡！",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}
@@ -33,9 +33,9 @@ return {
 			style = {
 				text = "当前关卡的作战委托会在指挥官完成一次未被打断且全程自律的连续作战后开启！",
 				mode = 1,
-				dir = 1,
 				char = "char",
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},

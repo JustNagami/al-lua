@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 112160,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 112160,
+	color = "red",
 	icon = 112110,
 	last_effect = "",
 	effect_list = {
@@ -16,9 +16,9 @@ return {
 				"onAllInStrike"
 			},
 			arg_list = {
+				skill_id = 112160,
 				quota = 1,
 				minTargetNumber = 1,
-				skill_id = 112160,
 				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",

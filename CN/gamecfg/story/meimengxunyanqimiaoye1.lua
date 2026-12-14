@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -28,9 +28,9 @@ return {
 				}
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -38,8 +38,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "瑟堡",
+			side = 2,
 			bgName = "bg_qimiaoye_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "瑟堡",
+			side = 2,
 			bgName = "bg_qimiaoye_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "瑟堡",
+			side = 2,
 			bgName = "bg_qimiaoye_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -77,8 +77,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "瑟堡",
+			side = 2,
 			bgName = "bg_qimiaoye_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -90,8 +90,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "瑟堡",
+			side = 2,
 			bgName = "bg_qimiaoye_cg1",
 			hidePaintObj = true,
 			dir = 1,
@@ -103,8 +103,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			effects = {
 				{
 					active = true,
@@ -118,8 +118,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -129,27 +129,27 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			actor = 0,
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			blackBg = true,
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "——我在梦中看到了久违的“色彩”。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -217,10 +217,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_523",
 			factiontag = "魔术师",
 			dir = 1,
 			spine = true,
+			bgName = "star_level_bg_523",
 			actor = 403103,
 			nameColor = "#A9F548FF",
 			say = "噔噔——精彩的魔术表演现在就要开始了哦！这位幸运的观众，就决定是你来当我的助手了~",
@@ -229,9 +229,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = false,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -258,12 +258,12 @@ return {
 			}
 		},
 		{
-			actor = 403103,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_523",
-			spine = true,
-			dir = 1,
 			factiontag = "魔术师",
+			dir = 1,
+			actor = 403103,
 			nameColor = "#A9F548FF",
 			say = "无论你刚才是在考虑工作还是别的什么，从现在开始，请把视线紧紧地粘在我身上哦？",
 			typewriter = {
@@ -272,14 +272,14 @@ return {
 			}
 		},
 		{
-			actor = 403103,
 			side = 2,
 			bgName = "star_level_bg_523",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 403103,
 			nameColor = "#A9F548FF",
 			say = "少女一只手轻轻抛起礼帽，另一只手轻巧接住并往后一甩——又有数只鸽子扇着翅膀从里面飞了出来！",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -301,12 +301,12 @@ return {
 			}
 		},
 		{
-			actor = 403103,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_523",
-			spine = true,
-			dir = 1,
 			factiontag = "魔术师",
+			dir = 1,
+			actor = 403103,
 			nameColor = "#A9F548FF",
 			say = "将我找到“那个人”的消息告诉大家。",
 			typewriter = {
@@ -345,12 +345,12 @@ return {
 			}
 		},
 		{
-			actor = 403103,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_523",
-			spine = true,
-			dir = 1,
 			factiontag = "魔术师",
+			dir = 1,
+			actor = 403103,
 			nameColor = "#A9F548FF",
 			say = "然后是兔——不对，怎么摸出来的是纸牌？",
 			typewriter = {
@@ -389,12 +389,12 @@ return {
 			}
 		},
 		{
-			actor = 403103,
+			spine = true,
 			side = 2,
 			bgName = "star_level_bg_523",
-			spine = true,
-			dir = 1,
 			factiontag = "魔术师",
+			dir = 1,
+			actor = 403103,
 			nameColor = "#A9F548FF",
 			say = "……唔？怎么感觉被什么硬硬的东西抵住了……",
 			typewriter = {
@@ -484,10 +484,10 @@ return {
 			spine = true,
 			portrait = "zhihuiguan",
 			factiontag = "普通上班族",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 403103,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "请等一……下？",
 			typewriter = {
 				speed = 0.05,
@@ -495,8 +495,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_523",
 			say = "待抬头时，少女的身影已然消失，怀中的白兔温顺地蹭着我的手心。",
 			typewriter = {
@@ -504,17 +504,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -522,8 +522,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_523",
 			factiontag = "普通上班族",
 			say = "……这是什么整蛊节目吗？",
@@ -533,20 +533,20 @@ return {
 			}
 		},
 		{
-			actorName = "{namecode:455:阿达尔伯特亲王}",
-			side = 2,
-			nameColor = "#A9F548FF",
 			factiontag = "魔术师",
+			side = 2,
+			actorName = "{namecode:455:阿达尔伯特亲王}",
 			dir = 1,
 			blackBg = true,
+			nameColor = "#A9F548FF",
 			say = "{playername}……{playername}？快醒一醒，到起床的时候了哦？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -569,9 +569,9 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "star_level_bg_193",
 			factiontag = "魔术师",
 			dir = 1,
+			bgName = "star_level_bg_193",
 			actor = 403103,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -581,9 +581,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -604,11 +604,11 @@ return {
 			}
 		},
 		{
-			actor = 403103,
 			side = 2,
 			bgName = "star_level_bg_193",
 			factiontag = "魔术师",
 			dir = 1,
+			actor = 403103,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "现在还有点解释不清呢，可以先跟我来吗？",
@@ -633,11 +633,11 @@ return {
 			}
 		},
 		{
-			actor = 403103,
 			side = 2,
 			bgName = "star_level_bg_193",
 			factiontag = "魔术师",
 			dir = 1,
+			actor = 403103,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "来吧，我们一起去那洒满月光的草坪，去那闪耀的银河下——",
@@ -662,8 +662,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_193",
 			say = "她朝我伸出了手，指引我步入月光之下。而在那里等待着我的是——",
 			typewriter = {
@@ -672,27 +672,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_664",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_664",
 			say = "一座巨大的马戏团悄然出现，彩旗飘扬，灯火通明，如梦似幻。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

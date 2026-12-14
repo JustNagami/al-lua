@@ -9,8 +9,8 @@ return {
 				},
 				arg_list = {
 					quota = 3,
-					target = "TargetSelf",
 					killer = "self",
+					target = "TargetSelf",
 					skill_id = 15521
 				}
 			}
@@ -25,8 +25,8 @@ return {
 				},
 				arg_list = {
 					quota = 3,
-					target = "TargetSelf",
 					killer = "self",
+					target = "TargetSelf",
 					skill_id = 15521
 				}
 			}
@@ -41,8 +41,8 @@ return {
 				},
 				arg_list = {
 					quota = 3,
-					target = "TargetSelf",
 					killer = "self",
+					target = "TargetSelf",
 					skill_id = 15521
 				}
 			}
@@ -57,8 +57,8 @@ return {
 				},
 				arg_list = {
 					quota = 3,
-					target = "TargetSelf",
 					killer = "self",
+					target = "TargetSelf",
 					skill_id = 15521
 				}
 			}
@@ -73,8 +73,8 @@ return {
 				},
 				arg_list = {
 					quota = 3,
-					target = "TargetSelf",
 					killer = "self",
+					target = "TargetSelf",
 					skill_id = 15521
 				}
 			}
@@ -89,8 +89,8 @@ return {
 				},
 				arg_list = {
 					quota = 3,
-					target = "TargetSelf",
 					killer = "self",
+					target = "TargetSelf",
 					skill_id = 15521
 				}
 			}
@@ -105,8 +105,8 @@ return {
 				},
 				arg_list = {
 					quota = 3,
-					target = "TargetSelf",
 					killer = "self",
+					target = "TargetSelf",
 					skill_id = 15521
 				}
 			}
@@ -121,8 +121,8 @@ return {
 				},
 				arg_list = {
 					quota = 3,
-					target = "TargetSelf",
 					killer = "self",
+					target = "TargetSelf",
 					skill_id = 15521
 				}
 			}
@@ -137,8 +137,8 @@ return {
 				},
 				arg_list = {
 					quota = 3,
-					target = "TargetSelf",
 					killer = "self",
+					target = "TargetSelf",
 					skill_id = 15521
 				}
 			}
@@ -153,8 +153,8 @@ return {
 				},
 				arg_list = {
 					quota = 3,
-					target = "TargetSelf",
 					killer = "self",
+					target = "TargetSelf",
 					skill_id = 15521
 				}
 			}
@@ -163,12 +163,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 15521,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 15521,
+	color = "red",
 	icon = 15520,
 	last_effect = ""
 }

@@ -1,15 +1,15 @@
 return {
-	id = "FUYINGYINGHUA26",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "FUYINGYINGHUA26",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
-			side = 2,
-			bgm = "main-newyear",
 			say = "祭典仪式厅·子时",
+			side = 2,
+			dir = 1,
+			bgm = "main-newyear",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,9 +22,9 @@ return {
 		{
 			expression = 6,
 			side = 2,
+			dir = 1,
 			actor = 301100,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "呜哇…仪式厅被破坏成这个样子，还能继续祈祷吗？",
 			typewriter = {
 				speed = 0.05,
@@ -36,8 +36,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -63,9 +63,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			actor = 301100,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "待我把压倒在中庭的重物挪开…嘿咻！",
 			typewriter = {
 				speed = 0.05,
@@ -77,8 +77,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.3,
 					x = 50,
@@ -104,9 +104,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			actor = 301100,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "啊哈哈，平日在{namecode:179}大人手下搬运重物的工作没有少做~这点都是小意思啦~嘿咻…",
 			typewriter = {
 				speed = 0.05,
@@ -118,8 +118,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -128,15 +128,15 @@ return {
 			}
 		},
 		{
-			actor = 305110,
+			withoutActorName = true,
 			side = 2,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#a9f548",
-			withoutActorName = true,
 			say = "此时此刻，{namecode:82}正低头沉思着什么，默不作声",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -161,8 +161,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.5,
 					x = 0,
@@ -235,8 +235,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -290,8 +290,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -330,8 +330,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -415,8 +415,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -515,8 +515,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -527,9 +527,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
+			dir = 1,
 			actor = 301100,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "啊呀呀！",
 			dialogShake = {
 				speed = 0.09,
@@ -546,8 +546,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -556,10 +556,10 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
-			soundeffect = "event:/ui/shuaidao",
 			say = "哐！",
+			side = 2,
+			dir = 1,
+			soundeffect = "event:/ui/shuaidao",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -570,8 +570,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "{namecode:12}重重地在庭院中间摔了一跤，打断了对话",
 			typewriter = {
 				speed = 0.05,
@@ -585,9 +585,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
+			dir = 1,
 			actor = 301100,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "不好意思，又摔了一跤（XP ",
 			typewriter = {
 				speed = 0.05,
@@ -599,8 +599,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -624,15 +624,15 @@ return {
 			}
 		},
 		{
-			actor = 305050,
+			withoutActorName = true,
 			side = 2,
 			dir = 1,
+			actor = 305050,
 			nameColor = "#a9f548",
-			withoutActorName = true,
 			say = "{namecode:74}站起身，优雅地往前走了几步，{namecode:158}尾随其后",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -702,11 +702,11 @@ return {
 			}
 		},
 		{
-			actor = 305050,
+			dir = 1,
 			side = 2,
 			withoutActorName = true,
+			actor = 305050,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "{namecode:74}走上仪式台，双手合十，虔诚地开始祈愿",
 			typewriter = {
 				speed = 0.05,
@@ -718,8 +718,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 0,
@@ -773,8 +773,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "然而，当{namecode:74}说完祝词，神石却没有任何反应",
 			typewriter = {
 				speed = 0.05,
@@ -803,15 +803,15 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			actor = 306070,
-			nameColor = "#a9f548",
 			dir = 1,
 			bgmDelay = 1,
-			say = "{namecode:82}大人！不好了，未知的敌人再次突破了我们的防线，请你们注意——",
 			bgm = "xinnong-4",
+			actor = 306070,
+			nameColor = "#a9f548",
+			say = "{namecode:82}大人！不好了，未知的敌人再次突破了我们的防线，请你们注意——",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -836,8 +836,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -861,10 +861,10 @@ return {
 			}
 		},
 		{
+			say = "——",
 			dir = 1,
 			side = 2,
 			soundeffect = "event:/battle/boom2",
-			say = "——",
 			flashN = {
 				color = {
 					1,
@@ -900,8 +900,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "随着仪式厅大门的一阵爆炸，“不速之客”飞快地跑过参道站在了众人面前",
 			typewriter = {
 				speed = 0.05,
@@ -913,8 +913,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "众人盯着这位“不速之客”，露出一副惊讶的表情，除了{namecode:91}与{namecode:92}",
 			typewriter = {
 				speed = 0.05,
@@ -944,8 +944,8 @@ return {
 			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actorName = "？？？",
 			say = "{namecode:74}大人请让开，这把剑，不想伤及无辜…",
 			typewriter = {
 				speed = 0.05,
@@ -957,8 +957,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 1,
+			dir = 1,
 			say = "{namecode:74}背对着神石，双手大字展开，做出保护的姿势，{namecode:158}也拿着剑挡在了{namecode:74}前面",
 			typewriter = {
 				speed = 0.05,
@@ -985,8 +985,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -998,8 +998,8 @@ return {
 			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actorName = "？？？",
 			say = "这石头并不是什么神石…它只不过是一个需要祭品的魔鬼",
 			typewriter = {
 				speed = 0.05,
@@ -1014,8 +1014,8 @@ return {
 			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actorName = "？？？",
 			say = "一旦失去了供奉或者可以等价交换的物品…灾祸就会降临的！",
 			typewriter = {
 				speed = 0.05,
@@ -1042,8 +1042,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1055,8 +1055,8 @@ return {
 			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actorName = "？？？",
 			say = "记录是伪造的，这块石头本不属于这个时代！",
 			typewriter = {
 				speed = 0.05,
@@ -1083,11 +1083,11 @@ return {
 			}
 		},
 		{
-			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actor = 900192,
+			actorName = "？？？",
 			say = "{namecode:74}大人，得罪了！",
 			typewriter = {
 				speed = 0.05,
@@ -1099,8 +1099,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1109,11 +1109,11 @@ return {
 			}
 		},
 		{
-			actor = 900192,
-			side = 2,
-			dir = 1,
-			nameColor = "#FF5C5CFF",
 			withoutActorName = true,
+			side = 2,
+			nameColor = "#FF5C5CFF",
+			dir = 1,
+			actor = 900192,
 			actorName = "？？？",
 			say = "“不速之客”拔起剑刃朝着{namecode:74}眼前挥去——而{namecode:74}并没有躲闪",
 			typewriter = {
@@ -1141,8 +1141,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1153,8 +1153,8 @@ return {
 		{
 			actor = 301490,
 			side = 2,
-			withoutActorName = true,
 			dir = 1,
+			withoutActorName = true,
 			say = "{namecode:158}拔出剑刃朝对方格挡——",
 			typewriter = {
 				speed = 0.05,
@@ -1166,10 +1166,10 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
-			soundeffect = "event:/ui/kuang",
 			say = "哐——",
+			dir = 1,
+			soundeffect = "event:/ui/kuang",
 			flashN = {
 				color = {
 					1,
@@ -1200,8 +1200,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "空气突然宁静，{namecode:82}和{namecode:12}虽然也出手招架，却也没能挡下这一击",
 			typewriter = {
 				speed = 0.05,
@@ -1213,8 +1213,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "{namecode:158}的剑身被斩断成两截，剑锋部分旋转着飞了出去，在一旁{namecode:91}的脸上划出了一道口子",
 			typewriter = {
 				speed = 0.05,
@@ -1256,8 +1256,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1281,8 +1281,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "哐啷——{namecode:74}背后的神石应声断成了两截",
 			typewriter = {
 				speed = 0.05,
@@ -1312,8 +1312,8 @@ return {
 			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actorName = "？？？",
 			say = "极意的剑道并不需要剑身的触碰…或者说，触及其身而不伤其魂魄才能算上极意——",
 			typewriter = {
 				speed = 0.05,
@@ -1328,8 +1328,8 @@ return {
 			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actorName = "？？？",
 			say = "但是…看来我们都被摆了一道",
 			typewriter = {
 				speed = 0.05,
@@ -1344,8 +1344,8 @@ return {
 			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actorName = "？？？",
 			say = "——这块石头，被掉包了",
 			typewriter = {
 				speed = 0.05,

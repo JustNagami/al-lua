@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"日不落的远征\n\n<size=45>连点成线</size>",
@@ -17,8 +17,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgmDelay = 2,
 			bgm = "battle-eagleunion",
@@ -47,27 +47,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_539",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_539",
 			say = "在接到伊丽莎白联络的第二天，我就与孟菲斯一起跟随格伦维尔的游击舰队前往了皇家斯卡帕湾锚地。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "在经历了NA海域大型作战、「终幕曲」战役、以及如今正在进行的「NA海域净化战」的多次洗礼后，NA海域，甚至整片亚特兰蒂洋正在愈发繁忙起来。",
@@ -86,8 +86,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "成批的商船与运输船在护航舰队的护送下，于日益安全的航线上活跃着。",
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			hidePaintObj = true,
 			say = "一箱箱货物如同春雨，将活力与希望浇灌至各处饱经战火的大地上。",
@@ -108,27 +108,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_555",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_555",
 			say = "行间无事——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_555",
 			hidePaintObj = true,
 			say = "在孟菲斯回到自己的船舱处理工作时，我也联系了海伦娜·META，商量一些关于之后的安排。",
@@ -147,28 +147,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_port_chongdong",
+			bgm = "theme-starsea-core",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "光芒消散后，映入眼帘的是那片熟悉的星空。",
-			bgm = "theme-starsea-core",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -192,10 +192,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "你不能只有想问问题的时候才想到我哦？",
 			typewriter = {
 				speed = 0.05,
@@ -219,10 +219,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "我是在暗示你约我度个假哟？",
 			typewriter = {
 				speed = 0.05,
@@ -246,10 +246,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "到时候你一定会有时间的~",
 			typewriter = {
 				speed = 0.05,
@@ -325,10 +325,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "其实我多少也有点疑惑。",
 			typewriter = {
 				speed = 0.05,
@@ -339,10 +339,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "伊丽莎白·META其本人的能力我是认可的，不过夺走鲸鱼的迪贝路也不是容易被打发的人。",
 			typewriter = {
 				speed = 0.05,
@@ -353,10 +353,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "老实说，我还以为这场追击战会持续很久呢，最后也大概率是个两败俱伤？",
 			typewriter = {
 				speed = 0.05,
@@ -393,10 +393,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "相当重要哦~我们来一起复盘一下迪贝路的行动轨迹吧。",
 			typewriter = {
 				speed = 0.05,
@@ -404,29 +404,29 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			bgName = "bg_camelot_6",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "声望和反击应该告诉过你，在过去安蒂克丝系统与余烬曾经有过一次大规模冲突，而迪贝路当时与海洛芬特一同参与了对于余烬某处据点的围攻。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -437,10 +437,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "彼时的海洛芬特与迪贝路都不是我们现在所见的状态。",
 			typewriter = {
 				speed = 0.05,
@@ -477,10 +477,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_camelot_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "好像当时余烬中是有一位海伦娜，不过和我没有关系哦。",
 			typewriter = {
 				speed = 0.05,
@@ -514,29 +514,29 @@ return {
 			}
 		},
 		{
-			actor = 900315,
-			side = 2,
 			bgName = "bg_bsmre_5",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "铁血的{namecode:435:俾斯麦}应该告诉你了，在受到海洛芬特影响的马可波罗筹备陆上神国期间，迪贝路也同时做了一件事。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -547,10 +547,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bsmre_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "在被称为「空向交汇点」的行动中，迪贝路利用概念攻击，诱使铁血舰队作为其扩散污染的棋子入侵了赫米忒的主机空间。",
 			typewriter = {
 				speed = 0.05,
@@ -586,28 +586,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
+			bgName = "bg_underheaven_0",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "是的，到了马可波罗引发「陆上神国」事件时，迪贝路更是作为海洛芬特……“降临容器”的辅助机直接出手。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -618,10 +618,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "险些让局势失控——当然只是看起来危险就是了，实际上一切都没超出我的掌控中。",
 			typewriter = {
 				speed = 0.05,
@@ -672,10 +672,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "我是说真的，就算当时海洛芬特看似突破了封锁，向你笔直而去，其实我也是有防御策略的。",
 			typewriter = {
 				speed = 0.05,
@@ -764,10 +764,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_underheaven_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……原来如此，所以海洛芬特在那次接触结束后活性才重新增强了么。",
 			typewriter = {
 				speed = 0.05,
@@ -803,28 +803,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_zhuguang_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
+			bgName = "bg_zhuguang_2",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "然后时间到了「逐光」行动中，急于求成的星座带领探索队触碰了不该触碰的物品因此陷入危险。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -835,10 +835,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhuguang_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "幸亏得到了操控其量产机的迪贝路的帮助，才能平安脱困。",
 			typewriter = {
 				speed = 0.05,
@@ -862,10 +862,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhuguang_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "请问~",
 			typewriter = {
 				speed = 0.05,
@@ -889,10 +889,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhuguang_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "关于第二个问题，你多少也猜到一些了吧？",
 			typewriter = {
 				speed = 0.05,
@@ -903,10 +903,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuguang_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "星海确实是我诱导白鹰建立的。",
 			typewriter = {
 				speed = 0.05,
@@ -917,10 +917,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhuguang_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "不过为了使这项技术正常推进，我所进行的诱导只是帮助研究人员规避了错误路线而已，并没有直接提供超前技术。",
 			typewriter = {
 				speed = 0.05,
@@ -957,10 +957,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhuguang_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "那是我在塔的使用空间中单独分割出来的一部分，并给予了星海自由使用的权限。",
 			typewriter = {
 				speed = 0.05,
@@ -984,10 +984,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhuguang_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "当然了，暴力破解或者紧急停机之类的事还是可以做到的。",
 			typewriter = {
 				speed = 0.05,
@@ -1076,10 +1076,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuguang_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "并非如此，这些都只是某种表象而并非实质。嗯……这个情报应该是可以说的。",
 			typewriter = {
 				speed = 0.05,
@@ -1116,10 +1116,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuguang_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "但是你在思考的时候，是不是还是把它们、或者说她们当成了组成某个庞大系统的机械部件？",
 			typewriter = {
 				speed = 0.05,
@@ -1156,10 +1156,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuguang_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "但是很遗憾，每一名仲裁者就是字面意义上的“拥有完整人格”。",
 			typewriter = {
 				speed = 0.05,
@@ -1170,10 +1170,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhuguang_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "对于零与仲裁机关系统来说，其之间的关系并不是工蜂与蜂后的关系，而更像是……扁平式管理？",
 			typewriter = {
 				speed = 0.05,
@@ -1184,10 +1184,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuguang_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "每一个仲裁者都有自己的实验策略与实验场地，其在仲裁机关系统内部的地位是平等的，原则上互不隶属，只向零本人负责。",
 			typewriter = {
 				speed = 0.05,
@@ -1224,10 +1224,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhuguang_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "没错，就是这样的。她们就像在一个由零带领的，名为仲裁机关的科研团队中的研究员。",
 			typewriter = {
 				speed = 0.05,
@@ -1251,10 +1251,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuguang_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "在研究过程中，每个人都可以犯错，可以失败，彼此之间也可以有竞争，有分歧，甚至——框架内允许的冲突。",
 			typewriter = {
 				speed = 0.05,
@@ -1278,10 +1278,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuguang_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "当一个仲裁者决定采用「证伪」的方式对待自己或者向其他仲裁机关决定「证真」的课题发起挑战时，其在整个系统中就会被判定为「逆位状态」。",
 			typewriter = {
 				speed = 0.05,
@@ -1305,10 +1305,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhuguang_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "我这么说，你听明白了么？",
 			typewriter = {
 				speed = 0.05,
@@ -1332,10 +1332,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhuguang_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "在得知了新情报之后难免的事，加油哦~",
 			typewriter = {
 				speed = 0.05,
@@ -1346,10 +1346,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhuguang_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "现在我们把话题收回来，继续讨论迪贝路的事。",
 			typewriter = {
 				speed = 0.05,
@@ -1359,28 +1359,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "bg_huiguangzhicheng_6",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
+			bgName = "bg_huiguangzhicheng_6",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "接下来时间来到了那次你与伊丽莎白·META一同执行的“狩猎”行动。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1391,26 +1391,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等等，在此之前我还有一些关于水星纪念·META的问题。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1421,10 +1421,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "你是想确定她与海洛芬特之间的关系，以及她现在的情况吧？",
 			typewriter = {
 				speed = 0.05,
@@ -1435,10 +1435,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "很明显，此前入侵安塔迪卡大陆的水星纪念·META创造“乐园”的能力本质上和陆上天国的技术同出一脉。",
 			typewriter = {
 				speed = 0.05,
@@ -1462,10 +1462,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "只是她行事潦草，坚持了比马可波罗更短的时间就失败了。",
 			typewriter = {
 				speed = 0.05,
@@ -1476,10 +1476,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "在此之后，她一直潜伏在大洋中的某处热带岛屿中，直到{namecode:91:赤城}在全世界不停制造幻境扰乱了整个帕克菲克洋的时候。",
 			typewriter = {
 				speed = 0.05,
@@ -1487,12 +1487,12 @@ return {
 			}
 		},
 		{
-			actor = 900315,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 900315,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "当时她想浑水摸鱼，再次入侵安塔迪卡洋，被我发现了。",
 			typewriter = {
 				speed = 0.05,
@@ -1513,10 +1513,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "呵呵，显而易见呢~所以你已经彻底不用担心她的问题了。",
 			typewriter = {
 				speed = 0.05,
@@ -1527,10 +1527,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "说回到辉光之城中，根据海洛芬特在幻象中给你看到的内容，{namecode:522:旗风·META}也是受到其影响决定助其脱困的人。",
 			typewriter = {
 				speed = 0.05,
@@ -1554,10 +1554,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "至此，我们已经梳理了迪贝路的行动轨迹，确定了迪贝路与海洛芬特依然存在紧密的合作关系，同时间接梳理了海洛芬特的行动轨迹。",
 			typewriter = {
 				speed = 0.05,
@@ -1568,10 +1568,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "将其拼合在一起，我们已经可以基本推测出迪贝路和海洛芬特的自救计划了，不是么？",
 			typewriter = {
 				speed = 0.05,
@@ -1604,13 +1604,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 900315,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "哼哼~很明显，海洛芬特原本的脱身计划，是依靠陆上神国仪式，构建一个自己在低维的特殊投影。",
 			typewriter = {
 				speed = 0.05,
@@ -1633,13 +1633,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 900315,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "再之后，就可以利用鲸鱼内所搭载的某种概念切割工具切断这个低维投影的所有高维联系。",
 			typewriter = {
 				speed = 0.05,
@@ -1662,13 +1662,13 @@ return {
 			}
 		},
 		{
-			actor = 900315,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 900315,
 			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "嗯——就类似于壁虎断尾求生一样吧？",
 			typewriter = {
 				speed = 0.05,
@@ -1679,10 +1679,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "所以很显然，鲸鱼的存在对于迪贝路来说至关重要。",
 			typewriter = {
 				speed = 0.05,
@@ -1693,10 +1693,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "从不久前与你“交流”的海洛芬特的状态来看，迪贝路显然没有达成她的目的，因此她没有任何理由将鲸鱼拱手让人。",
 			typewriter = {
 				speed = 0.05,
@@ -1746,10 +1746,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "这个方案——说不定与你有关哦？",
 			typewriter = {
 				speed = 0.05,
@@ -1773,10 +1773,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "这里就不得不提一下另一个讨厌的人了——仲裁者·麦纪莎·I。",
 			typewriter = {
 				speed = 0.05,
@@ -1800,10 +1800,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "她屡次出手扰乱我的视线，甚至本次明目张胆与海洛芬特打配合就是最好的证据。",
 			typewriter = {
 				speed = 0.05,
@@ -1827,10 +1827,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "是啊，我必须要全功率调动塔才能与之抗衡，在此期间海洛芬特就抓住机会将你带走了……毫无疑问，这是一次精心策划的配合。",
 			typewriter = {
 				speed = 0.05,
@@ -1919,10 +1919,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "不是这个问题……等等……",
 			typewriter = {
 				speed = 0.05,
@@ -1933,10 +1933,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "我之前跟你说过，卡美洛之庭之前之所以出现无法返回的故障，是因为实验场β的位置被安蒂克丝移动了对吧。",
 			typewriter = {
 				speed = 0.05,
@@ -1960,10 +1960,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "而她们这么做的原因……就和好人理查德有关。",
 			typewriter = {
 				speed = 0.05,
@@ -2000,10 +2000,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "没错，我当时都准备启动某些应急方案了，没想到这件事被安蒂克丝先一步解决了。",
 			typewriter = {
 				speed = 0.05,
@@ -2027,10 +2027,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "而后好人理查德就出现在了她的教室里……",
 			typewriter = {
 				speed = 0.05,
@@ -2041,10 +2041,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "简直和当时「满月幽影」事件……不对，这个你不能听。",
 			typewriter = {
 				speed = 0.05,
@@ -2068,10 +2068,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "我只能告诉你，在事件发生后，原本耗资巨大，并不被人看好的仲裁者计划被迅速追加了大量资源……",
 			typewriter = {
 				speed = 0.05,
@@ -2095,10 +2095,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……这个女人，我一直摸不透她的行动目的。",
 			typewriter = {
 				speed = 0.05,
@@ -2109,10 +2109,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……恐怕也是个疯的。",
 			typewriter = {
 				speed = 0.05,
@@ -2123,10 +2123,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "她非常非常危险，你一定要小心。",
 			typewriter = {
 				speed = 0.05,
@@ -2137,10 +2137,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "那个教室你能别去，就不要再去了。",
 			typewriter = {
 				speed = 0.05,
@@ -2164,10 +2164,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……你说得对，我会尽快想办法的。",
 			typewriter = {
 				speed = 0.05,
@@ -2191,10 +2191,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "呼……或许吧，希望只是我过度紧张了。",
 			typewriter = {
 				speed = 0.05,
@@ -2231,10 +2231,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "嗯？你是指什么？",
 			typewriter = {
 				speed = 0.05,
@@ -2336,10 +2336,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "嗯——为什么要去尽全力营救呢？",
 			typewriter = {
 				speed = 0.05,
@@ -2350,10 +2350,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "正如我之前所说，在仲裁机关系统中，仲裁者彼此之间是独立、平级、互不隶属的。",
 			typewriter = {
 				speed = 0.05,
@@ -2377,10 +2377,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "如果海洛芬特本人没有向其他仲裁者求助，零也没有下达救援命令，那自然是不会有人去主动帮忙的。",
 			typewriter = {
 				speed = 0.05,
@@ -2430,10 +2430,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "不过这件事还真没有表面上看上去那么简单。",
 			typewriter = {
 				speed = 0.05,
@@ -2457,10 +2457,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "你怎么能确定，海洛芬特现在的状态不是她本身实验的一部分呢？",
 			typewriter = {
 				speed = 0.05,
@@ -2484,10 +2484,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "你在好奇麦纪莎没有带人去救援，或者零没有派人前去救援之前，应该首先思考——",
 			typewriter = {
 				speed = 0.05,
@@ -2498,10 +2498,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "海洛芬特为什么没有在更早的时候让迪贝路去找零或者其他人来帮她呢？",
 			typewriter = {
 				speed = 0.05,
@@ -2525,10 +2525,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "是有点头绪了，所以这个问题就当成你的课后作业，回去之后慢慢想吧~",
 			typewriter = {
 				speed = 0.05,
@@ -2552,10 +2552,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_port_chongdong",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 900315,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "才不要呢~我要当也要当教导主任才对~",
 			typewriter = {
 				speed = 0.05,
@@ -2576,28 +2576,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_555",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不等我回复，海伦娜直接结束了通讯。",
-			bgm = "battle-eagleunion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0

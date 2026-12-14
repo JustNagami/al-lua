@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "HONGBAORICHANG3",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "HONGBAORICHANG3",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"各自的春节\n\n<size=45>三 张灯结彩的港区</size>",
@@ -19,16 +19,16 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_127",
 			dir = 1,
 			bgmDelay = 2,
+			bgName = "star_level_bg_127",
 			bgm = "story-china",
 			actor = 399013,
 			nameColor = "#a9f548",
 			say = "这就是…东煌的“春节”…港区都挂满了灯笼…",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -72,8 +72,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_127",
-			actor = 101431,
 			dir = 1,
+			actor = 101431,
 			nameColor = "#a9f548",
 			say = "阿嚏！",
 			dialogShake = {
@@ -94,8 +94,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_127",
-			actor = 399013,
 			dir = 1,
+			actor = 399013,
 			nameColor = "#a9f548",
 			say = "呀啊！？",
 			typewriter = {
@@ -108,8 +108,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -121,8 +121,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_127",
-			actor = 101431,
 			dir = 1,
+			actor = 101431,
 			nameColor = "#a9f548",
 			say = "哇啊！？哦哦…是{namecode:152}呀，嘿嘿，吓到你了吗？",
 			typewriter = {
@@ -154,8 +154,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_127",
-			actor = 101431,
 			dir = 1,
+			actor = 101431,
 			nameColor = "#a9f548",
 			say = "这点高度对我来说根本不算什么哦！嘿嘿，没错，是在帮忙挂灯笼哦！虽然不知道为什么要挂这个！",
 			typewriter = {
@@ -171,8 +171,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_127",
-			actor = 102251,
 			dir = 1,
+			actor = 102251,
 			nameColor = "#a9f548",
 			say = "从东煌那边借衣服的时候不是都跟你说了么？这就都忘啦？",
 			typewriter = {
@@ -188,8 +188,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_127",
-			actor = 101431,
 			dir = 1,
+			actor = 101431,
 			nameColor = "#a9f548",
 			say = "才没忘呢！你看我这就想起来！ 想……呃呃呃……",
 			typewriter = {
@@ -202,8 +202,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -215,8 +215,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_127",
-			actor = 102251,
 			dir = 1,
+			actor = 102251,
 			nameColor = "#a9f548",
 			say = "抱歉啊，{namecode:152}，哈尔西这孩子莽莽撞撞的。就这样还自称小福星呢…",
 			typewriter = {
@@ -248,8 +248,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_127",
-			actor = 101431,
 			dir = 1,
+			actor = 101431,
 			nameColor = "#a9f548",
 			say = "没错，遇到我就能变得幸运哦！",
 			typewriter = {
@@ -265,8 +265,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_127",
-			actor = 102251,
 			dir = 1,
+			actor = 102251,
 			nameColor = "#a9f548",
 			say = "好啦，别太得意了，还有灯笼没挂完呢，我也一起，再加把劲吧",
 			typewriter = {
@@ -295,11 +295,11 @@ return {
 			}
 		},
 		{
-			actor = 101431,
 			side = 2,
 			bgName = "star_level_bg_127",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 101431,
+			nameColor = "#a9f548",
 			say = "真的吗？！嘿嘿，太好啦！",
 			typewriter = {
 				speed = 0.05,
@@ -311,8 +311,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -321,14 +321,14 @@ return {
 			}
 		},
 		{
-			hideOther = true,
 			side = 2,
 			bgName = "bg_night",
 			dir = 1,
+			hideOther = true,
 			say = "港区·商店街",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -417,11 +417,11 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "bg_night",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 312010,
+			nameColor = "#a9f548",
 			say = "呼喵？是金色小球喵！恭喜喵！抽中大奖了喵！",
 			typewriter = {
 				speed = 0.05,
@@ -433,8 +433,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -443,11 +443,11 @@ return {
 			}
 		},
 		{
-			actor = 502020,
 			side = 2,
 			bgName = "bg_night",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 502020,
+			nameColor = "#a9f548",
 			say = "欸？",
 			typewriter = {
 				speed = 0.05,
@@ -459,8 +459,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -485,14 +485,14 @@ return {
 			}
 		},
 		{
-			actor = 502030,
+			hideOther = true,
 			side = 0,
 			bgName = "bg_night",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
-			hideOther = true,
 			actorName = "平海&宁海",
+			actor = 502030,
+			nameColor = "#a9f548",
 			say = "……欸！！？",
 			dialogShake = {
 				speed = 0.09,

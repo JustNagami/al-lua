@@ -1,15 +1,15 @@
 return {
-	id = "W1014",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W1014",
+	skipTip = false,
 	scripts = {
 		{
 			paintingNoise = true,
 			side = 2,
+			dir = 1,
 			actor = 900284,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "分析模块同步中：指挥官，海域中存在尚未回收的压制奖励，建议进行回收作业后再离开。",
 			typewriter = {
 				speed = 0.05,

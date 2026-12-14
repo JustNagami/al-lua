@@ -1,16 +1,16 @@
 return {
-	id = "MAOZIHUODONG6",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "MAOZIHUODONG6",
 	fadein = 1.5,
 	scripts = {
 		{
-			bgm = "bgm-cccp2",
+			say = "在强大的舰炮和航空火力下，舰队正一步步向着塞壬要塞所在的位置推进。",
 			side = 2,
 			bgName = "bg_cccp_6",
 			dir = 1,
-			say = "在强大的舰炮和航空火力下，舰队正一步步向着塞壬要塞所在的位置推进。",
+			bgm = "bgm-cccp2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -21,9 +21,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_cccp_6",
+			dir = 1,
 			say = "虽然随着战线的推进，塞壬也开始表现出更加顽强的抵抗，但目前为止依然没有构成任何威胁。",
 			typewriter = {
 				speed = 0.05,
@@ -38,8 +38,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_cccp_6",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "真是厉害…居然这么快就推进到这里。这里就是之前战斗中推进到的海域最深处了！",
 			typewriter = {
@@ -87,8 +87,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_cccp_6",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "哦呀～要主动承担引路的职责么？",
 			typewriter = {
@@ -104,8 +104,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_cccp_6",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "之后的战斗确实也不适合我们逞强了，那就交给你们了哦，白鹰的骑士们~",
 			typewriter = {
@@ -166,9 +166,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_cccp_6",
+			dir = 1,
 			say = "（况且长期和塞壬进行消耗战的北方联合主力，就算前来支援战斗力恐怕也要打个问号）",
 			typewriter = {
 				speed = 0.05,
@@ -180,9 +180,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_cccp_6",
+			dir = 1,
 			say = "（参加这次作战的都是可靠的同伴，就算不依靠北方联合主力的力量应该也没问题）",
 			typewriter = {
 				speed = 0.05,

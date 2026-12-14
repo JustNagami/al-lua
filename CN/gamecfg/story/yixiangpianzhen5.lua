@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YIXIANGPIANZHEN5",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YIXIANGPIANZHEN5",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"异向偏振\n\n<size=45>五 记录空间</size>",
@@ -17,14 +17,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
-			say = "？？？·？？？",
 			bgm = "story-2",
+			say = "？？？·？？？",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "安克雷奇……？TB？",
 			typewriter = {
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "…………",
 			typewriter = {
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "既然还能自由行动，说明目前链接依然稳定。",
 			typewriter = {
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "现在的情况也许是过量数据在涌出后导致的……",
 			typewriter = {
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "嗯。虽然是一片空无一物的白色空间，姑且还是先探索一下好了——",
 			typewriter = {
@@ -101,8 +101,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "突然，在不远处看到了一扇门。",
 			typewriter = {
@@ -117,8 +117,8 @@ return {
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -126,8 +126,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "门的周围没有任何支撑，就这么安静而突兀地悬停在半空中。",
 			typewriter = {
@@ -136,8 +136,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "门的一旁则是……安克雷奇？",
 			typewriter = {
@@ -149,10 +149,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_1104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "老师…你来了！",
 			painting = {
 				alpha = 0.3,
@@ -160,8 +160,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "这里是……？",
 			typewriter = {
@@ -187,10 +187,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_1104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "安克雷奇…的梦！门里…有……有趣的故事！",
 			painting = {
 				alpha = 0.3,
@@ -202,12 +202,12 @@ return {
 			}
 		},
 		{
-			actor = 199030,
 			side = 2,
 			bgName = "star_level_bg_1104",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 199030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "…想分享给…老师！",
 			painting = {
 				alpha = 0.3,
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "安克雷奇的梦……？",
 			typewriter = {
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "奇怪……原本之前的教室就已经相当于安克雷奇的梦境了。",
 			typewriter = {
@@ -239,8 +239,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "这里难道是梦中的安克雷奇梦到的场景么……？",
 			typewriter = {
@@ -249,8 +249,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "………",
 			typewriter = {
@@ -268,10 +268,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_1104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……嗯！老师…去看看！",
 			painting = {
 				alpha = 0.3,
@@ -279,8 +279,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -293,8 +293,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "安克雷奇指着门，看来是要我推门进去的意思。",
 			typewriter = {
@@ -312,10 +312,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_1104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "安克雷奇…这次…不去！",
 			painting = {
 				alpha = 0.3,
@@ -330,10 +330,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_1104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "老师…第一次来，要分享给…老师……！",
 			painting = {
 				alpha = 0.3,
@@ -345,8 +345,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "既然如此，就去门里看看好了。",
 			typewriter = {
@@ -355,13 +355,13 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_1104",
-			stopbgm = true,
-			say = "……推开门。",
+			nameColor = "#A9F548FF",
 			bgmDelay = 0.5,
 			bgm = "theme-arbitrator-tower",
+			stopbgm = true,
+			say = "……推开门。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -374,8 +374,8 @@ return {
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -383,8 +383,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "不对，准确来说应该是在手触碰到门的一瞬间，大量声音凭空出现在了脑海中。",
 			typewriter = {
@@ -431,8 +431,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			say = "………刚刚的声音究竟是？！",
@@ -447,12 +447,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			side = 2,
+			oldPhoto = true,
 			bgName = "bg_aircraft_future",
 			nameColor = "#a020f0",
 			stopbgm = true,
-			oldPhoto = true,
+			actor = 900332,
 			actorName = "？？",
 			say = "…………",
 			typewriter = {
@@ -461,12 +461,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
-			bgm = "theme-dailyfuture",
 			say = "白色的空间消失了，取而代之的是一间昏暗的房间与一位站立在房间中的女性。",
+			bgm = "theme-dailyfuture",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -487,12 +487,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "？？",
 			say = "别急，别急，我只是一段记录而已。唔……一个有一定自主能力的记录？",
 			painting = {
@@ -505,12 +505,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "？？",
 			say = "嗯，总之让我慢慢说明吧。",
 			painting = {
@@ -523,12 +523,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "？？",
 			say = "首先，关于“我是谁”这个问题。如果你是指这个形象原型的名字的话，她叫安洁（Anzeel）。",
 			painting = {
@@ -541,12 +541,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "？？",
 			say = "至于我，你还是称呼我为「记录播放员」就好。",
 			painting = {
@@ -559,12 +559,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "至于这里的话……这里是由信息构成的空间。",
 			painting = {
@@ -577,12 +577,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "唔……存在于「心智魔方网络」的夹缝之中由信息构成的空间？",
 			painting = {
@@ -595,12 +595,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "这么说你能明白么？如果不明白也没关系，总之这里是不会被探查到的空间。",
 			painting = {
@@ -613,12 +613,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "原本也不应该这么早被你发现的才对……",
 			painting = {
@@ -631,11 +631,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
-			bgName = "bg_aircraft_future",
+			side = 2,
 			oldPhoto = true,
 			dir = 1,
+			bgName = "bg_aircraft_future",
 			say = "……“不该这么早被我发现”？",
 			painting = {
 				alpha = 0.3,
@@ -647,12 +647,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "嗯……怎么说呢……这段记录对于「现在的你」来说还太早了？",
 			painting = {
@@ -665,12 +665,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "你来这里的行为应该算是……速通？卡BUG？",
 			painting = {
@@ -683,12 +683,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "算了……正如安洁一直相信的——“随机性，带来的并不总是坏的结果。”",
 			painting = {
@@ -701,12 +701,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "现在这种状况就当做某种概率允许下的缘分好了。",
 			painting = {
@@ -719,12 +719,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "当然，这个信息空间的存在对于这孩子是绝对无害的。",
 			painting = {
@@ -737,12 +737,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "安克雷奇这孩子……本身就有些不同寻常之处吧。她的不同寻常不是因为这个空间导致的，请你不用担心。",
 			painting = {
@@ -755,12 +755,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "嗯…………让我找找……啊……",
 			painting = {
@@ -773,12 +773,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "……唔…………糟糕。",
 			painting = {
@@ -791,12 +791,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "诶嘿，这个记录里似乎只是加入了过量的情感数据，没有任何能称之为情报的东西！",
 			painting = {
@@ -819,12 +819,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "安洁在制作我的时候，应该只是想在某个时刻某个地点让你再见她一面……这种感觉？",
 			painting = {
@@ -837,12 +837,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "不对……这段情感数据实在是过于模糊。",
 			painting = {
@@ -855,12 +855,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "好像解析成只是想让某个时刻某个地点的你能够再见她一面好像也对……？",
 			painting = {
@@ -873,12 +873,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "……也许安洁这个形象本身，就是她希望通过这段记录传达给你的。",
 			painting = {
@@ -891,12 +891,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "她希望……你能记住她，即便你已经什么都不记得，变得不再是你了。",
 			painting = {
@@ -909,12 +909,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "具体我也不是很清楚……毕竟我只是一个记录播放员。",
 			painting = {
@@ -927,11 +927,11 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			side = 2,
+			oldPhoto = true,
 			bgName = "bg_aircraft_future",
-			nameColor = "#A9F548FF",
 			dir = 1,
+			nameColor = "#A9F548FF",
 			say = "…………",
 			painting = {
 				alpha = 0.3,
@@ -949,12 +949,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "不知道，我没办法给你记录之中不存在的信息。",
 			painting = {
@@ -967,12 +967,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "虽然我看上去是有情感能思考的，但这不过是伪装而已。",
 			painting = {
@@ -985,12 +985,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "我的本质只是一个按照指令行事的程序而已。",
 			painting = {
@@ -1003,15 +1003,15 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
+			nameColor = "#a020f0",
 			side = 2,
-			bgName = "bg_aircraft_future",
-			stopbgm = true,
+			oldPhoto = true,
 			dir = 1,
-			actorName = "记录播放员",
+			stopbgm = true,
+			bgName = "bg_aircraft_future",
 			bgm = "theme-threat-typeV",
 			actor = 900332,
-			nameColor = "#a020f0",
+			actorName = "记录播放员",
 			say = "等等…………有东西正在接近这里。",
 			painting = {
 				alpha = 0.3,
@@ -1023,8 +1023,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1033,12 +1033,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
-			bgName = "bg_aircraft_future",
+			side = 2,
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			bgName = "bg_aircraft_future",
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "你被人盯上了，有什么东西跟着你过来了！",
 			painting = {
@@ -1047,8 +1047,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1067,9 +1067,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
+			side = 2,
 			oldPhoto = true,
 			say = "你是指什么……？TB么？",
 			typewriter = {
@@ -1084,8 +1084,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			say = "TB确实是在进入这里之后一直跟我同步连接着的，不过刚刚开始就没反应了。",
@@ -1095,8 +1095,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			say = "而且你不是说这里是不会被探查到的空间么？",
@@ -1106,12 +1106,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "………………………………",
 			painting = {
@@ -1124,12 +1124,12 @@ return {
 			}
 		},
 		{
-			actor = 900332,
 			nameColor = "#a020f0",
+			side = 2,
 			bgName = "bg_aircraft_future",
 			oldPhoto = true,
 			dir = 1,
-			side = 2,
+			actor = 900332,
 			actorName = "记录播放员",
 			say = "警告：监测到第V类威胁正在接近，根据安全协议，本记录空间即将自我销毁。",
 			painting = {
@@ -1144,11 +1144,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_1104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_1104",
 			actor = 199030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "老师！",
 			painting = {
 				alpha = 0.3,
@@ -1160,8 +1160,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1194,10 +1194,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_1104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 199030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "快…跟我离开这里！",
 			painting = {
 				alpha = 0.3,
@@ -1209,8 +1209,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1219,9 +1219,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
+			side = 2,
 			say = "四周再次归于一片白光之中，安克雷奇也凭空出现在我前方不远处。",
 			typewriter = {
 				speed = 0.05,
@@ -1235,8 +1235,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "不过，在手指触碰到飞奔而来的安克雷奇之前，前所未有的眩晕感挤占了我的脑海。",
 			typewriter = {
@@ -1245,8 +1245,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "高亢的嗡鸣声仿佛在我的每一个脑细胞中啸叫，知觉正被迅速地抽离我的躯体。",
 			typewriter = {
@@ -1257,11 +1257,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_1104",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_1104",
 			actor = 199030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "老师…！小心…！不要…！！！",
 			painting = {
 				alpha = 0.3,
@@ -1273,8 +1273,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1289,9 +1289,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
+			side = 2,
 			say = "…………",
 			typewriter = {
 				speed = 0.05,
@@ -1305,8 +1305,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			say = "又是……失重的感觉……",
 			typewriter = {

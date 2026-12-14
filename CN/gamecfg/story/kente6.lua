@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "KENTE6",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "KENTE6",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"GO！肯特选手！\n\n<size=45>六 黑夜里的光！ </size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "夜深了，总算在跨天之前把报告处理到只剩下最后一份了。",
 			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
+			say = "夜深了，总算在跨天之前把报告处理到只剩下最后一份了。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -50,9 +50,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "就在准备动手解决时，突然发现，文件少了一张。…难道是那时候——",
 			typewriter = {
 				speed = 0.05,
@@ -64,11 +64,11 @@ return {
 			}
 		},
 		{
-			actor = 203030,
 			side = 2,
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 203030,
+			nameColor = "#a9f548",
 			say = "——那我就按你说的先去休息啦！指挥官今天也辛苦了！",
 			effects = {
 				{
@@ -86,8 +86,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -96,11 +96,11 @@ return {
 			}
 		},
 		{
-			actor = 203030,
 			side = 2,
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 203030,
+			nameColor = "#a9f548",
 			say = "啊！相关的文件已经按你吩咐的都归档收好了！晚安啦——",
 			effects = {
 				{
@@ -118,9 +118,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "…缺少的部分，大概是混在其他文件里被归档了吧。",
 			effects = {
 				{
@@ -138,9 +138,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "快速翻了下文件柜，依然没能找到需要的那份文件。",
 			typewriter = {
 				speed = 0.05,
@@ -152,9 +152,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "姑且是今天必须完成的工作…还是去找她问问吧。",
 			typewriter = {
 				speed = 0.05,
@@ -166,11 +166,11 @@ return {
 			}
 		},
 		{
-			actor = 203030,
 			side = 2,
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 203030,
+			nameColor = "#a9f548",
 			say = "――下次再来聊关于老虎的话题吧！",
 			effects = {
 				{
@@ -188,8 +188,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -198,9 +198,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "脑海里突然闪过救小猫时肯特的话。",
 			effects = {
 				{
@@ -218,9 +218,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "她不会真在房间里养了只老虎吧…怀着忐忑的心情来到了肯特的房门前。",
 			typewriter = {
 				speed = 0.05,
@@ -232,13 +232,13 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
 			bgName = "bg_night",
+			side = 2,
+			dir = 1,
 			say = "轻轻敲了敲肯特的房门。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -263,8 +263,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "……没有反应。试着旋了下把手，没想到居然很轻松地就打开了房门。",
 			typewriter = {
@@ -277,8 +277,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "也太没防备了…试着在房间外面喊喊她吧……",
 			typewriter = {
@@ -307,8 +307,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "很快，从房间里传来了肯特带着睡意的声音。总算松了口气，走进房间找起了她的位置。",
 			typewriter = {
@@ -321,11 +321,11 @@ return {
 			}
 		},
 		{
-			actor = 203030,
 			side = 2,
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 203030,
+			nameColor = "#a9f548",
 			say = "……怎么了吗？这么晚了还来喊我…呼……",
 			typewriter = {
 				speed = 0.05,
@@ -337,8 +337,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 1,
 					x = 30,
@@ -347,8 +347,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "一边说明情况，一边在墙上想摸到电灯开关，不过却一直没摸到。",
 			typewriter = {
@@ -361,11 +361,11 @@ return {
 			}
 		},
 		{
-			actor = 203030,
 			side = 2,
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 203030,
+			nameColor = "#a9f548",
 			say = "啊，房间里唯一的灯光就是现在床边的台灯。你等一下哦――",
 			typewriter = {
 				speed = 0.05,
@@ -377,8 +377,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.5,
 					x = 0,
@@ -387,9 +387,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_night",
+			dir = 1,
 			say = "话音刚落，房间深处亮起了一盏小灯――",
 			typewriter = {
 				speed = 0.05,
@@ -401,9 +401,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_night",
+			dir = 1,
 			say = "――？！！",
 			dialogShake = {
 				speed = 0.09,
@@ -420,11 +420,11 @@ return {
 			}
 		},
 		{
-			actor = 203030,
 			side = 2,
 			bgName = "bg_night",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 203030,
+			nameColor = "#a9f548",
 			say = "Wow！指、指挥官，干嘛突然叫那么大声？！",
 			typewriter = {
 				speed = 0.05,
@@ -436,8 +436,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -446,9 +446,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_night",
+			dir = 1,
 			say = "灯光的照耀下，显现出的是粗糙的毛皮，巨大的獠牙，还有一双锐利的眼瞳。",
 			typewriter = {
 				speed = 0.05,
@@ -460,9 +460,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_night",
+			dir = 1,
 			say = "怎么看都是——一只老虎！",
 			typewriter = {
 				speed = 0.05,
@@ -474,11 +474,11 @@ return {
 			}
 		},
 		{
-			actor = 203030,
 			side = 2,
 			bgName = "bg_night",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 203030,
+			nameColor = "#a9f548",
 			say = "Wait！别激动！肯特选手在这里！",
 			typewriter = {
 				speed = 0.05,
@@ -490,8 +490,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -516,9 +516,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_night",
+			dir = 1,
 			say = "肯特似乎终于反应过来，从恐怖的”老虎”身后探出头来，开始解释起来。",
 			typewriter = {
 				speed = 0.05,
@@ -562,9 +562,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_night",
+			dir = 1,
 			say = "房间的幽暗使得这只“老虎”更平添了几分逼真和魄力……",
 			typewriter = {
 				speed = 0.05,

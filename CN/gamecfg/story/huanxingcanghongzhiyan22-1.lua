@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
+			bgm = "theme-nagato-meta",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在{namecode:74:长门}的引导下，一行人在奈落中前进着。",
-			bgm = "theme-nagato-meta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_1",
 			hidePaintObj = true,
 			say = "一路之上陆续有敌人来袭。不过不等{namecode:180:霞}与{namecode:39:神通}出手，这些敌人就被{namecode:74:长门}随手消灭了。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_canghongzhiyan_1",
 			hidePaintObj = true,
 			say = "相比于敌人，一路之上对于{namecode:74:长门}干扰最多的，反而是时不时从奈落之中感受到的执念。",
@@ -55,26 +55,26 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "天城（伪物）",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			nameColor = "#FF9B93",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "必须要让姐姐复活……",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -86,13 +86,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "天城（伪物）",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "天城（伪物）",
+			hidePaintObj = true,
 			say = "只有姐姐才是最适合领导重樱前进之人。",
 			typewriter = {
 				speed = 0.05,
@@ -100,13 +100,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "天城（伪物）",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "天城（伪物）",
+			hidePaintObj = true,
 			say = "谁都不能阻止我，就算是姐姐……你也不行。",
 			typewriter = {
 				speed = 0.05,
@@ -129,30 +129,30 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "天城（伪物）",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "天城（伪物）",
+			hidePaintObj = true,
 			say = "万事万物，有因必有果，有果必有因。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -160,13 +160,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "天城（伪物）",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "天城（伪物）",
+			hidePaintObj = true,
 			say = "伪物为果，真物为因。果在，因成。",
 			typewriter = {
 				speed = 0.05,
@@ -204,30 +204,30 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "天城（伪物）",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "天城（伪物）",
+			hidePaintObj = true,
 			say = "同样的相貌，同样的性格，同样的记忆，同样的行事方式。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -235,13 +235,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "天城（伪物）",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "天城（伪物）",
+			hidePaintObj = true,
 			say = "我不就是姐姐么？",
 			typewriter = {
 				speed = 0.05,
@@ -249,13 +249,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "天城（伪物）",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "天城（伪物）",
+			hidePaintObj = true,
 			say = "姐姐的过去虽有定论，可是姐姐的将来却可以由我来书写……",
 			typewriter = {
 				speed = 0.05,
@@ -263,13 +263,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "天城（伪物）",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "天城（伪物）",
+			hidePaintObj = true,
 			say = "没错，我就是{namecode:161:天城}……",
 			typewriter = {
 				speed = 0.05,
@@ -277,13 +277,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "天城（伪物）",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "天城（伪物）",
+			hidePaintObj = true,
 			say = "我是{namecode:161:天城}，{namecode:91:赤城}的姐姐，最适合领导重樱前进之人……",
 			typewriter = {
 				speed = 0.05,
@@ -306,30 +306,30 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "天城（伪物）",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "天城（伪物）",
+			hidePaintObj = true,
 			say = "重樱需要真正的领导者，而我需要为姐姐的出场创造一个合适的契机。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -337,13 +337,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			nameColor = "#FF9B93",
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "天城（伪物）",
+			bgName = "bg_canghongzhiyan_1",
 			oldPhoto = true,
+			actor = 900445,
+			actorName = "天城（伪物）",
+			hidePaintObj = true,
 			say = "因此……奈落，尽情地吞噬吧。",
 			typewriter = {
 				speed = 0.05,
@@ -351,13 +351,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = true,
 			oldPhoto = true,
-			say = "轰————！",
 			soundeffect = "event:/battle/boom2",
+			hidePaintObj = true,
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -420,28 +420,28 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
+			bgName = "bg_canghongzhiyan_1",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "（并非{namecode:91:赤城}操控伪物为自己执行仪式……而是伪物反过来操控{namecode:91:赤城}执行了仪式。）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -452,10 +452,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "（{namecode:91:赤城}谋算多年，到头来，竟是被自己心中执念所化之物玩弄于股掌之间……）",
 			typewriter = {
 				speed = 0.05,
@@ -466,10 +466,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "（……谋人者，终被人谋。）",
 			typewriter = {
 				speed = 0.05,
@@ -480,10 +480,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "（……欸。）",
 			typewriter = {
 				speed = 0.05,
@@ -491,12 +491,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_1",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -571,10 +571,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "也因此，其已自知无法逃脱了。",
 			typewriter = {
 				speed = 0.05,
@@ -585,10 +585,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_canghongzhiyan_1",
-			hidePaintObj = false,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705060,
+			nameColor = "#FFC960",
+			hidePaintObj = false,
 			say = "……差不多，也该现身了吧",
 			typewriter = {
 				speed = 0.05,

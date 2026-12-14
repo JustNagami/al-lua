@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_558",
+			bgm = "battle-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "平心而论，此处的防御任务并不困难，尤其是在有了黑日的帮助后。",
-			bgm = "battle-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "倒不如说，这是一个近距离调查黑境性质的好机会。",
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "多亏克莱蒙梭有先见之明地在审判号上设置了实验室模块，我们因此收集了不少有效样本。",
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_558",
 			hidePaintObj = true,
 			say = "至于分析工作……虽然我们此行没有科研人员同行，但是——",
@@ -67,9 +67,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_558",
 			factiontag = "构建之庭",
 			dir = 1,
+			bgName = "star_level_bg_558",
 			paintingNoise = true,
 			actor = 9702020,
 			nameColor = "#C3ABFF",
@@ -80,17 +80,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -307,28 +307,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_557",
+			bgm = "theme-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "两日后，{namecode:468:易北}·META准时带来了援军，我们则还给她了一条净化完毕的防线。",
-			bgm = "theme-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -336,8 +336,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_557",
 			hidePaintObj = true,
 			say = "之后，我们继续踏上了前往勃兰登堡的旅途。",
@@ -347,9 +347,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "storymap_lianhediguo",
+			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "兰斯市——",
 			typewriter = {
@@ -357,17 +357,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -381,10 +381,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "科隆市——",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "科隆市——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -398,10 +398,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "美因茨市——",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "美因茨市——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -416,10 +416,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "马格德堡市——",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "马格德堡市——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -435,10 +435,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "勃兰登堡——",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "勃兰登堡——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -455,28 +455,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_305",
+			bgm = "battle-hrr",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在离开兰斯市的第二站，抵达美因茨市时，我们遭遇了一队排场豪华的迎接仪式。",
-			bgm = "battle-hrr",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -484,11 +484,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "一路上不停听到你们的名字，终于见面了呢。",
@@ -513,8 +513,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			hidePaintObj = true,
 			say = "在繁花的簇拥下，我见到了那位与记忆中相似，但气质截然不同的少女。",
@@ -606,11 +606,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "这里不是说话的地方，等之后回大教堂吧。",
@@ -620,11 +620,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "而且，我还是有感到意外的事哦，",
@@ -634,11 +634,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "在拿到你们的名单后，我一度以为{namecode:479:美因茨}才是我召唤的“登临者”。",
@@ -704,11 +704,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "她们都是舰船，做到这些是理所当然的。",
@@ -748,11 +748,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "我在大教堂中已经准备好了仪式。",
@@ -762,11 +762,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "根据圣印盟书，选侯之位除了通过顺位继承外，还有一个方式——选侯认证仪式。",
@@ -776,11 +776,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "通过仪式认证的舰船也可以成为选侯，数量甚至可以突破七位。",
@@ -790,11 +790,11 @@ return {
 			}
 		},
 		{
-			actor = 9702100,
 			side = 2,
 			bgName = "star_level_bg_305",
 			factiontag = "神圣联合帝国",
 			dir = 1,
+			actor = 9702100,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "当然，执行这个仪式的前提和圣座降临仪式相同——必须由“登临者”协助完成。",

@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "luck",
-				number = 1
+				number = 1,
+				attr = "luck"
 			}
 		}
 	},
@@ -21,8 +21,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "luck",
-					number = 1
+					number = 1,
+					attr = "luck"
 				}
 			}
 		}
@@ -36,8 +36,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "luck",
-					number = 1
+					number = 1,
+					attr = "luck"
 				}
 			}
 		}
@@ -51,8 +51,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "luck",
-					number = 1
+					number = 1,
+					attr = "luck"
 				}
 			}
 		}
@@ -66,8 +66,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "luck",
-					number = 1
+					number = 1,
+					attr = "luck"
 				}
 			}
 		}
@@ -81,8 +81,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "luck",
-					number = 1
+					number = 1,
+					attr = "luck"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "luck",
-					number = 1
+					number = 1,
+					attr = "luck"
 				}
 			}
 		}
@@ -111,8 +111,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "luck",
-					number = 1
+					number = 1,
+					attr = "luck"
 				}
 			}
 		}
@@ -126,8 +126,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "luck",
-					number = 1
+					number = 1,
+					attr = "luck"
 				}
 			}
 		}
@@ -141,8 +141,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "luck",
-					number = 1
+					number = 1,
+					attr = "luck"
 				}
 			}
 		}
@@ -156,20 +156,20 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "luck",
-					number = 1
+					number = 1,
+					attr = "luck"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 9,
-	color = "blue",
+	name = "",
+	init_effect = "",
+	id = 150803,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150803,
+	color = "blue",
 	icon = 150800,
 	last_effect = ""
 }

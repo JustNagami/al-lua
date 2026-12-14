@@ -7,9 +7,9 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
+				nationality = 4,
 				buff_id = 151371,
 				isBuffStackByCheckTarget = true,
-				nationality = 4,
 				check_target = {
 					"TargetNationalityFriendly",
 					"TargetShipTypeFriendly"
@@ -43,12 +43,12 @@ return {
 	desc_get = "",
 	name = "狼群战术-U552",
 	init_effect = "",
+	id = 151370,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151370,
+	color = "red",
 	icon = 151370,
 	last_effect = ""
 }

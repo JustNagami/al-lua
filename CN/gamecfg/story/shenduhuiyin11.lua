@@ -1,9 +1,9 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "SHENDUHUIYIN11",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "SHENDUHUIYIN11",
 	fadein = 1.5,
 	scripts = {
 		{
@@ -38,10 +38,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_underwater",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 718010,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "干得漂亮！灵敏，接下来开始回收任务。",
 			typewriter = {
 				speed = 0.05,
@@ -56,10 +56,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_underwater",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 701090,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "收到~机械臂正在释放中——",
 			typewriter = {
 				speed = 0.05,
@@ -74,10 +74,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_underwater",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 701090,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "哇啊！这个设备居然是从鱼雷发射管发射出去的哎，好酷！",
 			typewriter = {
 				speed = 0.05,
@@ -89,8 +89,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -102,10 +102,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_underwater",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 701090,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "样本回收任务开始，预计十五分钟内完成回收！",
 			typewriter = {
 				speed = 0.05,
@@ -120,10 +120,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_underwater",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 718010,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "很好。接下来就是同步任务……",
 			typewriter = {
 				speed = 0.05,
@@ -135,12 +135,12 @@ return {
 			}
 		},
 		{
-			actor = 718010,
 			side = 2,
 			bgName = "bg_underwater",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 718010,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "操作手册上说最好有一个人协助。阿尔汉格尔斯克，你会操作科学仪器么？",
 			typewriter = {
 				speed = 0.05,
@@ -152,12 +152,12 @@ return {
 			}
 		},
 		{
-			actor = 705060,
 			side = 2,
 			bgName = "bg_underwater",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 705060,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "如果有详细说明书的话没问题哦，交给我吧。",
 			typewriter = {
 				speed = 0.05,
@@ -172,10 +172,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_underwater",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 718010,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "那我就跟阿尔汉格尔斯克一起去科研舱好好研究一下那个“同步装置”了。",
 			typewriter = {
 				speed = 0.05,
@@ -190,10 +190,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_underwater",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 718010,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "在我们执行“同步”任务期间，灵敏负责驾驶，基辅负责警戒，指挥权就暂时交给伏尔加。",
 			typewriter = {
 				speed = 0.05,
@@ -205,12 +205,12 @@ return {
 			}
 		},
 		{
-			actor = 707010,
 			side = 2,
 			bgName = "bg_underwater",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 707010,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "没问题，这里就交给我们吧~科研仪器大概都是些十分精密的设备，要小心操作哦。",
 			typewriter = {
 				speed = 0.05,
@@ -225,10 +225,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_underwater",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 718010,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "了解————",
 			typewriter = {
 				speed = 0.05,
@@ -240,13 +240,13 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
 			bgName = "bg_deepecho_4",
+			side = 2,
+			dir = 1,
 			say = "苏丽珂号·科研舱",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -271,9 +271,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_deepecho_4",
+			dir = 1,
 			say = "大量的仪器，巨大的屏幕，无数的按钮，以及充满科技感的座椅，这是苏丽珂号科研舱给人的第一印象。",
 			typewriter = {
 				speed = 0.05,
@@ -285,9 +285,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_deepecho_4",
+			dir = 1,
 			say = "在阿尔汉格尔斯克的注视下，喀琅施塔得坐上了“同步装置”。",
 			typewriter = {
 				speed = 0.05,
@@ -299,12 +299,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_deepecho_4",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "阿尔汉格尔斯克",
+			hidePaintObj = true,
 			say = "简直就像某个宇宙飞船的驾驶舱呢。",
 			typewriter = {
 				speed = 0.05,
@@ -316,12 +316,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_deepecho_4",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "喀琅施塔得",
+			hidePaintObj = true,
 			say = "你是这么觉得的么？我倒是觉得更像某种改良过的审讯室座椅……",
 			typewriter = {
 				speed = 0.05,
@@ -333,12 +333,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_deepecho_4",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "阿尔汉格尔斯克",
+			hidePaintObj = true,
 			say = "现在坐在上面的可不是我，是你自己哦，还是选个好点的比喻吧。",
 			typewriter = {
 				speed = 0.05,
@@ -350,12 +350,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_deepecho_4",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "喀琅施塔得",
+			hidePaintObj = true,
 			say = "第一印象这种东西跟理性无关嘛。而且相比宇航员座椅，我觉得审讯室座椅可能还会略微亲近一点点。",
 			typewriter = {
 				speed = 0.05,
@@ -367,12 +367,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_deepecho_4",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "阿尔汉格尔斯克",
+			hidePaintObj = true,
 			say = "诶……你开心就好。",
 			typewriter = {
 				speed = 0.05,
@@ -384,12 +384,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_deepecho_4",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "喀琅施塔得",
+			hidePaintObj = true,
 			say = "能给我来杯伏特加么？",
 			typewriter = {
 				speed = 0.05,
@@ -401,12 +401,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_deepecho_4",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "阿尔汉格尔斯克",
+			hidePaintObj = true,
 			say = "……你不会真的想喝吧？",
 			typewriter = {
 				speed = 0.05,
@@ -418,12 +418,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_deepecho_4",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "阿尔汉格尔斯克",
+			hidePaintObj = true,
 			say = "任务中禁止饮酒？我要记在航行日志里了哦？",
 			typewriter = {
 				speed = 0.05,
@@ -435,12 +435,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_deepecho_4",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "喀琅施塔得",
+			hidePaintObj = true,
 			say = "别别别，我就是想活跃一下气氛而已啊！这个科研舱里的嗡嗡声实在让人静不下来。",
 			typewriter = {
 				speed = 0.05,
@@ -452,12 +452,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_deepecho_4",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "阿尔汉格尔斯克",
+			hidePaintObj = true,
 			say = "那我要是说“没问题，这就给你拿一杯来呢？”",
 			typewriter = {
 				speed = 0.05,
@@ -469,12 +469,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_deepecho_4",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "喀琅施塔得",
+			hidePaintObj = true,
 			say = "那就……拿都拿来了，把喝下去这件事本身当成活跃气氛！",
 			typewriter = {
 				speed = 0.05,
@@ -486,12 +486,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_deepecho_4",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "灵敏",
+			hidePaintObj = true,
 			say = "喀琅施塔得，样本回收完毕，可以进行下一步操作了！",
 			typewriter = {
 				speed = 0.05,
@@ -503,12 +503,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_deepecho_4",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "喀琅施塔得",
+			hidePaintObj = true,
 			say = "了解~那我也把这个巨大的头盔带上吧，接下来的操作就拜托你了哦。",
 			typewriter = {
 				speed = 0.05,
@@ -520,12 +520,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_deepecho_4",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "阿尔汉格尔斯克",
+			hidePaintObj = true,
 			say = "没问题。现在开始最终检查————嗯，各模块运行正常，已经检测到样本到位。",
 			typewriter = {
 				speed = 0.05,
@@ -537,12 +537,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_deepecho_4",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "阿尔汉格尔斯克",
+			hidePaintObj = true,
 			say = "那么3——2——1————————设备启动！",
 			typewriter = {
 				speed = 0.05,

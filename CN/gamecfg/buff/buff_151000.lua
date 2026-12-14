@@ -23,8 +23,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 2,
-				skill_id = 151001,
 				target = "TargetSelf",
+				skill_id = 151001,
 				check_target = {
 					"TargetPlayerVanguardFleet"
 				}
@@ -54,12 +54,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151000,
 	time = 0.5,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151000,
+	color = "red",
 	icon = 151000,
 	last_effect = ""
 }

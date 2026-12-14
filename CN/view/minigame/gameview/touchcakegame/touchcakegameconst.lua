@@ -181,28 +181,28 @@ this.prop_data = {
 	{
 		score = 0,
 		dizzi = 1,
-		type = 1,
 		spine = true,
+		type = 1,
 		id = 1
 	},
 	{
 		score = 0,
 		dizzi = 1,
-		type = 2,
 		spine = true,
+		type = 2,
 		id = 2
 	},
 	{
 		score = 0,
 		dizzi = 1,
-		type = 3,
 		spine = true,
+		type = 3,
 		id = 3
 	},
 	{
 		score = 0,
-		type = 4,
 		spine = true,
+		type = 4,
 		id = 4,
 		boom = 3
 	},

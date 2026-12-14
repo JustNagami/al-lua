@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "theme-weimu",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -28,19 +28,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_tianqiong_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_tianqiong_1",
 			say = "果然，就像大黄蜂·META从来没有真正见过姐姐企业一样。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "这个世界中也没人越过战争协议真正见到过理事会成员。",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "看来就算是仲裁机关直接控制的实验场，某些限制依然是无法突破的。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "还好，「银狐」女士那边进展顺利。",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tianqiong_1",
 			hidePaintObj = true,
 			say = "在重新激活了战争协议-玉轮后，我们联系到了本次越界实验的监督员——仲裁者·恩普雷斯·III。",
@@ -92,30 +92,30 @@ return {
 			}
 		},
 		{
-			actor = 900191,
-			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "今天的意外真是一个接着一个……",
 			bgm = "theme-uc",
+			actor = 900191,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "今天的意外真是一个接着一个……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -156,11 +156,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你们的变化还真是大……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -170,11 +170,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "昔日用来配合舰船作战的安蒂克丝系统，如今已经成长到了如此的地步……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -184,11 +184,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "理事会为你们骄傲。",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "理事会为你们骄傲。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -211,11 +211,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "好了，现在言归正传，我的权限识别看来是没问题的？",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "好了，现在言归正传，我的权限识别看来是没问题的？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -238,11 +238,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "那「神秘人」的权限呢？",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "那「神秘人」的权限呢？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -304,11 +304,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "我明白了，那我现在的权限能做到什么程度？",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "我明白了，那我现在的权限能做到什么程度？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -318,11 +318,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "我想理事会在最后……一定对这些权限做出过限制吧。",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "我想理事会在最后……一定对这些权限做出过限制吧。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -358,11 +358,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵……避免一切干扰到「审判者」计划的可能么……真像是他们能做出来的事。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -372,11 +372,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
+			hideRecordIco = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "说一下现状吧，你们的实验失控到什么程度了？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -386,11 +386,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "我们想要保住实验场θ，有可行方案么？",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "我们想要保住实验场θ，有可行方案么？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -660,11 +660,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "哦？我所需要的补给应该超过这个模拟世界的科技等级了吧。",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "哦？我所需要的补给应该超过这个模拟世界的科技等级了吧。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -713,11 +713,11 @@ return {
 			portrait = 900403,
 			side = 2,
 			bgName = "bg_tianqiong_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "……谢谢你们。",
 			hideRecordIco = true,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "……谢谢你们。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -737,28 +737,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
+			bgm = "theme-weimu",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "与安蒂克丝的会议结束后，我开始统计可用的力量，为接下来的防御战做准备。",
-			bgm = "theme-weimu",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -766,8 +766,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "这时，一个出人意料的组合找到了我。",
@@ -777,29 +777,29 @@ return {
 			}
 		},
 		{
-			actor = 900072,
 			nameColor = "#FFC960",
-			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			actorName = "企业·META",
 			side = 2,
+			bgName = "star_level_bg_306",
+			actor = 900072,
+			actorName = "企业·META",
+			hidePaintObj = true,
 			say = "……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -833,8 +833,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "竟然是约克城、企业和大黄蜂。",
@@ -922,8 +922,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "企业头也不回地离开了。",
@@ -936,10 +936,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "呵呵……越来越不坦率了。",
 			typewriter = {
 				speed = 0.05,
@@ -989,10 +989,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "不过我可以依靠「构建之庭」的力量将大家稳定在重塑状态。",
 			typewriter = {
 				speed = 0.05,
@@ -1003,10 +1003,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "唔……除了罗德尼·META外，我们所有人都是可以正常战斗的。",
 			typewriter = {
 				speed = 0.05,
@@ -1030,10 +1030,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "哼哼~不是的哦，单方面的依靠怎么能叫合作呢？",
 			typewriter = {
 				speed = 0.05,
@@ -1057,10 +1057,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "你曾经见过与梦境的休息间类似的地方吧？",
 			typewriter = {
 				speed = 0.05,
@@ -1084,10 +1084,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#C3ABFF",
 			actor = 900316,
+			nameColor = "#C3ABFF",
+			hidePaintObj = true,
 			say = "唔……也可以是我们的组织名？如果一定要有一个名字的话。",
 			typewriter = {
 				speed = 0.05,
@@ -1124,10 +1124,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "啊……我是想说，接下来在安克雷奇附近要有一场大战了对吧？",
 			typewriter = {
 				speed = 0.05,
@@ -1138,10 +1138,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "我们是理事会特遣舰队，所以应该听理事会的……也就是就现状而言，应该听「银狐」女士的。",
 			typewriter = {
 				speed = 0.05,
@@ -1152,10 +1152,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707060,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "然后「银狐」女士让我们全都听你指挥……",
 			typewriter = {
 				speed = 0.05,

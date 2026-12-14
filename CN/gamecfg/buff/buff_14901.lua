@@ -13,8 +13,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "injureRatioByCannon",
-				number = -0.005
+				number = -0.005,
+				attr = "injureRatioByCannon"
 			}
 		}
 	},
@@ -26,8 +26,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.005
+					number = -0.005,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -40,8 +40,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.061
+					number = -0.061,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -54,8 +54,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.072
+					number = -0.072,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -68,8 +68,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.083
+					number = -0.083,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -82,8 +82,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.094
+					number = -0.094,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.105
+					number = -0.105,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -110,8 +110,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.116
+					number = -0.116,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -124,8 +124,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.127
+					number = -0.127,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -138,8 +138,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.138
+					number = -0.138,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
@@ -152,15 +152,15 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "injureRatioByCannon",
-					number = -0.15
+					number = -0.15,
+					attr = "injureRatioByCannon"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufablue",
+	time = 0,
 	picture = "",
 	desc = "属性提升",
 	stack = 1,

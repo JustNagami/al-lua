@@ -1,20 +1,20 @@
 return {
-	id = "GWORLD103F",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "GWORLD103F",
 	skipTip = false,
 	fadein = 1.5,
 	scripts = {
 		{
 			paintingNoise = true,
 			side = 2,
+			voice = "event:/tb/8/tb-8",
+			dir = 1,
 			bgm = "level02",
 			actor = 900284,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "系统界面中的黄色区域代表海域中可进行进一步情报分析的地方，点击对应区域即可执行分析进程。",
-			voice = "event:/tb/8/tb-8",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -28,8 +28,8 @@ return {
 			actor = 900284,
 			nameColor = "#a9f548",
 			side = 2,
-			paintingNoise = true,
 			dir = 1,
+			paintingNoise = true,
 			say = "敌人的详细信息、隐藏的物资点、或者海域中隐藏的其他秘密，分析模块将会整合战役级的侦查力量获取最大限度的情报。",
 			typewriter = {
 				speed = 0.05,
@@ -44,8 +44,8 @@ return {
 			actor = 900284,
 			nameColor = "#a9f548",
 			side = 2,
-			paintingNoise = true,
 			dir = 1,
+			paintingNoise = true,
 			say = "引导指令已确认：指挥官，请对敌方舰队使用分析模块吧。",
 			typewriter = {
 				speed = 0.05,

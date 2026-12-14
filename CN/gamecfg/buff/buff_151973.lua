@@ -297,12 +297,12 @@ return {
 	desc_get = "",
 	name = "鱼雷连射",
 	init_effect = "",
+	id = 151973,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151973,
+	color = "red",
 	icon = 151970,
 	last_effect = ""
 }

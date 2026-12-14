@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DGIFTFEEDBACK1404",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DGIFTFEEDBACK1404",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 49905,
-			say = "呵呵~{dorm3d}很清楚我的喜好嘛！~",
 			voice = "event:/dorm/drom3d_aegir_gift1_voice1/drom3d_aegir_gift1_voice1",
+			actorName = 49905,
+			nameColor = "#FFFFFF",
+			say = "呵呵~{dorm3d}很清楚我的喜好嘛！~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -47,10 +47,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#FFFFFF",
-			actorName = 49905,
-			say = "既然送我如此精致的酒杯，那今天就用这杯子开怀畅饮吧~",
 			voice = "event:/dorm/drom3d_aegir_gift1_voice2/drom3d_aegir_gift1_voice2",
+			actorName = 49905,
+			nameColor = "#FFFFFF",
+			say = "既然送我如此精致的酒杯，那今天就用这杯子开怀畅饮吧~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

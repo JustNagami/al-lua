@@ -1,13 +1,13 @@
 return {
-	id = "WORLD507B",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD507B",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "这一片塞壬残骸还在燃烧，看起来刚被摧毁不久。",
 			typewriter = {
 				speed = 0.05,

@@ -3,8 +3,8 @@ return {
 	mode = 2,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			say = "在岛上探险时迷失了道路，不知走到了森林深处的哪片角落。",
 			typewriter = {
 				speed = 0.05,
@@ -12,8 +12,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			say = "在这里，似乎生长着许多颜色怪异的巨大发光蘑菇。你决定——",
 			typewriter = {
 				speed = 0.05,

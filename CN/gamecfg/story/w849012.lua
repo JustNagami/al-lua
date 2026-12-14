@@ -1,12 +1,12 @@
 return {
-	id = "W849012",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W849012",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "因为黄色区域被重复触发，舰队回到了起始点。",
 			typewriter = {
 				speed = 0.05,

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_598",
+			bgm = "theme-tempest-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "就这样又过了大半天，直到午夜时分，岛屿的轮廓终于缓缓出现在水平线上。",
-			bgm = "theme-tempest-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,11 +33,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "star_level_bg_598",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "团长，能看到陆地啦~！",
@@ -49,9 +49,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			bgName = "bg_jufengv3_1",
 			actor = 9600150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -61,17 +61,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -79,11 +79,11 @@ return {
 			}
 		},
 		{
-			actor = 9600150,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600150,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我是复仇女王船团的皇家詹姆斯号，前方舰队报上名来~！",
@@ -93,8 +93,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "在众人发现岛屿的同时，一艘早已等候在此的战舰也发现了飓风船团一行人。",
@@ -104,11 +104,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我是飓风船团的皇家财富号，应复仇女王船团的邀请前来拜访自由群岛。",
@@ -193,27 +193,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_162",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_162",
 			say = "众人跟随皇家詹姆斯号穿过数片危险的暗礁，驶过了多座造型各异的小岛后，抵达了一处大型岛屿的码头。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -236,11 +236,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "star_level_bg_162",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "飓风船团的皇家财富号……你近来的名声日盛，我早就期待与你见面了。",
@@ -265,27 +265,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_cg1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_cg1",
 			say = "一登上码头，众人就遇到了收到消息后赶来迎接的复仇女王船团团长安妮女王复仇号。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -293,8 +293,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_cg1",
 			hidePaintObj = true,
 			say = "简单互道“久仰大名”后，皇家财富号顺势观察起眼前的岛屿来。",
@@ -309,8 +309,8 @@ return {
 			bgName = "bg_jufengv3_cg1",
 			factiontag = "飓风船团",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "皇家财富号",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我也算走过许多旧世遗迹了，这里的遗迹的规模与保存状况确实不得了……",
 			typewriter = {
@@ -324,8 +324,8 @@ return {
 			bgName = "bg_jufengv3_cg1",
 			factiontag = "复仇女王船团",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "安妮女王复仇号",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "对吧？",
 			typewriter = {
@@ -339,8 +339,8 @@ return {
 			bgName = "bg_jufengv3_cg1",
 			factiontag = "复仇女王船团",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "安妮女王复仇号",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我可是好不容易才得到的藏宝图，而后历尽千辛万苦才找到这里的。",
 			typewriter = {
@@ -354,8 +354,8 @@ return {
 			bgName = "bg_jufengv3_cg1",
 			factiontag = "复仇女王船团",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "安妮女王复仇号",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "因为遗迹规模大，独自调查危险又麻烦，所以我才广发了邀请函。",
 			typewriter = {
@@ -369,8 +369,8 @@ return {
 			bgName = "bg_jufengv3_cg1",
 			factiontag = "复仇女王船团",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "安妮女王复仇号",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "可惜快三个月了……三个月啊！",
 			typewriter = {
@@ -382,10 +382,10 @@ return {
 			portrait = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_cg1",
-			hidePaintObj = true,
+			actorName = "安妮女王复仇号",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "安妮女王复仇号",
+			hidePaintObj = true,
 			say = "你们是第一批来访的船团，我真是搞不懂了……",
 			typewriter = {
 				speed = 0.05,
@@ -398,8 +398,8 @@ return {
 			bgName = "bg_jufengv3_cg1",
 			factiontag = "飓风船团",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "皇家财富号",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "关于这一点……可能其他的船团和冒险者不是没来，而是没有人能够成功抵达……",
 			typewriter = {
@@ -413,8 +413,8 @@ return {
 			bgName = "bg_jufengv3_cg1",
 			factiontag = "复仇女王船团",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "安妮女王复仇号",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……你这是什么意思？",
 			typewriter = {
@@ -423,27 +423,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_jufengv3_1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_jufengv3_1",
 			say = "皇家财富号简单讲述了此前在灰岩岛上的所见所闻。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -481,11 +481,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "所以异常天象和你们有关，但是海怪和你们无关？",
@@ -495,11 +495,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "算是吧？",
@@ -509,11 +509,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我拿到的藏宝图就像一把钥匙，能够打开主岛的遗迹殿堂。",
@@ -538,11 +538,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哦对，主岛就是这座岛，因为它最大，又位于群岛的中心位置。",
@@ -552,11 +552,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这里的遗迹保存状态也是最好的，要寻宝的话最好从这里开始。",
@@ -566,11 +566,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "遗迹殿堂就是山上那座巨大建筑，看到了么？",
@@ -580,11 +580,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "它边上是遗迹城墙和遗迹大炮，那些也都是运行状态的。",
@@ -609,8 +609,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_jufengv3_1",
 			hidePaintObj = true,
 			say = "安妮女王复仇号用手点过岛上的各个区域，一边比画一边介绍着。",
@@ -620,11 +620,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "除了最大的主岛之外，周围还有四个比较大的中型岛屿，以及二百一十四个造型各异的岛礁。",
@@ -634,11 +634,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "上面也有不少遗迹，不过越靠近外侧的岛上遗迹保存状况越差。",
@@ -738,11 +738,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你们呢，杀了不少海怪过来的？",
@@ -797,11 +797,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "对了，送你们一个岛。",
@@ -826,11 +826,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "除了主岛和四个中型岛之外，你们可以从剩下的二百一十四个小岛里面选一个看着顺眼的。",
@@ -855,11 +855,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "直接送一座岛……你这也太客气了。",
@@ -869,11 +869,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那么多岛屿，我们也占不完，不如大家一起瓜分了。",
@@ -913,11 +913,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "除了主岛和四座中型岛的遗迹探索由我来主导外，所有送出去的小岛上的遗迹都由其所有者所有。",
@@ -927,11 +927,11 @@ return {
 			}
 		},
 		{
-			actor = 9600120,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "复仇女王船团",
 			dir = 1,
+			actor = 9600120,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "大家可以自由探索，不论发现了什么宝物，复仇女王船团都绝不干涉。",
@@ -956,11 +956,11 @@ return {
 			}
 		},
 		{
-			actor = 9600110,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "听上去好有趣啊！",
@@ -985,11 +985,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……总之，多谢！",
@@ -999,11 +999,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "bg_jufengv3_1",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你们这个朋友，飓风船团交定了！",

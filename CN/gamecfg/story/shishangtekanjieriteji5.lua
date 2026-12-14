@@ -10,26 +10,26 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_151",
+			bgm = "main-christmas",
 			actor = 0,
 			nameColor = "#A9F548FF",
 			say = "……{namecode:435:俾斯麦}？",
-			bgm = "main-christmas",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			say = "踏入用于暂时存放礼物的、原本应该无人的房间后，看到了熟悉的身影。",
 			typewriter = {
@@ -60,8 +60,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			say = "{namecode:435:俾斯麦}露出了错愕的神情，咬着的头绳也因为她开口说话而滑落。",
 			typewriter = {
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			say = "她欲言又止，脸颊染上了红晕，向我投来的目光难得带着些许羞怯和无措。",
 			typewriter = {
@@ -242,8 +242,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			say = "{namecode:435:俾斯麦}将头侧到了一遍，顺着她偏移的视线，我这才注意到被她压在身下的礼物包装纸。",
 			typewriter = {
@@ -290,8 +290,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			say = "少女垂下眼帘，少见的有些局促。",
 			typewriter = {
@@ -300,8 +300,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			say = "她伸手将身旁的酒杯稍稍推远了些。在发现我的视线后，她便开始了解释。",
 			typewriter = {
@@ -397,8 +397,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			say = "{namecode:435:俾斯麦}的眼眸渐渐被点亮，然后露出了欣喜而温柔的笑容。",
 			typewriter = {
@@ -407,8 +407,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			say = "窗外火树银花，映在她身后的落地窗中。",
 			typewriter = {
@@ -417,8 +417,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			say = "——却不及少女靠近我时，眸中闪烁的光彩。",
 			typewriter = {
@@ -427,8 +427,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_151",
 			say = "轻柔的呼吸落在耳畔。",
 			typewriter = {

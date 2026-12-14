@@ -1,7 +1,7 @@
 return {
-	time = 3,
-	name = "2025白凤UR活动 天原加护-海龙",
 	init_effect = "",
+	name = "2025白凤UR活动 天原加护-海龙",
+	time = 3,
 	stack = 1,
 	id = 201532,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 201530,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -32,8 +32,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 201531,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -50,8 +50,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 201532,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"

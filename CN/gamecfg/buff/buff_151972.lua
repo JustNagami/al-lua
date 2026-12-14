@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 151972,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151972,
+	color = "red",
 	icon = 151970,
 	last_effect = "",
 	effect_list = {
@@ -16,9 +16,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 151970,
 				time = 15,
-				target = "TargetSelf",
-				skill_id = 151970
+				target = "TargetSelf"
 			}
 		}
 	}

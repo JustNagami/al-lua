@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 200923,
-				target = "TargetSelf",
-				time = 25
+				time = 25,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -27,14 +27,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "2024阿尔萨斯活动 死神之桥 隐身",
 	time = 0,
-	color = "yellow",
+	name = "2024阿尔萨斯活动 死神之桥 隐身",
+	init_effect = "",
+	id = 200922,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 200922,
+	color = "yellow",
 	icon = 200922,
 	last_effect = ""
 }

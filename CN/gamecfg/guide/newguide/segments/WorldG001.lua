@@ -18,8 +18,8 @@ return {
 			style = {
 				text = "请选择要加入的阵营",
 				mode = 2,
-				posY = -189.51,
 				dir = -1,
+				posY = -189.51,
 				posX = 0
 			}
 		}

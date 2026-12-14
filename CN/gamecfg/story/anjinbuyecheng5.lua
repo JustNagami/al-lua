@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
-			say = "不夜城·街区13·废弃的游戏厅",
 			bgm = "story-antarctica-serious",
+			say = "不夜城·街区13·废弃的游戏厅",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
 			say = "在东躲西藏了近一小时后，终于逃到了一处安全的地方。",
 			typewriter = {
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
 			say = "这是一处废弃的游戏厅，“艺术家”似乎对这里相当熟稔。",
 			typewriter = {
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
 			say = "她像是要放松下一般，凑到了一个看起来还算能用的抓娃娃机前。",
 			typewriter = {
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
 			say = "可惜，她操纵抓娃娃机的能力实在烂的可以，几次尝试都以惨败收场。",
 			typewriter = {
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
 			say = "“艺术家”本想再试一次，但装着游戏币的口袋却已经空空如也了。",
 			typewriter = {
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
 			say = "“艺术家”耸耸肩，倚在了娃娃机旁白画满了涂鸦的柜子上。",
 			typewriter = {
@@ -162,11 +162,11 @@ return {
 			}
 		},
 		{
-			actor = 701121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			factiontag = "艺术家",
 			dir = 1,
+			actor = 701121,
 			nameColor = "#A9F548FF",
 			say = "不过相比起来，我还是更喜欢我的“花名”呢。",
 			painting = {
@@ -209,11 +209,11 @@ return {
 			}
 		},
 		{
-			actor = 701121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			factiontag = "艺术家",
 			dir = 1,
+			actor = 701121,
 			nameColor = "#A9F548FF",
 			say = "啊哈，没错！更直接点说，我就是这里的“规则”。",
 			painting = {
@@ -244,11 +244,11 @@ return {
 			}
 		},
 		{
-			actor = 701121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			factiontag = "艺术家",
 			dir = 1,
+			actor = 701121,
 			nameColor = "#A9F548FF",
 			say = "但我还是选择尊重这些游戏机的规则，不然也太无趣了，不是么？",
 			painting = {
@@ -290,12 +290,12 @@ return {
 			}
 		},
 		{
-			actor = 701121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			factiontag = "艺术家",
 			dir = 1,
 			optionFlag = 1,
+			actor = 701121,
 			nameColor = "#A9F548FF",
 			say = "那么我也可以。",
 			painting = {
@@ -308,12 +308,12 @@ return {
 			}
 		},
 		{
-			actor = 701121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			factiontag = "艺术家",
 			dir = 1,
 			optionFlag = 2,
+			actor = 701121,
 			nameColor = "#A9F548FF",
 			say = "啊哈哈哈~我可从来没说过讨厌秩序哦？",
 			painting = {
@@ -326,11 +326,11 @@ return {
 			}
 		},
 		{
-			actor = 701121,
 			side = 2,
 			bgName = "star_level_bg_145",
 			factiontag = "艺术家",
 			dir = 1,
+			actor = 701121,
 			nameColor = "#A9F548FF",
 			say = "这里是我生活的地方，我热爱这座城市就像热爱我自己。",
 			painting = {
@@ -397,8 +397,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "star_level_bg_145",
 			nameColor = "#FEF15E",
 			say = "哎呀，被发现咯~",
@@ -426,8 +426,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
 			say = "正在阐述理想的凶猛，突然警觉地盯向了废弃游戏厅的另一处出口。",
 			typewriter = {
@@ -436,8 +436,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
 			say = "在凶猛的喝问声中，落满灰尘的出口在发出了一阵吱吱呀呀的声音后打开了。",
 			typewriter = {
@@ -446,8 +446,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
 			say = "缓缓踏入游戏厅的，居然是一个叼着面包的、侦探模样的少女。",
 			typewriter = {
@@ -469,11 +469,11 @@ return {
 			}
 		},
 		{
-			actor = 707011,
 			side = 2,
 			bgName = "star_level_bg_145",
 			factiontag = "私家侦探",
 			dir = 1,
+			actor = 707011,
 			nameColor = "#FEF15E",
 			say = "不必紧张，如你们所见，伏尔加我，只是一介私家侦探而已哟？",
 			painting = {
@@ -504,11 +504,11 @@ return {
 			}
 		},
 		{
-			actor = 707011,
 			side = 2,
 			bgName = "star_level_bg_145",
 			factiontag = "私家侦探",
 			dir = 1,
+			actor = 707011,
 			nameColor = "#FEF15E",
 			say = "我也觉得，这座城市的旧秩序，该改变一下了。",
 			painting = {
@@ -545,11 +545,11 @@ return {
 			}
 		},
 		{
-			actor = 707011,
 			side = 2,
 			bgName = "star_level_bg_145",
 			factiontag = "私家侦探",
 			dir = 1,
+			actor = 707011,
 			nameColor = "#FEF15E",
 			say = "无须意外哦。你在这座城市的名声，远比你想的还要大呢。",
 			painting = {
@@ -580,8 +580,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
 			say = "相当自来熟的私家侦探总算咽掉了嘴里的面包，摆出了谈正事的样子。",
 			typewriter = {
@@ -590,11 +590,11 @@ return {
 			}
 		},
 		{
-			actor = 707011,
 			side = 2,
 			bgName = "star_level_bg_145",
 			factiontag = "私家侦探",
 			dir = 1,
+			actor = 707011,
 			nameColor = "#FEF15E",
 			say = "……我带来了一个邀约，指挥官。",
 			painting = {
@@ -631,11 +631,11 @@ return {
 			}
 		},
 		{
-			actor = 707011,
 			side = 2,
 			bgName = "star_level_bg_145",
 			factiontag = "私家侦探",
 			dir = 1,
+			actor = 707011,
 			nameColor = "#FEF15E",
 			say = "这是你自己的理解哟，我就当是你同意了。",
 			painting = {
@@ -666,11 +666,11 @@ return {
 			}
 		},
 		{
-			actor = 707011,
 			side = 2,
 			bgName = "star_level_bg_145",
 			factiontag = "私家侦探",
 			dir = 1,
+			actor = 707011,
 			nameColor = "#FEF15E",
 			say = "唉，真是亏了一大笔~你赌赢了哦，“女王”的部下。",
 			painting = {
@@ -696,8 +696,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_145",
 			say = "联络人的身影从街巷的黑暗中浮现，语气里带着毫不迟疑的坚定。",
 			typewriter = {
@@ -755,11 +755,11 @@ return {
 			}
 		},
 		{
-			actor = 707011,
 			side = 2,
 			bgName = "star_level_bg_145",
 			factiontag = "私家侦探",
 			dir = 1,
+			actor = 707011,
 			nameColor = "#FEF15E",
 			say = "剩下的痕迹，由我来消除就好了。",
 			painting = {

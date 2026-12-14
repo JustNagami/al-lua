@@ -9,9 +9,9 @@ return {
 					"onStack"
 				},
 				arg_list = {
+					skill_id = 17952,
 					maxTargetNumber = 0,
 					rant = 5000,
-					skill_id = 17952,
 					target = "TargetSelf",
 					check_target = {
 						"TargetAllHelp",
@@ -53,9 +53,9 @@ return {
 					"onStack"
 				},
 				arg_list = {
+					skill_id = 17952,
 					maxTargetNumber = 0,
 					rant = 5550,
-					skill_id = 17952,
 					target = "TargetSelf",
 					check_target = {
 						"TargetAllHelp",
@@ -97,9 +97,9 @@ return {
 					"onStack"
 				},
 				arg_list = {
+					skill_id = 17952,
 					maxTargetNumber = 0,
 					rant = 6100,
-					skill_id = 17952,
 					target = "TargetSelf",
 					check_target = {
 						"TargetAllHelp",
@@ -141,9 +141,9 @@ return {
 					"onStack"
 				},
 				arg_list = {
+					skill_id = 17952,
 					maxTargetNumber = 0,
 					rant = 6650,
-					skill_id = 17952,
 					target = "TargetSelf",
 					check_target = {
 						"TargetAllHelp",
@@ -185,9 +185,9 @@ return {
 					"onStack"
 				},
 				arg_list = {
+					skill_id = 17952,
 					maxTargetNumber = 0,
 					rant = 7200,
-					skill_id = 17952,
 					target = "TargetSelf",
 					check_target = {
 						"TargetAllHelp",
@@ -229,9 +229,9 @@ return {
 					"onStack"
 				},
 				arg_list = {
+					skill_id = 17952,
 					maxTargetNumber = 0,
 					rant = 7750,
-					skill_id = 17952,
 					target = "TargetSelf",
 					check_target = {
 						"TargetAllHelp",
@@ -273,9 +273,9 @@ return {
 					"onStack"
 				},
 				arg_list = {
+					skill_id = 17952,
 					maxTargetNumber = 0,
 					rant = 8300,
-					skill_id = 17952,
 					target = "TargetSelf",
 					check_target = {
 						"TargetAllHelp",
@@ -317,9 +317,9 @@ return {
 					"onStack"
 				},
 				arg_list = {
+					skill_id = 17952,
 					maxTargetNumber = 0,
 					rant = 8850,
-					skill_id = 17952,
 					target = "TargetSelf",
 					check_target = {
 						"TargetAllHelp",
@@ -361,9 +361,9 @@ return {
 					"onStack"
 				},
 				arg_list = {
+					skill_id = 17952,
 					maxTargetNumber = 0,
 					rant = 9400,
-					skill_id = 17952,
 					target = "TargetSelf",
 					check_target = {
 						"TargetAllHelp",
@@ -405,9 +405,9 @@ return {
 					"onStack"
 				},
 				arg_list = {
+					skill_id = 17952,
 					maxTargetNumber = 0,
 					rant = 10000,
-					skill_id = 17952,
 					target = "TargetSelf",
 					check_target = {
 						"TargetAllHelp",
@@ -440,14 +440,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 17957,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 17957,
+	color = "red",
 	icon = 17950,
 	last_effect = ""
 }

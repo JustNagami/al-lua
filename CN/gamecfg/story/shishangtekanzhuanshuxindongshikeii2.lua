@@ -35,28 +35,28 @@ return {
 			}
 		},
 		{
-			actor = 199061,
 			side = 2,
 			bgName = "star_level_bg_160",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199061,
 			nameColor = "#A9F548FF",
 			say = "光洁的吧台上，一身侍者打扮的堪萨斯正慵懒地舒展着身体，似乎刚从浅眠中醒来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 199061,
 			side = 2,
 			bgName = "star_level_bg_160",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 199061,
 			nameColor = "#A9F548FF",
 			say = "她迷蒙的眼眸微微颤动着水光，朦胧的视线逐渐在我身上聚焦。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

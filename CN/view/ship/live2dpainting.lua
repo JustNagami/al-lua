@@ -17,21 +17,21 @@ local var_0_2 = {
 		sheet_name = "se-SkinButton"
 	},
 	vocal = {
-		sheet_name = "",
-		cv_voice = true
+		cv_voice = true,
+		sheet_name = ""
 	},
 	interaction = {
 		sheet_name = "se-SkinInteractive"
 	},
 	bgm = {
 		loop = true,
-		sheet_name = "se-skin",
-		bgm = true
+		bgm = true,
+		sheet_name = "se-skin"
 	},
 	bgmsingle = {
 		loop = false,
-		sheet_name = "se-skin",
-		bgm = true
+		bgm = true,
+		sheet_name = "se-skin"
 	},
 	bgmvolume = {
 		change_volume = true,

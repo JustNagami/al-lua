@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
-			say = "清澈的水流注入干涸数日的贮水池，城内的供水问题暂时不需要担心了。",
 			bgm = "sk-az-pv2",
+			say = "清澈的水流注入干涸数日的贮水池，城内的供水问题暂时不需要担心了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "但听说贮水池的供水会在特定的时段极不稳定，为了查明原因，我来到池边调查。",
 			typewriter = {
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_539",
 			say = "就在我抵达的同时，池边传来了微弱的呼救声……",
 			typewriter = {
@@ -70,11 +70,11 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_539",
-			actor = 305161,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305161,
 			nameColor = "#A9F548FF",
 			say = "一位双手被缚的少女以奇怪的姿势跪伏于池畔，她的身形摇摇欲坠，似乎随时可能跌入水中。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -214,11 +214,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_539",
-			actor = 305161,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305161,
 			nameColor = "#A9F548FF",
 			say = "少女微微仰起头，柔嫩的唇瓣上沾着几缕湿漉漉的长发，显得格外惹人怜爱。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -240,11 +240,11 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_539",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 305161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "说实话，你的演技值得夸赞。",
 			typewriter = {
 				speed = 0.05,
@@ -255,11 +255,11 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_539",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 305161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "但是我能看得出来，你腕上的绳子是自己绑上去的吧？",
 			typewriter = {
 				speed = 0.05,
@@ -282,11 +282,11 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_539",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 305161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "城主指挥官，也是带有指挥官字段的……怎么会看不出绳结是怎么打的呢。",
 			typewriter = {
 				speed = 0.05,
@@ -297,11 +297,11 @@ return {
 			expression = 13,
 			side = 2,
 			bgName = "star_level_bg_539",
-			actor = 305161,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305161,
 			nameColor = "#A9F548FF",
 			say = "眼见谎言被拆穿，少女慢慢地停下了手上的动作，露出了藏不住的狡黠笑容。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -347,11 +347,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_539",
-			actor = 305161,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305161,
 			nameColor = "#A9F548FF",
 			say = "{namecode:304:近江}向前卧行了几步，腕上的绳索突然散开。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -361,11 +361,11 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_539",
-			actor = 305161,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 305161,
 			nameColor = "#A9F548FF",
 			say = "她毫不犹豫地向我扑来，却又突然地停顿，仿佛被无形的力量定住了。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -387,11 +387,11 @@ return {
 			expression = 11,
 			side = 2,
 			bgName = "star_level_bg_539",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 305161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……我说我什么都没对你做，你信么？",
 			typewriter = {
 				speed = 0.05,
@@ -438,11 +438,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_539",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 305161,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "所以，你就是导致贮水池供水异常的妖怪吧？",
 			typewriter = {
 				speed = 0.05,

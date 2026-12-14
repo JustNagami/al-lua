@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YISHIJIEWEITUO6",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YISHIJIEWEITUO6",
 	fadein = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			say = "接到村长的委托来特尔玛尔村帮忙",
 			typewriter = {
 				speed = 0.05,
@@ -16,8 +16,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			say = "帮助村长处理了各种日常事务！",
 			typewriter = {
 				speed = 0.05,
@@ -25,8 +25,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			say = "可以获取委托奖励了！",
 			typewriter = {
 				speed = 0.05,

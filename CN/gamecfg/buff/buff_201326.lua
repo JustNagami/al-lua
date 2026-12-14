@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025医院活动 妖艳的樱花树",
 	init_effect = "",
+	name = "2025医院活动 妖艳的樱花树",
+	time = 0,
 	stack = 1,
 	id = 201326,
 	picture = "",

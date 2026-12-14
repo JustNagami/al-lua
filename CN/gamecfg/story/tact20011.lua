@@ -44,11 +44,11 @@ return {
 			}
 		},
 		{
-			actor = 404020,
 			side = 1,
-			nameColor = "#ff0000",
-			mode = 2,
 			say = "从之前的战斗中，我已经收集了足够多的数据。这一次，是我们的胜率在90%以上",
+			nameColor = "#ff0000",
+			actor = 404020,
+			mode = 2,
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -85,10 +85,10 @@ return {
 			}
 		},
 		{
-			actor = 404010,
 			actorShadow = true,
-			actorName = "{namecode:433}&{namecode:434}",
 			side = 0,
+			actorName = "{namecode:433}&{namecode:434}",
+			actor = 404010,
 			hideOther = true,
 			nameColor = "#ff0000",
 			say = "碾压敌人！{namecode:433}级战列巡洋舰，参战！",

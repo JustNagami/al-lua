@@ -19,8 +19,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 30592,
+				target = "TargetSelf",
 				countType = 30592
 			}
 		},
@@ -30,8 +30,8 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				skill_id = 30593,
 				minWeaponNumber = 1,
+				skill_id = 30593,
 				check_weapon = true,
 				label = {
 					"SN"
@@ -42,14 +42,14 @@ return {
 	{
 		desc = "主炮每进行8次攻击，触发专属弹幕-莫斯科I"
 	},
-	init_effect = "",
-	name = "专属弹幕",
 	time = 0,
-	color = "red",
+	name = "专属弹幕",
+	init_effect = "",
+	id = 30592,
 	picture = "",
 	desc = "主炮每进行8次攻击，触发专属弹幕-莫斯科II",
 	stack = 1,
-	id = 30592,
+	color = "red",
 	icon = 30590,
 	last_effect = ""
 }

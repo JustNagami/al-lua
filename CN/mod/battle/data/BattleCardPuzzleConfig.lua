@@ -14,8 +14,8 @@ var_0_0.CustomAttrInitList = {
 }
 var_0_0.FleetAttrClamp = {
 	CardCombo = {
-		max = "CardComboMax",
-		min = "CardComboMin"
+		min = "CardComboMin",
+		max = "CardComboMax"
 	}
 }
 var_0_0.FleetIconRegisterAttr = {

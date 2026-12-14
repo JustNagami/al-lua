@@ -1,21 +1,21 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "POXIAOBINGHUA24",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "POXIAOBINGHUA24",
 	fadein = 1.5,
 	scripts = {
 		{
-			nameColor = "#ffff4d",
 			side = 2,
 			bgName = "bg_cccpv2_7",
-			say = "大厅的门并没有关闭，但是就仿佛存在一堵看不见的墙壁阻挡一般，双脚无法迈出大厅一步。",
 			dir = 1,
 			bgm = "bsm-2",
+			nameColor = "#ffff4d",
+			say = "大厅的门并没有关闭，但是就仿佛存在一堵看不见的墙壁阻挡一般，双脚无法迈出大厅一步。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#ffff4d",
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			say = "在仿佛一切都陷入某种静滞状态的大厅中，突然出现了一个投影。",
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#ffff4d",
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			say = "屏幕中那些正在战斗的舰队是什么？",
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#ffff4d",
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			say = "前进阵线是什么……？",
@@ -163,8 +163,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#ffff4d",
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			say = "那些舰队正在同什么战斗？",
@@ -196,8 +196,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#ffff4d",
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			say = "敌人是塞壬么？",
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#ffff4d",
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			say = "……塞壬是敌人么？",
@@ -262,8 +262,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#ffff4d",
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			say = "安蒂克丝是敌人么？",
@@ -295,8 +295,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#ffff4d",
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			say = "指挥这支舰队的人是谁？",
@@ -328,8 +328,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#ffff4d",
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			say = "这场战斗最后的结果怎么样？",
@@ -361,8 +361,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#ffff4d",
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			say = "…………当时也是为了保护什么而战斗么？",
@@ -394,8 +394,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#ffff4d",
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			say = "与现在所发生的情况相似？",
@@ -445,8 +445,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#ffff4d",
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			say = "从这里撤离的路线在哪里？",
@@ -478,8 +478,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#ffff4d",
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			say = "………………",
@@ -496,11 +496,11 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_cccpv2_7",
-			nameColor = "#ffff4d",
+			actorName = "记录机构",
 			dir = 1,
 			blackBg = true,
 			actor = 900136,
-			actorName = "记录机构",
+			nameColor = "#ffff4d",
 			say = "战斗，直到光芒消散为止。",
 			typewriter = {
 				speed = 0.05,

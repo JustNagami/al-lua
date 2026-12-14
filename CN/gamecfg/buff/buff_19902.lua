@@ -15,8 +15,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "chargeBulletAccuracy",
-					number = 0.5
+					number = 0.5,
+					attr = "chargeBulletAccuracy"
 				}
 			},
 			{
@@ -25,8 +25,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "damageAmmoToArmorRateEnhance_3",
 					number = 0.05,
+					attr = "damageAmmoToArmorRateEnhance_3",
 					index = {
 						1
 					}
@@ -42,8 +42,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "chargeBulletAccuracy",
-					number = 1
+					number = 1,
+					attr = "chargeBulletAccuracy"
 				}
 			},
 			{
@@ -52,8 +52,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "damageAmmoToArmorRateEnhance_3",
 					number = 0.061,
+					attr = "damageAmmoToArmorRateEnhance_3",
 					index = {
 						1
 					}
@@ -69,8 +69,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "chargeBulletAccuracy",
-					number = 1.5
+					number = 1.5,
+					attr = "chargeBulletAccuracy"
 				}
 			},
 			{
@@ -79,8 +79,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "damageAmmoToArmorRateEnhance_3",
 					number = 0.072,
+					attr = "damageAmmoToArmorRateEnhance_3",
 					index = {
 						1
 					}
@@ -96,8 +96,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "chargeBulletAccuracy",
-					number = 2
+					number = 2,
+					attr = "chargeBulletAccuracy"
 				}
 			},
 			{
@@ -106,8 +106,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "damageAmmoToArmorRateEnhance_3",
 					number = 0.083,
+					attr = "damageAmmoToArmorRateEnhance_3",
 					index = {
 						1
 					}
@@ -123,8 +123,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "chargeBulletAccuracy",
-					number = 2.5
+					number = 2.5,
+					attr = "chargeBulletAccuracy"
 				}
 			},
 			{
@@ -133,8 +133,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "damageAmmoToArmorRateEnhance_3",
 					number = 0.094,
+					attr = "damageAmmoToArmorRateEnhance_3",
 					index = {
 						1
 					}
@@ -150,8 +150,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "chargeBulletAccuracy",
-					number = 3
+					number = 3,
+					attr = "chargeBulletAccuracy"
 				}
 			},
 			{
@@ -160,8 +160,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "damageAmmoToArmorRateEnhance_3",
 					number = 0.105,
+					attr = "damageAmmoToArmorRateEnhance_3",
 					index = {
 						1
 					}
@@ -177,8 +177,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "chargeBulletAccuracy",
-					number = 3.5
+					number = 3.5,
+					attr = "chargeBulletAccuracy"
 				}
 			},
 			{
@@ -187,8 +187,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "damageAmmoToArmorRateEnhance_3",
 					number = 0.116,
+					attr = "damageAmmoToArmorRateEnhance_3",
 					index = {
 						1
 					}
@@ -204,8 +204,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "chargeBulletAccuracy",
-					number = 4
+					number = 4,
+					attr = "chargeBulletAccuracy"
 				}
 			},
 			{
@@ -214,8 +214,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "damageAmmoToArmorRateEnhance_3",
 					number = 0.127,
+					attr = "damageAmmoToArmorRateEnhance_3",
 					index = {
 						1
 					}
@@ -231,8 +231,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "chargeBulletAccuracy",
-					number = 4.5
+					number = 4.5,
+					attr = "chargeBulletAccuracy"
 				}
 			},
 			{
@@ -241,8 +241,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "damageAmmoToArmorRateEnhance_3",
 					number = 0.138,
+					attr = "damageAmmoToArmorRateEnhance_3",
 					index = {
 						1
 					}
@@ -258,8 +258,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "chargeBulletAccuracy",
-					number = 5
+					number = 5,
+					attr = "chargeBulletAccuracy"
 				}
 			},
 			{
@@ -268,8 +268,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "damageAmmoToArmorRateEnhance_3",
 					number = 0.15,
+					attr = "damageAmmoToArmorRateEnhance_3",
 					index = {
 						1
 					}
@@ -277,9 +277,9 @@ return {
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,

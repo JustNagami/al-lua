@@ -1,17 +1,17 @@
 return {
-	id = "HUAPOHAIKONGZHIYI10",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "HUAPOHAIKONGZHIYI10",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 307060,
 			side = 2,
-			nameColor = "#ff5c5c",
-			say = "{namecode:95}姐！",
 			dir = 1,
 			bgm = "battle-boss-2",
+			nameColor = "#ff5c5c",
+			say = "{namecode:95}姐！",
 			effects = {
 				{
 					active = true,
@@ -28,8 +28,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -38,10 +38,10 @@ return {
 			}
 		},
 		{
-			actor = 307050,
 			nameColor = "#ff5c5c",
 			side = 2,
 			dir = 1,
+			actor = 307050,
 			say = "对不起，{namecode:96}。接下来的战斗，姐姐不能再陪着你了…",
 			effects = {
 				{
@@ -91,8 +91,8 @@ return {
 		{
 			actor = 307060,
 			nameColor = "#ff5c5c",
-			side = 2,
 			dir = 1,
+			side = 2,
 			say = "可恶..........！！！！！",
 			dialogShake = {
 				speed = 0.09,
@@ -109,14 +109,14 @@ return {
 			}
 		},
 		{
-			actor = 107060,
 			side = 2,
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 107060,
+			nameColor = "#a9f548",
 			say = "普林斯顿，你们那边也已经解决了么？",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -144,8 +144,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107230,
 			dir = 1,
+			actor = 107230,
 			say = "多亏大部队及时的增援，现在天空中已经没有重樱舰载机的踪影了。",
 			typewriter = {
 				speed = 0.05,
@@ -174,9 +174,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 102230,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "居然会这么顺利...太好了！",
 			typewriter = {
 				speed = 0.05,
@@ -188,8 +188,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -231,8 +231,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107230,
 			dir = 1,
+			actor = 107230,
 			say = "接下来，司令部就会命令我们乘胜追击了吧。",
 			typewriter = {
 				speed = 0.05,
@@ -277,8 +277,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107230,
 			dir = 1,
+			actor = 107230,
 			say = "这次真是一次精彩的战役......如果萨拉托加前辈也能看到就好了.....",
 			typewriter = {
 				speed = 0.05,
@@ -308,8 +308,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102090,
 			dir = 1,
+			actor = 102090,
 			say = "告诉她你如何的英勇地与敌机搏斗，以及她错过了一场多么精彩的战役~",
 			typewriter = {
 				speed = 0.05,
@@ -339,8 +339,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107230,
 			dir = 1,
+			actor = 107230,
 			say = "虽然现在的我还是缺乏战斗经验，更方面都还不够成熟...但是我会继续努力。",
 			typewriter = {
 				speed = 0.05,
@@ -354,9 +354,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 107230,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "只要继续努力战斗，立下更多的战功，总有一天我会追上萨拉托加前辈的身影的...！",
 			typewriter = {
 				speed = 0.05,
@@ -368,8 +368,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -396,8 +396,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107230,
 			dir = 1,
+			actor = 107230,
 			say = "即使是艰巨的目标，我也会加倍努力的，也请大家一起见证我的成长吧！",
 			typewriter = {
 				speed = 0.05,
@@ -411,9 +411,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 102090,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "我很期待着那一天呢！",
 			typewriter = {
 				speed = 0.05,
@@ -425,8 +425,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -453,8 +453,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107230,
 			dir = 1,
+			actor = 107230,
 			say = "萨拉托加前辈......我一定不会辜负您的教导的。",
 			typewriter = {
 				speed = 0.05,

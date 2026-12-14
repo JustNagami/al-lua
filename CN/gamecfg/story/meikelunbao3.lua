@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,20 +15,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_177",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "古堡·大厅",
+			bgName = "star_level_bg_177",
 			bgm = "story-ghostnight-fascinsting",
+			say = "古堡·大厅",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "穿过最后一片密林，古堡的轮廓自夜雾中浮现。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "里面比想象中要空旷许多，{namecode:550:梅克伦堡}轻车熟路地引着我穿过前厅，来到一个有着高大穹顶的房间。",
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "残破的穹顶中央豁开一道天窗。星光沿着那裂隙倾落，在地面晕开成一片碎银样的光斑。",
@@ -98,10 +98,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不仅仅是看。",
 			typewriter = {
 				speed = 0.05,
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "她牵着我走进大厅中央，随即转身，与我形成背靠背的姿势，带着一丝不易察觉的紧绷。",
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "她抬起手，指向夜空深处。",
@@ -173,10 +173,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "再看它旁边——那颗光芒稳定、泛着深邃幽蓝的星辰……那就是“永夜魔王星”。是魔王的命运之星哦~",
 			typewriter = {
 				speed = 0.05,
@@ -200,10 +200,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好啦，我命中注定的魔王。现在，与我一起——将它们的轨迹连接起来吧~",
 			typewriter = {
 				speed = 0.05,
@@ -211,8 +211,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "片刻的等待后，她开始念起奇怪的咒文。我听不太懂，却真切地感到——夜空中的两颗星，似乎正在缓缓靠近。",
@@ -225,10 +225,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "看啊——赤星与魔王星的轨迹，在此刻，于此地，完美地交织在了一起！",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这就是独一无二的“契约星轨”！",
 			typewriter = {
 				speed = 0.05,
@@ -250,8 +250,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "她骤然转身，牵起我的双手，十指交叠。",
@@ -264,10 +264,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "从这一刻起，我们的命运将如同这对星辰——相互环绕，共享同一条通往无尽夜空的航路！",
 			typewriter = {
 				speed = 0.05,
@@ -275,8 +275,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "四目相对间，她抿了抿唇，没有移开视线。那双异色的眼瞳里，满是炽热的期待。",
@@ -289,10 +289,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如何，我的魔王？",
 			typewriter = {
 				speed = 0.05,
@@ -303,10 +303,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "就在刚才……你是否感受到了星轨共鸣带来的、命运颤动的旋律？",
 			typewriter = {
 				speed = 0.05,
@@ -327,10 +327,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "赤红与深蓝……和你眼睛的颜色很相衬。",
 			typewriter = {
 				speed = 0.05,
@@ -353,8 +353,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -383,10 +383,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "有一种……被无形的纽带连接起来了的感觉，很奇妙。",
 			typewriter = {
 				speed = 0.05,
@@ -409,8 +409,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -452,10 +452,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "痕迹么……",
 			typewriter = {
 				speed = 0.05,
@@ -505,10 +505,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "魔女之力是这么指引我的哦~！",
 			typewriter = {
 				speed = 0.05,
@@ -529,8 +529,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "我没有戳破那个关于火星与金星的秘密，只是顺着她的剧本，轻轻收拢了掌心。",
@@ -582,10 +582,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我的魔王——可要跟紧你命中注定的魔女哦~",
 			typewriter = {
 				speed = 0.05,

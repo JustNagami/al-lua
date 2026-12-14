@@ -32,8 +32,8 @@ local var_0_15 = {
 local var_0_16 = {
 	[0] = {
 		[0] = "nop",
-		shift = 0,
 		_ = "sllDTA",
+		shift = 0,
 		mask = -1
 	},
 	var_0_13,
@@ -109,18 +109,18 @@ local var_0_17 = {
 	false,
 	"msubST",
 	"msubuST",
-	shift = 0,
+	[32] = "clzDS",
 	[63] = "sdbbpY",
 	mask = 63,
-	[32] = "clzDS",
+	shift = 0,
 	[33] = "cloDS"
 }
 local var_0_18 = {
 	nil,
 	"wsbhDT",
 	[24] = "sehDT",
-	shift = 6,
 	[16] = "sebDT",
+	shift = 6,
 	mask = 31
 }
 local var_0_19 = {
@@ -188,10 +188,10 @@ local var_0_22 = {
 		nil,
 		nil,
 		"mtc0TDW",
-		mask = 15,
+		[14] = "wrpgprDT",
 		[10] = "rdpgprDT",
 		shift = 21,
-		[14] = "wrpgprDT",
+		mask = 15,
 		[11] = {
 			[0] = "diT0",
 			"eiT0",
@@ -209,10 +209,10 @@ local var_0_22 = {
 		nil,
 		"tlbp",
 		[24] = "eret",
-		shift = 0,
+		[32] = "wait",
 		mask = 63,
 		[31] = "deret",
-		[32] = "wait"
+		shift = 0
 	},
 	shift = 25,
 	mask = 1
@@ -437,16 +437,16 @@ local var_0_25 = {
 	mask = 63
 }
 local var_0_26 = {
-	shift = 0,
-	mask = 63,
 	[32] = "cvt.s.wFG",
-	[33] = "cvt.d.wFG"
+	[33] = "cvt.d.wFG",
+	shift = 0,
+	mask = 63
 }
 local var_0_27 = {
-	shift = 0,
-	mask = 63,
 	[32] = "cvt.s.lFG",
-	[33] = "cvt.d.lFG"
+	[33] = "cvt.d.lFG",
+	shift = 0,
+	mask = 63
 }
 local var_0_28 = {
 	[0] = "bc1fCB",

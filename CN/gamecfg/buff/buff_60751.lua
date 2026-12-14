@@ -1,12 +1,12 @@
 return {
-	time = 1.5,
 	name = "",
 	init_effect = "jinengchufablue",
+	time = 1.5,
+	picture = "",
 	stack = 1,
 	id = 60751,
-	picture = "",
-	last_effect = "",
 	icon = 60751,
+	last_effect = "",
 	blink = {
 		0,
 		0.7,
@@ -23,8 +23,8 @@ return {
 			},
 			arg_list = {
 				group = 60751,
-				attr = "perfectDodge",
-				number = 1
+				number = 1,
+				attr = "perfectDodge"
 			}
 		},
 		{
@@ -35,8 +35,8 @@ return {
 			},
 			arg_list = {
 				group = 60751,
-				attr = "immuneDirectHit",
-				number = 1
+				number = 1,
+				attr = "immuneDirectHit"
 			}
 		}
 	}

@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "吸引附加BUFF",
 	time = 0,
+	name = "吸引附加BUFF",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

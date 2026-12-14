@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = "？？？",
-			bgName = "star_level_bg_608",
+			side = 2,
 			nameColor = "#A9F548FF",
-			say = "哼哼哼~♪啦啦啦~♪",
+			bgName = "star_level_bg_608",
 			bgm = "doa-az-story-1",
+			say = "哼哼哼~♪啦啦啦~♪",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_608",
 			say = "轻快的哼唱声混在悠扬的音乐里，从桌游室半开的门缝中飘出。",
 			typewriter = {
@@ -38,28 +38,28 @@ return {
 			}
 		},
 		{
-			actor = 10600141,
 			side = 2,
 			bgName = "star_level_bg_608",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600141,
 			nameColor = "#A9F548FF",
 			say = "推开虚掩的门，最先映入眼帘的是门边那台正播放着轻快旋律的收音机。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 10600141,
 			side = 2,
 			bgName = "star_level_bg_608",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600141,
 			nameColor = "#A9F548FF",
 			say = "派蒂正仰躺在铺开的地图中央，随着节奏轻轻晃着悬空的脚尖。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -96,9 +96,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_608",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_608",
 			hideRecordIco = true,
 			actor = 10600141,
 			nameColor = "#A9F548FF",
@@ -108,17 +108,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -131,10 +131,10 @@ return {
 			bgName = "star_level_bg_608",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600141,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "派蒂，你这身打扮是……？",
 			typewriter = {
 				speed = 0.05,
@@ -203,10 +203,10 @@ return {
 			bgName = "star_level_bg_608",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600141,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……摸摸你？",
 			typewriter = {
 				speed = 0.05,

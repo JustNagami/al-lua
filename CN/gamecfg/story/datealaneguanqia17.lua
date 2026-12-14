@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 307150,
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "dal-az-battle",
+			actor = 307150,
 			nameColor = "#A9F548FF",
 			say = "诸位，指挥官终于下达了全面进攻的命令，我们也按照此前的规划，各自领一个方向？",
-			bgm = "dal-az-battle",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -19,17 +19,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

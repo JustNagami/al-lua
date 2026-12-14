@@ -4,23 +4,23 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_shenguang_5",
-			say = "在敲定了作战计划的细节后，无数人员开始为了同一个目标忙碌起来。",
 			bgm = "battle-thechariotvii",
+			nameColor = "#A9F548FF",
+			say = "在敲定了作战计划的细节后，无数人员开始为了同一个目标忙碌起来。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_5",
 			say = "此时此刻，撒丁尼亚联盟第一次成为了一个整体，一个真正的——联盟。",
 			typewriter = {
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_5",
 			say = "伴随着一条条指令从联合作战司令部中发出，各国舰队开始有条不紊地阻击起三支塞壬军团。",
 			typewriter = {
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_5",
 			say = "随后，位于撒丁岛的永夜领域核心节点启动，在主动暴露的同时做出了将要摧毁罗马城的姿态。",
 			typewriter = {
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_shenguang_5",
 			say = "这一威胁性姿态果然引起了塞壬防御系统的反制。",
 			typewriter = {

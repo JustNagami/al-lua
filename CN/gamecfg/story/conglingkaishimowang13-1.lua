@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_545",
-			say = "魔物如乌云般覆盖着天空，犹如雨点般落下。",
 			bgm = "battle-boss-camelot",
+			say = "魔物如乌云般覆盖着天空，犹如雨点般落下。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_545",
 			say = "剑与魔法，机械与盔甲，彼此交织碰撞着。",
 			typewriter = {
@@ -42,8 +42,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "jiulaimu_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -60,9 +60,9 @@ return {
 					}
 				},
 				{
-					delay = 0.5,
 					name = "jiulaimu_qingxun",
 					time = 3,
+					delay = 0.5,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -79,9 +79,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "jiulaimu_hangmu",
 					time = 3,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -98,9 +98,9 @@ return {
 					}
 				},
 				{
-					delay = 1.8,
 					name = "jiulaimu_zhanlie",
 					time = 3,
+					delay = 1.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -119,8 +119,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_545",
 			say = "当我们赶到的时候，长城之上已经变为混乱的战场。",
 			typewriter = {
@@ -129,8 +129,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "jiulaimu_qingxun",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -147,9 +147,9 @@ return {
 					}
 				},
 				{
-					delay = 0.3,
 					name = "jiulaimu_qingxun",
 					time = 3,
+					delay = 0.3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -166,9 +166,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "jiulaimu_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -185,9 +185,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "jiulaimu_hangmu",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -204,9 +204,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "jiulaimu_zhanlie",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -243,11 +243,11 @@ return {
 			}
 		},
 		{
-			actor = 901110,
 			side = 2,
 			bgName = "star_level_bg_545",
 			factiontag = "王国军守护骑士",
 			dir = 1,
+			actor = 901110,
 			nameColor = "#A9F548FF",
 			say = "看来接下来是一场苦战了。",
 			painting = {
@@ -260,11 +260,11 @@ return {
 			}
 		},
 		{
-			actor = 901130,
 			side = 2,
 			bgName = "star_level_bg_545",
 			factiontag = "王国军守护骑士",
 			dir = 1,
+			actor = 901130,
 			nameColor = "#A9F548FF",
 			say = "王国军守护骑士，绝不屈服！",
 			painting = {
@@ -277,11 +277,11 @@ return {
 			}
 		},
 		{
-			actor = 903020,
 			side = 2,
 			bgName = "star_level_bg_545",
 			factiontag = "王国军方旗骑士",
 			dir = 1,
+			actor = 903020,
 			nameColor = "#A9F548FF",
 			say = "诸位坚守阵型，绝对不能放任何一只魔物过去！",
 			painting = {
@@ -312,18 +312,18 @@ return {
 			},
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "renqitoupiao_daoguang",
-					center = true
+					active = true
 				}
 			}
 		},
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_545",
 			factiontag = "王国军方旗骑士",
 			dir = 1,
+			bgName = "star_level_bg_545",
 			actor = 205130,
 			nameColor = "#A9F548FF",
 			say = "抱歉！让你们久等了！",
@@ -336,17 +336,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -498,11 +498,11 @@ return {
 			}
 		},
 		{
-			actor = 903020,
 			side = 2,
 			bgName = "star_level_bg_545",
 			factiontag = "王国军方旗骑士",
 			dir = 1,
+			actor = 903020,
 			nameColor = "#A9F548FF",
 			say = "我们常年坚守在长城，就是为了守护身后的人民不受魔王军的侵扰。",
 			painting = {
@@ -551,11 +551,11 @@ return {
 			}
 		},
 		{
-			actor = 205130,
 			side = 2,
 			bgName = "star_level_bg_545",
 			factiontag = "王国军方旗骑士",
 			dir = 1,
+			actor = 205130,
 			nameColor = "#A9F548FF",
 			say = "既然村庄的问题解决完毕，接下来该解决这边的问题了。",
 			painting = {
@@ -622,11 +622,11 @@ return {
 			}
 		},
 		{
-			actor = 205130,
 			side = 2,
 			bgName = "star_level_bg_545",
 			factiontag = "王国军方旗骑士",
 			dir = 1,
+			actor = 205130,
 			nameColor = "#A9F548FF",
 			say = "巨龙领主……呵，来得正好，一直肆虐的天空猎杀队就是她所操纵的。",
 			painting = {
@@ -659,9 +659,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_545",
 			factiontag = "巨龙领主",
 			dir = 1,
+			bgName = "star_level_bg_545",
 			actor = 403022,
 			nameColor = "#FF9B93",
 			say = "吼、吼、吼！",
@@ -674,17 +674,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -836,11 +836,11 @@ return {
 			}
 		},
 		{
-			actor = 403022,
 			side = 2,
 			bgName = "star_level_bg_545",
 			factiontag = "巨龙领主",
 			dir = 1,
+			actor = 403022,
 			nameColor = "#FF9B93",
 			say = "啊哈哈哈！王国军已经落魄到需要冒险者小队来保卫长城了么？！",
 			painting = {
@@ -853,8 +853,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -943,11 +943,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_545",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哼哼哼~我的剑也未尝不利，是时候宝剑出鞘了！",

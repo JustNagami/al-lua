@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "battle-unknown-approaching",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "奇异点「奈落」·周边海域",
-			bgm = "battle-unknown-approaching",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "自从行动开始后，帕克菲克洋联合舰队就在企业的指挥下围绕奈落进行了一系列部署。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "与此前的预测一样，奈落的强度在随着时间逐步增强，被撕裂的破口越来越多，出现的敌人也愈发强大。",
@@ -58,10 +58,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900284,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "监测到领袖级别敌人作战单位出现，判定威胁程度极高，请谨慎应对。",
 			typewriter = {
 				speed = 0.05,
@@ -69,17 +69,17 @@ return {
 			}
 		},
 		{
-			nameColor = "#FF9B93",
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
-			shakeTime = 3,
+			nameColor = "#FF9B93",
 			actorName = "响亮的嚎叫声",
+			shakeTime = 3,
+			hidePaintObj = true,
 			say = "嗷呜——————",
 			movableNode = {
 				{
-					time = 1000,
 					name = "chongying_m_boss01",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 2
@@ -175,10 +175,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "此类敌人的力量来源，我们最为熟悉。",
 			typewriter = {
 				speed = 0.05,
@@ -202,10 +202,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过弱点存在的位置，以及击破弱点的方式，或许会与诸位设想的不太一样。",
 			typewriter = {
 				speed = 0.05,
@@ -216,10 +216,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "请允许本次，由我们来为诸位进行示范性打击。",
 			typewriter = {
 				speed = 0.05,
@@ -230,10 +230,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……{namecode:299:大山}大人？！没想到居然是您带队前来支援……",
 			typewriter = {
 				speed = 0.05,
@@ -257,10 +257,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "——先行一步。",
 			typewriter = {
 				speed = 0.05,
@@ -268,9 +268,9 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
-			mode = 1,
 			bgName = "bg_canghongzhiyan_cg7",
+			mode = 1,
+			hidePainting = true,
 			sequence = {
 				{
 					"",
@@ -278,17 +278,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -371,13 +371,13 @@ return {
 			}
 		},
 		{
-			actor = 501020,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg7",
+			dir = 1,
+			actor = 501020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哇哦，感觉有好戏看了……",
 			typewriter = {
 				speed = 0.05,
@@ -385,13 +385,13 @@ return {
 			}
 		},
 		{
-			actor = 501020,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_canghongzhiyan_cg7",
+			dir = 1,
+			actor = 501020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "冲冲冲！",
 			typewriter = {
 				speed = 0.05,

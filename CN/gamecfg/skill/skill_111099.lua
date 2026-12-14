@@ -1,7 +1,7 @@
 return {
 	uiEffect = "",
-	cd = 0,
 	painting = 1,
+	cd = 0,
 	id = 111099,
 	castCV = "skill",
 	desc = "",

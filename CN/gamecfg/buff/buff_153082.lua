@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				rant = 10000,
-				target = "TargetSelf",
 				skill_id = 153082,
+				target = "TargetSelf",
 				time = 1
 			}
 		}
@@ -23,16 +23,16 @@ return {
 				},
 				arg_list = {
 					rant = 10000,
-					target = "TargetSelf",
 					skill_id = 153082,
+					target = "TargetSelf",
 					time = 1
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "主炮连射",
 	time = 0,
+	name = "主炮连射",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

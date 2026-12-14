@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"于启航之前\n\n<size=45>一　一切的开始</size>",
@@ -17,11 +17,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			portrait = 106014,
-			dir = 1,
-			actorName = "长岛",
-			bgm = "story-richang-11",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 106014,
+			bgm = "story-richang-11",
+			actorName = "长岛",
 			hidePaintObj = true,
 			say = "——这里是行政部的前台接待长岛，请问有什么可以帮您的？",
 			painting = {
@@ -34,8 +34,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "少女充满活力的嗓音隐约从室内传来。",
@@ -48,10 +48,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			portrait = 106014,
-			dir = 1,
-			actorName = "长岛",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 106014,
+			actorName = "长岛",
 			hidePaintObj = true,
 			say = "——好的，我明白了，稍后帮您转达哦~",
 			painting = {
@@ -64,8 +64,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "此刻，我正站在为了保障某个特殊项目运作而设立的办公室大门前。",
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "我伸出手触碰门扉，却在即将推开之际，陷入了犹豫之中。",
@@ -86,9 +86,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_story_task_2",
+			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "两周前的指挥室——",
 			typewriter = {
@@ -96,17 +96,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "在大家按照惯例聚在指挥室中讨论度假计划时，滨江突然如此提案到。",
@@ -169,10 +169,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 599010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊哈哈，看来指挥官也觉得这方案靠谱啊！",
 			typewriter = {
 				speed = 0.05,
@@ -256,12 +256,12 @@ return {
 			}
 		},
 		{
-			actor = 303190,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 303190,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "邮轮么……确实和假日十分搭配呢。",
 			painting = {
 				alpha = 0.3,
@@ -273,12 +273,12 @@ return {
 			}
 		},
 		{
-			actor = 302230,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 302230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘿嘿，大家一起坐船出门，有种修学旅行的感觉呢。",
 			painting = {
 				alpha = 0.3,
@@ -290,12 +290,12 @@ return {
 			}
 		},
 		{
-			actor = 206060,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 206060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……指挥官的移动港区。",
 			painting = {
 				alpha = 0.3,
@@ -307,12 +307,12 @@ return {
 			}
 		},
 		{
-			actor = 105170,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 105170,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸……可是大家平时也一直是在海上执行任务啊，感觉也没什么特别的。",
 			painting = {
 				alpha = 0.3,
@@ -327,10 +327,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好不容易到假期，还要一起去海上泡着么……？",
 			painting = {
 				alpha = 0.3,
@@ -382,10 +382,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔……如果是邮轮旅行的话，大家还可以一起去无人岛看一下。",
 			painting = {
 				alpha = 0.3,
@@ -400,10 +400,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们分批次在那边建设了那么久，现在应该已经大变样了吧~",
 			painting = {
 				alpha = 0.3,
@@ -415,12 +415,12 @@ return {
 			}
 		},
 		{
-			actor = 502010,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 502010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不光是无人岛。有了邮轮，大家还可以一同去更多有趣的地方哦。",
 			painting = {
 				alpha = 0.3,
@@ -432,12 +432,12 @@ return {
 			}
 		},
 		{
-			actor = 502010,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 502010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当然，这些是要留待行程规划阶段的后话了。",
 			painting = {
 				alpha = 0.3,
@@ -449,12 +449,12 @@ return {
 			}
 		},
 		{
-			actor = 199030,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 199030,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "邮轮……安克雷奇……想要，坐游轮！",
 			painting = {
 				alpha = 0.3,
@@ -469,10 +469,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 299030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "柴郡也想~柴郡也想坐邮轮~！",
 			painting = {
 				alpha = 0.3,
@@ -487,10 +487,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "说到邮轮……就肯定会有不可思议事件！",
 			painting = {
 				alpha = 0.3,
@@ -505,10 +505,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不该存在的楼梯……凭空多出的客房……走廊中的陌生脚印……！",
 			painting = {
 				alpha = 0.3,
@@ -523,10 +523,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 101490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我已经开始兴奋起来了！",
 			painting = {
 				alpha = 0.3,
@@ -538,12 +538,12 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "邮轮大冒险！",
 			painting = {
 				alpha = 0.3,
@@ -558,10 +558,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "邮轮大冒险~！",
 			painting = {
 				alpha = 0.3,
@@ -576,10 +576,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "邮轮大冒险~~！",
 			painting = {
 				alpha = 0.3,
@@ -615,12 +615,12 @@ return {
 			}
 		},
 		{
-			actor = 805010,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过指挥官，这个方案似乎还有一个现实问题。",
 			painting = {
 				alpha = 0.3,
@@ -635,10 +635,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 805010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "现在的港区内，并没有可供使用的邮轮。",
 			painting = {
 				alpha = 0.3,
@@ -650,12 +650,12 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "要不本王直接租一艘过来？现买一艘也行。",
 			painting = {
 				alpha = 0.3,
@@ -721,10 +721,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哇哦——好主意啊！",
 			painting = {
 				alpha = 0.3,
@@ -736,12 +736,12 @@ return {
 			}
 		},
 		{
-			actor = 805010,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……有道理，这样的话确实是最舒服的方案。",
 			painting = {
 				alpha = 0.3,
@@ -756,10 +756,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，还能在建造途中，根据我们自己的想法添加些有趣的设计呢~",
 			painting = {
 				alpha = 0.3,
@@ -771,12 +771,12 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "本王赞同，指挥官觉得如何？",
 			painting = {
 				alpha = 0.3,
@@ -964,8 +964,8 @@ return {
 			actor = 0,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唉……毕竟之前都如此约定了。",
 			typewriter = {
 				speed = 0.05,
@@ -978,17 +978,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0

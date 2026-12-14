@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"阿尔萨斯过热中！\n\n<size=45>七　“最终手段”</size>",
@@ -14,29 +14,29 @@ return {
 			}
 		},
 		{
-			fontsize = 39,
-			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "在布伦努斯产生误会的小插曲之后，又和阿尔萨斯进行了许多项训练。",
+			side = 2,
 			bgm = "story-richang-10",
+			fontsize = 39,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "在布伦努斯产生误会的小插曲之后，又和阿尔萨斯进行了许多项训练。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -44,24 +44,24 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
+			side = 2,
 			say = "直到天色暗淡时，阿尔萨斯提出想要测试一下情感模块的耐性提升效果。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
+			side = 2,
 			say = "在配合她完成了简单的测试后——",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -88,8 +88,8 @@ return {
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			side = 2,
-			say = "（虽然提高了五秒是个不小的进步，但这样下去效率还是太差了……）",
 			fontsize = 39,
+			say = "（虽然提高了五秒是个不小的进步，但这样下去效率还是太差了……）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -131,8 +131,8 @@ return {
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			side = 2,
-			say = "不是的，阿尔萨斯做得已经很棒了。",
 			fontsize = 39,
+			say = "不是的，阿尔萨斯做得已经很棒了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -144,8 +144,8 @@ return {
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			side = 2,
-			say = "况且，阿尔萨斯频繁失控的原因在我，就算要道歉也应该是我来道歉才对。",
 			fontsize = 39,
+			say = "况且，阿尔萨斯频繁失控的原因在我，就算要道歉也应该是我来道歉才对。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -182,24 +182,24 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
+			side = 2,
 			say = "阿尔萨斯如同刚刚那样红着脸，但这一次，她没有陷入失控之中。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
+			side = 2,
 			say = "少女轻轻咬了咬嘴唇，双手握拳像是下定决心一般。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -271,8 +271,8 @@ return {
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			side = 2,
-			say = "阿尔萨斯……你现在好像……能控制住了？",
 			fontsize = 39,
+			say = "阿尔萨斯……你现在好像……能控制住了？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -314,8 +314,8 @@ return {
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			side = 2,
-			say = "尽管告诉我吧，不管什么样的协助我都会竭尽全力。",
 			fontsize = 39,
+			say = "尽管告诉我吧，不管什么样的协助我都会竭尽全力。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -367,12 +367,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
+			side = 2,
 			say = "阿尔萨斯把手上的甲胄脱了下来，丢在了办公桌上。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -409,12 +409,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
+			side = 2,
 			say = "阿尔萨斯的脸颊和身躯变得比平时还要潮红。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -436,12 +436,12 @@ return {
 			}
 		},
 		{
-			side = 2,
+			fontsize = 39,
 			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
+			side = 2,
 			say = "她锁上了指挥室的门，接着回头看向我，眼神中不再带着迷茫和慌乱。",
-			fontsize = 39,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

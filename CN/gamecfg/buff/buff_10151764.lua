@@ -33,12 +33,12 @@ return {
 	{},
 	{},
 	{},
-	icon = 151760,
 	name = "",
 	time = 3,
+	picture = "",
+	desc = "",
 	stack = 3,
 	id = 151764,
-	picture = "",
-	last_effect = "",
-	desc = ""
+	icon = 151760,
+	last_effect = ""
 }

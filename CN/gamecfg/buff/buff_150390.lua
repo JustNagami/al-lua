@@ -23,9 +23,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				count = 6,
-				effect = "shield06",
 				damage = 10,
+				effect = "shield06",
+				count = 6,
 				attack_attribute = 1,
 				cld_list = {
 					{
@@ -59,9 +59,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				count = 6,
-				effect = "shield06",
 				damage = 10,
+				effect = "shield06",
+				count = 6,
 				attack_attribute = 1,
 				cld_list = {
 					{
@@ -95,9 +95,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				count = 6,
-				effect = "shield06",
 				damage = 10,
+				effect = "shield06",
+				count = 6,
 				attack_attribute = 1,
 				cld_list = {
 					{
@@ -130,8 +130,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				quota = 1,
 				skill_id = 150273,
+				quota = 1,
 				target = "TargetSelf",
 				check_target = {
 					"TargetAllHelp",
@@ -165,12 +165,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 150390,
 	time = 15,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150390,
+	color = "yellow",
 	icon = 150270,
 	last_effect = ""
 }

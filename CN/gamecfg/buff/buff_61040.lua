@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 8,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 61040,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 61040,
+	color = "red",
 	icon = 61040,
 	last_effect = "",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 5,
-				skill_id = 61042
+				skill_id = 61042,
+				time = 5
 			}
 		},
 		{
@@ -28,8 +28,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				maxTargetNumber = 0,
 				time = 5,
+				maxTargetNumber = 0,
 				skill_id = 61040,
 				check_target = {
 					"TargetAllHelp",

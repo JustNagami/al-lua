@@ -6,8 +6,8 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
-			bgName = "star_level_bg_504",
 			dir = 1,
+			bgName = "star_level_bg_504",
 			bgm = "battle-donghuang-static",
 			actor = 506020,
 			nameColor = "#A9F548FF",
@@ -18,17 +18,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -39,10 +39,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "报告指挥官，北海风暴解析舰队第一轮饱和式打击已结束，目标依然健在。",
 			typewriter = {
 				speed = 0.05,
@@ -53,10 +53,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "报告指挥官，东海风暴解析舰队第一轮饱和式打击已结束，目标依然健在。",
 			typewriter = {
 				speed = 0.05,
@@ -126,15 +126,15 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "第二轮打击结束后，四个目标风暴依然健在，不过风力均已有了明显减弱。",
 			movableNode = {
 				{
-					time = 1000,
 					name = "dh_gongjijian",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -156,17 +156,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -174,15 +174,15 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "第三轮打击结束后，较弱的壹号和肆号风暴已经奄奄一息，贰号风暴和叁号风暴也开始难以为继了。",
 			movableNode = {
 				{
-					time = 1000,
 					name = "dh_gongjijian",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -204,17 +204,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -222,15 +222,15 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "终于，在第四轮打击结束后，大海仿佛在这一刻平静了下来。",
 			movableNode = {
 				{
-					time = 1000,
 					name = "dh_gongjijian",
+					time = 1000,
 					spine = {
 						action = "",
 						scale = 1.2
@@ -252,17 +252,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -270,8 +270,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "四个预定打击目标已全部烟消云散，位于东煌海岸线那道终年不息的大风暴，如今正在连锁反应中快速崩溃着。",

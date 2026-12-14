@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,9 +15,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_guild_blue_n",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_guild_blue_n",
 			spacing = 30,
 			bgm = "theme-seaandsun-image",
 			rectMargin = {
@@ -49,9 +49,9 @@ return {
 				}
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -59,11 +59,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
-			bgName = "bg_guild_blue",
 			factiontag = "皇家？？大使",
 			dir = 1,
+			bgName = "bg_guild_blue",
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "咳咳——在座各位旅游大使，以及受邀前来的特别监督员，指挥官。",
@@ -72,17 +72,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -206,8 +206,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "会议室内陷入了一阵短暂的、充满困惑的寂静。随后，焦苏埃·卡尔杜齐起身提醒。",
@@ -243,11 +243,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "皇家？？大使",
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哼哼，那是因为她昨天打赌输给我了哦~",
@@ -272,11 +272,11 @@ return {
 			}
 		},
 		{
-			actor = 102330,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "白鹰旅游大使",
 			dir = 1,
+			actor = 102330,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯，此刻应将“善解人意”的情绪数值上调82.97%……",
@@ -361,11 +361,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "皇家旅游大使",
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "听懂了！原来是旅游主题会议嘛，喊我来真是大材小用了呢~",
@@ -375,11 +375,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "皇家旅游大使",
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "论及兼具深厚历史文化底蕴与迷人自然风光的度假目的地，皇家自然是当仁不让的选择！",
@@ -389,11 +389,11 @@ return {
 			}
 		},
 		{
-			actor = 502080,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "东煌旅游大使",
 			dir = 1,
+			actor = 502080,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "旅游~！只要能出去玩，去哪儿都行！旅游旅游~！",
@@ -403,11 +403,11 @@ return {
 			}
 		},
 		{
-			actor = 403020,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "铁血旅游大使",
 			dir = 1,
+			actor = 403020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "旅游~！只要能出去玩，去哪儿都行！旅游旅游~！",
@@ -417,11 +417,11 @@ return {
 			}
 		},
 		{
-			actor = 1101010,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "郁金王国旅游大使",
 			dir = 1,
+			actor = 1101010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "…………（沉浸式看书）",
@@ -431,11 +431,11 @@ return {
 			}
 		},
 		{
-			actor = 901110,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "维希教廷旅游大使",
 			dir = 1,
+			actor = 901110,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "…………（沉浸式睡觉）",
@@ -445,8 +445,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "场面逐渐朝着各说各话的方向发展，但总感觉……好像少了一道声音？",
@@ -456,8 +456,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "视线越过圆桌，投向难得安静待在角落里的绿头猫咪。",
@@ -467,8 +467,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "{namecode:98:明石}双手放在膝盖上，坐得端正，脸上挂着标准的商业微笑，却一言不发。",
@@ -478,11 +478,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "皇家旅游大使",
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "对哦……重樱代表，你有什么提议吗？",
@@ -492,11 +492,11 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "重樱旅游大使",
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "喵？",
@@ -521,11 +521,11 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "重樱旅游大使",
 			dir = 1,
+			actor = 312010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "喵~",
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "众人",
+			side = 2,
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -575,11 +575,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "皇家旅游大使",
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯……好主意！那么，在最终决定前，就请大家把想法投递到指挥官的邮箱——",
@@ -589,8 +589,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "话音未落，一阵急促的冲刺声由远及近。",
@@ -600,8 +600,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "伴随着“哐当”一声巨响，会议室大门被撞开，一道身影稳稳刹在我面前。",
@@ -611,11 +611,11 @@ return {
 			}
 		},
 		{
-			actor = 401520,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "特别派送员",
 			dir = 1,
+			actor = 401520,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "咻——指挥官指挥官！你的特急派送！",
@@ -625,8 +625,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "从{namecode:540:Z52}手中接过信件，拆开信封的瞬间，一张印制精美的卡片滑落出来。",
@@ -651,11 +651,11 @@ return {
 			}
 		},
 		{
-			actor = 403020,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "铁血旅游大使",
 			dir = 1,
+			actor = 403020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "“奖品：浮金湾假日奢游单人尊享套餐”……？！！",
@@ -768,8 +768,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "我拿起笔，在卡片上的“单人”二字上划了一道横线。",
@@ -835,11 +835,11 @@ return {
 			}
 		},
 		{
-			actor = 205100,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "皇家旅游大使",
 			dir = 1,
+			actor = 205100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "既然是指挥官的决定，我们当然是乐意之至~",
@@ -849,11 +849,11 @@ return {
 			}
 		},
 		{
-			actor = 401520,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "特别派送员",
 			dir = 1,
+			actor = 401520,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "决定了？那现在就出发吧！我已经准备好了！",
@@ -877,8 +877,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue",
 			hidePaintObj = true,
 			say = "然而{namecode:540:Z52}只思考了不到一秒，便从文件柜后拖出一块冲浪板，眼神发亮。",
@@ -888,11 +888,11 @@ return {
 			}
 		},
 		{
-			actor = 401520,
 			side = 2,
 			bgName = "bg_guild_blue",
 			factiontag = "特别派送员",
 			dir = 1,
+			actor = 401520,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "海浪不等人！指挥官，我先去做初步侦查啦！",

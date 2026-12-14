@@ -16,8 +16,8 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				skill_id = 18620,
 				minWeaponNumber = 1,
+				skill_id = 18620,
 				check_weapon = true,
 				label = {
 					"CL",
@@ -31,10 +31,10 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				time = 20,
-				skill_id = 18621,
 				minWeaponNumber = 1,
+				time = 20,
 				check_weapon = true,
+				skill_id = 18621,
 				label = {
 					"DD",
 					"MG"
@@ -47,10 +47,10 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				time = 10,
-				skill_id = 18621,
 				minWeaponNumber = 1,
+				time = 10,
 				check_weapon = true,
+				skill_id = 18621,
 				label = {
 					"CL",
 					"MG"
@@ -64,8 +64,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 3,
 				minWeaponNumber = 1,
+				time = 3,
 				check_weapon = true,
 				skill_id = 18621,
 				label = {
@@ -245,14 +245,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "yellow",
+	name = "",
+	init_effect = "",
+	id = 18620,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 18620,
+	color = "yellow",
 	icon = 19690,
 	last_effect = ""
 }

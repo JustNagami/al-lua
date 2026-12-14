@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,19 +18,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			bgm = "theme-hospitalnight-mystic",
 			bgName = "star_level_bg_670",
 			say = "根据设计图，废弃管道的入口位于放射科正下方，但图上却并未标明通往地下的入口。",
-			bgm = "theme-hospitalnight-mystic",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_670",
 			say = "无奈之下，我们只好先前往放射科，再分头展开搜索。",
 			typewriter = {
@@ -97,11 +97,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "奇怪的病人",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "呀~这是终于来了一位能治病的医生吗？",
@@ -160,10 +160,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_670",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600072,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "我正在寻找一个通往地下室的入口，据说就在这附近。",
 			typewriter = {
@@ -172,11 +172,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "奇怪的病人",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "嗯~如果没猜错的话，我大概知道你要找的入口在哪哦~",
@@ -205,10 +205,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_670",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600072,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "你想要什么？",
 			typewriter = {
@@ -217,11 +217,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "奇怪的病人",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "哎呀，不用心急……你看到我怀中的这台仪器了吗？",
@@ -231,14 +231,14 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "话语间，她轻轻敲了敲这台仪器的屏幕。屏幕上方的领口随之微微松开，露出白皙的锁骨。",
 			hideRecordIco = true,
+			actor = 9600072,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "话语间，她轻轻敲了敲这台仪器的屏幕。屏幕上方的领口随之微微松开，露出白皙的锁骨。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -275,11 +275,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "奇怪的病人",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "我就会告诉你入口的正确位置哦！",
@@ -364,11 +364,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "奇怪的病人",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "这可是见到你之后才发生的变化……原因好像不难猜呢~",
@@ -378,28 +378,28 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "她的吐息拂过我的耳垂，不知为何并没有酒精的味道，反而是带着淡淡的香料气息。",
 			hideRecordIco = true,
+			actor = 9600072,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "她的吐息拂过我的耳垂，不知为何并没有酒精的味道，反而是带着淡淡的香料气息。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "我不由自主地屏住了呼吸，感受着她的体温从肌肤接触的位置传来——不知何时，她已经握住了我的手。",
 			hideRecordIco = true,
+			actor = 9600072,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "我不由自主地屏住了呼吸，感受着她的体温从肌肤接触的位置传来——不知何时，她已经握住了我的手。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -451,11 +451,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "奇怪的病人",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "既然是深度检查，那距离还是越近越好对吧？",
@@ -465,11 +465,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "奇怪的病人",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "更何况……你已经通过那台仪器看透了我内心深处的秘密，那么接下来，就该轮到我了吧？",
@@ -482,10 +482,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_670",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 9600072,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "我之前没同意过要做这件事吧？",
 			typewriter = {
@@ -509,11 +509,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "奇怪的病人",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "若是你真的想知道地下室入口的位置……那就试着满足我吧？",
@@ -523,11 +523,11 @@ return {
 			}
 		},
 		{
-			actor = 9600072,
 			side = 2,
 			bgName = "star_level_bg_670",
 			factiontag = "奇怪的病人",
 			dir = 1,
+			actor = 9600072,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "从外表开始……再到内心深处……我可是很期待能够了解你更多呢~",

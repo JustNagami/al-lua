@@ -1,20 +1,20 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "JIARIHANGXIANRICHANG1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "JIARIHANGXIANRICHANG1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			side = 2,
 			dir = 1,
 			blackBg = true,
+			stopbgm = true,
 			say = "新伙伴的到来，也给港区带来了不太一样的欢乐氛围，以下，便是点缀在《维纳斯挑战赛》期间的几段愉快插曲——",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -50,15 +50,15 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_106",
-			actor = 900303,
 			dir = 1,
+			bgName = "star_level_bg_106",
+			bgm = "doa_story1",
+			actor = 900303,
 			nameColor = "#a9f548",
 			say = "期间限定{namecode:98}甜品摊绝赞开张中~有各种口味的可丽饼哦~走过路过不要错过~",
-			bgm = "doa_story1",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -102,8 +102,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 900303,
 			dir = 1,
+			actor = 900303,
 			nameColor = "#a9f548",
 			say = "做可丽饼的主意能派上用场，真是太好了呢，{namecode:98}~",
 			typewriter = {
@@ -167,8 +167,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 900303,
 			dir = 1,
+			actor = 900303,
 			nameColor = "#a9f548",
 			say = "欢迎光临！咦？姐姐和指挥官在一起？",
 			typewriter = {
@@ -181,8 +181,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -194,8 +194,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 900304,
 			dir = 1,
+			actor = 900304,
 			nameColor = "#a9f548",
 			say = "只、只是碰巧而已！",
 			effects = {
@@ -214,9 +214,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_106",
+			dir = 1,
 			say = "没错，今天和凪咲一起来到了{namecode:98}和海咲的露天小摊，至于个中缘由——",
 			effects = {
 				{
@@ -236,14 +236,14 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 900304,
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 900304,
+			nameColor = "#a9f548",
 			say = "笨狗，要不要吃可丽饼？",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -274,8 +274,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "……？",
 			typewriter = {
@@ -306,10 +306,10 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 900304,
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 900304,
+			nameColor = "#a9f548",
 			say = "咳…就是突然想吃她们的可丽饼了！一句话，你去还是不去啦！",
 			typewriter = {
 				speed = 0.05,
@@ -321,8 +321,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -331,8 +331,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "原来如此，果然是关心妹妹的姐姐呢。",
 			typewriter = {
@@ -345,13 +345,13 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_106",
+			dir = 1,
 			say = "如此这般，最后和凪咲来到了这里。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -401,8 +401,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 900303,
 			dir = 1,
+			actor = 900303,
 			nameColor = "#a9f548",
 			say = "每个口味都很好吃哦~不过，我的个人推荐还是香草芒果味呢~",
 			typewriter = {
@@ -415,9 +415,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_106",
+			dir = 1,
 			say = "那个确实是很好吃…",
 			typewriter = {
 				speed = 0.05,
@@ -432,8 +432,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 900304,
 			dir = 1,
+			actor = 900304,
 			nameColor = "#a9f548",
 			say = "既、既然海咲都这么强力推荐了……",
 			typewriter = {
@@ -446,9 +446,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_106",
+			dir = 1,
 			say = "看来只能选这个了呢——",
 			typewriter = {
 				speed = 0.05,
@@ -469,8 +469,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 900303,
 			dir = 1,
+			actor = 900303,
 			nameColor = "#a9f548",
 			say = "嘿嘿~感谢支持~嗯~？姐姐？我脸上有什么东西吗？",
 			typewriter = {
@@ -518,8 +518,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 900304,
 			dir = 1,
+			actor = 900304,
 			nameColor = "#a9f548",
 			say = "都说了只是碰巧啦！打工要加油哦！走了啦，笨狗！",
 			typewriter = {
@@ -532,8 +532,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -558,9 +558,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_106",
+			dir = 1,
 			say = "告别了海咲她们，与凪咲又稍微同行了一段路——",
 			typewriter = {
 				speed = 0.05,
@@ -575,8 +575,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 900304,
 			dir = 1,
+			actor = 900304,
 			nameColor = "#a9f548",
 			say = "虽说没遇上什么太险峻的情况，不过突然来到陌生的地方，本来还有点担心…",
 			typewriter = {
@@ -608,8 +608,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_106",
-			actor = 900304,
 			dir = 1,
+			actor = 900304,
 			nameColor = "#a9f548",
 			say = "干嘛又露出那副恶心的笑容看着我啦！笨狗！",
 			typewriter = {

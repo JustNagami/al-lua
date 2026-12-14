@@ -1,9 +1,9 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN3",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN3",
 	fadein = 1.5,
 	scripts = {
 		{
@@ -11,10 +11,10 @@ return {
 			side = 2,
 			actorName = "代理KP",
 			factiontag = "有疑问找{namecode:428:欧根}",
+			bgm = "theme-highseasfleet-reborn",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "啊……插播一段关于成功与失败判定的补充规则。",
-			bgm = "theme-highseasfleet-reborn",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

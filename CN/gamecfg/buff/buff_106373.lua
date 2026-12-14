@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 106374,
-				minTargetNumber = 1,
 				time = 4,
+				minTargetNumber = 1,
 				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
@@ -40,8 +40,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 106374,
-					minTargetNumber = 1,
 					time = 4,
+					minTargetNumber = 1,
 					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
@@ -74,8 +74,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 106374,
-					minTargetNumber = 1,
 					time = 4,
+					minTargetNumber = 1,
 					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
@@ -108,8 +108,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 106374,
-					minTargetNumber = 1,
 					time = 4,
+					minTargetNumber = 1,
 					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
@@ -142,8 +142,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 106374,
-					minTargetNumber = 1,
 					time = 4,
+					minTargetNumber = 1,
 					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
@@ -176,8 +176,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 106374,
-					minTargetNumber = 1,
 					time = 4,
+					minTargetNumber = 1,
 					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
@@ -210,8 +210,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 106374,
-					minTargetNumber = 1,
 					time = 4,
+					minTargetNumber = 1,
 					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
@@ -244,8 +244,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 106374,
-					minTargetNumber = 1,
 					time = 3,
+					minTargetNumber = 1,
 					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
@@ -278,8 +278,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 106374,
-					minTargetNumber = 1,
 					time = 3,
+					minTargetNumber = 1,
 					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
@@ -312,8 +312,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 106374,
-					minTargetNumber = 1,
 					time = 3,
+					minTargetNumber = 1,
 					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
@@ -346,8 +346,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 106374,
-					minTargetNumber = 1,
 					time = 3,
+					minTargetNumber = 1,
 					target = "TargetSelf",
 					check_target = {
 						"TargetSelf",
@@ -371,14 +371,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 106373,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 106373,
+	color = "red",
 	icon = 106370,
 	last_effect = ""
 }

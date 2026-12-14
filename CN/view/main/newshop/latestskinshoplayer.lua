@@ -413,8 +413,8 @@ function var_0_0.InitData(arg_27_0)
 	local var_27_0 = (arg_27_0.mode == var_0_0.MODE_EXPERIENCE or arg_27_0.mode == var_0_0.MODE_EXPERIENCE_FOR_ITEM) and 1 or 0
 
 	arg_27_0.filterValues = {
-		ownType = 0,
 		shipHaveType = 0,
+		ownType = 0,
 		typeType = {
 			0
 		},

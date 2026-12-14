@@ -1,21 +1,21 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "ZIJIANGJINLAN37",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "ZIJIANGJINLAN37",
 	fadein = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_wuzang_bg16",
+			nameColor = "#A9F548FF",
+			bgm = "theme-shinanometa",
 			stopbgm = true,
 			say = "大棋盘·中心区域",
-			bgm = "theme-shinanometa",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -39,8 +39,8 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_wuzang_bg16",
-			actor = 305100,
 			dir = 1,
+			actor = 305100,
 			nameColor = "#A9F548FF",
 			say = "{namecode:39}，观测的结果如何？",
 			painting = {
@@ -92,8 +92,8 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_wuzang_bg16",
-			actor = 305100,
 			dir = 1,
+			actor = 305100,
 			nameColor = "#A9F548FF",
 			say = "看起来是成功了……不过这种事真的就能这么顺利么？",
 			painting = {
@@ -121,8 +121,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_wuzang_bg16",
-			actor = 305100,
 			dir = 1,
+			actor = 305100,
 			nameColor = "#A9F548FF",
 			say = "但是经过处理的只有元魔方……承受着如此强烈的能量流动，构成{namecode:91}「基础」的魔方会怎么样？",
 			painting = {
@@ -174,8 +174,8 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_wuzang_bg16",
-			actor = 305100,
 			dir = 1,
+			actor = 305100,
 			nameColor = "#A9F548FF",
 			say = "也就是说这项技术的本质，并不是将META化变的无害，而只是尽可能延长META化舰船的使用期限罢了……",
 			painting = {
@@ -203,8 +203,8 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_wuzang_bg16",
-			actor = 305100,
 			dir = 1,
+			actor = 305100,
 			nameColor = "#A9F548FF",
 			say = "你自己是如何META化的？",
 			painting = {
@@ -232,8 +232,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_wuzang_bg16",
-			actor = 305100,
 			dir = 1,
+			actor = 305100,
 			nameColor = "#A9F548FF",
 			say = "你这么差的身体也和这个“中间过程”有关？",
 			painting = {
@@ -273,8 +273,8 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_wuzang_bg16",
-			actor = 305100,
 			dir = 1,
+			actor = 305100,
 			nameColor = "#A9F548FF",
 			say = "你一直都在强调决战兵器的用处。",
 			painting = {
@@ -290,8 +290,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_wuzang_bg16",
-			actor = 305100,
 			dir = 1,
+			actor = 305100,
 			nameColor = "#A9F548FF",
 			say = "可是之前你们有决战兵器，为什么也打输了？",
 			painting = {
@@ -343,8 +343,8 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_wuzang_bg16",
-			actor = 305100,
 			dir = 1,
+			actor = 305100,
 			nameColor = "#A9F548FF",
 			say = "……你的话语中有一种令人熟悉又让人安心的气息。",
 			painting = {
@@ -360,8 +360,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_wuzang_bg16",
-			actor = 305100,
 			dir = 1,
+			actor = 305100,
 			nameColor = "#A9F548FF",
 			say = "这实在是太危险了。你的目的究竟是什么，为什么要来帮我？",
 			painting = {

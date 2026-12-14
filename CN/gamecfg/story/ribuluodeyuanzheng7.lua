@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"日不落的远征\n\n<size=45>光荣的又一日</size>",
@@ -17,8 +17,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			bgm = "theme-glorious-meta",
 			sequence = {
@@ -53,9 +53,9 @@ return {
 			}
 		},
 		{
-			bgmDelay = 2,
 			mode = 1,
 			asideType = 3,
+			bgmDelay = 2,
 			sequence = {
 				{
 					"？？？·作战指挥室",
@@ -79,8 +79,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "日不落帝国",
+			bgName = "star_level_bg_306",
 			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
@@ -90,17 +90,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -178,8 +178,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "沉寂多年的通讯器突然响起，打断了光荣的思路。",
@@ -189,8 +189,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -201,8 +201,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -213,8 +213,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -225,8 +225,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -237,8 +237,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "含混不清的通讯结束了，房间中再次回归寂静。",
@@ -276,8 +276,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "光荣的眼前逐渐模糊，泪水的折射下，寂静的房间中仿佛重新变得热闹起来。",
@@ -287,11 +287,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
-			bgName = "star_level_bg_306",
 			factiontag = "日不落帝国",
 			dir = 1,
+			bgName = "star_level_bg_306",
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一团糟、真是一团糟。",
@@ -300,17 +300,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -324,11 +324,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "日不落帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我们各处的情报机关是怎么回事，那些东西是从哪里钻进来的？",
@@ -338,11 +338,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "日不落帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "为什么此前我们没有收到一丝一毫的消息？！",
@@ -367,11 +367,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "日不落帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……确定驻守的铁血、鸢尾还有塞壬联合舰队已经全灭了么？",
@@ -396,11 +396,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "日不落帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那就不能再添油过去了……",
@@ -410,11 +410,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "日不落帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "联系各地舰队就近集结，然后都给本王回来！",
@@ -437,11 +437,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "日不落帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这批敌人来的诡异……第二防线被攻破后，第三防线也难说了。",
@@ -464,11 +464,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "日不落帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "贝法，去联系各阵营代表，本王需要召开一次紧急会议。",
@@ -478,11 +478,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "日不落帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "然后，光荣，本王也要交给你一项重要任务。",
@@ -492,11 +492,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "日不落帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我们其实在暗中，有一批擅长应对这种情况的盟友。",
@@ -506,11 +506,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "日不落帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "本王这就拟一封求救信。「以永日之名」……她们一定会回应的。",
@@ -520,11 +520,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "日不落帝国",
 			dir = 1,
+			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你就守在通讯器前，一旦收到回复，立刻向本王直接报告。",
@@ -534,11 +534,11 @@ return {
 			}
 		},
 		{
-			actor = 207060,
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "日不落帝国",
 			dir = 1,
+			actor = 207060,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "遵命，陛下！",
@@ -548,10 +548,10 @@ return {
 			}
 		},
 		{
-			actor = 900487,
+			factiontag = "日不落帝国",
 			side = 2,
 			bgName = "star_level_bg_306",
-			factiontag = "日不落帝国",
+			actor = 900487,
 			nameColor = "#FFC960",
 			hidePaintObj = true,
 			say = "……这么多年过去了。",
@@ -560,17 +560,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -625,8 +625,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "光荣摇了摇头，强行压下心中激荡的情绪，淡淡的微笑重新回到了她的脸上。",
@@ -691,21 +691,21 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 1,
+			mode = 1,
+			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

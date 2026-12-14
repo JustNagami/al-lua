@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"埋葬于彼岸之花\n\n<size=45>决战兵器之相</size>",
@@ -14,14 +14,14 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "……咳、咳咳……头好晕。",
 			bgm = "story-nailuo-theme",
+			actor = 307060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "……咳、咳咳……头好晕。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "暗红色的天空下，岸边开满了无边无际的彼岸花。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "泛着幽幽光芒的河水犹如传说中的三途之川，时不时可以看见幽蓝色的火光一闪而过。",
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "而空中流淌的能量，正在向着一棵枯萎的巨大樱花树缓慢汇聚着。",
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "{namecode:96:瑞鹤}放出侦察机凌空搜索，很快就在彼岸花海中找到了所搜寻的目标。",
@@ -116,29 +116,29 @@ return {
 			}
 		},
 		{
-			actor = 307060,
-			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 307060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼……{namecode:84:武藏}大人，等等我，我们一同行动吧！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -149,10 +149,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……{namecode:96:瑞鹤}？没想到你能追到这里来……",
 			typewriter = {
 				speed = 0.05,
@@ -163,10 +163,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你是怎么进来的？",
 			typewriter = {
 				speed = 0.05,
@@ -190,10 +190,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没想到本岛内还留存有这样的东西……",
 			typewriter = {
 				speed = 0.05,
@@ -204,10 +204,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "看你身上散发的淡淡金光，想来是她把{namecode:83:大和}曾经送给她的礼物也借给你了吧。",
 			typewriter = {
 				speed = 0.05,
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "听到{namecode:84:武藏}的话后{namecode:96:瑞鹤}这才注意到，自己的身上似乎在进入仪式的核心区域后，就散发着似有似无的金色光芒。",
@@ -242,10 +242,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……想来，那玉牌是只能使用一次的。既然你已经来了，也没法就这样赶你回去。",
 			typewriter = {
 				speed = 0.05,
@@ -321,10 +321,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "阻止仪式的办法有两个。",
 			typewriter = {
 				speed = 0.05,
@@ -335,10 +335,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "其一，去仪式的核心法阵中心直接打倒{namecode:91:赤城}，接管并停止仪式。",
 			typewriter = {
 				speed = 0.05,
@@ -349,10 +349,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "其二，打破仪式的守护结界，破坏仪式的封闭性，进而逐步瓦解仪式。",
 			typewriter = {
 				speed = 0.05,
@@ -389,10 +389,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "仪式汇聚了相当程度的力量。在仪式完成之前，越接近中心，作为仪式操控者的{namecode:91:赤城}所能调用的力量就越大。",
 			typewriter = {
 				speed = 0.05,
@@ -403,10 +403,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "相应的，想要去阻止她的人，所要受到的阻力也越大。",
 			typewriter = {
 				speed = 0.05,
@@ -417,10 +417,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "相比之下，破坏仪式的守护结界虽然不能立刻阻止仪式，但是却有另一个好处。",
 			typewriter = {
 				speed = 0.05,
@@ -431,10 +431,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "此时此刻，仪式的守护结界已经和笼罩本岛的重樱大结界合二为一了。",
 			typewriter = {
 				speed = 0.05,
@@ -445,10 +445,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "打破仪式的守护结界，也就等于打破了封闭重樱群岛的大结界。",
 			typewriter = {
 				speed = 0.05,
@@ -472,10 +472,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "也可以在万一局面失控的时候……让本岛内的人通过结界的缺口撤离。",
 			typewriter = {
 				speed = 0.05,
@@ -538,10 +538,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如今，我可以在结界内尽情破坏，吸引{namecode:91:赤城}的注意力。",
 			typewriter = {
 				speed = 0.05,
@@ -552,10 +552,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而你就可以借此机会，偷偷靠近中心伺机行动了。",
 			typewriter = {
 				speed = 0.05,
@@ -592,10 +592,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，不错的气势。",
 			typewriter = {
 				speed = 0.05,
@@ -605,28 +605,28 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "bg_bianzhihua_1",
-			actor = 305100,
 			dir = 1,
+			bgName = "bg_bianzhihua_1",
+			bgm = "theme-musashi-marching",
+			actor = 305100,
 			nameColor = "#A9F548FF",
 			say = "「那就由吾来打响第一枪，为汝开路吧。」",
-			bgm = "theme-musashi-marching",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -634,8 +634,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "雷霆之力游走于{namecode:84:武藏}周身，很快便在空中凝聚成了一个虚影。",
@@ -645,8 +645,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "虚影越变越大，越变越清晰。头盔、铠甲、护臂、长刀——很快，一个近百米高的雷电武士之影出现在半空中。",
@@ -720,8 +720,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			say = "百米高的武士之影对着天空挥出巨剑。一击，便引发了天崩地颤。",
 			typewriter = {
@@ -730,8 +730,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "似乎是作为对于这样一位肆无忌惮的入侵者的回应，黑色的浪潮由远方汇聚而来。",
@@ -741,8 +741,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 2.4,
 					name = "chongying_m_zibao",
+					time = 2.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -759,9 +759,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "chongying_m_zhanlie",
 					time = 3,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -778,9 +778,9 @@ return {
 					}
 				},
 				{
-					delay = 0.6,
 					name = "chongying_m_quzhu",
 					time = 3,
+					delay = 0.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -797,9 +797,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "chongying_m_qianting",
 					time = 3,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -816,9 +816,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "chongying_m_hangmu",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -837,8 +837,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "宛如魑魅魍魉，百鬼夜行。",
@@ -848,8 +848,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 2.4,
 					name = "chongying_m_zibao",
+					time = 2.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -866,9 +866,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "chongying_m_zhanlie",
 					time = 3,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -885,9 +885,9 @@ return {
 					}
 				},
 				{
-					delay = 0.6,
 					name = "chongying_m_quzhu",
 					time = 3,
+					delay = 0.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -904,9 +904,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "chongying_m_qianting",
 					time = 3,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -923,9 +923,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "chongying_m_hangmu",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -973,8 +973,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			actor = 305100,
 			dir = 1,
+			actor = 305100,
 			nameColor = "#A9F548FF",
 			say = "这第二击，就为汝扫清这些魑魅魍魉，为汝开出道路！",
 			typewriter = {
@@ -1003,8 +1003,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			actor = 305100,
 			dir = 1,
+			actor = 305100,
 			nameColor = "#A9F548FF",
 			say = "「斩————」",
 			typewriter = {
@@ -1018,8 +1018,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
 			say = "又是一剑挥下，电光飞驰，黑色的浪潮被武士之影硬生生劈开一道巨大的缺口。",
@@ -1058,8 +1058,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_bianzhihua_1",
-			actor = 305100,
 			dir = 1,
+			actor = 305100,
 			nameColor = "#A9F548FF",
 			say = "不用管吾，快走，去阻止{namecode:91:赤城}！",
 			typewriter = {
@@ -1086,23 +1086,23 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			bgm = "theme-akagi-inside",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

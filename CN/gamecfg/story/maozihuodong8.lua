@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "MAOZIHUODONG8",
-	once = true,
 	fadeType = 1,
+	once = true,
+	id = "MAOZIHUODONG8",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 900186,
 			side = 2,
 			bgName = "bg_cccp_6",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "敌方反应消失，大家干得漂亮~",
 			bgm = "bgm-cccp2",
+			actor = 900186,
+			nameColor = "#a9f548",
+			say = "敌方反应消失，大家干得漂亮~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -75,8 +75,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_cccp_6",
-			actor = 102090,
 			dir = 1,
+			actor = 102090,
 			nameColor = "#a9f548",
 			say = "南达科他也觉得手感不太对劲吗…？它们身上的紫色光雾似乎会“帮助”装甲规避受到的伤害，增强火炮发射的威力。",
 			typewriter = {
@@ -108,8 +108,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_cccp_6",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "这么思考可就太消极了哦！",
 			typewriter = {
@@ -141,8 +141,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_cccp_6",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "这就是白鹰人的自信吗？！",
 			typewriter = {
@@ -158,8 +158,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_cccp_6",
-			actor = 107070,
 			dir = 1,
+			actor = 107070,
 			nameColor = "#a9f548",
 			say = "嘿嘿~不论塞壬派出多少舰队，我们只要一艘不漏的把它们都消灭就好！",
 			typewriter = {

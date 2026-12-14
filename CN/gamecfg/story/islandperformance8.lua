@@ -1,11 +1,11 @@
 return {
 	{
-		type = 3,
-		name = "ISLAND1001015_3"
+		name = "ISLAND1001015_3",
+		type = 3
 	},
 	{
-		type = 4,
 		show = false,
+		type = 4,
 		unitIdList = {
 			0,
 			10090008,
@@ -13,35 +13,35 @@ return {
 		}
 	},
 	{
-		type = 3,
-		name = "ISLAND1001016"
+		name = "ISLAND1001016",
+		type = 3
 	},
 	{
 		objId = 10070001,
 		type = 2
 	},
 	{
-		type = 4,
 		show = false,
-		unitIdList = {
-			0,
-			10070040
-		}
-	},
-	{
-		type = 3,
-		name = "ISLAND1001016_1"
-	},
-	{
 		type = 4,
-		show = true,
 		unitIdList = {
 			0,
 			10070040
 		}
 	},
 	{
-		type = 3,
-		name = "ISLAND1001016_2"
+		name = "ISLAND1001016_1",
+		type = 3
+	},
+	{
+		show = true,
+		type = 4,
+		unitIdList = {
+			0,
+			10070040
+		}
+	},
+	{
+		name = "ISLAND1001016_2",
+		type = 3
 	}
 }

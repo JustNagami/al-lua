@@ -1,8 +1,8 @@
 local var_0_0 = class("EducateBuyCollectCommand", pm.SimpleCommand)
 
 var_0_0.TYPE = {
-	ENDING = 1,
 	POLAROID = 3,
+	ENDING = 1,
 	MEMORY = 2
 }
 

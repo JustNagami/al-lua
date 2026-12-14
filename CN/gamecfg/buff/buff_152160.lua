@@ -6,8 +6,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "extraAntiAirRange",
-				number = 5
+				number = 5,
+				attr = "extraAntiAirRange"
 			}
 		},
 		{
@@ -16,9 +16,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				target = "TargetSelf",
-				initialCD = true,
 				skill_id = 152160,
+				initialCD = true,
+				target = "TargetSelf",
 				time = 8
 			}
 		}
@@ -36,12 +36,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 152160,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152160,
+	color = "red",
 	icon = 152160,
 	last_effect = ""
 }

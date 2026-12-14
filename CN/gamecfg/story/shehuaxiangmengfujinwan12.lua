@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"奢华！享梦！浮金湾！\n\n<size=45>水上的心跳“意外”</size>",
@@ -17,19 +17,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
-			say = "午后，我静静躺在人工湖岸边的沙滩上，惬意地享受着宁静时光。",
 			bgm = "story-richang-wavelight",
+			say = "午后，我静静躺在人工湖岸边的沙滩上，惬意地享受着宁静时光。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_106",
 			say = "突然，我眼角的余光捕捉到不远处湖面上一抹不寻常的动静——",
 			typewriter = {
@@ -104,14 +104,14 @@ return {
 			}
 		},
 		{
-			actor = 401151,
 			side = 2,
 			bgName = "star_level_bg_106",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 401151,
 			nameColor = "#A9F548FF",
 			say = "水球随着她的动作悠悠漂到岸边，{namecode:561:Z15}“唰”地拉开防水拉链，带着灿烂的笑容探出头来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -224,10 +224,10 @@ return {
 			bgName = "star_level_bg_106",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "或许是今天的阳光太烈了。",
 			typewriter = {
 				speed = 0.05,
@@ -240,10 +240,10 @@ return {
 			bgName = "star_level_bg_106",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 401151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "我们先回去，等晚上温度下降一些再出来玩吧。",
 			typewriter = {
 				speed = 0.05,

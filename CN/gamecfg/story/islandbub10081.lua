@@ -10,10 +10,10 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
-			characterId = 100800,
-			animation = "note",
+			say = "补货单需要加急处理了。",
 			hideType = 2,
-			say = "补货单需要加急处理了。"
+			characterId = 100800,
+			animation = "note"
 		}
 	}
 }

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"提升棋力的妙手\n\n<size=45>四　“棋之四艺”其一</size>",
@@ -14,12 +14,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
-			say = "跟着镇海来到泳池。不过和平时不同的是，泳池的下方多了一处小小的人造瀑布。",
 			bgm = "story-richang-6",
+			say = "跟着镇海来到泳池。不过和平时不同的是，泳池的下方多了一处小小的人造瀑布。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -41,10 +41,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当然不。指挥官应该也从港区的其他同伴那里，听说过“修行”的概念吧？",
 			painting = {
 				alpha = 0.3,
@@ -59,10 +59,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "——在瀑布下，让湍急冰冷的水流拍打在自己的头脑和身体上。",
 			painting = {
 				alpha = 0.3,
@@ -89,10 +89,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这就要说到我所归纳的“棋之四艺”之一——不可心怀怯意了。",
 			painting = {
 				alpha = 0.3,
@@ -107,10 +107,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官在和我对弈时候，并不能真正做到虚怀若谷般的冷静吧？",
 			painting = {
 				alpha = 0.3,
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "镇海凑到了我的耳畔。呼吸之间气息交错，能嗅到她身上散发的清冷幽香。",
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "教人确实无法做到所谓的，虚怀若谷般的冷静。",
@@ -144,8 +144,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "仿佛是察觉到了我内心的躁动，镇海在我耳畔轻笑出声。",
@@ -158,10 +158,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵……所以，扫除内心的躁动，遇事坐怀不乱就是我想让指挥官学习的第一课呢。",
 			painting = {
 				alpha = 0.3,
@@ -188,10 +188,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "首先，就请让我帮您褪下衣物吧。",
 			painting = {
 				alpha = 0.3,
@@ -223,10 +223,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "您不必紧张，只是帮您褪去外套而已。莫非……指挥官想到了别的什么……？",
 			painting = {
 				alpha = 0.3,
@@ -250,8 +250,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "在镇海的示意下，走进了人造瀑布的水流中。",
@@ -261,8 +261,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "并非是预想中寒冷刺骨的水流……甚至感觉有点像在淋浴？",
@@ -275,10 +275,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "毕竟不可能真的让指挥官在严苛的环境下修行呢……冻坏了身子就不好了。",
 			painting = {
 				alpha = 0.3,
@@ -293,10 +293,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "您就在这温暖的水流中静下心来，好好冥想一番吧。",
 			painting = {
 				alpha = 0.3,
@@ -308,8 +308,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_164",
 			hidePaintObj = true,
 			say = "我依言闭上眼。",
@@ -319,28 +319,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_134",
+			bgm = "bsm-2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "思绪在黑暗中下沉，宛如浸入了幽黑的大海之中。",
-			bgm = "bsm-2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -348,8 +348,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "接着，散发着红色光芒的钻石从我的思绪角落出现，一个，两个，三个……",
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "然后是一只猫……一只一边唱歌一边追逐红尖尖的猫……",
@@ -382,8 +382,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_134",
 			hidePaintObj = true,
 			say = "我预感到了，马上会有更迷离的幻景出现在我的脑海中……",
@@ -393,28 +393,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_1104",
+			bgm = "stopbgm",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "啪。",
-			bgm = "stopbgm",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -422,8 +422,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_1104",
 			hidePaintObj = true,
 			say = "镇海的手指轻轻拍打在我的鼻尖上，我的思绪也随之回到现实。",
@@ -435,8 +435,8 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_164",
 			dir = 1,
+			bgName = "star_level_bg_164",
 			bgm = "story-richang-6",
 			actor = 506010,
 			nameColor = "#A9F548FF",
@@ -451,17 +451,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -484,10 +484,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵~没关系。",
 			painting = {
 				alpha = 0.3,
@@ -502,10 +502,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 506010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "来，握住我的手，然后把你的注意力集中在我的手上，保持均匀呼吸。",
 			painting = {
 				alpha = 0.3,
@@ -517,12 +517,12 @@ return {
 			}
 		},
 		{
-			actor = 506010,
 			side = 2,
 			bgName = "star_level_bg_164",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 506010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "再试试看吧。",
 			painting = {
 				alpha = 0.3,

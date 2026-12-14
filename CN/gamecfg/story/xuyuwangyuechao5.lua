@@ -1,28 +1,28 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "XUYUWANGYUECHAO5",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "XUYUWANGYUECHAO5",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			stopbgm = true,
+			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
-			say = "重樱群岛·{namecode:74}宅邸·庭院",
 			bgm = "newyear2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "重樱群岛·{namecode:74}宅邸·庭院",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -45,8 +45,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -88,13 +88,13 @@ return {
 			}
 		},
 		{
-			actor = 305100,
 			oldPhoto = true,
-			bgName = "star_level_bg_142",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_142",
+			dir = 1,
+			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但我们也只是才收到了一例神木枯萎的汇报。",
 			painting = {
 				alpha = 0.3,
@@ -125,13 +125,13 @@ return {
 			}
 		},
 		{
-			actor = 303190,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "大贤者",
+			bgName = "star_level_bg_142",
 			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
+			hidePaintObj = true,
 			say = "二位有一事不知。",
 			typewriter = {
 				speed = 0.05,
@@ -142,10 +142,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "重樱各处的神木都与这大神木存在着联系。",
 			typewriter = {
@@ -154,13 +154,13 @@ return {
 			}
 		},
 		{
-			actor = 303190,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "大贤者",
+			bgName = "star_level_bg_142",
 			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
+			hidePaintObj = true,
 			say = "当其中的一些根系因为遭受侵蚀而断裂。",
 			typewriter = {
 				speed = 0.05,
@@ -168,13 +168,13 @@ return {
 			}
 		},
 		{
-			actor = 303190,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "大贤者",
+			bgName = "star_level_bg_142",
 			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
+			hidePaintObj = true,
 			say = "与之相连的神木失去给养，很快便会死去。",
 			typewriter = {
 				speed = 0.05,
@@ -185,10 +185,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "这便是神木枯萎的原因。",
 			typewriter = {
@@ -197,8 +197,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -209,8 +209,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -224,10 +224,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "落花捎来讯息。",
 			typewriter = {
@@ -236,13 +236,13 @@ return {
 			}
 		},
 		{
-			actor = 303190,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "大贤者",
+			bgName = "star_level_bg_142",
 			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
+			hidePaintObj = true,
 			say = "嗯……神木的枯萎，已经蔓延到了整个重樱。",
 			typewriter = {
 				speed = 0.05,
@@ -253,10 +253,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_142",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "最终……大神木也会迎来同样的命运。",
 			typewriter = {
@@ -308,10 +308,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "{namecode:74}大人是否认为，这源头就在那棵枯萎的神木之上？",
 			typewriter = {
@@ -320,8 +320,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -335,10 +335,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_142",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "侵蚀的源头就是大神木本身。",
 			typewriter = {
@@ -367,8 +367,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -379,8 +379,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -411,13 +411,13 @@ return {
 			}
 		},
 		{
-			actor = 301490,
 			oldPhoto = true,
-			bgName = "star_level_bg_142",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_142",
+			dir = 1,
+			actor = 301490,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "回{namecode:74}大人，晚宴已经就绪，大家都在等您。",
 			painting = {
 				alpha = 0.3,
@@ -429,8 +429,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_142",
 			factiontag = "重樱总旗舰",
 			dir = 1,
@@ -468,8 +468,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -480,8 +480,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -492,13 +492,13 @@ return {
 			}
 		},
 		{
-			actor = 303190,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "大贤者",
+			bgName = "star_level_bg_142",
 			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
+			hidePaintObj = true,
 			say = "{namecode:74}大人，那我暂留的这几日就麻烦您了。",
 			typewriter = {
 				speed = 0.05,
@@ -506,8 +506,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -518,8 +518,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -530,8 +530,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -545,10 +545,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "{namecode:84}大人。",
 			typewriter = {
@@ -557,13 +557,13 @@ return {
 			}
 		},
 		{
-			actor = 303190,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "大贤者",
+			bgName = "star_level_bg_142",
 			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
+			hidePaintObj = true,
 			say = "令妹近况如何。",
 			typewriter = {
 				speed = 0.05,
@@ -590,13 +590,13 @@ return {
 			}
 		},
 		{
-			actor = 303190,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "大贤者",
+			bgName = "star_level_bg_142",
 			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
+			hidePaintObj = true,
 			say = "我知道，但……我能见见她吗。",
 			typewriter = {
 				speed = 0.05,
@@ -604,13 +604,13 @@ return {
 			}
 		},
 		{
-			actor = 305100,
 			oldPhoto = true,
-			bgName = "star_level_bg_142",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_142",
+			dir = 1,
+			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "若是您的要求，我不敢多言。",
 			painting = {
 				alpha = 0.3,
@@ -644,10 +644,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "照你的安排便可。",
 			typewriter = {
@@ -675,8 +675,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -687,8 +687,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -699,8 +699,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -711,8 +711,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			oldPhoto = true,

@@ -1,7 +1,7 @@
 return {
-	time = 8,
 	name = "2024匹兹堡活动EX 挑战 冰冻飞弹",
 	init_effect = "",
+	time = 8,
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -23,8 +23,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.3
+				number = 0.3,
+				attr = "injureRatio"
 			}
 		}
 	}

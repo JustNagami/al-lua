@@ -35,8 +35,8 @@ return {
 			style = {
 				text = "现在去活动关卡看看新解锁的采集地关卡吧",
 				mode = 1,
-				posY = 0,
 				dir = 1,
+				posY = 0,
 				posX = -289.7
 			}
 		},
@@ -59,14 +59,14 @@ return {
 			style = {
 				text = "点击限时活动",
 				mode = 1,
-				posY = -36.4,
 				dir = -1,
+				posY = -36.4,
 				posX = 258.8
 			}
 		},
 		{
-			alpha = 0.4,
 			waitScene = "LevelScene",
+			alpha = 0.4,
 			code = {
 				2
 			},
@@ -84,8 +84,8 @@ return {
 			style = {
 				text = "现在已经解锁了采集地关卡",
 				mode = 1,
-				posY = -211.8,
 				dir = -1,
+				posY = -211.8,
 				posX = -651.63
 			}
 		},
@@ -98,8 +98,8 @@ return {
 			style = {
 				text = "通关采集地关卡可以获得各种属性的素材",
 				mode = 1,
-				posY = -74.3,
 				dir = -1,
+				posY = -74.3,
 				posX = -417.9,
 				uiset = {
 					{
@@ -139,8 +139,8 @@ return {
 			style = {
 				text = "现在让我们回到主界面",
 				mode = 1,
-				posY = 368.1,
 				dir = 1,
+				posY = 368.1,
 				posX = 644.59
 			}
 		}

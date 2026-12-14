@@ -9,10 +9,10 @@ local var_0_5 = {
 	401231
 }
 local var_0_6 = {
-	[401231] = "z23",
-	[101171] = "lafei",
+	[201211] = "biaoqiang",
 	[301051] = "lingbo",
-	[201211] = "biaoqiang"
+	[401231] = "z23",
+	[101171] = "lafei"
 }
 local var_0_7 = {
 	[101171] = i18n("login_newPlayerScene_word_laFei"),

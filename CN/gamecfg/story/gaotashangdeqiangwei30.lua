@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_115",
+			bgm = "theme-glorious-meta",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "告别伊丽莎白·META后，我立刻找来了骑着小鲸鱼四处闲逛的D小姐。",
-			bgm = "theme-glorious-meta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "虽然对于如何利用鲸鱼的力量还没有头绪，不过此前鲸鱼和D小姐都是在进入某个特殊空间后出现异常现象的。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "在辉光之城时如此，接近满月之蕾时亦如此。",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "光荣·META所在之处，如今也是一片构成特殊的空间，带D小姐过去肯定会有效果的。",
@@ -69,27 +69,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task",
 			say = "在路上分别通知伊丽莎白和狮做好撤退准备后，我专门联络了构建者。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "由于蔷薇塔攻势减弱，拟态物大军重新逼近，构建者也指挥着修整完毕的塞壬量产型军团再次投入了一线战斗。",
@@ -108,8 +108,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "在特别叮嘱她不要习惯性地自爆机体，而是一定要带着自己的机体同伊丽莎白一同撤离后，我带着D小姐来到了作战指挥室的大门前。",
@@ -119,28 +119,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_589",
+			bgm = "story-memory-grief",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "门，没有上锁。",
-			bgm = "story-memory-grief",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -148,8 +148,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "推门进入后，我重新回到了那片无限延展的空间中。",
@@ -159,8 +159,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "只是此刻，空间内的光影已经所剩无几，大部分区域也变为了灰暗色。",
@@ -170,8 +170,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "贵族少女怀抱宝剑，靠坐在华丽的王座旁。",
@@ -206,8 +206,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			say = "贵族少女努力支撑着身体站了起来。",
 			typewriter = {
@@ -371,10 +371,10 @@ return {
 			portrait = 900430,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			actorName = "D小姐",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "D小姐",
+			hidePaintObj = true,
 			say = "唔……没有欸！",
 			typewriter = {
 				speed = 0.05,
@@ -385,10 +385,10 @@ return {
 			portrait = 900430,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			actorName = "D小姐",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "D小姐",
+			hidePaintObj = true,
 			say = "不过等等……你这么一说，好像又有一点？",
 			typewriter = {
 				speed = 0.05,
@@ -412,10 +412,10 @@ return {
 			portrait = 900430,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
+			actorName = "D小姐",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "D小姐",
+			hidePaintObj = true,
 			say = "我的鲸鱼很好呀！欸——助手助手你轻点敲，别敲坏了啊！",
 			typewriter = {
 				speed = 0.05,
@@ -516,10 +516,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_589",
-			portrait = 900430,
-			dir = 1,
-			actorName = "D小姐",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			portrait = 900430,
+			actorName = "D小姐",
 			hidePaintObj = true,
 			say = "助手别敲——别敲了——啊呜！",
 			typewriter = {
@@ -637,28 +637,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_589",
+			bgm = "theme-ucnf-image",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "巨大的鲸鱼不知何时出现在我的身下，随后一跃而起——",
-			bgm = "theme-ucnf-image",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -680,27 +680,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_589",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_589",
 			say = "似乎度过了漫长时间，又仿佛只过了一瞬间。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -708,8 +708,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_589",
 			hidePaintObj = true,
 			say = "回过神来时，我依然身处原地，但是这片空间的氛围，似乎变得不一样了。",
@@ -722,8 +722,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 9707070,
 			dir = 1,
+			actor = 9707070,
 			nameColor = "#FFC960",
 			say = "……你、你做了什么？！",
 			typewriter = {
@@ -740,8 +740,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_589",
-			actor = 9707070,
 			dir = 1,
+			actor = 9707070,
 			nameColor = "#FFC960",
 			say = "……为什么我感受不到蔷薇塔的存在了？！",
 			typewriter = {
@@ -758,10 +758,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_589",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "感受不到了，不是很好吗？",
 			typewriter = {
 				speed = 0.05,
@@ -769,28 +769,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_502",
+			bgm = "theme-elizabeth-andmeta",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "无限延展的空间陡然收缩，我们停驻在一处华丽的大厅中。",
-			bgm = "theme-elizabeth-andmeta",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -798,8 +798,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "不远处的王座上，女王端坐着，微笑着看了过来。",
@@ -812,10 +812,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……陛下？",
 			typewriter = {
 				speed = 0.05,
@@ -852,10 +852,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "您、您怎么会……",
 			typewriter = {
 				speed = 0.05,
@@ -928,8 +928,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "女王俏皮地眨了眨眼，她的身影也在这一刻透明了许多。",
@@ -942,10 +942,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "时间不多了啊……",
 			typewriter = {
 				speed = 0.05,
@@ -956,10 +956,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "陛下……",
 			typewriter = {
 				speed = 0.05,
@@ -967,8 +967,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "贵族少女强行稳住声音中的颤抖，定了定神。",
@@ -981,10 +981,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "报告陛下，我们此前发出的求救信终于得到了回复，盟友们带领舰队前来支援了。",
 			typewriter = {
 				speed = 0.05,
@@ -995,10 +995,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "很好，本王知道了。",
 			typewriter = {
 				speed = 0.05,
@@ -1009,10 +1009,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你的任务完成得很出色，光荣，一直以来辛苦你了。",
 			typewriter = {
 				speed = 0.05,
@@ -1023,10 +1023,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "接下来，本王要给你一个新任务。",
 			typewriter = {
 				speed = 0.05,
@@ -1037,10 +1037,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "活下去，替我们所有人见证那我们本应抵达的、更加美好的未来吧。",
 			typewriter = {
 				speed = 0.05,
@@ -1051,10 +1051,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9707070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……遵命，我的陛下。",
 			typewriter = {
 				speed = 0.05,
@@ -1065,10 +1065,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "盟友，照顾好我们的光荣。",
 			typewriter = {
 				speed = 0.05,
@@ -1092,10 +1092,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "很好，那蔷薇塔就由本王接手了~坚守到最后一刻可是身为王应尽的职责啊。",
 			typewriter = {
 				speed = 0.05,
@@ -1106,10 +1106,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你们此间事了，尽快离去吧。",
 			typewriter = {
 				speed = 0.05,
@@ -1120,10 +1120,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_502",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "另一个我，帮忙帮到底，我们一同为此处之皇家举行一场盛大的葬礼吧！",
 			typewriter = {
 				speed = 0.05,
@@ -1131,8 +1131,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "一瞬间，我似乎感受到了伊丽莎白·META的意志在远方无声地回应。",
@@ -1142,8 +1142,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "女王的身影再次凝实起来，周围即将消散的光影们也似乎明亮了几分。",
@@ -1153,8 +1153,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "后面的事，我没有驻足观看。",
@@ -1164,8 +1164,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "女王有女王应尽的职责，指挥官也有指挥官的。",
@@ -1175,8 +1175,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_502",
 			hidePaintObj = true,
 			say = "——带领所有人平安回家。",

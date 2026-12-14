@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgm = "airRaidAlarm",
 			sequence = {
@@ -23,28 +23,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_xiangting_2",
+			bgm = "story-worldα-brokenlight",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "尖锐的警报、刺鼻的硝烟、灼热的气浪……",
-			bgm = "story-worldα-brokenlight",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "正如记忆中那般，长岛防线的战局正在崩溃。",
@@ -65,10 +65,10 @@ return {
 		{
 			actor = 900332,
 			side = 2,
-			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
 			dir = 1,
+			bgName = "bg_xiangting_2",
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "既然进攻以惨败告终，这里的沦陷也是迟早的事。",
 			typewriter = {
 				speed = 0.05,
@@ -81,17 +81,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -192,10 +192,10 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			bgName = "bg_xiangting_2",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 0,
+			bgName = "bg_xiangting_2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……我们一起撤离吧。",
 			typewriter = {
 				speed = 0.05,
@@ -208,17 +208,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -291,8 +291,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "正如海伦娜所说，这里的一切仿佛附着了一层朦胧的薄雾。",
@@ -302,8 +302,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "大海、陆地，友军，敌人，我能看懂周围一切事物的属性，进而理解现在发生的一切。",
@@ -313,8 +313,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xiangting_2",
 			hidePaintObj = true,
 			say = "但是友军是谁，拿着什么装备？敌人是什么，数量有多少？所有更进一步的观察都会被雾气所阻挡。",

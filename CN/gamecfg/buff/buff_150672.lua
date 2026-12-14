@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.015
+				number = 0.015,
+				attr = "injureRatio"
 			}
 		},
 		{
@@ -32,8 +32,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.015
+					number = 0.015,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -58,8 +58,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.018
+					number = 0.018,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -84,8 +84,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.021
+					number = 0.021,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -110,8 +110,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.025
+					number = 0.025,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -136,8 +136,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.028
+					number = 0.028,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -162,8 +162,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.031
+					number = 0.031,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -188,8 +188,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.035
+					number = 0.035,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -214,8 +214,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.039
+					number = 0.039,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -240,8 +240,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.043
+					number = 0.043,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -266,8 +266,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.05
+					number = 0.05,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -283,9 +283,9 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 10,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "受到伤害提高",
 	stack = 1,

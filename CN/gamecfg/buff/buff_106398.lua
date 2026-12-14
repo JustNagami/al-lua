@@ -2,12 +2,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 106398,
 	time = 1,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 106398,
+	color = "blue",
 	icon = 106390,
 	last_effect = "",
 	effect_list = {
@@ -17,9 +17,9 @@ return {
 				"onAttach"
 			},
 			arg_list = {
+				skill_id = 106398,
 				maxTargetNumber = 0,
 				target = "TargetSelf",
-				skill_id = 106398,
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -36,8 +36,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 106399,
+				target = "TargetSelf",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"

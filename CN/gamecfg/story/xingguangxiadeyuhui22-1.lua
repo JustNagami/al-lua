@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yuhui_cg_6",
+			bgm = "battle-ironblood-defence",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "激荡的海面上，{namecode:540:Z52}潇洒地游走在天外之兽间。",
-			bgm = "battle-ironblood-defence",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_6",
 			hidePaintObj = true,
 			say = "我也放弃了量产型指挥舰，选择乘坐浮空快艇与{namecode:540:Z52}一同高速冲刺着。",
@@ -51,13 +51,13 @@ return {
 			}
 		},
 		{
-			actor = 401520,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_yuhui_cg_6",
+			dir = 1,
+			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "雷火之心爆燃模式，开启！",
 			typewriter = {
 				speed = 0.05,
@@ -65,12 +65,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_yuhui_cg_6",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -116,8 +116,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_6",
 			hidePaintObj = true,
 			say = "似乎是对战场的变化有所察觉，天外之兽群咆哮着伸出了触手，试图在水面之上构建阻碍屏障。",
@@ -127,13 +127,13 @@ return {
 			}
 		},
 		{
-			actor = 401520,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_yuhui_cg_6",
+			dir = 1,
+			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼，太慢了~",
 			typewriter = {
 				speed = 0.05,
@@ -141,13 +141,13 @@ return {
 			}
 		},
 		{
-			actor = 401520,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_yuhui_cg_6",
+			dir = 1,
+			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "爆燃吧，雷火之心！",
 			typewriter = {
 				speed = 0.05,
@@ -155,12 +155,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_yuhui_cg_6",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -206,8 +206,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_6",
 			hidePaintObj = true,
 			say = "尚未成型的阻碍顷刻间被突破了。",
@@ -217,8 +217,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_6",
 			hidePaintObj = true,
 			shakeTime = 2,
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_6",
 			hidePaintObj = true,
 			shakeTime = 2,
@@ -241,8 +241,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_6",
 			hidePaintObj = true,
 			say = "不过这种感觉转瞬间便消失了。",
@@ -291,30 +291,30 @@ return {
 			}
 		},
 		{
-			actor = 401520,
-			side = 2,
 			bgName = "bg_yuhui_cg_6",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			hidePainting = true,
+			actor = 401520,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "目标近在咫尺，飞剑龙群——出击！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -322,8 +322,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuhui_cg_6",
 			hidePaintObj = true,
 			say = "飞剑龙无人机群扫清了最后的障碍，带我径直飞进了入口中。",
@@ -333,8 +333,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 2,
 					name = "duyisibao_wurenji",
+					time = 2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -351,9 +351,9 @@ return {
 					}
 				},
 				{
-					delay = 0.5,
 					name = "duyisibao_wurenji",
 					time = 2,
+					delay = 0.5,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -370,9 +370,9 @@ return {
 					}
 				},
 				{
-					delay = 1,
 					name = "duyisibao_wurenji",
 					time = 2,
+					delay = 1,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -389,9 +389,9 @@ return {
 					}
 				},
 				{
-					delay = 1.8,
 					name = "duyisibao_wurenji",
 					time = 2,
+					delay = 1.8,
 					spine = {
 						action = "move",
 						scale = 1.3

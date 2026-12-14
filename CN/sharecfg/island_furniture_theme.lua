@@ -15,8 +15,8 @@ pg.base.island_furniture_theme = {}
 
 ;(function()
 	pg.base.island_furniture_theme[1] = {
-		id = 1,
 		name = "白熊营地",
+		id = 1,
 		icon = "",
 		desc = "",
 		furniture = {
@@ -53,8 +53,8 @@ pg.base.island_furniture_theme = {}
 		}
 	}
 	pg.base.island_furniture_theme[2] = {
-		id = 2,
 		name = "秋日枫庭",
+		id = 2,
 		icon = "",
 		desc = "",
 		furniture = {
@@ -87,8 +87,8 @@ pg.base.island_furniture_theme = {}
 		}
 	}
 	pg.base.island_furniture_theme[3] = {
-		id = 3,
 		name = "古典花庭",
+		id = 3,
 		icon = "",
 		desc = "",
 		furniture = {
@@ -121,8 +121,8 @@ pg.base.island_furniture_theme = {}
 		}
 	}
 	pg.base.island_furniture_theme[4] = {
-		id = 4,
 		name = "梦幻游乐园",
+		id = 4,
 		icon = "",
 		desc = "",
 		furniture = {
@@ -158,8 +158,8 @@ pg.base.island_furniture_theme = {}
 		}
 	}
 	pg.base.island_furniture_theme[5] = {
-		id = 5,
 		name = "荒野小镇",
+		id = 5,
 		icon = "",
 		desc = "",
 		furniture = {
@@ -191,8 +191,8 @@ pg.base.island_furniture_theme = {}
 		}
 	}
 	pg.base.island_furniture_theme[6] = {
-		id = 6,
 		name = "竹趣熊猫苑",
+		id = 6,
 		icon = "",
 		desc = "",
 		furniture = {

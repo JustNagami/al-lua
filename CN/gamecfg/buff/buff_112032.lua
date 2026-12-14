@@ -25,8 +25,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRate",
-				number = 100
+				number = 100,
+				attr = "dodgeRate"
 			}
 		},
 		{
@@ -36,8 +36,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "dodgeRateExtra",
-				number = 0.015
+				number = 0.015,
+				attr = "dodgeRateExtra"
 			}
 		},
 		{
@@ -47,8 +47,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "damageRatioBullet",
-				number = 0.015
+				number = 0.015,
+				attr = "damageRatioBullet"
 			}
 		},
 		{
@@ -58,8 +58,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.015
+				number = 0.015,
+				attr = "injureRatio"
 			}
 		},
 		{
@@ -93,8 +93,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 100
+					number = 100,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -104,8 +104,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.015
+					number = 0.015,
+					attr = "dodgeRateExtra"
 				}
 			},
 			{
@@ -115,8 +115,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.015
+					number = 0.015,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -126,8 +126,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.015
+					number = 0.015,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -162,8 +162,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 200
+					number = 200,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -173,8 +173,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.018
+					number = 0.018,
+					attr = "dodgeRateExtra"
 				}
 			},
 			{
@@ -184,8 +184,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.018
+					number = 0.018,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -195,8 +195,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.018
+					number = 0.018,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -231,8 +231,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 300
+					number = 300,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -242,8 +242,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.021
+					number = 0.021,
+					attr = "dodgeRateExtra"
 				}
 			},
 			{
@@ -253,8 +253,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.021
+					number = 0.021,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -264,8 +264,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.021
+					number = 0.021,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -300,8 +300,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 400
+					number = 400,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -311,8 +311,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.025
+					number = 0.025,
+					attr = "dodgeRateExtra"
 				}
 			},
 			{
@@ -322,8 +322,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.025
+					number = 0.025,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -333,8 +333,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.025
+					number = 0.025,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -369,8 +369,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 500
+					number = 500,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -380,8 +380,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.028
+					number = 0.028,
+					attr = "dodgeRateExtra"
 				}
 			},
 			{
@@ -391,8 +391,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.028
+					number = 0.028,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -402,8 +402,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.028
+					number = 0.028,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -438,8 +438,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 600
+					number = 600,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -449,8 +449,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.031
+					number = 0.031,
+					attr = "dodgeRateExtra"
 				}
 			},
 			{
@@ -460,8 +460,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.031
+					number = 0.031,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -471,8 +471,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.031
+					number = 0.031,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -507,8 +507,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 700
+					number = 700,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -518,8 +518,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.035
+					number = 0.035,
+					attr = "dodgeRateExtra"
 				}
 			},
 			{
@@ -529,8 +529,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.035
+					number = 0.035,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -540,8 +540,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.035
+					number = 0.035,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -576,8 +576,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 800
+					number = 800,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -587,8 +587,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.039
+					number = 0.039,
+					attr = "dodgeRateExtra"
 				}
 			},
 			{
@@ -598,8 +598,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.039
+					number = 0.039,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -609,8 +609,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.039
+					number = 0.039,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -645,8 +645,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 900
+					number = 900,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -656,8 +656,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.043
+					number = 0.043,
+					attr = "dodgeRateExtra"
 				}
 			},
 			{
@@ -667,8 +667,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.043
+					number = 0.043,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -678,8 +678,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.043
+					number = 0.043,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -714,8 +714,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRate",
-					number = 1000
+					number = 1000,
+					attr = "dodgeRate"
 				}
 			},
 			{
@@ -725,8 +725,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "dodgeRateExtra",
-					number = 0.05
+					number = 0.05,
+					attr = "dodgeRateExtra"
 				}
 			},
 			{
@@ -736,8 +736,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.05
+					number = 0.05,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -747,8 +747,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = 0.05
+					number = 0.05,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -763,13 +763,13 @@ return {
 			}
 		}
 	},
-	color = "red",
 	name = "",
 	time = 10,
+	id = 112032,
 	picture = "",
 	desc = "提高防空属性",
 	stack = 1,
-	id = 112032,
+	color = "red",
 	icon = 112030,
 	last_effect = ""
 }

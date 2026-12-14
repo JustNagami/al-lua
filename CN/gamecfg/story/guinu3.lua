@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "GUINU3",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "GUINU3",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"凛冽如恶鬼\n\n<size=45>三  却非恶鬼</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "与{namecode:181}一同来到了港区后山的瀑布前——",
 			side = 2,
 			bgName = "star_level_bg_142",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
+			say = "与{namecode:181}一同来到了港区后山的瀑布前——",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -130,9 +130,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
+			dir = 1,
 			say = "虽然有点在意{namecode:181}对{namecode:47}耳语了什么，但还是毅然走向了瀑布的方向。",
 			typewriter = {
 				speed = 0.05,
@@ -147,8 +147,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 302080,
 			dir = 1,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "指挥官，听好了——不管发生什么事都不要分心，不要再像遇到胡蜂时那样失态了。",
 			typewriter = {
@@ -161,9 +161,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
+			dir = 1,
 			say = "下定决心进入瀑布后，冰冷而强大的水流瞬间冲刷下来，全身都笼罩在巨大的轰鸣声中。",
 			typewriter = {
 				speed = 0.05,
@@ -194,8 +194,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 302080,
 			dir = 1,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "记住，不管发生什么事都不要分心哦！",
 			typewriter = {
@@ -208,8 +208,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -218,9 +218,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
+			dir = 1,
 			say = "{namecode:181}再三叮嘱着这个……是有什么用意吗？",
 			typewriter = {
 				speed = 0.05,
@@ -251,8 +251,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 302080,
 			dir = 1,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "{namecode:47}，别说些多余的话。",
 			typewriter = {
@@ -265,11 +265,11 @@ return {
 			}
 		},
 		{
-			actor = 302090,
 			side = 2,
 			bgName = "star_level_bg_142",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 302090,
+			nameColor = "#a9f548",
 			say = "知道了知道了。咦~？好~像~有~大~鱼~咬~钩~了~？",
 			typewriter = {
 				speed = 0.05,
@@ -281,8 +281,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -291,9 +291,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
+			dir = 1,
 			say = "{namecode:47}突然机械般地念叨起了什么来。",
 			typewriter = {
 				speed = 0.05,
@@ -305,11 +305,11 @@ return {
 			}
 		},
 		{
-			actor = 302090,
 			side = 2,
 			bgName = "star_level_bg_142",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 302090,
+			nameColor = "#a9f548",
 			say = "哇~啊~这~条~鱼~力~气~好~大，要~拽~不~住~了——",
 			typewriter = {
 				speed = 0.05,
@@ -321,8 +321,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 30,
@@ -334,8 +334,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 302080,
 			dir = 1,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "别分心，指挥官。",
 			typewriter = {
@@ -364,9 +364,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
+			dir = 1,
 			say = "{namecode:47}落进了河里——这怎么看都是故意掉下去的吧……",
 			typewriter = {
 				speed = 0.05,
@@ -378,9 +378,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
+			dir = 1,
 			say = "心里虽然明知这是演技，身体还是先一步行动了。",
 			typewriter = {
 				speed = 0.05,
@@ -392,11 +392,11 @@ return {
 			}
 		},
 		{
-			actor = 302090,
 			side = 2,
 			bgName = "star_level_bg_142",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 302090,
+			nameColor = "#a9f548",
 			say = "啊……指挥官真的来救我了。",
 			typewriter = {
 				speed = 0.05,
@@ -408,8 +408,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -421,8 +421,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 302080,
 			dir = 1,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "同伴的安危确实很重要……但是身为指挥者这么不经思考的行动只会起到反效果！",
 			typewriter = {
@@ -435,8 +435,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -448,8 +448,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 302080,
 			dir = 1,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "冷静观察，在{namecode:47}落水的时候我就在她身边待机，你应该对我下达救援命令，而不是莽撞的以身涉险。",
 			typewriter = {
@@ -465,8 +465,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 302080,
 			dir = 1,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "……既然是指挥官的判断，我不会再继续多说什么……不过，修行失败了，重来！",
 			effects = {
@@ -488,8 +488,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_142",
-			actor = 302080,
 			dir = 1,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "（接受了恶鬼的试炼，却没有变成真正的恶鬼。作为指挥者来说略显不足，可是作为人来说……呵呵。）",
 			effects = {

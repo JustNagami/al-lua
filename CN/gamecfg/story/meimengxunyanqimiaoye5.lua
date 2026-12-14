@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,19 +18,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_665",
-			say = "刚走到第三间帐篷前，我就听见里面传来轻柔的哼唱。",
 			bgm = "theme-magicalnight-mystic",
+			say = "刚走到第三间帐篷前，我就听见里面传来轻柔的哼唱。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -43,8 +43,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "推门进去，只见一名少女正挂在半空的秋千上。聚光灯下，她微微出汗的脸庞透着健康的绯红。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -69,8 +69,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "她一个利落的翻身，从秋千上轻盈落下，差点就这样毫无防备地撞进我的怀里。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -82,8 +82,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "不等我开口说些什么，她便已经牵起了我的手，掌心带着一抹薄汗，不由分说地将我带到秋千边。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -95,8 +95,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "扶着我坐稳后，她便像只轻巧的猫儿般转身，直接坐入了我的怀中。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -150,8 +150,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "在觉察到她身形微晃、整个人向后仰倒的瞬间，我连忙伸出手臂，紧紧环住了她纤细的腰肢。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -163,8 +163,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "她没有挣开，反而顺势向后靠紧——我甚至能清晰地感受到她那因为兴奋而微微急促的呼吸和心跳。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -215,10 +215,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "普通上班族",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 608022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "秋千传送机？",
 			typewriter = {
 				speed = 0.05,
@@ -244,11 +244,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "普通上班族",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 608022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "听起来确实不错……说不定可以用它来离开这个马戏团……",
 			typewriter = {
 				speed = 0.05,
@@ -273,11 +273,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 608022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608022,
 			nameColor = "#A9F548FF",
 			say = "秋千慢慢停下来，但她似乎并没有离开的意思，而是转过身面对面地看着我，双腿自然地夹紧了我的腰侧。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -302,10 +302,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "普通上班族",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 608022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "我……为你们打造的？",
 			typewriter = {
 				speed = 0.05,
@@ -385,8 +385,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "她捧着我的手，眼神真挚而恳切。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -410,10 +410,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "？？？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 608022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……我……",
 			typewriter = {
 				speed = 0.05,
@@ -438,11 +438,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 608022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608022,
 			nameColor = "#A9F548FF",
 			say = "她认真地看着我，小手紧紧握住我的手，指尖轻轻摩挲着我的手背，仿佛要藉此将内心的情感传递给我。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -495,8 +495,8 @@ return {
 			bgName = "star_level_bg_665",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "伴随着心底涌起的莫名熟悉感，我看着少女期待的眼神，一时不知该如何回应。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -507,10 +507,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "？？？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 608022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（只能选择留下或是离开么……？）",
 			typewriter = {
 				speed = 0.05,
@@ -522,10 +522,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "？？？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 608022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……明白了，我会努力想起一切，做出判断。",
 			typewriter = {
 				speed = 0.05,
@@ -537,10 +537,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "？？？",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 608022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "或许，在下一场演出中，我会有新的收获。",
 			typewriter = {
 				speed = 0.05,
@@ -565,11 +565,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_665",
-			actor = 608022,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608022,
 			nameColor = "#A9F548FF",
 			say = "她突然凑近，在我的脸颊上轻轻一吻，呼吸的余韵扫过我的耳畔",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

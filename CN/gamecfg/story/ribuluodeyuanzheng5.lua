@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "battle-eagleunion",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "虽然昨夜睡得并不安稳，不过我还是在第二天准时起床，做好探索鲸鱼的准备。",
-			bgm = "battle-eagleunion",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "根据皇家提供的资料，昨日见到的那座散发着银光的湖泊被称为「银镜湖」。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "湖水之上见到的鲸鱼只是一个高精度的投影，真正的鲸鱼本体沉浸在湖水的深处。",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "这样的安排不但是为了确保鲸鱼的安全，也是在可能的意外发生时，保护阿瓦隆本身的安全。",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "所以，为了进入湖底的鲸鱼内部，我们需要首先前往被称为「银镜湖」车站的地点等待发车。",
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "为了确保探索行动的安全，伊丽莎白·META特意从女王之光号列车上分出了一节车厢。",
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "本日，我们将在车厢的保护下进入鲸鱼内部，然后见机行事。",
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "出乎意料的是，十分看重鲸鱼的海伦娜·META本日居然没有亲自前来。",
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "她给出的说法是，她正在进行一件必须自己亲自在「塔」中才能维持稳定和顺利的事，所以暂时走不开，本日探索就不参与了。",
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "当然，远程通讯连线是少不了的。",
@@ -135,8 +135,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "至于孟菲斯……嗯，两位伊丽莎白目前看起来都对白鹰有所顾虑，所以这次她只能留在外面了。",
@@ -146,8 +146,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "因此，本日预定与我一同进入鲸鱼内部探索的人员，除了D小姐，伊丽莎白、伊丽莎白·META之外，还有担任护卫的声望·META与谢菲尔德·META。",
@@ -157,8 +157,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			bgmDelay = 2,
 			sequence = {
@@ -201,8 +201,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					number = 3
@@ -218,8 +218,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 1.5,
 					dur = 0.1,
 					number = 3
@@ -235,8 +235,8 @@ return {
 					}
 				},
 				{
-					type = "shake",
 					y = 10,
+					type = "shake",
 					delay = 3,
 					dur = 0.1,
 					number = 3
@@ -244,8 +244,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_559",
 			hidePaintObj = true,
 			say = "刚走进车站，一个头戴兜帽的娇小身影就飞扑而来。",
@@ -255,8 +255,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_559",
 			hidePaintObj = true,
 			say = "——然后在半空中被挡了下来。",
@@ -282,10 +282,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可恶……以后早晚拆了你[○･｀Д´･ ○]！",
 			typewriter = {
 				speed = 0.05,
@@ -319,8 +319,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_559",
 			hidePaintObj = true,
 			say = "与两位META护卫打过招呼后，两位女王也走了过来。",
@@ -333,10 +333,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "{playername}阁下，昨天晚上一切正常么？",
 			typewriter = {
 				speed = 0.05,
@@ -373,10 +373,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "那就好。",
 			typewriter = {
 				speed = 0.05,
@@ -413,10 +413,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "嗯，昨天晚上，我察觉到了有一股外部力量在试图入侵阿瓦隆之门，不过其在短暂尝试后就放弃了。",
 			typewriter = {
 				speed = 0.05,
@@ -427,10 +427,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "我连夜检查了各处，都没有发现问题，想来是入侵失败了。",
 			typewriter = {
 				speed = 0.05,
@@ -506,10 +506,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "咳……",
 			typewriter = {
 				speed = 0.05,
@@ -530,8 +530,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_559",
 			hidePaintObj = true,
 			say = "寒暄结束，就在众人接连落座，车门徐徐关闭之际——",
@@ -557,10 +557,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "等等。",
 			typewriter = {
 				speed = 0.05,
@@ -571,10 +571,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "格伦维尔，出什么事了？",
 			typewriter = {
 				speed = 0.05,
@@ -585,27 +585,27 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
-			nameColor = "#FFC960",
-			actor = 900488,
-			say = "呼……陛下，监控室刚才收到了一条来自外部的求救信号。",
 			bgm = "theme-shallowoftheworld",
+			actor = 900488,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
+			say = "呼……陛下，监控室刚才收到了一条来自外部的求救信号。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -629,10 +629,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……除了求救内容之外，还说了什么么？",
 			typewriter = {
 				speed = 0.05,
@@ -656,9 +656,9 @@ return {
 			expression = 6,
 			side = 0,
 			bgName = "star_level_bg_559",
-			actor = 9705040,
-			dir = 1,
 			hideOther = true,
+			dir = 1,
+			actor = 9705040,
 			actorName = "<color=#FFC960>伊丽莎白女王·META</color><color=#000000>&</color><color=#5CE6FF>伊丽莎白女王</color>",
 			hidePaintObj = true,
 			say = "…………",
@@ -678,8 +678,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_559",
 			hidePaintObj = true,
 			say = "听到这句话后，两位女王迅速交换了一下眼色。",
@@ -783,10 +783,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "行吧，听你的咯~本王去整军了。",
 			typewriter = {
 				speed = 0.05,
@@ -810,10 +810,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900430,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我呢！我呢！我呢！",
 			typewriter = {
 				speed = 0.05,
@@ -850,10 +850,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
+			actorName = "海伦娜·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "海伦娜·META",
+			hidePaintObj = true,
 			say = "（不用，没必要改变计划。）",
 			typewriter = {
 				speed = 0.05,
@@ -864,10 +864,10 @@ return {
 			portrait = 900315,
 			side = 2,
 			bgName = "star_level_bg_559",
-			hidePaintObj = true,
+			actorName = "海伦娜·META",
 			dir = 1,
 			nameColor = "#FFC960",
-			actorName = "海伦娜·META",
+			hidePaintObj = true,
 			say = "（告诉她们，我很快会亲自带人过来陪你进去。）",
 			typewriter = {
 				speed = 0.05,
@@ -875,27 +875,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_559",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_559",
 			say = "于是，此事便如此决定了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -903,8 +903,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_559",
 			hidePaintObj = true,
 			say = "海伦娜·META将会在约四小时后带人前来，而后鲸鱼调查行动继续——",

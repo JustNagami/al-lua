@@ -1,9 +1,9 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "LUCK39903",
-	once = true,
 	fadeType = 1,
+	once = true,
+	id = "LUCK39903",
 	fadein = 1.5,
 	scripts = {
 		{
@@ -25,8 +25,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 399030,
 			dir = 1,
+			actor = 399030,
 			say = "现在无论是战斗还是别的，{namecode:164}都感觉更加得心应手了。",
 			typewriter = {
 				speed = 0.05,
@@ -56,8 +56,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 399030,
 			dir = 1,
+			actor = 399030,
 			say = "仅仅靠{namecode:164}一个人的力量是难以做到的…",
 			typewriter = {
 				speed = 0.05,
@@ -72,8 +72,8 @@ return {
 			expression = 6,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 399030,
 			dir = 1,
+			actor = 399030,
 			say = "指挥官，你会陪着{namecode:164}……一起的吧？",
 			typewriter = {
 				speed = 0.05,

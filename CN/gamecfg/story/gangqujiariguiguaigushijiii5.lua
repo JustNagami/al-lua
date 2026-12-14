@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,27 +18,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
-			say = "几日前，我和喀琅施塔得结伴来到这座被废弃的村庄，准备调查盘桓于此的诅咒之谜。",
 			bgm = "story-ghostnight-fascinsting",
+			say = "几日前，我和喀琅施塔得结伴来到这座被废弃的村庄，准备调查盘桓于此的诅咒之谜。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			say = "然而今天她没能按时出现与我会面，有些担心的我决定去她的房间查看情况。",
 			typewriter = {
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_542",
 			say = "叩叩叩——",
 			typewriter = {
@@ -109,9 +109,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_542",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_542",
 			hideRecordIco = true,
 			actor = 718012,
 			nameColor = "#A9F548FF",
@@ -121,17 +121,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -199,10 +199,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_542",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 718012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……我们调查多日都没有进展，唯一的异常竟然是这种事情。",
 			typewriter = {
 				speed = 0.05,
@@ -214,10 +214,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_542",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 718012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "难道说……",
 			typewriter = {
 				speed = 0.05,
@@ -370,10 +370,10 @@ return {
 			bgName = "star_level_bg_542",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 718012,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "没关系，我会在这里陪你的。",
 			typewriter = {
 				speed = 0.05,

@@ -2,12 +2,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 117042,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 117042,
+	color = "red",
 	icon = 117040,
 	last_effect = "",
 	effect_list = {
@@ -30,9 +30,9 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 1,
-				hpLowerBound = 0.999,
+				hpSigned = 0,
 				skill_id = 117041,
-				hpSigned = 0
+				hpLowerBound = 0.999
 			}
 		}
 	}

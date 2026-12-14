@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_197",
-			say = "酒楼大堂里还残留着热闹的余韵，桌椅板凳则已经收拾齐整，是时候休息了。",
 			bgm = "story-kezhan-china",
+			say = "酒楼大堂里还残留着热闹的余韵，桌椅板凳则已经收拾齐整，是时候休息了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -31,10 +31,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_197",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 206081,
 			nameColor = "#A9F548FF",
 			say = "呼，真是充实的一天啊……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -82,11 +82,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 206081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（嚼嚼嚼）好吃~",
 			typewriter = {
 				speed = 0.05,
@@ -98,10 +98,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_197",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 206081,
 			nameColor = "#A9F548FF",
 			say = "谢谢你，忒修斯……等等，忒修斯？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -124,11 +124,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 206081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "帮大忙了……但我没记错的话，你是客人吧？",
 			typewriter = {
 				speed = 0.05,
@@ -178,10 +178,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_197",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 206081,
 			nameColor = "#A9F548FF",
 			say = "……真的没问题么？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -216,11 +216,11 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_197",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 206081,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "报酬……是指工资？我算算……",
 			typewriter = {
 				speed = 0.05,
@@ -332,11 +332,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 206081,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 206081,
 			nameColor = "#A9F548FF",
 			say = "我拈起一只小笼包递向她唇边，她轻轻含住，一口、两口……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -346,11 +346,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 206081,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 206081,
 			nameColor = "#A9F548FF",
 			say = "吃完后，她紧接着又将我的指尖一并卷入唇舌之间。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -360,11 +360,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_197",
-			actor = 206081,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 206081,
 			nameColor = "#A9F548FF",
 			say = "温软的触感久久没有离去，她仿佛在品尝什么比点心更细腻的滋味。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -414,8 +414,8 @@ return {
 			bgName = "star_level_bg_197",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "忒修斯将小笼包衔在嘴里，带着笑意朝我靠近。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -427,8 +427,8 @@ return {
 			bgName = "star_level_bg_197",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "未等我做出反应，温软的触感已轻柔落在我唇上，伴随着若有似无的暖息。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

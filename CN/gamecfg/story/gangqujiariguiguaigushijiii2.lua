@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,27 +18,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_311",
-			say = "随着一声巨响，酒窖的大门被重重踹开，扬起漫天尘埃。",
 			bgm = "story-ghostnight-fascinsting",
+			nameColor = "#A9F548FF",
+			say = "随着一声巨响，酒窖的大门被重重踹开，扬起漫天尘埃。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_311",
 			say = "作为传奇调查员的我，一直在追查邪恶的秘密结社组织，这场战斗已经横跨了数个大陆。",
 			typewriter = {
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_311",
 			say = "循着线人提供的情报，我找到了这间隐蔽的地下酒窖。据说，结社就是在这里开展研究禁忌造物的秘密实验。",
 			typewriter = {
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_311",
 			say = "但此刻，我屏住呼吸，握紧了手中的武器，却没发现预想中全副武装的敌人。",
 			typewriter = {
@@ -85,11 +85,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "取而代之的，是满地的粘稠液体，和一个娇小的人影……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -112,11 +112,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "满脸天真的少女咬着自己的手指，说话含糊不清地看着我。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -126,11 +126,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_311",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 9600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你是……？",
 			typewriter = {
 				speed = 0.05,
@@ -193,8 +193,8 @@ return {
 			bgName = "star_level_bg_311",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "急切的问询打断了我的思考，少女不知何时已经爬到了我身前。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -206,8 +206,8 @@ return {
 			bgName = "star_level_bg_311",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "在她身后，那根像尾巴一样晃动着的巨大触手引起了我的注意。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -218,10 +218,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_311",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "……我知道了，你就是情报里提到的禁忌造物吧？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -257,11 +257,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "看她欢欣雀跃的样子，似乎很喜欢这个“称号”。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -309,8 +309,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			dir = 1,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "快把你知道的都告诉我吧！",
 			typewriter = {
@@ -336,12 +336,12 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_311",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 9600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "我是调查员，正在追查邪恶的秘密结社，而你就是秘密结社制造的禁忌造物。",
 			typewriter = {
 				speed = 0.05,
@@ -352,9 +352,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			dir = 1,
 			optionFlag = 1,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "唔……不理解！但很有趣！",
 			typewriter = {
@@ -366,12 +366,12 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_311",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 9600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "我是调查员，为了对抗邪恶的秘密结社，以禁忌的方式制造出了超级助手，也就是你。",
 			typewriter = {
 				speed = 0.05,
@@ -382,9 +382,9 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			dir = 1,
 			optionFlag = 2,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "皇家詹姆斯号……是你的超级助手？喜欢！好有趣！",
 			typewriter = {
@@ -396,12 +396,12 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_311",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			optionFlag = 3,
 			hideRecordIco = true,
 			actor = 9600151,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "可惜我什么都不知道。这里是哪里？你是什么？我又是什么？",
 			typewriter = {
 				speed = 0.05,
@@ -425,11 +425,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_311",
-			actor = 9600151,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 9600151,
 			nameColor = "#A9F548FF",
 			say = "皇家詹姆斯号身后的触手兴奋地原地舞动起来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -531,8 +531,8 @@ return {
 			bgName = "star_level_bg_311",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "还没等我反应过来，皇家詹姆斯号就已经借着被甩飞的惯性扑入我的怀中，将全身的重量都托付了过来。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -544,8 +544,8 @@ return {
 			bgName = "star_level_bg_311",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "她用双臂环绕着我，柔软的发尾蹭过我的脖颈，带来一阵痒意。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

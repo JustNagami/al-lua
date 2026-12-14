@@ -1,17 +1,17 @@
 return {
-	once = true,
-	mode = 2,
-	id = "MAOZIHUODONG13",
-	continueBgm = true,
 	fadeType = 1,
+	mode = 2,
+	continueBgm = true,
+	once = true,
+	id = "MAOZIHUODONG13",
 	fadein = 1.5,
 	scripts = {
 		{
-			bgm = "bgm-cccp2",
+			say = "塞壬要塞近海 白鹰主力舰队",
 			side = 2,
 			bgName = "bg_cccp_2",
 			dir = 1,
-			say = "塞壬要塞近海 白鹰主力舰队",
+			bgm = "bgm-cccp2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -22,8 +22,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "哥伦比亚",
+			side = 2,
 			bgName = "bg_cccp_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -38,8 +38,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "蒙彼利埃",
+			side = 2,
 			bgName = "bg_cccp_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -54,8 +54,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利夫兰",
+			side = 2,
 			bgName = "bg_cccp_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -70,11 +70,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_cccp_2",
-			actorName = "萨拉托加",
 			dir = 1,
+			actorName = "萨拉托加",
 			say = "呜…头晕脑胀的…这是什么鬼东西啊！",
 			dialogShake = {
 				speed = 0.09,
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "大黄蜂",
+			side = 2,
 			bgName = "bg_cccp_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -107,8 +107,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "南达科他",
+			side = 2,
 			bgName = "bg_cccp_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -123,8 +123,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利夫兰",
+			side = 2,
 			bgName = "bg_cccp_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "哥伦比亚",
+			side = 2,
 			bgName = "bg_cccp_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "萨拉托加",
+			side = 2,
 			bgName = "bg_cccp_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -171,11 +171,11 @@ return {
 			}
 		},
 		{
-			say = "哒哒哒——",
+			soundeffect = "event:/battle/cannon-air",
 			side = 2,
 			bgName = "bg_cccp_2",
 			dir = 1,
-			soundeffect = "event:/battle/cannon-air",
+			say = "哒哒哒——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -186,8 +186,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "哥伦比亚",
+			side = 2,
 			bgName = "bg_cccp_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -202,8 +202,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克利夫兰",
+			side = 2,
 			bgName = "bg_cccp_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -218,8 +218,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "萨拉托加",
+			side = 2,
 			bgName = "bg_cccp_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -234,8 +234,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "大黄蜂",
+			side = 2,
 			bgName = "bg_cccp_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -250,8 +250,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "南达科他",
+			side = 2,
 			bgName = "bg_cccp_2",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -266,13 +266,13 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "冰墙的另一侧",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -297,8 +297,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "……",
 			typewriter = {
@@ -311,8 +311,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			blackBg = true,
 			say = "……",
 			typewriter = {
@@ -344,8 +344,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_cccp_6",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "喂~~~指挥官！别睡觉啦！！！",
 			effects = {
@@ -364,11 +364,11 @@ return {
 			}
 		},
 		{
-			say = "！！这里是哪里？！",
 			side = 2,
 			bgName = "bg_cccp_6",
 			dir = 1,
 			bgm = "bgm-cccp3",
+			say = "！！这里是哪里？！",
 			effects = {
 				{
 					active = false,
@@ -393,8 +393,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_cccp_6",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "早上好，指挥官~这里是我控制的量产型上哦，你的指挥舰已经在刚才的战斗中被摧毁了",
 			typewriter = {
@@ -410,8 +410,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_cccp_6",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "现在我们因为和主力舰队分离，正在绝赞逃跑中",
 			typewriter = {
@@ -424,9 +424,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_cccp_6",
+			dir = 1,
 			say = "战斗？分离？……是那座巨大的冰墙吗",
 			typewriter = {
 				speed = 0.05,
@@ -457,8 +457,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_cccp_6",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "现在有一个好消息和一个坏消息",
 			typewriter = {
@@ -474,8 +474,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_cccp_6",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "坏消息是，在冰墙出现之后整片海域似乎都镜面海域化了，我们无法和对面的白鹰舰队取得联系",
 			typewriter = {
@@ -494,11 +494,11 @@ return {
 			}
 		},
 		{
-			say = "轰！",
 			side = 2,
 			bgName = "bg_cccp_6",
 			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			say = "轰！",
 			flashN = {
 				color = {
 					1,
@@ -565,8 +565,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_cccp_6",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "没错！既然已经清醒了，指挥就拜托你了哦，指挥官！",
 			typewriter = {

@@ -9,13 +9,13 @@ return {
 		{
 			expression = 7,
 			side = 2,
-			bgName = "star_level_bg_306",
+			say = "建模加载中……",
 			dir = 1,
+			bgName = "star_level_bg_306",
 			bgm = "story-richang-2",
 			actor = 702100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "建模加载中……",
 			actorPosition = {
 				x = -200,
 				y = -135
@@ -25,9 +25,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -38,11 +38,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 702100,
 			say = "地图数据读取中……",
+			dir = 1,
+			actor = 702100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = -135
@@ -53,13 +53,13 @@ return {
 			}
 		},
 		{
-			actor = 702100,
+			say = "进入最终阶段——",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 702100,
 			nameColor = "#A9F548FF",
-			say = "进入最终阶段——",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = -135
@@ -70,9 +70,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_306",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_306",
 			spacing = 30,
 			rectMargin = {
 				300,
@@ -108,10 +108,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官？我正想找人请你来一趟呢。",
 			typewriter = {
 				speed = 0.05,
@@ -122,10 +122,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这就是我之前提过的——为了让大家不必体验种土豆的农场生活，而特别设计的客栈模拟经营游戏。",
 			typewriter = {
 				speed = 0.05,
@@ -136,10 +136,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当然，这个提案从设计到落地，都得到了东煌同伴们的大力相助。",
 			typewriter = {
 				speed = 0.05,
@@ -163,11 +163,11 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
-			actor = 702100,
 			say = "已连通玩家——",
+			dir = 1,
+			actor = 702100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = -135
@@ -178,9 +178,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_306",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_306",
 			spacing = 30,
 			rectMargin = {
 				300,
@@ -203,27 +203,27 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "大家的服装已经……好厉害的技术。",
 			bgm = "story-kezhan-china",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "大家的服装已经……好厉害的技术。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -234,10 +234,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哈哈~要一起参加这次测试吗，指挥官？",
 			typewriter = {
 				speed = 0.05,
@@ -248,10 +248,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 703031,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们的客栈已经准备好迎接它的新任掌柜了。",
 			typewriter = {
 				speed = 0.05,
@@ -275,10 +275,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501051,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不好意思……打扰一下。",
 			typewriter = {
 				speed = 0.05,
@@ -289,10 +289,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501051,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "博加特里小姐，可以把我的这些宝贝菜谱也录入游戏里嘛？这些全是实战心得哦……",
 			typewriter = {
 				speed = 0.05,
@@ -316,10 +316,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 501051,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……禁忌的事情还是不要尝试比较好……",
 			typewriter = {
 				speed = 0.05,
@@ -330,10 +330,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_kezhan_cg_0",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 702101,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "正在扫描……菜谱数据已添加——",
 			typewriter = {
 				speed = 0.05,
@@ -341,9 +341,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_kezhan_cg_0",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_kezhan_cg_0",
 			spacing = 30,
 			rectMargin = {
 				300,
@@ -363,8 +363,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_kezhan_cg_1",
 			mode = 1,
+			bgName = "bg_kezhan_cg_1",
 			sequence = {
 				{
 					"",
@@ -372,17 +372,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -390,8 +390,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "莫斯科",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -403,8 +403,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "莫斯科",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -416,8 +416,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "莫斯科",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -429,8 +429,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "莫斯科",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -445,10 +445,10 @@ return {
 			portrait = 506011,
 			side = 2,
 			bgName = "bg_kezhan_cg_1",
-			hidePaintObj = true,
+			actorName = "镇海",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "镇海",
+			hidePaintObj = true,
 			say = "测试将围绕客栈经营中最重要的两件事来展开——“打尖”和“住店”……",
 			typewriter = {
 				speed = 0.05,
@@ -456,8 +456,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			say = "莫斯科和镇海的讲解，被博加特里突然发出的的警告声打断。",
@@ -467,8 +467,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "博加特里",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -483,10 +483,10 @@ return {
 			portrait = 501021,
 			side = 2,
 			bgName = "bg_kezhan_cg_1",
-			hidePaintObj = true,
+			actorName = "抚顺",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "抚顺",
+			hidePaintObj = true,
 			say = "嘿嘿！说到游戏，怎么能少了我抚顺大人的独家创意呢！",
 			typewriter = {
 				speed = 0.05,
@@ -497,10 +497,10 @@ return {
 			portrait = 501021,
 			side = 2,
 			bgName = "bg_kezhan_cg_1",
-			hidePaintObj = true,
+			actorName = "抚顺",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "抚顺",
+			hidePaintObj = true,
 			say = "装上这个，店员送菜时有机会触发异界传送，需要在菜凉之前完成打败魔王的小任务才能回来——",
 			typewriter = {
 				speed = 0.05,
@@ -508,8 +508,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "博加特里",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -524,10 +524,10 @@ return {
 			portrait = 501021,
 			side = 2,
 			bgName = "bg_kezhan_cg_1",
-			hidePaintObj = true,
+			actorName = "抚顺",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "抚顺",
+			hidePaintObj = true,
 			say = "欸——？！为什么啊！我明明调试过的！",
 			typewriter = {
 				speed = 0.05,
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "博加特里",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -548,9 +548,9 @@ return {
 			}
 		},
 		{
-			bgName = "bg_kezhan_cg_1",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "bg_kezhan_cg_1",
 			spacing = 30,
 			rectMargin = {
 				300,
@@ -570,8 +570,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "博加特里",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -583,8 +583,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "莫斯科",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -596,8 +596,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "博加特里",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -609,8 +609,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "博加特里",
+			side = 2,
 			bgName = "bg_kezhan_cg_1",
 			hidePaintObj = true,
 			dir = 1,
@@ -622,8 +622,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_kezhan_cg_2",
 			mode = 1,
+			bgName = "bg_kezhan_cg_2",
 			sequence = {
 				{
 					"",
@@ -631,17 +631,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -649,8 +649,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "博加特里",
+			side = 2,
 			bgName = "bg_kezhan_cg_2",
 			hidePaintObj = true,
 			dir = 1,
@@ -662,8 +662,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "博加特里",
+			side = 2,
 			bgName = "bg_kezhan_cg_2",
 			hidePaintObj = true,
 			dir = 1,
@@ -675,8 +675,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "莫斯科",
+			side = 2,
 			bgName = "bg_kezhan_cg_2",
 			hidePaintObj = true,
 			dir = 1,
@@ -688,8 +688,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			effects = {
 				{
 					active = true,
@@ -697,17 +697,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

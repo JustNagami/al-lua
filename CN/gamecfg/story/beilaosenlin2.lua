@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -23,20 +23,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_308",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "虽说要给贝劳森林做健康检查，但真正拿起检查表，看着上面密密麻麻的项目和备注，我才知道处理起来有多麻烦。",
+			bgName = "star_level_bg_308",
 			bgm = "story-richang-10",
+			say = "虽说要给贝劳森林做健康检查，但真正拿起检查表，看着上面密密麻麻的项目和备注，我才知道处理起来有多麻烦。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -83,14 +83,14 @@ return {
 			}
 		},
 		{
-			actor = 806010,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "贝劳森林看了看我手中的检查表，最后还是轻轻叹了口气，伸手接过了温度计。",
 			hideRecordIco = true,
+			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "贝劳森林看了看我手中的检查表，最后还是轻轻叹了口气，伸手接过了温度计。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -100,10 +100,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……明白了，我会好好配合的。",
 			typewriter = {
 				speed = 0.05,
@@ -111,28 +111,28 @@ return {
 			}
 		},
 		{
-			actor = 806010,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "说是配合，结果等待读数的时候，她的视线很快又落到了桌边的文件上。",
 			hideRecordIco = true,
+			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "说是配合，结果等待读数的时候，她的视线很快又落到了桌边的文件上。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 806010,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "我把它们稍微往远处推了推，贝劳森林的目光也跟着文件移动了一小段。",
 			hideRecordIco = true,
+			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "我把它们稍微往远处推了推，贝劳森林的目光也跟着文件移动了一小段。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -155,10 +155,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……它们摆放得不是很整齐。",
 			typewriter = {
 				speed = 0.05,
@@ -182,10 +182,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸……行吧，真难想象有一天能听指挥官说出这种话。",
 			typewriter = {
 				speed = 0.05,
@@ -193,14 +193,14 @@ return {
 			}
 		},
 		{
-			actor = 806010,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "之后的基础检查进行得还算顺利。贝劳森林的视线虽然不时飘向文件，但还是遵从我的指示，规矩地完成了所有检查。",
 			hideRecordIco = true,
+			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "之后的基础检查进行得还算顺利。贝劳森林的视线虽然不时飘向文件，但还是遵从我的指示，规矩地完成了所有检查。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -246,14 +246,14 @@ return {
 			}
 		},
 		{
-			actor = 806010,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "贝劳森林抿了抿嘴唇，脸颊悄然泛红，乖乖地没再继续反驳。",
 			hideRecordIco = true,
+			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "贝劳森林抿了抿嘴唇，脸颊悄然泛红，乖乖地没再继续反驳。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -273,42 +273,42 @@ return {
 			}
 		},
 		{
-			actor = 806010,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 806010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "第一次，贝劳森林慢了半拍。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 806010,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 806010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "第二次，她提前按下了按钮。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 806010,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "第三次，她盯着亮起的指示灯看了好几秒，才像突然想起自己正在接受检查一样按下按钮。",
 			hideRecordIco = true,
+			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "第三次，她盯着亮起的指示灯看了好几秒，才像突然想起自己正在接受检查一样按下按钮。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -318,10 +318,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……嘁。刚才只是走神了。再来一次的话，绝对不会有问题。",
 			typewriter = {
 				speed = 0.05,
@@ -342,14 +342,14 @@ return {
 			}
 		},
 		{
-			actor = 806010,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "贝劳森林看起来还有些不甘心，但她低头看了眼自己刚才按下按钮的手，最后只是轻轻哼了一声。",
 			hideRecordIco = true,
+			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "贝劳森林看起来还有些不甘心，但她低头看了眼自己刚才按下按钮的手，最后只是轻轻哼了一声。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -382,28 +382,28 @@ return {
 			}
 		},
 		{
-			actor = 806010,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "我竖起手指，在她眼前缓慢移动。",
 			hideRecordIco = true,
+			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "我竖起手指，在她眼前缓慢移动。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 806010,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "起初，她的视线还稳稳跟随我的指尖，但随着测试时间拉长，她的注意力也明显涣散了。",
 			hideRecordIco = true,
+			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "起初，她的视线还稳稳跟随我的指尖，但随着测试时间拉长，她的注意力也明显涣散了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -462,14 +462,14 @@ return {
 			}
 		},
 		{
-			actor = 806010,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "她的话音逐渐变轻，上眼睑明显遮过了瞳孔。",
 			hideRecordIco = true,
+			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "她的话音逐渐变轻，上眼睑明显遮过了瞳孔。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -492,10 +492,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我在……听……",
 			typewriter = {
 				speed = 0.05,
@@ -521,10 +521,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "检查……还没有结束……",
 			typewriter = {
 				speed = 0.05,
@@ -578,10 +578,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那就……睡三分钟……",
 			typewriter = {
 				speed = 0.05,
@@ -592,10 +592,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_308",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 806010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "到时间……记得叫醒我……",
 			typewriter = {
 				speed = 0.05,
@@ -603,8 +603,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_308",
 			hidePaintObj = true,
 			say = "她的声音越来越低，最后彻底安静下来。",
@@ -614,8 +614,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_308",
 			hidePaintObj = true,
 			say = "检查室里的音乐还在继续，而她靠在我怀里，呼吸逐渐变得平稳。",

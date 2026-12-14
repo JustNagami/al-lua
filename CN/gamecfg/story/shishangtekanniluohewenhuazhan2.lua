@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_303",
-			say = "走廊上飘来阵阵异域香气，带着几分诱人的甜美。",
 			bgm = "story-richang-4",
+			say = "走廊上飘来阵阵异域香气，带着几分诱人的甜美。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_303",
 			say = "循着香气来到一扇门前，轻轻推开后，眼前的景象出乎我的预料。",
 			typewriter = {
@@ -45,14 +45,14 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "巴拉卡少校慵懒地趴在长榻上，双腿交叠摆动，手中把玩着一枚水润的桃子。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -86,42 +86,42 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "她微微扭动身体，露出暧昧的微笑。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "与平日里风格截然不同的异域装扮，此时让人感觉十分新奇。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "看到我不说话，她的眼中闪过一丝玩味。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -156,11 +156,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 608031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "我是在参观时候，闻到了一股很奇妙的香味。",
 			typewriter = {
 				speed = 0.05,
@@ -172,11 +172,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 608031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "有点在意，就循着味道找过来了。",
 			typewriter = {
 				speed = 0.05,
@@ -184,12 +184,12 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "呵呵~原来是这样。",
 			typewriter = {
@@ -232,11 +232,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 608031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "其实是因为这次展馆修建得比较大，我不小心迷路了。",
 			typewriter = {
 				speed = 0.05,
@@ -248,11 +248,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 608031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "不过，你所在的这个房间……应该也是后续参观路线的一环吧？",
 			typewriter = {
 				speed = 0.05,
@@ -275,12 +275,12 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "能提前来到这里……说明指挥官和我有着冥冥注定的缘分呢~",
 			typewriter = {
@@ -332,14 +332,14 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "巴拉卡轻轻摇晃着手中的桃子，果实在光芒下泛着诱人的光泽。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -350,10 +350,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 608031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "贡品？这些水果么？",
 			typewriter = {
 				speed = 0.05,
@@ -388,14 +388,14 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "她故意拉长了语调，双脚轻轻摇晃着像是在思索着什么坏主意。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -429,14 +429,14 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "纤细的手指轻轻划过桃子表面，她眼波流转，似笑非笑地看向我。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -457,14 +457,14 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "她刻意停顿了一下，眼神中闪过一丝期待。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -485,14 +485,14 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "空气中的芬芳似乎更加浓郁了，更多了几分魅惑的意味。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -513,11 +513,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 608031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "也不是不行……好，我答应你。",
 			typewriter = {
 				speed = 0.05,
@@ -525,12 +525,12 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "哎呀~真是爽快。这样的指挥官也很迷人呢~",
 			typewriter = {
@@ -543,11 +543,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 608031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "听起来似乎对我没什么益处……算了。",
 			typewriter = {
 				speed = 0.05,
@@ -555,12 +555,12 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "事到如今，指挥官觉得自己还有拒绝的权力吗~？",
 			typewriter = {
@@ -588,11 +588,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 608031,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "嗯……把玩游戏作为离开的条件么……好，那就来吧。",
 			typewriter = {
 				speed = 0.05,
@@ -600,12 +600,12 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "呵呵~这才对嘛~",
 			typewriter = {
@@ -614,14 +614,14 @@ return {
 			}
 		},
 		{
-			actor = 608031,
 			side = 2,
 			bgName = "star_level_bg_303",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 608031,
 			nameColor = "#A9F548FF",
 			say = "巴拉卡伸了一下懒腰，摆出一副悠然自得的姿态。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

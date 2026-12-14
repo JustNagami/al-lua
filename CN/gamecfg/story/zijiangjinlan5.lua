@@ -1,21 +1,21 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "ZIJIANGJINLAN5",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "ZIJIANGJINLAN5",
 	fadein = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_wuzang_bg3",
+			nameColor = "#A9F548FF",
+			bgm = "musashi-1",
 			stopbgm = true,
 			say = "大棋盘·{namecode:74}控制区 第一回合",
-			bgm = "musashi-1",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -55,8 +55,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg3",
-			actor = 304030,
 			dir = 1,
+			actor = 304030,
 			nameColor = "#A9F548FF",
 			say = "应该没这么复杂吧，{namecode:71}姐？按照座次决定顺序也算是常见规则啦。",
 			painting = {
@@ -88,8 +88,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_wuzang_bg3",
-			actor = 304030,
 			dir = 1,
+			actor = 304030,
 			nameColor = "#A9F548FF",
 			say = "你觉得其中有阴谋么？",
 			painting = {
@@ -121,8 +121,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg3",
-			actor = 304030,
 			dir = 1,
+			actor = 304030,
 			nameColor = "#A9F548FF",
 			say = "应该会和大前辈、{namecode:91}一样，优先进攻一个边界据点吧？那里难度适中，而且可以稳固我们的防线。",
 			painting = {
@@ -138,8 +138,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_wuzang_bg3",
-			actor = 305050,
 			dir = 1,
+			actor = 305050,
 			nameColor = "#A9F548FF",
 			say = "诸位，轮到吾等的行动轮了。",
 			painting = {
@@ -155,8 +155,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_wuzang_bg3",
-			actor = 305050,
 			dir = 1,
+			actor = 305050,
 			nameColor = "#A9F548FF",
 			say = "吾作出如下部署，{namecode:72}移动至J5，{namecode:157}移动至I5，在边界处阻碍{namecode:84}的推进。",
 			painting = {
@@ -172,8 +172,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_wuzang_bg3",
-			actor = 305050,
 			dir = 1,
+			actor = 305050,
 			nameColor = "#A9F548FF",
 			say = "量产型舰队填充到I3至G5一线。",
 			painting = {
@@ -189,8 +189,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_wuzang_bg3",
-			actor = 305050,
 			dir = 1,
+			actor = 305050,
 			nameColor = "#A9F548FF",
 			say = "{namecode:71}、{namecode:158}、{namecode:95}依次进入IJ34据点的控制区内。",
 			painting = {
@@ -224,8 +224,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_wuzang_bg3",
-			actor = 305050,
 			dir = 1,
+			actor = 305050,
 			nameColor = "#A9F548FF",
 			say = "吾也会用指挥卡支援汝等的行动，以上。",
 			painting = {
@@ -238,8 +238,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuzang_bg3",
 			say = "在{namecode:74}结束通讯的同时，众人身上各自出现了一个淡蓝色的护盾。",
 			typewriter = {
@@ -283,8 +283,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg3",
-			actor = 304030,
 			dir = 1,
+			actor = 304030,
 			nameColor = "#A9F548FF",
 			say = "没想到我猜错了，居然是先从领域内的小据点开始清理么。",
 			painting = {
@@ -377,8 +377,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuzang_bg3",
 			say = "大棋盘·IJ34据点控制区",
 			typewriter = {
@@ -386,17 +386,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuzang_bg3",
 			say = "所谓据点控制区，是指与据点所在菱形格相接的四个棋盘格。",
 			typewriter = {
@@ -414,8 +414,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuzang_bg3",
 			say = "只有在据点控制区内放入自己棋子的势力才能对其发动进攻。",
 			typewriter = {
@@ -443,8 +443,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_wuzang_bg3",
-			actor = 304030,
 			dir = 1,
+			actor = 304030,
 			nameColor = "#A9F548FF",
 			say = "执棋者么？如果只是这种量产型号，感觉会很轻松啊……",
 			painting = {
@@ -492,8 +492,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg3",
-			actor = 304030,
 			dir = 1,
+			actor = 304030,
 			nameColor = "#A9F548FF",
 			say = "这个棋盘规则居然这么厉害啊……",
 			painting = {

@@ -43,12 +43,12 @@ return {
 	desc_get = "",
 	name = "BIG SEVEN",
 	init_effect = "",
+	id = 150450,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150450,
+	color = "red",
 	icon = 150450,
 	last_effect = ""
 }

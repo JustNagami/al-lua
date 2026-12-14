@@ -1,21 +1,21 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "ZIJIANGJINLAN11",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "ZIJIANGJINLAN11",
 	fadein = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_wuzang_bg7",
+			nameColor = "#A9F548FF",
+			bgm = "musashi-1",
 			stopbgm = true,
 			say = "大棋盘·{namecode:74}控制区 第三回合",
-			bgm = "musashi-1",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -36,17 +36,17 @@ return {
 			}
 		},
 		{
-			actor = 301490,
 			side = 2,
 			bgName = "bg_wuzang_bg7",
-			nameColor = "#A9F548FF",
 			dir = 1,
+			actor = 301490,
+			nameColor = "#A9F548FF",
 			say = "……这雾，碍事。",
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_01",
-					center = true
+					active = true
 				}
 			},
 			painting = {
@@ -126,8 +126,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg7",
-			actor = 304030,
 			dir = 1,
+			actor = 304030,
 			nameColor = "#A9F548FF",
 			say = "不至于吧，只是一盘棋而已……为了在一盘游戏上取得优势而特意准备作战任务，也太小家子气了。",
 			painting = {
@@ -226,10 +226,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_wuzang_bg7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "本回合放弃进攻与{namecode:84}区域相邻的边界据点GH56。",
 			painting = {
 				alpha = 0.3,
@@ -244,10 +244,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_wuzang_bg7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:72}进入上回合攻下的据点IJ56，{namecode:71}移动至I5，保持对于{namecode:84}的压力。",
 			painting = {
 				alpha = 0.3,
@@ -262,10 +262,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_wuzang_bg7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:158}移动至H5，{namecode:157}移动至G5，防范{namecode:84}可能的入侵行动。",
 			painting = {
 				alpha = 0.3,
@@ -280,10 +280,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_wuzang_bg7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:95}就近进入IJ12据点控制区I2。",
 			painting = {
 				alpha = 0.3,
@@ -317,10 +317,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_wuzang_bg7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "汝一人配合量产型，将小据点IJ12拿下，以上。",
 			painting = {
 				alpha = 0.3,
@@ -332,8 +332,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_wuzang_bg7",
 			hidePaintObj = true,
 			say = "{namecode:74}的话语结束后，{namecode:95}身上瞬间被两种光芒所覆盖。",
@@ -362,8 +362,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_wuzang_bg7",
-			actor = 304030,
 			dir = 1,
+			actor = 304030,
 			nameColor = "#A9F548FF",
 			say = "不止如此，{namecode:74}大人还使用指挥卡「总旗舰之令」大幅度提高了{namecode:95}的伤害！",
 			painting = {

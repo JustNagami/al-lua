@@ -9,10 +9,10 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_150",
-			hideRecordIco = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_150",
 			bgm = "bar-soft",
+			hideRecordIco = true,
 			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "在马塞纳的“撒娇”攻势下，我被她拉着来到了一处名为“醉泉”的浴场。",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -67,10 +67,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 804011,
 			actorName = "{playername}",
 			say = "……泡澡用的泉水，还是不要直接喝吧？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -93,8 +93,8 @@ return {
 			bgName = "star_level_bg_150",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "清澈的泉水从出水口不断涌出，逐渐填满了浴池。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -104,11 +104,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "迫不及待的马塞纳扑通一声钻入浴池，鱼儿般轻盈地翻了个身。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -153,10 +153,10 @@ return {
 			actor = 804011,
 			actorName = "{playername}",
 			bgName = "star_level_bg_150",
+			say = "那我去拿些水果来好了？",
 			side = 2,
 			portrait = "zhihuiguan",
 			hideRecordIco = true,
-			say = "那我去拿些水果来好了？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -189,28 +189,28 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			bgName = "star_level_bg_150",
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "等我端着樱桃盘回到浴场，马塞纳正扒着浴池边缘，探出脑袋望着这边。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -221,11 +221,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "视线交织的同时，她满脸期待地挥了挥手。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -259,11 +259,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "马塞纳张开嘴巴冲我眨巴眨巴眼睛，一副让我喂她的表情。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -273,11 +273,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "如她所愿，樱桃一颗颗进了她的嘴里。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -300,10 +300,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 804011,
 			actorName = "{playername}",
 			say = "所以我还准备了果汁。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -325,11 +325,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "她迫不及待地拿起饮料杯，却在喝之前突然顿住，像是在思考什么。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -340,10 +340,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_150",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 804011,
 			actorName = "{playername}",
 			say = "怎么了？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -377,11 +377,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "她一把抱住我，趁我不注意时一下子把我拉下了水。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -427,11 +427,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "她把果汁递给我，然后挽住了我的手臂。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -441,11 +441,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_150",
-			actor = 804011,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 804011,
 			nameColor = "#A9F548FF",
 			say = "交错、对饮，清凉的果汁从她的嘴角滑落。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

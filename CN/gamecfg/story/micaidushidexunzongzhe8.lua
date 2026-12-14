@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_spycity_3",
-			asideType = 4,
 			bgm = "story-antarctica-serious",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -65,9 +65,9 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "bg_story_task",
 			factiontag = "警校教官",
 			dir = 1,
+			bgName = "bg_story_task",
 			bgm = "story-nonightcity",
 			actor = 399042,
 			nameColor = "#A9F548FF",
@@ -78,17 +78,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -96,11 +96,11 @@ return {
 			}
 		},
 		{
-			actor = 399042,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "警校教官",
 			dir = 1,
+			actor = 399042,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "我现在，应该叫你警视厅的特别顾问，还是……我亲爱的好学生呢？",
@@ -114,10 +114,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "特别顾问",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "（直接走流程还是……）",
 			typewriter = {
@@ -140,11 +140,11 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "特别顾问",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "那取决于你想要以什么身份面对我了，{namecode:165:吾妻}老师。",
 			typewriter = {
@@ -191,10 +191,10 @@ return {
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "你是指{namecode:547:曾克}警部么？",
 			typewriter = {
@@ -218,11 +218,11 @@ return {
 			}
 		},
 		{
-			actor = 399042,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "警校教官",
 			dir = 1,
+			actor = 399042,
 			nameColor = "#A9F548FF",
 			live2d = "main2",
 			say = "你现在过来找我，说明心中已经有结论了吧。",
@@ -267,10 +267,10 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "凡事都要讲证据，我不会单方面听信任何一方的一面之词。",
 			typewriter = {
@@ -284,10 +284,10 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "可是{namecode:547:曾克}警部确实提供了你策划档案馆爆炸案的证据，这又要怎么解释呢？",
 			typewriter = {
@@ -356,11 +356,11 @@ return {
 			}
 		},
 		{
-			actor = 399042,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "警校教官",
 			dir = 1,
+			actor = 399042,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "还好老师脱身及时，否则别说带出来资料，能不能从档案馆安全脱身都是个问题呢……",
@@ -374,10 +374,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "旁白",
-			nameColor = "#A9F548FF",
+			actorName = "剧中旁白",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "剧中旁白",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "你接过{namecode:165:吾妻}老师的资料，里面的一条条记录显示，整个零课早就成为了卧底组织的大本营。",
 			typewriter = {
@@ -390,10 +390,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "旁白",
-			nameColor = "#A9F548FF",
+			actorName = "剧中旁白",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "剧中旁白",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "不仅如此，她们似乎还存在隐藏更深的上线和下线。",
 			typewriter = {
@@ -406,10 +406,10 @@ return {
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "特别顾问",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "怎么会这样……所以你才会去袭击{namecode:547:曾克}警部么？",
 			typewriter = {
@@ -453,10 +453,10 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "特别顾问",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399042,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "原来是这样……那你为什么不向上举报呢？",
 			typewriter = {
@@ -512,28 +512,28 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "bg_story_task",
-			factiontag = "导演",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "{namecode:98:明石}",
+			factiontag = "导演",
+			nameColor = "#A9F548FF",
+			bgName = "bg_story_task",
 			say = "CUT~喵！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

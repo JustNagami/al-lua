@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025信标BOSS 江风meta 触发技能弹条",
 	init_effect = "",
+	name = "2025信标BOSS 江风meta 触发技能弹条",
+	time = 0,
 	stack = 1,
 	id = 201420,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 			},
 			arg_list = {
 				rant = 10000,
-				target = "TargetSelf",
 				skill_id = 201420,
+				target = "TargetSelf",
 				index = {
 					1
 				}

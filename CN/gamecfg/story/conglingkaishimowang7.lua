@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
-			say = "随着小队继续向内深入，无尽树海中的道路也愈发复杂。",
 			bgm = "theme-camelot",
+			say = "随着小队继续向内深入，无尽树海中的道路也愈发复杂。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			say = "不过依靠情报收集与分析技能，我的终端总能在道路分叉处指出正确的路线。",
 			typewriter = {
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_520",
 			say = "终于在又穿过一片灌木丛后，前方出现了一片豁然开朗的林间空地。",
 			typewriter = {
@@ -54,10 +54,10 @@ return {
 		{
 			portrait = 131171,
 			side = 2,
-			bgName = "star_level_bg_518",
 			factiontag = "传说级魔法师",
 			dir = 1,
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_518",
 			actorName = "拉菲",
 			say = "呼……zZZZZ",
 			painting = {
@@ -69,17 +69,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -143,11 +143,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你们怎么看这个魔法师？",
@@ -192,11 +192,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哇哦~居然是货真价实的大魔法师啊。",
@@ -210,11 +210,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不过就这么慵懒地睡在草地上，一点防备都没有……入队之后真的能派上用场么。",
@@ -278,9 +278,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_518",
 			factiontag = "传说级魔法师",
 			dir = 1,
+			bgName = "star_level_bg_518",
 			actor = 131171,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -294,17 +294,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -407,11 +407,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呃……这个大魔法师，派不上用场啊。",
@@ -455,8 +455,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			say = "在使用了情报分析技能后，关于大魔法师的情报流入了系统终端。",
 			typewriter = {
@@ -465,8 +465,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "冒险终端",
+			side = 2,
 			bgName = "star_level_bg_518",
 			nameColor = "#A9F548FF",
 			say = "「大魔法师拉菲，种族：兔兔星人。」",
@@ -484,8 +484,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "冒险终端",
+			side = 2,
 			bgName = "star_level_bg_518",
 			nameColor = "#A9F548FF",
 			say = "「在千年前曾经斩杀过魔王的传说中勇者小队的一员。」",
@@ -503,8 +503,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "冒险终端",
+			side = 2,
 			bgName = "star_level_bg_518",
 			nameColor = "#A9F548FF",
 			say = "「当前状态：诅咒缠身。」",
@@ -522,8 +522,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "冒险终端",
+			side = 2,
 			bgName = "star_level_bg_518",
 			nameColor = "#A9F548FF",
 			say = "「诅咒名：怠惰咒。」",
@@ -541,8 +541,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "冒险终端",
+			side = 2,
 			bgName = "star_level_bg_518",
 			nameColor = "#A9F548FF",
 			say = "「由前代魔王留下的诅咒，可将诅咒目标禁锢在过去的循环中，直到其理智完全被负面感情所吞噬。」",
@@ -560,8 +560,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "冒险终端",
+			side = 2,
 			bgName = "star_level_bg_518",
 			nameColor = "#A9F548FF",
 			say = "「解除诅咒的方法：不明。」",
@@ -591,11 +591,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没想到竟然是这样……",
@@ -609,11 +609,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "千年前就讨伐了魔王，而这个诅咒是当时的魔王留下的……",
@@ -627,11 +627,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "也就是说她已经承受了千年诅咒了么……",
@@ -695,11 +695,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官你看！在她睡觉的毯子周围有一摞餐盘，似乎有人会定期来给她送饭！",
@@ -732,8 +732,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			say = "仔细观察后，不光在周围发现了装满食物的餐盘，还发现了一些治疗用的药水。",
 			typewriter = {
@@ -760,11 +760,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你是……之前在王都里突然出现的钢铁教会机械师？",
@@ -778,11 +778,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这次也是突然出现在我们身边……你难道是在跟踪我么？！",
@@ -798,9 +798,9 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_518",
 			factiontag = "钢铁教会机械师",
 			dir = 1,
+			bgName = "star_level_bg_518",
 			actor = 403140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -814,17 +814,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -851,11 +851,11 @@ return {
 			}
 		},
 		{
-			actor = 403140,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "钢铁教会机械师",
 			dir = 1,
+			actor = 403140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我有些不放心，就跟过来了。",
@@ -939,11 +939,11 @@ return {
 			}
 		},
 		{
-			actor = 403140,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "钢铁教会机械师",
 			dir = 1,
+			actor = 403140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在这期间，她也一直试图用自己的方法解除大魔法师的诅咒。",
@@ -976,11 +976,11 @@ return {
 			}
 		},
 		{
-			actor = 403140,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "钢铁教会机械师",
 			dir = 1,
+			actor = 403140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不过她在上次失败后，曾表示下次带来的药剂一定能行……",
@@ -1013,11 +1013,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "附近村落中一直在研究大魔法师诅咒的药剂师……真是个宝贵的线索。",
@@ -1031,11 +1031,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官，我们去看看吧~！",
@@ -1049,8 +1049,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

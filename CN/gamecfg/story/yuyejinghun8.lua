@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN8",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN8",
 	fadein = 1.5,
 	scripts = {
 		{
 			portrait = 101490,
 			side = 2,
+			actorName = "传奇调查员KP（自称）",
 			bgName = "star_level_bg_115",
+			bgm = "theme-highseasfleet-reborn",
 			factiontag = "没有人比我更懂kp",
 			nameColor = "#A9F548FF",
-			bgm = "theme-highseasfleet-reborn",
-			actorName = "传奇调查员KP（自称）",
 			hidePaintObj = true,
 			say = "嘶嘶嘶@#￥%……&…………嘶——！！",
 			typewriter = {
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -98,9 +98,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "文学少女KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（d100=23）……判定成功。你灵光一闪，决定夸奖大小姐穿在身上的华丽婚纱。",
 			typewriter = {
@@ -148,11 +148,11 @@ return {
 			}
 		},
 		{
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			side = 2,
+			actor = 9600031,
 			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "这身婚纱……真的美吗？",
@@ -180,9 +180,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			actorName = "古堡大小姐",
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			actor = 9600031,
+			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "……调查员，有人说过，你长得很好看么？",
 			typewriter = {
@@ -277,11 +277,11 @@ return {
 			}
 		},
 		{
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			side = 2,
+			actor = 9600031,
 			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "和那个人一样……（小声）",
@@ -295,9 +295,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			actorName = "古堡大小姐",
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			actor = 9600031,
+			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "……这身婚纱是我的婚约者给我挑选的。只是今天有些怀念，所以穿出来看看。",
 			typewriter = {
@@ -310,9 +310,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			actorName = "古堡大小姐",
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			actor = 9600031,
+			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "您还没回答我刚才的问题呢……您看到了我的神像，那么，我可以知道您的秘密了么？",
 			typewriter = {
@@ -375,11 +375,11 @@ return {
 			}
 		},
 		{
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			side = 2,
+			actor = 9600031,
 			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "终于！我终于遇见了知音！",
@@ -398,9 +398,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			actorName = "古堡大小姐",
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			actor = 9600031,
+			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "亲爱的调查员，您真无愧于“神秘学大师”的称号！您的见识之广和学识之深让我深感佩服！",
 			typewriter = {
@@ -421,11 +421,11 @@ return {
 			}
 		},
 		{
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			side = 2,
+			actor = 9600031,
 			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "调查员，我这里还有样东西想给您看看……或许，它和城堡里的事件有着什么联系也不一定呢？",
@@ -439,9 +439,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			actorName = "古堡大小姐",
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			actor = 9600031,
+			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "请随我移步至中庭吧。",
 			typewriter = {
@@ -454,10 +454,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_521",
 			factiontag = "子曰：",
-			oldPhoto = true,
-			nameColor = "#FF9B93",
-			bgm = "story-oldcastle-carnival",
 			actorName = "文学少女KP",
+			oldPhoto = true,
+			bgm = "story-oldcastle-carnival",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "进入中庭后，只一眼，你就看到了画在地上的黄色魔法阵，以及魔法阵后方那一座难以形容外貌的巨大石像。",
 			typewriter = {
@@ -465,17 +465,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -487,9 +487,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_521",
 			factiontag = "子曰：",
+			actorName = "文学少女KP",
 			oldPhoto = true,
 			nameColor = "#FF9B93",
-			actorName = "文学少女KP",
 			hidePaintObj = true,
 			say = "你注意到石像兜帽下那扭曲的触手正在向你伸来，翻滚的长袍仿佛要将你吞噬进去。",
 			typewriter = {
@@ -502,9 +502,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_521",
 			factiontag = "子曰：",
+			actorName = "文学少女KP",
 			oldPhoto = true,
 			nameColor = "#FF9B93",
-			actorName = "文学少女KP",
 			hidePaintObj = true,
 			say = "你动弹不得，冷汗顺着脊背往下流，你无法抑制地开始打颤……你尝试恢复理智……",
 			typewriter = {
@@ -517,9 +517,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_521",
 			factiontag = "子曰：",
+			actorName = "文学少女KP",
 			oldPhoto = true,
 			nameColor = "#FF9B93",
-			actorName = "文学少女KP",
 			hidePaintObj = true,
 			say = "（d100=78）……你失败了，光是这么看上一眼，你就陷入了无尽的恐惧与混乱中……",
 			typewriter = {
@@ -532,10 +532,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_521",
 			factiontag = "忧愁又疯狂的新娘",
-			oldPhoto = true,
-			actorName = "古堡大小姐",
-			actor = 9600031,
 			nameColor = "#FF9B93",
+			oldPhoto = true,
+			actor = 9600031,
+			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "终于找到了……令我主满意的祭品……",
 			typewriter = {
@@ -548,10 +548,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_521",
 			factiontag = "忧愁又疯狂的新娘",
-			oldPhoto = true,
-			actorName = "古堡大小姐",
-			actor = 9600031,
 			nameColor = "#FF9B93",
+			oldPhoto = true,
+			actor = 9600031,
+			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "亲爱的……我终于能把你带回来了……我们…再也不会分开……",
 			typewriter = {
@@ -564,9 +564,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_521",
 			factiontag = "子曰：",
+			actorName = "文学少女KP",
 			oldPhoto = true,
 			nameColor = "#FF9B93",
-			actorName = "文学少女KP",
 			hidePaintObj = true,
 			say = "陷入昏迷的你被送上了祭坛，然后……",
 			typewriter = {
@@ -579,9 +579,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_521",
 			factiontag = "子曰：",
+			actorName = "文学少女KP",
 			oldPhoto = true,
 			nameColor = "#FF9B93",
-			actorName = "文学少女KP",
 			hidePaintObj = true,
 			say = "很遗憾。调查员，冰冷的死亡已然将你带走！",
 			typewriter = {
@@ -590,8 +590,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -606,8 +606,8 @@ return {
 			bgName = "star_level_bg_159",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "……所以，大小姐其实是邪教徒，而我是被献祭了？",
 			bgm = "theme-ijndailymeeting",
+			say = "……所以，大小姐其实是邪教徒，而我是被献祭了？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

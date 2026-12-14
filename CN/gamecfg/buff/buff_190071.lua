@@ -8,8 +8,8 @@ return {
 			},
 			pop = {},
 			arg_list = {
-				attr = "injureRatio",
-				number = -0.2
+				number = -0.2,
+				attr = "injureRatio"
 			}
 		},
 		{
@@ -20,8 +20,8 @@ return {
 			arg_list = {
 				hpUpperBound = 1,
 				buff_id = 190074,
-				hpLowerBound = 0.5,
-				hpSigned = 0
+				hpSigned = 0,
+				hpLowerBound = 0.5
 			}
 		},
 		{
@@ -46,8 +46,8 @@ return {
 				},
 				pop = {},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.2
+					number = -0.2,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -58,8 +58,8 @@ return {
 				arg_list = {
 					hpUpperBound = 1,
 					buff_id = 190074,
-					hpLowerBound = 0.5,
-					hpSigned = 0
+					hpSigned = 0,
+					hpLowerBound = 0.5
 				}
 			},
 			{
@@ -85,8 +85,8 @@ return {
 				},
 				pop = {},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.222
+					number = -0.222,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -97,8 +97,8 @@ return {
 				arg_list = {
 					hpUpperBound = 1,
 					buff_id = 190074,
-					hpLowerBound = 0.5,
-					hpSigned = 0
+					hpSigned = 0,
+					hpLowerBound = 0.5
 				}
 			},
 			{
@@ -124,8 +124,8 @@ return {
 				},
 				pop = {},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.244
+					number = -0.244,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -136,8 +136,8 @@ return {
 				arg_list = {
 					hpUpperBound = 1,
 					buff_id = 190074,
-					hpLowerBound = 0.5,
-					hpSigned = 0
+					hpSigned = 0,
+					hpLowerBound = 0.5
 				}
 			},
 			{
@@ -163,8 +163,8 @@ return {
 				},
 				pop = {},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.266
+					number = -0.266,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -175,8 +175,8 @@ return {
 				arg_list = {
 					hpUpperBound = 1,
 					buff_id = 190074,
-					hpLowerBound = 0.5,
-					hpSigned = 0
+					hpSigned = 0,
+					hpLowerBound = 0.5
 				}
 			},
 			{
@@ -202,8 +202,8 @@ return {
 				},
 				pop = {},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.288
+					number = -0.288,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -214,8 +214,8 @@ return {
 				arg_list = {
 					hpUpperBound = 1,
 					buff_id = 190074,
-					hpLowerBound = 0.5,
-					hpSigned = 0
+					hpSigned = 0,
+					hpLowerBound = 0.5
 				}
 			},
 			{
@@ -241,8 +241,8 @@ return {
 				},
 				pop = {},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.31
+					number = -0.31,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -253,8 +253,8 @@ return {
 				arg_list = {
 					hpUpperBound = 1,
 					buff_id = 190074,
-					hpLowerBound = 0.5,
-					hpSigned = 0
+					hpSigned = 0,
+					hpLowerBound = 0.5
 				}
 			},
 			{
@@ -280,8 +280,8 @@ return {
 				},
 				pop = {},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.332
+					number = -0.332,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -292,8 +292,8 @@ return {
 				arg_list = {
 					hpUpperBound = 1,
 					buff_id = 190074,
-					hpLowerBound = 0.5,
-					hpSigned = 0
+					hpSigned = 0,
+					hpLowerBound = 0.5
 				}
 			},
 			{
@@ -319,8 +319,8 @@ return {
 				},
 				pop = {},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.354
+					number = -0.354,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -331,8 +331,8 @@ return {
 				arg_list = {
 					hpUpperBound = 1,
 					buff_id = 190074,
-					hpLowerBound = 0.5,
-					hpSigned = 0
+					hpSigned = 0,
+					hpLowerBound = 0.5
 				}
 			},
 			{
@@ -358,8 +358,8 @@ return {
 				},
 				pop = {},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.376
+					number = -0.376,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -370,8 +370,8 @@ return {
 				arg_list = {
 					hpUpperBound = 1,
 					buff_id = 190074,
-					hpLowerBound = 0.5,
-					hpSigned = 0
+					hpSigned = 0,
+					hpLowerBound = 0.5
 				}
 			},
 			{
@@ -397,8 +397,8 @@ return {
 				},
 				pop = {},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.4
+					number = -0.4,
+					attr = "injureRatio"
 				}
 			},
 			{
@@ -409,8 +409,8 @@ return {
 				arg_list = {
 					hpUpperBound = 1,
 					buff_id = 190074,
-					hpLowerBound = 0.5,
-					hpSigned = 0
+					hpSigned = 0,
+					hpLowerBound = 0.5
 				}
 			},
 			{
@@ -426,9 +426,9 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "暴风雨2",
 	time = 0,
+	name = "暴风雨2",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

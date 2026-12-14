@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "NAERXUN5",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "NAERXUN5",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"无法坦率的心意\n\n<size=45>五  给我点反应啊！</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "港区·白鹰生活区",
 			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
+			say = "港区·白鹰生活区",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -101,8 +101,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 105100,
 			dir = 1,
+			actor = 105100,
 			nameColor = "#a9f548",
 			say = "当然没问题！天气这么热，会议还没开始就感觉口渴得不行了！",
 			typewriter = {
@@ -115,9 +115,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "靠着罗德尼的冰红茶稍稍平复了燥热与口渴后，演习前的作战会议正式开始了。",
 			typewriter = {
 				speed = 0.05,
@@ -148,8 +148,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 105110,
 			dir = 1,
+			actor = 105110,
 			nameColor = "#a9f548",
 			say = "还真是开门见山啊…不过，这种积极讨论的态度，我并不讨厌。",
 			typewriter = {
@@ -194,13 +194,13 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
 			bgName = "bg_story_task",
+			side = 2,
+			dir = 1,
 			say = "BIG SEVEN的讨论一开始就十分热烈，仿佛让室温都升高了几度。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -225,9 +225,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "罗德尼会前准备的冰红茶真是帮大忙了…",
 			typewriter = {
 				speed = 0.05,
@@ -303,9 +303,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "不算泛用性特别高的战术。但强大的战列舰编队在特定场合下，也确实可以作为突破局面的方案…",
 			typewriter = {
 				speed = 0.05,
@@ -333,9 +333,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "既然是作战方案，就需要一个名字。",
 			typewriter = {
 				speed = 0.05,
@@ -363,9 +363,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "纳尔逊突然伸出手指——",
 			typewriter = {
 				speed = 0.05,
@@ -393,9 +393,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "…………………………",
 			typewriter = {
 				speed = 0.05,
@@ -407,11 +407,11 @@ return {
 			}
 		},
 		{
-			actor = 205030,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 205030,
+			nameColor = "#a9f548",
 			say = "哎……？喂、喂！大家给我点反应啊！难得我亲自给作战命名一次呢！",
 			typewriter = {
 				speed = 0.05,
@@ -423,8 +423,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -449,9 +449,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "像五根手指一样分别突出撕裂敌人的战术，是不是叫“纳尔逊之爪”会更加贴切呢……",
 			typewriter = {
 				speed = 0.05,

@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"荣耀殿堂\n\n<size=45>亲手拆封</size>",
@@ -14,12 +14,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
-			say = "傍晚，我刚处理完日常事务，就接到了{namecode:97:大凤}的电话。",
 			bgm = "story-richang-8",
+			say = "傍晚，我刚处理完日常事务，就接到了{namecode:97:大凤}的电话。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -42,10 +42,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你要快点回去哦，不然礼物就要——",
 			typewriter = {
 				speed = 0.05,
@@ -53,8 +53,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "{namecode:97:大凤}的话还没说完，电话就挂断了，我带着一丝疑惑赶到指挥室，推开门——",
@@ -64,27 +64,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_task_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_task_2",
 			say = "映入眼帘的是个足以装下一个人的巨大礼物盒。红丝带缠绕其上，顶端打着夸张的蝴蝶结。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -105,8 +105,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "像是回应我一样，礼物盒竟然抖了抖。我解开蝴蝶结，一声熟悉的轻笑响起。",
@@ -158,10 +158,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这可是专属于您的礼物哦，独一无二！",
 			typewriter = {
 				speed = 0.05,
@@ -185,10 +185,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呃，不过……",
 			typewriter = {
 				speed = 0.05,
@@ -212,10 +212,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊！！",
 			typewriter = {
 				speed = 0.05,
@@ -262,8 +262,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "我小心地想要撕开包装纸，却发现上面的胶带不知怎么粘在了{namecode:97:大凤}身上。",
@@ -341,10 +341,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊，等等！那个位置的胶带……",
 			typewriter = {
 				speed = 0.05,
@@ -355,10 +355,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "有点紧……会……咿——！",
 			typewriter = {
 				speed = 0.05,
@@ -405,8 +405,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "她说着把腿轻轻往我面前挪了挪，缎带确实系得很紧，我只得半跪下来小心解开。",
@@ -510,10 +510,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸？指挥官的手指这么灵活啊。",
 			typewriter = {
 				speed = 0.05,
@@ -534,8 +534,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "专注地解开最后一圈缎带，{namecode:97:大凤}终于可以自由活动了，她撑着我的手臂，缓缓站起身来。",
@@ -548,10 +548,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官大人，{namecode:97:大凤}的腿好麻……都快站不起来了……",
 			typewriter = {
 				speed = 0.05,
@@ -572,8 +572,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "我将她打横抱出盒子，她立刻将双臂绕上我的颈间，动作自然得仿佛早有预谋。",
@@ -622,12 +622,12 @@ return {
 			}
 		},
 		{
-			actor = 307070,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 307070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "是——已经拆封，无法退货，只能被指挥官大人专属收藏的，{namecode:97:大凤}~",
 			typewriter = {
 				speed = 0.05,
@@ -645,13 +645,13 @@ return {
 			}
 		},
 		{
-			actor = 307070,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 307070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那请每天都好好保养爱护您的收藏品哦~",
 			typewriter = {
 				speed = 0.05,
@@ -659,13 +659,13 @@ return {
 			}
 		},
 		{
-			actor = 307070,
 			side = 2,
 			bgName = "bg_story_task_2",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 307070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这么贪心？还真是难满足呢~",
 			typewriter = {
 				speed = 0.05,
@@ -699,8 +699,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task_2",
 			hidePaintObj = true,
 			say = "我正要将她安置在椅子上，忽然她双臂收紧，我失去平衡，整个人扑倒在她怀中。",

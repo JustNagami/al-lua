@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
-			say = "轻轻推开房门，一阵淡雅的香气扑鼻而来，瞬间驱散了连日工作的疲惫。",
 			bgm = "china-party",
+			say = "轻轻推开房门，一阵淡雅的香气扑鼻而来，瞬间驱散了连日工作的疲惫。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			say = "房间布置得雅致而温馨，暖色调的灯光洒在精巧的家具上，营造出一种宁静祥和的氛围。",
 			typewriter = {
@@ -45,14 +45,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "摩尔曼斯克站在房间中央，身着剪裁得体的旗袍，勾勒出曼妙的身姿。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -77,10 +77,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "呼——",
 			typewriter = {
 				speed = 0.05,
@@ -92,10 +92,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "确实很好闻，让人感觉很舒服。",
 			typewriter = {
 				speed = 0.05,
@@ -103,14 +103,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "桌上的古朴香炉正缓缓升起青烟，淡淡的香气在室内缭绕，让人不自觉地放松下来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -135,10 +135,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "谢谢你的细心，摩尔曼斯克。",
 			typewriter = {
 				speed = 0.05,
@@ -150,10 +150,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "顺便说一句，你的新装扮很漂亮。",
 			typewriter = {
 				speed = 0.05,
@@ -161,14 +161,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "听到我的称赞，她像是在展示新衣服般轻快地转了个圈，旗袍下摆随着动作优雅地扬起。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -231,11 +231,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "披在肩上试试看？那种优雅慵懒的感觉，应该很适合现在的氛围。",
 			typewriter = {
 				speed = 0.05,
@@ -277,11 +277,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "固定在身后如何？这样更能展现旗袍的剪裁，而且显得更加利落大方。",
 			typewriter = {
 				speed = 0.05,
@@ -319,14 +319,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "一阵鼓捣后，她似乎仍未做出决定，但好像很享受我陪着她进行这种尝试。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -347,14 +347,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "她轻声哼唱着，突然又疑惑地歪着头。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -375,42 +375,42 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "她嘴里哼唱着不知从何处听来的歌谣，声音轻柔，从她的口中唱出多了几分异域风情。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "随着时间流逝，熏香的气息愈发浓郁，带来一阵阵令人舒适的倦意。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "摩尔曼斯克轻轻打了个哈欠，慵懒地靠在桌上。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -431,14 +431,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "话音未落，原本搭在桌边的尾巴轻轻滑落，我上前一步正准备帮忙捡起来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -473,14 +473,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "她看向我，眼神里带着一丝淘气的光芒。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -491,10 +491,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 702062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "嗯？做些什么……？",
 			typewriter = {
 				speed = 0.05,
@@ -516,28 +516,28 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "在香气的熏染下，睡意也渐渐笼罩着我，我轻轻点头应允。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "摩尔曼斯克见状，露出了欣喜的笑容，轻快地走到我身边挽住了手臂。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -558,14 +558,14 @@ return {
 			}
 		},
 		{
-			actor = 702062,
 			side = 2,
 			bgName = "star_level_bg_157",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 702062,
 			nameColor = "#A9F548FF",
 			say = "她的声音渐渐柔和，带着淡淡的期待。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

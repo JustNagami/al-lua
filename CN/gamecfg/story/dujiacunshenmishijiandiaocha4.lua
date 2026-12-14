@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DUJIACUNSHENMISHIJIANDIAOCHA4",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DUJIACUNSHENMISHIJIANDIAOCHA4",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"度假村神秘事件调查\n\n<size=45>里世界的入口</size>",
@@ -17,12 +17,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_village_out",
 			hidePaintObj = true,
-			say = "温泉度假村·鸟居附近",
 			bgm = "cw-story",
+			say = "温泉度假村·鸟居附近",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -48,11 +48,11 @@ return {
 			}
 		},
 		{
-			actor = 301890,
 			side = 2,
 			bgName = "bg_village_out",
 			factiontag = "独占欲强的小恶魔",
 			dir = 1,
+			actor = 301890,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "{namecode:180}，你说的噗噗到底是……等等，有、有问题是什么问题？",
@@ -85,11 +85,11 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "bg_village_out",
 			factiontag = "传奇调查员（自称）",
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯……提灯也越来越亮了呢。难道这个鸟居后面隐藏着新的调查点吗？",
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "bg_village_out",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_village_out",
 			hidePaintObj = true,
 			say = "伴随尖叫声一起出现的，是一声什么东西摔在地上的闷响。",
@@ -145,11 +145,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_village_out",
 			factiontag = "寻找本日的刺激",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呜~好痛……",
@@ -163,8 +163,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					x = 0,
@@ -173,11 +173,11 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "bg_village_out",
 			factiontag = "传奇调查员（自称）",
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "抚顺？我还奇怪怎么从刚才起你就不见了呢。",
@@ -210,11 +210,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_village_out",
 			factiontag = "寻找本日的刺激",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呜~我想从空中俯瞰全岛，这样犯人或者先遣队的踪迹就能一目了然。没想到新做的火箭失败了。",
@@ -228,11 +228,11 @@ return {
 			}
 		},
 		{
-			actor = 301890,
 			side = 2,
 			bgName = "bg_village_out",
 			factiontag = "独占欲强的小恶魔",
 			dir = 1,
+			actor = 301890,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这种事拜托萨拉托加小姐的舰载机不就行了？",
@@ -246,11 +246,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_village_out",
 			factiontag = "寻找本日的刺激",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那就缺少自己调查的仪式感了！呜~好痛……",
@@ -264,11 +264,11 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "bg_village_out",
 			factiontag = "传奇调查员（自称）",
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "正好，人也到齐了。现在所有的线索都指向鸟居后面，也许那里就是妖怪剧团的根据地……",
@@ -320,11 +320,11 @@ return {
 			}
 		},
 		{
-			actor = 301810,
 			side = 2,
 			bgName = "bg_village_out",
 			factiontag = "和噗噗在一起",
 			dir = 1,
+			actor = 301810,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我们走吧噗噗。",
@@ -357,11 +357,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_village_out",
 			factiontag = "寻找本日的刺激",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "{namecode:189}~再不走的话就要被落下咯~~",
@@ -394,8 +394,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					x = 0,
@@ -404,17 +404,17 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_village_in",
+			side = 2,
+			bgm = "map-longgong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "温泉度假村·？？？",
-			bgm = "map-longgong",
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_01",
-					center = true
+					active = true
 				}
 			},
 			typewriter = {
@@ -422,17 +422,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -478,11 +478,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "寻找本日的刺激",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "好好~我信啦~",
@@ -534,11 +534,11 @@ return {
 			}
 		},
 		{
-			actor = 301810,
 			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "和噗噗在一起",
 			dir = 1,
+			actor = 301810,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没有哦。我们已经不在度假村里了。",
@@ -571,11 +571,11 @@ return {
 			}
 		},
 		{
-			actor = 301810,
 			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "和噗噗在一起",
 			dir = 1,
+			actor = 301810,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不用担心，噗噗说快要到雾的边界了，有朋友在等着我们。",
@@ -589,11 +589,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "寻找本日的刺激",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "朋友？难道神秘的妖怪剧团，终于要现身了？！",
@@ -645,8 +645,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "雪女",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "雪女作战中",
 			nameColor = "#A9F548FF",
@@ -666,12 +666,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_village_in",
+			side = 2,
+			soundeffect = "event:/ui/lihua",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "砰——砰——",
-			soundeffect = "event:/ui/lihua",
 			effects = {
 				{
 					active = false,
@@ -687,17 +687,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -705,8 +705,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_village_in",
 			hidePaintObj = true,
 			say = "礼炮爆炸的响声过后，五颜六色的彩带从房顶飘落下来。",
@@ -716,8 +716,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "灯笼鬼",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "在温泉开party！",
 			nameColor = "#A9F548FF",
@@ -737,8 +737,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "河童",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "为了不再怕人……",
 			nameColor = "#A9F548FF",
@@ -777,8 +777,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "海坊主",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "有实力的年长者",
 			nameColor = "#A9F548FF",
@@ -798,8 +798,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "海坊主",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "有实力的年长者",
 			nameColor = "#A9F548FF",
@@ -819,8 +819,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狸猫",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "妖怪剧团喵",
 			nameColor = "#A9F548FF",
@@ -840,11 +840,11 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "传奇调查员（自称）",
 			dir = 1,
+			actor = 101490,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我就知道！妖怪剧团果然是真实存在的！",
@@ -858,11 +858,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "寻找本日的刺激",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "所以你们是妖怪？！哇~果然和我们看起来完全不一样诶！",
@@ -895,11 +895,11 @@ return {
 			}
 		},
 		{
-			actor = 301810,
 			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "和噗噗在一起",
 			dir = 1,
+			actor = 301810,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "所以，温泉会馆里的预告信，是你们留的吗？",
@@ -913,8 +913,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "鸦天狗",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "自称小生的老者",
 			nameColor = "#A9F548FF",
@@ -934,8 +934,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "鸦天狗",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "自称小生的老者",
 			nameColor = "#A9F548FF",
@@ -955,11 +955,11 @@ return {
 			}
 		},
 		{
-			actor = 301890,
 			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "独占欲强的小恶魔",
 			dir = 1,
+			actor = 301890,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "原来单纯只是邀请函吗？！",
@@ -973,8 +973,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "鸦天狗",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "自称小生的老者",
 			nameColor = "#A9F548FF",
@@ -994,8 +994,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "鸦天狗",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "自称小生的老者",
 			nameColor = "#A9F548FF",
@@ -1015,11 +1015,11 @@ return {
 			}
 		},
 		{
-			actor = 301810,
 			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "和噗噗在一起",
 			dir = 1,
+			actor = 301810,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "首领是指……{namecode:182}大人？",
@@ -1033,11 +1033,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "寻找本日的刺激",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "原来如此……我知道了！这一定是重樱的同伴们送给我们的惊喜！",
@@ -1070,8 +1070,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狸猫",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "妖怪剧团喵",
 			nameColor = "#A9F548FF",
@@ -1091,8 +1091,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "狸猫",
+			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "妖怪剧团喵",
 			nameColor = "#A9F548FF",
@@ -1112,11 +1112,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "寻找本日的刺激",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "妖怪剧团演出的剧目么！好期待！",
@@ -1130,8 +1130,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					x = 0,
@@ -1140,11 +1140,11 @@ return {
 			}
 		},
 		{
-			actor = 301810,
 			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "和噗噗在一起",
 			dir = 1,
+			actor = 301810,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "好期待，噗噗也好期待",
@@ -1158,11 +1158,11 @@ return {
 			}
 		},
 		{
-			actor = 301890,
 			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "独占欲强的小恶魔",
 			dir = 1,
+			actor = 301890,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "咦，等等……就要开始了吗？我们……",
@@ -1176,11 +1176,11 @@ return {
 			}
 		},
 		{
-			actor = 301890,
 			side = 2,
 			bgName = "bg_village_in",
 			factiontag = "独占欲强的小恶魔",
 			dir = 1,
+			actor = 301890,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我们还没通知指挥官啊——",

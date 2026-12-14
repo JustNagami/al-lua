@@ -48,11 +48,11 @@ var_0_20("Descriptor", {}, {
 	is_extendable = true,
 	extensions = true,
 	fields = true,
-	filename = true,
+	extension_ranges = true,
 	nested_types = true,
 	options = true,
 	enum_types = true,
-	extension_ranges = true
+	filename = true
 })
 var_0_20("FieldDescriptor", var_0_18, {
 	full_name = true,
@@ -78,10 +78,10 @@ var_0_20("EnumDescriptor", {}, {
 	options = true
 })
 var_0_20("EnumValueDescriptor", {}, {
-	index = true,
+	options = true,
 	name = true,
 	type = true,
-	options = true,
+	index = true,
 	number = true
 })
 

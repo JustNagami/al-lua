@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "ZOUXIANGYUANWEIZHIGE7",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "ZOUXIANGYUANWEIZHIGE7",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -58,10 +58,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "没想到你们居然在山体里挖出了这么大的空间……",
 			painting = {
 				alpha = 0.3,
@@ -76,10 +76,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "这座要塞并不在军事规划之内。圣座也没有特别批准过……",
 			painting = {
 				alpha = 0.3,
@@ -94,10 +94,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "审判庭修建要塞的资金是哪里来的……？",
 			painting = {
 				alpha = 0.3,
@@ -112,10 +112,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 801070,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "这个嘛……大概用的是审判庭自己的资金？",
 			painting = {
 				alpha = 0.3,
@@ -130,10 +130,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 801070,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "具体我也不是很清楚。",
 			painting = {
 				alpha = 0.3,
@@ -148,10 +148,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 801070,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "不过在教国，审判庭的事也不用搞得那么清楚，不是么？",
 			painting = {
 				alpha = 0.3,
@@ -166,10 +166,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "圣座一直觉得审判庭的权利有些过于膨胀了……",
 			painting = {
 				alpha = 0.3,
@@ -184,10 +184,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "看来果然如此。",
 			painting = {
 				alpha = 0.3,
@@ -202,10 +202,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 801070,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "要是没有这份膨胀，你之后可是要露宿荒野了哦？",
 			painting = {
 				alpha = 0.3,
@@ -220,10 +220,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 801070,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "总之，要塞的控制权已经移交给你了。",
 			painting = {
 				alpha = 0.3,
@@ -238,10 +238,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 801070,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "我们就在这里分别吧。",
 			painting = {
 				alpha = 0.3,
@@ -256,10 +256,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "哎？你不跟我一起待在这里吗？",
 			painting = {
 				alpha = 0.3,
@@ -271,16 +271,16 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
 					number = 2
 				},
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -292,10 +292,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 801070,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "嗯，我还有审判庭的任务要去做。",
 			painting = {
 				alpha = 0.3,
@@ -310,10 +310,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 801070,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "还有很多需要我去调查，我去见证的事……",
 			painting = {
 				alpha = 0.3,
@@ -328,10 +328,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 801070,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "你就藏在这里，守护好圣座冠冕。",
 			painting = {
 				alpha = 0.3,
@@ -346,10 +346,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 801070,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "等时机成熟的那一天，我会再来找你的。",
 			painting = {
 				alpha = 0.3,
@@ -364,10 +364,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "明白了。守护冠冕是我的职责，我会不惜生命守护它。",
 			painting = {
 				alpha = 0.3,
@@ -388,10 +388,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 801070,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "…………",
 			painting = {
 				alpha = 0.3,
@@ -412,10 +412,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 801070,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "马赛曲，如果有一天，冠冕和你的生命只能二选一的时候，我希望你能选择自己的生命。",
 			painting = {
 				alpha = 0.3,
@@ -430,10 +430,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_500",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 801070,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "……珍惜生命，鸢尾的血已经流得够多了。",
 			painting = {
 				alpha = 0.3,
@@ -445,12 +445,12 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -481,28 +481,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_sainthelena2",
-			hidePaintObj = true,
-			say = "异样的雾气遮蔽了月色。",
 			bgmDelay = 1,
 			bgm = "battle-underholyflag",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "异样的雾气遮蔽了月色。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = true
 				}
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_sainthelena2",
 			hidePaintObj = true,
 			say = "它们扭曲着、抖动着，仿佛拥有某种意识一般。",
@@ -512,8 +512,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_sainthelena2",
 			hidePaintObj = true,
 			say = "仔细聆听，似乎还能听到无数混合在风声中的嘶啸声。",
@@ -656,9 +656,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_sainthelena2",
-			hidePaintObj = true,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "以鸢尾之名，放马过来吧！",
 			typewriter = {
 				speed = 0.05,
@@ -672,11 +672,11 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			side = 2,
 			bgName = "bg_masaiqu_cg1",
-			hidePaintObj = true,
+			mode = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "长剑闪烁着刺目的圣洁之光。",
 			flashout = {
 				dur = 1,
@@ -705,9 +705,9 @@ return {
 					name = "speed"
 				},
 				{
-					active = false,
+					center = false,
 					name = "miwu_dark",
-					center = false
+					active = false
 				}
 			},
 			typewriter = {
@@ -716,8 +716,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_masaiqu_cg1",
 			hidePaintObj = true,
 			say = "少女守护冠冕的意志，仿佛转化为了源源不断的力量。",
@@ -727,8 +727,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_masaiqu_cg1",
 			hidePaintObj = true,
 			say = "但敌人，是无穷无尽的。",
@@ -738,8 +738,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_masaiqu_cg1",
 			hidePaintObj = true,
 			say = "压倒性的不利将少女一步步逼向悬崖。",
@@ -749,8 +749,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_masaiqu_cg1",
 			hidePaintObj = true,
 			say = "终于，距离万丈深渊只有一步之遥。",
@@ -760,12 +760,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "马赛曲",
+			side = 2,
 			bgName = "bg_masaiqu_cg1",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "…………要到此结束了么。",
 			painting = {
 				alpha = 0.3,
@@ -777,8 +777,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_masaiqu_cg1",
 			hidePaintObj = true,
 			say = "这时，少女终于注意到了远方的呼唤，还有依稀透出雾气的光。",
@@ -788,8 +788,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "马赛曲",
+			side = 2,
 			bgName = "bg_masaiqu_cg1",
 			hidePaintObj = true,
 			nameColor = "#92fc63",
@@ -800,8 +800,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "马赛曲",
+			side = 2,
 			bgName = "bg_masaiqu_cg1",
 			hidePaintObj = true,
 			nameColor = "#92fc63",
@@ -812,8 +812,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "马赛曲",
+			side = 2,
 			bgName = "bg_masaiqu_cg1",
 			hidePaintObj = true,
 			nameColor = "#92fc63",
@@ -824,10 +824,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_masaiqu_cg1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_masaiqu_cg1",
 			say = "少女手中的长剑再次嗡鸣起来，浩然的剑光将迷雾撕开了一道裂口。",
 			flashout = {
 				dur = 1,
@@ -850,8 +850,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_masaiqu_cg1",
 			hidePaintObj = true,
 			say = "少女看清了不远处旗帜下的那个身影。",
@@ -861,8 +861,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "马赛曲",
+			side = 2,
 			bgName = "bg_masaiqu_cg1",
 			hidePaintObj = true,
 			nameColor = "#92fc63",
@@ -878,8 +878,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "马赛曲",
+			side = 2,
 			bgName = "bg_masaiqu_cg1",
 			hidePaintObj = true,
 			nameColor = "#92fc63",
@@ -895,9 +895,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_story_sainthelena2",
+			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "冠冕被抛向了光的方向。",
 			flashout = {
@@ -921,15 +921,15 @@ return {
 			},
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = true
 				}
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_sainthelena2",
 			hidePaintObj = true,
 			say = "少女的身影，也在这一刻消失在诡谲的雾气中———",

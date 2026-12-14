@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			effects = {
 				{
 					active = true,
@@ -51,27 +51,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_130",
-			say = "似乎听到有什么人在呼唤。",
 			bgm = "story-antarctica-serious",
+			nameColor = "#A9F548FF",
+			say = "似乎听到有什么人在呼唤。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -137,8 +137,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "意识中的朦胧终于褪去，率先映入眼中的，是一名正带着好奇目光的少女。",
 			typewriter = {
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "以及已经褪色龟裂，不知历经了多少岁月的监室墙皮。",
 			typewriter = {
@@ -169,8 +169,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "我竭力在脑海中回忆着，但却没有任何与之有关的记忆浮现。",
 			typewriter = {
@@ -266,35 +266,35 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
+			soundeffect = "event:/ui/erming",
 			say = "——嗡。",
-			soundeffect = "event:/ui/erming",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			side = 2,
 			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_130",
-			say = "下个瞬间，记忆如雪花般涌入脑海——",
 			soundeffect = "event:/ui/erming",
+			say = "下个瞬间，记忆如雪花般涌入脑海——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			actorName = "啾啾护卫",
+			side = 2,
 			bgName = "star_level_bg_508",
 			factiontag = "护卫啾",
+			soundeffect = "event:/ui/kaiqiang",
 			nameColor = "#FF9B93",
 			say = "啾啾——",
-			soundeffect = "event:/ui/kaiqiang",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -311,17 +311,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -329,13 +329,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "啾啾护卫",
+			side = 2,
 			bgName = "star_level_bg_508",
 			factiontag = "护卫啾",
+			soundeffect = "event:/ui/kaiqiang",
 			nameColor = "#FF9B93",
 			say = "啾啾啾！",
-			soundeffect = "event:/ui/kaiqiang",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -347,13 +347,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "啾啾护卫",
+			side = 2,
 			bgName = "star_level_bg_508",
 			factiontag = "护卫啾",
+			soundeffect = "event:/ui/kaiqiang",
 			nameColor = "#FF9B93",
 			say = "啾啾！——啾啾啾！！",
-			soundeffect = "event:/ui/kaiqiang",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -365,11 +365,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
-			say = "轰——————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -415,22 +415,22 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
-			say = "灼热的气浪从不远处席卷而来，将沿途的一切都掀翻在地。",
 			soundeffect = "event:/ui/erming",
+			say = "灼热的气浪从不远处席卷而来，将沿途的一切都掀翻在地。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
-			say = "也包括那位平时只能仰望的大人物——",
 			soundeffect = "event:/ui/erming",
+			say = "也包括那位平时只能仰望的大人物——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -527,16 +527,16 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.1,
 					x = 15,
 					number = 3
 				},
 				{
-					type = "move",
 					y = -2000,
+					type = "move",
 					delay = 0.5,
 					dur = 0.7,
 					x = 0
@@ -544,8 +544,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
 			say = "“总裁”渐渐不动了，她一直拿在手中的东西，也掉落在了地上。",
 			typewriter = {
@@ -554,9 +554,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
+			side = 2,
 			say = "回想起来，依旧觉得不可思议。",
 			typewriter = {
 				speed = 0.05,
@@ -570,8 +570,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
 			say = "那时，就这么冷漠地注视着这位不可一世的大人物，在稀里糊涂中咽了气。",
 			typewriter = {
@@ -580,8 +580,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_508",
 			say = "相比起来，甚至姗姗来迟的、上城区治安者身上的电击棍，都更加要有冲击力。",
 			typewriter = {
@@ -608,8 +608,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
 			say = "*「通天之匣」x1 入手",
 			typewriter = {
@@ -832,11 +832,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_130",
-			say = "轰——————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -882,8 +882,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "…………",
 			typewriter = {
@@ -891,17 +891,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

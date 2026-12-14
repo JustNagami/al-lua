@@ -1,9 +1,9 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "LUCK99901",
-	once = true,
 	fadeType = 1,
+	once = true,
+	id = "LUCK99901",
 	fadein = 1.5,
 	scripts = {
 		{
@@ -25,8 +25,8 @@ return {
 			expression = 6,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 999010,
 			dir = 1,
+			actor = 999010,
 			say = "检索项：向主人表达感谢之情的方式——",
 			typewriter = {
 				speed = 0.05,
@@ -41,8 +41,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 999010,
 			dir = 1,
+			actor = 999010,
 			say = "检索结果：给主人以感谢的拥抱",
 			typewriter = {
 				speed = 0.05,
@@ -57,8 +57,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 999010,
 			dir = 1,
+			actor = 999010,
 			say = "主、主人…这样会让你感到高兴吗？",
 			typewriter = {
 				speed = 0.05,
@@ -73,8 +73,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 999010,
 			dir = 1,
+			actor = 999010,
 			say = "……继续提示，加斯科涅距离完全体还有一定距离。",
 			typewriter = {
 				speed = 0.05,
@@ -89,8 +89,8 @@ return {
 			expression = 7,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 999010,
 			dir = 1,
+			actor = 999010,
 			say = "提案，请继续完成加斯科涅。",
 			typewriter = {
 				speed = 0.05,

@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
-			say = "在战斗彻底结束后，我们收到了前往守望要塞参加庆功宴的正式邀请。",
 			bgm = "story-mmorpg",
+			say = "在战斗彻底结束后，我们收到了前往守望要塞参加庆功宴的正式邀请。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			say = "这处如今被视为守望长城心脏的地方，在遥远的过去，不过是一个随处可见的小村落。",
 			typewriter = {
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			say = "直到旧都沦陷，魔物大军跨过旧日城墙的那一天。",
 			typewriter = {
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			say = "远在边疆的旧王朝的最后一位王族，如今人类王国新纪元的第一位国王在众神的帮助下，以此处为中心点建立了如今的守望城墙。",
 			typewriter = {
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			say = "正是这座守望城墙的存在，人类王国的剩余部分才能从魔王军毁灭的铁蹄中得以幸免。",
 			typewriter = {
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			say = "王都得以重建，王国得以再次壮大。",
 			typewriter = {
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			say = "而作为守望长城中心点的此处，也逐渐发展成了人类王国的第二大都市——守望要塞。",
 			typewriter = {
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			say = "此时此刻，守望要塞中张灯结彩，人声鼎沸。",
 			typewriter = {
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_178",
 			say = "一场象征“胜利”的庆典正在召开中——",
 			typewriter = {
@@ -112,27 +112,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
-			say = "守望要塞·宴会厅",
 			bgm = "qe-ova-15",
+			say = "守望要塞·宴会厅",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -176,11 +176,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嘿嘿~没错哦，而且更不可思议的是——",
@@ -194,11 +194,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "传说中的勇者之剑……居然是一把咸鱼之剑！",
@@ -212,11 +212,11 @@ return {
 			}
 		},
 		{
-			actor = 801030,
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "王国军二级魔法师",
 			dir = 1,
+			actor = 801030,
 			nameColor = "#A9F548FF",
 			say = "咸鱼剑……不可能吧，你们肯定是在吹牛。",
 			painting = {
@@ -229,11 +229,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哼，我才没有吹牛呢！",
@@ -378,8 +378,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -517,11 +517,11 @@ return {
 			}
 		},
 		{
-			actor = 901110,
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "王国军守护骑士",
 			dir = 1,
+			actor = 901110,
 			nameColor = "#A9F548FF",
 			say = "呃……嗯，我们是王国军骑士，就算经历了一天的战斗也不觉得疲劳。",
 			painting = {
@@ -534,11 +534,11 @@ return {
 			}
 		},
 		{
-			actor = 901110,
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "王国军守护骑士",
 			dir = 1,
+			actor = 901110,
 			nameColor = "#A9F548FF",
 			say = "这份“秘制饮料”还是让其他人来品尝吧……",
 			painting = {
@@ -588,8 +588,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -598,8 +598,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			say = "筵席间，严肃的王国骑士和随性的冒险者们已经打成了一片。",
 			typewriter = {
@@ -607,17 +607,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -625,8 +625,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			say = "整个大厅萦绕着欢乐的气息。",
 			typewriter = {
@@ -635,8 +635,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			say = "可是……有一件事一直萦绕在我的心头，让我无法融入到这份欢乐之中。",
 			typewriter = {
@@ -753,8 +753,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			say = "纵使没有选择融入会场的欢乐，欢乐的气息似乎自己找了过来。",
 			typewriter = {
@@ -877,29 +877,29 @@ return {
 			}
 		},
 		{
-			actor = 0,
+			factiontag = "指挥官",
 			side = 2,
 			bgName = "star_level_bg_600",
-			factiontag = "指挥官",
+			bgm = "story-richang-9",
+			actor = 0,
 			nameColor = "#A9F548FF",
 			say = "呃……我这是……",
-			bgm = "story-richang-9",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -919,8 +919,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			say = "感觉自己似乎正枕在某个温暖又柔软的物体上……",
 			typewriter = {
@@ -929,8 +929,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_600",
 			say = "一股好闻的香气传入鼻腔……",
 			typewriter = {
@@ -1111,11 +1111,11 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "既然你已经没事了，那就请召集你的同伴前来，我有重要的事要说。",
 			painting = {
@@ -1128,27 +1128,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_599",
-			say = "一段时间后，守望要塞的大会议室中。",
 			bgm = "story-musicanniversary-gorgeous",
+			say = "一段时间后，守望要塞的大会议室中。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1174,11 +1174,11 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_599",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "同时为诸位补发通过守望要塞所必须的通关许可证。",
 			painting = {
@@ -1209,11 +1209,11 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_599",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "稍后诸位可以前往要塞的王国军械库中自由挑选。",
 			painting = {
@@ -1226,11 +1226,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_599",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……通关许可证？",
@@ -1244,11 +1244,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_599",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呃、难道……穿过要塞去打魔王还需要许可证的么？！",
@@ -1280,11 +1280,11 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_599",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "荒芜之地凶险万分，我们不能放任实力不足的王国未来无端断送自己的生命啊。",
 			painting = {
@@ -1297,11 +1297,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_599",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "还、还好我们去参加了保卫战……",
@@ -1315,11 +1315,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_599",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不然要是没有许可证的话，讨伐魔王的冒险之旅就要结束了……",
@@ -1351,11 +1351,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_599",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "啊哈哈哈……",
@@ -1369,11 +1369,11 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_599",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "不论如何，我代表国王陛下再次感谢诸位在城墙之上的英勇战斗。",
 			painting = {
@@ -1452,11 +1452,11 @@ return {
 			}
 		},
 		{
-			actor = 907010,
 			side = 2,
 			bgName = "star_level_bg_599",
 			factiontag = "战斗天使",
 			dir = 1,
+			actor = 907010,
 			nameColor = "#A9F548FF",
 			say = "指挥官，鉴于你此前的表现，我们认为在你身上存在指挥小队讨伐魔王的潜力。",
 			painting = {
@@ -1505,9 +1505,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_599",
+			side = 2,
 			say = "金色光芒伴随着战斗天使霞飞的话语四散而出。",
 			typewriter = {
 				speed = 0.05,
@@ -1525,9 +1525,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_599",
+			nameColor = "#A9F548FF",
 			actorName = "冒险终端",
 			say = "「系统提示，获得新技能：光明之加护，评级：SSS」",
 			typewriter = {
@@ -1572,11 +1572,11 @@ return {
 			}
 		},
 		{
-			actor = 802020,
 			side = 2,
 			bgName = "star_level_bg_599",
 			factiontag = "神圣教会圣女",
 			dir = 1,
+			actor = 802020,
 			nameColor = "#A9F548FF",
 			say = "这样一来，仪式完成，今晚所有的正事也就结束了。",
 			painting = {
@@ -1625,28 +1625,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "blackbg",
+			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "守望要塞·客房",
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1654,8 +1654,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "blackbg",
 			hidePaintObj = true,
 			say = "深夜，眼前的黑暗中，依稀站立着一个身影。",
@@ -1703,11 +1703,11 @@ return {
 			}
 		},
 		{
-			actor = 403140,
 			side = 2,
 			bgName = "blackbg",
 			factiontag = "钢铁教会机械师",
 			dir = 1,
+			actor = 403140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "况且，想要打败魔王，区区精神层面的光明之加护……还不够。",
@@ -1740,11 +1740,11 @@ return {
 			}
 		},
 		{
-			actor = 403140,
 			side = 2,
 			bgName = "blackbg",
 			factiontag = "钢铁教会机械师",
 			dir = 1,
+			actor = 403140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……嗯？就算中了我的术式，也没完全睡过去么。",
@@ -1796,11 +1796,11 @@ return {
 			}
 		},
 		{
-			actor = 403140,
 			side = 2,
 			bgName = "blackbg",
 			factiontag = "钢铁教会机械师",
 			dir = 1,
+			actor = 403140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "等你一觉起来，就会发现自己变得更强了哦。",

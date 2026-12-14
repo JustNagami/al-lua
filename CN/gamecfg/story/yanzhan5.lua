@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YANZHAN5",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YANZHAN5",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"皇家的骑士\n\n<size=45>五 些许的烦恼</size>",
@@ -17,17 +17,17 @@ return {
 			}
 		},
 		{
-			actor = 205020,
-			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
+			side = 2,
 			dir = 1,
 			bgmDelay = 2,
-			say = "好，今天也尽快把任务完成吧！办公室在这边——",
 			bgm = "story-1",
+			actor = 205020,
+			nameColor = "#a9f548",
+			say = "好，今天也尽快把任务完成吧！办公室在这边——",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "bg_story_task",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -100,8 +100,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "光辉",
+			side = 2,
 			bgName = "bg_story_task",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -116,11 +116,11 @@ return {
 			}
 		},
 		{
-			actor = 207030,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 207030,
+			nameColor = "#a9f548",
 			say = "哎呀，厌战前辈，早上好。",
 			typewriter = {
 				speed = 0.05,
@@ -136,8 +136,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0,
 					dur = 0.6,
 					x = -2250
@@ -145,12 +145,12 @@ return {
 			}
 		},
 		{
-			actor = 205020,
+			say = "早，早上好……",
 			side = 0,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "早，早上好……",
+			actor = 205020,
+			nameColor = "#a9f548",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -165,11 +165,11 @@ return {
 			}
 		},
 		{
-			actor = 205020,
+			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
 			withoutActorName = true,
-			dir = 1,
+			actor = 205020,
 			nameColor = "#a9f548",
 			say = "……",
 			typewriter = {
@@ -182,11 +182,11 @@ return {
 			}
 		},
 		{
-			actor = 207030,
+			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
 			withoutActorName = true,
-			dir = 1,
+			actor = 207030,
 			nameColor = "#a9f548",
 			say = "……",
 			typewriter = {
@@ -215,12 +215,12 @@ return {
 			}
 		},
 		{
-			actor = 207030,
+			say = "前辈，脸色好像不太好……是没有休息好吗？",
 			side = 1,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "前辈，脸色好像不太好……是没有休息好吗？",
+			actor = 207030,
+			nameColor = "#a9f548",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -235,11 +235,11 @@ return {
 			}
 		},
 		{
-			actor = 205020,
 			side = 0,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 205020,
+			nameColor = "#a9f548",
 			say = "有，有点吧。不过不用担心，一点点疲劳没有影响的。",
 			typewriter = {
 				speed = 0.05,
@@ -251,8 +251,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.4,
 					x = 22.5,
@@ -309,15 +309,15 @@ return {
 			}
 		},
 		{
-			actor = 205020,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 205020,
+			nameColor = "#a9f548",
 			say = "委托报告是在这里……",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -358,12 +358,12 @@ return {
 			}
 		},
 		{
-			actor = 205030,
+			withoutActorName = true,
 			side = 2,
 			dir = 1,
-			nameColor = "#a9f548",
-			withoutActorName = true,
 			blackBg = true,
+			actor = 205030,
+			nameColor = "#a9f548",
 			say = "……",
 			effects = {
 				{
@@ -381,12 +381,12 @@ return {
 			}
 		},
 		{
+			dir = 1,
+			side = 2,
+			withoutActorName = true,
+			blackBg = true,
 			actor = 207030,
-			side = 2,
-			withoutActorName = true,
 			nameColor = "#a9f548",
-			dir = 1,
-			blackBg = true,
 			say = "……",
 			typewriter = {
 				speed = 0.05,
@@ -398,12 +398,12 @@ return {
 			}
 		},
 		{
+			dir = 1,
+			side = 2,
+			withoutActorName = true,
+			blackBg = true,
 			actor = 201100,
-			side = 2,
-			withoutActorName = true,
 			nameColor = "#a9f548",
-			dir = 1,
-			blackBg = true,
 			say = "……",
 			typewriter = {
 				speed = 0.05,
@@ -415,11 +415,11 @@ return {
 			}
 		},
 		{
-			actor = 205020,
 			side = 2,
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 205020,
+			nameColor = "#a9f548",
 			say = "（不行啊，感觉自己完全比不过）",
 			effects = {
 				{
@@ -437,11 +437,11 @@ return {
 			}
 		},
 		{
-			actor = 205020,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 205020,
+			nameColor = "#a9f548",
 			say = "啊？",
 			typewriter = {
 				speed = 0.05,
@@ -453,8 +453,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 60,
+					type = "shake",
 					delay = 0.15,
 					dur = 0.15,
 					x = 0,

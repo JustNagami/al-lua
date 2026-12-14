@@ -4,12 +4,12 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_gaotaqiangwei_2",
+			bgm = "story-antix-past",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "当蔷薇塔迸发出第一缕光芒时，我已经抵达了构建者修建的指挥中枢内。",
-			bgm = "story-antix-past",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -19,17 +19,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -37,8 +37,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_2",
 			hidePaintObj = true,
 			say = "屏幕上代表可用军事力量的部分令我大吃一惊。",
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_gaotaqiangwei_2",
 			hidePaintObj = true,
 			say = "很显然，只用了短短几个小时，构建者就已经完成了战争准备。",
@@ -293,27 +293,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "storymap_qiangweizhanqu",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "storymap_qiangweizhanqu",
 			say = "虽说最终目的是要拖延时间，但是也不能一开始就全力死守蔷薇塔。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -321,8 +321,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "storymap_qiangweizhanqu",
 			hidePaintObj = true,
 			say = "既然我们拥有多个战区的战略纵深，再加上敌人缺乏统一协调指挥，那首先在周边战区内梯次分段阻击，以空间换时间是最好的方案。",
@@ -332,10 +332,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "作为最熟悉这片战场的人，光荣·META于蔷薇塔中坐镇全局，并负责第一战区，伊丽莎白、贝法和前卫协防。",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "作为最熟悉这片战场的人，光荣·META于蔷薇塔中坐镇全局，并负责第一战区，伊丽莎白、贝法和前卫协防。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -348,10 +348,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "第二、第三、第六战区由构建者的塞壬舰队负责，伊丽莎白同时派出了擅长于塞壬舰队协作的声望·META和反击·META。",
-			hidePaintObj = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -365,10 +365,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我与D小姐也一同协助构建者防御此片区域。",
-			hidePaintObj = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -382,10 +382,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "第四战区交给了狮一行人负责，她们可以借助太阳船在区域内机动，寻找战机。",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "第四战区交给了狮一行人负责，她们可以借助太阳船在区域内机动，寻找战机。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -400,10 +400,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "第五战区面积广阔，最适合女王之光号发挥，因此交给了伊丽莎白·META一行人负责。",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "第五战区面积广阔，最适合女王之光号发挥，因此交给了伊丽莎白·META一行人负责。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -419,10 +419,10 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "与此同时，构建者还尝试在周边所有战区，和沿海区域内激活塞壬设施，利用舰队和防御装置在更广阔的范围内扰乱敌人。",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "与此同时，构建者还尝试在周边所有战区，和沿海区域内激活塞壬设施，利用舰队和防御装置在更广阔的范围内扰乱敌人。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -441,29 +441,29 @@ return {
 			}
 		},
 		{
-			actor = 900230,
-			side = 2,
 			bgName = "bg_gaotaqiangwei_2",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 900230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，我已经收到了光荣·META发来的开战信号。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

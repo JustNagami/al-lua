@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,27 +18,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_192",
-			say = "我是一名低调炼金术师，只是多少有些与众不同。",
 			bgm = "story-ghostnight-fascinsting",
+			say = "我是一名低调炼金术师，只是多少有些与众不同。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_192",
 			say = "万万没想到，因为一场失败的炼金术实验，我竟然以未知的方式来到了眼前这完全陌生的国家。",
 			typewriter = {
@@ -84,11 +84,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "这是我新收的小徒弟，之前似乎是个巫女什么的……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -98,11 +98,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "虽然不太明白，但在我的指导下，她正一步步成长为一名称职的炼金术师。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -150,11 +150,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_192",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 301572,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你当巫女的时候，没有见过幽灵么？",
 			typewriter = {
 				speed = 0.05,
@@ -203,11 +203,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "{namecode:157:春月}羞涩地微笑着，我正想摸摸她的脑袋，桌台上的烛火忽然猛烈地摇晃了两下。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -229,28 +229,28 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			bgName = "star_level_bg_192",
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "黑暗突然降临，又在我们反应过来之前恢复常态。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -261,11 +261,11 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "{namecode:157:春月}红着脸从我的怀里钻了出去，过分害羞的她只能转过身去，似乎没有勇气与我对视。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -313,11 +313,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "几个半透明的可爱小家伙轻盈地飘到了门边，正怯生生地向内张望。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -327,11 +327,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "{namecode:157:春月}轻轻握住我的手指，眼中闪烁着期冀的光芒。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -341,11 +341,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_192",
-			actor = 301572,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 301572,
 			nameColor = "#A9F548FF",
 			say = "很快，像是确认了我们并无恶意，它们一点点靠近、再靠近——",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

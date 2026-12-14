@@ -17,15 +17,15 @@ var_0_0.DROP_TYPE = {
 	CHOOSE = 5
 }
 var_0_0.CONDITION_TYPE = {
-	NORMAL_SITE_CNT = 5,
-	DROP = 1,
-	ROUND = 4,
 	ATTR_SUM = 2,
+	DROP = 1,
+	NORMAL_SITE_CNT = 5,
+	ROUND = 4,
 	EVENT_SITE_CNT = 3
 }
 var_0_0.PERFORM_TYPE = {
-	WORD = 4,
 	MINIGAME = 3,
+	WORD = 4,
 	STORY = 5,
 	PICTURE = 7,
 	OPTION = 2,
@@ -37,20 +37,20 @@ var_0_0.WORD_TYPE = {
 	PLAYER = 2,
 	SITE_RIGHT = 5,
 	CHILD = 1,
-	SITE_LEFT = 4,
+	SITE_ASIDE = 0,
 	ASIDE = 3,
-	SITE_ASIDE = 0
+	SITE_LEFT = 4
 }
 var_0_0.SITE_TYPE = {
 	SHOP = 2,
-	WORK = 3,
 	EVENT = 5,
+	WORK = 3,
 	SHIP = 1,
 	TRAVEL = 4
 }
 var_0_0.SITE_NORMAL_TYPE = {
-	WORK = 1,
-	TRAVEL = 2
+	TRAVEL = 2,
+	WORK = 1
 }
 var_0_0.SITE_STATE_TYPE = {
 	SHIP = 3,
@@ -59,11 +59,11 @@ var_0_0.SITE_STATE_TYPE = {
 	EVENT = 1
 }
 var_0_0.EFFECT_TYPE = {
-	ADD_PPT = 3,
+	REDUCE_PLAN_COST = 22,
 	EXTRA_PLAN = 7,
 	MULT_PPT = 4,
 	REDUCE_GOODS_COST = 23,
-	REDUCE_PLAN_COST = 22
+	ADD_PPT = 3
 }
 var_0_0.TRIGGER_TYPE = {
 	PERMANENT = 1

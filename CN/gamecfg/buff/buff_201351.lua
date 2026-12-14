@@ -1,7 +1,7 @@
 return {
-	time = 0,
-	name = "2025愚人节 剧情战",
 	init_effect = "",
+	name = "2025愚人节 剧情战",
+	time = 0,
 	stack = 1,
 	id = 201351,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 13,
+				target = "TargetSelf",
 				skill_id = 201350
 			}
 		},
@@ -26,8 +26,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 14,
+				target = "TargetSelf",
 				skill_id = 201352
 			}
 		},
@@ -38,8 +38,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 26.5,
+				target = "TargetSelf",
 				skill_id = 201351
 			}
 		},
@@ -50,8 +50,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 27.5,
+				target = "TargetSelf",
 				skill_id = 201353
 			}
 		}

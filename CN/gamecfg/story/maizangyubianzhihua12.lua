@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"埋葬于彼岸之花\n\n<size=45>花落</size>",
@@ -14,12 +14,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_1",
 			hidePaintObj = true,
-			say = "结界的中心，枯萎的大樱花树下，已然失控的仪式仍在进行着。",
 			bgm = "theme-akagi-inside",
+			say = "结界的中心，枯萎的大樱花树下，已然失控的仪式仍在进行着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -286,10 +286,10 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
-			side = 2,
 			bgName = "bg_bianzhihua_cg4",
+			side = 2,
 			dir = 1,
+			hidePainting = true,
 			bgm = "story-memory-grief",
 			actor = 305070,
 			nameColor = "#A9F548FF",
@@ -300,17 +300,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -318,13 +318,13 @@ return {
 			}
 		},
 		{
-			actor = 305070,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_bianzhihua_cg4",
+			dir = 1,
+			actor = 305070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "让我们，一起完成仪式的最后一步。",
 			typewriter = {
 				speed = 0.05,
@@ -332,8 +332,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_cg4",
 			hidePaintObj = true,
 			say = "苍蓝色的少女摘下古怪的狐面，背对樱花树，笑靥如花。",
@@ -343,13 +343,13 @@ return {
 			}
 		},
 		{
-			actor = 305070,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_bianzhihua_cg4",
+			dir = 1,
+			actor = 305070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "——「由奈落赴黄泉」",
 			typewriter = {
 				speed = 0.05,
@@ -357,28 +357,28 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
 			side = 2,
 			bgName = "bg_bianzhihua_cg5",
-			hidePaintObj = true,
+			hidePainting = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "枯枝刺穿了少女的胸膛，鲜血点缀在枝头，如同含苞待放的花蕾。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -386,13 +386,13 @@ return {
 			}
 		},
 		{
-			actor = 305070,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_bianzhihua_cg5",
+			dir = 1,
+			actor = 305070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "咳……虽然做好了心理准备。",
 			typewriter = {
 				speed = 0.05,
@@ -400,13 +400,13 @@ return {
 			}
 		},
 		{
-			actor = 305070,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_bianzhihua_cg5",
+			dir = 1,
+			actor = 305070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "可……还是有点疼啊……咳、咳。",
 			typewriter = {
 				speed = 0.05,
@@ -414,13 +414,13 @@ return {
 			}
 		},
 		{
-			actor = 307010,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_bianzhihua_cg5",
+			dir = 1,
+			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……{namecode:92:加贺}？",
 			typewriter = {
 				speed = 0.05,
@@ -428,13 +428,13 @@ return {
 			}
 		},
 		{
-			actor = 307010,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_bianzhihua_cg5",
+			dir = 1,
+			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……这个护符，是姐姐当年给你的？",
 			typewriter = {
 				speed = 0.05,
@@ -442,13 +442,13 @@ return {
 			}
 		},
 		{
-			actor = 307010,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_bianzhihua_cg5",
+			dir = 1,
+			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你从不让它离身……为什么，现在出现在了我的身上？！",
 			typewriter = {
 				speed = 0.05,
@@ -456,13 +456,13 @@ return {
 			}
 		},
 		{
-			actor = 307010,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_bianzhihua_cg5",
+			dir = 1,
+			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "为什么……护符挡住了应该刺穿我的枯枝？！",
 			typewriter = {
 				speed = 0.05,
@@ -470,13 +470,13 @@ return {
 			}
 		},
 		{
-			actor = 307010,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_bianzhihua_cg5",
+			dir = 1,
+			actor = 307010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "为什么只有你……我们不是要一起去么？！",
 			typewriter = {
 				speed = 0.05,
@@ -484,13 +484,13 @@ return {
 			}
 		},
 		{
-			actor = 305070,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_bianzhihua_cg5",
+			dir = 1,
+			actor = 305070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "只有我一人，是因为……",
 			typewriter = {
 				speed = 0.05,
@@ -498,13 +498,13 @@ return {
 			}
 		},
 		{
-			actor = 305070,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_bianzhihua_cg5",
+			dir = 1,
+			actor = 305070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "只有我一人……便够了。",
 			typewriter = {
 				speed = 0.05,
@@ -512,13 +512,13 @@ return {
 			}
 		},
 		{
-			actor = 305070,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_bianzhihua_cg5",
+			dir = 1,
+			actor = 305070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "{namecode:161:天城}当年送给我的护符，如今转送给你……也算是物归原主。",
 			typewriter = {
 				speed = 0.05,
@@ -526,13 +526,13 @@ return {
 			}
 		},
 		{
-			actor = 305070,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_bianzhihua_cg5",
+			dir = 1,
+			actor = 305070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "也算是……让她再保护你一次……让我，再保护你一次……",
 			typewriter = {
 				speed = 0.05,
@@ -540,13 +540,13 @@ return {
 			}
 		},
 		{
-			actor = 304050,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_story_tiancheng5",
+			dir = 1,
+			actor = 304050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "——我的妹妹，{namecode:91:赤城}就拜托你了……",
 			typewriter = {
 				speed = 0.05,
@@ -560,30 +560,30 @@ return {
 			}
 		},
 		{
-			actor = 305070,
-			side = 2,
 			bgName = "bg_bianzhihua_cg6",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#FFC960",
 			hidePainting = true,
+			actor = 305070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "……这样一来……我也算履行约定了吧。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -597,13 +597,13 @@ return {
 			}
 		},
 		{
-			actor = 305070,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_bianzhihua_cg6",
+			dir = 1,
+			actor = 305070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "只是接下来……我不能再保护你了……",
 			typewriter = {
 				speed = 0.05,
@@ -611,13 +611,13 @@ return {
 			}
 		},
 		{
-			actor = 305070,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_bianzhihua_cg6",
+			dir = 1,
+			actor = 305070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "你已经长大了，{namecode:91:赤城}。",
 			typewriter = {
 				speed = 0.05,
@@ -625,13 +625,13 @@ return {
 			}
 		},
 		{
-			actor = 305070,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_bianzhihua_cg6",
+			dir = 1,
+			actor = 305070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "你设下的局，只有你能解……",
 			typewriter = {
 				speed = 0.05,
@@ -639,13 +639,13 @@ return {
 			}
 		},
 		{
-			actor = 305070,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FFC960",
+			side = 2,
 			bgName = "bg_bianzhihua_cg6",
+			dir = 1,
+			actor = 305070,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "接下来的路，该你自己走了……",
 			typewriter = {
 				speed = 0.05,
@@ -653,8 +653,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_bianzhihua_cg6",
 			hidePaintObj = true,
 			hidePainting = true,
@@ -665,27 +665,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_bianzhihua_cg6",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_bianzhihua_cg6",
 			say = "似乎是已经达成了目的，枯枝急速收回。很快，苍蓝色的身影便消失在树冠深处。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -693,27 +693,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_bianzhihua_2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_bianzhihua_2",
 			say = "随后，一朵两朵，一支两支——原本枯萎的树枝上，樱花满开。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

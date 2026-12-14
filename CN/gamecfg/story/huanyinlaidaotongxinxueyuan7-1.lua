@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_169",
+			bgm = "story-richang-6",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "经过一段时间的游戏，房间内的绝大多数石膏喵都变成了雕塑。",
-			bgm = "story-richang-6",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "可是依然有三五只石膏喵在坚定地高举着出题板。",
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "理性思维·石膏喵",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -68,8 +68,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "youeryuan_boss05",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -86,9 +86,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -105,9 +105,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -124,9 +124,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -143,9 +143,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -162,9 +162,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -181,9 +181,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -200,9 +200,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -219,9 +219,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -238,9 +238,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -257,9 +257,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "youeryuan_boss05",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -281,10 +281,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这些烦人的小家伙们，是生气了~？",
 			painting = {
 				alpha = 0.3,
@@ -299,10 +299,10 @@ return {
 			expression = 0,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401431,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸……不会又是要我们做题吧……？",
 			painting = {
 				alpha = 0.3,
@@ -314,8 +314,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -327,10 +327,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404061,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "劳逸结合的话，确实一直玩乐不学习也不可取呢。",
 			painting = {
 				alpha = 0.3,
@@ -345,10 +345,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205074,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可是继续做题，就会导致其继续分裂，届时可就前功尽弃了哟。",
 			painting = {
 				alpha = 0.3,
@@ -363,10 +363,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "有更简单的办法。在此前的调查中，参与空间解密的原因在于一开始没能找到异常的石膏喵。",
 			painting = {
 				alpha = 0.3,
@@ -400,10 +400,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "至于在室内战斗控制损害范围的方式，用近战武器即可。",
 			painting = {
 				alpha = 0.3,
@@ -418,10 +418,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸……真的要用这么暴力的方式么。我觉得那些石膏喵还挺可爱的……",
 			painting = {
 				alpha = 0.3,
@@ -455,10 +455,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_169",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "救出被困人员才是第一要务。指挥官，请决断。",
 			painting = {
 				alpha = 0.3,
@@ -470,10 +470,10 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "通讯模式",
+			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯…………",
@@ -512,12 +512,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "通讯模式",
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
+			actor = 0,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "亚尔薇特、约克公爵，在办公楼期间，你们还有发现什么与“童心”“开心”相关的信息吗？",
 			typewriter = {
@@ -545,8 +545,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -667,12 +667,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "通讯模式",
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
+			actor = 0,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我明白了。不光是闪耀星星小队的成员，所有人，包括教职工在内也要一起玩游戏。",
 			typewriter = {
@@ -700,12 +700,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "通讯模式",
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
+			actor = 0,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯，所有人都应该一同享受这个开心、童真的乐园。",
 			typewriter = {
@@ -714,8 +714,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -726,8 +726,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "校园广播",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -738,8 +738,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "理性思维·石膏喵",
+			side = 2,
 			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",

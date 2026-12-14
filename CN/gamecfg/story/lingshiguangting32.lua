@@ -1,17 +1,17 @@
 return {
-	id = "LINGSHIGUANGTING32",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "LINGSHIGUANGTING32",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "在众人即将接近卡美洛之庭时，一阵耀眼的金光扫过了海面。",
 			side = 2,
 			bgName = "bg_camelot_13",
 			dir = 1,
 			bgmDelay = 1,
 			bgm = "theme-camelot",
+			say = "在众人即将接近卡美洛之庭时，一阵耀眼的金光扫过了海面。",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -34,8 +34,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_13",
-			actor = 205130,
 			dir = 1,
+			actor = 205130,
 			nameColor = "#a9f548",
 			say = "陛下，卡美洛之庭好像自己启动了……？！",
 			typewriter = {
@@ -80,11 +80,11 @@ return {
 			}
 		},
 		{
-			actor = 203049,
 			nameColor = "#a9f548",
-			bgName = "bg_camelot_13",
 			side = 2,
+			bgName = "bg_camelot_13",
 			dir = 1,
+			actor = 203049,
 			actorName = "萨福克·改",
 			say = "陛下，萨福克前来护驾！",
 			typewriter = {
@@ -113,11 +113,11 @@ return {
 			}
 		},
 		{
-			actor = 207029,
 			nameColor = "#a9f548",
-			bgName = "bg_camelot_13",
 			side = 2,
+			bgName = "bg_camelot_13",
 			dir = 1,
+			actor = 207029,
 			actorName = "皇家方舟·改",
 			say = "听闻陛下遭遇危险，我皇家方舟岂能置之不理！",
 			typewriter = {
@@ -130,11 +130,11 @@ return {
 			}
 		},
 		{
-			actor = 206039,
 			nameColor = "#a9f548",
-			bgName = "bg_camelot_13",
 			side = 2,
+			bgName = "bg_camelot_13",
 			dir = 1,
+			actor = 206039,
 			actorName = "独角兽·改",
 			say = "独角兽，也来帮忙了！",
 			typewriter = {
@@ -147,11 +147,11 @@ return {
 			}
 		},
 		{
-			actor = 202039,
 			nameColor = "#a9f548",
-			bgName = "bg_camelot_13",
 			side = 2,
+			bgName = "bg_camelot_13",
 			dir = 1,
+			actor = 202039,
 			actorName = "阿贾克斯·改",
 			say = "远方的那些就是敌人？接下来也让我们加入战斗吧~",
 			typewriter = {
@@ -180,9 +180,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_camelot_13",
+			dir = 1,
 			say = "此刻的卡美洛之庭宛如链接各地的烽火一般，传递着女王遇险的消息，也召集着破解危局的希望。",
 			typewriter = {
 				speed = 0.05,
@@ -210,11 +210,11 @@ return {
 			}
 		},
 		{
-			actor = 205029,
 			nameColor = "#a9f548",
-			bgName = "bg_camelot_13",
 			side = 2,
+			bgName = "bg_camelot_13",
 			dir = 1,
+			actor = 205029,
 			actorName = "厌战·改",
 			say = "如果不是事发突然又需要保密，我肯定早就把半个皇家海军都带来了！",
 			typewriter = {
@@ -280,8 +280,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_13",
-			actor = 900326,
 			dir = 1,
+			actor = 900326,
 			nameColor = "#ffa500",
 			say = "同感，不知道安蒂克丝在这里搞些什么实验……",
 			typewriter = {
@@ -329,8 +329,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_13",
-			actor = 900326,
 			dir = 1,
+			actor = 900326,
 			nameColor = "#ffa500",
 			say = "没错。我是声望，这是我的妹妹反击。",
 			typewriter = {
@@ -346,8 +346,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_camelot_13",
-			actor = 900326,
 			dir = 1,
+			actor = 900326,
 			nameColor = "#ffa500",
 			say = "我们曾经在余烬战斗过一阵子，然后为了享受和平隐居了一阵子，现在为了履行许下的誓言而再次走上战场。",
 			typewriter = {
@@ -363,8 +363,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_camelot_13",
-			actor = 900326,
 			dir = 1,
+			actor = 900326,
 			nameColor = "#ffa500",
 			say = "唔…………",
 			typewriter = {
@@ -396,8 +396,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_13",
-			actor = 900327,
 			dir = 1,
+			actor = 900327,
 			nameColor = "#ffa500",
 			say = "那要不这样好了，伊丽莎白女王陛下？",
 			typewriter = {
@@ -445,8 +445,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_13",
-			actor = 900326,
 			dir = 1,
+			actor = 900326,
 			nameColor = "#ffa500",
 			say = "那些都市的感觉是，不过黑色风暴就说不准了。至少我没有在这样的场景下见过这种东西。",
 			typewriter = {
@@ -462,8 +462,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_13",
-			actor = 205130,
 			dir = 1,
+			actor = 205130,
 			nameColor = "#a9f548",
 			say = "陛下，净化者的舰队已经全灭了，风暴主体正在向我们高速接近。",
 			typewriter = {
@@ -540,11 +540,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "bg_camelot_13",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 205010,
+			nameColor = "#a9f548",
 			say = "第一之环启动，分割空间，将风暴隔绝吧！",
 			effects = {
 				{
@@ -562,9 +562,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_camelot_13",
+			dir = 1,
 			say = "随着外层第一道圆环的旋转，一道透明的“薄膜”将卡美洛之庭整个包裹起来，隔绝了黑色的风暴。",
 			typewriter = {
 				speed = 0.05,
@@ -643,8 +643,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_13",
-			actor = 900326,
 			dir = 1,
+			actor = 900326,
 			nameColor = "#ffa500",
 			say = "恐怕是…………可怎么会是她呢………………",
 			typewriter = {
@@ -676,8 +676,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_13",
-			actor = 900326,
 			dir = 1,
+			actor = 900326,
 			nameColor = "#ffa500",
 			say = "在余烬还在配合安蒂克丝进行实验的时候，零曾经跟我们说过。",
 			typewriter = {
@@ -693,8 +693,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_13",
-			actor = 900326,
 			dir = 1,
+			actor = 900326,
 			nameColor = "#ffa500",
 			say = "不论如何构建，安蒂克丝都无法准确还原出好人理查德的信息。",
 			typewriter = {
@@ -710,8 +710,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_13",
-			actor = 900326,
 			dir = 1,
+			actor = 900326,
 			nameColor = "#ffa500",
 			say = "在各个实验场的历史推进中好人理查德也从来没有自然生成过，就好像其存在本身被彻底抹除了一样。",
 			typewriter = {
@@ -727,8 +727,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_13",
-			actor = 900326,
 			dir = 1,
+			actor = 900326,
 			nameColor = "#ffa500",
 			say = "因此，在理查德事件之后……我们还是第一次见到活着的她……",
 			typewriter = {
@@ -744,8 +744,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_13",
-			actor = 900326,
 			dir = 1,
+			actor = 900326,
 			nameColor = "#ffa500",
 			say = "你们是从哪里找到的……？",
 			typewriter = {
@@ -921,8 +921,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_13",
-			actor = 900326,
 			dir = 1,
+			actor = 900326,
 			nameColor = "#ffa500",
 			say = "嗯，毫无疑问，她不是我们记忆中的理查德小姐。而且她身上的那种……难以名状的异样感。",
 			typewriter = {
@@ -938,8 +938,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_13",
-			actor = 900326,
 			dir = 1,
+			actor = 900326,
 			nameColor = "#ffa500",
 			say = "有META的成分，但好像又混入了某些更加异质的东西，我没法肯定……要是海伦娜或者孟菲斯在这里就好了。",
 			typewriter = {
@@ -971,8 +971,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_camelot_13",
-			actor = 900326,
 			dir = 1,
+			actor = 900326,
 			nameColor = "#ffa500",
 			say = "抱歉啊，理查德小姐。我们已经向这边的伊丽莎白女王陛下宣誓效忠了，现在必须让她们平安返回才行。",
 			typewriter = {
@@ -988,8 +988,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_13",
-			actor = 900326,
 			dir = 1,
+			actor = 900326,
 			nameColor = "#ffa500",
 			say = "能否请你就此罢手呢？",
 			typewriter = {
@@ -1034,9 +1034,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_camelot_13",
+			dir = 1,
 			say = "风暴再次发出了怒吼。这一次，风暴之中出现了无数敌人。",
 			typewriter = {
 				speed = 0.05,
@@ -1096,11 +1096,11 @@ return {
 			}
 		},
 		{
-			actor = 205029,
 			nameColor = "#a9f548",
-			bgName = "bg_camelot_13",
 			side = 2,
+			bgName = "bg_camelot_13",
 			dir = 1,
+			actor = 205029,
 			actorName = "厌战·改",
 			say = "陛下，敌人的压力就交给我们分摊吧。是时候展现一下皇家改造舰队的实力了！",
 			typewriter = {
@@ -1113,11 +1113,11 @@ return {
 			}
 		},
 		{
-			actor = 207029,
 			nameColor = "#a9f548",
-			bgName = "bg_camelot_13",
 			side = 2,
+			bgName = "bg_camelot_13",
 			dir = 1,
+			actor = 207029,
 			actorName = "皇家方舟·改",
 			say = "放心吧陛下，不管上来多少敌人，本人都定叫它们有来无回~！",
 			typewriter = {
@@ -1133,8 +1133,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_13",
-			actor = 205130,
 			dir = 1,
+			actor = 205130,
 			nameColor = "#a9f548",
 			say = "让我也带骑士们去吧。这是一场为了胜利的防御战，我不会莽撞的。",
 			typewriter = {
@@ -1214,9 +1214,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_camelot_13",
-			actor = 205130,
 			dir = 1,
 			blackBg = true,
+			actor = 205130,
 			nameColor = "#a9f548",
 			say = "遵命————皇家的骑士与战士们，随我迎敌！",
 			typewriter = {

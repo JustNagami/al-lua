@@ -7,30 +7,30 @@ return {
 	},
 	scripts = {
 		{
-			actor = 301820,
-			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "城主指挥官大人，请让{namecode:29:花月}向您介绍东曲轮的修复进展吧。",
 			bgm = "story-ninjacity",
+			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "城主指挥官大人，请让{namecode:29:花月}向您介绍东曲轮的修复进展吧。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -41,10 +41,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "东曲轮虽然占地面积较小，但修复起来可不比前两个区域简单呢。",
 			typewriter = {
 				speed = 0.05,
@@ -55,10 +55,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "单说兵营和武器库里那些受损的兵器，就让{namecode:27:凉月}伤了不少脑筋……",
 			typewriter = {
 				speed = 0.05,
@@ -69,10 +69,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但请您放心！经过重新的淬炼、打磨之后，它们已经恢复往日的锋芒，变得闪闪发亮了哦。",
 			typewriter = {
 				speed = 0.05,
@@ -83,10 +83,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:157:春月}负责的部分也有进展。结界所需的物资已尽数齐备，接下来，她就可以全力重构守护结界了。",
 			typewriter = {
 				speed = 0.05,
@@ -110,10 +110,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "在您的号召下，兔兔城主拉菲带着她手下的兔兔军团正好填补了这方面的空缺。",
 			typewriter = {
 				speed = 0.05,
@@ -137,10 +137,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301820,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "接下来，请城主指挥官大人下达最后的指令吧！",
 			typewriter = {
 				speed = 0.05,
@@ -161,10 +161,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "万事俱备，可以一鼓作气完成本丸的修复工作了。",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但对于敌方忍者来说，这也是最后的翻盘机会。不要掉以轻心。",
 			typewriter = {
 				speed = 0.05,
@@ -201,13 +201,13 @@ return {
 			}
 		},
 		{
-			actor = 301820,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 301820,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们已经做好了完全的准备，团结一心地聚集在您的麾下。",
 			typewriter = {
 				speed = 0.05,
@@ -248,10 +248,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不错，立刻行动吧。",
 			typewriter = {
 				speed = 0.05,

@@ -4,12 +4,12 @@ var_0_0.TYPE_NORMAL_ACTIVITY = 1
 var_0_0.TYPE_REMASTER_ACTIVITY = 2
 var_0_0.ACTIVITY_GROUP_RANGES = {
 	[var_0_0.TYPE_NORMAL_ACTIVITY] = {
-		min = 1,
-		max = 1999
+		max = 1999,
+		min = 1
 	},
 	[var_0_0.TYPE_REMASTER_ACTIVITY] = {
-		min = 2000,
-		max = 2999
+		max = 2999,
+		min = 2000
 	}
 }
 

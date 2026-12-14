@@ -4,19 +4,19 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "battle-starcity-rhythm",
 			side = 2,
 			bgName = "bg_xingguangcheng_2",
+			soundeffect = "event:/battle/boom2",
+			bgm = "battle-starcity-rhythm",
 			nameColor = "#A9F548FF",
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "混乱的汪洋中，存在着一片秩序主导的孤岛。",
 			typewriter = {
@@ -90,8 +90,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "不论怪异的军团如何尝试进攻，等待它们的都是相同的结果——毁灭。",
 			typewriter = {
@@ -152,11 +152,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
-			say = "轰————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -202,8 +202,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "天才机械师抬起头，看着远方由远及近的三个黑点。",
 			typewriter = {
@@ -212,8 +212,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_xingguangcheng_2",
 			say = "目标明确，奋不顾身。",
 			typewriter = {
@@ -252,9 +252,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			bgName = "bg_xingguangcheng_2",
 			paintingNoise = true,
-			dir = 1,
 			actor = 900549,
 			nameColor = "#FFC960",
 			say = "嗯……伪装应该随着城市的破碎而一同破碎才是。",
@@ -263,17 +263,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -295,12 +295,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_xingguangcheng_2",
 			nameColor = "#A9F548FF",
-			say = "滴滴——",
 			soundeffect = "event:/ui/didi",
+			say = "滴滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

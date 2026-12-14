@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -15,16 +15,16 @@ return {
 			}
 		},
 		{
-			actor = 900322,
-			mode = 1,
 			bgName = "star_level_bg_593",
 			spacing = 30,
-			asideType = 4,
 			bgm = "story-whiterichard-chasing",
+			actor = 900322,
+			mode = 1,
+			asideType = 4,
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -139,29 +139,29 @@ return {
 			}
 		},
 		{
-			soundeffect = "event:/battle/boom2",
 			side = 2,
 			bgName = "bg_story_chuansong",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "轰————！",
 			bgm = "story-ironblood-strong",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "轰————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -216,8 +216,8 @@ return {
 			mode = 1,
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_crystal_qingxun",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -234,9 +234,9 @@ return {
 					}
 				},
 				{
-					delay = 0.3,
 					name = "unknownV_crystal_qingxun",
 					time = 3,
+					delay = 0.3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -253,9 +253,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_crystal_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -272,9 +272,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "unknownV_crystal_hangmu",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -291,9 +291,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_crystal_zhanlie",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -318,8 +318,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_chuansong",
 			hidePaintObj = true,
 			say = "（尖锐的嘶鸣——）",
@@ -329,8 +329,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_crystal_qingxun",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -347,9 +347,9 @@ return {
 					}
 				},
 				{
-					delay = 0.3,
 					name = "unknownV_crystal_qingxun",
 					time = 3,
+					delay = 0.3,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -366,9 +366,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_crystal_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -385,9 +385,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "unknownV_crystal_hangmu",
 					time = 3,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -404,9 +404,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_crystal_zhanlie",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1.3
@@ -438,9 +438,9 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_chuansong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一阵黑色气旋扫过，天外之兽群被分解为了某种细小的微粒。",
 			typewriter = {
@@ -448,17 +448,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -485,27 +485,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_story_chuansong",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_story_chuansong",
 			say = "又一阵黑色气旋扫过，细小微粒间开始遵循某种新的规则彼此拼合。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -513,20 +513,20 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_595",
 			mode = 1,
+			bgName = "star_level_bg_595",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -540,8 +540,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_BHR_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -558,9 +558,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -577,9 +577,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -596,9 +596,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -615,8 +615,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_BHR_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -633,9 +633,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -652,9 +652,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_BHR_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -671,9 +671,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -690,9 +690,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -709,9 +709,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -728,9 +728,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -755,8 +755,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "不过多时，一支崭新的黑色军团——由R型拟态物组成的军团整齐陈列在了海面上。",
@@ -766,8 +766,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3,
 					name = "unknownV_BHR_quzhu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -784,9 +784,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -803,9 +803,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -822,9 +822,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "unknownV_BHR_zhongxun",
 					time = 3,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -841,8 +841,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "unknownV_BHR_hangmu",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -859,9 +859,9 @@ return {
 					}
 				},
 				{
-					delay = 2,
 					name = "unknownV_BHR_quzhu",
 					time = 3,
+					delay = 2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -878,9 +878,9 @@ return {
 					}
 				},
 				{
-					delay = 2.4,
 					name = "unknownV_BHR_qingxun",
 					time = 3,
+					delay = 2.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -897,9 +897,9 @@ return {
 					}
 				},
 				{
-					delay = 2.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 2.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -916,9 +916,9 @@ return {
 					}
 				},
 				{
-					delay = 3,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3,
 					spine = {
 						action = "move",
 						scale = 1
@@ -935,9 +935,9 @@ return {
 					}
 				},
 				{
-					delay = 3.4,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -954,9 +954,9 @@ return {
 					}
 				},
 				{
-					delay = 3.6,
 					name = "unknownV_BHR_zibao",
 					time = 3,
+					delay = 3.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1001,8 +1001,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "黑色的风暴云在远方凝聚，引导着海面上的军团转向一个方向。",
@@ -1012,8 +1012,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_595",
 			hidePaintObj = true,
 			say = "大多数R型拟态物服从了命令，剩下的部分则似乎被激活了某种本能，飞快逃向了四面八方。",
@@ -1088,22 +1088,22 @@ return {
 			}
 		},
 		{
-			blackBg = true,
-			mode = 1,
 			asideType = 3,
+			mode = 1,
+			blackBg = true,
 			bgm = "story-ironblood-light",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1125,19 +1125,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_598",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_598",
 			say = "在星之兽被击败后，依靠经过修缮的永恒之星，以及升级改良后的净化装置，铁血抵抗军终于彻底稳住了局势。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -1145,8 +1145,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "数月来，抵抗军舰队不但夺回了几乎全部沦陷的外围离岛，还重新与位于欧罗巴的铁血公国总部取得了联系。",
@@ -1156,8 +1156,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "令人振奋的是，非但铁血公国依然存在，欧罗巴各阵营都还存在有数量不等的要塞都市。",
@@ -1167,8 +1167,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "它们都在等待着铁血抵抗军手中的天外辐射净化装置的升级技术，以便发起反攻的号角。",
@@ -1178,8 +1178,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_598",
 			hidePaintObj = true,
 			say = "因此，在安排好基地内各项事务后，{namecode:542:弗里茨·鲁梅}与{namecode:426:希佩尔}·META携带图纸与一批加完成加工的材料成品秘密前往了铁血公国总部。",
@@ -1189,29 +1189,29 @@ return {
 			}
 		},
 		{
-			actor = 407040,
-			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 407040,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:426:希佩尔}，我们即将进入拉芒什海峡了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1247,10 +1247,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "或许看不到。欧罗巴幸存下来的要塞都市并不多，而且全部隐藏在镜面海域中。",
 			typewriter = {
 				speed = 0.05,
@@ -1274,10 +1274,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们已经拥有了扭转局势的能力。虽然反攻的长路漫漫，但……我们是从最低谷爬起的，之后的每一步都是上行道。",
 			typewriter = {
 				speed = 0.05,
@@ -1325,10 +1325,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以我格外感谢你啊，{namecode:425:希佩尔海军上将}女士。",
 			typewriter = {
 				speed = 0.05,
@@ -1349,30 +1349,30 @@ return {
 			}
 		},
 		{
-			actor = 9703050,
-			side = 2,
 			bgName = "star_level_bg_595",
-			hidePaintObj = true,
-			nameColor = "#5CFFC0",
+			side = 2,
 			stopbgm = true,
-			say = "……嗯？",
 			soundeffect = "event:/ui/fengling",
+			actor = 9703050,
+			nameColor = "#5CFFC0",
+			hidePaintObj = true,
+			say = "……嗯？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1389,27 +1389,27 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
-			nameColor = "#FFC960",
-			actor = 9703050,
-			say = "……等等，鲁梅，停船！你刚刚感受到了么？！",
 			bgm = "theme-starbeast",
+			actor = 9703050,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
+			say = "……等等，鲁梅，停船！你刚刚感受到了么？！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1426,10 +1426,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……我没什么特别的感觉，你的直觉又报警了么？",
 			typewriter = {
 				speed = 0.05,
@@ -1479,10 +1479,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……红黑色？呃……",
 			typewriter = {
 				speed = 0.05,
@@ -1517,10 +1517,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_598",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 407040,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "自从战胜了星之兽后，你的直觉总是准的……好，我明白了。",
 			typewriter = {
 				speed = 0.05,

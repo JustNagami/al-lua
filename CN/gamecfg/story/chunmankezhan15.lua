@@ -7,11 +7,11 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_102",
-			withoutActorName = true,
+			side = 2,
 			bgm = "story-china",
+			withoutActorName = true,
+			hideRecordIco = true,
 			actor = 502091,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -60,10 +60,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_102",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 502091,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "您看起来似乎有心事呢？不介意的话，可以跟我说说哦~",
 			typewriter = {
 				speed = 0.05,
@@ -74,10 +74,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_102",
-			hidePaintObj = true,
+			expression = 3,
 			actor = 0,
 			nameColor = "#A9F548FF",
-			expression = 3,
+			hidePaintObj = true,
 			say = "我刚刚在想，池塘边的环境虽好，但有些一成不变了。",
 			typewriter = {
 				speed = 0.05,
@@ -98,29 +98,29 @@ return {
 			}
 		},
 		{
-			actor = 502091,
-			side = 2,
 			bgName = "star_level_bg_102",
-			nameColor = "#A9F548FF",
+			side = 2,
 			withoutActorName = true,
-			say = "几天后的夜晚，刚结束当日的经营工作，走出客栈的我忽然看到了一片璀璨的池上灯海。",
 			hideRecordIco = true,
+			actor = 502091,
+			nameColor = "#A9F548FF",
+			say = "几天后的夜晚，刚结束当日的经营工作，走出客栈的我忽然看到了一片璀璨的池上灯海。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -133,8 +133,8 @@ return {
 			bgName = "star_level_bg_102",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "各式彩灯化作飞禽走兽的模样，栩栩如生，光华流转。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -172,8 +172,8 @@ return {
 			bgName = "star_level_bg_102",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "我们并肩站在船头，济安牵起我的手，小船慢慢驶向灯火灿烂处。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -185,8 +185,8 @@ return {
 			bgName = "star_level_bg_102",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "在这略带凉意的夜里，她的掌心却如眼前的灯火一般温暖。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -197,10 +197,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_102",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 502091,
 			nameColor = "#A9F548FF",
 			say = "布置这么多，很费功夫吧？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -263,8 +263,8 @@ return {
 			bgName = "star_level_bg_102",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "济安取来纸笔，带着盈盈笑意自然地坐入我怀中，将纸铺展在腿上。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -289,8 +289,8 @@ return {
 			bgName = "star_level_bg_102",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "见我点头同意，济安便对着纸张神情认真地思考了起来。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -302,8 +302,8 @@ return {
 			bgName = "star_level_bg_102",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "盛装之下的她更显温顺，温软地占据了我整个怀抱。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -364,11 +364,11 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_102",
-			actor = 502091,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 502091,
 			nameColor = "#A9F548FF",
 			say = "我轻轻握住她的手与笔，笔尖在她腿上的纸面上缓缓移动。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -378,11 +378,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_102",
-			actor = 502091,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 502091,
 			nameColor = "#A9F548FF",
 			say = "两人心跳交错，我落笔时或许给她带来了些许痒意，让她有些不自禁地轻笑出声。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -418,11 +418,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_102",
-			actor = 502091,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 502091,
 			nameColor = "#A9F548FF",
 			say = "点燃花灯，推入水中，小小的烛光随着水波摇曳，汇入光河。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -471,11 +471,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_102",
-			actor = 502091,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 502091,
 			nameColor = "#A9F548FF",
 			say = "灯火摇曳，船舱的纸窗上，映出两道朦胧相依的身影。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

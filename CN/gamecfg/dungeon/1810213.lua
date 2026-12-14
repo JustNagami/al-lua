@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-70,
 				20,
@@ -88,9 +88,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16610001,
-							moveCast = true,
-							delay = 0,
 							score = 0,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								10,
 								0,
@@ -103,9 +103,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16610101,
-							moveCast = true,
-							delay = 0,
 							score = 0,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								0,
 								0,
@@ -114,9 +114,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16610001,
-							moveCast = true,
-							delay = 0,
 							score = 0,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								10,
 								0,
@@ -141,8 +141,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16610102,
-							reinforceDelay = 6,
 							score = 0,
+							reinforceDelay = 6,
 							delay = 0,
 							moveCast = true,
 							corrdinate = {
@@ -155,9 +155,9 @@ return {
 					reinforcement = {
 						{
 							monsterTemplateID = 16610001,
-							moveCast = true,
-							delay = 0,
 							score = 0,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								10,
 								0,
@@ -170,9 +170,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16610002,
-							moveCast = true,
-							delay = 0,
 							score = 0,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								3,
 								0,
@@ -185,9 +185,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16610002,
-							moveCast = true,
-							delay = 0,
 							score = 0,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								3,
 								0,
@@ -200,9 +200,9 @@ return {
 						},
 						{
 							monsterTemplateID = 16610001,
-							moveCast = true,
-							delay = 0,
 							score = 0,
+							delay = 0,
+							moveCast = true,
 							corrdinate = {
 								10,
 								0,
@@ -240,8 +240,8 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16610303,
-							delay = 0,
 							sickness = 0.5,
+							delay = 0,
 							corrdinate = {
 								50,
 								0,
@@ -265,21 +265,21 @@ return {
 									switchParam = 0.1
 								},
 								{
-									switchType = 1,
+									switchParam = 5,
 									switchTo = 2,
 									index = 1,
-									switchParam = 5,
+									switchType = 1,
 									setAI = 70125,
 									addWeapon = {
 										3150201
 									}
 								},
 								{
-									switchParam = 5,
-									switchTo = 3,
-									index = 2,
 									switchType = 1,
+									index = 2,
+									switchParam = 5,
 									setAI = 70259,
+									switchTo = 3,
 									addWeapon = {
 										3150202,
 										3150203,
@@ -297,19 +297,19 @@ return {
 									}
 								},
 								{
-									index = 3,
 									switchType = 1,
 									switchTo = 4,
+									index = 3,
 									switchParam = 9,
 									addWeapon = {
 										3150205
 									}
 								},
 								{
-									switchType = 1,
 									switchTo = 5,
-									index = 4,
 									switchParam = 3,
+									index = 4,
+									switchType = 1,
 									setAI = 70260,
 									addBuff = {
 										200934,
@@ -326,10 +326,10 @@ return {
 									}
 								},
 								{
-									index = 5,
 									switchType = 1,
-									switchTo = 6,
 									switchParam = 7,
+									index = 5,
+									switchTo = 6,
 									addBuff = {
 										200935
 									},
@@ -343,10 +343,10 @@ return {
 									}
 								},
 								{
-									switchParam = 4,
-									switchTo = 7,
-									index = 6,
 									switchType = 1,
+									switchTo = 7,
+									switchParam = 4,
+									index = 6,
 									setAI = 70261,
 									addBuff = {
 										200934,
@@ -359,10 +359,10 @@ return {
 									}
 								},
 								{
-									index = 7,
 									switchType = 1,
-									switchTo = 8,
 									switchParam = 7,
+									index = 7,
+									switchTo = 8,
 									addBuff = {
 										200935
 									},
@@ -376,10 +376,10 @@ return {
 									}
 								},
 								{
-									switchParam = 3,
-									switchTo = 2,
-									index = 8,
 									switchType = 1,
+									switchTo = 2,
+									switchParam = 3,
+									index = 8,
 									setAI = 70125,
 									addBuff = {
 										200934,

@@ -3,25 +3,25 @@ local var_0_0 = class("WorldAtlas", import("...BaseEntity"))
 var_0_0.Fields = {
 	config = "table",
 	sairenEntranceList = "table",
+	entranceDic = "table",
 	replaceDic = "table",
-	achEntranceList = "table",
 	costMapDic = "table",
 	mapDic = "table",
-	nShopGoodsDic = "table",
-	transportDic = "table",
+	areaEntranceList = "table",
+	achEntranceList = "table",
 	pressingMapList = "table",
-	activeEntranceId = "number",
+	markPortDic = "table",
 	portEntranceList = "table",
 	activeMapId = "number",
-	delegatedMapDic = "table",
+	nShopGoodsDic = "table",
 	taskMarkDic = "table",
 	pressingUnlcokCount = "number",
 	world = "table",
-	markPortDic = "table",
+	transportDic = "table",
 	treasureMarkDic = "table",
 	id = "number",
-	entranceDic = "table",
-	areaEntranceList = "table",
+	activeEntranceId = "number",
+	delegatedMapDic = "table",
 	mapEntrance = "table"
 }
 var_0_0.EventUpdateProgress = "WorldAtlas.EventUpdateProgress"
@@ -95,16 +95,16 @@ end
 function var_0_0.BuildEntranceDic(arg_6_0)
 	local var_6_0 = {
 		{
-			field = "stage_chapter",
-			name = "step"
+			name = "step",
+			field = "stage_chapter"
 		},
 		{
-			field = "task_chapter",
-			name = "task"
+			name = "task",
+			field = "task_chapter"
 		},
 		{
-			field = "teasure_chapter",
-			name = "treasure"
+			name = "treasure",
+			field = "teasure_chapter"
 		}
 	}
 

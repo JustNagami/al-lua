@@ -1,12 +1,12 @@
 return {
-	id = "W800000",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W800000",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "在塞壬实验场中出现了一群正在游动的可爱海豹？追上去调查一下吧……",
 			typewriter = {
 				speed = 0.05,

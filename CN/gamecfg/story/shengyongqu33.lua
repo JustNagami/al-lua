@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "SHENGYONGQU33",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "SHENGYONGQU33",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "铁血某港口·作战结束后某日",
 			side = 2,
 			bgName = "bg_story_bsmlevel",
 			dir = 1,
 			bgmDelay = 1,
 			bgm = "xinnong-3",
+			say = "铁血某港口·作战结束后某日",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -256,11 +256,11 @@ return {
 			}
 		},
 		{
-			actor = 403030,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			nameColor = "#ff5c5c",
 			dir = 1,
+			actor = 403030,
+			nameColor = "#ff5c5c",
 			backBg = true,
 			say = "就说“计划进行的十分顺利，之后期待着她亲自来参加铁血的宴会哦~”",
 			typewriter = {

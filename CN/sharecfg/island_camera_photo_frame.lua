@@ -18,8 +18,8 @@ pg.base.island_camera_photo_frame = {}
 
 ;(function()
 	pg.base.island_camera_photo_frame[1001] = {
-		rarity = 2,
 		name = "默认",
+		rarity = 2,
 		farme_path = "photo_frame_default",
 		frameTfName = "IslandDefaultFrame",
 		desc = "获得后可以在相机功能中解锁默认相框",
@@ -34,8 +34,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1002] = {
-		rarity = 2,
 		name = "视频",
+		rarity = 2,
 		farme_path = "photo_frame_vcr",
 		frameTfName = "IslandVcrFrame",
 		desc = "获得后可以在相机功能中解锁视频相框",
@@ -54,8 +54,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1003] = {
-		rarity = 2,
 		name = "票根",
+		rarity = 2,
 		farme_path = "photo_frame_counterfoil",
 		frameTfName = "IslandCounterfoilFrame",
 		desc = "获得后可以在相机功能中解锁票根相框",
@@ -74,8 +74,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1004] = {
-		rarity = 3,
 		name = "拍立得",
+		rarity = 3,
 		farme_path = "photo_frame_polaroid",
 		frameTfName = "IslandInstantFrame",
 		desc = "获得后可以在相机功能中解锁拍立得相框",
@@ -94,8 +94,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1005] = {
-		rarity = 3,
 		name = "卡片",
+		rarity = 3,
 		farme_path = "photo_frame_card",
 		frameTfName = "IslandCardInstantFrame",
 		desc = "获得后可以在相机功能中解锁卡片相框",
@@ -114,8 +114,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1006] = {
-		rarity = 3,
 		name = "格调风向",
+		rarity = 3,
 		farme_path = "photo_frame_ins",
 		frameTfName = "IslandInsFrame",
 		desc = "获得后可以在相机功能中解锁格调风向相框",
@@ -134,8 +134,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1007] = {
-		rarity = 3,
 		name = "胶片质感",
+		rarity = 3,
 		farme_path = "photo_frame_film",
 		frameTfName = "IslandFilmFrame",
 		desc = "获得后可以在相机功能中解锁胶片质感相框",
@@ -154,8 +154,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1008] = {
-		rarity = 3,
 		name = "雅致胡桃",
+		rarity = 3,
 		farme_path = "photo_frame_Wood",
 		frameTfName = "IslandWoodFrame",
 		desc = "获得后可以在相机功能中解锁雅致胡桃相框",
@@ -174,8 +174,8 @@ pg.base.island_camera_photo_frame = {}
 		}
 	}
 	pg.base.island_camera_photo_frame[1009] = {
-		rarity = 3,
 		name = "镜头感",
+		rarity = 3,
 		farme_path = "photo_frame_Focus",
 		frameTfName = "IslandFocusFrame",
 		desc = "获得后可以在相机功能中解锁镜头感相框",

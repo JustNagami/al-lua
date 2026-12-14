@@ -8,8 +8,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 201504,
+				target = "TargetSelf",
 				check_target = {
 					"TargetAllHarm",
 					"TargetShipTag"
@@ -25,9 +25,9 @@ return {
 	{},
 	{},
 	{},
-	time = 1,
-	name = "2025信标BOSS 夕立meta 向被锁定角色发动攻击",
 	init_effect = "",
+	name = "2025信标BOSS 夕立meta 向被锁定角色发动攻击",
+	time = 1,
 	stack = 1,
 	id = 201504,
 	picture = "",

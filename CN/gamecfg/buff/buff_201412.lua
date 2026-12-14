@@ -9,8 +9,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					time = 0.5,
+					target = "TargetSelf",
 					skill_id = 201412
 				}
 			},
@@ -21,8 +21,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					time = 3,
+					target = "TargetSelf",
 					skill_id = 201419
 				}
 			},
@@ -33,8 +33,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					time = 20,
+					target = "TargetSelf",
 					skill_id = 201419
 				}
 			}
@@ -49,8 +49,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					time = 0.5,
+					target = "TargetSelf",
 					skill_id = 201412
 				}
 			},
@@ -61,19 +61,19 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					time = 28,
+					target = "TargetSelf",
 					skill_id = 201381
 				}
 			}
 		}
 	},
-	time = 0,
-	name = "2025狮UR活动 剧情战触发",
 	init_effect = "",
+	name = "2025狮UR活动 剧情战触发",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201412,
-	picture = "",
-	last_effect = "",
-	desc = ""
+	last_effect = ""
 }

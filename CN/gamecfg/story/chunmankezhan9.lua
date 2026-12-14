@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_128",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "story-china",
+			hideRecordIco = true,
 			actor = 702091,
 			nameColor = "#A9F548FF",
 			say = "收到红色山脉神秘的训练邀请之后，我推开了名为“雀吟”的雅间门扉。",
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -309,9 +309,9 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_128",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_128",
 			actor = 702091,
 			nameColor = "#A9F548FF",
 			say = "哈啊……第一项训练虽然失败了……但不用担心，我还准备了第二项……",
@@ -320,17 +320,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -469,9 +469,9 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_128",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_128",
 			hideRecordIco = true,
 			actor = 702091,
 			nameColor = "#A9F548FF",
@@ -481,17 +481,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

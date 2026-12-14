@@ -90,8 +90,8 @@ function var_0_0.OnFirstFlush(arg_7_0)
 	var_0_0.super.OnFirstFlush(arg_7_0)
 	onButton(arg_7_0, arg_7_0.displayBtn, function()
 		arg_7_0:emit(ActivityMediator.SHOW_AWARD_WINDOW, PtAwardWindow, {
-			blur = true,
 			type = 5,
+			blur = true,
 			dropList = arg_7_0.ptData.dropList,
 			targets = arg_7_0.ptData.targets,
 			level = arg_7_0.ptData.level,
@@ -321,8 +321,8 @@ function var_0_0.getTaskGroup(arg_20_0, arg_20_1, arg_20_2)
 	end
 
 	local var_20_1 = {
-		opening = false,
 		progress = 0,
+		opening = false,
 		type = arg_20_1,
 		subType = arg_20_2,
 		tasks = {}

@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN9",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN9",
 	fadein = 1.5,
 	scripts = {
 		{
 			portrait = 101490,
 			side = 2,
+			actorName = "传奇调查员KP（自称）",
 			bgName = "star_level_bg_115",
+			bgm = "theme-highseasfleet-reborn",
 			factiontag = "没有人比我更懂kp",
 			nameColor = "#A9F548FF",
-			bgm = "theme-highseasfleet-reborn",
-			actorName = "传奇调查员KP（自称）",
 			hidePaintObj = true,
 			say = "嘶嘶嘶@#￥%……&…………嘶——！！",
 			typewriter = {
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -270,9 +270,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			actorName = "古堡大小姐",
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			actor = 9600031,
+			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "欸……？原来，是这样啊……",
 			typewriter = {
@@ -375,8 +375,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "咚咚——（敲门声）",
@@ -400,11 +400,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "可爱迷人的反派角色",
-			side = 2,
+			actor = 9600010,
 			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "大小姐，管家正在会客室等待调查员。",
@@ -414,11 +414,11 @@ return {
 			}
 		},
 		{
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			side = 2,
+			actor = 9600031,
 			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "……看来这次交流只能先到这里了，还是调查失踪案的真相更重要。",
@@ -432,9 +432,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "忧愁又疯狂的新娘",
-			actorName = "古堡大小姐",
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			actor = 9600031,
+			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "我会恭候您的好消息，亲爱的调查员。",
 			typewriter = {
@@ -443,11 +443,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			factiontag = "可爱迷人的反派角色",
-			side = 2,
+			actor = 9600010,
 			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "夜已深，大小姐也请回房间好好休息吧。",
@@ -485,8 +485,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			blackBg = true,
 			effects = {
 				{

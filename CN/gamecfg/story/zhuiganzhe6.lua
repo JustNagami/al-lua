@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "ZHUIGANZHE6",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "ZHUIGANZHE6",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"与「大小姐」共处的时刻\n\n<size=45>六 并不优雅的尝试？</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "在追赶者和{namecode:11}的双重热情压迫下，决定让{namecode:11}来展示下重樱的忍术——忍者的特技。",
 			side = 2,
 			bgName = "bg_main_day",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
+			say = "在追赶者和{namecode:11}的双重热情压迫下，决定让{namecode:11}来展示下重樱的忍术——忍者的特技。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -53,8 +53,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_main_day",
-			actor = 206050,
 			dir = 1,
+			actor = 206050,
 			nameColor = "#a9f548",
 			say = "确实就像长岛说的那样，忍者可以在水面上奔跑！",
 			typewriter = {
@@ -83,9 +83,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "{namecode:11}加快了速度，在海面上转了三圈。",
 			typewriter = {
 				speed = 0.05,
@@ -100,8 +100,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_main_day",
-			actor = 206050,
 			dir = 1,
+			actor = 206050,
 			nameColor = "#a9f548",
 			say = "哦哦…还能使用叫做“火遁”的技能，射出火球！",
 			typewriter = {
@@ -114,11 +114,11 @@ return {
 			}
 		},
 		{
-			actor = 301090,
 			side = 2,
 			bgName = "bg_main_day",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 301090,
+			nameColor = "#a9f548",
 			say = "这也很简单！",
 			typewriter = {
 				speed = 0.05,
@@ -130,8 +130,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -140,9 +140,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "{namecode:11}用主炮射击，低威力的模拟弹命中了目标，产生了一个小火球。",
 			typewriter = {
 				speed = 0.05,
@@ -157,8 +157,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_main_day",
-			actor = 206050,
 			dir = 1,
+			actor = 206050,
 			nameColor = "#a9f548",
 			say = "还可以用烟雾之类的隐藏自己！",
 			typewriter = {
@@ -187,9 +187,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "{namecode:11}拉起了烟幕……唔？",
 			typewriter = {
 				speed = 0.05,
@@ -217,9 +217,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "就如追赶者所说，只要使用舰装，舰船们都能使出这些“非现实”的技能。",
 			typewriter = {
 				speed = 0.05,
@@ -250,8 +250,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_main_day",
-			actor = 206050,
 			dir = 1,
+			actor = 206050,
 			nameColor = "#a9f548",
 			say = "色诱之术之类的？",
 			typewriter = {
@@ -264,10 +264,10 @@ return {
 			}
 		},
 		{
-			actor = 301090,
 			nameColor = "#a9f548",
-			bgName = "bg_main_day",
 			side = 0,
+			bgName = "bg_main_day",
+			actor = 301090,
 			dir = 1,
 			hideOther = true,
 			actorName = "{namecode:66}＆{namecode:11}",
@@ -290,8 +290,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -316,9 +316,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "瞬间感到右臂传来一阵柔软的触感。",
 			typewriter = {
 				speed = 0.05,
@@ -330,9 +330,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "……看来是被追赶者抱住了右臂。",
 			typewriter = {
 				speed = 0.05,
@@ -347,8 +347,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_main_day",
-			actor = 303110,
 			dir = 1,
+			actor = 303110,
 			nameColor = "#a9f548",
 			say = "咳、咳咳…！",
 			typewriter = {
@@ -364,8 +364,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_main_day",
-			actor = 206050,
 			dir = 1,
+			actor = 206050,
 			nameColor = "#a9f548",
 			say = "啊…抱歉抱歉，好像有点跑题了。",
 			typewriter = {
@@ -378,8 +378,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -388,9 +388,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_main_day",
+			dir = 1,
 			say = "手臂得到了解放……这是这几天来追赶者最让人吓一跳的时刻了吧……",
 			typewriter = {
 				speed = 0.05,
@@ -402,12 +402,12 @@ return {
 			}
 		},
 		{
-			actor = 206050,
 			side = 2,
 			bgName = "bg_main_day",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 206050,
+			nameColor = "#a9f548",
 			say = "那么…{namecode:66}小姐，接下来的项目是什么呢…？",
 			typewriter = {
 				speed = 0.05,

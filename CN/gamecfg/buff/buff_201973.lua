@@ -510,9 +510,9 @@ return {
 			}
 		}
 	},
-	time = 4.8,
-	name = "2026信标BOSS 可怖meta 咏唱蓄力",
 	init_effect = "",
+	name = "2026信标BOSS 可怖meta 咏唱蓄力",
+	time = 4.8,
 	stack = 1,
 	id = 201973,
 	picture = "",

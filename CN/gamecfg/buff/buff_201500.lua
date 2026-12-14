@@ -6,8 +6,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_ignited",
-				number = 0.3
+				number = 0.3,
+				attr = "DMG_TAG_EHC_ignited"
 			}
 		},
 		{
@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201501,
-				target = "TargetSelf",
-				time = 0.5
+				time = 0.5,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -28,8 +28,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201504,
-				target = "TargetSelf",
-				time = 0.2
+				time = 0.2,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -38,9 +38,9 @@ return {
 	{},
 	{},
 	{},
-	time = 0,
-	name = "2025信标BOSS 夕立meta 相关BUFF",
 	init_effect = "",
+	name = "2025信标BOSS 夕立meta 相关BUFF",
+	time = 0,
 	stack = 1,
 	id = 201500,
 	picture = "",

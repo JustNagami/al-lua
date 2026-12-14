@@ -66,11 +66,11 @@ pg.base.activity_holiday_site = {}
 
 ;(function()
 	pg.base.activity_holiday_site[1] = {
-		task_id = 0,
 		name = "货物码头区",
 		type = 4,
 		id = 1,
 		icon = "",
+		task_id = 0,
 		locate = {},
 		jumpto = {
 			{
@@ -85,11 +85,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[2] = {
-		task_id = 23702,
 		name = "别墅生活区",
 		type = 4,
 		id = 2,
 		icon = "",
+		task_id = 23702,
 		locate = {},
 		jumpto = {
 			{
@@ -104,11 +104,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[3] = {
-		task_id = 23768,
 		name = "室内娱乐区",
 		type = 4,
 		id = 3,
 		icon = "",
+		task_id = 23768,
 		locate = {},
 		jumpto = {
 			{
@@ -123,11 +123,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[4] = {
-		task_id = 23769,
 		name = "室外娱乐区",
 		type = 4,
 		id = 4,
 		icon = "",
+		task_id = 23769,
 		locate = {},
 		jumpto = {
 			{
@@ -142,11 +142,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[5] = {
-		task_id = 23770,
 		name = "海滩区",
 		type = 4,
 		id = 5,
 		icon = "",
+		task_id = 23770,
 		locate = {},
 		jumpto = {
 			{
@@ -161,11 +161,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[6] = {
-		task_id = 23771,
 		name = "灯塔区",
 		type = 4,
 		id = 6,
 		icon = "",
+		task_id = 23771,
 		locate = {},
 		jumpto = {
 			{
@@ -180,371 +180,371 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[7] = {
-		jumpto = "HolidayVillaWharfUI",
 		name = "货物码头区",
-		task_id = 23701,
+		jumpto = "HolidayVillaWharfUI",
 		type = 2,
 		id = 7,
 		icon = "",
+		task_id = 23701,
 		locate = {
 			9999,
 			9999
 		}
 	}
 	pg.base.activity_holiday_site[8] = {
-		jumpto = "",
 		name = "合成大舰船",
-		task_id = 23706,
+		jumpto = "",
 		type = 2,
 		id = 8,
 		icon = "",
+		task_id = 23706,
 		locate = {
 			9999,
 			9999
 		}
 	}
 	pg.base.activity_holiday_site[9] = {
-		jumpto = "",
 		name = "啾啾打捞团",
-		task_id = 23712,
+		jumpto = "",
 		type = 2,
 		id = 9,
 		icon = "",
+		task_id = 23712,
 		locate = {
 			9999,
 			9999
 		}
 	}
 	pg.base.activity_holiday_site[10] = {
-		jumpto = "",
 		name = "啾啾温泉",
-		task_id = 23709,
+		jumpto = "",
 		type = 2,
 		id = 10,
 		icon = "",
+		task_id = 23709,
 		locate = {
 			9999,
 			9999
 		}
 	}
 	pg.base.activity_holiday_site[11] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA2",
 		name = "",
-		task_id = 23721,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA2",
 		type = 1,
 		id = 11,
 		icon = "3",
+		task_id = 23721,
 		locate = {
 			994.7,
 			-317
 		}
 	}
 	pg.base.activity_holiday_site[12] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA3",
 		name = "",
-		task_id = 23722,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA3",
 		type = 1,
 		id = 12,
 		icon = "3",
+		task_id = 23722,
 		locate = {
 			-241.7,
 			344.7
 		}
 	}
 	pg.base.activity_holiday_site[13] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA4",
 		name = "",
-		task_id = 23723,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA4",
 		type = 1,
 		id = 13,
 		icon = "3",
+		task_id = 23723,
 		locate = {
 			-110.6,
 			-214.9
 		}
 	}
 	pg.base.activity_holiday_site[14] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA5",
 		name = "",
-		task_id = 23724,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA5",
 		type = 1,
 		id = 14,
 		icon = "3",
+		task_id = 23724,
 		locate = {
 			200.21,
 			263.2
 		}
 	}
 	pg.base.activity_holiday_site[15] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA6",
 		name = "",
-		task_id = 23726,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA6",
 		type = 1,
 		id = 15,
 		icon = "3",
+		task_id = 23726,
 		locate = {
 			-861.04,
 			526.7
 		}
 	}
 	pg.base.activity_holiday_site[16] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA7",
 		name = "",
-		task_id = 23725,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA7",
 		type = 1,
 		id = 16,
 		icon = "3",
+		task_id = 23725,
 		locate = {
 			972.9,
 			713
 		}
 	}
 	pg.base.activity_holiday_site[17] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA8",
 		name = "",
-		task_id = 23772,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA8",
 		type = 1,
 		id = 17,
 		icon = "3",
+		task_id = 23772,
 		locate = {
 			-110.6,
 			-214.9
 		}
 	}
 	pg.base.activity_holiday_site[18] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA9",
 		name = "",
-		task_id = 23704,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA9",
 		type = 1,
 		id = 18,
 		icon = "2",
+		task_id = 23704,
 		locate = {
 			-224.4,
 			231.1
 		}
 	}
 	pg.base.activity_holiday_site[19] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA10",
 		name = "",
-		task_id = 23704,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA10",
 		type = 1,
 		id = 19,
 		icon = "2",
+		task_id = 23704,
 		locate = {
 			-287.2,
 			353.9
 		}
 	}
 	pg.base.activity_holiday_site[20] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA11",
 		name = "",
-		task_id = 23707,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA11",
 		type = 1,
 		id = 20,
 		icon = "2",
+		task_id = 23707,
 		locate = {
 			2.2,
 			-9.9
 		}
 	}
 	pg.base.activity_holiday_site[21] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA12",
 		name = "",
-		task_id = 23707,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA12",
 		type = 1,
 		id = 21,
 		icon = "2",
+		task_id = 23707,
 		locate = {
 			-558,
 			-164.1
 		}
 	}
 	pg.base.activity_holiday_site[22] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA13",
 		name = "",
-		task_id = 23710,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA13",
 		type = 1,
 		id = 22,
 		icon = "2",
+		task_id = 23710,
 		locate = {
 			-62.45,
 			-472.2
 		}
 	}
 	pg.base.activity_holiday_site[23] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA14",
 		name = "",
-		task_id = 23710,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA14",
 		type = 1,
 		id = 23,
 		icon = "2",
+		task_id = 23710,
 		locate = {
 			650,
 			0.7
 		}
 	}
 	pg.base.activity_holiday_site[24] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA15",
 		name = "",
-		task_id = 23710,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA15",
 		type = 1,
 		id = 24,
 		icon = "2",
+		task_id = 23710,
 		locate = {
 			402,
 			-245.7
 		}
 	}
 	pg.base.activity_holiday_site[25] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA16",
 		name = "",
-		task_id = 23713,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA16",
 		type = 1,
 		id = 25,
 		icon = "2",
+		task_id = 23713,
 		locate = {
 			-993.5,
 			668.1
 		}
 	}
 	pg.base.activity_holiday_site[26] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA17",
 		name = "",
-		task_id = 23713,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA17",
 		type = 1,
 		id = 26,
 		icon = "2",
+		task_id = 23713,
 		locate = {
 			-676.4,
 			532.7
 		}
 	}
 	pg.base.activity_holiday_site[27] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA18",
 		name = "",
-		task_id = 23716,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA18",
 		type = 1,
 		id = 27,
 		icon = "2",
+		task_id = 23716,
 		locate = {
 			972.9,
 			713
 		}
 	}
 	pg.base.activity_holiday_site[28] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA19",
 		name = "",
-		task_id = 23704,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA19",
 		type = 1,
 		id = 28,
 		icon = "2",
+		task_id = 23704,
 		locate = {
 			-387.1,
 			177.8
 		}
 	}
 	pg.base.activity_holiday_site[29] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA20",
 		name = "",
-		task_id = 23707,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA20",
 		type = 1,
 		id = 29,
 		icon = "2",
+		task_id = 23707,
 		locate = {
 			-391.2,
 			-538.1
 		}
 	}
 	pg.base.activity_holiday_site[30] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA21",
 		name = "",
-		task_id = 23707,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA21",
 		type = 1,
 		id = 30,
 		icon = "2",
+		task_id = 23707,
 		locate = {
 			-70.1,
 			139.7
 		}
 	}
 	pg.base.activity_holiday_site[31] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA22",
 		name = "",
-		task_id = 23707,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA22",
 		type = 1,
 		id = 31,
 		icon = "2",
+		task_id = 23707,
 		locate = {
 			123.4,
 			44.9
 		}
 	}
 	pg.base.activity_holiday_site[32] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA23",
 		name = "",
-		task_id = 23710,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA23",
 		type = 1,
 		id = 32,
 		icon = "2",
+		task_id = 23710,
 		locate = {
 			85.7,
 			451.9
 		}
 	}
 	pg.base.activity_holiday_site[33] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA24",
 		name = "",
-		task_id = 23713,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA24",
 		type = 1,
 		id = 33,
 		icon = "2",
+		task_id = 23713,
 		locate = {
 			-928.5,
 			526.7
 		}
 	}
 	pg.base.activity_holiday_site[34] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA25",
 		name = "",
-		task_id = 23713,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA25",
 		type = 1,
 		id = 34,
 		icon = "2",
+		task_id = 23713,
 		locate = {
 			-719.6,
 			303
 		}
 	}
 	pg.base.activity_holiday_site[35] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA26",
 		name = "",
-		task_id = 23713,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA26",
 		type = 1,
 		id = 35,
 		icon = "2",
+		task_id = 23713,
 		locate = {
 			-579.8,
 			682.1
 		}
 	}
 	pg.base.activity_holiday_site[36] = {
-		jumpto = "HAIDAOBIESHUDUJIAJIHUA27",
 		name = "",
-		task_id = 23716,
+		jumpto = "HAIDAOBIESHUDUJIAJIHUA27",
 		type = 1,
 		id = 36,
 		icon = "2",
+		task_id = 23716,
 		locate = {
 			810,
 			470.6
 		}
 	}
 	pg.base.activity_holiday_site[41] = {
-		task_id = 23705,
 		name = "",
 		type = 3,
 		id = 41,
 		icon = "1",
+		task_id = 23705,
 		locate = {
 			-245.5,
 			66.2
@@ -562,11 +562,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[42] = {
-		task_id = 23705,
 		name = "",
 		type = 3,
 		id = 42,
 		icon = "1",
+		task_id = 23705,
 		locate = {
 			-224.4,
 			231.1
@@ -584,11 +584,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[43] = {
-		task_id = 23705,
 		name = "",
 		type = 3,
 		id = 43,
 		icon = "1",
+		task_id = 23705,
 		locate = {
 			-392.8,
 			179.3
@@ -606,11 +606,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[44] = {
-		task_id = 23708,
 		name = "",
 		type = 3,
 		id = 44,
 		icon = "1",
+		task_id = 23708,
 		locate = {
 			-25.27,
 			27.6
@@ -628,11 +628,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[45] = {
-		task_id = 23708,
 		name = "",
 		type = 3,
 		id = 45,
 		icon = "1",
+		task_id = 23708,
 		locate = {
 			-79.9,
 			132.1
@@ -650,11 +650,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[46] = {
-		task_id = 23708,
 		name = "",
 		type = 3,
 		id = 46,
 		icon = "1",
+		task_id = 23708,
 		locate = {
 			112.1,
 			66.27
@@ -672,11 +672,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[47] = {
-		task_id = 23708,
 		name = "",
 		type = 3,
 		id = 47,
 		icon = "1",
+		task_id = 23708,
 		locate = {
 			-11.3,
 			-95
@@ -694,11 +694,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[48] = {
-		task_id = 23708,
 		name = "",
 		type = 3,
 		id = 48,
 		icon = "1",
+		task_id = 23708,
 		locate = {
 			94,
 			-205
@@ -716,11 +716,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[49] = {
-		task_id = 23708,
 		name = "",
 		type = 3,
 		id = 49,
 		icon = "1",
+		task_id = 23708,
 		locate = {
 			-558,
 			-164.1
@@ -738,11 +738,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[50] = {
-		task_id = 23708,
 		name = "",
 		type = 3,
 		id = 50,
 		icon = "1",
+		task_id = 23708,
 		locate = {
 			-401.4,
 			-547.6
@@ -760,11 +760,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[51] = {
-		task_id = 23711,
 		name = "",
 		type = 3,
 		id = 51,
 		icon = "1",
+		task_id = 23711,
 		locate = {
 			-62.45,
 			-472.2
@@ -782,11 +782,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[52] = {
-		task_id = 23711,
 		name = "",
 		type = 3,
 		id = 52,
 		icon = "1",
+		task_id = 23711,
 		locate = {
 			91.3,
 			-365.9
@@ -804,11 +804,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[53] = {
-		task_id = 23711,
 		name = "",
 		type = 3,
 		id = 53,
 		icon = "1",
+		task_id = 23711,
 		locate = {
 			402,
 			-245.7
@@ -826,11 +826,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[54] = {
-		task_id = 23711,
 		name = "",
 		type = 3,
 		id = 54,
 		icon = "1",
+		task_id = 23711,
 		locate = {
 			85.7,
 			451.9
@@ -848,11 +848,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[55] = {
-		task_id = 23711,
 		name = "",
 		type = 3,
 		id = 55,
 		icon = "1",
+		task_id = 23711,
 		locate = {
 			650,
 			0.7
@@ -870,11 +870,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[56] = {
-		task_id = 23714,
 		name = "",
 		type = 3,
 		id = 56,
 		icon = "1",
+		task_id = 23714,
 		locate = {
 			-861.04,
 			526.7
@@ -892,11 +892,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[57] = {
-		task_id = 23714,
 		name = "",
 		type = 3,
 		id = 57,
 		icon = "1",
+		task_id = 23714,
 		locate = {
 			-621.5,
 			523.6
@@ -914,11 +914,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[58] = {
-		task_id = 23714,
 		name = "",
 		type = 3,
 		id = 58,
 		icon = "1",
+		task_id = 23714,
 		locate = {
 			-570,
 			705.1
@@ -936,11 +936,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[59] = {
-		task_id = 23714,
 		name = "",
 		type = 3,
 		id = 59,
 		icon = "1",
+		task_id = 23714,
 		locate = {
 			-711.6,
 			347
@@ -958,11 +958,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[60] = {
-		task_id = 23717,
 		name = "",
 		type = 3,
 		id = 60,
 		icon = "1",
+		task_id = 23717,
 		locate = {
 			972.9,
 			713
@@ -980,11 +980,11 @@ pg.base.activity_holiday_site = {}
 		}
 	}
 	pg.base.activity_holiday_site[61] = {
-		task_id = 23717,
 		name = "",
 		type = 3,
 		id = 61,
 		icon = "1",
+		task_id = 23717,
 		locate = {
 			810,
 			470.6

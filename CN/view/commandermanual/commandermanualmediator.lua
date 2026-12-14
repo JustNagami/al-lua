@@ -14,8 +14,8 @@ function var_0_0.register(arg_1_0)
 	end)
 	arg_1_0:bind(var_0_0.ON_TASK_SUBMIT, function(arg_3_0, arg_3_1, arg_3_2)
 		arg_1_0:sendNotification(GAME.SUBMIT_TASK, {
-			virtual = false,
 			normal_submit = true,
+			virtual = false,
 			taskId = arg_3_1.id
 		}, arg_3_2)
 	end)

@@ -24,9 +24,9 @@ function var_0_0.PlayMove(arg_3_0, arg_3_1)
 end
 
 var_0_0.loopDic = {
-	Wait = true,
+	Move = true,
 	Move2 = true,
-	Move = true
+	Wait = true
 }
 
 function var_0_0.TimeTrigger(arg_4_0, arg_4_1)

@@ -1,23 +1,23 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "GULITEGUANQIA1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "GULITEGUANQIA1",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			stopbgm = true,
-			bgName = "star_level_bg_1100",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#a9f548",
 			actorName = "？？？",
+			bgName = "star_level_bg_1100",
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "呼——呼————",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -42,12 +42,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "star_level_bg_1100",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "？？？",
+			hidePaintObj = true,
 			say = "周围好黑，什么都看不到……这是在梦里…？",
 			typewriter = {
 				speed = 0.05,
@@ -59,12 +59,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "star_level_bg_1100",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "？？？",
+			hidePaintObj = true,
 			say = "也不知道现在几点了啊……",
 			typewriter = {
 				speed = 0.05,
@@ -76,12 +76,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "star_level_bg_1100",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "？？？",
+			hidePaintObj = true,
 			say = "一直在忙着准备宴会……干了那么多活，稍微偷懒一下也没关系吧。",
 			typewriter = {
 				speed = 0.05,
@@ -93,12 +93,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "star_level_bg_1100",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "？？？",
+			hidePaintObj = true,
 			say = "说不定指挥官也在睡懒觉呢，反正有贝法在……",
 			typewriter = {
 				speed = 0.05,
@@ -110,12 +110,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "star_level_bg_1100",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "？？？",
+			hidePaintObj = true,
 			say = "再睡一会好了——",
 			typewriter = {
 				speed = 0.05,
@@ -129,14 +129,14 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_147",
-			nameColor = "#a9f548",
 			dir = 1,
 			bgmDelay = 2,
+			actorName = "？？？",
 			bgm = "ssss-az-story",
 			actor = 900233,
-			actorName = "？？？",
+			nameColor = "#a9f548",
 			hidePaintObj = true,
+			bgName = "star_level_bg_147",
 			say = "已知，老师现在为测验准备了三套卷子，四名同学需要从中任选一套作答。请问，这三套卷子都有人选做的概率是？",
 			flashout = {
 				dur = 1,
@@ -163,13 +163,13 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			nameColor = "#a9f548",
-			bgName = "star_level_bg_147",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "？？？",
 			side = 2,
+			bgName = "star_level_bg_147",
+			dir = 1,
+			actor = 900233,
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "有哪位同学能回答一下这个问题么？",
 			typewriter = {
 				speed = 0.05,
@@ -181,9 +181,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_147",
+			dir = 1,
 			say = "什么声音啊？吵死了…",
 			typewriter = {
 				speed = 0.05,
@@ -198,10 +198,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_147",
-			actorName = "？？？",
+			nameColor = "#a9f548",
 			dir = 1,
 			actor = 102163,
-			nameColor = "#a9f548",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "爱丁堡，喂爱丁堡……这家伙不会睡过去了吧。",
 			typewriter = {
@@ -217,11 +217,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_147",
-			actorName = "？？？",
+			nameColor = "#a9f548",
 			dir = 1,
 			hidePaintEquip = true,
 			actor = 10800050,
-			nameColor = "#a9f548",
+			actorName = "？？？",
 			say = "真厉害啊。",
 			typewriter = {
 				speed = 0.05,
@@ -236,11 +236,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_147",
-			actorName = "？？？",
+			nameColor = "#a9f548",
 			dir = 1,
 			hidePaintEquip = true,
 			actor = 10800020,
-			nameColor = "#a9f548",
+			actorName = "？？？",
 			say = "真是自由自在的风格，不过已经被老师发现了哦~",
 			typewriter = {
 				speed = 0.05,
@@ -252,9 +252,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_147",
+			dir = 1,
 			say = "谁啊，别晃了……让我再睡一会…………",
 			typewriter = {
 				speed = 0.05,
@@ -269,10 +269,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_147",
-			nameColor = "#a9f548",
+			actorName = "？？？",
 			dir = 1,
 			actor = 900233,
-			actorName = "？？？",
+			nameColor = "#a9f548",
 			hidePaintObj = true,
 			say = "喂！那边的爱丁堡！怎么又在上课的时候睡着了！",
 			dialogShake = {
@@ -290,12 +290,12 @@ return {
 			}
 		},
 		{
-			actor = 202111,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202111,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "唔………诶………我这是在…教室？",
 			typewriter = {
 				speed = 0.05,
@@ -310,10 +310,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_147",
-			actorName = "像教师的人",
+			nameColor = "#a9f548",
 			dir = 1,
 			actor = 900233,
-			nameColor = "#a9f548",
+			actorName = "像教师的人",
 			hidePaintObj = true,
 			say = "看来还记得自己是在上课。既然睡眠充足了，就来回答一下刚刚的问题吧。",
 			typewriter = {
@@ -326,13 +326,13 @@ return {
 			}
 		},
 		{
-			actor = 900233,
 			nameColor = "#a9f548",
-			bgName = "star_level_bg_147",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "像教师的人",
 			side = 2,
+			bgName = "star_level_bg_147",
+			dir = 1,
+			actor = 900233,
+			actorName = "像教师的人",
+			hidePaintObj = true,
 			say = "老师现在为测验准备了三套卷子，四名同学需要从中任选一套作答。请问，这三套卷子都有人选做的概率是？",
 			typewriter = {
 				speed = 0.05,
@@ -385,8 +385,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -395,13 +395,13 @@ return {
 			}
 		},
 		{
-			actor = 202111,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 202111,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "（居、居然对了么……好悬。）",
 			typewriter = {
 				speed = 0.05,
@@ -432,13 +432,13 @@ return {
 			}
 		},
 		{
-			actor = 202111,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 202111,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "啊，我算出来了！正确答案是B！",
 			typewriter = {
 				speed = 0.05,
@@ -450,8 +450,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -479,13 +479,13 @@ return {
 			}
 		},
 		{
-			actor = 202111,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 3,
+			actor = 202111,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "啊，我算出来了！正确答案是B！",
 			typewriter = {
 				speed = 0.05,
@@ -497,8 +497,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -526,13 +526,13 @@ return {
 			}
 		},
 		{
-			actor = 202111,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 4,
+			actor = 202111,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "啊，我算出来了！正确答案是B！",
 			typewriter = {
 				speed = 0.05,
@@ -544,8 +544,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -573,13 +573,13 @@ return {
 			}
 		},
 		{
-			actor = 202111,
 			side = 2,
 			bgName = "star_level_bg_147",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 5,
+			actor = 202111,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "啊，我算出来了！正确答案是B！",
 			typewriter = {
 				speed = 0.05,
@@ -591,8 +591,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -601,13 +601,13 @@ return {
 			}
 		},
 		{
+			nameColor = "#a9f548",
+			side = 2,
+			bgName = "star_level_bg_147",
+			dir = 1,
 			actor = 900233,
-			nameColor = "#a9f548",
-			bgName = "star_level_bg_147",
-			hidePaintObj = true,
-			dir = 1,
 			actorName = "像教师的人",
-			side = 2,
+			hidePaintObj = true,
 			say = "回答正确……？难道是昨晚熬夜学习才这么困的么……不论如何，也不要上课睡觉哦，快请坐下吧。",
 			typewriter = {
 				speed = 0.05,
@@ -622,10 +622,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_147",
-			actorName = "像教师的人",
+			nameColor = "#a9f548",
 			dir = 1,
 			actor = 900233,
-			nameColor = "#a9f548",
+			actorName = "像教师的人",
 			hidePaintObj = true,
 			say = "接下来我们来讲——————",
 			typewriter = {
@@ -671,12 +671,12 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			blackBg = true,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

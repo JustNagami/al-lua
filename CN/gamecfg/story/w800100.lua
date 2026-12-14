@@ -1,12 +1,12 @@
 return {
-	id = "W800100",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W800100",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "该处塞壬实验场的谜题较为困难，是否向领航员-TB寻求帮助？（寻求帮助后，领航员-TB会直接解开海域中的谜题）",
 			typewriter = {
 				speed = 0.05,

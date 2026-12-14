@@ -6,8 +6,8 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				skill_id = 16390,
 				minWeaponNumber = 1,
+				skill_id = 16390,
 				check_weapon = true,
 				label = {
 					"GDS"
@@ -20,8 +20,8 @@ return {
 				"onStartGame"
 			},
 			arg_list = {
-				skill_id = 16391,
 				minWeaponNumber = 1,
+				skill_id = 16391,
 				check_weapon = true,
 				weapon_group = {
 					3820
@@ -42,12 +42,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 16390,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 16390,
+	color = "red",
 	icon = 16390,
 	last_effect = ""
 }

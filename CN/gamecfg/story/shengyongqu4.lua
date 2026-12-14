@@ -1,15 +1,15 @@
 return {
-	id = "SHENGYONGQU4",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "SHENGYONGQU4",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
-			side = 2,
-			bgm = "level03",
 			say = "莫桑比克海峡·塞壬控制区域",
+			side = 2,
+			dir = 1,
+			bgm = "level03",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -53,8 +53,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "啊…说起来，贞德。你也不知道圣堂里究竟有些什么东西呢，不好奇么？",
 			typewriter = {
 				speed = 0.05,
@@ -69,8 +69,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 802020,
 			dir = 1,
+			actor = 802020,
 			say = "“罗得的妻子向后回头看，然后变成了一根盐柱”。我虽然不是罗得的妻子，但是可不想变成盐柱。",
 			typewriter = {
 				speed = 0.05,
@@ -85,8 +85,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 802020,
 			dir = 1,
+			actor = 802020,
 			say = "主训诫过我们，过剩的好奇心可不是好事哦。",
 			typewriter = {
 				speed = 0.05,
@@ -116,8 +116,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "呵呵，到底是贞德…",
 			typewriter = {
 				speed = 0.05,
@@ -132,8 +132,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "这座圣堂，曾经是光明的象征，是照亮鸢尾未来的希望…",
 			typewriter = {
 				speed = 0.05,
@@ -163,8 +163,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "一旦被成功打开。不论是对我们，还是对她们自己，都将是一股可怕的灾祸……",
 			typewriter = {
 				speed = 0.05,
@@ -179,8 +179,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "不论如何，我们都必须要将圣堂夺回来…赶在真正的灾祸从圣堂中出现之前。",
 			typewriter = {
 				speed = 0.05,
@@ -195,8 +195,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 802020,
 			dir = 1,
+			actor = 802020,
 			say = "…就算这样，你还是没有放弃和平解决问题的方案。",
 			typewriter = {
 				speed = 0.05,
@@ -226,8 +226,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "既然并非邪恶之人，又是昔日的战友，我还是希望可以通过和平对话的方式解决问题。",
 			typewriter = {
 				speed = 0.05,
@@ -257,8 +257,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 802020,
 			dir = 1,
+			actor = 802020,
 			say = "再加上发生过的那些事，恐怕交涉会充满波折与坎坷吧。",
 			typewriter = {
 				speed = 0.05,
@@ -273,8 +273,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 802020,
 			dir = 1,
+			actor = 802020,
 			say = "面对信仰异常坚定的阿尔及利亚，和本身就隶属于审判庭的拉.加利索尼埃。我觉得比起言语上说服她们，可能打一架比较轻松哦？",
 			typewriter = {
 				speed = 0.05,
@@ -289,8 +289,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "……无论如何，以夺回圣堂为第一优先的任务。",
 			typewriter = {
 				speed = 0.05,
@@ -305,8 +305,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "如果真的交涉决裂的话。我们也只好先解除她们的武装，然后再用时间慢慢说服她们了。她们最终…一定会想明白的。",
 			typewriter = {
 				speed = 0.05,
@@ -321,8 +321,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 802020,
 			dir = 1,
+			actor = 802020,
 			say = "…听起来就是一条充满烈焰与荆棘之路。祝愿你的计划能够成功，黎塞留大人。",
 			typewriter = {
 				speed = 0.05,
@@ -337,8 +337,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "唉…言语上的辩论，也是一种艰苦的战争啊……",
 			typewriter = {
 				speed = 0.05,

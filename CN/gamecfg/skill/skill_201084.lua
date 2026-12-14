@@ -1,8 +1,8 @@
 return {
-	id = 201084,
-	name = "2024天城航母活动D3 赤城meta 灵体召唤",
 	cd = 0,
+	name = "2024天城航母活动D3 赤城meta 灵体召唤",
 	painting = 0,
+	id = 201084,
 	effect_list = {
 		{
 			target_choise = "TargetNil",
@@ -21,16 +21,16 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 3.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 3.5,
 							setAI = 70267
 						},
 						{
-							index = 1,
 							switchType = 1,
 							switchTo = 0,
+							index = 1,
 							switchParam = 300,
 							addWeapon = {
 								3203202,
@@ -60,16 +60,16 @@ return {
 					},
 					phase = {
 						{
-							switchParam = 1.5,
+							switchType = 1,
 							switchTo = 1,
 							index = 0,
-							switchType = 1,
+							switchParam = 1.5,
 							setAI = 70268
 						},
 						{
-							index = 1,
 							switchType = 1,
 							switchTo = 0,
+							index = 1,
 							switchParam = 300,
 							addWeapon = {
 								3203206,

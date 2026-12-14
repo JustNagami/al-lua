@@ -1,12 +1,12 @@
 return {
-	init_effect = "jinengchufared",
-	name = "",
 	time = 1,
-	color = "yellow",
+	name = "",
+	init_effect = "jinengchufared",
+	id = 152383,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152383,
+	color = "yellow",
 	icon = 152380,
 	last_effect = "",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 152383
+				skill_id = 152383,
+				target = "TargetSelf"
 			}
 		}
 	}

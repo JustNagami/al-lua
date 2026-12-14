@@ -1,7 +1,7 @@
 return {
-	time = 1.5,
-	name = "藤波发射追加鱼雷",
 	init_effect = "",
+	name = "藤波发射追加鱼雷",
+	time = 1.5,
 	stack = 3,
 	id = 151978,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
-				skill_id = 151977
+				skill_id = 151977,
+				target = "TargetSelf"
 			}
 		},
 		{
@@ -36,8 +36,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 151978,
+				target = "TargetSelf",
 				countType = 151972
 			}
 		},
@@ -59,8 +59,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				skill_id = 151979,
+				target = "TargetSelf",
 				countType = 151973
 			}
 		}

@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024天城航母活动 EX 我方触发支援大招",
 	time = 10,
-	color = "yellow",
+	name = "2024天城航母活动 EX 我方触发支援大招",
+	init_effect = "",
+	id = 201120,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201120,
+	color = "yellow",
 	icon = 201120,
 	last_effect = "",
 	effect_list = {

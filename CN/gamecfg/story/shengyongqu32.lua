@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "SHENGYONGQU32",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "SHENGYONGQU32",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 205010,
 			side = 2,
 			bgName = "bg_guild_blue",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "很好，又解决一件大事。本王还有急事要返回皇家本岛，大家就请便了哦。",
 			bgm = "bsm-7",
+			nameColor = "#a9f548",
+			say = "很好，又解决一件大事。本王还有急事要返回皇家本岛，大家就请便了哦。",
 			flashin = {
 				delay = 0.5,
 				dur = 0.5,
@@ -42,10 +42,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_guild_blue",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 900198,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "呼…漫长的谈判终于顺利结束了。我也要赶回撒丁帝国做进一步的安排，就在这里告别吧。",
 			typewriter = {
 				speed = 0.05,
@@ -60,8 +60,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_blue",
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#a9f548",
 			say = "{namecode:435}阁下，希望铁血可以认真遵守协定的内容。对抗塞壬的战争远没有结束，碧蓝航线内部经不起任何分裂和对抗。",
 			typewriter = {
@@ -77,8 +77,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_blue",
-			actor = 405010,
 			dir = 1,
+			actor = 405010,
 			nameColor = "#a9f548",
 			say = "请放心，黎塞留卿。这份协议毫无疑问将会巩固碧蓝航线内部和欧罗巴大陆的稳定。",
 			typewriter = {
@@ -110,8 +110,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue",
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#a9f548",
 			say = "如果真的是这样就太好了。我还要向教廷汇报协议成功签订的事，就不继续耽误你的时间了。",
 			typewriter = {
@@ -140,17 +140,17 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
-			bgName = "bg_guild_blue",
-			nameColor = "#a9f548",
 			dir = 1,
 			bgmDelay = 2,
-			say = "黎塞留、黎塞留！你突然发什么呆呢。",
+			bgName = "bg_guild_blue",
 			bgm = "hunhe-story",
+			actor = 205010,
+			nameColor = "#a9f548",
+			say = "黎塞留、黎塞留！你突然发什么呆呢。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -184,8 +184,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_blue",
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#a9f548",
 			say = "抱歉，伊丽莎白。我回忆起了一些过去的事，稍微有些触景生情了吧…",
 			typewriter = {
@@ -342,11 +342,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "bg_guild_blue",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 205010,
+			nameColor = "#a9f548",
 			say = "都是那个铁血突然冒出来的什么…{namecode:440}？的错啦！！",
 			typewriter = {
 				speed = 0.05,
@@ -358,8 +358,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -384,11 +384,11 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "bg_guild_blue",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 205010,
+			nameColor = "#a9f548",
 			say = "提起来就火大！发起这个话题是本王不对…不说这个了！",
 			typewriter = {
 				speed = 0.05,
@@ -400,8 +400,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -413,8 +413,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_blue",
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#a9f548",
 			say = "哈…哈哈…{namecode:440}啊，我会重点记住这个名字的。",
 			typewriter = {
@@ -443,12 +443,12 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "bg_guild_blue",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 205010,
+			nameColor = "#a9f548",
 			say = "也希望你能达成自己的额外目标哦，黎塞留~",
 			typewriter = {
 				speed = 0.05,

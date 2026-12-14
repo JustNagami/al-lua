@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_491",
+			bgm = "battle-unknown-approaching",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在黑色高墙逼近之前，海面上就已涌起了滔天巨浪。",
-			bgm = "battle-unknown-approaching",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "而后是狂风和暴雨。",
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "加之无数次被消灭，又总能再次从高墙中冲出的敌人。",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "前线舰队的活动空间正以远超预期的速度被压缩着。",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "纵使有整座都市的火力支援也无济于事。",
@@ -80,8 +80,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "期间，{namecode:302:白凤}和{namecode:303:伊404}尝试进行了一次抵近侦察。",
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "可是在接近高墙前，她们就被愈发粘稠的黑色海水与暴雨所阻拦，险些被困。",
@@ -102,8 +102,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "于是我再次向各舰队强调了不要冒险，而后以更快的速度收缩防线。",
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "就这样，在短短的三个小时之内，在还未真正触碰到黑色高墙之前，我就将全部舰队撤回了沿海防线后。",
@@ -124,27 +124,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_491",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_491",
 			say = "随着黑色高墙缓缓逼近海岸，都市上空的风雨亦更加猛烈。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -152,8 +152,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "厚重的黑云在空中螺旋卷曲，如同一个正在凝聚的钻头，这是黑色风暴形成的前兆。",
@@ -163,8 +163,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "更糟糕的是，随着雨水逐渐变为黑色，城市中的各处积水处也陆续诞生了新的敌人。",
@@ -187,8 +187,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			hidePaintObj = true,
 			say = "不过就在这时，狂风突然停息了。",
@@ -198,12 +198,12 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "bg_zhedie_2",
+			side = 2,
+			bgm = "theme-longgong-another",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "三道耀眼的光芒切开了天空，三色蝴蝶自裂缝飞舞而出。",
-			bgm = "theme-longgong-another",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -215,17 +215,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -233,8 +233,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_zhedie_2",
 			hidePaintObj = true,
 			say = "它们向着四面八方飞去，所至之处风停雨散，一切梦魇妄影均消散于无形。",
@@ -247,10 +247,10 @@ return {
 			portrait = 9712010,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
+			actorName = "女灶神·META",
 			dir = 1,
 			nameColor = "#C3ABFF",
-			actorName = "女灶神·META",
+			hidePaintObj = true,
 			say = "……这是，蝴蝶？",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			portrait = 317020,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
+			actorName = "{namecode:303:伊404}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:303:伊404}",
+			hidePaintObj = true,
 			say = "这是三位大人的支援到了！",
 			typewriter = {
 				speed = 0.05,
@@ -288,10 +288,10 @@ return {
 			portrait = 399060,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
+			actorName = "{namecode:292:四万十}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:292:四万十}",
+			hidePaintObj = true,
 			say = "看来，稳定的通道已经打通了~",
 			typewriter = {
 				speed = 0.05,
@@ -302,10 +302,10 @@ return {
 			portrait = 900390,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
+			actorName = "孟菲斯·META",
 			dir = 1,
 			nameColor = "#C3ABFF",
-			actorName = "孟菲斯·META",
+			hidePaintObj = true,
 			say = "呼……海伦娜成功了！",
 			typewriter = {
 				speed = 0.05,
@@ -316,10 +316,10 @@ return {
 			portrait = 303190,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
+			actorName = "{namecode:294:云仙}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:294:云仙}",
+			hidePaintObj = true,
 			say = "诸位，撤离之时已近。",
 			typewriter = {
 				speed = 0.05,
@@ -330,10 +330,10 @@ return {
 			portrait = 303190,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
+			actorName = "{namecode:294:云仙}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:294:云仙}",
+			hidePaintObj = true,
 			say = "但是切勿放松警惕，功亏一篑。",
 			typewriter = {
 				speed = 0.05,
@@ -344,10 +344,10 @@ return {
 			portrait = 307010,
 			side = 2,
 			bgName = "bg_zhedie_2",
-			hidePaintObj = true,
+			actorName = "{namecode:91:赤城}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:91:赤城}",
+			hidePaintObj = true,
 			say = "……不错，终于要结束了。",
 			typewriter = {
 				speed = 0.05,
@@ -355,10 +355,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
+			side = 2,
 			say = "三色蝴蝶在空间中不受阻碍地穿行着，就连地堡之中也充满了飞舞的蝴蝶。",
 			typewriter = {
 				speed = 0.05,
@@ -372,8 +372,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "蝴蝶纷飞，逐渐构成了一个个轻盈的漩涡。",
@@ -421,8 +421,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "我放松下来，放任三色蝴蝶将我包裹。",
@@ -432,8 +432,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "光芒之中，我仿佛看穿了地堡的屋顶，看到了被切开的云层。",
@@ -443,8 +443,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			say = "而后，我看到了一抹炫目极光。",
@@ -454,27 +454,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_1104",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_1104",
 			say = "周围的光芒愈发耀眼，我沐浴在光芒之中——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0

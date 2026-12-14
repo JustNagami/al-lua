@@ -1,13 +1,13 @@
 return {
-	id = "ISLANDSIDE00707",
 	mode = 10,
+	id = "ISLANDSIDE00707",
 	cam_dir = 1,
 	map = {},
 	scripts = {
 		{
+			say = "是你在叫我？",
 			animation = "talk",
 			characterId = 0,
-			say = "是你在叫我？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -41,9 +41,9 @@ return {
 			}
 		},
 		{
+			say = "确实睡得不太好。",
 			animation = "nod",
 			characterId = 0,
-			say = "确实睡得不太好。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -77,9 +77,9 @@ return {
 			}
 		},
 		{
+			say = "谢谢，我去问问布莱梅。",
 			animation = "nod",
 			characterId = 0,
-			say = "谢谢，我去问问布莱梅。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

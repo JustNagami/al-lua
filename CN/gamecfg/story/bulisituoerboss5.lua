@@ -1,13 +1,13 @@
 return {
-	id = "BULISITUOERBOSS5",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "BULISITUOERBOSS5",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"演习神秘事件调查\n\n<size=45>五 对手戏</size>",
@@ -16,16 +16,16 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			side = 2,
-			bgName = "star_level_bg_148",
-			say = "演习海域·废弃设施",
+			oldPhoto = true,
 			dir = 1,
 			bgmDelay = 2,
+			bgName = "star_level_bg_148",
 			bgm = "xinnong-3",
+			say = "演习海域·废弃设施",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -50,8 +50,8 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			side = 2,
+			oldPhoto = true,
 			bgName = "star_level_bg_148",
 			dir = 1,
 			say = "库珀与{namecode:525}在黑暗的设施中前进着。",
@@ -65,13 +65,13 @@ return {
 			}
 		},
 		{
-			actor = 101440,
 			oldPhoto = true,
-			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#a9f548",
 			side = 2,
+			bgName = "star_level_bg_148",
+			dir = 1,
+			actor = 101440,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "照明设施启动！",
 			typewriter = {
 				speed = 0.05,
@@ -161,13 +161,13 @@ return {
 			}
 		},
 		{
-			actor = 101440,
 			oldPhoto = true,
-			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#a9f548",
 			side = 2,
+			bgName = "star_level_bg_148",
+			dir = 1,
+			actor = 101440,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "顺着黑暗中搜索……仔细搜索…………啊！布里斯托尔发现！",
 			typewriter = {
 				speed = 0.05,
@@ -198,8 +198,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -284,13 +284,13 @@ return {
 			}
 		},
 		{
-			actor = 101440,
 			oldPhoto = true,
-			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#a9f548",
 			side = 2,
+			bgName = "star_level_bg_148",
+			dir = 1,
+			actor = 101440,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "是啊！",
 			typewriter = {
 				speed = 0.05,
@@ -321,8 +321,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -388,13 +388,13 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			oldPhoto = true,
-			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#a9f548",
 			side = 2,
+			bgName = "star_level_bg_148",
+			dir = 1,
+			actor = 101490,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "指挥官在袭击中受伤，我也失去了跟港区的通讯联络。",
 			typewriter = {
 				speed = 0.05,
@@ -558,13 +558,13 @@ return {
 			}
 		},
 		{
-			actor = 101490,
 			oldPhoto = true,
-			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#a9f548",
 			side = 2,
+			bgName = "star_level_bg_148",
+			dir = 1,
+			actor = 101490,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "坚持守住，就有办法！我这不是等来了支援的你么！",
 			typewriter = {
 				speed = 0.05,
@@ -576,8 +576,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -759,13 +759,13 @@ return {
 			}
 		},
 		{
-			actor = 101440,
 			oldPhoto = true,
-			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#a9f548",
 			side = 2,
+			bgName = "star_level_bg_148",
+			dir = 1,
+			actor = 101440,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "嗯……不愧是{namecode:525}，让简单的事情完美复杂化了。",
 			typewriter = {
 				speed = 0.05,
@@ -837,16 +837,16 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "star_level_bg_148",
 			dir = 1,
+			bgName = "star_level_bg_148",
 			bgm = "story-1",
 			actor = 101490,
 			nameColor = "#a9f548",
 			hidePaintObj = true,
 			say = "我有点晕……",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -871,12 +871,12 @@ return {
 			}
 		},
 		{
-			actor = 101440,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101440,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "没事，我理解。",
 			typewriter = {
 				speed = 0.05,
@@ -891,10 +891,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 101490,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "之前遇到的姐姐……也是真的姐姐吗？",
 			typewriter = {
 				speed = 0.05,
@@ -906,12 +906,12 @@ return {
 			}
 		},
 		{
-			actor = 101440,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101440,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "是这样的哦。",
 			typewriter = {
 				speed = 0.05,
@@ -926,10 +926,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 101490,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "之前踩上陷阱的人呢……？",
 			typewriter = {
 				speed = 0.05,
@@ -944,10 +944,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 101440,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "好像是因为演习暂停从前线返回的同伴们。",
 			typewriter = {
 				speed = 0.05,
@@ -962,10 +962,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 101490,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "呜呜呜，感觉好丢人……给大家添麻烦了。",
 			typewriter = {
 				speed = 0.05,
@@ -980,10 +980,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 101440,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "没事没事，大家都不会生气的啦。",
 			typewriter = {
 				speed = 0.05,
@@ -995,12 +995,12 @@ return {
 			}
 		},
 		{
-			actor = 101440,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 101440,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "倒是{namecode:525}那家伙真的应该好好检讨一下才是。",
 			typewriter = {
 				speed = 0.05,
@@ -1015,10 +1015,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 101440,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "走吧，我们该回去了。记得之后也给指挥官写一份事件报告书哦。",
 			typewriter = {
 				speed = 0.05,
@@ -1033,10 +1033,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 101490,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "事件……报告书？！是，我明白了！",
 			typewriter = {
 				speed = 0.05,
@@ -1048,8 +1048,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1058,15 +1058,15 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
 			bgName = "bg_story_task",
-			say = "翌日，在指挥室的办公桌上出现了一份名为《演习神秘事件调查》的报告书。",
 			dir = 1,
+			side = 2,
 			bgm = "xinnong-3",
+			say = "翌日，在指挥室的办公桌上出现了一份名为《演习神秘事件调查》的报告书。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -1091,8 +1091,8 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			side = 2,
+			oldPhoto = true,
 			bgName = "bg_story_task",
 			dir = 1,
 			say = "「……对舰船而言，最深刻的恐惧就是对未知的恐惧……」",
@@ -1106,8 +1106,8 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			side = 2,
+			oldPhoto = true,
 			bgName = "bg_story_task",
 			dir = 1,
 			say = "「……在那废弃的基地中，沉睡的敌人等待着梦境降临……」",
@@ -1121,8 +1121,8 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			side = 2,
+			oldPhoto = true,
 			bgName = "bg_story_task",
 			dir = 1,
 			say = "「……群星已到达特定的位置，真相终有一天会降临港区……」",
@@ -1136,8 +1136,8 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			side = 2,
+			oldPhoto = true,
 			bgName = "bg_story_task",
 			dir = 1,
 			say = "附带：《{namecode:525}的检讨书》，艾伦·萨姆、库珀监制。",
@@ -1161,8 +1161,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			blackBg = true,

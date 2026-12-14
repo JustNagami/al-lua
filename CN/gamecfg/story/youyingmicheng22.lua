@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			NextIcon = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "我让{namecode:23:天津风}和标枪留下，陪同议会布置防御事宜，随后便和虎直奔研究塔上层——重启装置控制室所处的位置。",
+			NextIcon = 1,
 			bgm = "story-memory-grief",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "我让{namecode:23:天津风}和标枪留下，陪同议会布置防御事宜，随后便和虎直奔研究塔上层——重启装置控制室所处的位置。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -26,8 +26,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -43,9 +43,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "幽影",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "还能撑得住吗？",
 			typewriter = {
@@ -57,10 +57,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "当然。",
 			typewriter = {
 				speed = 0.05,
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -85,9 +85,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "幽影",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "指挥官……？",
 			typewriter = {
@@ -99,10 +99,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……稍微有点头晕。",
 			typewriter = {
 				speed = 0.05,
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -139,9 +139,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "幽影",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "指挥官也……开始变成小孩子了。",
 			typewriter = {
@@ -155,9 +155,9 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "幽影",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "看来越靠近核心区，影响就越明显。",
 			typewriter = {
@@ -169,10 +169,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……就快到了，继续吧。",
 			typewriter = {
 				speed = 0.05,
@@ -180,13 +180,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "幽影",
 			dir = 1,
 			actor = 202380,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "好，我陪你。",
 			typewriter = {
@@ -195,28 +195,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "原本寻常的台阶，此刻却高得像一道道坎。每往上一级，都比往日多消耗几分力气。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -224,8 +224,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -236,13 +236,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "幽影",
 			dir = 1,
 			actor = 202380,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "指挥官，看那边……装置基座旁边的机械拉杆，应该就是总开关。",
 			typewriter = {
@@ -254,10 +254,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "手动停机装置么，这样就简单多了。",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_306",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……！",
 			typewriter = {
 				speed = 0.05,
@@ -285,8 +285,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -303,8 +303,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -315,8 +315,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -339,8 +339,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -351,8 +351,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -368,9 +368,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "幽影",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "别听。",
 			typewriter = {
@@ -384,9 +384,9 @@ return {
 			bgName = "star_level_bg_306",
 			factiontag = "幽影",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "指挥官，不要动摇。",
 			typewriter = {
@@ -395,13 +395,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_306",
 			factiontag = "幽影",
 			dir = 1,
 			actor = 202380,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "你能做到的。",
 			typewriter = {
@@ -416,8 +416,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -428,8 +428,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -440,8 +440,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_306",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -452,8 +452,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_youyingmicheng_cg4",
 			mode = 1,
+			bgName = "bg_youyingmicheng_cg4",
 			sequence = {
 				{
 					"",
@@ -461,17 +461,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -479,13 +479,13 @@ return {
 			}
 		},
 		{
-			actorName = "虎",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "幽影",
 			dir = 1,
+			actorName = "虎",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……够了。",
 			typewriter = {
@@ -494,13 +494,13 @@ return {
 			}
 		},
 		{
-			actorName = "虎",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "幽影",
 			dir = 1,
+			actorName = "虎",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官，你已经做到极限了。",
 			typewriter = {
@@ -509,13 +509,13 @@ return {
 			}
 		},
 		{
-			actorName = "虎",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "幽影",
 			dir = 1,
+			actorName = "虎",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这不是你自己再努力一点就能解决的问题。",
 			typewriter = {
@@ -524,13 +524,13 @@ return {
 			}
 		},
 		{
-			actorName = "虎",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "幽影",
 			dir = 1,
+			actorName = "虎",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……但是，我知道，你肯定不会同意止步在这里。",
 			typewriter = {
@@ -539,13 +539,13 @@ return {
 			}
 		},
 		{
-			actorName = "虎",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "幽影",
 			dir = 1,
+			actorName = "虎",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "让我来帮你吧，指挥官。 ",
 			typewriter = {
@@ -554,8 +554,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -569,10 +569,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……！虎，你的身体——",
 			typewriter = {
 				speed = 0.05,
@@ -580,13 +580,13 @@ return {
 			}
 		},
 		{
-			actorName = "虎",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "幽影",
 			dir = 1,
+			actorName = "虎",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我知道完全实体化会意味着“消散”。",
 			typewriter = {
@@ -595,13 +595,13 @@ return {
 			}
 		},
 		{
-			actorName = "虎",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "幽影",
 			dir = 1,
+			actorName = "虎",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "既然你我都做出了决定，就别在这种时候犹豫。",
 			typewriter = {
@@ -610,13 +610,13 @@ return {
 			}
 		},
 		{
-			actorName = "虎",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			factiontag = "幽影",
 			dir = 1,
+			actorName = "虎",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "让我和你一起面对吧。",
 			typewriter = {
@@ -625,8 +625,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -637,8 +637,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_youyingmicheng_cg4",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -649,8 +649,8 @@ return {
 			}
 		},
 		{
-			bgName = "bg_youyingmicheng_cg5",
 			mode = 1,
+			bgName = "bg_youyingmicheng_cg5",
 			sequence = {
 				{
 					"",
@@ -658,17 +658,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -676,8 +676,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -688,13 +688,13 @@ return {
 			}
 		},
 		{
-			actorName = "虎",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
 			factiontag = "幽影",
 			dir = 1,
+			actorName = "虎",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……成功了呢，指挥官。",
 			typewriter = {
@@ -703,13 +703,13 @@ return {
 			}
 		},
 		{
-			actorName = "虎",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
 			factiontag = "幽影",
 			dir = 1,
+			actorName = "虎",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "唔……果然，比想象中还要疼啊。",
 			typewriter = {
@@ -718,13 +718,13 @@ return {
 			}
 		},
 		{
-			actorName = "虎",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
 			factiontag = "幽影",
 			dir = 1,
+			actorName = "虎",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "但你知道吗，这种疼痛根本不算什么。",
 			typewriter = {
@@ -733,13 +733,13 @@ return {
 			}
 		},
 		{
-			actorName = "虎",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
 			factiontag = "幽影",
 			dir = 1,
+			actorName = "虎",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "能在这一刻，与你完全心意相通……",
 			typewriter = {
@@ -748,13 +748,13 @@ return {
 			}
 		},
 		{
-			actorName = "虎",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
 			factiontag = "幽影",
 			dir = 1,
+			actorName = "虎",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "对我来说，比性命更重要。",
 			typewriter = {
@@ -763,13 +763,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_youyingmicheng_cg5",
-			hidePaintObj = true,
+			actorName = "虎",
 			dir = 1,
 			NextIcon = 1,
-			actorName = "虎",
+			hidePaintObj = true,
 			say = "这就是我一直以来，最期待的、最完整的……共鸣。",
 			typewriter = {
 				speed = 0.05,

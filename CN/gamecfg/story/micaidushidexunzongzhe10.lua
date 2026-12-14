@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_spycity_1",
-			asideType = 4,
 			bgm = "story-nonightcity",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -69,11 +69,11 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
+			actorName = "剧中旁白",
 			bgName = "star_level_bg_169",
 			factiontag = "旁白",
-			nameColor = "#A9F548FF",
 			bgm = "story-spycity-fashion",
-			actorName = "剧中旁白",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你一走进会议室，就立刻被七双眼睛紧紧盯住了。",
 			typewriter = {
@@ -81,17 +81,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -169,11 +169,11 @@ return {
 			}
 		},
 		{
-			actor = 408140,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "零课 警部补",
 			dir = 1,
+			actor = 408140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "又是一大早把人都叫过来……顾问，你已经得出结论了吗？",
@@ -213,11 +213,11 @@ return {
 			}
 		},
 		{
-			actor = 299010,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "搜查一课 警部",
 			dir = 1,
+			actor = 299010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这个卧底居然还敢在警局内纵火，真是无法无天……顾问，到底是谁？！",
@@ -242,11 +242,11 @@ return {
 			}
 		},
 		{
-			actor = 399040,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "警校教官",
 			dir = 1,
+			actor = 399040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不要忘了昨天晚上老师跟你说的话，保护好自己。",
@@ -271,11 +271,11 @@ return {
 			}
 		},
 		{
-			actor = 607020,
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "刑事部 警视长",
 			dir = 1,
+			actor = 607020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "所以，你会得出什么结论呢……伟大的帝国警视长，很好奇。",
@@ -371,12 +371,12 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
-			bgName = "star_level_bg_169",
-			factiontag = "旁白",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
-			bgm = "story-nonightcity",
 			actorName = "剧中旁白",
+			optionFlag = 1,
+			factiontag = "旁白",
+			bgm = "story-nonightcity",
+			bgName = "star_level_bg_169",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没有人是卧底——你宣布了自己的调查结果。",
 			typewriter = {
@@ -384,17 +384,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -624,9 +624,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "旁白",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "剧中旁白",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "就这样，卧底的阴云烟消云散，是时候返回总部述职了。",
 			typewriter = {
@@ -666,11 +666,11 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
-			blackBg = true,
 			optionFlag = 1,
+			blackBg = true,
 			bgm = "story-darkplan",
 			sequence = {
 				{
@@ -692,8 +692,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			optionFlag = 1,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			sequence = {
@@ -710,12 +710,12 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_169",
 			factiontag = "导演",
 			dir = 1,
 			optionFlag = 1,
-			nameColor = "#A9F548FF",
 			actorName = "{namecode:98:明石}",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "CUT~喵！",
 			typewriter = {
@@ -723,17 +723,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -754,12 +754,12 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
-			bgName = "star_level_bg_169",
-			factiontag = "旁白",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
-			bgm = "story-nonightcity",
 			actorName = "剧中旁白",
+			optionFlag = 2,
+			factiontag = "旁白",
+			bgm = "story-nonightcity",
+			bgName = "star_level_bg_169",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "所有人都是卧底——你宣布了自己的调查结果。",
 			typewriter = {
@@ -767,17 +767,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1127,11 +1127,11 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
-			blackBg = true,
 			optionFlag = 2,
+			blackBg = true,
 			bgm = "story-battle-16bit-sfc",
 			sequence = {
 				{
@@ -1161,8 +1161,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			optionFlag = 2,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			sequence = {
@@ -1179,12 +1179,12 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_169",
 			factiontag = "导演",
 			dir = 1,
 			optionFlag = 2,
-			nameColor = "#A9F548FF",
 			actorName = "{namecode:98:明石}",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "CUT~喵！",
 			typewriter = {
@@ -1192,17 +1192,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1223,12 +1223,12 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
-			bgName = "star_level_bg_169",
-			factiontag = "旁白",
-			nameColor = "#A9F548FF",
-			optionFlag = 3,
-			bgm = "story-nonightcity",
 			actorName = "剧中旁白",
+			optionFlag = 3,
+			factiontag = "旁白",
+			bgm = "story-nonightcity",
+			bgName = "star_level_bg_169",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我才是卧底——你宣布了自己的调查结果。",
 			typewriter = {
@@ -1236,17 +1236,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1258,9 +1258,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "旁白",
-			nameColor = "#A9F548FF",
-			optionFlag = 3,
 			actorName = "剧中旁白",
+			optionFlag = 3,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在场的所有人都被你的回答惊得说不出话来。",
 			typewriter = {
@@ -1519,9 +1519,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "旁白",
-			nameColor = "#A9F548FF",
-			optionFlag = 3,
 			actorName = "剧中旁白",
+			optionFlag = 3,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "就这样，你以别出心裁的方式结束了本次调查，是时候坐车返回总部了。",
 			typewriter = {
@@ -1561,11 +1561,11 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
-			blackBg = true,
 			optionFlag = 3,
+			blackBg = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -1599,8 +1599,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			optionFlag = 3,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			sequence = {
@@ -1617,12 +1617,12 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_169",
 			factiontag = "导演",
 			dir = 1,
 			optionFlag = 3,
-			nameColor = "#A9F548FF",
 			actorName = "{namecode:98:明石}",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "CUT~喵！",
 			typewriter = {
@@ -1630,17 +1630,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1661,12 +1661,12 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
-			bgName = "star_level_bg_169",
-			factiontag = "旁白",
-			nameColor = "#A9F548FF",
-			optionFlag = 4,
-			bgm = "story-nonightcity",
 			actorName = "剧中旁白",
+			optionFlag = 4,
+			factiontag = "旁白",
+			bgm = "story-nonightcity",
+			bgName = "star_level_bg_169",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "警视总监才是卧底——你宣布了自己的调查结果。",
 			typewriter = {
@@ -1674,17 +1674,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1818,9 +1818,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "旁白",
-			nameColor = "#A9F548FF",
-			optionFlag = 4,
 			actorName = "剧中旁白",
+			optionFlag = 4,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "警视总监，{namecode:55:青叶}。",
 			typewriter = {
@@ -1936,11 +1936,11 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
-			blackBg = true,
 			optionFlag = 4,
+			blackBg = true,
 			bgm = "story-dazy-style",
 			sequence = {
 				{
@@ -1978,8 +1978,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			optionFlag = 4,
+			mode = 1,
 			asideType = 1,
 			blackBg = true,
 			sequence = {
@@ -1996,12 +1996,12 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "star_level_bg_169",
 			factiontag = "导演",
 			dir = 1,
 			optionFlag = 4,
-			nameColor = "#A9F548FF",
 			actorName = "{namecode:98:明石}",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_169",
 			hidePaintObj = true,
 			say = "CUT~喵！",
 			typewriter = {
@@ -2009,17 +2009,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -2040,12 +2040,12 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
-			bgName = "star_level_bg_169",
-			factiontag = "旁白",
-			nameColor = "#A9F548FF",
-			optionFlag = 5,
-			bgm = "login-2022401us",
 			actorName = "剧中旁白",
+			optionFlag = 5,
+			factiontag = "旁白",
+			bgm = "login-2022401us",
+			bgName = "star_level_bg_169",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "导演才是卧底——你宣布了自己的调查结果。",
 			typewriter = {
@@ -2053,17 +2053,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -2075,9 +2075,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "旁白",
-			nameColor = "#A9F548FF",
-			optionFlag = 5,
 			actorName = "剧中旁白",
+			optionFlag = 5,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "…………",
 			typewriter = {
@@ -2090,9 +2090,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_169",
 			factiontag = "旁白",
-			nameColor = "#A9F548FF",
-			optionFlag = 5,
 			actorName = "剧中旁白",
+			optionFlag = 5,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……导演是卧底，你确定吗？",
 			typewriter = {
@@ -2182,8 +2182,8 @@ return {
 			factiontag = "导演",
 			dir = 1,
 			optionFlag = 5,
-			nameColor = "#A9F548FF",
 			actorName = "{namecode:98:明石}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "喵~！",
 			typewriter = {
@@ -2204,8 +2204,8 @@ return {
 			dir = 1,
 			optionFlag = 5,
 			portrait = 312013,
-			actorName = "{namecode:98:明石}",
 			nameColor = "#A9F548FF",
+			actorName = "{namecode:98:明石}",
 			hidePaintObj = true,
 			say = "NG喵~NG喵~！",
 			typewriter = {
@@ -2256,8 +2256,8 @@ return {
 			dir = 1,
 			optionFlag = 5,
 			portrait = 312013,
-			actorName = "{namecode:98:明石}",
 			nameColor = "#A9F548FF",
+			actorName = "{namecode:98:明石}",
 			hidePaintObj = true,
 			say = "……喵？指挥官，你这是什么意思喵？",
 			typewriter = {
@@ -2267,10 +2267,10 @@ return {
 		},
 		{
 			side = 2,
-			bgName = "star_level_bg_158",
 			factiontag = "或许是宇宙人",
 			dir = 1,
 			optionFlag = 5,
+			bgName = "star_level_bg_158",
 			bgm = "qe-ova-12",
 			actor = 301113,
 			nameColor = "#A9F548FF",
@@ -2281,17 +2281,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -2577,28 +2577,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_526",
+			bgm = "story-richang-9",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "终于，电影的拍摄全部结束了——",
-			bgm = "story-richang-9",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -2615,10 +2615,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 312013,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼呼呼，杀青了喵！大家都很厉害嘛喵~",
 			typewriter = {
 				speed = 0.05,
@@ -2642,10 +2642,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 404070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "拍摄时还是太紧张了啊……果然还是得准备更多的应急预案才行。",
 			typewriter = {
 				speed = 0.05,
@@ -2679,12 +2679,12 @@ return {
 			}
 		},
 		{
-			actor = 102161,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102161,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯？怎么了，指挥官？",
 			typewriter = {
 				speed = 0.05,
@@ -2701,9 +2701,9 @@ return {
 			portrait = 102161,
 			side = 2,
 			bgName = "star_level_bg_526",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咦————？！！！",
 			typewriter = {
 				speed = 0.05,
@@ -2722,8 +2722,8 @@ return {
 			}
 		},
 		{
-			blackBg = true,
 			mode = 1,
+			blackBg = true,
 			bgm = "story-spycity-fashion",
 			effects = {
 				{
@@ -2742,17 +2742,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

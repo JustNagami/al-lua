@@ -4,14 +4,14 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 403113,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_496",
-			hidePaintObj = true,
-			NextIcon = 1,
 			side = 2,
-			say = "想与我一同起舞吗，指挥官~",
+			bgName = "star_level_bg_496",
 			bgm = "story-ghostnight-fascinsting",
+			actor = 403113,
+			NextIcon = 1,
+			hidePaintObj = true,
+			say = "想与我一同起舞吗，指挥官~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -37,12 +37,12 @@ return {
 			}
 		},
 		{
-			actor = 403113,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_496",
-			hidePaintObj = true,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_496",
+			actor = 403113,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "这些在舞步落下之前，就已经写在它们的反应里了。",
 			typewriter = {
 				speed = 0.05,
@@ -69,12 +69,12 @@ return {
 			}
 		},
 		{
-			actor = 403113,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_496",
-			hidePaintObj = true,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_496",
+			actor = 403113,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "就算被看穿了……只要它们还迟疑一瞬，就已经足够了。",
 			typewriter = {
 				speed = 0.05,
@@ -130,10 +130,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_496",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你的各方面情况，我已经了解了。",
 			typewriter = {
 				speed = 0.05,
@@ -144,10 +144,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_496",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:457:约克}，欢迎加入。",
 			typewriter = {
 				speed = 0.05,

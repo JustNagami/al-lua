@@ -15,10 +15,10 @@ var_0_0.Id2EffectName = {
 	[65835] = "yanhua_maomao",
 	[65834] = "yanhua_02",
 	[65833] = "yanhua_01",
-	[65844] = "yanhua_ma",
-	[65843] = "yanhua_2026",
 	[65531] = "yanhua_hongbao",
-	[70178] = "yanhua_denglong"
+	[70178] = "yanhua_denglong",
+	[65844] = "yanhua_ma",
+	[65843] = "yanhua_2026"
 }
 var_0_0.FireworkRange = Vector2(300, 300)
 var_0_0.EffectPosLimit = {

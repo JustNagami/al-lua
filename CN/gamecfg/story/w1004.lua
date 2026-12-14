@@ -1,12 +1,12 @@
 return {
-	id = "W1004",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W1004",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "投入特定材料使设施运作，可以探测到海域中更加隐蔽的调查点……",
 			typewriter = {
 				speed = 0.05,

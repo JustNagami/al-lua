@@ -1,11 +1,11 @@
 local var_0_0 = class("CourtYardBaseSubPage")
 
 var_0_0.STATES = {
+	LOADED = 3,
 	DESTROY = 5,
-	NONE = 1,
 	LOADING = 2,
 	INITED = 4,
-	LOADED = 3
+	NONE = 1
 }
 
 function var_0_0.GetLoader(arg_1_0)

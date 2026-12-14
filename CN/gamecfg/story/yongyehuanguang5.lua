@@ -1,18 +1,18 @@
 return {
-	id = "YONGYEHUANGUANG5",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "YONGYEHUANGUANG5",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
+			bgm = "battle-boss-5",
 			actor = 408050,
 			nameColor = "#ff5c5c",
-			dir = 1,
 			say = "悄悄地潜伏，悄悄地接近，然后悄悄地偷袭------",
-			bgm = "battle-boss-5",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -25,8 +25,8 @@ return {
 		{
 			actor = 202270,
 			nameColor = "#a9f548",
-			side = 2,
 			dir = 1,
+			side = 2,
 			say = "发现你了，铁血的潜艇！",
 			dialogShake = {
 				speed = 0.09,
@@ -45,9 +45,9 @@ return {
 		{
 			expression = 5,
 			side = 2,
+			dir = 1,
 			actor = 408050,
 			nameColor = "#ff5c5c",
-			dir = 1,
 			say = "哎~？还是被发现了么~",
 			typewriter = {
 				speed = 0.05,
@@ -59,8 +59,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -72,8 +72,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202270,
 			dir = 1,
+			actor = 202270,
 			say = "这里是皇家海军极地船团护航舰队，铁血潜艇，我们不会让你们伤到运输队一丝一毫的。",
 			typewriter = {
 				speed = 0.05,
@@ -118,8 +118,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202270,
 			dir = 1,
+			actor = 202270,
 			say = "听起来像是虚张声势啊...你们那些被封锁在北海的主力舰队，要怎么才能不被发现的绕过封锁线进入巴伦支海呢？",
 			typewriter = {
 				speed = 0.05,
@@ -149,8 +149,8 @@ return {
 			expression = 1,
 			nameColor = "#ff5c5c",
 			side = 2,
-			actor = 408050,
 			dir = 1,
+			actor = 408050,
 			say = "没办法了，来打一架吧~我可不打算轻易放过这批战果哦！",
 			typewriter = {
 				speed = 0.05,
@@ -180,8 +180,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202270,
 			dir = 1,
+			actor = 202270,
 			say = "皇家女仆赫敏，准备进行反潜作战。牙买加小姐，让我们一同为女王陛下带来胜利吧！",
 			typewriter = {
 				speed = 0.05,

@@ -1,7 +1,7 @@
 return {
-	time = 1,
-	name = "2026本宁顿活动 EX普通 吹风阶段 污染状态",
 	init_effect = "",
+	name = "2026本宁顿活动 EX普通 吹风阶段 污染状态",
+	time = 1,
 	stack = 1,
 	id = 201872,
 	picture = "",
@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "injureRatio",
-				number = 0.2
+				number = 0.2,
+				attr = "injureRatio"
 			}
 		},
 		{

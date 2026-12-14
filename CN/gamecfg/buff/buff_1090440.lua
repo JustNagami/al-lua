@@ -34,8 +34,8 @@ return {
 			},
 			arg_list = {
 				hpUpperBound = 0.2,
-				target = "TargetSelf",
 				skill_id = 1090442,
+				target = "TargetSelf",
 				quota = 1
 			}
 		}
@@ -103,12 +103,12 @@ return {
 	desc_get = "穿甲弹伤害提高15.0%(满级25.0%)",
 	name = "穿甲弹精通",
 	init_effect = "",
+	id = 1090440,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "穿甲弹伤害提高$1",
 	stack = 1,
-	id = 1090440,
+	color = "red",
 	icon = 2080,
 	last_effect = ""
 }

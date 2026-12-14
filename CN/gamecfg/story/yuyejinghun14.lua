@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN14",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN14",
 	fadein = 1.5,
 	scripts = {
 		{
 			portrait = 107090,
 			side = 2,
+			actorName = "一本正经的后辈kp",
 			bgName = "star_level_bg_600",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
 			bgm = "qe-ova-15",
-			actorName = "一本正经的后辈kp",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在说话的间隙，你总觉得有一道强烈的视线打在你的身上。",
 			typewriter = {
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -55,9 +55,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "来一顿饕餮盛宴吧",
-			actorName = "古堡厨师长",
-			actor = 9600061,
 			nameColor = "#A9F548FF",
+			actor = 9600061,
+			actorName = "古堡厨师长",
 			hidePaintObj = true,
 			say = "啊、啊，不、不是的、我、我只是觉得……调查员您和大小姐的婚约者……过去的摩根阁下一样。",
 			typewriter = {
@@ -70,9 +70,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "来一顿饕餮盛宴吧",
-			actorName = "古堡厨师长",
-			actor = 9600061,
 			nameColor = "#A9F548FF",
+			actor = 9600061,
+			actorName = "古堡厨师长",
 			hidePaintObj = true,
 			say = "……都那么好看（小声）。",
 			typewriter = {
@@ -159,9 +159,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "来一顿饕餮盛宴吧",
-			actorName = "古堡厨师长",
-			actor = 9600061,
 			nameColor = "#A9F548FF",
+			actor = 9600061,
+			actorName = "古堡厨师长",
 			hidePaintObj = true,
 			say = "调查员……虽然这么说有些唐突，但是！但是我觉得我、我已经不可自拔地爱上了你！",
 			typewriter = {
@@ -219,9 +219,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "来一顿饕餮盛宴吧",
-			actorName = "古堡厨师长",
-			actor = 9600061,
 			nameColor = "#A9F548FF",
+			actor = 9600061,
+			actorName = "古堡厨师长",
 			hidePaintObj = true,
 			say = "我明白了，亲爱的调查员。您随我来。",
 			typewriter = {
@@ -326,11 +326,11 @@ return {
 		{
 			portrait = 107090,
 			side = 2,
+			actorName = "一本正经的后辈kp",
 			bgName = "star_level_bg_156",
 			factiontag = "真相只有一个",
-			nameColor = "#FF9B93",
 			bgm = "story-oldcastle-carnival",
-			actorName = "一本正经的后辈kp",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "你发现自己来到了厨房。",
 			typewriter = {
@@ -338,17 +338,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -447,9 +447,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "来一顿饕餮盛宴吧",
-			actorName = "古堡厨师长",
-			actor = 9600061,
 			nameColor = "#FF9B93",
+			actor = 9600061,
+			actorName = "古堡厨师长",
 			hidePaintObj = true,
 			say = "亲·爱·的~你要去哪里呀？",
 			typewriter = {
@@ -634,11 +634,11 @@ return {
 			}
 		},
 		{
-			actor = 9600061,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "来一顿饕餮盛宴吧",
-			side = 2,
+			actor = 9600061,
 			actorName = "古堡厨师长",
 			hidePaintObj = true,
 			say = "啊~调查员、我亲爱的……我爱您……这次……我不会再将您让给她了……",
@@ -652,9 +652,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "来一顿饕餮盛宴吧",
-			actorName = "古堡厨师长",
-			actor = 9600061,
 			nameColor = "#FF9B93",
+			actor = 9600061,
+			actorName = "古堡厨师长",
 			hidePaintObj = true,
 			say = "可是祭品……大小姐的希望……",
 			typewriter = {
@@ -667,9 +667,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "来一顿饕餮盛宴吧",
-			actorName = "古堡厨师长",
-			actor = 9600061,
 			nameColor = "#FF9B93",
+			actor = 9600061,
+			actorName = "古堡厨师长",
 			hidePaintObj = true,
 			say = "没关系~嘻嘻嘻嘻~祭品什么的总能找到更合适的~",
 			typewriter = {
@@ -678,11 +678,11 @@ return {
 			}
 		},
 		{
-			actor = 9600061,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "来一顿饕餮盛宴吧",
-			side = 2,
+			actor = 9600061,
 			actorName = "古堡厨师长",
 			hidePaintObj = true,
 			say = "就让我们永远都在一起吧~",
@@ -734,8 +734,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -750,8 +750,8 @@ return {
 			bgName = "star_level_bg_159",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "所以……最后我是从字面意义上被厨师长享用掉了？",
 			bgm = "theme-ijndailymeeting",
+			say = "所以……最后我是从字面意义上被厨师长享用掉了？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -852,28 +852,28 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
+			blackBg = true,
+			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			blackBg = true,
 			say = "……这个“分解”也是字面意义么？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -885,8 +885,8 @@ return {
 			side = 2,
 			actorName = "文学少女KP",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
 			blackBg = true,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呼呼~谁知道呢~",
 			typewriter = {

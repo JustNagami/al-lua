@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 152642,
-				time = 20,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				time = 20
 			}
 		},
 		{
@@ -18,8 +18,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 2,
-				target = "TargetSelf",
 				skill_id = 152642,
+				target = "TargetSelf",
 				check_target = {
 					"TargetAllHelp",
 					"TargetShipType"
@@ -35,9 +35,9 @@ return {
 				"onAttach"
 			},
 			arg_list = {
+				skill_id = 152643,
 				maxTargetNumber = 1,
 				target = "TargetSelf",
-				skill_id = 152643,
 				check_target = {
 					"TargetAllHelp",
 					"TargetShipType"
@@ -58,14 +58,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "烟雾弹·轻巡",
 	time = 0,
-	color = "blue",
+	name = "烟雾弹·轻巡",
+	init_effect = "",
+	id = 152641,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 152641,
+	color = "blue",
 	icon = 4100,
 	last_effect = ""
 }

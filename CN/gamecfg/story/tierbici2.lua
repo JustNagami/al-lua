@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "TIERBICI2",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "TIERBICI2",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"融冰\n\n<size=45>二　任务</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "{namecode:436}正准备将一批旧装备交给研发部门的{namecode:37}",
 			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
+			say = "{namecode:436}正准备将一批旧装备交给研发部门的{namecode:37}",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -62,13 +62,13 @@ return {
 			}
 		},
 		{
-			side = 2,
+			say = "哦哦，看来是正义出场的时候了！",
 			actorName = "???",
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
+			side = 2,
 			dir = 1,
+			nameColor = "#a9f548",
 			bgm = "story-1",
-			say = "哦哦，看来是正义出场的时候了！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -91,13 +91,13 @@ return {
 			}
 		},
 		{
-			actor = 101110,
+			say = "{namecode:436}小姐是要把这些东西送到科研部门吗？",
 			side = 1,
 			bgName = "bg_story_task",
 			nameColor = "#a9f548",
 			dir = 1,
+			actor = 101110,
 			actorName = "???",
-			say = "{namecode:436}小姐是要把这些东西送到科研部门吗？",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 0
@@ -128,11 +128,11 @@ return {
 			}
 		},
 		{
-			actor = 101110,
 			nameColor = "#a9f548",
-			bgName = "bg_story_task",
 			side = 1,
+			bgName = "bg_story_task",
 			dir = 1,
+			actor = 101110,
 			actorName = "???",
 			say = "我是正义的伙伴，小海狸分队的队长，查尔斯·奥斯本！稍等一下，我这就把大家召集过来。",
 			typewriter = {
@@ -145,12 +145,12 @@ return {
 			}
 		},
 		{
-			actor = 101110,
+			say = "小海狸中队的大家！集合咯！",
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "小海狸中队的大家！集合咯！",
+			actor = 101110,
+			nameColor = "#a9f548",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 2
@@ -165,8 +165,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -175,12 +175,12 @@ return {
 			}
 		},
 		{
-			actor = 101130,
+			say = "哦哦，来了来了！",
 			side = 0,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "哦哦，来了来了！",
+			actor = 101130,
+			nameColor = "#a9f548",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -195,8 +195,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -205,11 +205,11 @@ return {
 			}
 		},
 		{
-			actor = 101150,
 			side = 1,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 101150,
+			nameColor = "#a9f548",
 			say = "有，有什么事情吗……",
 			typewriter = {
 				speed = 0.05,
@@ -221,8 +221,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -231,11 +231,11 @@ return {
 			}
 		},
 		{
-			actor = 101140,
 			side = 1,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 101140,
+			nameColor = "#a9f548",
 			say = "啊，好麻烦。",
 			typewriter = {
 				speed = 0.05,
@@ -247,8 +247,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -273,11 +273,11 @@ return {
 			}
 		},
 		{
-			actor = 405020,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 405020,
+			nameColor = "#a9f548",
 			say = "等等，这是秘书舰的工作，我来就可以……",
 			typewriter = {
 				speed = 0.05,
@@ -289,8 +289,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.05,
 					x = 0,
@@ -299,9 +299,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "没等到{namecode:436}说完，小海狸们就开始了工作。",
 			typewriter = {
 				speed = 0.05,
@@ -309,9 +309,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "几人有条不紊地把旧装备分装到专用的推车上，然后运送到了目的地。",
 			typewriter = {
 				speed = 0.05,
@@ -319,9 +319,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "跟在一旁的{namecode:436}露出了若有所思的表情",
 			typewriter = {
 				speed = 0.05,
@@ -329,13 +329,13 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
 			bgName = "bg_story_task",
+			side = 2,
+			dir = 1,
 			say = "港区·科研部门",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -372,12 +372,12 @@ return {
 			}
 		},
 		{
-			actor = 405020,
+			say = "谢谢你们，我会将你们的帮助向指挥官汇报的。",
 			side = 0,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "谢谢你们，我会将你们的帮助向指挥官汇报的。",
+			actor = 405020,
+			nameColor = "#a9f548",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 1
@@ -424,12 +424,12 @@ return {
 			}
 		},
 		{
-			actor = 101110,
+			say = "那我们先走啦！还有很多的正义等着我们去履行呢！",
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "那我们先走啦！还有很多的正义等着我们去履行呢！",
+			actor = 101110,
+			nameColor = "#a9f548",
 			paintingFadeOut = {
 				time = 0.5,
 				side = 2
@@ -444,12 +444,12 @@ return {
 			}
 		},
 		{
-			actor = 405020,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 405020,
+			nameColor = "#a9f548",
 			say = "同伴互相帮助是理所当然吗…我知道了。",
 			typewriter = {
 				speed = 0.05,
@@ -461,14 +461,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			bgName = "bg_story_task",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "目送小海狸们离开的{namecode:436}站在原地良久，才重新迈开脚步。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1

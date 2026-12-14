@@ -9,8 +9,8 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_187",
 			dir = 1,
+			bgName = "star_level_bg_187",
 			bgm = "theme-fushun-adventure",
 			actor = 807020,
 			nameColor = "#A9F548FF",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -42,10 +42,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯？啊……你是说环绕在我周围的这些幽灵？",
 			typewriter = {
 				speed = 0.05,
@@ -56,10 +56,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，我还在想你们什么时候才会问出口呢~",
 			typewriter = {
 				speed = 0.05,
@@ -83,10 +83,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 807020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "诅咒……？",
 			typewriter = {
 				speed = 0.05,
@@ -110,10 +110,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "像我们这种被困在奇渊内数十年的人，很容易受到某种……环境诅咒的影响。",
 			typewriter = {
 				speed = 0.05,
@@ -137,10 +137,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600080,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "在奇渊之中停留时间过长的智慧生物……思维会被同化至某个上古王国时期。",
 			typewriter = {
 				speed = 0.05,
@@ -164,10 +164,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过也正是为了对抗诅咒，我们异化法师才能够像这样团结在一起的。",
 			typewriter = {
 				speed = 0.05,
@@ -178,10 +178,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们研究出了防护咒语，设置了保护结界，维持住了思维的理性，又将身体的异化限制在了可控范围内——",
 			typewriter = {
 				speed = 0.05,
@@ -205,10 +205,10 @@ return {
 			portrait = 9600060,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
+			actorName = "加里冒险号",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "加里冒险号",
+			hidePaintObj = true,
 			say = "暗号。",
 			typewriter = {
 				speed = 0.05,
@@ -219,11 +219,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
-			actorName = "魔法圣典",
 			nameColor = "#A9F548FF",
-			say = "【人物】加里冒险号，异化法师，乌洛波洛斯魔法学院第22届优秀毕业生之一。",
 			hideRecordIco = true,
+			actorName = "魔法圣典",
+			hidePaintObj = true,
+			say = "【人物】加里冒险号，异化法师，乌洛波洛斯魔法学院第22届优秀毕业生之一。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -233,10 +233,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 9600041,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "「法师比魔物牛逼」",
 			typewriter = {
 				speed = 0.05,
@@ -247,10 +247,10 @@ return {
 			portrait = 9600090,
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
+			actorName = "和睦号",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "和睦号",
+			hidePaintObj = true,
 			say = "暗号正确~",
 			typewriter = {
 				speed = 0.05,
@@ -261,11 +261,11 @@ return {
 			portrait = "story_tablet",
 			side = 2,
 			bgName = "star_level_bg_187",
-			hidePaintObj = true,
-			actorName = "魔法圣典",
 			nameColor = "#A9F548FF",
-			say = "【人物】和睦号，异化法师，乌洛波洛斯魔法学院第22届优秀毕业生之一。",
 			hideRecordIco = true,
+			actorName = "魔法圣典",
+			hidePaintObj = true,
+			say = "【人物】和睦号，异化法师，乌洛波洛斯魔法学院第22届优秀毕业生之一。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -298,27 +298,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_qiyuan_cg3",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_qiyuan_cg3",
 			say = "玛丽·西莱斯特号推开营地酒馆的大门，奇妙而甜腻的酒香扑鼻而来——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -326,8 +326,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "迪盖·特鲁因",
+			side = 2,
 			bgName = "bg_qiyuan_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -341,10 +341,10 @@ return {
 			portrait = 801050,
 			side = 2,
 			bgName = "bg_qiyuan_cg3",
-			hidePaintObj = true,
+			actorName = "大胆",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "大胆",
+			hidePaintObj = true,
 			say = "迪盖·特鲁因~看到你平安无事真是太好了！",
 			typewriter = {
 				speed = 0.05,
@@ -355,10 +355,10 @@ return {
 			portrait = 801050,
 			side = 2,
 			bgName = "bg_qiyuan_cg3",
-			hidePaintObj = true,
+			actorName = "大胆",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "大胆",
+			hidePaintObj = true,
 			say = "不对……不光是平安无事，你似乎混得还不错啊？",
 			typewriter = {
 				speed = 0.05,
@@ -369,10 +369,10 @@ return {
 			portrait = 801050,
 			side = 2,
 			bgName = "bg_qiyuan_cg3",
-			hidePaintObj = true,
+			actorName = "大胆",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "大胆",
+			hidePaintObj = true,
 			say = "刚才我进门的时候听到她们管你叫首领，是人家的错觉吗？",
 			typewriter = {
 				speed = 0.05,
@@ -380,8 +380,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "迪盖·特鲁因",
+			side = 2,
 			bgName = "bg_qiyuan_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -392,8 +392,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "迪盖·特鲁因",
+			side = 2,
 			bgName = "bg_qiyuan_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -417,8 +417,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "迪盖·特鲁因",
+			side = 2,
 			bgName = "bg_qiyuan_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -429,8 +429,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "迪盖·特鲁因",
+			side = 2,
 			bgName = "bg_qiyuan_cg3",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",

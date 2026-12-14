@@ -7,9 +7,9 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "luck",
+				number = 4,
 				target = "TargetSelf",
-				number = 4
+				attr = "luck"
 			}
 		},
 		{
@@ -19,8 +19,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "cri",
 				number = 0.04,
+				attr = "cri",
 				index = {
 					1
 				}
@@ -33,8 +33,8 @@ return {
 				"onStack"
 			},
 			arg_list = {
-				attr = "criDamage",
 				number = 0.04,
+				attr = "criDamage",
 				index = {
 					1
 				}
@@ -93,14 +93,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 151392,
 	picture = "",
 	desc = "",
 	stack = 3,
-	id = 151392,
+	color = "red",
 	icon = 151390,
 	last_effect = ""
 }

@@ -98,12 +98,12 @@ return {
 	{},
 	{},
 	{},
-	icon = 190130,
 	name = "",
 	time = 6,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 190135,
-	picture = "",
-	last_effect = "",
-	desc = ""
+	icon = 190130,
+	last_effect = ""
 }

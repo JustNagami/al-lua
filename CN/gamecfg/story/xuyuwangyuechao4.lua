@@ -1,28 +1,28 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "XUYUWANGYUECHAO4",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "XUYUWANGYUECHAO4",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			stopbgm = true,
+			side = 2,
 			bgName = "bg_yunxian_3",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			oldPhoto = true,
-			say = "发光的符文抵挡着黑色气息的侵袭。",
 			bgm = "story-unzen",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "发光的符文抵挡着黑色气息的侵袭。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_yunxian_3",
 			factiontag = "重樱总旗舰",
 			dir = 1,
@@ -60,8 +60,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_yunxian_3",
 			factiontag = "重樱总旗舰",
 			dir = 1,
@@ -98,8 +98,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -110,8 +110,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -122,8 +122,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -134,8 +134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -146,13 +146,13 @@ return {
 			}
 		},
 		{
-			actor = 305100,
 			oldPhoto = true,
-			bgName = "bg_yunxian_3",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "bg_yunxian_3",
+			dir = 1,
+			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "坠星……！",
 			painting = {
 				alpha = 0.3,
@@ -241,8 +241,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -253,8 +253,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -267,14 +267,14 @@ return {
 		{
 			portrait = 305050,
 			side = 2,
-			bgName = "star_level_bg_504",
 			factiontag = "重樱总旗舰",
 			dir = 1,
-			nameColor = "#A9F548FF",
-			expression = 4,
-			oldPhoto = true,
 			actorName = "{namecode:74}",
+			expression = 4,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_504",
+			oldPhoto = true,
 			say = "……？！",
 			flashN = {
 				color = {
@@ -311,17 +311,17 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -349,8 +349,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -361,11 +361,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_moran_3",
-			hidePaintObj = true,
 			oldPhoto = true,
+			hidePaintObj = true,
 			say = "神木被火焰包裹着。",
 			flashN = {
 				color = {
@@ -402,8 +402,8 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -415,8 +415,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_moran_3",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -427,12 +427,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_mirror",
-			hidePaintObj = true,
-			actorName = "嘈杂的声音",
 			oldPhoto = true,
+			actorName = "嘈杂的声音",
+			hidePaintObj = true,
 			say = "快逃啊，快逃啊……！",
 			flashN = {
 				color = {
@@ -469,8 +469,8 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -487,9 +487,9 @@ return {
 			bgName = "bg_mirror",
 			portrait = 305100,
 			dir = 1,
+			nameColor = "#A9F548FF",
 			oldPhoto = true,
 			actorName = "{namecode:84}",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这里是……重樱的街道？",
 			painting = {
@@ -507,9 +507,9 @@ return {
 			bgName = "bg_mirror",
 			portrait = 305100,
 			dir = 1,
+			nameColor = "#A9F548FF",
 			oldPhoto = true,
 			actorName = "{namecode:84}",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "{namecode:74}大人，您看那里。",
 			painting = {
@@ -522,8 +522,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_mirror",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -534,8 +534,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_mirror",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -546,8 +546,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_mirror",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -558,8 +558,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_mirror",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -576,9 +576,9 @@ return {
 			factiontag = "重樱总旗舰",
 			dir = 1,
 			portrait = 305050,
+			nameColor = "#A9F548FF",
 			oldPhoto = true,
 			actorName = "{namecode:74}",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那是……大贤者？",
 			painting = {
@@ -591,8 +591,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_mirror",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -603,8 +603,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_mirror",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -615,13 +615,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			oldPhoto = true,
-			say = "周围忽然安静了下来。",
 			bgm = "theme-unzen",
+			hidePaintObj = true,
+			say = "周围忽然安静了下来。",
 			flashN = {
 				color = {
 					1,
@@ -657,8 +657,8 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -670,8 +670,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -682,8 +682,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -714,8 +714,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "star_level_bg_518",
 			factiontag = "重樱总旗舰",
 			dir = 1,
@@ -736,10 +736,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "{namecode:74}大人、{namecode:84}大人。",
 			typewriter = {
@@ -751,10 +751,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "你们会做梦吗？",
 			typewriter = {
@@ -763,13 +763,13 @@ return {
 			}
 		},
 		{
-			actor = 303190,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "大贤者",
+			bgName = "star_level_bg_518",
 			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
+			hidePaintObj = true,
 			say = "有人说梦境是现实的延续，也有人说梦是未来的预兆。",
 			typewriter = {
 				speed = 0.05,
@@ -780,10 +780,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "但我的梦境却与众不同。",
 			typewriter = {
@@ -795,10 +795,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "在梦境中，我无数次见证了毁灭。",
 			typewriter = {
@@ -810,10 +810,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "日复一日，年复一年。",
 			typewriter = {
@@ -822,13 +822,13 @@ return {
 			}
 		},
 		{
-			actor = 303190,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "大贤者",
+			bgName = "star_level_bg_518",
 			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
+			hidePaintObj = true,
 			say = "我已经在梦境中，尝试了所有拯救的方式。",
 			typewriter = {
 				speed = 0.05,
@@ -839,10 +839,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_518",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "但最终……或许从一开始，我就知道这个问题的答案。",
 			typewriter = {
@@ -854,10 +854,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "“息”——我是这么称呼它的。",
 			typewriter = {
@@ -866,13 +866,13 @@ return {
 			}
 		},
 		{
-			actor = 303190,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "大贤者",
+			bgName = "star_level_bg_518",
 			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
+			hidePaintObj = true,
 			say = "尽管可能会间隔很久很久，但它总会循着星辰坠落的轨迹悄悄降临。",
 			typewriter = {
 				speed = 0.05,
@@ -883,10 +883,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "“海若”与“息”就像是硬币的正反面，这种联系永远存在。",
 			typewriter = {
@@ -914,13 +914,13 @@ return {
 			}
 		},
 		{
-			actor = 303190,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "大贤者",
+			bgName = "star_level_bg_518",
 			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
+			hidePaintObj = true,
 			say = "你要怎样才能摆脱自己的影子呢。",
 			typewriter = {
 				speed = 0.05,
@@ -931,10 +931,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_518",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "有光的地方就有暗，二者此消彼长，构成了微妙的平衡。",
 			typewriter = {
@@ -943,13 +943,13 @@ return {
 			}
 		},
 		{
-			actor = 305100,
 			oldPhoto = true,
-			bgName = "star_level_bg_518",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_518",
+			dir = 1,
+			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大贤者，“海若”它究竟为何物？",
 			painting = {
 				alpha = 0.3,
@@ -964,10 +964,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "它并不特殊，甚至可以说，它和你们口中的魔方并无本质上的区别。",
 			typewriter = {
@@ -979,10 +979,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_518",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "魔方与“海若”，也只是殊途同归。",
 			typewriter = {
@@ -1010,13 +1010,13 @@ return {
 			}
 		},
 		{
-			actor = 305100,
 			oldPhoto = true,
-			bgName = "star_level_bg_518",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
 			side = 2,
+			bgName = "star_level_bg_518",
+			dir = 1,
+			actor = 305100,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "您的意思是说，“海若”它……其实也是魔方的一种？",
 			painting = {
 				alpha = 0.3,
@@ -1028,13 +1028,13 @@ return {
 			}
 		},
 		{
-			actor = 303190,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "大贤者",
+			bgName = "star_level_bg_518",
 			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
+			hidePaintObj = true,
 			say = "魔方只是人为的称呼，早在魔方这个概念出现之前海若便存在。",
 			typewriter = {
 				speed = 0.05,
@@ -1045,10 +1045,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_518",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "凡人因为自己的创造欢呼雀跃，但最伟大的创造者却是自然本身。",
 			typewriter = {
@@ -1060,10 +1060,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_518",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "若非要为其定义，我想，或许可以称呼它为……“根源”。",
 			typewriter = {
@@ -1072,13 +1072,13 @@ return {
 			}
 		},
 		{
-			actor = 303190,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "大贤者",
+			bgName = "star_level_bg_518",
 			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
+			hidePaintObj = true,
 			say = "而这样的“根源”在宇宙尺度上，绝非个例。",
 			typewriter = {
 				speed = 0.05,
@@ -1105,13 +1105,13 @@ return {
 			}
 		},
 		{
-			actor = 303190,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "大贤者",
+			bgName = "star_level_bg_518",
 			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
+			hidePaintObj = true,
 			say = "它是自然搭建的基石，也是无数精妙绝伦的巧合所构成的奇迹之物。",
 			typewriter = {
 				speed = 0.05,
@@ -1122,10 +1122,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_518",
-			oldPhoto = true,
-			actorName = "大贤者",
-			actor = 303190,
 			nameColor = "#A9F548FF",
+			oldPhoto = true,
+			actor = 303190,
+			actorName = "大贤者",
 			hidePaintObj = true,
 			say = "它就是我。",
 			typewriter = {
@@ -1134,8 +1134,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -1146,8 +1146,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_518",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -1158,13 +1158,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_518",
-			hidePaintObj = true,
 			oldPhoto = true,
-			say = "轰——！",
 			soundeffect = "event:/battle/boom2",
+			hidePaintObj = true,
+			say = "轰——！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1210,28 +1210,28 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
 			side = 2,
 			bgName = "bg_yunxian_4",
-			hidePaintObj = true,
+			oldPhoto = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "一声巨响，星辰砸向大地，板块震荡，冲击以坠落点为中心向四周放射扩散。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1239,8 +1239,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_4",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -1256,9 +1256,9 @@ return {
 			bgName = "bg_yunxian_4",
 			factiontag = "重樱总旗舰",
 			dir = 1,
+			nameColor = "#A9F548FF",
 			oldPhoto = true,
 			actorName = "{namecode:74}",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这便是……《海若集》记述的传说中，坠星之时的景象么……？",
 			typewriter = {
@@ -1272,9 +1272,9 @@ return {
 			bgName = "bg_yunxian_4",
 			factiontag = "重樱总旗舰",
 			dir = 1,
+			nameColor = "#A9F548FF",
 			oldPhoto = true,
 			actorName = "{namecode:74}",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "亦是大圣域形成的源头……",
 			typewriter = {
@@ -1283,13 +1283,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_yunxian_3",
-			hidePaintObj = true,
 			oldPhoto = true,
-			say = "海若的光芒愈发黯淡。",
 			bgm = "story-unzen",
+			hidePaintObj = true,
+			say = "海若的光芒愈发黯淡。",
 			flashN = {
 				color = {
 					1,
@@ -1325,8 +1325,8 @@ return {
 				}
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
@@ -1338,8 +1338,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -1350,8 +1350,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -1362,8 +1362,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -1394,8 +1394,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -1406,8 +1406,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -1438,8 +1438,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -1455,9 +1455,9 @@ return {
 			bgName = "bg_yuese_cg1",
 			factiontag = "重樱总旗舰",
 			dir = 1,
+			actorName = "{namecode:74}",
 			oldPhoto = true,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:74}",
 			hidePaintObj = true,
 			say = "事到如今，吾还有一个方法。",
 			painting = {
@@ -1470,13 +1470,13 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yuese_cg1",
 			factiontag = "重樱总旗舰",
 			dir = 1,
+			oldPhoto = true,
 			actorName = "{namecode:74}",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "若吾将所有的力量注入汝的刀中，汝的奋力一击，或许能带来一线生机。",
 			painting = {
@@ -1492,10 +1492,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuese_cg1",
-			oldPhoto = true,
-			dir = 1,
-			actorName = "{namecode:84}",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			oldPhoto = true,
+			actorName = "{namecode:84}",
 			hidePaintObj = true,
 			say = "万万不可！",
 			painting = {
@@ -1511,10 +1511,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yuese_cg1",
-			oldPhoto = true,
-			dir = 1,
-			actorName = "{namecode:84}",
 			nameColor = "#A9F548FF",
+			dir = 1,
+			oldPhoto = true,
+			actorName = "{namecode:84}",
 			hidePaintObj = true,
 			say = "若是如此，{namecode:74}大人您呢？！",
 			painting = {
@@ -1527,13 +1527,13 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_yuese_cg1",
 			factiontag = "重樱总旗舰",
 			dir = 1,
+			oldPhoto = true,
 			actorName = "{namecode:74}",
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "守护重樱是吾身为神子的责任。",
 			painting = {
@@ -1551,9 +1551,9 @@ return {
 			bgName = "bg_yuese_cg1",
 			factiontag = "重樱总旗舰",
 			dir = 1,
+			actorName = "{namecode:74}",
 			oldPhoto = true,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:74}",
 			hidePaintObj = true,
 			say = "吾早已立下誓言……",
 			painting = {
@@ -1571,9 +1571,9 @@ return {
 			bgName = "bg_yuese_cg1",
 			factiontag = "重樱总旗舰",
 			dir = 1,
+			actorName = "{namecode:74}",
 			oldPhoto = true,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:74}",
 			hidePaintObj = true,
 			say = "——请神明护佑！",
 			painting = {
@@ -1586,8 +1586,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuese_cg1",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -1598,8 +1598,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yuese_cg1",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -1613,10 +1613,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_yunxian_3",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actorName = "{namecode:84}",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:74}大人！",
 			painting = {
 				alpha = 0.3,
@@ -1628,8 +1628,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			oldPhoto = true,
@@ -1643,10 +1643,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_yunxian_3",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大贤者……？",
 			painting = {
 				alpha = 0.3,
@@ -1658,8 +1658,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_3",
 			hidePaintObj = true,
 			say = "回忆中断，意识再次被黑暗吞没——",

@@ -53,14 +53,14 @@ return {
 	},
 	{},
 	{},
-	init_effect = "",
-	name = "2024鲁梅活动 自爆船BUFF",
 	time = 3.5,
-	color = "yellow",
+	name = "2024鲁梅活动 自爆船BUFF",
+	init_effect = "",
+	id = 201187,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201187,
+	color = "yellow",
 	icon = 201187,
 	last_effect = ""
 }

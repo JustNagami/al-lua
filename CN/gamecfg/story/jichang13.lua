@@ -1,9 +1,9 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "JICHANG13",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "JICHANG13",
 	fadein = 1.5,
 	scripts = {
 		{
@@ -36,12 +36,12 @@ return {
 			}
 		},
 		{
-			actor = 207110,
 			side = 2,
 			bgName = "bg_jichang_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 207110,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "是，是啊……",
 			typewriter = {
 				speed = 0.05,
@@ -56,10 +56,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_jichang_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 202280,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "光辉小姐…还有大家，都辛苦了！",
 			typewriter = {
 				speed = 0.05,
@@ -74,10 +74,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_jichang_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 108050,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "总、总算是赢了……这个和平常的恶毒也太不一样了吧…",
 			typewriter = {
 				speed = 0.05,
@@ -92,10 +92,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_jichang_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 108050,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "「μ兵装」的输出竟然还能提升到这个水平……",
 			typewriter = {
 				speed = 0.05,
@@ -107,12 +107,12 @@ return {
 			}
 		},
 		{
-			actor = 202280,
 			side = 2,
 			bgName = "bg_jichang_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 202280,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "她的言行举止，和平常完全判若两人……",
 			typewriter = {
 				speed = 0.05,
@@ -124,12 +124,12 @@ return {
 			}
 		},
 		{
-			actor = 207110,
 			side = 2,
 			bgName = "bg_jichang_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 207110,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "嗯，并且可以肯定那不是双重人格。恶毒全力以赴，拼命努力，她的感情通过「μ兵装」得到了体现。",
 			typewriter = {
 				speed = 0.05,
@@ -144,10 +144,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_jichang_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 103250,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "这么说，如果「实力由感情反映」的话，我们这边「感情」差点就输给她了…",
 			typewriter = {
 				speed = 0.05,
@@ -159,12 +159,12 @@ return {
 			}
 		},
 		{
-			actor = 701050,
 			side = 2,
 			bgName = "bg_jichang_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 701050,
 			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "………………",
 			typewriter = {
 				speed = 0.05,
@@ -179,10 +179,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_jichang_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 701050,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "（难道，是塔什干只想着「努力」，缺乏了「感情」？）",
 			typewriter = {
 				speed = 0.05,
@@ -197,10 +197,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_jichang_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 701050,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "（其他人在想着同志酱的事情，或者心中有着某种目标，但塔什干……）",
 			typewriter = {
 				speed = 0.05,
@@ -215,10 +215,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_jichang_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 108050,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "难道，这次参赛者的兵装本身就有一些性能上的差异……",
 			typewriter = {
 				speed = 0.05,
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "bg_jichang_1",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？",
+			side = 2,
 			bgName = "bg_jichang_1",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -265,10 +265,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_jichang_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 103250,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "你们是——",
 			typewriter = {
 				speed = 0.05,
@@ -282,14 +282,14 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			actor = 307110,
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 307110,
+			nameColor = "#a9f548",
 			say = "（「μ兵装」就是把感情寄与歌中，赋予它们力量的东西）",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -332,10 +332,10 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			actor = 307110,
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 307110,
+			nameColor = "#a9f548",
 			say = "（哼哼……指挥官，请等待{namecode:97}的完美舞台吧♡）",
 			typewriter = {
 				speed = 0.05,

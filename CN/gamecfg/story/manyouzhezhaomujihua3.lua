@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
-			say = "螺旋桨的轰鸣声传来，根根刺眼的探照灯光柱从远处向着天台收紧，如同光的牢笼。",
 			bgm = "story-wanderingcity-pv",
+			say = "螺旋桨的轰鸣声传来，根根刺眼的探照灯光柱从远处向着天台收紧，如同光的牢笼。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,8 +27,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			say = "我没有犹豫掀开格栅，跟随水流的指引，在狭窄的管道中潜行，最终从大楼背面的检修口滑出，落入一条昏暗的后巷。",
 			typewriter = {
@@ -39,8 +39,8 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_154",
 			withoutActorName = true,
+			bgName = "star_level_bg_154",
 			hideRecordIco = true,
 			actor = 302291,
 			nameColor = "#A9F548FF",
@@ -51,17 +51,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -72,10 +72,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "指挥官，躲猫猫游戏该结束了哦~",
 			typewriter = {
 				speed = 0.05,
@@ -101,10 +101,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "真狼狈呢，不过，能活着见到我，已经算表现不错了呢~",
 			typewriter = {
 				speed = 0.05,
@@ -127,9 +127,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			blackBg = true,
 			soundeffect = "event:/ui/didi",
 			rectMargin = {
@@ -139,8 +139,8 @@ return {
 				200
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -174,10 +174,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "{namecode:311:名寄}……局长？你怎么会……",
 			typewriter = {
@@ -185,8 +185,8 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -197,10 +197,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = "mission_complete",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = "mission_complete",
 			say = "嘘——纠正一下，现在我是前局长了，前反情报小队……指挥官。",
 			typewriter = {
 				speed = 0.05,
@@ -211,10 +211,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "就在三分钟前，系统判定我涉嫌非法协助任务目标，身份权限被剥离，成为了漫游者的一员。",
 			typewriter = {
 				speed = 0.05,
@@ -225,10 +225,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "但我反应很快哦，在权限失效前，我将这片区域的警备都引去了相反的方向。",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "所以，你是想留在这里，还是……跟我走？",
 			typewriter = {
 				speed = 0.05,
@@ -286,9 +286,9 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			spacing = 30,
+			mode = 1,
+			asideType = 4,
 			blackBg = true,
 			soundeffect = "event:/ui/didi",
 			rectMargin = {
@@ -298,8 +298,8 @@ return {
 				200
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -336,18 +336,18 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "系好安全带哦，指挥官。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -358,10 +358,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "看起来接下来的路……会有点颠簸呢~",
 			typewriter = {
 				speed = 0.05,
@@ -388,10 +388,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "系统消息的“归属权”？这是什么意思？",
 			typewriter = {
@@ -403,10 +403,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = "main1",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = "main1",
 			say = "字面意思哦~虽然只是在游戏里……",
 			typewriter = {
 				speed = 0.05,
@@ -417,10 +417,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "原本按照系统预设的剧情，你失去身份后应当由我收留——换句话说，你本该是我的所有物。",
 			typewriter = {
 				speed = 0.05,
@@ -431,10 +431,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "现在嘛，这份权利被人从系统底层翻出来，做成任务奖励公开发放了。",
 			typewriter = {
 				speed = 0.05,
@@ -446,10 +446,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "所以正常流程是什么？",
 			typewriter = {
@@ -461,10 +461,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = "expedition",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = "expedition",
 			say = "当然是你被我陷害……失去身份流落街头，然后被我在街头捡到~♪",
 			typewriter = {
 				speed = 0.05,
@@ -476,10 +476,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "这不是和现在一样？",
 			typewriter = {
@@ -491,10 +491,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = "touch",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = "touch",
 			say = "不一样哦~这原本可是我的权利，现在被人拿出来做任务奖励了。",
 			typewriter = {
 				speed = 0.05,
@@ -505,10 +505,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "指挥官，你说这样的行为是什么呢？小偷，还是强盗？",
 			typewriter = {
 				speed = 0.05,
@@ -520,10 +520,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "所以这次测试出了一点意外，有人不知道用了什么办法控制了系统？",
 			typewriter = {
@@ -535,10 +535,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = "main2",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = "main2",
 			say = "理解得很快嘛。不过这些都是后话了，现在的问题是——",
 			typewriter = {
 				speed = 0.05,
@@ -549,10 +549,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "指挥官，你接下来打算去哪里？",
 			typewriter = {
 				speed = 0.05,
@@ -563,10 +563,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "是我准备的安全屋，还是……直接前往市政管理大楼主动投案？",
 			typewriter = {
 				speed = 0.05,
@@ -577,10 +577,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_154",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302291,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "指挥官，可要仔细想清楚哦~接下来的回答，说不定会决定这场“游戏”的走向呢~",
 			typewriter = {
 				speed = 0.05,
@@ -618,11 +618,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "既然系统这么想抓我……那我就亲自去会会她。",
 			typewriter = {
@@ -650,11 +650,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 1,
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "没错，论输赢有时候不需要身在局中。",
 			typewriter = {
@@ -678,15 +678,15 @@ return {
 			}
 		},
 		{
-			jumpto = "MANYOUZHEZHAOMUJIHUA11",
 			side = 2,
-			optionFlag = 1,
-			dir = 1,
+			jumpto = "MANYOUZHEZHAOMUJIHUA11",
 			blackBg = true,
+			dir = 1,
+			optionFlag = 1,
 			say = "",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -702,11 +702,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "先回安全屋筹备，既然市政管理系统出了问题，那我们就告诉所有人，不要再听从它。",
 			typewriter = {
@@ -764,11 +764,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "这样的话……我可能需要一些有关漫游者的情报。",
 			typewriter = {
@@ -781,11 +781,11 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			optionFlag = 2,
 			hideRecordIco = true,
 			actor = 302291,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "如果自己一个人不太容易，那就联合更多和我们一样的人吧。",
 			typewriter = {

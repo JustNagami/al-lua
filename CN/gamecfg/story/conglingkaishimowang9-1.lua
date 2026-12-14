@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_unnamearea_1",
-			say = "银滩岛——一处位于王都西面镜湖中心的小岛。",
 			bgm = "story-mmorpg",
+			say = "银滩岛——一处位于王都西面镜湖中心的小岛。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_unnamearea_1",
 			say = "在经过艰苦的努力，提交了制作万能治疗药水所需的各类素材99个之后，药剂师努比亚人终于与我们一同踏上了旅途。",
 			typewriter = {
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_unnamearea_1",
 			say = "此刻，载着我们穿越湖水的小船已经靠岸，我们正式踏上了这座小岛。",
 			typewriter = {
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_unnamearea_1",
 			say = "不过放眼望去，除了茂密的森林与凌乱的岩石外，岛上什么都没有。",
 			typewriter = {
@@ -62,11 +62,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_unnamearea_1",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呃……北方之塔在哪里？而且这片岛屿绿油油的，也不像银滩……",
@@ -80,11 +80,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_unnamearea_1",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "咱们不会来错地方了吧……？",
@@ -155,11 +155,11 @@ return {
 			}
 		},
 		{
-			actor = 201371,
 			side = 2,
 			bgName = "bg_unnamearea_1",
 			factiontag = "药剂师",
 			dir = 1,
+			actor = 201371,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "至于这片岛屿的名字，老师曾经跟我说过，这里在上古时代曾是一片冰原，所以才会被称为银滩吧？",
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_unnamearea_1",
 			say = "努比亚人得意地走向了一处空地，面对一颗枯树鞠了一躬，然后清了清嗓子。",
 			typewriter = {
@@ -227,9 +227,9 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_unnamearea_1",
+			side = 2,
 			say = "远方的空气中出现了一阵肉眼可见的扭曲抖动。",
 			typewriter = {
 				speed = 0.05,
@@ -243,8 +243,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_unnamearea_1",
 			say = "转瞬间，一座由黑色金属构成的高塔就凭空出现了。",
 			typewriter = {
@@ -253,11 +253,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "bg_unnamearea_1",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "散发着红光的黑色高塔……这、这这简直像是魔王军据点啊！",
@@ -309,27 +309,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
-			say = "高塔的顶层，魔女端坐在法阵中的座椅上。",
 			bgm = "theme-ijndailymeeting",
+			say = "高塔的顶层，魔女端坐在法阵中的座椅上。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -337,11 +337,11 @@ return {
 			}
 		},
 		{
-			actor = 705062,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "智慧魔女",
 			dir = 1,
+			actor = 705062,
 			nameColor = "#FEF15E",
 			say = "我已知晓你们的来意……请回吧。",
 			painting = {
@@ -354,11 +354,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "咦？！抚顺大人还什么都没说呢！",
@@ -372,8 +372,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -401,11 +401,11 @@ return {
 			}
 		},
 		{
-			actor = 201371,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "药剂师",
 			dir = 1,
+			actor = 201371,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "可是为什么呀老师，那可是被诅咒纠缠千年的曾经讨伐过魔王的大魔法师！",
@@ -474,11 +474,11 @@ return {
 			}
 		},
 		{
-			actor = 705062,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "智慧魔女",
 			dir = 1,
+			actor = 705062,
 			nameColor = "#FEF15E",
 			say = "如果你们的指挥官能留在这里，当我的弟子的话，我就告诉你们解除诅咒的方法。",
 			painting = {
@@ -559,8 +559,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -600,11 +600,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "啊哈哈哈……你可真会开玩笑，这也太夸张了吧。",
@@ -618,11 +618,11 @@ return {
 			}
 		},
 		{
-			actor = 705062,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "智慧魔女",
 			dir = 1,
+			actor = 705062,
 			nameColor = "#FEF15E",
 			say = "努比亚人可没有开玩笑哦。作为智慧魔女的弟子，学习个一百年不是理所当然的事嘛！",
 			painting = {
@@ -654,11 +654,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "就是说啊，我们还肩负着一同打倒魔王的使命呢！",
@@ -690,11 +690,11 @@ return {
 			}
 		},
 		{
-			actor = 705062,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "智慧魔女",
 			dir = 1,
+			actor = 705062,
 			nameColor = "#FEF15E",
 			say = "只要能通过我的试炼，我就告诉你们解除诅咒的方法。",
 			painting = {
@@ -726,11 +726,11 @@ return {
 			}
 		},
 		{
-			actor = 705062,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "智慧魔女",
 			dir = 1,
+			actor = 705062,
 			nameColor = "#FEF15E",
 			say = "按理说应该是这样的。",
 			painting = {
@@ -761,11 +761,11 @@ return {
 			}
 		},
 		{
-			actor = 705062,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "智慧魔女",
 			dir = 1,
+			actor = 705062,
 			nameColor = "#FEF15E",
 			say = "所以我决定，用战斗考验的老套形式。",
 			painting = {

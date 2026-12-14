@@ -1,24 +1,24 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DTOUCH12026",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DTOUCH12026",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			side = 2,
 			actorName = 30707,
+			side = 2,
+			dir = 1,
+			voice = "event:/dorm/drom3d_Taiho_ik_gfit1_tone8/drom3d_Taiho_ik_gfit1_tone8",
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
-			dir = 1,
 			say = "今晚就让{namecode:97}留在{dorm3d}身边……偿还这份温柔吧……",
-			voice = "event:/dorm/drom3d_Taiho_ik_gfit1_tone8/drom3d_Taiho_ik_gfit1_tone8",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

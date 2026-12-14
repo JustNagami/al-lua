@@ -1,20 +1,20 @@
 return {
-	hideRecord = true,
 	dialogbox = 2,
-	mode = 2,
-	id = "DORM3DTOUCH1604",
 	alpha = 0,
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DTOUCH1604",
 	placeholder = {
 		"dorm3d"
 	},
 	scripts = {
 		{
-			nameColor = "#FFFFFF",
-			actorName = 20220,
-			say = "嗯？您觉得这样的感觉会更好吗？",
 			voice = "event:/dorm/Tianlangxing_dorm3d_tone/touch14",
+			actorName = 20220,
+			nameColor = "#FFFFFF",
+			say = "嗯？您觉得这样的感觉会更好吗？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

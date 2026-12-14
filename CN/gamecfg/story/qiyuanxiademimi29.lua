@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "login-2022401us",
 			side = 2,
 			bgName = "bg_qiyuan_cg7",
+			soundeffect = "event:/battle/boom2",
+			bgm = "login-2022401us",
 			nameColor = "#A9F548FF",
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -75,8 +75,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "爆炸与闪光交替不息，灾厄之子原本完美的防御终于露出了破绽。",
 			typewriter = {
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "马塞纳",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "刹那间，苍蓝色身影伴随着凌厉冰华向着灾厄之子刺去。",
 			typewriter = {
@@ -119,8 +119,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「灾厄之子」{namecode:448:埃姆登}",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「徒劳无用，弹幕火力网——」",
@@ -130,8 +130,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "几乎同时，古代魔偶释放的炮火频率骤然狂暴起来，连射的炽焰形成密集火网，几乎要点燃浓稠迷雾。",
 			typewriter = {
@@ -140,8 +140,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "然而，马塞纳每一次闪避都精准地游走在弹道的毫厘之外，翻飞的裙角竟未沾上半点星火。",
 			typewriter = {
@@ -150,8 +150,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "终于，在进入致命射程的刹那——马塞纳猛地旋身，以一个巧妙的旋转调整了自身的站位。",
 			typewriter = {
@@ -160,8 +160,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "下一瞬——",
 			typewriter = {
@@ -170,8 +170,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "数道冰蓝的枪影，在她身侧嗡鸣着凝聚成型，如离弦之箭般射向灾厄之子。",
 			typewriter = {
@@ -180,8 +180,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "马塞纳",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#A9F548FF",
 			dir = 1,
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「灾厄之子」{namecode:448:埃姆登}",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「……什么？」",
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「灾厄之子」{namecode:448:埃姆登}",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「……伤口，无法愈合……」",
@@ -214,8 +214,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「灾厄之子」{namecode:448:埃姆登}",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「……很好。」",
@@ -225,8 +225,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「灾厄之子」{namecode:448:埃姆登}",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「你激怒我了。」",
@@ -236,8 +236,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "灾厄之子缓缓抬起手臂，燃烧的流星伴随着无尽恶意自光隙中现身，天穹随之撕裂。",
 			typewriter = {
@@ -259,8 +259,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「灾厄之子」{namecode:448:埃姆登}",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「克莱蒙梭，你还要和那群蝼蚁玩到什么时候？」",
@@ -270,8 +270,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「灾厄之子」{namecode:448:埃姆登}",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「再偷懒， 诅咒种在你身上的死亡之影就会将你吞噬。」",
@@ -323,8 +323,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "漆黑的魔法阵自克莱蒙梭的脚下展开，转瞬间附着在流星投影的正下方。",
 			typewriter = {
@@ -333,8 +333,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「灾厄之子」{namecode:448:埃姆登}",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「克莱蒙梭，你在做什么？」",
@@ -455,8 +455,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「灾厄之子」{namecode:448:埃姆登}",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「你会死的。」",
@@ -494,8 +494,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "克莱蒙梭的表情微微扭曲，仿佛有什么正在不断蚕食着她的生命力。",
 			typewriter = {
@@ -504,8 +504,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "无数黑色锁链同时从法阵中升起，将一道道铭文打入被锁死的流星之中。",
 			typewriter = {
@@ -540,8 +540,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "「灾厄之子」{namecode:448:埃姆登}",
+			side = 2,
 			bgName = "bg_qiyuan_cg7",
 			nameColor = "#FF9B93",
 			say = "「多年后，我将再次归来，而你早已是冢中枯骨。」",
@@ -619,14 +619,14 @@ return {
 			}
 		},
 		{
-			actor = 402071,
 			side = 2,
 			bgName = "bg_qiyuan_cg7",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "「魔法圣典」第一次于世间露出了它的全貌，柔和的光束照射在流星上，唤起一朵朵纯白的花朵。",
 			hideRecordIco = true,
+			actor = 402071,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "「魔法圣典」第一次于世间露出了它的全貌，柔和的光束照射在流星上，唤起一朵朵纯白的花朵。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -723,8 +723,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "在被疲惫吞没前，我下达了最后的总攻命令，而后将那支净化邪恶的古精灵之箭用力向前投出。",
 			typewriter = {
@@ -733,8 +733,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "镌刻着祝福的古精灵之箭没入灾厄之子的胸膛。",
 			typewriter = {
@@ -743,8 +743,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiyuan_cg7",
 			say = "没有死亡的冰冷，只有月华般的清辉从伤口绽放——这是湮灭，亦是救赎。",
 			typewriter = {
@@ -753,9 +753,9 @@ return {
 			}
 		},
 		{
+			spacing = 40,
 			time = 50,
 			mode = 6,
-			spacing = 40,
 			bgm = "theme-fushun-adventure",
 			layout = {
 				{

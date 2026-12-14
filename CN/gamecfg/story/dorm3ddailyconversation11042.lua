@@ -1,12 +1,12 @@
 return {
 	fadeOut = 1.5,
 	dialogbox = 2,
-	hideRecord = true,
-	mode = 2,
 	alpha = 0,
-	id = "DORM3DDAILYCONVERSATION11042",
 	hideSkip = true,
 	hideAuto = true,
+	hideRecord = true,
+	mode = 2,
+	id = "DORM3DDAILYCONVERSATION11042",
 	placeholder = {
 		"dorm3d"
 	},
@@ -14,8 +14,8 @@ return {
 		{
 			actor = 0,
 			side = 2,
-			nameColor = "#FFFFFF",
 			hidePaintObj = true,
+			nameColor = "#FFFFFF",
 			say = "今天的碟片有些无聊呢……",
 			typewriter = {
 				speed = 0.05,
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 10517,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			dir = 1,
@@ -74,8 +74,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = 10517,
+			side = 2,
 			nameColor = "#FFFFFF",
 			hidePaintObj = true,
 			dir = 1,

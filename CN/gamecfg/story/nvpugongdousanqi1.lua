@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "NVPUGONGDOUSANQI1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "NVPUGONGDOUSANQI1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"战斗！皇家女仆队3rd？\n\n<size=45>一　第三次演习</size>",
@@ -17,18 +17,18 @@ return {
 			}
 		},
 		{
-			hidePaintEquip = true,
-			side = 2,
-			bgName = "bg_story_task",
-			dir = 1,
 			bgm = "story-richang",
+			side = 2,
+			dir = 1,
+			bgName = "bg_story_task",
+			hidePaintEquip = true,
 			actor = 205010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "听好了，光辉！本次演习是一次对于我们新型航空母舰的重要测试！",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -59,14 +59,14 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 205010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "演习配置为三航母对三航母，再加适量护卫舰队好了。",
-			hidePaintEquip = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -77,14 +77,14 @@ return {
 			}
 		},
 		{
-			actor = 205010,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 205010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "在前两次的舰队演习中，女仆队展现出了皇家的风范，希望这次也能再接再厉，让本次航空对抗演习取得圆满成功！",
-			hidePaintEquip = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -95,14 +95,14 @@ return {
 			}
 		},
 		{
+			side = 2,
+			bgName = "bg_story_task",
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 205010,
-			side = 2,
-			bgName = "bg_story_task",
-			hidePaintObj = true,
-			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "对了……因为是航空演习，本王就不亲自指挥了，所以这次指挥官也别指挥！",
-			hidePaintEquip = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -113,14 +113,14 @@ return {
 			}
 		},
 		{
-			actor = 207030,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "以上是陛下希望我进行传达的内容。",
 			hidePaintEquip = true,
+			actor = 207030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "以上是陛下希望我进行传达的内容。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -137,14 +137,14 @@ return {
 			}
 		},
 		{
-			actor = 207030,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "陛下已经决定了由半人马、阿尔比恩、英仙座作为皇家一方的参战航母。",
 			hidePaintEquip = true,
+			actor = 207030,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "陛下已经决定了由半人马、阿尔比恩、英仙座作为皇家一方的参战航母。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "航空演习啊……合适的人选倒是不少，问题是应该选择哪些人员参与呢……",
 			typewriter = {
@@ -184,8 +184,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "埃塞克斯，你怎么看？",
 			typewriter = {
@@ -194,14 +194,14 @@ return {
 			}
 		},
 		{
-			actor = 107090,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 107090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，我认为埃塞克斯级可以作为皇家新型航空母舰的演习对手。",
-			hidePaintEquip = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -212,14 +212,14 @@ return {
 			}
 		},
 		{
-			actor = 107090,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "人选的话……让无畏、香格里拉与邦克山参与战斗怎么样？",
 			hidePaintEquip = true,
+			actor = 107090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "人选的话……让无畏、香格里拉与邦克山参与战斗怎么样？",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -230,8 +230,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "（敲门声）————",
 			typewriter = {
@@ -278,8 +278,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "撒丁帝国的话，能动用的航空母舰就是天鹰和帝国了吧？",
 			typewriter = {
@@ -288,14 +288,14 @@ return {
 			}
 		},
 		{
-			actor = 605020,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "没错~剩下的一艘就交给白鹰，让我们来一次撒丁-白鹰联合舰队如何，埃塞克斯小姐？",
 			hidePaintEquip = true,
+			actor = 605020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "没错~剩下的一艘就交给白鹰，让我们来一次撒丁-白鹰联合舰队如何，埃塞克斯小姐？",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -325,14 +325,14 @@ return {
 			}
 		},
 		{
-			actor = 107090,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "如果指挥官没有意见的话，我也没有意见。",
 			hidePaintEquip = true,
+			actor = 107090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "如果指挥官没有意见的话，我也没有意见。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -343,8 +343,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "那就这样决定了？剩下的一个人选你打算让谁来？",
 			typewriter = {
@@ -353,14 +353,14 @@ return {
 			}
 		},
 		{
-			actor = 107090,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "无畏的话……指挥官觉得可以么？",
 			hidePaintEquip = true,
+			actor = 107090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "无畏的话……指挥官觉得可以么？",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -371,8 +371,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "没问题，那舰队的指挥就交给同为埃塞克斯级的埃塞克斯了。",
 			typewriter = {
@@ -400,8 +400,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -448,14 +448,14 @@ return {
 			}
 		},
 		{
-			actor = 107090,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 107090,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔……光辉，皇家那边的护卫舰队有决定好么？",
-			hidePaintEquip = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -466,14 +466,14 @@ return {
 			}
 		},
 		{
+			side = 2,
+			bgName = "bg_story_task",
+			dir = 1,
+			hidePaintEquip = true,
 			actor = 207030,
-			side = 2,
-			bgName = "bg_story_task",
-			hidePaintObj = true,
-			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "陛下计划让女仆队曼彻斯特与正在进行女仆队体验的雅努斯参加。",
-			hidePaintEquip = true,
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -484,14 +484,14 @@ return {
 			}
 		},
 		{
-			actor = 107090,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "……这样的话，我们这边就让里诺去好了，驱逐舰的话……",
 			hidePaintEquip = true,
+			actor = 107090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "……这样的话，我们这边就让里诺去好了，驱逐舰的话……",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -502,8 +502,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "驱逐舰的话，这里不是正好有一位么？",
 			typewriter = {
@@ -550,8 +550,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "既然是以测试为目的的演习，有了解皇家战术的人参加会更有意义。",
 			typewriter = {
@@ -560,8 +560,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "埃塞克斯和光辉也没意见吧？",
 			typewriter = {
@@ -570,14 +570,14 @@ return {
 			}
 		},
 		{
-			actor = 107090,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "只要指挥官同意的话，我就没问题。",
 			hidePaintEquip = true,
+			actor = 107090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "只要指挥官同意的话，我就没问题。",
 			painting = {
 				alpha = 0.3,
 				time = 1
@@ -607,8 +607,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "很好，那就这么决定了————",
 			typewriter = {

@@ -26,8 +26,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "cri",
 				number = 0.5,
+				attr = "cri",
 				index = {
 					-1
 				}
@@ -47,12 +47,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 801680,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 801680,
+	color = "red",
 	icon = 801680,
 	last_effect = ""
 }

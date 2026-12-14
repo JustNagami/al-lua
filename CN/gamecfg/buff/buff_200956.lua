@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024威奇塔meta 狂战士之血",
 	time = 0,
+	name = "2024威奇塔meta 狂战士之血",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -15,10 +15,10 @@ return {
 				"onHPRatioUpdate"
 			},
 			arg_list = {
-				maxHPRatio = 0.05,
+				countType = 200956,
 				keep = true,
 				countTarget = 1,
-				countType = 200956
+				maxHPRatio = 0.05
 			}
 		},
 		{

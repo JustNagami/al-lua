@@ -25,8 +25,8 @@ function var_0_0.register(arg_1_0)
 				var_2_2 = CommanderManualPage.New(var_2_0[iter_2_3], arg_1_0.topFinishedTaskIds, true)
 			else
 				var_2_2 = CommanderManualPage.New({
-					award = 0,
 					pt = 0,
+					award = 0,
 					id = iter_2_3,
 					finished_task_ids = {}
 				}, arg_1_0.topFinishedTaskIds, false)

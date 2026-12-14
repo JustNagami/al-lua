@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "OUXIANGDASHIRICHANG4",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "OUXIANGDASHIRICHANG4",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"响彻碧海的偶像之歌-日常篇\n\n<size=45>四 关于休息和游戏</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "港区·重樱生活区",
 			side = 2,
 			bgName = "bg_story_room",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "idom-Tender",
+			say = "港区·重樱生活区",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -53,11 +53,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_room",
-			actor = 10700070,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10700070,
 			nameColor = "#a9f548",
 			say = "嘿！呀！哼！还没完~！",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -68,8 +68,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -94,11 +94,11 @@ return {
 			}
 		},
 		{
-			actor = 301010,
 			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 301010,
+			nameColor = "#a9f548",
 			say = "啊啊啊啊~！不要老盯着我打啦！",
 			typewriter = {
 				speed = 0.05,
@@ -110,8 +110,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -120,13 +120,13 @@ return {
 			}
 		},
 		{
-			actor = 10700060,
 			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "嗯哼哼~趁着所有人聚在一起……看我的必杀！究极燃烧拳！",
 			hidePaintEquip = true,
+			actor = 10700060,
+			nameColor = "#a9f548",
+			say = "嗯哼哼~趁着所有人聚在一起……看我的必杀！究极燃烧拳！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -140,11 +140,11 @@ return {
 			expression = 3,
 			side = 0,
 			bgName = "bg_story_room",
-			actor = 10700070,
-			dir = 1,
-			actorName = "双海真美·{namecode:6}·{namecode:2}",
 			hideOther = true,
+			dir = 1,
 			nameColor = "#a9f548",
+			actor = 10700070,
+			actorName = "双海真美·{namecode:6}·{namecode:2}",
 			say = "啊——！",
 			dialogShake = {
 				speed = 0.08,
@@ -175,13 +175,13 @@ return {
 			}
 		},
 		{
-			actor = 10700060,
 			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "耶~胜利是亚美的~！",
 			hidePaintEquip = true,
+			actor = 10700060,
+			nameColor = "#a9f548",
+			say = "耶~胜利是亚美的~！",
 			effects = {
 				{
 					active = true,
@@ -198,8 +198,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -208,13 +208,13 @@ return {
 			}
 		},
 		{
-			actor = 301050,
 			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "唔…输了…亚美、真美，都很擅长玩游戏…的说。",
 			hidePaintEquip = true,
+			actor = 301050,
+			nameColor = "#a9f548",
+			say = "唔…输了…亚美、真美，都很擅长玩游戏…的说。",
 			effects = {
 				{
 					active = false,
@@ -234,11 +234,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_room",
-			actor = 10700070,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10700070,
 			nameColor = "#a9f548",
 			say = "毕竟在那边也经常玩游戏嘛~♪这边也有这么多好玩的游戏真是太棒了~还能像这样和大家一起玩~",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -268,11 +268,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_room",
-			actor = 10700070,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10700070,
 			nameColor = "#a9f548",
 			say = "嗯~…要不玩这个？",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -299,13 +299,13 @@ return {
 			}
 		},
 		{
-			actor = 10700060,
 			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "现在放弃还为时过早！！…锵锵！",
 			hidePaintEquip = true,
+			actor = 10700060,
+			nameColor = "#a9f548",
+			say = "现在放弃还为时过早！！…锵锵！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -322,11 +322,11 @@ return {
 			}
 		},
 		{
-			actor = 301010,
 			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 301010,
+			nameColor = "#a9f548",
 			say = "四根一次性筷子…？这是要…？",
 			effects = {
 				{
@@ -344,13 +344,13 @@ return {
 			}
 		},
 		{
-			actor = 10700060,
 			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "来抽签吧，抽签！我们分成两队进行比赛，赢下两局比赛的团队取得胜利！这样就能大家一起玩啦！",
 			hidePaintEquip = true,
+			actor = 10700060,
+			nameColor = "#a9f548",
+			say = "来抽签吧，抽签！我们分成两队进行比赛，赢下两局比赛的团队取得胜利！这样就能大家一起玩啦！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -377,13 +377,13 @@ return {
 			}
 		},
 		{
-			actor = 10700060,
 			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "…大家都选好了吗？那就一口气抽出来…一、二~！",
 			hidePaintEquip = true,
+			actor = 10700060,
+			nameColor = "#a9f548",
+			say = "…大家都选好了吗？那就一口气抽出来…一、二~！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -397,12 +397,12 @@ return {
 			expression = 1,
 			side = 0,
 			bgName = "bg_story_room",
-			hideOther = true,
-			dir = 1,
-			actorName = "双海亚美·{namecode:6}",
-			hidePaintEquip = true,
 			actor = 10700060,
+			dir = 1,
+			hideOther = true,
 			nameColor = "#a9f548",
+			hidePaintEquip = true,
+			actorName = "双海亚美·{namecode:6}",
 			say = "A队！",
 			effects = {
 				{
@@ -431,12 +431,12 @@ return {
 			expression = 2,
 			side = 0,
 			bgName = "bg_story_room",
-			hideOther = true,
-			dir = 1,
-			actorName = "双海真美·{namecode:2}",
-			hidePaintEquip = true,
 			actor = 10700070,
+			dir = 1,
 			nameColor = "#a9f548",
+			hidePaintEquip = true,
+			hideOther = true,
+			actorName = "双海真美·{namecode:2}",
 			say = "B队！",
 			subActors = {
 				{
@@ -459,11 +459,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_room",
-			actor = 10700070,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10700070,
 			nameColor = "#a9f548",
 			say = "好！真美和{namecode:2}亲一队呢！请多指教~！",
-			hidePaintEquip = true,
 			effects = {
 				{
 					active = false,
@@ -496,13 +496,13 @@ return {
 			}
 		},
 		{
-			actor = 10700060,
 			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "放马过来吧！我们可不会轻易地输给你们哦！对吧，{namecode:6}亲？",
 			hidePaintEquip = true,
+			actor = 10700060,
+			nameColor = "#a9f548",
+			say = "放马过来吧！我们可不会轻易地输给你们哦！对吧，{namecode:6}亲？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -532,11 +532,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_room",
-			actor = 10700070,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10700070,
 			nameColor = "#a9f548",
 			say = "我来我来！B队~真美出战~！…那就~~游戏开始！",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -547,8 +547,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -576,11 +576,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_room",
-			actor = 10700070,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10700070,
 			nameColor = "#a9f548",
 			say = "右~右~左~♪哼哼，这首歌有点意思~",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -610,11 +610,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_room",
-			actor = 10700070,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10700070,
 			nameColor = "#a9f548",
 			say = "B队一胜~！{namecode:2}亲，耶！",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -625,11 +625,11 @@ return {
 			}
 		},
 		{
-			actor = 301050,
 			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 301050,
+			nameColor = "#a9f548",
 			say = "不甘心…的说…亚美，接下来就交给你了。",
 			typewriter = {
 				speed = 0.05,
@@ -641,8 +641,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.3,
 					x = 45,
@@ -651,13 +651,13 @@ return {
 			}
 		},
 		{
-			actor = 10700060,
 			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "交给我吧！亚美一定会阻止B队继续胜利的！",
 			hidePaintEquip = true,
+			actor = 10700060,
+			nameColor = "#a9f548",
+			say = "交给我吧！亚美一定会阻止B队继续胜利的！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -668,8 +668,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -697,11 +697,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_room",
-			actor = 10700060,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10700060,
 			nameColor = "#a9f548",
 			say = "上~下~♪好~特殊奖励时间！右连打！",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -712,11 +712,11 @@ return {
 			}
 		},
 		{
-			actor = 301010,
 			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 301010,
+			nameColor = "#a9f548",
 			say = "上、下、左……奇怪，搞错了吗？啊啊啊~要跟不上了！",
 			typewriter = {
 				speed = 0.05,
@@ -728,8 +728,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0.1,
 					dur = 0.15,
 					x = 45,
@@ -754,13 +754,13 @@ return {
 			}
 		},
 		{
-			actor = 301010,
 			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "本来还挺有自信来着~……咦？这样一来…岂不是平局？",
 			hidePaintEquip = true,
+			actor = 301010,
+			nameColor = "#a9f548",
+			say = "本来还挺有自信来着~……咦？这样一来…岂不是平局？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -787,13 +787,13 @@ return {
 			}
 		},
 		{
-			actor = 10700070,
 			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "这就是经验的差距哦……虽然只是险胜而已啦。{namecode:6}玩游戏真的好厉害！",
 			hidePaintEquip = true,
+			actor = 10700070,
+			nameColor = "#a9f548",
+			say = "这就是经验的差距哦……虽然只是险胜而已啦。{namecode:6}玩游戏真的好厉害！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -804,8 +804,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -814,13 +814,13 @@ return {
 			}
 		},
 		{
-			actor = 10700060,
 			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "是啊是啊♪{namecode:2}亲也玩得很投入呢，亚美都忍不住要跟着跳起舞来了~",
 			hidePaintEquip = true,
+			actor = 10700060,
+			nameColor = "#a9f548",
+			say = "是啊是啊♪{namecode:2}亲也玩得很投入呢，亚美都忍不住要跟着跳起舞来了~",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -834,11 +834,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_room",
-			actor = 10700070,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10700070,
 			nameColor = "#a9f548",
 			say = "就是就是！{namecode:2}亲{namecode:2}亲，来和真美对战一局吧？",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -852,11 +852,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_room",
-			actor = 10700060,
 			dir = 1,
+			hidePaintEquip = true,
+			actor = 10700060,
 			nameColor = "#a9f548",
 			say = "亚美也想和{namecode:6}亲对战！我们再比一场怎么样？",
-			hidePaintEquip = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -867,11 +867,11 @@ return {
 			}
 		},
 		{
-			actor = 301010,
 			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 301010,
+			nameColor = "#a9f548",
 			say = "好！我已经熟悉这个游戏了！不会再像刚才那样输掉了！",
 			typewriter = {
 				speed = 0.05,
@@ -883,8 +883,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -909,15 +909,15 @@ return {
 			}
 		},
 		{
-			hideOther = true,
+			nameColor = "#a9f548",
 			side = 0,
 			bgName = "bg_story_room",
-			actorName = "双海亚美·双海真美",
+			actor = 10700070,
 			dir = 1,
 			blackBg = true,
 			hidePaintEquip = true,
-			actor = 10700070,
-			nameColor = "#a9f548",
+			hideOther = true,
+			actorName = "双海亚美·双海真美",
 			say = "嗯哼哼~放马过来吧！",
 			subActors = {
 				{
@@ -938,8 +938,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

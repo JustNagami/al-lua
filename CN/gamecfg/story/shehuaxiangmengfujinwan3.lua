@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"奢华！享梦！浮金湾！\n\n<size=45>云端的水光</size>",
@@ -17,22 +17,22 @@ return {
 			}
 		},
 		{
-			actor = 201355,
-			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = "login",
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "指、指挥官……你来了……！",
 			bgm = "story-richang-light",
+			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = "login",
+			say = "指、指挥官……你来了……！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,14 +44,14 @@ return {
 			}
 		},
 		{
-			actor = 201355,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201355,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "收到雅努斯的邀约，我来到了这处位于穹顶酒店顶层的泳池，午后的风掠过云端，掀起池水细微的涟漪。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -62,14 +62,14 @@ return {
 			}
 		},
 		{
-			actor = 201355,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201355,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "雅努斯并没有如想象中那样在水中嬉戏，而是蜷在一旁的躺椅上，紧紧搂着一只靠枕，目光怯怯地望向泳池边缘——",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -80,14 +80,14 @@ return {
 			}
 		},
 		{
-			actor = 201355,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "那里与天空几乎相接，栏杆外便是绵延至远方的海岸线与繁华的城市。",
 			hideRecordIco = true,
+			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "那里与天空几乎相接，栏杆外便是绵延至远方的海岸线与繁华的城市。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -101,10 +101,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_660",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "这里的视野很开阔呢。雅努斯，要一起看看吗？",
 			typewriter = {
@@ -120,10 +120,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "……呜，那、那个……",
 			typewriter = {
 				speed = 0.05,
@@ -157,10 +157,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "对、对不起……其实从刚才开始，雅努斯就一直不敢从躺椅上坐起来……",
 			typewriter = {
 				speed = 0.05,
@@ -175,10 +175,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "风好大……一松开枕头，雅努斯就感觉要被吹飞了……",
 			typewriter = {
 				speed = 0.05,
@@ -193,10 +193,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "对不起，指挥官……！",
 			typewriter = {
 				speed = 0.05,
@@ -211,10 +211,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "明明是雅努斯邀请指挥官来的……却连走到水边都做不到……",
 			typewriter = {
 				speed = 0.05,
@@ -229,8 +229,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_660",
-			withoutActorName = true,
 			dir = 1,
+			withoutActorName = true,
 			hideRecordIco = true,
 			actor = 201355,
 			nameColor = "#A9F548FF",
@@ -250,10 +250,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_660",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "没关系的，雅努斯。",
 			typewriter = {
@@ -285,14 +285,14 @@ return {
 			}
 		},
 		{
-			actor = 201355,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "她的掌心渗出细密的汗，身体止不住地发抖，像一只受惊的小猫。",
 			hideRecordIco = true,
+			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "她的掌心渗出细密的汗，身体止不住地发抖，像一只受惊的小猫。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -306,10 +306,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_660",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "别担心，有我抓住你，你不会有危险的。",
 			typewriter = {
@@ -322,14 +322,14 @@ return {
 			}
 		},
 		{
-			actor = 201355,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "我慢慢将她五指收拢，握入掌心。另一只手抚过她的额发，为她拭去汗珠。",
 			hideRecordIco = true,
+			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "我慢慢将她五指收拢，握入掌心。另一只手抚过她的额发，为她拭去汗珠。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -340,14 +340,14 @@ return {
 			}
 		},
 		{
-			actor = 201355,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "雅努斯身体仍有些僵硬，却乖巧地任由我引导，只是睫毛不时轻颤。",
 			hideRecordIco = true,
+			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "雅努斯身体仍有些僵硬，却乖巧地任由我引导，只是睫毛不时轻颤。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -362,10 +362,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_660",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "闭上眼睛，雅努斯。只感受风的声音，和我手心的温度就好。",
 			typewriter = {
@@ -381,10 +381,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "嗯……指挥官的手，好温暖……",
 			typewriter = {
 				speed = 0.05,
@@ -400,10 +400,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_660",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "来，跟着我一起深呼吸——吸气……慢慢吐气……",
 			typewriter = {
@@ -457,10 +457,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "呼……雅努斯好像……没有那么害怕了……",
 			typewriter = {
 				speed = 0.05,
@@ -476,10 +476,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_660",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "要不要试着，慢慢地在水池边走走？",
 			typewriter = {
@@ -496,10 +496,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_660",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "不想睁开眼睛也没关系，我会一直牵着你。",
 			typewriter = {
@@ -515,10 +515,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "好的……我相信指挥官……！",
 			typewriter = {
 				speed = 0.05,
@@ -591,10 +591,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_660",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 201355,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = "touch2",
 			say = "接下来，我会松开手——但只有一瞬间。别怕，我就在你身前。",
 			typewriter = {
@@ -610,10 +610,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "好的……雅努斯，不害怕……雅努斯，可以做到的……",
 			typewriter = {
 				speed = 0.05,
@@ -628,10 +628,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "只要有指挥官在身边，雅努斯，就能够得到勇气……！",
 			typewriter = {
 				speed = 0.05,
@@ -665,10 +665,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "云朵……就在手边呢！还有远处的海，亮晶晶的……雅努斯真的……做到了……！",
 			typewriter = {
 				speed = 0.05,
@@ -702,10 +702,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "能和指挥官一起，欣赏这么美的景色，雅努斯，真的很开心……！所以……",
 			typewriter = {
 				speed = 0.05,
@@ -720,10 +720,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_660",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201355,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "指挥官，可以就这样，和雅努斯多待一会吗……？一会会，就好……",
 			typewriter = {
 				speed = 0.05,

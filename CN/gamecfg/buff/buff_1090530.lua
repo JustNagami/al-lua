@@ -73,12 +73,12 @@ return {
 	desc_get = "提高舰队中所有先锋5.0%(满级15.0%)炮击属性，同类指挥技能无法同时生效",
 	name = "炮术指挥·先锋·伦敦",
 	init_effect = "",
+	id = 1090530,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "提高舰队中所有先锋$1炮击属性，同类指挥技能无法同时生效",
 	stack = 1,
-	id = 1090530,
+	color = "yellow",
 	icon = 1000,
 	last_effect = ""
 }

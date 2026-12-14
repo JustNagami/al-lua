@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"奢华！享梦！浮金湾！\n\n<size=45>水畔的夕暮私语</size>",
@@ -17,20 +17,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_164",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "在夕阳的余晖中，忙碌了一天的我靠在泳池边缘，任由冰凉的池水包裹着身体。",
+			bgName = "star_level_bg_164",
 			bgm = "story-villaisland-light",
+			say = "在夕阳的余晖中，忙碌了一天的我靠在泳池边缘，任由冰凉的池水包裹着身体。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -68,11 +68,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "抓到你了哦，我可爱的人类……「你终究，是逃不掉的~」",
@@ -82,11 +82,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "独自一人沉浸在思绪里……是在享受这难得的孤独吗？",
@@ -96,11 +96,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "「真不乖呢，竟然试图抛下我们。」",
@@ -146,10 +146,10 @@ return {
 			bgName = "star_level_bg_164",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402074,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "{namecode:448:埃姆登}？你是从什么时候……",
 			typewriter = {
@@ -158,11 +158,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "呵呵~从你踏入池水，将身心毫无防备地交给这方天地的那一刻起……",
@@ -172,11 +172,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "「我们……就一直在看着你呢~」",
@@ -252,10 +252,10 @@ return {
 			bgName = "star_level_bg_164",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402074,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "我……",
 			typewriter = {
@@ -345,10 +345,10 @@ return {
 			bgName = "star_level_bg_164",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 402074,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "{namecode:448:埃姆登}……",
 			typewriter = {
@@ -448,11 +448,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "很温暖吧？这份将你彻底包裹起来的感觉……「再也……无处可逃了呢。」",
@@ -523,11 +523,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "来吧，我可爱的人类……「让我们一同……」",
@@ -537,11 +537,11 @@ return {
 			}
 		},
 		{
-			actor = 402074,
 			side = 2,
 			bgName = "star_level_bg_164",
 			spine = true,
 			dir = 1,
+			actor = 402074,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "沉沦吧……「沉沦吧……」",

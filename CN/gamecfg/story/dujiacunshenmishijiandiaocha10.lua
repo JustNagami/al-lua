@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DUJIACUNSHENMISHIJIANDIAOCHA10",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DUJIACUNSHENMISHIJIANDIAOCHA10",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"度假村神秘事件调查\n\n<size=45>番外篇：于演出开始之前</size>",
@@ -17,40 +17,40 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "这是在正式演出开始前发生的，某一幕故事的后续——",
+			nameColor = "#A9F548FF",
+			bgm = "stopbgm",
 			hidePaintObj = true,
 			blackBg = true,
-			bgm = "stopbgm",
+			say = "这是在正式演出开始前发生的，某一幕故事的后续——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_517",
+			bgm = "battle-xinnong-image",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "温泉度假村·？？？",
-			bgm = "battle-xinnong-image",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "食梦貘",
+			side = 2,
 			bgName = "star_level_bg_517",
 			factiontag = "现在是剧团长zzz",
 			nameColor = "#A9F548FF",
@@ -79,8 +79,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "食梦貘",
+			side = 2,
 			bgName = "star_level_bg_517",
 			factiontag = "现在是剧团长zzz",
 			nameColor = "#A9F548FF",
@@ -100,8 +100,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "食梦貘",
+			side = 2,
 			bgName = "star_level_bg_517",
 			factiontag = "现在是剧团长zzz",
 			nameColor = "#A9F548FF",
@@ -157,8 +157,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			hidePaintObj = true,
 			say = "虽然是笑着说出了自己的疑问，然而妖怪剧团的团长——食梦貘并没有从对方的话语中感觉到任何笑意。",
@@ -168,8 +168,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_517",
 			hidePaintObj = true,
 			say = "强烈的压迫感席卷了它的全身。",
@@ -179,8 +179,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "食梦貘",
+			side = 2,
 			bgName = "star_level_bg_517",
 			factiontag = "现在是剧团长zzz",
 			nameColor = "#A9F548FF",
@@ -200,8 +200,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "食梦貘",
+			side = 2,
 			bgName = "star_level_bg_517",
 			factiontag = "现在是剧团长zzz",
 			nameColor = "#A9F548FF",
@@ -239,8 +239,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "食梦貘",
+			side = 2,
 			bgName = "star_level_bg_517",
 			factiontag = "现在是剧团长zzz",
 			nameColor = "#A9F548FF",
@@ -260,8 +260,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "食梦貘",
+			side = 2,
 			bgName = "star_level_bg_517",
 			factiontag = "现在是剧团长zzz",
 			nameColor = "#A9F548FF",
@@ -299,8 +299,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "食梦貘",
+			side = 2,
 			bgName = "star_level_bg_517",
 			factiontag = "现在是剧团长zzz",
 			nameColor = "#A9F548FF",
@@ -320,11 +320,11 @@ return {
 			}
 		},
 		{
-			actor = 307080,
 			side = 2,
 			bgName = "star_level_bg_517",
 			factiontag = "蝶海梦花",
 			dir = 1,
+			actor = 307080,
 			nameColor = "#A9F548FF",
 			say = "夏日与妖怪剧团……呵呵，倒是不错的组合。指挥官与同伴们一定会喜欢的。",
 			painting = {

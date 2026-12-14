@@ -4,21 +4,21 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			NextIcon = 1,
 			side = 2,
 			bgName = "star_level_bg_495",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "几分钟前，这里还是东城区主干道上最热闹的一段商业街。",
+			NextIcon = 1,
 			bgm = "battle-visioncity-1",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "几分钟前，这里还是东城区主干道上最热闹的一段商业街。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -26,8 +26,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -38,8 +38,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -55,11 +55,11 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "幽影行动员",
 			dir = 1,
-			NextIcon = 1,
-			actor = 900557,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			say = "这里已经和外面的商业街不是一回事了，规则、距离、方向感……都会被扭曲。",
+			actor = 900557,
+			NextIcon = 1,
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -73,10 +73,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_495",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "导航已经受影响了。",
 			typewriter = {
 				speed = 0.05,
@@ -84,13 +84,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "新手行动员",
 			dir = 1,
 			actor = 231211,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "那……我们现在要做什么？",
 			typewriter = {
@@ -99,15 +99,15 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			say = "当然是寻找并收容幽影。",
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "幽影行动员",
 			dir = 1,
-			actor = 900557,
 			nameColor = "#A9F548FF",
+			actor = 900557,
+			NextIcon = 1,
 			hidePaintObj = true,
-			say = "当然是寻找并收容幽影。",
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -121,10 +121,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_495",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "虎，能感知到前面的情况么？",
 			typewriter = {
 				speed = 0.05,
@@ -135,10 +135,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_495",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 202380,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "嗯……异常空间深处有好几道不和谐的声音。",
 			typewriter = {
@@ -150,10 +150,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_495",
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			actor = 202380,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "嘈杂的争吵声……激烈的战斗……",
 			typewriter = {
@@ -167,9 +167,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "幽影",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "真是一场叫人不悦的混乱演出，无法分辨那些声音到底属于人类还是幽影。",
 			typewriter = {
@@ -183,9 +183,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "幽影",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "……等等。",
 			typewriter = {
@@ -194,8 +194,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -211,9 +211,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "幽影",
 			dir = 1,
-			NextIcon = 1,
-			actor = 202380,
 			nameColor = "#A9F548FF",
+			actor = 202380,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "一阵急促的旋律……离我们越来越近了。",
 			typewriter = {
@@ -224,12 +224,12 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_495",
 			factiontag = "无辜的受害者",
 			dir = 1,
-			NextIcon = 1,
-			actor = 401140,
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_495",
+			actor = 401140,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "哈……哈啊……我、我逃出来了吗，从那些幽影的掌控中……",
 			typewriter = {
@@ -237,17 +237,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -260,9 +260,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "无辜的受害者",
 			dir = 1,
-			NextIcon = 1,
-			actor = 401140,
 			nameColor = "#A9F548FF",
+			actor = 401140,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "但为什么……总感觉背后有什么在监视着……",
 			typewriter = {
@@ -271,8 +271,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -283,14 +283,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#FF9B93",
+			actorName = "？？？",
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "幽影",
 			dir = 1,
-			NextIcon = 1,
+			nameColor = "#FF9B93",
 			actor = 900560,
-			actorName = "？？？",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "「…………#&……」",
 			typewriter = {
@@ -304,9 +304,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "无辜的受害者",
 			dir = 1,
-			NextIcon = 1,
-			actor = 401140,
 			nameColor = "#A9F548FF",
+			actor = 401140,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "呜……哇啊？！！绊、绊到了……",
 			typewriter = {
@@ -315,8 +315,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -332,9 +332,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "无辜的受害者",
 			dir = 1,
-			NextIcon = 1,
-			actor = 401140,
 			nameColor = "#A9F548FF",
+			actor = 401140,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "不、不要过来……！",
 			typewriter = {
@@ -348,9 +348,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "新手行动员",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "到此为止——！",
 			typewriter = {
@@ -364,8 +364,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -376,8 +376,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -393,9 +393,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "新手行动员",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "行动员标枪，第一次正式执行任务……啊，敌人跑了，我们要追击吗？！",
 			typewriter = {
@@ -409,11 +409,11 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "幽影行动员",
 			dir = 1,
-			NextIcon = 1,
-			actor = 900557,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
 			say = "别急，说不定是陷阱。",
+			actor = 900557,
+			NextIcon = 1,
+			hidePaintObj = true,
 			actorPosition = {
 				x = -200,
 				y = 0
@@ -429,9 +429,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "无辜的受害者",
 			dir = 1,
-			NextIcon = 1,
-			actor = 401140,
 			nameColor = "#A9F548FF",
+			actor = 401140,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "……好厉害……",
 			typewriter = {
@@ -440,13 +440,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "新手行动员",
 			dir = 1,
 			actor = 231211,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "指挥官，找到幸存者了！",
 			typewriter = {
@@ -455,13 +455,13 @@ return {
 			}
 		},
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "新手行动员",
 			dir = 1,
 			actor = 231211,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "现在没事了，我们是来救你的哦！啊……你膝盖都摔破了，我扶你起来吧？",
 			typewriter = {
@@ -475,9 +475,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "无辜的受害者",
 			dir = 1,
-			NextIcon = 1,
-			actor = 401140,
 			nameColor = "#A9F548FF",
+			actor = 401140,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "谢谢……那个……你是，列车上的那个姐姐吗……？",
 			typewriter = {
@@ -491,9 +491,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "新手行动员",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "咦？欸……",
 			typewriter = {
@@ -502,28 +502,28 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_170",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "前往新纪元NO.7的列车上——坐在另一侧单人座上的少女怯生生地举起手中的《都市生存指南》。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -542,9 +542,9 @@ return {
 			bgName = "star_level_bg_170",
 			factiontag = "乘客",
 			dir = 1,
-			NextIcon = 1,
-			actor = 401140,
 			nameColor = "#A9F548FF",
+			actor = 401140,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "比起这个……我感觉还是“幽影”更恐怖一些……",
 			typewriter = {
@@ -555,12 +555,12 @@ return {
 		{
 			expression = 8,
 			side = 2,
-			bgName = "star_level_bg_495",
 			factiontag = "新手行动员",
 			dir = 1,
-			NextIcon = 1,
-			actor = 231211,
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_495",
+			actor = 231211,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "啊，是你呀！嘿嘿，你竟然能认得出来……我这副样子是不是变化有点大？",
 			typewriter = {
@@ -568,17 +568,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -597,9 +597,9 @@ return {
 			bgName = "star_level_bg_495",
 			factiontag = "无辜的受害者",
 			dir = 1,
-			NextIcon = 1,
-			actor = 401140,
 			nameColor = "#A9F548FF",
+			actor = 401140,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "嗯……！变化很大！感觉非常可靠呢~",
 			typewriter = {
@@ -614,8 +614,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -629,10 +629,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_495",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（……看来这次的异常，也和那起案件有关。）",
 			typewriter = {
 				speed = 0.05,
@@ -640,8 +640,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -653,8 +653,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -665,8 +665,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -681,10 +681,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "幽影",
-			actorName = "？？？？",
-			NextIcon = 1,
-			actor = 403143,
 			nameColor = "#FF9B93",
+			actorName = "？？？？",
+			actor = 403143,
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "不可以……再往前了哦~",
 			typewriter = {

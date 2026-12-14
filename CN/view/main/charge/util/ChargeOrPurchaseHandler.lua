@@ -66,9 +66,9 @@ function var_0_0.PurchaseItem(arg_9_0, arg_9_1)
 
 	local var_9_1 = Item.getConfigData(var_9_0.id)
 	local var_9_2 = {
-		isMonthCard = false,
-		isChargeType = false,
 		isLocalPrice = false,
+		isChargeType = false,
+		isMonthCard = false,
 		commodity = arg_9_1,
 		icon = var_9_1.icon,
 		name = var_9_1.name,

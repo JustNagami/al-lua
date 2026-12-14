@@ -9,8 +9,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = 23,
-					number = -0.2
+					number = -0.2,
+					type = 23
 				}
 			}
 		}
@@ -24,8 +24,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = 23,
-					number = -0.222
+					number = -0.222,
+					type = 23
 				}
 			}
 		}
@@ -39,8 +39,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = 23,
-					number = -0.244
+					number = -0.244,
+					type = 23
 				}
 			}
 		}
@@ -54,8 +54,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = 23,
-					number = -0.266
+					number = -0.266,
+					type = 23
 				}
 			}
 		}
@@ -69,8 +69,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = 23,
-					number = -0.288
+					number = -0.288,
+					type = 23
 				}
 			}
 		}
@@ -84,8 +84,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = 23,
-					number = -0.31
+					number = -0.31,
+					type = 23
 				}
 			}
 		}
@@ -99,8 +99,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = 23,
-					number = -0.332
+					number = -0.332,
+					type = 23
 				}
 			}
 		}
@@ -114,8 +114,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = 23,
-					number = -0.354
+					number = -0.354,
+					type = 23
 				}
 			}
 		}
@@ -129,8 +129,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = 23,
-					number = -0.376
+					number = -0.376,
+					type = 23
 				}
 			}
 		}
@@ -144,15 +144,15 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					type = 23,
-					number = -0.4
+					number = -0.4,
+					type = 23
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
+	name = "",
+	init_effect = "",
 	picture = "",
 	desc = "准备速度提高",
 	stack = 1,

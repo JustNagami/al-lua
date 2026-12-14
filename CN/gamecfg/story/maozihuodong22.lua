@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "MAOZIHUODONG22",
-	once = true,
 	fadeType = 1,
+	once = true,
+	id = "MAOZIHUODONG22",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 705010,
 			side = 2,
 			bgName = "bg_cccp_7",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "啊哈哈哈哈！比表面看起来能打嘛！白鹰的驱——",
 			bgm = "bgm-cccp",
+			actor = 705010,
+			nameColor = "#a9f548",
+			say = "啊哈哈哈哈！比表面看起来能打嘛！白鹰的驱——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -27,8 +27,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_cccp_7",
-			actor = 107030,
 			dir = 1,
+			actor = 107030,
 			nameColor = "#a9f548",
 			say = "航空母舰！哼，你们也不错啦！北方联合舰队现在的实力确实是让人刮目相看啊…",
 			typewriter = {
@@ -60,8 +60,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_cccp_7",
-			actor = 107070,
 			dir = 1,
+			actor = 107070,
 			nameColor = "#a9f548",
 			say = "指挥官的下一步作战内容有定下来么？",
 			typewriter = {
@@ -77,8 +77,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_cccp_7",
-			actor = 701030,
 			dir = 1,
+			actor = 701030,
 			nameColor = "#a9f548",
 			say = "啊哈哈……指挥官同志打算与白鹰的各位会合以后，再决定下一步的作战呢。",
 			typewriter = {
@@ -174,8 +174,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_cccp_7",
-			actor = 705010,
 			dir = 1,
+			actor = 705010,
 			nameColor = "#a9f548",
 			say = "？怎么了，基洛夫",
 			typewriter = {

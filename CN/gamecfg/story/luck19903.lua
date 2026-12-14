@@ -1,15 +1,15 @@
 return {
-	id = "LUCK19903",
 	mode = 2,
-	fadein = 1.5,
 	once = true,
+	id = "LUCK19903",
+	fadein = 1.5,
 	scripts = {
 		{
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 199030,
 			dir = 1,
+			actor = 199030,
 			say = "安克雷奇……充满力量……！老师……谢谢……！",
 			typewriter = {
 				speed = 0.05,
@@ -39,8 +39,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 199030,
 			dir = 1,
+			actor = 199030,
 			say = "坏家伙……不害怕，老师……不用怕……！",
 			typewriter = {
 				speed = 0.05,
@@ -70,8 +70,8 @@ return {
 			expression = 8,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 199030,
 			dir = 1,
+			actor = 199030,
 			say = "安克雷奇，老师……一直在一起……！",
 			typewriter = {
 				speed = 0.05,

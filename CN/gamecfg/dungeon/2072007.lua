@@ -3,8 +3,8 @@ return {
 	stages = {
 		{
 			stageIndex = 1,
-			backGroundStageID = 1,
 			timeCount = 180,
+			backGroundStageID = 1,
 			totalArea = {
 				-70,
 				20,
@@ -95,8 +95,8 @@ return {
 							interval = 4,
 							onceNumber = 5,
 							formation = 10006,
-							delay = 0,
 							templateID = 3218086,
+							delay = 0,
 							totalNumber = 15,
 							weaponID = {
 								3218091

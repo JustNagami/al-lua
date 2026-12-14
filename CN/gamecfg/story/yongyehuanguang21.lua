@@ -1,15 +1,15 @@
 return {
-	id = "YONGYEHUANGUANG21",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "YONGYEHUANGUANG21",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
-			side = 2,
-			bgm = "xinnong-4",
 			say = "巴伦支海·皇家护航舰队",
+			side = 2,
+			dir = 1,
+			bgm = "xinnong-4",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -38,8 +38,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202270,
 			dir = 1,
+			actor = 202270,
 			say = "唔…先是“所有军舰立刻掉头向西方前进”。",
 			typewriter = {
 				speed = 0.05,
@@ -54,8 +54,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 207010,
 			dir = 1,
+			actor = 207010,
 			say = "然后是——“鉴于铁血主力舰队的威胁，运输船团应该分散前往北方联合的港口”…",
 			typewriter = {
 				speed = 0.05,
@@ -70,8 +70,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202270,
 			dir = 1,
+			actor = 202270,
 			say = "最后是…“解散船团”？",
 			typewriter = {
 				speed = 0.05,
@@ -116,8 +116,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202270,
 			dir = 1,
+			actor = 202270,
 			say = "天上的极光已经开始变成更亮的紫色了…果然强烈的极光总是会伴随着通讯干扰么…",
 			typewriter = {
 				speed = 0.05,
@@ -162,8 +162,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202270,
 			dir = 1,
+			actor = 202270,
 			say = "不管周围还有没有铁血的狼群在水下游弋，至少铁血的飞机肯定不可能放船团平安通过。",
 			typewriter = {
 				speed = 0.05,
@@ -178,8 +178,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202270,
 			dir = 1,
+			actor = 202270,
 			say = "最重要的，是这几次命令…怎么看都不太对劲呢。",
 			typewriter = {
 				speed = 0.05,
@@ -209,8 +209,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 207010,
 			dir = 1,
+			actor = 207010,
 			say = "不论如何，命令就是命令。遵从命令就要立刻返航，继续护送运输船就是违抗命令。",
 			typewriter = {
 				speed = 0.05,
@@ -225,8 +225,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 207010,
 			dir = 1,
+			actor = 207010,
 			say = "鉴于命令内容毫无逻辑，现在又无法与司令部取得通畅联系，为了避免出现不可挽回的后果，让我们投票决定吧！",
 			typewriter = {
 				speed = 0.05,
@@ -241,8 +241,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202270,
 			dir = 1,
+			actor = 202270,
 			say = "我相信不论出现什么情况，陛下都是不可能下出这种命令来的。一定是哪个环节出现了差错…",
 			typewriter = {
 				speed = 0.05,
@@ -272,8 +272,8 @@ return {
 			expression = 5,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 207010,
 			dir = 1,
+			actor = 207010,
 			say = "...我也是这么打算的，看来大家的想法是一致的呢。不管之后会受到什么处分，至少我们接下来要做的事已经很明显了...",
 			typewriter = {
 				speed = 0.05,
@@ -288,8 +288,8 @@ return {
 			expression = 5,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202270,
 			dir = 1,
+			actor = 202270,
 			say = "阵型不变，航线不变，继续护送船团向北方联合前进！对吧~？",
 			typewriter = {
 				speed = 0.05,
@@ -301,11 +301,11 @@ return {
 			}
 		},
 		{
-			actor = 202170,
 			nameColor = "#a9f548",
 			side = 0,
-			hideOther = true,
+			actor = 202170,
 			dir = 1,
+			hideOther = true,
 			actorName = "牙买加&鹰",
 			say = "嗯！",
 			subActors = {

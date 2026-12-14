@@ -12,9 +12,9 @@ return {
 			style = {
 				text = "点击生活区",
 				mode = 4,
-				dir = 1,
 				char = "char",
 				posY = -383,
+				dir = 1,
 				posX = -72,
 				uiset = {}
 			},
@@ -34,15 +34,15 @@ return {
 			style = {
 				text = "点击宿舍计划",
 				mode = 4,
-				dir = 1,
 				char = "char",
 				posY = -326,
+				dir = 1,
 				posX = 338,
 				uiset = {}
 			},
 			ui = {
-				path = "OverlayCamera/Overlay/UIMain/MainLiveAreaUI(Clone)/dorm_btn",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "OverlayCamera/Overlay/UIMain/MainLiveAreaUI(Clone)/dorm_btn"
 			}
 		},
 		{
@@ -51,15 +51,15 @@ return {
 			style = {
 				text = "点击宿舍",
 				mode = 4,
-				dir = 1,
 				char = "char",
 				posY = -136,
+				dir = 1,
 				posX = 238,
 				uiset = {}
 			},
 			ui = {
-				path = "UICamera/Canvas/UIMain/SelectDorm3DUI(Clone)/Map/floor_1/Tianlangxing",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "UICamera/Canvas/UIMain/SelectDorm3DUI(Clone)/Map/floor_1/Tianlangxing"
 			}
 		},
 		{
@@ -68,15 +68,15 @@ return {
 			style = {
 				text = "下载所需资源后即可进入对应角色宿舍",
 				mode = 4,
-				dir = 1,
 				char = "char",
 				posY = -135,
+				dir = 1,
 				posX = 0,
 				uiset = {
 					{
+						pathIndex = -1,
 						lineMode = 1,
-						path = "UICamera/Canvas/UIMain/SelectDorm3DUI(Clone)/Map/tip/window",
-						pathIndex = -1
+						path = "UICamera/Canvas/UIMain/SelectDorm3DUI(Clone)/Map/tip/window"
 					}
 				}
 			}

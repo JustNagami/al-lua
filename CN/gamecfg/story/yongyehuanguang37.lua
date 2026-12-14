@@ -1,16 +1,16 @@
 return {
-	id = "YONGYEHUANGUANG37",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "YONGYEHUANGUANG37",
 	fadein = 1.5,
 	scripts = {
 		{
-			bgm = "bgm-cccp3",
+			say = "无数冰柱仿佛被巨大的力量牵引一般，不自然的汇聚到一起，由海面延伸至天空，扭曲成一座诡异的巨型结构体。",
 			side = 2,
 			bgName = "bg_hms_0",
 			dir = 1,
-			say = "无数冰柱仿佛被巨大的力量牵引一般，不自然的汇聚到一起，由海面延伸至天空，扭曲成一座诡异的巨型结构体。",
+			bgm = "bgm-cccp3",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -21,9 +21,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_hms_0",
+			dir = 1,
 			say = "这里是已经成为极地塞壬外围据点的，曾经由余烬开启过的第一个奇异点------“王冠”。",
 			typewriter = {
 				speed = 0.05,
@@ -35,9 +35,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_hms_0",
+			dir = 1,
 			say = "面向“王冠”的方向，无穷无尽的塞壬正在由远及近侵蚀着视野中的海面，景象宛如末日降临一般。",
 			typewriter = {
 				speed = 0.05,
@@ -129,9 +129,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_hms_0",
+			dir = 1,
 			say = "虽然这次的难度确实有点高，但是......撤退、投降、逃跑的选项从来都不存在。",
 			typewriter = {
 				speed = 0.05,
@@ -143,9 +143,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_hms_0",
+			dir = 1,
 			say = "带领舰队进行战斗，然后取得胜利。这是作为指挥官的职责、义务…和使命。",
 			typewriter = {
 				speed = 0.05,
@@ -158,17 +158,17 @@ return {
 			options = {
 				{
 					flag = 1,
-					content = "下达出击指令",
-					autochoice = 1
+					autochoice = 1,
+					content = "下达出击指令"
 				}
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_cccp_3",
-			actorName = "北方联合众人",
 			dir = 1,
+			actorName = "北方联合众人",
 			say = "γpa！！！！",
 			dialogShake = {
 				speed = 0.09,
@@ -185,15 +185,15 @@ return {
 			}
 		},
 		{
-			actor = 900218,
 			side = 2,
-			nameColor = "#ffff4d",
 			dir = 1,
 			blackBg = true,
+			actor = 900218,
+			nameColor = "#ffff4d",
 			say = "γpa…让我们开始战斗吧，指挥官同志。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1

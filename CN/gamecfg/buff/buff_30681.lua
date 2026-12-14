@@ -19,8 +19,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 30681,
+				target = "TargetSelf",
 				countType = 30680
 			}
 		}
@@ -31,12 +31,12 @@ return {
 	desc_get = "主炮每进行15次攻击，触发专属弹幕-维克斯堡I",
 	name = "专属弹幕-维克斯堡I",
 	init_effect = "",
+	id = 30681,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "主炮每进行15次攻击，触发专属弹幕-维克斯堡I",
 	stack = 1,
-	id = 30681,
+	color = "red",
 	icon = 30680,
 	last_effect = ""
 }

@@ -1,16 +1,16 @@
 return {
-	id = "FUYINGYINGHUA24",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "FUYINGYINGHUA24",
 	fadein = 1.5,
 	scripts = {
 		{
-			bgm = "xinnong-2",
-			side = 2,
-			say = "哐！",
-			dir = 1,
 			soundeffect = "event:/ui/kuang",
+			side = 2,
+			dir = 1,
+			bgm = "xinnong-2",
+			say = "哐！",
 			flashN = {
 				color = {
 					1,
@@ -73,10 +73,10 @@ return {
 			}
 		},
 		{
+			say = "哐！",
 			dir = 1,
 			side = 2,
 			soundeffect = "event:/ui/kuang",
-			say = "哐！",
 			flashN = {
 				color = {
 					1,
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "由于镜面海域效果而显得格外平静的夜色中，弥漫着刀剑碰撞的声音",
 			typewriter = {
 				speed = 0.05,
@@ -170,8 +170,8 @@ return {
 			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actorName = "？？？",
 			say = "在下并不想进行无谓的争斗，只不过，神石必须摧毁…",
 			typewriter = {
 				speed = 0.05,
@@ -186,8 +186,8 @@ return {
 			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actorName = "？？？",
 			say = "所谓的恩宠只不过是依赖",
 			typewriter = {
 				speed = 0.05,
@@ -202,8 +202,8 @@ return {
 			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actorName = "？？？",
 			say = "而过度的依赖只会带来毁灭…",
 			typewriter = {
 				speed = 0.05,
@@ -230,10 +230,10 @@ return {
 			}
 		},
 		{
+			say = "轰！！",
 			dir = 1,
 			side = 2,
 			soundeffect = "event:/battle/boom2",
-			say = "轰！！",
 			flashN = {
 				color = {
 					1,
@@ -299,8 +299,8 @@ return {
 			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actorName = "？？？",
 			say = "你的攻击太激进了，这样会给对手露出破绽的",
 			typewriter = {
 				speed = 0.05,
@@ -342,8 +342,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "听到这个名字，“不速之客”的动作突然停了下来，发愣了一下",
 			typewriter = {
 				speed = 0.05,
@@ -358,8 +358,8 @@ return {
 			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actorName = "？？？",
 			say = "……这个叫法，似乎是很遥远以前的代号之一了…",
 			typewriter = {
 				speed = 0.05,
@@ -374,8 +374,8 @@ return {
 			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actorName = "？？？",
 			say = "…说到名字这种东西…",
 			typewriter = {
 				speed = 0.05,
@@ -390,8 +390,8 @@ return {
 			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actorName = "？？？",
 			say = "这不过是人类一厢情愿强加于我们的代号罢了…",
 			typewriter = {
 				speed = 0.05,
@@ -406,8 +406,8 @@ return {
 			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actorName = "？？？",
 			say = "如果，给你起名的存在全都消失了…",
 			typewriter = {
 				speed = 0.05,
@@ -422,8 +422,8 @@ return {
 			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actorName = "？？？",
 			say = "名字…",
 			typewriter = {
 				speed = 0.05,
@@ -438,8 +438,8 @@ return {
 			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actorName = "？？？",
 			say = "就毫无意义了！",
 			typewriter = {
 				speed = 0.05,
@@ -451,10 +451,10 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
-			soundeffect = "event:/ui/kuang",
 			say = "哐！",
+			dir = 1,
+			soundeffect = "event:/ui/kuang",
 			flashN = {
 				color = {
 					1,
@@ -512,8 +512,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.25,
 					x = 30,
@@ -522,10 +522,10 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
-			soundeffect = "event:/ui/kuang",
 			say = "哐！",
+			dir = 1,
+			soundeffect = "event:/ui/kuang",
 			flashN = {
 				color = {
 					1,
@@ -571,8 +571,8 @@ return {
 			actor = 900192,
 			nameColor = "#FF5C5CFF",
 			side = 2,
-			actorName = "？？？",
 			dir = 1,
+			actorName = "？？？",
 			say = "…援军来了吗",
 			typewriter = {
 				speed = 0.05,
@@ -584,12 +584,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_xinnong_cg5",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "{namecode:181}",
+			hidePaintObj = true,
 			say = "{namecode:96}、{namecode:95}大人！我来迟了",
 			typewriter = {
 				speed = 0.05,
@@ -601,12 +601,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_xinnong_cg5",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "{namecode:96}",
+			hidePaintObj = true,
 			say = "小心，这个家伙的实力非比寻常！",
 			typewriter = {
 				speed = 0.05,
@@ -618,12 +618,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_xinnong_cg7",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "{namecode:179}",
+			hidePaintObj = true,
 			say = "看出来了，航空支援就交给我吧！",
 			typewriter = {
 				speed = 0.05,
@@ -635,12 +635,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_xinnong_cg7",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "{namecode:175}",
+			hidePaintObj = true,
 			say = "炮击支援就位！",
 			typewriter = {
 				speed = 0.05,
@@ -652,12 +652,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_xinnong_cg7",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "{namecode:180}",
+			hidePaintObj = true,
 			say = "{namecode:180}…{namecode:180}也会努力的！！",
 			typewriter = {
 				speed = 0.05,
@@ -669,12 +669,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_xinnong_cg7",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "{namecode:96}",
+			hidePaintObj = true,
 			say = "啊啊…虽然有点以多欺少的感觉…",
 			typewriter = {
 				speed = 0.05,
@@ -686,12 +686,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_xinnong_cg7",
-			hidePaintObj = true,
 			dir = 1,
 			actorName = "{namecode:96}",
+			hidePaintObj = true,
 			say = "但是，为了保护神石，只好上了！！",
 			typewriter = {
 				speed = 0.05,

@@ -11,8 +11,8 @@ return {
 			asideType = 3,
 			bgm = "theme-amahara-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -30,19 +30,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_594",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_594",
 			say = "睁开双眼，眼前是一片有些似曾相识的星空。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -78,11 +78,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "“飓风所在的实验场”……传闻果然是真的，飓风船团的指挥官确实是从世界之外过来的人。",
@@ -121,11 +121,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你是怎么发现的……？来自世界之外的人的特殊能力？",
@@ -149,11 +149,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "原来如此……选择来找你合作确实是正确的选择。",
@@ -191,11 +191,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这里是我心中刻印下的“星空”……从雾霭回廊算起，你每次抵达的都是我心中的“星空”。",
@@ -220,11 +220,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "至于“实验场”……按照常理来说我确实应该惊讶，因为这本是在世界中被彻底抹除的“情报”。",
@@ -249,11 +249,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我得到了“换一个视角”看问题的机会……",
@@ -278,11 +278,11 @@ return {
 			}
 		},
 		{
-			actor = 9600170,
 			side = 2,
 			bgName = "star_level_bg_594",
 			factiontag = "繁星城邦",
 			dir = 1,
+			actor = 9600170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我不知道祂是什么……不论我如何更换视角都没用。",
@@ -337,8 +337,8 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_594",
 			mode = 1,
+			bgName = "star_level_bg_594",
 			sequence = {
 				{
 					"",
@@ -346,8 +346,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1

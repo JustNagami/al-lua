@@ -6,14 +6,14 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			bgName = "star_level_bg_158",
 			factiontag = "？？？",
 			dir = 1,
-			actorName = "？？？",
+			nameColor = "#FEF15E",
 			bgm = "ryza-az-theme",
 			actor = 401466,
-			nameColor = "#FEF15E",
+			actorName = "？？？",
 			hidePaintObj = true,
+			bgName = "star_level_bg_158",
 			say = "♪冬去春来，万物复苏♪",
 			painting = {
 				alpha = 0.3,
@@ -24,17 +24,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -47,9 +47,9 @@ return {
 			bgName = "star_level_bg_158",
 			factiontag = "？？？",
 			dir = 1,
-			actorName = "？？？",
-			actor = 401466,
 			nameColor = "#FEF15E",
+			actor = 401466,
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "♪以众神之名，赞颂这个美丽的世界♪",
 			painting = {
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_158",
 			hidePaintObj = true,
 			say = "村落小路的另一头，传来了悦耳的歌声。",
@@ -75,12 +75,12 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_158",
 			factiontag = "？？？",
 			dir = 1,
+			nameColor = "#FEF15E",
+			bgName = "star_level_bg_158",
 			portrait = 401466,
 			actorName = "吟游诗人",
-			nameColor = "#FEF15E",
 			hidePaintObj = true,
 			say = "♪值此佳时，初来此地♪",
 			painting = {
@@ -92,17 +92,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -115,9 +115,9 @@ return {
 			bgName = "star_level_bg_158",
 			factiontag = "？？？",
 			dir = 1,
+			nameColor = "#FEF15E",
 			portrait = 401466,
 			actorName = "吟游诗人",
-			nameColor = "#FEF15E",
 			hidePaintObj = true,
 			say = "♪桃花飘香，令人神迷♪",
 			painting = {
@@ -130,11 +130,11 @@ return {
 			}
 		},
 		{
-			actor = 101170,
 			side = 2,
 			bgName = "star_level_bg_158",
 			factiontag = "村民",
 			dir = 1,
+			actor = 101170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……你们听，有歌声……",
@@ -148,11 +148,11 @@ return {
 			}
 		},
 		{
-			actor = 401230,
 			side = 2,
 			bgName = "star_level_bg_158",
 			factiontag = "村民",
 			dir = 1,
+			actor = 401230,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "好像是旅行中的吟游诗人……刚来我们村子呢。",
@@ -166,11 +166,11 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "star_level_bg_158",
 			factiontag = "村民",
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嘿嘿，她唱歌真好听啊。",
@@ -184,13 +184,13 @@ return {
 			}
 		},
 		{
-			actorName = "{namecode:6}",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_158",
 			factiontag = "村民",
 			dir = 1,
 			actor = 301059,
-			nameColor = "#A9F548FF",
+			actorName = "{namecode:6}",
 			hidePaintObj = true,
 			say = "而且正在夸我们的村子漂亮……",
 			painting = {
@@ -203,11 +203,11 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "star_level_bg_158",
 			factiontag = "村民",
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "喂——吟游诗人小姐，谢谢你的夸奖~",
@@ -221,11 +221,11 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "star_level_bg_158",
 			factiontag = "村民",
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "村子里有间酒馆很热闹哦，需要我带你去么~？",
@@ -241,12 +241,12 @@ return {
 		{
 			expression = 9,
 			side = 2,
-			bgName = "star_level_bg_158",
 			factiontag = "？？？",
 			dir = 1,
-			actorName = "吟游诗人",
-			actor = 401466,
 			nameColor = "#FEF15E",
+			bgName = "star_level_bg_158",
+			actor = 401466,
+			actorName = "吟游诗人",
 			hidePaintObj = true,
 			say = "啊……谢谢，美丽的女士们。",
 			painting = {
@@ -258,17 +258,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -281,9 +281,9 @@ return {
 			bgName = "star_level_bg_158",
 			factiontag = "？？？",
 			dir = 1,
-			actorName = "吟游诗人",
-			actor = 401466,
 			nameColor = "#FEF15E",
+			actor = 401466,
+			actorName = "吟游诗人",
 			hidePaintObj = true,
 			say = "不过……我只是路过此地，无意停留。",
 			painting = {
@@ -301,9 +301,9 @@ return {
 			bgName = "star_level_bg_158",
 			factiontag = "？？？",
 			dir = 1,
-			actorName = "吟游诗人",
-			actor = 401466,
 			nameColor = "#FEF15E",
+			actor = 401466,
+			actorName = "吟游诗人",
 			hidePaintObj = true,
 			say = "因为——",
 			painting = {
@@ -321,9 +321,9 @@ return {
 			bgName = "star_level_bg_158",
 			factiontag = "？？？",
 			dir = 1,
-			actorName = "吟游诗人",
-			actor = 401466,
 			nameColor = "#FEF15E",
+			actor = 401466,
+			actorName = "吟游诗人",
 			hidePaintObj = true,
 			say = "♪黑暗已经迫近♪",
 			painting = {
@@ -341,9 +341,9 @@ return {
 			bgName = "star_level_bg_158",
 			factiontag = "？？？",
 			dir = 1,
-			actorName = "吟游诗人",
-			actor = 401466,
 			nameColor = "#FEF15E",
+			actor = 401466,
+			actorName = "吟游诗人",
 			hidePaintObj = true,
 			say = "♪善良的村民，离开这里吧♪",
 			painting = {
@@ -361,9 +361,9 @@ return {
 			bgName = "star_level_bg_158",
 			factiontag = "？？？",
 			dir = 1,
-			actorName = "吟游诗人",
-			actor = 401466,
 			nameColor = "#FEF15E",
+			actor = 401466,
+			actorName = "吟游诗人",
 			hidePaintObj = true,
 			say = "♪跟随我的笛音，前往那丰饶之地♪",
 			painting = {
@@ -376,13 +376,13 @@ return {
 			}
 		},
 		{
-			actorName = "{namecode:6}",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_158",
 			factiontag = "村民",
 			dir = 1,
 			actor = 301059,
-			nameColor = "#A9F548FF",
+			actorName = "{namecode:6}",
 			hidePaintObj = true,
 			say = "你说的黑暗……是指什么？",
 			painting = {
@@ -395,11 +395,11 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "star_level_bg_158",
 			factiontag = "村民",
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "现在时间还很早，远不到天黑的时候哦？",
@@ -418,9 +418,9 @@ return {
 			bgName = "star_level_bg_158",
 			factiontag = "？？？",
 			dir = 1,
-			actorName = "吟游诗人",
-			actor = 401466,
 			nameColor = "#FEF15E",
+			actor = 401466,
+			actorName = "吟游诗人",
 			hidePaintObj = true,
 			say = "啊……看来此处确实是与世隔绝的世外桃源……",
 			painting = {
@@ -438,9 +438,9 @@ return {
 			bgName = "star_level_bg_158",
 			factiontag = "？？？",
 			dir = 1,
-			actorName = "吟游诗人",
-			actor = 401466,
 			nameColor = "#FEF15E",
+			actor = 401466,
+			actorName = "吟游诗人",
 			hidePaintObj = true,
 			say = "你们连魔王的事也不知道吧？",
 			painting = {
@@ -453,11 +453,11 @@ return {
 			}
 		},
 		{
-			actor = 101170,
 			side = 2,
 			bgName = "star_level_bg_158",
 			factiontag = "村民",
 			dir = 1,
+			actor = 101170,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……魔王，拉菲家的故事书里，有提到过……",
@@ -476,9 +476,9 @@ return {
 			bgName = "star_level_bg_158",
 			factiontag = "？？？",
 			dir = 1,
-			actorName = "吟游诗人",
-			actor = 401466,
 			nameColor = "#FEF15E",
+			actor = 401466,
+			actorName = "吟游诗人",
 			hidePaintObj = true,
 			say = "我不是指那些传说故事中的魔王……",
 			painting = {
@@ -491,13 +491,13 @@ return {
 			}
 		},
 		{
-			actorName = "吟游诗人",
+			nameColor = "#FEF15E",
 			side = 2,
 			bgName = "star_level_bg_158",
 			factiontag = "？？？",
 			dir = 1,
 			actor = 401466,
-			nameColor = "#FEF15E",
+			actorName = "吟游诗人",
 			hidePaintObj = true,
 			say = "呼……看来确实要在这里停留一日了。",
 			painting = {
@@ -515,9 +515,9 @@ return {
 			bgName = "star_level_bg_158",
 			factiontag = "？？？",
 			dir = 1,
-			actorName = "吟游诗人",
-			actor = 401466,
 			nameColor = "#FEF15E",
+			actor = 401466,
+			actorName = "吟游诗人",
 			hidePaintObj = true,
 			say = "村里的酒馆在哪里？",
 			painting = {
@@ -535,9 +535,9 @@ return {
 			bgName = "star_level_bg_158",
 			factiontag = "？？？",
 			dir = 1,
-			actorName = "吟游诗人",
-			actor = 401466,
 			nameColor = "#FEF15E",
+			actor = 401466,
+			actorName = "吟游诗人",
 			hidePaintObj = true,
 			say = "我相信今晚，你们会需要一些乐曲的~",
 			painting = {
@@ -550,11 +550,11 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "star_level_bg_158",
 			factiontag = "村民",
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这里这里~吟游诗人小姐请跟我来——",

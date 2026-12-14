@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN16",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN16",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -22,9 +22,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_600",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
-			bgm = "qe-ova-15",
 			actorName = "一本正经的后辈KP",
+			bgm = "qe-ova-15",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "虽然只是木板做成的墙壁，但是依然很重。",
 			typewriter = {
@@ -49,9 +49,9 @@ return {
 		{
 			portrait = 202080,
 			side = 2,
+			actorName = "皇家顾问KP",
 			bgName = "star_level_bg_600",
 			factiontag = "同时提供除虫服务",
-			actorName = "皇家顾问KP",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你注意到，房间里堆满了桌椅、成箱的餐具，还有礼炮、烟花、纸巾等杂物……",
@@ -60,17 +60,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -198,27 +198,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_600",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_600",
 			say = "一段时间后————",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

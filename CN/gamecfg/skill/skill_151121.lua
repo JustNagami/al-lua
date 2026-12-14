@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "",
 	cd = 0,
+	picture = "0",
+	desc = "自身，先锋舰队装填、命中上升",
 	painting = 1,
 	id = 151121,
-	picture = "0",
 	castCV = "",
-	desc = "自身，先锋舰队装填、命中上升",
 	aniEffect = {
 		effect = "jineng",
 		offset = {

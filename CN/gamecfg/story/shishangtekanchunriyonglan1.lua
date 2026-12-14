@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
 			side = 2,
-			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			bgName = "star_level_bg_606",
 			bgm = "story-richang-sooth",
+			hideRecordIco = true,
 			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "清晨，被几声慵懒的猫叫唤醒，食物的香气引我走向厨房。",
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -65,42 +65,42 @@ return {
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "我的脚步声引起了喀山的注意，原本埋头享用罐头的猫咪也向我看了过来。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "厨具前的喀山侧身对我露出温柔的微笑， 轻薄纱裙勾勒出让人心跳加速的弧度。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "远方的鸟鸣与料理微微冒泡的声音，与她的身影一起构成了宁静而美好的晨景。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -111,10 +111,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "没想到都这个时间了……你把我的闹钟关掉了？",
 			typewriter = {
 				speed = 0.05,
@@ -147,14 +147,14 @@ return {
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "正想回答喀山的话，就感觉脚边被柔顺长毛蹭过。我弯下腰，轻轻拍了拍向我邀宠的猫咪的脑袋。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -191,10 +191,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "只是摸摸头就可以了么？",
 			typewriter = {
 				speed = 0.05,
@@ -270,10 +270,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 705091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "我睡得很好。",
 			typewriter = {
 				speed = 0.05,
@@ -307,42 +307,42 @@ return {
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "牛奶杯冒着氤氲热气，准备接过杯子的我，却看到喀山将杯口送到了自己的唇边。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "她对着牛奶轻轻呼出一口气，任由热气湿润了肌肤，让脸颊染上别样的色泽。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "随后，牛奶漫过她的嘴唇，留下一道乳白色的触痕。喀山眼中荡起涟漪，看起来满足而愉悦。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -361,28 +361,28 @@ return {
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "我接过喀山递来的牛奶。指尖轻触的瞬间，她没有收回手，而是轻轻勾住了我的小指。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "淡淡的牛奶香气在极近的距离蔓延。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -454,8 +454,8 @@ return {
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
-			actor = 705091,
 			optionFlag = 1,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "好啦，过来吧指挥官，让我给你一个暖意满满的拥抱吧~",
 			typewriter = {
@@ -481,8 +481,8 @@ return {
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
-			actor = 705091,
 			optionFlag = 2,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "那就快来我身边，让我给你一个暖意满满的拥抱吧~",
 			typewriter = {
@@ -491,14 +491,14 @@ return {
 			}
 		},
 		{
-			actor = 705091,
 			side = 2,
 			bgName = "star_level_bg_606",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 705091,
 			nameColor = "#A9F548FF",
 			say = "喀山的怀抱还是和昨天一样，几乎要将我呼吸的空间全部占领。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

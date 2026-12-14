@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_166",
+			bgm = "story-niceship-soft",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在{namecode:448:埃姆登}的引导下，按照日程上的时间来到了女仆咖啡厅。",
-			bgm = "story-niceship-soft",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,10 +36,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欢迎光临，指挥官。欢迎来到本次女仆咖啡厅营业比拼的现场。",
 			painting = {
 				alpha = 0.3,
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "顺着克莱蒙梭的介绍，我看向店内。",
@@ -62,8 +62,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "{namecode:292:四万十}、{namecode:518:菲利克斯·舒尔茨}、{namecode:197:博伊西}、马可波罗等各阵营的同伴聚集在这里。",
@@ -86,10 +86,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，没错哦。因为今天是特殊的“营业比拼”活动，所以特别禁止了专业选手参赛呢。",
 			painting = {
 				alpha = 0.3,
@@ -104,10 +104,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过参赛的马可波罗阁下可是认为自己有着不输专业女仆的职业素养哦。",
 			painting = {
 				alpha = 0.3,
@@ -122,10 +122,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 699011,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那是当然，就由我来让指挥官见识下撒丁女仆的荣光！",
 			painting = {
 				alpha = 0.3,
@@ -137,12 +137,12 @@ return {
 			}
 		},
 		{
-			actor = 699011,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 699011,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "说起来，女仆营业比拼这件事还要感谢克莱蒙梭卿告诉我呢……",
 			painting = {
 				alpha = 0.3,
@@ -169,10 +169,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，前情暂且按下不表，我先简单地向指挥官解释下规则吧——",
 			painting = {
 				alpha = 0.3,
@@ -187,10 +187,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只要在场的任意一位女仆让指挥官产生了“哦呼~”的感觉，就是赢家哦。",
 			painting = {
 				alpha = 0.3,
@@ -217,10 +217,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900429,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官听说过“萌萌心动魔法”么？「一种让蛋包饭变得更美味的方法。」",
 			painting = {
 				alpha = 0.3,
@@ -247,10 +247,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不全是，这可是针对参赛选手的“萌萌心动魔法”的比拼呢。",
 			painting = {
 				alpha = 0.3,
@@ -265,10 +265,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只要这样做了以后，能让指挥官觉得蛋包饭变得更美味了，就视作“哦呼~”的感觉哦。",
 			painting = {
 				alpha = 0.3,
@@ -283,10 +283,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900429,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:448:埃姆登}会在这里观摩全程。「我们想看看你有趣的反应。」",
 			painting = {
 				alpha = 0.3,
@@ -301,10 +301,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905021,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那么，比赛正式开始——",
 			painting = {
 				alpha = 0.3,
@@ -316,8 +316,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "克莱蒙梭宣布完比赛开始之后，便带着玩味的笑容退到了一边。",
@@ -327,8 +327,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "随后便是来自各阵营的参赛选手们一展身手的环节。",
@@ -341,10 +341,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499081,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "萌萌心动魔法，变得更好吃吧~呵呵呵呵……没错，只要加入大量的……",
 			painting = {
 				alpha = 0.3,
@@ -359,10 +359,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 499081,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "来，指挥官……将这份加入了爱之秘药的蛋包饭一口不剩地吃下去吧！",
 			painting = {
 				alpha = 0.3,
@@ -374,12 +374,12 @@ return {
 			}
 		},
 		{
-			actor = 499081,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 499081,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "等、等下，你们别让安保团队把我带走呀——",
 			painting = {
 				alpha = 0.3,
@@ -391,8 +391,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "{namecode:518:菲利克斯·舒尔茨}选手，当面在蛋包饭中下药，出局！",
@@ -402,12 +402,12 @@ return {
 			}
 		},
 		{
-			actor = 399061,
-			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 399061,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "萌萌心动~变好吃吧！吹吹……呵呵，像这样，再感受一下龙神大人的气息吧。",
 			painting = {
 				alpha = 0.3,
@@ -418,17 +418,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -439,10 +439,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399061,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸、欸……？不小心加热过头了，蛋包饭变成了全熟的……",
 			painting = {
 				alpha = 0.3,
@@ -457,10 +457,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 399061,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "口感变得奇怪了么……真伤脑筋，看来还得继续练习才行啊……",
 			painting = {
 				alpha = 0.3,
@@ -472,8 +472,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "{namecode:292:四万十}选手，因龙息过热导致蛋包饭流心失格，出局！",
@@ -485,11 +485,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_166",
 			actor = 102294,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼~哈~接、接下来就在挤番茄酱的时候使出魔法……",
 			painting = {
 				alpha = 0.3,
@@ -500,17 +500,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -518,12 +518,12 @@ return {
 			}
 		},
 		{
-			actor = 102294,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102294,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊、不小心弄到指挥官身上了……对不起……{namecode:197:博伊西}这就擦掉……",
 			painting = {
 				alpha = 0.3,
@@ -535,8 +535,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "{namecode:197:博伊西}选手，出局！",
@@ -546,27 +546,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_166",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_166",
 			say = "在经历了{namecode:435:俾斯麦}无论如何都说不出“萌萌心动魔法”而自愿放弃参赛、",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -574,8 +574,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "{namecode:188:樫野}不知为何失去平衡摔倒导致蛋包饭掉在地上，等等等等……诸如此类一系列的选手出局后——",
@@ -585,12 +585,12 @@ return {
 			}
 		},
 		{
-			actor = 699011,
 			side = 2,
 			bgName = "star_level_bg_166",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 699011,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼，最后果然还是要看我马可波罗大人的！",
 			painting = {
 				alpha = 0.3,
@@ -611,17 +611,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -629,12 +629,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "马可波罗",
+			side = 2,
 			bgName = "bg_niceship_cg2",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "萌萌心动魔法，变好吃吧~！",
 			painting = {
 				alpha = 0.3,
@@ -646,8 +646,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_niceship_cg2",
 			hidePaintObj = true,
 			say = "少女的动作流畅自然，语气和语调夸张得恰到好处，显然是经过了刻苦练习的成果。",
@@ -657,12 +657,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "马可波罗",
+			side = 2,
 			bgName = "bg_niceship_cg2",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼哼，指挥官都看呆了啊。毫无疑问，这是马可波罗的胜利！",
 			painting = {
 				alpha = 0.3,
@@ -686,12 +686,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:448}",
+			side = 2,
 			bgName = "bg_niceship_cg2",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……「……」",
 			painting = {
 				alpha = 0.3,
@@ -703,8 +703,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_niceship_cg2",
 			hidePaintObj = true,
 			say = "仍在用手比出心形的少女脸上带着明显的得意之色，显然是对自己的表现相当满意。",
@@ -714,12 +714,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "马可波罗",
+			side = 2,
 			bgName = "bg_niceship_cg2",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "干、干嘛这样看着我，这次的冠军是我，对吧？一定是我，对吧！",
 			painting = {
 				alpha = 0.3,
@@ -767,12 +767,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "克莱蒙梭",
+			side = 2,
 			bgName = "bg_niceship_cg2",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哎呀，既然指挥官这样说了……那马可波罗阁下就是本次当之无愧的冠军了哦。",
 			painting = {
 				alpha = 0.3,
@@ -784,12 +784,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:448}",
+			side = 2,
 			bgName = "bg_niceship_cg2",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔，没想到指挥官在这方面意外地很好心呢……",
 			painting = {
 				alpha = 0.3,
@@ -801,12 +801,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:292}",
+			side = 2,
 			bgName = "bg_niceship_cg2",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "原来诀窍是这样的么，记一下好了。",
 			painting = {
 				alpha = 0.3,
@@ -818,12 +818,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:518}",
+			side = 2,
 			bgName = "bg_niceship_cg2",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊~我懂了，只要用夸张的动作和语气分散掉指挥官的注意力，这样就能……呵呵呵~",
 			painting = {
 				alpha = 0.3,
@@ -835,27 +835,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_166",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_166",
 			say = "之后，将大家饱含心意制作的蛋包饭都吃掉了——{namecode:518:菲利克斯·舒尔茨}的那份例外。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -863,8 +863,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "向大家告别后离开了女仆咖啡厅。",
@@ -874,8 +874,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_166",
 			hidePaintObj = true,
 			say = "吃得有点多，再四处走走消消食吧。",

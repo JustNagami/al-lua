@@ -14,8 +14,8 @@ return {
 				"onTorpedoWeaponBulletCreate"
 			},
 			arg_list = {
-				attr = "damageRatioByBulletTorpedo",
-				number = 0.01
+				number = 0.01,
+				attr = "damageRatioByBulletTorpedo"
 			}
 		}
 	},
@@ -28,8 +28,8 @@ return {
 					"onTorpedoWeaponBulletCreate"
 				},
 				arg_list = {
-					attr = "damageRatioByBulletTorpedo",
-					number = 0.01
+					number = 0.01,
+					attr = "damageRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -43,8 +43,8 @@ return {
 					"onTorpedoWeaponBulletCreate"
 				},
 				arg_list = {
-					attr = "damageRatioByBulletTorpedo",
-					number = 0.02
+					number = 0.02,
+					attr = "damageRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -58,8 +58,8 @@ return {
 					"onTorpedoWeaponBulletCreate"
 				},
 				arg_list = {
-					attr = "damageRatioByBulletTorpedo",
-					number = 0.03
+					number = 0.03,
+					attr = "damageRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -73,8 +73,8 @@ return {
 					"onTorpedoWeaponBulletCreate"
 				},
 				arg_list = {
-					attr = "damageRatioByBulletTorpedo",
-					number = 0.04
+					number = 0.04,
+					attr = "damageRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -88,8 +88,8 @@ return {
 					"onTorpedoWeaponBulletCreate"
 				},
 				arg_list = {
-					attr = "damageRatioByBulletTorpedo",
-					number = 0.05
+					number = 0.05,
+					attr = "damageRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -103,8 +103,8 @@ return {
 					"onTorpedoWeaponBulletCreate"
 				},
 				arg_list = {
-					attr = "damageRatioByBulletTorpedo",
-					number = 0.06
+					number = 0.06,
+					attr = "damageRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -118,8 +118,8 @@ return {
 					"onTorpedoWeaponBulletCreate"
 				},
 				arg_list = {
-					attr = "damageRatioByBulletTorpedo",
-					number = 0.07
+					number = 0.07,
+					attr = "damageRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -133,8 +133,8 @@ return {
 					"onTorpedoWeaponBulletCreate"
 				},
 				arg_list = {
-					attr = "damageRatioByBulletTorpedo",
-					number = 0.08
+					number = 0.08,
+					attr = "damageRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -148,8 +148,8 @@ return {
 					"onTorpedoWeaponBulletCreate"
 				},
 				arg_list = {
-					attr = "damageRatioByBulletTorpedo",
-					number = 0.09
+					number = 0.09,
+					attr = "damageRatioByBulletTorpedo"
 				}
 			}
 		}
@@ -163,15 +163,15 @@ return {
 					"onTorpedoWeaponBulletCreate"
 				},
 				arg_list = {
-					attr = "damageRatioByBulletTorpedo",
-					number = 0.1
+					number = 0.1,
+					attr = "damageRatioByBulletTorpedo"
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,

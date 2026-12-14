@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "EX困难模式 航母空袭效果添加伤害免疫护盾",
 	init_effect = "",
+	name = "EX困难模式 航母空袭效果添加伤害免疫护盾",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 295028,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffAddBuff",

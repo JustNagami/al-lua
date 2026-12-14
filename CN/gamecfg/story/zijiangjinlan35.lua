@@ -1,21 +1,21 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "ZIJIANGJINLAN35",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "ZIJIANGJINLAN35",
 	fadein = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_wuzang_bg0",
+			nameColor = "#A9F548FF",
+			bgm = "story-mayrain",
 			stopbgm = true,
 			say = "翌日，万里晴空。天气晴朗到好像昨日的怪异天气完全不曾存在过。",
-			bgm = "story-mayrain",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -103,8 +103,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			actor = 900330,
 			dir = 1,
+			actor = 900330,
 			nameColor = "#A9F548FF",
 			say = "嗯，有空常来玩哦。",
 			painting = {
@@ -136,8 +136,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			actor = 900330,
 			dir = 1,
+			actor = 900330,
 			nameColor = "#A9F548FF",
 			say = "关于这件事……好像昨夜出现了什么突发情况，她们两位收到消息后就连夜离开了。",
 			painting = {
@@ -153,8 +153,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			actor = 305110,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
 			say = "居然冒着大雨连夜离开……？希望没出什么大事才好。",
 			painting = {
@@ -170,8 +170,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			actor = 900330,
 			dir = 1,
+			actor = 900330,
 			nameColor = "#A9F548FF",
 			say = "是啊……可惜{namecode:91}大人走得十分匆忙，我也不清楚具体发生了什么情况。",
 			painting = {
@@ -187,8 +187,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			actor = 900330,
 			dir = 1,
+			actor = 900330,
 			nameColor = "#A9F548FF",
 			say = "{namecode:82}大人和{namecode:74}大人要在我这里住一阵么？",
 			painting = {
@@ -204,8 +204,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			actor = 900330,
 			dir = 1,
+			actor = 900330,
 			nameColor = "#A9F548FF",
 			say = "除了棋盘之外，我这里还有不少有趣的游戏哦。",
 			painting = {
@@ -221,8 +221,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			actor = 305110,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
 			say = "多谢您的好意，不过您事务繁忙，我们就不便继续打扰了。",
 			painting = {
@@ -238,8 +238,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			actor = 900330,
 			dir = 1,
+			actor = 900330,
 			nameColor = "#A9F548FF",
 			say = "这样啊……哦对了，{namecode:74}大人，之前说的量产型性能测试一事，等我准备好了之后会再联系你的。",
 			painting = {
@@ -255,8 +255,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			actor = 305050,
 			dir = 1,
+			actor = 305050,
 			nameColor = "#A9F548FF",
 			say = "汝居然还记得啊……嗯，那就静候汝的联络了。",
 			painting = {
@@ -272,8 +272,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			actor = 305050,
 			dir = 1,
+			actor = 305050,
 			nameColor = "#A9F548FF",
 			say = "告辞了，{namecode:84}。",
 			painting = {
@@ -289,8 +289,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			actor = 305050,
 			dir = 1,
+			actor = 305050,
 			nameColor = "#A9F548FF",
 			say = "抱歉……{namecode:82}，没有按照你在来之前准备好的计划行动。",
 			painting = {
@@ -302,17 +302,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -323,8 +323,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			actor = 305110,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
 			say = "没想到{namecode:74}大人也对于一盘棋的结果念念不忘啊？",
 			painting = {
@@ -372,8 +372,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			actor = 305110,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
 			say = "我有种预感，只有首先回答出她提出来的问题，之后才能得到她真正的答案。",
 			painting = {
@@ -405,8 +405,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			actor = 305110,
 			dir = 1,
+			actor = 305110,
 			nameColor = "#A9F548FF",
 			say = "不首先把这些都搞清楚，我们可回答不出她提出的问题啊。",
 			painting = {
@@ -422,8 +422,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_wuzang_bg0",
-			actor = 305050,
 			dir = 1,
+			actor = 305050,
 			nameColor = "#A9F548FF",
 			say = "虽败，但是收获颇丰，可以这么看么？",
 			painting = {

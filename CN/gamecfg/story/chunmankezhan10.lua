@@ -7,19 +7,19 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
-			say = "暮色四合，花园的凉亭里已经挑上灯笼。",
 			bgm = "story-china",
+			say = "暮色四合，花园的凉亭里已经挑上灯笼。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -27,43 +27,43 @@ return {
 			}
 		},
 		{
-			actor = 206062,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = "home",
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "懒洋洋的催促声犹在耳边，我循着小径走去，只见英仙座侧卧在床，一副玩累了懒得动弹的模样。",
 			hideRecordIco = true,
+			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = "home",
+			say = "懒洋洋的催促声犹在耳边，我循着小径走去，只见英仙座侧卧在床，一副玩累了懒得动弹的模样。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 206062,
-			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
+			side = 2,
 			dir = 1,
+			actor = 206062,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "倒是没让我等太久嘛，掌柜……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -74,10 +74,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "你看，这床铺都乱得没法躺了。",
 			typewriter = {
 				speed = 0.05,
@@ -101,10 +101,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_521",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 206062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "虽然很想知道是怎么弄成这样的，不过……",
 			typewriter = {
@@ -113,14 +113,14 @@ return {
 			}
 		},
 		{
-			actor = 206062,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "我决定放弃追问，在她的注视下走到床边，拾起滑落的枕头之后，又伸手把揉皱的丝绒垫子一寸寸展平。",
 			hideRecordIco = true,
+			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "我决定放弃追问，在她的注视下走到床边，拾起滑落的枕头之后，又伸手把揉皱的丝绒垫子一寸寸展平。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -145,10 +145,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "左边，对，就是那儿……刚才硌得我不舒服。",
 			typewriter = {
 				speed = 0.05,
@@ -195,42 +195,42 @@ return {
 			}
 		},
 		{
-			actor = 206062,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 206062,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "她慢吞吞地转过身，将披散的长发全拨到一侧肩后，那白皙的手臂肌肤与肩背线条便毫无防备地落在我眼前。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 206062,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 206062,
 			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "我取出木梳坐下，手指先轻轻拢起她略显凌乱的发梢，再让梳齿自下而上，缓缓穿过如瀑的发丝。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 206062,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "规律的梳理声沙沙作响，她的身躯也随着这节奏，不知不觉地完全靠进我怀里。",
 			hideRecordIco = true,
+			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "规律的梳理声沙沙作响，她的身躯也随着这节奏，不知不觉地完全靠进我怀里。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -240,10 +240,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "明明只是梳了个头……你的心跳声，好清晰……",
 			typewriter = {
 				speed = 0.05,
@@ -254,10 +254,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "咚咚，咚咚……是勤劳的鸟儿呢。",
 			typewriter = {
 				speed = 0.05,
@@ -313,10 +313,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = "expedition",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = "expedition",
 			say = "梳子……先放一边。",
 			typewriter = {
 				speed = 0.05,
@@ -327,10 +327,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "你的手……回到刚才的位置……",
 			typewriter = {
 				speed = 0.05,
@@ -341,10 +341,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "……对，就是哪里。",
 			typewriter = {
 				speed = 0.05,
@@ -355,10 +355,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "唔……有些痒痒的。",
 			typewriter = {
 				speed = 0.05,
@@ -369,10 +369,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "耳畔？不对……是胸口？",
 			typewriter = {
 				speed = 0.05,
@@ -383,10 +383,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = "mission_complete",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = "mission_complete",
 			say = "难道说……是一只勤劳的鸟儿，飞进我心里了……？",
 			typewriter = {
 				speed = 0.05,
@@ -412,10 +412,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "总之……床铺整理好了，头发也梳顺了……",
 			typewriter = {
 				speed = 0.05,
@@ -426,10 +426,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "往后漫长的晚上，你打算……就这么陪我耗着吗？",
 			typewriter = {
 				speed = 0.05,
@@ -441,10 +441,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_521",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 206062,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "只要你需要，我就不会离开。",
 			typewriter = {
@@ -486,10 +486,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "待在这凉亭里，不会被月光晃了眼……床铺，也很舒服……",
 			typewriter = {
 				speed = 0.05,
@@ -500,10 +500,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_521",
-			live2d = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206062,
+			nameColor = "#A9F548FF",
+			live2d = true,
 			say = "所以今晚……你就在这里。哪也别去了……",
 			typewriter = {
 				speed = 0.05,

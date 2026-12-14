@@ -34,8 +34,8 @@ return {
 			style = {
 				text = "长按对象可以切换分析模式",
 				mode = 2,
-				posY = -320,
 				dir = -1,
+				posY = -320,
 				posX = 9.1
 			},
 			showSign = {
@@ -89,8 +89,8 @@ return {
 			style = {
 				text = "玩家可以在分析仪模式下查看战斗对象的情报或者调查点的信息.",
 				mode = 2,
-				posY = -200,
 				dir = 1,
+				posY = -200,
 				posX = 357
 			},
 			showSign = {

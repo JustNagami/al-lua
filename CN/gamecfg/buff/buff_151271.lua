@@ -213,14 +213,14 @@ return {
 			}
 		}
 	},
-	time = 0,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 151271,
+	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151271,
+	color = "red",
 	icon = 151270,
 	last_effect = ""
 }

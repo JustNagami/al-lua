@@ -183,12 +183,12 @@ return {
 	desc_get = "",
 	name = "北风1",
 	init_effect = "",
+	id = 1019170,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1019170,
+	color = "yellow",
 	icon = 19170,
 	last_effect = ""
 }

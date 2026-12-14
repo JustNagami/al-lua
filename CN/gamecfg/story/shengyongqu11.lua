@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "SHENGYONGQU11",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "SHENGYONGQU11",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "莫桑比克海峡·维希教廷控制区",
 			side = 2,
 			bgName = "bg_qiongding_6",
 			dir = 1,
 			bgmDelay = 0.5,
 			bgm = "level-french1",
+			say = "莫桑比克海峡·维希教廷控制区",
 			flashin = {
 				delay = 0.5,
 				dur = 0.5,
@@ -32,9 +32,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_qiongding_6",
+			dir = 1,
 			say = "伴随着战斗的开始，猛烈的轰鸣与毁灭的爆音在海域中回荡着。",
 			typewriter = {
 				speed = 0.05,
@@ -49,8 +49,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 801030,
 			dir = 1,
+			actor = 801030,
 			nameColor = "#a9f548",
 			say = "呜哇！差点就被杂鱼打中了！明明都是些量产型而已，怎么这么难缠啊！",
 			typewriter = {
@@ -63,8 +63,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -76,8 +76,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 801040,
 			dir = 1,
+			actor = 801040,
 			nameColor = "#a9f548",
 			say = "而且还有大量圣堂的防卫设施提供掩护射击…看来还是先躲避到射程之外战斗比较好…",
 			typewriter = {
@@ -125,8 +125,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#a9f548",
 			say = "现在的我可不敢说熟悉这里了…除了对已有的设施的部署调整外，维希还修建了一大批要新的设施。",
 			typewriter = {
@@ -142,8 +142,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#a9f548",
 			say = "按照以前的布防印象前进反而会被带入陷阱里面…这是专门针对我而的做设计啊。",
 			typewriter = {
@@ -175,8 +175,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#a9f548",
 			say = "阿尔及利亚就算在圣教骑士中也属于心思缜密的人，再加上作为条约型的最强重巡之一。",
 			typewriter = {
@@ -192,8 +192,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#a9f548",
 			say = "以前作为队友的时候只能感受到安心与可靠，没想到作为对手的时候会这么难缠啊…",
 			typewriter = {
@@ -225,8 +225,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 807010,
 			dir = 1,
+			actor = 807010,
 			nameColor = "#a9f548",
 			say = "…而且不光是战术上的应对。大家注意到了么，维希派出量产型本身就有些奇怪的地方。",
 			typewriter = {
@@ -242,8 +242,8 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 807010,
 			dir = 1,
+			actor = 807010,
 			nameColor = "#a9f548",
 			say = "有些量产型在型号没有明显区别的情况下，火力、机动都比正常的型号提高了三四成，综合的船体强度至少提高了一倍以上…",
 			typewriter = {
@@ -259,8 +259,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 807010,
 			dir = 1,
+			actor = 807010,
 			nameColor = "#a9f548",
 			say = "这些外表差不多的特殊型号混在正常的编队里，导致了对面舰队强度的整体提升。",
 			typewriter = {
@@ -308,8 +308,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 802020,
 			dir = 1,
+			actor = 802020,
 			nameColor = "#a9f548",
 			say = "如果说异常的地方的话…对，我从它们身上感受到了一丝熟悉的气息。",
 			typewriter = {
@@ -325,8 +325,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 802020,
 			dir = 1,
+			actor = 802020,
 			nameColor = "#a9f548",
 			say = "这些量产型，难道说…使用了心智魔方作为能量来源么？",
 			typewriter = {
@@ -358,8 +358,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 801040,
 			dir = 1,
+			actor = 801040,
 			nameColor = "#a9f548",
 			say = "心智魔方还能用在量产型身上么……？",
 			typewriter = {
@@ -375,8 +375,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 807010,
 			dir = 1,
+			actor = 807010,
 			nameColor = "#a9f548",
 			say = "我可从来没有在任何记录上见到过类似的事情存在啊…",
 			typewriter = {
@@ -488,8 +488,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 807010,
 			dir = 1,
+			actor = 807010,
 			nameColor = "#a9f548",
 			say = "原来如此，这样就说得通了…啊？！我们也做过类似的研究么！",
 			typewriter = {
@@ -502,8 +502,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0.5,
 					dur = 0.15,
 					x = 0,
@@ -531,8 +531,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 807010,
 			dir = 1,
+			actor = 807010,
 			nameColor = "#a9f548",
 			say = "那现在这些奇怪的教廷量产型到底是怎么回事…难道是使用了某种塞壬的技术？",
 			typewriter = {
@@ -548,8 +548,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 802020,
 			dir = 1,
+			actor = 802020,
 			nameColor = "#a9f548",
 			say = "我确实也没有感觉到这些量产型内部直接存在有心智魔方，只是感觉到有一种气息…",
 			typewriter = {
@@ -581,8 +581,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 802020,
 			dir = 1,
+			actor = 802020,
 			nameColor = "#a9f548",
 			say = "仿佛我们进入到了一个巨大而又稀疏的心智魔方内部一样…",
 			typewriter = {
@@ -611,11 +611,11 @@ return {
 			}
 		},
 		{
-			actor = 201120,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 201120,
+			nameColor = "#a9f548",
 			say = "我、我也有感觉到…！",
 			typewriter = {
 				speed = 0.05,
@@ -627,8 +627,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -640,8 +640,8 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 801030,
 			dir = 1,
+			actor = 801030,
 			nameColor = "#a9f548",
 			say = "哎？！命运女神你也感觉到了么？鲁莽完全没有任何感觉哦！",
 			typewriter = {
@@ -657,8 +657,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 801040,
 			dir = 1,
+			actor = 801040,
 			nameColor = "#a9f548",
 			say = "我也没感觉到有什么不同，难道我的魔法水平下降了…？",
 			typewriter = {
@@ -722,8 +722,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#a9f548",
 			say = "维希教廷在拿到它们之后，与铁血合作重启实验的可能性不能排除，这也是我一直在担心的事。",
 			typewriter = {
@@ -752,11 +752,11 @@ return {
 			}
 		},
 		{
-			actor = 201120,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 201120,
+			nameColor = "#a9f548",
 			say = "哎？！会、会遭到神秘兵器的攻击么…",
 			typewriter = {
 				speed = 0.05,
@@ -768,8 +768,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -794,12 +794,12 @@ return {
 			}
 		},
 		{
-			actor = 207030,
 			side = 2,
 			bgName = "bg_qiongding_6",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 207030,
+			nameColor = "#a9f548",
 			say = "话虽如此…既然研究被重启了，控制在维希手中的圣堂依旧是一个危险的隐患。我们的行动的加速了…",
 			typewriter = {
 				speed = 0.05,

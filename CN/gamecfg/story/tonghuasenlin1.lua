@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "TONGHUASENLIN1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "TONGHUASENLIN1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			blackBg = true,
 			effects = {
 				{
@@ -39,17 +39,17 @@ return {
 			}
 		},
 		{
-			actor = 312010,
-			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
+			side = 2,
 			dir = 1,
 			bgmDelay = 2,
-			say = "指挥官，早上好喵！",
 			bgm = "bar-soft",
+			actor = 312010,
+			nameColor = "#a9f548",
+			say = "指挥官，早上好喵！",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -74,9 +74,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "——在休息日的指挥室里遇到了{namecode:98}。",
 			typewriter = {
 				speed = 0.05,
@@ -126,9 +126,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "有种不好的预感——",
 			typewriter = {
 				speed = 0.05,
@@ -188,11 +188,11 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 312010,
+			nameColor = "#a9f548",
 			say = "呼呼呼，是不是已经心动了喵？",
 			typewriter = {
 				speed = 0.05,
@@ -214,12 +214,12 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 1,
+			actor = 312010,
+			nameColor = "#a9f548",
 			say = "喵呼呼，我就知道指挥官会有兴趣的！",
 			typewriter = {
 				speed = 0.05,
@@ -231,12 +231,12 @@ return {
 			}
 		},
 		{
-			actor = 312010,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 2,
+			actor = 312010,
+			nameColor = "#a9f548",
 			say = "指挥官太见外了喵！俗话说得好，择日不如撞日！同伴们已经各就各位了，请务必今日就去体验一下喵~",
 			typewriter = {
 				speed = 0.05,
@@ -280,13 +280,13 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
 			bgName = "star_level_bg_158",
+			side = 2,
+			dir = 1,
 			say = "来到{namecode:98}指定的位置，果然女仆队的进取已经等在这里了。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -330,8 +330,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_158",
-			actor = 202320,
 			dir = 1,
+			actor = 202320,
 			nameColor = "#a9f548",
 			say = "概括来说，就是一个人类误闯与世隔绝的森林，经历了一番奇妙冒险的故事。",
 			typewriter = {
@@ -360,9 +360,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_158",
+			dir = 1,
 			say = "进取所说的“入口”处并没有明显的门，而是一条蜿蜒的小道一直延伸至树林深处。",
 			typewriter = {
 				speed = 0.05,
@@ -390,9 +390,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "star_level_bg_158",
+			dir = 1,
 			say = "这次没有通讯器么？",
 			typewriter = {
 				speed = 0.05,
@@ -407,8 +407,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_158",
-			actor = 202320,
 			dir = 1,
+			actor = 202320,
 			nameColor = "#a9f548",
 			say = "嗯，这次会有NPC与您一起合作过关，遇到困难的时候她们会帮助您。",
 			typewriter = {

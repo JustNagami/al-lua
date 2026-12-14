@@ -1,7 +1,7 @@
 return {
-	time = 2,
-	name = "2026信标BOSS 布里斯托尔meta 灯下之影",
 	init_effect = "",
+	name = "2026信标BOSS 布里斯托尔meta 灯下之影",
+	time = 2,
 	stack = 1,
 	id = 201798,
 	picture = "",

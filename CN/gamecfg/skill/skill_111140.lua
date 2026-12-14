@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "春菜开局buff-弹条",
 	cd = 0,
+	picture = "0",
+	desc = "选择耐久最低",
 	painting = 1,
 	id = 111140,
-	picture = "0",
 	castCV = "skill",
-	desc = "选择耐久最低",
 	aniEffect = {
 		effect = "jineng",
 		offset = {

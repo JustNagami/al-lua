@@ -19,8 +19,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 30332,
+				target = "TargetSelf",
 				countType = 30330
 			}
 		}
@@ -28,14 +28,14 @@ return {
 	{
 		desc = "主炮每进行10次攻击，触发专属弹幕-法戈II"
 	},
-	init_effect = "",
-	name = "专属弹幕-法戈II",
 	time = 0,
-	color = "red",
+	name = "专属弹幕-法戈II",
+	init_effect = "",
+	id = 30332,
 	picture = "",
 	desc = "主炮每进行10次攻击，触发专属弹幕-法戈II",
 	stack = 1,
-	id = 30332,
+	color = "red",
 	icon = 30330,
 	last_effect = ""
 }

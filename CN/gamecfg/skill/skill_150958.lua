@@ -2,17 +2,17 @@ return {
 	uiEffect = "",
 	name = "",
 	cd = 0,
+	aniEffect = "",
+	desc = "白颜料",
 	painting = 1,
 	id = 150958,
 	castCV = "skill",
-	aniEffect = "",
-	desc = "白颜料",
 	effect_list = {
 		{
-			type = "BattleSkillEditTag",
-			casterAniEffect = "",
-			target_choise = "TargetSelf",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillEditTag",
+			target_choise = "TargetSelf",
 			arg_list = {
 				tag = "LAFEIERBAI",
 				operation = 1

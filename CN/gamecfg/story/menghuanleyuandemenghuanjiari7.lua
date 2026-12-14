@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_117",
+			bgm = "story-fantasyland-light",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "离开城堡后，漫步到了水上乐园区域。",
-			bgm = "story-fantasyland-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -36,10 +36,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_117",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900456,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "主公——！",
 			typewriter = {
 				speed = 0.05,
@@ -47,8 +47,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -57,8 +57,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "只见{namecode:90:龙骧}以一个华丽的姿势冲下滑梯。",
@@ -68,8 +68,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "在空中划出一道优美的弧线后，精准地降落到到了水池中充气玩具上。",
@@ -82,10 +82,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_117",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900456,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这个“曲折艰辛的巨大啾啾降龙滑梯”可是水上乐园里最受欢迎的设施！",
 			typewriter = {
 				speed = 0.05,
@@ -96,10 +96,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_117",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900456,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "每当吾从顶端滑下，就能感受到港区的风所带来的力量！",
 			typewriter = {
 				speed = 0.05,
@@ -107,8 +107,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -120,10 +120,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "star_level_bg_117",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900456,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过现在玩的话可能对主公来说会有些晒……让吾想想还有什么……",
 			typewriter = {
 				speed = 0.05,
@@ -131,8 +131,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_117",
 			hidePaintObj = true,
 			say = "泳池中的{namecode:90:龙骧}陷入了沉思，随后像是想起了什么似的打了个响指。",
@@ -158,10 +158,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_117",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900456,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "要是主公不嫌弃的话，就请让吾陪您前往吧！",
 			typewriter = {
 				speed = 0.05,
@@ -174,27 +174,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_159",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_159",
 			say = "在{namecode:90:龙骧}的引领下，来到了游乐园的表演区域。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -202,8 +202,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_159",
 			hidePaintObj = true,
 			say = "观众席位上靠前的几排已经被熟悉的面孔所占据。",
@@ -226,8 +226,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_159",
 			hidePaintObj = true,
 			say = "名为{namecode:231:渡良濑}的少女微微欠身，优雅地行了个礼。",
@@ -240,10 +240,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_159",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不妨就坐到我身边来吧？你看，这里正好有空位哦。",
 			typewriter = {
 				speed = 0.05,
@@ -267,10 +267,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_159",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯、嗯嗯……表演好，指挥官很精彩……啊不是不是……呜……",
 			typewriter = {
 				speed = 0.05,
@@ -281,10 +281,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_159",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "对、对不起指挥官大人……！{namecode:233:绫濑}有点太激动了……",
 			typewriter = {
 				speed = 0.05,
@@ -305,8 +305,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_159",
 			hidePaintObj = true,
 			say = "{namecode:234:凉波}轻轻拍了拍她与{namecode:231:渡良濑}之间的空位，示意我坐过去。",
@@ -319,10 +319,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_159",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900456,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那吾就坐在主公身后一排！",
 			typewriter = {
 				speed = 0.05,
@@ -342,8 +342,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_159",
 			hidePaintObj = true,
 			say = "甫一坐下，一方带着淡淡香气的帕子便递了过来。",
@@ -356,10 +356,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_159",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官是从水上乐园过来的吧~？头发都被水花打湿了一些呢。",
 			typewriter = {
 				speed = 0.05,
@@ -380,8 +380,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_159",
 			hidePaintObj = true,
 			say = "{namecode:231:渡良濑}微微笑着，用手帕擦干了我不知何时被打湿的头发。",
@@ -394,10 +394,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_159",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 302250,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这样就好了~",
 			typewriter = {
 				speed = 0.05,
@@ -433,10 +433,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_159",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301910,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……指挥官居然不知道游乐园今天的日程么……",
 			typewriter = {
 				speed = 0.05,
@@ -447,10 +447,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_159",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301910,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:234:凉波}这里有游览手册，给你。",
 			typewriter = {
 				speed = 0.05,
@@ -508,8 +508,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_159",
 			hidePaintObj = true,
 			say = "{namecode:231:渡良濑}话音刚落，表演区域的舞台上便传来了一阵音乐声。",
@@ -521,28 +521,28 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_159",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_159",
 			actor = 401353,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸嘿~大家好！我是魔法少女偶像小咪菓！今天就让我们一起创造奇迹吧！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -563,8 +563,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_159",
 			hidePaintObj = true,
 			say = "{namecode:410:Z35}挥舞着魔法棒，在舞台上光芒四射。",
@@ -574,8 +574,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_159",
 			hidePaintObj = true,
 			say = "随着{namecode:410:Z35}的咒语，水花化作彩虹和闪耀的宝石，让台下的其他人发出阵阵惊叹。",
@@ -676,8 +676,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_159",
 			hidePaintObj = true,
 			say = "就在看台上的{namecode:410:Z35}表演看得入神时，一个熟悉的声音在耳边响起。",
@@ -717,10 +717,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_159",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202085,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "现在的谢菲尔德是女仆魔法少女。来，我们一起去打败邪恶势力吧！",
 			typewriter = {
 				speed = 0.05,
@@ -740,8 +740,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_159",
 			hidePaintObj = true,
 			say = "还没等我反应过来，谢菲尔德已经拉着我登上了舞台。",
@@ -751,8 +751,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_159",
 			hidePaintObj = true,
 			say = "随即一把手枪就被谢菲尔德塞进了我的手中。",
@@ -765,10 +765,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_159",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401353,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "勇敢的指挥官呀，跟着小咪菓的指示，使用你的魔法武器吧！",
 			typewriter = {
 				speed = 0.05,
@@ -779,10 +779,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_159",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202085,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错，主人。让我们一起消灭邪恶吧！",
 			typewriter = {
 				speed = 0.05,
@@ -790,12 +790,12 @@ return {
 			}
 		},
 		{
-			actor = 401353,
 			side = 2,
 			bgName = "star_level_bg_159",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 401353,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "对准银幕上出现的邪恶势力，射击——",
 			typewriter = {
 				speed = 0.05,
@@ -803,8 +803,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -813,27 +813,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_159",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_159",
 			say = "在{namecode:410:Z35}和谢菲尔德的配合下，手忙脚乱地“打败”了所有敌人。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -844,10 +844,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_159",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401353,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嘿嘿~指挥官太棒了！和小咪菓一起拯救了世界！",
 			typewriter = {
 				speed = 0.05,
@@ -855,8 +855,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -893,10 +893,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_159",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102260,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:410:Z35}和谢菲尔德的表演也很不错~！下次要不要加入一些超级英雄元素哇？",
 			typewriter = {
 				speed = 0.05,
@@ -904,12 +904,12 @@ return {
 			}
 		},
 		{
-			actor = 102260,
 			side = 2,
 			bgName = "star_level_bg_159",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 102260,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "超级英雄魔法少女！咻咻咻——啪——！将敌人一网打尽！",
 			typewriter = {
 				speed = 0.05,
@@ -917,8 +917,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -927,12 +927,12 @@ return {
 			}
 		},
 		{
-			actor = 401353,
 			side = 2,
 			bgName = "star_level_bg_159",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 401353,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸——这样不就不可爱了嘛！",
 			typewriter = {
 				speed = 0.05,
@@ -940,8 +940,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -953,10 +953,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_159",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯……那让邪恶势力变得更可爱一些怎么样？",
 			typewriter = {
 				speed = 0.05,
@@ -967,10 +967,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_159",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "比如，设计一些北极兔……咳……",
 			typewriter = {
 				speed = 0.05,
@@ -1017,12 +1017,12 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "star_level_bg_159",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "好主意，那我们这就去吧~！",
 			typewriter = {
 				speed = 0.05,
@@ -1030,8 +1030,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1065,8 +1065,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_159",
 			hidePaintObj = true,
 			say = "之后，便和大家结伴向水上乐园附近的休息区走去。",

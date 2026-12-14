@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
-			say = "辛劳的工作之余，我走进温泉山庄，准备放松一下。",
 			bgm = "bar-soft",
+			say = "辛劳的工作之余，我走进温泉山庄，准备放松一下。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_157",
 			say = "奇怪的是，以往热闹的温泉山庄今天异常安静。",
 			typewriter = {
@@ -73,8 +73,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "黑色薄纱混合着水雾，迪盖·特鲁因出现在了池边。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -84,10 +84,10 @@ return {
 			actor = 802041,
 			actorName = "{playername}",
 			bgName = "star_level_bg_157",
+			say = "我只是想泡个温泉放松一下……没想到有人已经捷足先登了。",
 			side = 2,
 			portrait = "zhihuiguan",
 			hideRecordIco = true,
-			say = "我只是想泡个温泉放松一下……没想到有人已经捷足先登了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -180,11 +180,11 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_157",
-			actor = 802041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 802041,
 			nameColor = "#A9F548FF",
 			say = "她没有接着往下说，而是带着审视的目光上下扫了几眼。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -219,10 +219,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 802041,
 			actorName = "{playername}",
 			say = "“净化”……具体是要做什么？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -278,11 +278,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_157",
-			actor = 802041,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 802041,
 			nameColor = "#A9F548FF",
 			say = "她一边说着，一边轻扭腰肢退到浴池边，大大方方地摆出了一个邀请的姿势。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -294,8 +294,8 @@ return {
 			bgName = "star_level_bg_157",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "随后又带着些许戏谑地吐了吐舌头，像是满心期待下一步的进展。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -330,10 +330,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 802041,
 			actorName = "{playername}",
 			say = "我算是明白你进行净化仪式的意义了……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -344,10 +344,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_157",
 			portrait = "zhihuiguan",
+			hideRecordIco = true,
 			actor = 802041,
 			actorName = "{playername}",
 			say = "就是为了引诱我踩进你的陷阱，对吧？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

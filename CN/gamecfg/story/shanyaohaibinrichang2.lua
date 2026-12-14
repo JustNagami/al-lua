@@ -9,11 +9,11 @@ return {
 		{
 			expression = 1,
 			side = 2,
-			bgName = "star_level_bg_539",
 			spine = true,
 			withoutActorName = true,
-			hideRecordIco = true,
+			bgName = "star_level_bg_539",
 			bgm = "doa-az-story-1",
+			hideRecordIco = true,
 			actor = 10600111,
 			nameColor = "#A9F548FF",
 			say = "午后，我在雫的带领下来到了一片由数块礁石环抱而成的隐秘海滨。",
@@ -22,9 +22,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -87,11 +87,11 @@ return {
 			}
 		},
 		{
-			actor = 10600111,
-			side = 2,
-			bgName = "star_level_bg_539",
 			spine = true,
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_539",
+			actor = 10600111,
 			nameColor = "#A9F548FF",
 			say = "啊还有这边！那块石头下面游过去的那群银色的小鱼！",
 			typewriter = {
@@ -99,17 +99,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -117,14 +117,14 @@ return {
 			}
 		},
 		{
-			actor = 10600111,
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600111,
 			nameColor = "#A9F548FF",
 			say = "她双眼发亮地指向一处铺满青苔的岩缝，尾巴也随着她的动作轻轻扫动着水面。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -148,10 +148,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "可能是它们已经认识你了。",
 			typewriter = {
 				speed = 0.05,
@@ -249,10 +249,10 @@ return {
 			bgName = "star_level_bg_539",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "别动，交给我来解决。",
 			typewriter = {
 				speed = 0.05,
@@ -323,10 +323,10 @@ return {
 			bgName = "star_level_bg_539",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 10600111,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "别担心，港区有专门打理这种小问题的设备。一会儿我带你去，很快就好。",
 			typewriter = {
 				speed = 0.05,
@@ -347,14 +347,14 @@ return {
 			}
 		},
 		{
-			actor = 10600111,
 			side = 2,
 			bgName = "star_level_bg_539",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 10600111,
 			nameColor = "#A9F548FF",
 			say = "我们在被阳光晒得微暖的干燥礁石上并肩坐下，四周只有潮水轻柔往复的声音。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

@@ -1,13 +1,13 @@
 return {
-	id = "WORLD507C",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD507C",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "这一片残骸已经大部沉入水下成为了藻类的家园，看起来很久以前就被摧毁了。",
 			typewriter = {
 				speed = 0.05,

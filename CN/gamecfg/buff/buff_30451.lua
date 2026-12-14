@@ -19,8 +19,8 @@ return {
 				"onBattleBuffCount"
 			},
 			arg_list = {
-				target = "TargetSelf",
 				skill_id = 30451,
+				target = "TargetSelf",
 				countType = 30450
 			}
 		}
@@ -31,12 +31,12 @@ return {
 	desc_get = "主炮每进行12次攻击，触发专属弹幕-小安克雷奇I",
 	name = "专属弹幕-小安克雷奇I",
 	init_effect = "",
+	id = 30451,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "主炮每进行12次攻击，触发专属弹幕-小安克雷奇I",
 	stack = 1,
-	id = 30451,
+	color = "red",
 	icon = 20200,
 	last_effect = ""
 }

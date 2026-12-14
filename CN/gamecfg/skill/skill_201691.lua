@@ -1,7 +1,7 @@
 return {
-	focus_duration = 1,
-	name = "2026撒丁SP活动 皮肤展示",
 	cd = 0,
+	name = "2026撒丁SP活动 皮肤展示",
+	focus_duration = 1,
 	cutin_script = "拍摄开始！",
 	id = 201691,
 	painting = 0,

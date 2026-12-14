@@ -1,9 +1,9 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YONGYEHUANGUANG14",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YONGYEHUANGUANG14",
 	fadein = 1.5,
 	scripts = {
 		{
@@ -35,11 +35,11 @@ return {
 			}
 		},
 		{
-			actor = 403010,
 			side = 2,
 			bgName = "bg_hms_7",
-			nameColor = "#ff5c5c",
 			dir = 1,
+			actor = 403010,
+			nameColor = "#ff5c5c",
 			say = "啊啊啊啊！这些舰载机太烦人了！",
 			typewriter = {
 				speed = 0.05,
@@ -51,8 +51,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -77,15 +77,15 @@ return {
 			}
 		},
 		{
-			actor = 201230,
 			side = 2,
 			bgName = "bg_hms_7",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 201230,
+			nameColor = "#a9f548",
 			say = "呼~动力受损的{namecode:426}应该一段时间动弹不得了，暂时脱离险境~",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -126,11 +126,11 @@ return {
 			}
 		},
 		{
-			actor = 201230,
 			side = 2,
 			bgName = "bg_hms_7",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 201230,
+			nameColor = "#a9f548",
 			say = "什么！？战列舰编队怎么可能跑得这么快...？！",
 			typewriter = {
 				speed = 0.05,
@@ -142,8 +142,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -171,8 +171,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_hms_7",
-			actor = 206060,
 			dir = 1,
+			actor = 206060,
 			nameColor = "#a9f548",
 			say = "嗯，绝对没错。",
 			typewriter = {
@@ -204,8 +204,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_hms_7",
-			actor = 206060,
 			dir = 1,
+			actor = 206060,
 			nameColor = "#a9f548",
 			say = "…我觉得几艘侦察机不可能对主力舰造成有效的损害。不过既然你这么说的话，稍等一下——",
 			typewriter = {
@@ -220,14 +220,14 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			bgName = "bg_hms_7",
 			actor = 206060,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "唔…？{namecode:436}对于侦察机的攻击没有任何回应，位于两侧的{namecode:433}和{namecode:434}也是一样。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -268,11 +268,11 @@ return {
 			}
 		},
 		{
-			actor = 202080,
 			side = 2,
 			bgName = "bg_hms_7",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 202080,
+			nameColor = "#a9f548",
 			say = "对于攻击没有回应、高速的移动的主力舰队……难道说…！",
 			dialogShake = {
 				speed = 0.09,
@@ -305,9 +305,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_hms_7",
+			dir = 1,
 			say = "话音刚落，谢菲尔德便急迫地掉头，向着铁血主力舰队的方向冲了过去。",
 			typewriter = {
 				speed = 0.05,

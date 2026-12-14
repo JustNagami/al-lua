@@ -25,8 +25,8 @@ return {
 			style = {
 				text = "让我们来看看炼金工坊中其他工具配方所需素材",
 				mode = 1,
-				posY = 0,
 				dir = 1,
+				posY = 0,
 				posX = 0
 			}
 		}

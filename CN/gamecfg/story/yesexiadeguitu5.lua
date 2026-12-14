@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YESEXIADEGUITU5",
-	once = true,
 	fadeType = 1,
+	once = true,
+	id = "YESEXIADEGUITU5",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 904010,
 			nameColor = "#a9f548",
 			side = 0,
-			bgm = "battle-boss-italy",
 			dir = 1,
 			say = "雷达检测到前方有新的舰队出现，是新的皇家巡逻队么…",
+			bgm = "battle-boss-italy",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -56,8 +56,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 0,
-			actor = 900236,
 			dir = 1,
+			actor = 900236,
 			say = "糟了，是皇家的阿瑞托莎！",
 			typewriter = {
 				speed = 0.05,
@@ -72,8 +72,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 0,
-			actor = 901020,
 			dir = 1,
+			actor = 901020,
 			say = "意图被发现了，不能让她回去报信。",
 			typewriter = {
 				speed = 0.05,

@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024天城航母活动 EX 困难模式二阶段灵体被动",
 	time = 0,
-	color = "yellow",
+	name = "2024天城航母活动 EX 困难模式二阶段灵体被动",
+	init_effect = "",
+	id = 201105,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201105,
+	color = "yellow",
 	icon = 201105,
 	last_effect = "",
 	effect_list = {
@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				group = 201105,
-				attr = "damageReduceFromAmmoType_2",
-				number = 0.5
+				number = 0.5,
+				attr = "damageReduceFromAmmoType_2"
 			}
 		},
 		{
@@ -28,8 +28,8 @@ return {
 			},
 			arg_list = {
 				group = 201105,
-				attr = "damageReduceFromAmmoType_4",
-				number = 0.5
+				number = 0.5,
+				attr = "damageReduceFromAmmoType_4"
 			}
 		},
 		{
@@ -39,8 +39,8 @@ return {
 			},
 			arg_list = {
 				group = 201105,
-				attr = "damageReduceFromAmmoType_7",
-				number = 0.5
+				number = 0.5,
+				attr = "damageReduceFromAmmoType_7"
 			}
 		},
 		{
@@ -49,8 +49,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "igniteReduce",
-				number = -90000
+				number = -90000,
+				attr = "igniteReduce"
 			}
 		}
 	}

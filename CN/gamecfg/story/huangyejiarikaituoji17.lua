@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_160",
+			bgm = "story-richang-westdaily",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在做出决定后，印第安纳提议重新回到酒馆之中做计划。",
-			bgm = "story-richang-westdaily",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -38,9 +38,9 @@ return {
 			bgName = "star_level_bg_160",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "你怎么自然而然就加入我们的团队讨论了……？",
 			typewriter = {
@@ -178,11 +178,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "神秘女郎",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "很可惜，我并没有掌握比你更多的情报。我也只是隐约察觉了这个小镇有诡异之处。",
@@ -237,8 +237,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_160",
 			hidePaintObj = true,
 			say = "匹兹堡压低了声音，红色的眸子里流转着我看不懂的妖冶色彩。",
@@ -280,9 +280,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_160",
 			factiontag = "赏金猎人",
 			dir = 1,
+			bgName = "star_level_bg_160",
 			actor = 105151,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
@@ -292,17 +292,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -325,11 +325,11 @@ return {
 			}
 		},
 		{
-			actor = 103281,
 			side = 2,
 			bgName = "star_level_bg_160",
 			factiontag = "神秘女郎",
 			dir = 1,
+			actor = 103281,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "算了算了~那就祝你们今晚的行动顺利。",
@@ -339,27 +339,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_521",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_521",
 			say = "入夜后，我和鲱鱼、大黄蜂开始了行动。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -372,9 +372,9 @@ return {
 			bgName = "star_level_bg_521",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "奇怪，明明想要知道矿洞所在的方位一点也不难，为什么之前那么多天我压根没想起过这件事？",
 			typewriter = {
@@ -403,9 +403,9 @@ return {
 			bgName = "star_level_bg_521",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "对哦！怎么连这么重要的事情我都忘了！",
 			typewriter = {
@@ -427,8 +427,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "说话间，我们抵达了矿洞附近。",
@@ -438,8 +438,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			say = "四周荒草丛生，能看到明显被镰刀收割过的痕迹。",
@@ -449,10 +449,10 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_521",
 			factiontag = "指挥官",
+			actor = 0,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（看来法戈的确没有说谎。不过这里的荒草到底是有什么不一样么……）",
@@ -468,8 +468,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_521",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -480,12 +480,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_521",
 			factiontag = "指挥官",
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
+			actor = 0,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（这个黑色的痕迹会是导致那场意外的原因么……？）",
 			typewriter = {
@@ -494,12 +494,12 @@ return {
 			}
 		},
 		{
-			actor = 0,
 			side = 2,
 			bgName = "star_level_bg_521",
 			factiontag = "指挥官",
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
+			actor = 0,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "（看来只能深入这个矿洞内才会有答案了。）",
 			typewriter = {
@@ -543,9 +543,9 @@ return {
 			bgName = "star_level_bg_521",
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "指挥官既然敢来，应该就证明诅咒不存在吧！",
 			typewriter = {
@@ -574,9 +574,9 @@ return {
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
 			optionFlag = 1,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "你看！指挥官的回答充满了决心！",
 			typewriter = {
@@ -591,9 +591,9 @@ return {
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
 			optionFlag = 2,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "呃……这种时候，犹豫不太好吧？",
 			typewriter = {
@@ -608,9 +608,9 @@ return {
 			factiontag = "菠萝披萨快枪手",
 			dir = 1,
 			optionFlag = 3,
-			actorName = "大黄蜂",
-			actor = 107120,
 			nameColor = "#A9F548FF",
+			actor = 107120,
+			actorName = "大黄蜂",
 			hidePaintObj = true,
 			say = "？？指挥官，你是认真的么？",
 			typewriter = {
@@ -673,28 +673,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_task",
+			bgm = "story-darkplan",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "昏暗潮湿的废弃矿洞中，狭窄的隧道蜿蜒延伸。",
-			bgm = "story-darkplan",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -702,8 +702,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "大黄蜂手持着一盏小小的煤油灯，走在前方。",
@@ -728,8 +728,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "就在鲱鱼发出了一声小小的抱怨后，前方的某条隧道中传出了隐约的交谈声。",
@@ -739,8 +739,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "大黄蜂心领神会地熄灭了手中的煤油灯后，我们小心翼翼地朝着交谈声传出的方向靠近。",
@@ -783,8 +783,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "闪亮的小镇镇长",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "{namecode:524}",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "可是拉菲她……真的没问题吗，{namecode:98:明石}？",
 			typewriter = {
@@ -798,8 +798,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "野心勃勃的商人",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "{namecode:98}",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "请相信{namecode:98:明石}喵~变成白兔是拉菲小姐自愿的喵，而且小镇的经济不是越来越好了嘛。",
 			typewriter = {
@@ -813,8 +813,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "闪亮的小镇镇长",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "{namecode:524}",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "说的也是呢！人来得越来越多了！小镇迟早有一天会恢复原来的闪亮~！",
 			typewriter = {
@@ -828,8 +828,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "野心勃勃的商人",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "{namecode:98}",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "喵呼呼……没错没错，{namecode:98:明石}也能赚得盆满钵满！",
 			typewriter = {
@@ -843,8 +843,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "野心勃勃的商人",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "{namecode:98}",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "就再加大一点功率吧喵~沙尘暴的幻境再频繁一点，让所有人都离不开这里喵~",
 			typewriter = {
@@ -858,8 +858,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "闪亮的小镇镇长",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "{namecode:524}",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "话说，除了沙尘暴之外。你在水源和食物里加的那个药物，不会有什么副作用吧？",
 			typewriter = {
@@ -873,8 +873,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "野心勃勃的商人",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "{namecode:98}",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "当然不会了喵~{namecode:98:明石}出品必属精品喵！",
 			typewriter = {
@@ -888,8 +888,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "野心勃勃的商人",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "{namecode:98}",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "其实只是配合一些暗示就能让大家做梦的无害用品喵~诅咒之类的传言能顺利散播就是多亏了它喵~",
 			typewriter = {
@@ -903,8 +903,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "野心勃勃的商人",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "{namecode:98}",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "{namecode:524:圣地亚哥}不用担心的喵，你只要继续待在这里，{namecode:98:明石}就能以你的名义让小镇继续蒸蒸日上喵~！",
 			typewriter = {
@@ -918,8 +918,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "闪亮的小镇镇长",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "{namecode:524}",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "太感谢你了~！{namecode:98:明石}！当初同意你来做生意果然是个明智的选择！",
 			typewriter = {
@@ -933,8 +933,8 @@ return {
 			bgName = "bg_story_task",
 			factiontag = "野心勃勃的商人",
 			dir = 1,
-			nameColor = "#FF9B93",
 			actorName = "{namecode:98}",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "喵呼呼，{namecode:98:明石}也没想到你这么好骗……不，这么信任{namecode:98:明石}喵！",
 			typewriter = {
@@ -943,8 +943,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "不远处的隧道被布置成了工坊的模样。",
@@ -954,8 +954,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "工坊中满是看不出用途的机器，而其中绿色的猫咪熟稔地操作着它们。",
@@ -965,8 +965,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "而混杂在这些机器中间的，还有一座牢笼。",
@@ -976,8 +976,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "红发的少女正坐在笼中，心情颇好地哼着歌。",
@@ -1013,11 +1013,11 @@ return {
 			}
 		},
 		{
-			actor = 102080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "闪亮的小镇镇长",
 			dir = 1,
+			actor = 102080,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "咦……？怎么总感觉有股视线。嘿呀，我看——！",
@@ -1027,8 +1027,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "笼中的{namecode:524:圣地亚哥}突然站了起来，正巧和我四目相对。",
@@ -1038,11 +1038,11 @@ return {
 			}
 		},
 		{
-			actor = 102080,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "闪亮的小镇镇长",
 			dir = 1,
+			actor = 102080,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "啊，{namecode:98:明石}！有客人哦——！",

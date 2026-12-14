@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "",
 	cd = 0,
+	picture = "0",
+	desc = "【柯梦波丹】：同时获得所有种类【维纳斯饮料】的效果",
 	painting = 0,
 	id = 106534,
-	picture = "0",
 	castCV = "",
-	desc = "【柯梦波丹】：同时获得所有种类【维纳斯饮料】的效果",
 	aniEffect = {
 		effect = "jineng",
 		offset = {
@@ -17,9 +17,9 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillAddBuff",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillAddBuff",
 			target_choise = {
 				"TargetSelf"
 			},

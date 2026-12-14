@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "MAOZIHUODONG28",
-	once = true,
 	fadeType = 1,
+	once = true,
+	id = "MAOZIHUODONG28",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 900219,
 			side = 2,
 			bgName = "bg_cccp_7",
-			nameColor = "#ff5c5c",
 			dir = 1,
-			say = "居然这样也能战斗么…？！",
 			bgm = "bgm-cccp",
+			actor = 900219,
+			nameColor = "#ff5c5c",
+			say = "居然这样也能战斗么…？！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -40,11 +40,11 @@ return {
 			}
 		},
 		{
-			actor = 900219,
 			side = 2,
 			bgName = "bg_cccp_7",
-			nameColor = "#ff5c5c",
 			dir = 1,
+			actor = 900219,
+			nameColor = "#ff5c5c",
 			say = "I will be back …!",
 			typewriter = {
 				speed = 0.05,
@@ -56,8 +56,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = -2500,
+					type = "move",
 					delay = 1.2,
 					dur = 1,
 					x = 0
@@ -65,9 +65,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_cccp_7",
+			dir = 1,
 			say = "清除者高举着一只手，似乎说了些什么，然后消失在水面之下",
 			typewriter = {
 				speed = 0.05,
@@ -82,8 +82,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_cccp_7",
-			actor = 701040,
 			dir = 1,
+			actor = 701040,
 			nameColor = "#a9f548",
 			say = "这样…？刚刚嚣张的气焰到哪去了？见识到塔什干的厉害了吧！",
 			typewriter = {
@@ -112,9 +112,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_cccp_7",
+			dir = 1,
 			say = "轰隆隆隆隆-----！",
 			dialogShake = {
 				speed = 0.09,
@@ -134,8 +134,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_cccp_7",
-			actor = 107070,
 			dir = 1,
+			actor = 107070,
 			nameColor = "#a9f548",
 			say = "啊咧，还有后手么？！冰要塞残存的结构开始崩塌了，大家注意规避！",
 			typewriter = {
@@ -148,15 +148,15 @@ return {
 			}
 		},
 		{
-			say = "天崩地裂一般的响动之后，海面上除了漂浮的塞壬舰队的残骸之外，要塞的存在被整个抹除了，连一丝痕迹都没剩下。",
 			side = 2,
 			bgName = "bg_cccp_8",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "bgm-cccp2",
+			say = "天崩地裂一般的响动之后，海面上除了漂浮的塞壬舰队的残骸之外，要塞的存在被整个抹除了，连一丝痕迹都没剩下。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -181,9 +181,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_cccp_8",
+			dir = 1,
 			say = "风暴不知何时也停止了，乌云开始消散，几缕阳光透过乌云洒在海面。",
 			typewriter = {
 				speed = 0.05,
@@ -227,9 +227,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_cccp_8",
+			dir = 1,
 			say = "眼前的极地之海，一片平静，和来的时候似乎相似，却又不尽相同。",
 			typewriter = {
 				speed = 0.05,
@@ -257,9 +257,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_cccp_8",
+			dir = 1,
 			say = "没错，确实是坎坷曲折，甚至还一览了传说中北方联合的极地舰队的真正姿态…",
 			typewriter = {
 				speed = 0.05,
@@ -271,9 +271,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_cccp_8",
+			dir = 1,
 			say = "等办好防区交接之类的事之后，终于可以回港区好好休息一下了吧",
 			typewriter = {
 				speed = 0.05,
@@ -285,9 +285,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_cccp_8",
+			dir = 1,
 			say = "正当这么想的时候——",
 			typewriter = {
 				speed = 0.05,
@@ -302,8 +302,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_cccp_8",
-			actor = 705050,
 			dir = 1,
+			actor = 705050,
 			nameColor = "#a9f548",
 			say = "指挥官同志，如果可以的话，能稍微在北方联合再待一阵子么？",
 			typewriter = {

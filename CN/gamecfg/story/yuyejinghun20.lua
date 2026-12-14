@@ -1,37 +1,37 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN20",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN20",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 11,
 			side = 2,
-			bgName = "star_level_bg_146",
 			factiontag = "可乐！薯片！游戏！",
-			actorName = "古堡二小姐",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_146",
 			bgm = "story-richang-10",
 			actor = 9600051,
-			nameColor = "#A9F548FF",
+			actorName = "古堡二小姐",
 			say = "啧，又死了。果然没有姐姐就不行吗……（小声）。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -160,11 +160,11 @@ return {
 		{
 			portrait = 502070,
 			side = 2,
+			actorName = "文学少女KP",
 			bgName = "star_level_bg_156",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
 			bgm = "theme-highseasfleet-reborn",
-			actorName = "文学少女KP",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "于是，调查员使用魅惑术成功进入了收藏室。",
 			typewriter = {
@@ -172,17 +172,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -284,9 +284,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "同时提供除虫服务",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
 			actorName = "皇家顾问KP",
+			optionFlag = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "Yes。",
 			typewriter = {
@@ -434,9 +434,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "同时提供除虫服务",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "皇家顾问KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "已经删减过很多了，如果按照陛下原先的意思……不提也罢。",
 			typewriter = {
@@ -449,9 +449,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
 			actorName = "文学少女KP",
+			optionFlag = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "自然是皇家的伊丽莎白小姐嘛~不过我也做了点微小的贡献哦。",
 			typewriter = {
@@ -463,10 +463,10 @@ return {
 			portrait = 605020,
 			side = 2,
 			bgName = "star_level_bg_156",
-			nameColor = "#A9F548FF",
+			actorName = "利托里奥",
 			dir = 1,
 			optionFlag = 3,
-			actorName = "利托里奥",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呜呜呜！",
 			painting = {
@@ -495,10 +495,10 @@ return {
 			portrait = 605020,
 			side = 2,
 			bgName = "star_level_bg_156",
-			nameColor = "#A9F548FF",
+			actorName = "利托里奥",
 			dir = 1,
 			optionFlag = 3,
-			actorName = "利托里奥",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "啊……路过路过，指挥官你们继续玩……继续玩~",
 			painting = {
@@ -537,11 +537,11 @@ return {
 			}
 		},
 		{
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "忧愁又疯狂的新娘",
-			side = 2,
+			actor = 9600031,
 			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "亲爱的调查员，您刚才……对我妹妹做了什么？",
@@ -569,9 +569,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "忧愁又疯狂的新娘",
-			actorName = "古堡大小姐",
-			actor = 9600031,
 			nameColor = "#A9F548FF",
+			actor = 9600031,
+			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "是这样啊~那就让我们好好聊聊这件事吧~",
 			typewriter = {
@@ -582,12 +582,12 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_156",
 			factiontag = "忧愁又疯狂的新娘",
-			actorName = "古堡大小姐",
+			nameColor = "#FF9B93",
+			bgName = "star_level_bg_156",
 			bgm = "story-oldcastle-carnival",
 			actor = 9600031,
-			nameColor = "#FF9B93",
+			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "本来我是想把你做成祭品的。可是妹妹说她喜欢你，要和你相守一生……",
 			typewriter = {
@@ -595,17 +595,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -613,11 +613,11 @@ return {
 			}
 		},
 		{
-			actor = 9600031,
 			nameColor = "#FF9B93",
+			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "忧愁又疯狂的新娘",
-			side = 2,
+			actor = 9600031,
 			actorName = "古堡大小姐",
 			hidePaintObj = true,
 			say = "我知道那种被迫与挚爱分离的痛苦……既然这样，就请调查员永远陪着我可爱的妹妹吧~",
@@ -669,8 +669,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -684,9 +684,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_159",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			bgm = "theme-ijndailymeeting",
 			actorName = "文学少女KP",
+			bgm = "theme-ijndailymeeting",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "恭喜指挥官，再次解锁了一个BE！",
 			typewriter = {
@@ -767,9 +767,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_159",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			optionFlag = 3,
 			actorName = "文学少女KP",
+			optionFlag = 3,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "某个可爱又迷人的反派角色哦。",
 			typewriter = {

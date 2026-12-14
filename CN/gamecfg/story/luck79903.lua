@@ -1,8 +1,8 @@
 return {
-	id = "LUCK79903",
 	mode = 2,
-	fadein = 1.5,
 	once = true,
+	id = "LUCK79903",
+	fadein = 1.5,
 	scripts = {
 		{
 			actor = 799030,
@@ -23,8 +23,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 799030,
 			dir = 1,
+			actor = 799030,
 			say = "嘿嘿，既然变强了，那指挥官要给我什么样的特别奖励呢？",
 			painting = {
 				alpha = 0.3,
@@ -54,8 +54,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 799030,
 			dir = 1,
+			actor = 799030,
 			say = "有迪米特里在，指挥官每天都会收获满满当当的快乐，就这样充满力量地继续前行吧！",
 			painting = {
 				alpha = 0.3,

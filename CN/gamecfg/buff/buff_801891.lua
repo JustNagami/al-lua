@@ -9,8 +9,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.05
+					number = -0.05,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -24,8 +24,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.062
+					number = -0.062,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -39,8 +39,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.074
+					number = -0.074,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -54,8 +54,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.09
+					number = -0.09,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -69,8 +69,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.105
+					number = -0.105,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -84,8 +84,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.12
+					number = -0.12,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -99,8 +99,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.14
+					number = -0.14,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -114,8 +114,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.158
+					number = -0.158,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -129,8 +129,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.176
+					number = -0.176,
+					attr = "injureRatio"
 				}
 			}
 		}
@@ -144,20 +144,20 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "injureRatio",
-					number = -0.2
+					number = -0.2,
+					attr = "injureRatio"
 				}
 			}
 		}
 	},
-	init_effect = "jinengchufared",
-	name = "",
 	time = 8,
-	color = "red",
+	name = "",
+	init_effect = "jinengchufared",
+	id = 801891,
 	picture = "",
 	desc = "属性提升",
 	stack = 1,
-	id = 801891,
+	color = "red",
 	icon = 801890,
 	last_effect = ""
 }

@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024春节共斗 牵引",
 	time = 0.1,
+	name = "2024春节共斗 牵引",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -27,8 +27,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 201231,
-				minTargetNumber = 1,
 				target = "TargetShipTag",
+				minTargetNumber = 1,
 				ship_tag_list = {
 					"SIGN"
 				}

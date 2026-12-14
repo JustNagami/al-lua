@@ -6,11 +6,11 @@ return {
 				"onHPRatioUpdate"
 			},
 			arg_list = {
+				skill_id = 150242,
 				minTargetNumber = 1,
 				quota = 1,
-				target = "TargetSelf",
 				hpUpperBound = 0.6,
-				skill_id = 150242,
+				target = "TargetSelf",
 				check_target = {
 					"TargetPlayerVanguardFleet",
 					"TargetShipTag"
@@ -34,12 +34,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 150242,
 	time = 0,
-	color = "blue",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 150242,
+	color = "blue",
 	icon = 150240,
 	last_effect = ""
 }

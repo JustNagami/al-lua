@@ -7,23 +7,23 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
 			bgName = "bg_spycity_2",
-			asideType = 4,
 			bgm = "story-antarctica-serious",
+			stopbgm = true,
+			asideType = 4,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -64,9 +64,9 @@ return {
 		},
 		{
 			side = 2,
-			bgName = "bg_story_task",
 			factiontag = "警校教官",
 			dir = 1,
+			bgName = "bg_story_task",
 			bgm = "story-spycity-fashion",
 			actor = 399040,
 			nameColor = "#A9F548FF",
@@ -77,17 +77,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -124,11 +124,11 @@ return {
 			}
 		},
 		{
-			actor = 399040,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "警校教官",
 			dir = 1,
+			actor = 399040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我听警视长说自己的学生回来了呢~怎么，不想见到老师我吗？",
@@ -166,11 +166,11 @@ return {
 			}
 		},
 		{
-			actor = 399040,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "警校教官",
 			dir = 1,
+			actor = 399040,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "很好~",
@@ -239,9 +239,9 @@ return {
 		{
 			portrait = 401022,
 			side = 2,
+			actorName = "剧中旁白",
 			bgName = "star_level_bg_310",
 			factiontag = "旁白",
-			actorName = "剧中旁白",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你一走进会议室，就立刻被六双眼睛紧紧盯住了。",
@@ -250,17 +250,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -338,11 +338,11 @@ return {
 			}
 		},
 		{
-			actor = 408100,
 			side = 2,
 			bgName = "star_level_bg_310",
 			factiontag = "交通执行课 巡查部长",
 			dir = 1,
+			actor = 408100,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哈？把大家都叫出来就是为了这种事啊？",
@@ -382,11 +382,11 @@ return {
 			}
 		},
 		{
-			actor = 401130,
 			side = 2,
 			bgName = "star_level_bg_310",
 			factiontag = "搜查二课 警部补",
 			dir = 1,
+			actor = 401130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "说的是啊~人事一课监察系应该对我们的资料都有详细记录吧，特别顾问不应该先去那边看看吗？",
@@ -424,11 +424,11 @@ return {
 			}
 		},
 		{
-			actor = 299010,
 			side = 2,
 			bgName = "star_level_bg_310",
 			factiontag = "搜查一课 警部",
 			dir = 1,
+			actor = 299010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "嗯……监察档案啊，我记得是放在旁边那栋档案馆里的吧？",
@@ -515,11 +515,11 @@ return {
 			}
 		},
 		{
-			actor = 408140,
 			side = 2,
 			bgName = "star_level_bg_310",
 			factiontag = "零课 警部补",
 			dir = 1,
+			actor = 408140,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "火势看起来不大，现在过去也许还能剩点什么……唉，好麻烦啊……",
@@ -572,11 +572,11 @@ return {
 			}
 		},
 		{
-			actor = 299010,
 			side = 2,
 			bgName = "star_level_bg_310",
 			factiontag = "搜查一课 警部",
 			dir = 1,
+			actor = 299010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "欸，顾问等等，我叫上搜查一课的人一起去呀~！",
@@ -588,11 +588,11 @@ return {
 		{
 			portrait = 312013,
 			side = 2,
-			bgName = "bg_spycity_2",
 			factiontag = "导演",
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actorName = "{namecode:98:明石}",
+			nameColor = "#A9F548FF",
+			bgName = "bg_spycity_2",
 			hidePaintObj = true,
 			say = "CUT~喵！",
 			typewriter = {
@@ -600,17 +600,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

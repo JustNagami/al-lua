@@ -1,17 +1,17 @@
 return {
-	id = "WORLD508C",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD508C",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 900286,
 			nameColor = "#ff5c5c",
 			side = 2,
-			bgm = "battle-ashes-theme",
 			dir = 1,
 			say = "应对及时，但是无效。在你发动攻击前，我的战术就已经成功了。",
+			bgm = "battle-ashes-theme",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

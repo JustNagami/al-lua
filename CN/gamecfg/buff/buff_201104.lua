@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024天城航母活动 EX 一阶段转场",
 	time = 2.5,
-	color = "yellow",
+	name = "2024天城航母活动 EX 一阶段转场",
+	init_effect = "",
+	id = 201104,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201104,
+	color = "yellow",
 	icon = 201104,
 	last_effect = "Bossbomb",
 	effect_list = {
@@ -57,8 +57,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 1,
+				target = "TargetSelf",
 				skill_id = 201104
 			}
 		},

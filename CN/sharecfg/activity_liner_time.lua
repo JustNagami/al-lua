@@ -64,8 +64,8 @@ pg.base.activity_liner_time = {}
 
 ;(function()
 	pg.base.activity_liner_time[1] = {
-		type = 4,
 		desc_before = "休息或其它",
+		type = 4,
 		id = 1,
 		desc_after = "休息或其它",
 		bg_name = "night",
@@ -79,8 +79,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[2] = {
-		type = 1,
 		desc_before = "参加「启航之宴」",
+		type = 1,
 		id = 2,
 		desc_after = "吃饱喝足，宴会圆满结束",
 		bg_name = "day",
@@ -94,8 +94,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[3] = {
-		type = 1,
 		desc_before = "计划去运动场活动一下",
+		type = 1,
 		id = 3,
 		desc_after = "在运动场见识了一场精彩的比赛",
 		bg_name = "day",
@@ -109,8 +109,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[4] = {
-		type = 1,
 		desc_before = "计划去水族馆参观一下",
+		type = 1,
 		id = 4,
 		desc_after = "在水族馆度过了惬意的时光",
 		bg_name = "day",
@@ -124,8 +124,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[5] = {
-		type = 1,
 		desc_before = "考虑去露天水吧小酌几杯",
+		type = 1,
 		id = 5,
 		desc_after = "欣赏了柴郡厉害的魔术表演",
 		bg_name = "dusk",
@@ -140,8 +140,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[6] = {
 		param = "4",
-		type = 2,
 		desc_before = "无计划自由时间",
+		type = 2,
 		id = 6,
 		desc_after = "探索了$1",
 		bg_name = "night",
@@ -151,8 +151,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[7] = {
-		type = 3,
 		desc_before = "前去神秘角落赴约",
+		type = 3,
 		id = 7,
 		desc_after = "成为，调查员！",
 		bg_name = "night",
@@ -170,8 +170,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[8] = {
-		type = 4,
 		desc_before = "休息或其它",
+		type = 4,
 		id = 8,
 		desc_after = "休息或其它",
 		bg_name = "night",
@@ -185,8 +185,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[9] = {
-		type = 1,
 		desc_before = "考虑去露天泳池游泳",
+		type = 1,
 		id = 9,
 		desc_after = "将过热的阿尔萨斯送去了医务室",
 		bg_name = "day",
@@ -200,8 +200,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[10] = {
-		type = 1,
 		desc_before = "考虑去居住区转转",
+		type = 1,
 		id = 10,
 		desc_after = "一切正常，无事发生",
 		bg_name = "day",
@@ -215,8 +215,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[11] = {
-		type = 1,
 		desc_before = "参加「水上乐园大赛」",
+		type = 1,
 		id = 11,
 		desc_after = "激战后，大赛圆满结束",
 		bg_name = "day",
@@ -230,8 +230,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[12] = {
-		type = 1,
 		desc_before = "去教室看看或许会很有趣",
+		type = 1,
 		id = 12,
 		desc_after = "好好学习，天天向上",
 		bg_name = "dusk",
@@ -246,8 +246,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[13] = {
 		param = "4",
-		type = 2,
 		desc_before = "无计划自由时间",
+		type = 2,
 		id = 13,
 		desc_after = "探索了$1",
 		bg_name = "night",
@@ -257,8 +257,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[14] = {
-		type = 3,
 		desc_before = "调查异常事件",
+		type = 3,
 		id = 14,
 		desc_after = "异常事件调查完毕",
 		bg_name = "night",
@@ -294,8 +294,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[15] = {
-		type = 4,
 		desc_before = "休息或其它",
+		type = 4,
 		id = 15,
 		desc_after = "休息或其它",
 		bg_name = "night",
@@ -309,8 +309,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[16] = {
-		type = 1,
 		desc_before = "考虑去露天公园散步",
+		type = 1,
 		id = 16,
 		desc_after = "获得了星座的“谢礼”",
 		bg_name = "day",
@@ -324,9 +324,9 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[17] = {
+		type = 1,
 		id = 17,
 		bg_name = "day",
-		type = 1,
 		time = {
 			12,
 			18
@@ -363,8 +363,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[18] = {
-		type = 1,
 		desc_before = "预定去大浴场找莫加多尔",
+		type = 1,
 		id = 18,
 		desc_after = "最后成功修好了更衣室的空调",
 		bg_name = "dusk",
@@ -379,8 +379,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[19] = {
 		param = "4",
-		type = 2,
 		desc_before = "无计划自由时间",
+		type = 2,
 		id = 19,
 		desc_after = "探索了$1",
 		bg_name = "night",
@@ -390,8 +390,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[20] = {
-		type = 3,
 		desc_before = "调查异常事件",
+		type = 3,
 		id = 20,
 		desc_after = "调查阶段性会议顺利闭幕",
 		bg_name = "night",
@@ -433,8 +433,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[21] = {
-		type = 4,
 		desc_before = "休息或其它",
+		type = 4,
 		id = 21,
 		desc_after = "休息或其它",
 		bg_name = "night",
@@ -448,8 +448,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[22] = {
-		type = 1,
 		desc_before = "参加「安全演习」",
+		type = 1,
 		id = 22,
 		desc_after = "护送任务成功，演习圆满结束",
 		bg_name = "day",
@@ -463,8 +463,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[23] = {
-		type = 1,
 		desc_before = "今天的转接区好像很热闹",
+		type = 1,
 		id = 23,
 		desc_after = "今天的转接区好像很热闹",
 		bg_name = "day",
@@ -478,8 +478,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[24] = {
-		type = 1,
 		desc_before = "预定去露天泳池找圣路易斯",
+		type = 1,
 		id = 24,
 		desc_after = "防晒乳很有效，冰饮也好喝",
 		bg_name = "day",
@@ -493,8 +493,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[25] = {
-		type = 1,
 		desc_before = "去厨房看看吧",
+		type = 1,
 		id = 25,
 		desc_after = "厨房，好吃",
 		bg_name = "dusk",
@@ -509,8 +509,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[26] = {
 		param = "4",
-		type = 2,
 		desc_before = "无计划自由时间",
+		type = 2,
 		id = 26,
 		desc_after = "探索了$1",
 		bg_name = "night",
@@ -520,8 +520,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[27] = {
-		type = 3,
 		desc_before = "调查异常事件",
+		type = 3,
 		id = 27,
 		desc_after = "异常事件调查完毕",
 		bg_name = "night",
@@ -557,9 +557,9 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[28] = {
+		type = 4,
 		id = 28,
 		bg_name = "night",
-		type = 4,
 		time = {
 			3,
 			3
@@ -616,8 +616,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[29] = {
-		type = 4,
 		desc_before = "休息或其它",
+		type = 4,
 		id = 29,
 		desc_after = "休息或其它",
 		bg_name = "night",
@@ -631,8 +631,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[30] = {
-		type = 1,
 		desc_before = "阳光明媚，宜晒太阳",
+		type = 1,
 		id = 30,
 		desc_after = "与滨江定下了新的约定",
 		bg_name = "day",
@@ -646,8 +646,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[31] = {
-		type = 1,
 		desc_before = "前往「飓风码头」观光",
+		type = 1,
 		id = 31,
 		desc_after = "在水下得到了“宝藏”",
 		bg_name = "day",
@@ -661,8 +661,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[32] = {
-		type = 1,
 		desc_before = "去居住区寻找{namecode:81}的身影",
+		type = 1,
 		id = 32,
 		desc_after = "于舞会前欣赏了美好的风景",
 		bg_name = "day",
@@ -676,8 +676,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[33] = {
-		type = 1,
 		desc_before = "参加「变装舞会」",
+		type = 1,
 		id = 33,
 		desc_after = "曲终人不散，舞会圆满结束",
 		bg_name = "dusk",
@@ -692,8 +692,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[34] = {
 		param = "4",
-		type = 2,
 		desc_before = "无计划自由时间",
+		type = 2,
 		id = 34,
 		desc_after = "探索了$1",
 		bg_name = "night",
@@ -703,8 +703,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[35] = {
-		type = 3,
 		desc_before = "前往储藏室赴约",
+		type = 3,
 		id = 35,
 		desc_after = "异常事件终于真相大白了",
 		bg_name = "night",
@@ -722,8 +722,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[36] = {
-		type = 4,
 		desc_before = "休息或其它",
+		type = 4,
 		id = 36,
 		desc_after = "休息或其它",
 		bg_name = "night",
@@ -737,8 +737,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[37] = {
-		type = 1,
 		desc_before = "去驾驶台调查浮冰情况",
+		type = 1,
 		id = 37,
 		desc_after = "冰山变成了冰雕，好看",
 		bg_name = "day",
@@ -752,8 +752,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[38] = {
-		type = 1,
 		desc_before = "参加「女仆营业大比拼」",
+		type = 1,
 		id = 38,
 		desc_after = "比拼结束了么？或许吧",
 		bg_name = "day",
@@ -767,8 +767,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[39] = {
-		type = 1,
 		desc_before = "计划去猫房治愈一下精神",
+		type = 1,
 		id = 39,
 		desc_after = "用高效手段抓回了越狱的猫",
 		bg_name = "day",
@@ -782,8 +782,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[40] = {
-		type = 1,
 		desc_before = "前去{namecode:455}的船舱赴约",
+		type = 1,
 		id = 40,
 		desc_after = "肥皂危险，小心地滑",
 		bg_name = "dusk",
@@ -798,8 +798,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[41] = {
 		param = "4",
-		type = 2,
 		desc_before = "无计划自由时间",
+		type = 2,
 		id = 41,
 		desc_after = "探索了$1",
 		bg_name = "night",
@@ -809,8 +809,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[42] = {
-		type = 3,
 		desc_before = "前往神秘角落赴约",
+		type = 3,
 		id = 42,
 		desc_after = "异常事件再次出现，继续调查",
 		bg_name = "night",
@@ -828,8 +828,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[43] = {
-		type = 4,
 		desc_before = "休息或其它",
+		type = 4,
 		id = 43,
 		desc_after = "休息或其它",
 		bg_name = "night",
@@ -843,8 +843,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[44] = {
-		type = 1,
 		desc_before = "去大商场购物",
+		type = 1,
 		id = 44,
 		desc_after = "找到了商品中隐藏的真相",
 		bg_name = "day",
@@ -858,8 +858,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[45] = {
-		type = 1,
 		desc_before = "考虑去居住区转转",
+		type = 1,
 		id = 45,
 		desc_after = "好险，差点就睡着了……",
 		bg_name = "day",
@@ -873,8 +873,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[46] = {
-		type = 1,
 		desc_before = "比赛前先去娱乐室找找手感",
+		type = 1,
 		id = 46,
 		desc_after = "接受了塔什干的“惩罚”",
 		bg_name = "day",
@@ -888,8 +888,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[47] = {
-		type = 1,
 		desc_before = "参与「游戏之夜」",
+		type = 1,
 		id = 47,
 		desc_after = "游戏很好玩",
 		bg_name = "dusk",
@@ -904,8 +904,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[48] = {
 		param = "4",
-		type = 2,
 		desc_before = "无计划自由时间",
+		type = 2,
 		id = 48,
 		desc_after = "探索了$1",
 		bg_name = "night",
@@ -915,8 +915,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[49] = {
-		type = 3,
 		desc_before = "调查异常事件",
+		type = 3,
 		id = 49,
 		desc_after = "异常事件调查完毕",
 		bg_name = "night",
@@ -952,8 +952,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[50] = {
-		type = 4,
 		desc_before = "休息或其它",
+		type = 4,
 		id = 50,
 		desc_after = "休息或其它",
 		bg_name = "aurora",
@@ -967,8 +967,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[51] = {
-		type = 1,
 		desc_before = "考虑去露天阳台散心",
+		type = 1,
 		id = 51,
 		desc_after = "从{namecode:448}处得到了“指引”",
 		bg_name = "aurora",
@@ -982,8 +982,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[52] = {
-		type = 1,
 		desc_before = "参加「露天海上烧烤会」",
+		type = 1,
 		id = 52,
 		desc_after = "极光下，露天海上烧烤会圆满成功",
 		bg_name = "aurora",
@@ -997,9 +997,9 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[53] = {
+		type = 1,
 		id = 53,
 		bg_name = "aurora",
-		type = 1,
 		time = {
 			14,
 			20
@@ -1037,8 +1037,8 @@ pg.base.activity_liner_time = {}
 	}
 	pg.base.activity_liner_time[54] = {
 		param = "3",
-		type = 2,
 		desc_before = "无计划自由时间",
+		type = 2,
 		id = 54,
 		desc_after = "探索了$1",
 		bg_name = "aurora",
@@ -1048,8 +1048,8 @@ pg.base.activity_liner_time = {}
 		}
 	}
 	pg.base.activity_liner_time[55] = {
-		type = 3,
 		desc_before = "调查异常事件",
+		type = 3,
 		id = 55,
 		desc_after = "得到了真正的真相",
 		bg_name = "aurora",

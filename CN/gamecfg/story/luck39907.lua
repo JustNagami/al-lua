@@ -1,8 +1,8 @@
 return {
-	id = "LUCK39907",
 	mode = 2,
-	fadein = 1.5,
 	once = true,
+	id = "LUCK39907",
+	fadein = 1.5,
 	scripts = {
 		{
 			actor = 399070,
@@ -38,8 +38,8 @@ return {
 			expression = 2,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 399070,
 			dir = 1,
+			actor = 399070,
 			say = "“锚定”解除——即使在最危险的战场中，我也会时刻守护您的安危。",
 			painting = {
 				alpha = 0.3,
@@ -54,8 +54,8 @@ return {
 			expression = 4,
 			nameColor = "#A9F548FF",
 			side = 2,
-			actor = 399070,
 			dir = 1,
+			actor = 399070,
 			say = "请您期待与大山并肩作战的未来吧！",
 			painting = {
 				alpha = 0.3,

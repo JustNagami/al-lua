@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 2,
-				target = "TargetSelf",
 				skill_id = 114121,
+				target = "TargetSelf",
 				check_target = {
 					"TargetAllHarm"
 				}
@@ -21,8 +21,8 @@ return {
 			},
 			arg_list = {
 				maxTargetNumber = 1,
-				target = "TargetSelf",
 				skill_id = 114110,
+				target = "TargetSelf",
 				check_target = {
 					"TargetAllHarm"
 				}
@@ -42,14 +42,14 @@ return {
 		}
 	},
 	{},
-	init_effect = "",
-	name = "光明之风-专武",
 	time = 2,
-	color = "red",
+	name = "光明之风-专武",
+	init_effect = "",
+	id = 114120,
 	picture = "",
 	desc = "每10秒，触发光明之风-专武",
 	stack = 1,
-	id = 114120,
+	color = "red",
 	icon = 114110,
 	last_effect = ""
 }

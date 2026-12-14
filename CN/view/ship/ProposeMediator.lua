@@ -73,8 +73,8 @@ function var_0_0.handleNotification(arg_9_0, arg_9_1)
 
 		if var_9_2 then
 			arg_9_0:sendNotification(GAME.SET_SHIP_SKIN, {
-				hideTip = true,
 				phantomId = 0,
+				hideTip = true,
 				shipId = var_9_1.ship.id,
 				skinId = var_9_2.id
 			})

@@ -1,12 +1,12 @@
 return {
-	id = "W700031",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W700031",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "困难难度已解锁，通过前方的特殊通行装置可以挑战困难难度的仲裁机关。",
 			typewriter = {
 				speed = 0.05,

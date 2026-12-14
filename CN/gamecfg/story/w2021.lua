@@ -1,8 +1,8 @@
 return {
-	id = "W2021",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W2021",
+	skipTip = false,
 	scripts = {
 		{
 			actor = 112010,
@@ -20,8 +20,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "进行维护后所有舰队的耐久值将会恢复至100%。",
 			typewriter = {
 				speed = 0.05,

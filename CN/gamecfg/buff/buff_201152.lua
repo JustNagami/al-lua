@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024风帆二期活动 寂静之海",
 	time = 1,
+	name = "2024风帆二期活动 寂静之海",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

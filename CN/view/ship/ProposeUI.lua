@@ -16,18 +16,18 @@ local var_0_1 = {
 }
 
 var_0_0.nationSpriteIndex = {
-	cn = 5,
+	us = 1,
 	de = 4,
 	cm = 0,
-	jp = 3,
+	cn = 5,
 	np = 9,
-	sn = 6,
-	en = 2,
 	um = 11,
+	en = 2,
+	jp = 3,
 	mnf = 8,
 	bili = 10,
 	ff = 7,
-	us = 1
+	sn = 6
 }
 
 function var_0_0.getUIName(arg_1_0)

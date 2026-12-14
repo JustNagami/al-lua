@@ -25,8 +25,8 @@ return {
 			style = {
 				text = "先在港区委托板中，领取一些炼金素材",
 				mode = 1,
-				posY = 197.47,
 				dir = 1,
+				posY = 197.47,
 				posX = 293.8
 			}
 		},
@@ -48,8 +48,8 @@ return {
 			}
 		},
 		{
-			alpha = 0.2,
 			waitScene = "RyzaTaskScene",
+			alpha = 0.2,
 			code = {
 				1
 			},
@@ -66,8 +66,8 @@ return {
 			style = {
 				text = "获取通关T5后的素材",
 				mode = 1,
-				posY = -212.73,
 				dir = 1,
+				posY = -212.73,
 				posX = 462.68
 			}
 		},
@@ -105,8 +105,8 @@ return {
 			style = {
 				text = "返回主界面",
 				mode = 1,
-				posY = 311.92,
 				dir = 1,
+				posY = 311.92,
 				posX = 495.66
 			}
 		}

@@ -8,30 +8,30 @@ return {
 	},
 	scripts = {
 		{
-			actor = 499010,
-			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "哎呀，指挥官和娜比娅来得正好呢~我正在研制新的点心哦。",
 			bgm = "qe-ova-1",
+			actor = 499010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "哎呀，指挥官和娜比娅来得正好呢~我正在研制新的点心哦。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -52,8 +52,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "看着盘中不知为何呈现出鲜红色的点心，我犹豫了一下。",
@@ -66,10 +66,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "娜比娅",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{tb}，这个……看起来有点……",
 			typewriter = {
 				speed = 0.05,
@@ -103,12 +103,12 @@ return {
 			}
 		},
 		{
-			actor = 499010,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 499010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且……能亲眼看着指挥官品尝的表情，一定会很有趣吧？",
 			typewriter = {
 				speed = 0.05,
@@ -129,10 +129,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "既然是你特意准备的，那就尝尝看吧。",
 			typewriter = {
 				speed = 0.05,
@@ -140,13 +140,13 @@ return {
 			}
 		},
 		{
-			actor = 499010,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 499010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "太好了呢~指挥官要从头到尾慢慢品尝哦……",
 			typewriter = {
 				speed = 0.05,
@@ -154,8 +154,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -166,13 +166,13 @@ return {
 			}
 		},
 		{
-			actor = 499010,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 499010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊，看着点心一点点消失的样子，真是令人……愉悦呢♪",
 			typewriter = {
 				speed = 0.05,
@@ -183,10 +183,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_606",
-			actorName = "娜比娅",
+			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = -2,
-			nameColor = "#A9F548FF",
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "……",
 			typewriter = {
@@ -198,10 +198,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "抱歉，我们还有其他事情要处理，品尝点心可能要下次了。",
 			typewriter = {
 				speed = 0.05,
@@ -212,10 +212,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_606",
-			actorName = "娜比娅",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = -2,
-			nameColor = "#A9F548FF",
+			actorName = "娜比娅",
 			hidePaintObj = true,
 			say = "啊，{tb}说得对，我们确实还有其他事情。",
 			typewriter = {
@@ -224,13 +224,13 @@ return {
 			}
 		},
 		{
-			actor = 499010,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 499010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这样啊，真是可惜呢……明明我还想看指挥官享用时的表情的。",
 			typewriter = {
 				speed = 0.05,
@@ -238,13 +238,13 @@ return {
 			}
 		},
 		{
-			actor = 499010,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 2,
+			actor = 499010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过没关系，下次来的话，我会准备更多能“治愈”指挥官的惊喜哦~",
 			typewriter = {
 				speed = 0.05,
@@ -304,8 +304,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "{namecode:439:罗恩}的笑容依然温柔，但总觉得今天的气氛突然变得有些微妙。",
@@ -331,10 +331,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_606",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = -2,
 			actorName = "娜比娅",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那个……我也会陪着{tb}来的……！",
 			typewriter = {
 				speed = 0.05,
@@ -355,8 +355,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "和{namecode:439:罗恩}道别后，便和娜比娅一起离开了。",
@@ -366,8 +366,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_606",
 			hidePaintObj = true,
 			say = "一路上娜比娅都若有所思，似乎获得了什么新的启发。",

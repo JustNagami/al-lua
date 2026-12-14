@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2025狮UR活动 EX 困难 狮子召唤物",
 	time = 3,
-	color = "red",
+	name = "2025狮UR活动 EX 困难 狮子召唤物",
+	init_effect = "",
+	id = 201372,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201372,
+	color = "red",
 	icon = 201372,
 	last_effect = "",
 	effect_list = {

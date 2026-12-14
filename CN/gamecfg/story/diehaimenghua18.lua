@@ -1,9 +1,9 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DIEHAIMENGHUA18",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DIEHAIMENGHUA18",
 	fadein = 1.5,
 	scripts = {
 		{
@@ -38,8 +38,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "这种感觉…是镜面海域么？",
 			typewriter = {
@@ -84,11 +84,11 @@ return {
 			}
 		},
 		{
-			actor = 303180,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 303180,
+			nameColor = "#a9f548",
 			say = "原来如此…这个就叫做“镜面海域”么~！",
 			typewriter = {
 				speed = 0.05,
@@ -100,8 +100,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -113,8 +113,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "（奇怪，难道她们对抗的敌人并不是塞壬？那么迟迟未到的预备舰队难道是…不会吧……）",
 			typewriter = {
@@ -130,8 +130,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "算了，汝等忘掉吧……",
 			typewriter = {
@@ -147,8 +147,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 303110,
 			dir = 1,
+			actor = 303110,
 			nameColor = "#a9f548",
 			say = "大家注意，又有一个坏消息。我们刚刚和白鹰舰队也失去了联络……",
 			typewriter = {
@@ -182,8 +182,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "洪流要来了。",
 			typewriter = {
@@ -199,8 +199,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 302130,
 			dir = 1,
+			actor = 302130,
 			nameColor = "#a9f548",
 			say = "{namecode:182}大人也是这么认为的么？我也认为刚才发现的不是敌方先锋，而是敌方主力军团本身。",
 			typewriter = {
@@ -216,8 +216,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 302130,
 			dir = 1,
+			actor = 302130,
 			nameColor = "#a9f548",
 			say = "作为前锋来说，它们的规模未免也太大了……",
 			typewriter = {
@@ -251,8 +251,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 303110,
 			dir = 1,
+			actor = 303110,
 			nameColor = "#a9f548",
 			say = "？！{namecode:182}大人，您刚刚说什么？",
 			dialogShake = {
@@ -273,8 +273,8 @@ return {
 			paintingNoise = false,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "………{namecode:66}，你听说过「余烬」这个词么？",
 			typewriter = {
@@ -290,8 +290,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 303110,
 			dir = 1,
+			actor = 303110,
 			nameColor = "#a9f548",
 			say = "余烬…？没有听说过名字呢。是某个组织的名字么…？",
 			typewriter = {
@@ -307,8 +307,8 @@ return {
 			paintingNoise = false,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 303180,
 			dir = 1,
+			actor = 303180,
 			nameColor = "#a9f548",
 			say = "好阴沉的名字，听起来就和我们很不对付……",
 			typewriter = {
@@ -324,8 +324,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 303110,
 			dir = 1,
+			actor = 303110,
 			nameColor = "#a9f548",
 			say = "没错，我们是与余烬截然相反的「火炬」，为至暗之刻带来存续的光明，在此身粉碎之前，都将永远燃烧下去！",
 			typewriter = {
@@ -341,8 +341,8 @@ return {
 			paintingNoise = false,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "火炬……余烬。",
 			typewriter = {
@@ -358,8 +358,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "（…………！妾身明白了，这里难道是余烬最初诞生的地方么？！）",
 			typewriter = {
@@ -375,8 +375,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 303110,
 			dir = 1,
+			actor = 303110,
 			nameColor = "#a9f548",
 			say = "{namecode:182}大人，一会战斗打响之后，决战兵器的安全就拜托您了。",
 			typewriter = {
@@ -392,9 +392,9 @@ return {
 			paintingNoise = false,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 307080,
 			dir = 1,
 			blackBg = true,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "……嗯，交给妾身吧。",
 			typewriter = {

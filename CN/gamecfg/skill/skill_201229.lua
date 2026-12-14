@@ -2,11 +2,11 @@ return {
 	uiEffect = "",
 	name = "2024鲁梅活动 移出屏幕然后清除该单位",
 	cd = 0,
-	painting = 0,
-	id = 201229,
 	picture = "0",
 	aniEffect = "",
 	desc = "",
+	painting = 0,
+	id = 201229,
 	effect_list = {
 		{
 			type = "BattleSkillTeleport",
@@ -26,8 +26,8 @@ return {
 				delay = 0.1,
 				effect = "shanshuo",
 				casterRelativeCorrdinate = {
-					hrz = 0,
-					vrt = 0
+					vrt = 0,
+					hrz = 0
 				}
 			}
 		}

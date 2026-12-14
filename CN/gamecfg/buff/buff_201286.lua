@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2025拉斐尔活动 战车改造域 过热射击",
 	time = 0,
+	name = "2025拉斐尔活动 战车改造域 过热射击",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 20,
@@ -17,8 +17,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 500
+				number = 500,
+				attr = "loadSpeed"
 			}
 		}
 	}

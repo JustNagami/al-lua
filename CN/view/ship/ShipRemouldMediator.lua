@@ -37,9 +37,9 @@ function var_0_0.register(arg_1_0)
 
 		table.insert(var_3_1, arg_3_1.id)
 		arg_1_0:sendNotification(GAME.GO_SCENE, SCENE.DOCKYARD, {
-			selectedMax = 1,
-			selectedMin = 1,
 			destroyCheck = true,
+			selectedMin = 1,
+			selectedMax = 1,
 			shipVOs = var_3_0,
 			ignoredIds = var_3_1,
 			selectedIds = arg_1_0.contextData.materialShipIds or {},

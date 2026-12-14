@@ -23,12 +23,12 @@ return {
 	{},
 	{},
 	{},
-	time = 0.1,
-	name = "博格-清除必爆buff",
 	init_effect = "",
+	name = "博格-清除必爆buff",
+	time = 0.1,
+	picture = "",
+	desc = "",
 	stack = 50,
 	id = 1090347,
-	picture = "",
-	last_effect = "",
-	desc = ""
+	last_effect = ""
 }

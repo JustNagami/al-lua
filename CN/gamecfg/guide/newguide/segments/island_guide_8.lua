@@ -7,15 +7,15 @@ return {
 			style = {
 				text = "点击科研项目打开研发面板",
 				mode = 2,
-				dir = -1,
 				char = 1,
 				posY = 0,
+				dir = -1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "/UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandTechnologyUI(Clone)/adapt/pages/IslandTechCentrePanel(Clone)/view/content/0/items_view/content/tpl",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "/UICamera/Canvas/UIMain/UIIsland/layer1/ui/IslandTechnologyUI(Clone)/adapt/pages/IslandTechCentrePanel(Clone)/view/content/0/items_view/content/tpl"
 			}
 		},
 		{
@@ -24,15 +24,15 @@ return {
 			style = {
 				text = "点击开始研发，可进行岛屿科技的研发工作",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = -320,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "/OverlayCamera/Overlay/UIMain/IslandTechDetailPanel(Clone)/panel/status/normal",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "/OverlayCamera/Overlay/UIMain/IslandTechDetailPanel(Clone)/panel/status/normal"
 			}
 		},
 		{
@@ -41,15 +41,15 @@ return {
 			style = {
 				text = "点击确认按钮",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = 0,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			},
 			ui = {
-				path = "/OverlayCamera/Overlay/UIMain/IslandShipSelectUI(Clone)/sure",
-				pathIndex = -1
+				pathIndex = -1,
+				path = "/OverlayCamera/Overlay/UIMain/IslandShipSelectUI(Clone)/sure"
 			}
 		},
 		{
@@ -69,9 +69,9 @@ return {
 			style = {
 				text = "可以使用快速生产券对研发工作进行加速",
 				mode = 2,
-				dir = 1,
 				char = 1,
 				posY = -240,
+				dir = 1,
 				posX = 0,
 				uiset = {}
 			}

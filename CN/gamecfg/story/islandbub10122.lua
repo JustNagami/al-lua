@@ -10,9 +10,9 @@ return {
 	scripts = {
 		{
 			hideTime = 3,
+			hideType = 2,
 			say = "水流稳定，萃取才会均匀。",
-			characterId = 101200,
-			hideType = 2
+			characterId = 101200
 		}
 	}
 }

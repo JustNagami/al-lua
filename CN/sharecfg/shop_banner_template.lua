@@ -55,14 +55,14 @@ pg.base.shop_banner_template = {}
 
 ;(function()
 	pg.base.shop_banner_template[10] = {
-		relation_param = "",
 		name = "banner_big",
-		order = 10,
 		type = 2,
-		id = 10,
+		time_lable = 1,
 		pic_overlay = "",
 		pic = "shopbanner/shop_skin",
-		time_lable = 1,
+		id = 10,
+		relation_param = "",
+		order = 10,
 		time = {
 			{
 				{
@@ -95,14 +95,14 @@ pg.base.shop_banner_template = {}
 		}
 	}
 	pg.base.shop_banner_template[11] = {
-		relation_param = "",
 		name = "banner_big",
-		order = 9,
 		type = 2,
-		id = 11,
+		time_lable = 1,
 		pic_overlay = "",
 		pic = "shopbanner/shop_skin2",
-		time_lable = 1,
+		id = 11,
+		relation_param = "",
+		order = 9,
 		time = {
 			{
 				{
@@ -135,14 +135,14 @@ pg.base.shop_banner_template = {}
 		}
 	}
 	pg.base.shop_banner_template[12] = {
-		relation_param = "",
 		name = "banner_big",
-		order = 8,
 		type = 2,
-		id = 12,
+		time_lable = 1,
 		pic_overlay = "",
 		pic = "shopbanner/shop_skin3",
-		time_lable = 1,
+		id = 12,
+		relation_param = "",
+		order = 8,
 		time = {
 			{
 				{
@@ -175,14 +175,14 @@ pg.base.shop_banner_template = {}
 		}
 	}
 	pg.base.shop_banner_template[13] = {
-		relation_param = "",
 		name = "banner_big",
-		order = 7,
 		type = 2,
-		id = 13,
+		time_lable = 1,
 		pic_overlay = "",
 		pic = "shopbanner/shop_skin4",
-		time_lable = 1,
+		id = 13,
+		relation_param = "",
+		order = 7,
 		time = {
 			{
 				{
@@ -215,28 +215,28 @@ pg.base.shop_banner_template = {}
 		}
 	}
 	pg.base.shop_banner_template[14] = {
-		relation_param = "",
 		name = "banner_big",
 		time = "always",
 		type = 2,
-		order = 1,
+		time_lable = 0,
+		pic_overlay = "",
 		pic = "shopbanner/shop_skin_default",
 		id = 14,
-		pic_overlay = "",
-		time_lable = 0,
+		relation_param = "",
+		order = 1,
 		param = {
 			"scene skinshop",
 			{}
 		}
 	}
 	pg.base.shop_banner_template[20] = {
-		order = 99,
 		name = "banner_middle",
 		type = 2,
-		id = 20,
+		time_lable = 1,
 		pic_overlay = "",
 		pic = "shopbanner/shop_pack_bg",
-		time_lable = 1,
+		id = 20,
+		order = 99,
 		time = {
 			{
 				{
@@ -275,13 +275,13 @@ pg.base.shop_banner_template = {}
 		}
 	}
 	pg.base.shop_banner_template[21] = {
-		order = 98,
 		name = "banner_middle",
 		type = 2,
-		id = 21,
+		time_lable = 1,
 		pic_overlay = "",
 		pic = "shopbanner/shop_pack_bg",
-		time_lable = 1,
+		id = 21,
+		order = 98,
 		time = {
 			{
 				{
@@ -320,15 +320,15 @@ pg.base.shop_banner_template = {}
 		}
 	}
 	pg.base.shop_banner_template[22] = {
-		relation_param = "",
 		name = "banner_middle",
 		time = "always",
 		type = 2,
-		order = 1,
+		time_lable = 0,
+		pic_overlay = "",
 		pic = "shopbanner/shop_akashi_recommend",
 		id = 22,
-		pic_overlay = "",
-		time_lable = 0,
+		relation_param = "",
+		order = 1,
 		param = {
 			"scene charge",
 			{
@@ -337,13 +337,13 @@ pg.base.shop_banner_template = {}
 		}
 	}
 	pg.base.shop_banner_template[23] = {
-		order = 92,
 		name = "banner_middle",
 		type = 2,
-		id = 23,
+		time_lable = 1,
 		pic_overlay = "",
 		pic = "shopbanner/shop_pack_bg",
-		time_lable = 1,
+		id = 23,
+		order = 92,
 		time = {
 			{
 				{
@@ -382,13 +382,13 @@ pg.base.shop_banner_template = {}
 		}
 	}
 	pg.base.shop_banner_template[24] = {
-		order = 91,
 		name = "banner_middle",
 		type = 2,
-		id = 24,
+		time_lable = 1,
 		pic_overlay = "",
 		pic = "shopbanner/shop_pack_bg",
-		time_lable = 1,
+		id = 24,
+		order = 91,
 		time = {
 			{
 				{
@@ -427,13 +427,13 @@ pg.base.shop_banner_template = {}
 		}
 	}
 	pg.base.shop_banner_template[25] = {
-		order = 90,
 		name = "banner_middle",
 		type = 2,
-		id = 25,
+		time_lable = 1,
 		pic_overlay = "",
 		pic = "shopbanner/shop_pack_bg",
-		time_lable = 1,
+		id = 25,
+		order = 90,
 		time = {
 			{
 				{
@@ -472,15 +472,15 @@ pg.base.shop_banner_template = {}
 		}
 	}
 	pg.base.shop_banner_template[30] = {
-		relation_param = "",
 		name = "banner_small1",
 		time = "always",
 		type = 2,
-		order = 10,
+		time_lable = 0,
+		pic_overlay = "",
 		pic = "shopbanner/shop_diamond",
 		id = 30,
-		pic_overlay = "",
-		time_lable = 0,
+		relation_param = "",
+		order = 10,
 		param = {
 			"scene charge",
 			{
@@ -489,15 +489,15 @@ pg.base.shop_banner_template = {}
 		}
 	}
 	pg.base.shop_banner_template[31] = {
-		relation_param = "",
 		name = "banner_small1",
 		time = "always",
 		type = 2,
-		order = 1,
+		time_lable = 0,
+		pic_overlay = "",
 		pic = "shopbanner/shop_props",
 		id = 31,
-		pic_overlay = "",
-		time_lable = 0,
+		relation_param = "",
+		order = 1,
 		param = {
 			"scene charge",
 			{
@@ -510,22 +510,22 @@ pg.base.shop_banner_template = {}
 		name = "banner_small2",
 		time = "stop",
 		type = 2,
-		relation_param = "",
-		order = 10,
+		time_lable = 0,
+		pic_overlay = "",
 		pic = "",
 		id = 40,
-		pic_overlay = "",
-		time_lable = 0
+		relation_param = "",
+		order = 10
 	}
 	pg.base.shop_banner_template[41] = {
-		order = 1,
 		name = "banner_small2",
 		time = "always",
 		type = 2,
-		id = 41,
+		time_lable = 0,
 		pic_overlay = "",
 		pic = "shopbanner/shop_item_bg",
-		time_lable = 0,
+		id = 41,
+		order = 1,
 		param = {
 			"scene charge",
 			{
@@ -538,14 +538,14 @@ pg.base.shop_banner_template = {}
 		}
 	}
 	pg.base.shop_banner_template[50] = {
-		relation_param = "",
 		name = "banner_small3",
-		order = 10,
 		type = 2,
-		id = 50,
+		time_lable = 1,
 		pic_overlay = "shopbanner_text/activity",
 		pic = "shopbanner/shop_event_pt",
-		time_lable = 1,
+		id = 50,
+		relation_param = "",
+		order = 10,
 		time = {
 			{
 				{
@@ -580,15 +580,15 @@ pg.base.shop_banner_template = {}
 		}
 	}
 	pg.base.shop_banner_template[51] = {
-		relation_param = "",
 		name = "banner_small3",
 		time = "always",
 		type = 2,
-		order = 1,
+		time_lable = 0,
+		pic_overlay = "shopbanner_text/supply",
 		pic = "shopbanner/shop_shopstreet",
 		id = 51,
-		pic_overlay = "shopbanner_text/supply",
-		time_lable = 0,
+		relation_param = "",
+		order = 1,
 		param = {
 			"scene shop",
 			{

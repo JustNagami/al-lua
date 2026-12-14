@@ -6,8 +6,8 @@ return {
 				"onBulletCreate"
 			},
 			arg_list = {
-				attr = "bulletSpeedRatio",
 				number = 0.15,
+				attr = "bulletSpeedRatio",
 				index = {
 					1
 				}
@@ -19,8 +19,8 @@ return {
 				"onAttach"
 			},
 			arg_list = {
-				attr = "attackRating",
-				number = 500
+				number = 500,
+				attr = "attackRating"
 			}
 		}
 	},
@@ -32,8 +32,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "bulletSpeedRatio",
 					number = 0.15,
+					attr = "bulletSpeedRatio",
 					index = {
 						1
 					}
@@ -45,35 +45,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 500
-				}
-			}
-		}
-	},
-	{
-		effect_list = {
-			{
-				type = "BattleBuffAddBulletAttr",
-				trigger = {
-					"onBulletCreate"
-				},
-				arg_list = {
-					attr = "bulletSpeedRatio",
-					number = 0.15,
-					index = {
-						1
-					}
-				}
-			},
-			{
-				type = "BattleBuffAddAttrRatio",
-				trigger = {
-					"onAttach"
-				},
-				arg_list = {
-					attr = "attackRating",
-					number = 610
+					number = 500,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -86,8 +59,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "bulletSpeedRatio",
 					number = 0.15,
+					attr = "bulletSpeedRatio",
 					index = {
 						1
 					}
@@ -99,8 +72,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 720
+					number = 610,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -113,8 +86,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "bulletSpeedRatio",
 					number = 0.15,
+					attr = "bulletSpeedRatio",
 					index = {
 						1
 					}
@@ -126,8 +99,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 830
+					number = 720,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -140,8 +113,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "bulletSpeedRatio",
 					number = 0.15,
+					attr = "bulletSpeedRatio",
 					index = {
 						1
 					}
@@ -153,8 +126,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 940
+					number = 830,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -167,8 +140,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "bulletSpeedRatio",
 					number = 0.15,
+					attr = "bulletSpeedRatio",
 					index = {
 						1
 					}
@@ -180,8 +153,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 1050
+					number = 940,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -194,8 +167,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "bulletSpeedRatio",
 					number = 0.15,
+					attr = "bulletSpeedRatio",
 					index = {
 						1
 					}
@@ -207,8 +180,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 1160
+					number = 1050,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -221,8 +194,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "bulletSpeedRatio",
 					number = 0.15,
+					attr = "bulletSpeedRatio",
 					index = {
 						1
 					}
@@ -234,8 +207,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 1270
+					number = 1160,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -248,8 +221,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "bulletSpeedRatio",
 					number = 0.15,
+					attr = "bulletSpeedRatio",
 					index = {
 						1
 					}
@@ -261,8 +234,8 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 1380
+					number = 1270,
+					attr = "attackRating"
 				}
 			}
 		}
@@ -275,8 +248,8 @@ return {
 					"onBulletCreate"
 				},
 				arg_list = {
-					attr = "bulletSpeedRatio",
 					number = 0.15,
+					attr = "bulletSpeedRatio",
 					index = {
 						1
 					}
@@ -288,15 +261,42 @@ return {
 					"onAttach"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 1500
+					number = 1380,
+					attr = "attackRating"
 				}
 			}
 		}
 	},
-	init_effect = "jinengchufared",
-	name = "",
+	{
+		effect_list = {
+			{
+				type = "BattleBuffAddBulletAttr",
+				trigger = {
+					"onBulletCreate"
+				},
+				arg_list = {
+					number = 0.15,
+					attr = "bulletSpeedRatio",
+					index = {
+						1
+					}
+				}
+			},
+			{
+				type = "BattleBuffAddAttrRatio",
+				trigger = {
+					"onAttach"
+				},
+				arg_list = {
+					number = 1500,
+					attr = "attackRating"
+				}
+			}
+		}
+	},
 	time = 0,
+	name = "",
+	init_effect = "jinengchufared",
 	picture = "",
 	desc = "主炮飞行速度提高15%",
 	stack = 1,

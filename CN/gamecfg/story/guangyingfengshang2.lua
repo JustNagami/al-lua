@@ -7,21 +7,21 @@ return {
 	},
 	scripts = {
 		{
-			actor = 605091,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
+			bgm = "story-richang-light",
+			actor = 605091,
 			nameColor = "#A9F548FF",
 			say = "……心绪，变得宁静。",
-			bgm = "story-richang-light",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -53,14 +53,14 @@ return {
 			}
 		},
 		{
-			actor = 605091,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605091,
 			nameColor = "#A9F548FF",
 			say = "在沙发前等候的弗朗西斯科缓缓抬头看向我，摄影灯为她的肌肤镀了一层朦胧的光晕。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -121,10 +121,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "别紧张，我们先试拍几张，可以么？",
 			typewriter = {
 				speed = 0.05,
@@ -150,10 +150,10 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "先换个姿势……坐在地板上，背靠沙发。对，就这样。",
 			typewriter = {
 				speed = 0.05,
@@ -166,10 +166,10 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "头再往左边偏一点……稍微过头了，回来一些——",
 			typewriter = {
 				speed = 0.05,
@@ -195,10 +195,10 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "嗯，这个角度很好。",
 			typewriter = {
 				speed = 0.05,
@@ -239,10 +239,10 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "放轻松。这只是个普通的宁静午后，你和我，像平时那样在聊天。",
 			typewriter = {
 				speed = 0.05,
@@ -255,10 +255,10 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 605091,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "放松身体，自然舒展四肢，找到你最舒适的状态。",
 			typewriter = {
 				speed = 0.05,
@@ -266,14 +266,14 @@ return {
 			}
 		},
 		{
-			actor = 605091,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605091,
 			nameColor = "#A9F548FF",
 			say = "她眼中漾开一抹迷茫的水色，随后慢慢伸直双腿，圆润的脚趾试探性地触碰着我。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -316,28 +316,28 @@ return {
 			}
 		},
 		{
-			actor = 605091,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605091,
 			nameColor = "#A9F548FF",
 			say = "她似懂非懂地点头，我也举起相机，准备捕捉她放松下来的模样。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 605091,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 605091,
 			nameColor = "#A9F548FF",
 			say = "然而，下一幕完全超出了我的预料。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -433,8 +433,8 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			withoutActorName = true,
-			hideRecordIco = true,
 			soundeffect = "event:/ui/kuaimen",
+			hideRecordIco = true,
 			actor = 605091,
 			nameColor = "#A9F548FF",
 			say = "咔嚓——！在我反应过来之前，手指已经本能地按下了快门。",

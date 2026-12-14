@@ -69,15 +69,15 @@ pg.base.battlepass_event_pt = {}
 
 ;(function()
 	pg.base.battlepass_event_pt[7001] = {
-		bg_tips = "",
-		id = 7001,
-		equip_skin = "",
-		type = 1,
-		bg = "bg_worldcruise_1",
 		map_name = "2110",
+		type = 1,
+		equip_skin = "",
+		bg = "bg_worldcruise_1",
+		crusing_map = "CrusingMap_0",
 		related_activity = 0,
 		spine_name = "chess_hude",
-		crusing_map = "CrusingMap_0",
+		bg_tips = "",
+		id = 7001,
 		pt = 59599,
 		target = {
 			100,
@@ -399,15 +399,15 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7002] = {
-		bg_tips = "",
-		id = 7002,
-		equip_skin = "",
-		type = 1,
-		bg = "bg_worldcruise_1",
 		map_name = "2112",
+		type = 1,
+		equip_skin = "",
+		bg = "bg_worldcruise_1",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_keluoladuo",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 7002,
 		pt = 59599,
 		target = {
 			100,
@@ -729,15 +729,15 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7003] = {
-		bg_tips = "",
-		id = 7003,
-		equip_skin = "",
-		type = 1,
-		bg = "bg_worldcruise_1",
 		map_name = "2202",
+		type = 1,
+		equip_skin = "",
+		bg = "bg_worldcruise_1",
+		crusing_map = "CrusingMap_2",
 		related_activity = 0,
 		spine_name = "chess_gelunbiya",
-		crusing_map = "CrusingMap_2",
+		bg_tips = "",
+		id = 7003,
 		pt = 59599,
 		target = {
 			100,
@@ -1059,15 +1059,15 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7004] = {
-		bg_tips = "",
-		id = 7004,
-		equip_skin = "",
-		type = 1,
-		bg = "bg_worldcruise_1",
 		map_name = "2204",
+		type = 1,
+		equip_skin = "",
+		bg = "bg_worldcruise_1",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_qiye",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 7004,
 		pt = 59599,
 		target = {
 			100,
@@ -1389,15 +1389,15 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7005] = {
-		bg_tips = "",
-		id = 7005,
-		equip_skin = "",
-		type = 1,
-		bg = "bg_worldcruise_1",
 		map_name = "2206",
+		type = 1,
+		equip_skin = "",
+		bg = "bg_worldcruise_1",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_xiao",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 7005,
 		pt = 59599,
 		target = {
 			100,
@@ -1719,14 +1719,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7006] = {
-		bg_tips = "",
-		id = 7006,
+		map_name = "2208",
 		type = 1,
 		bg = "bg_worldcruise_1",
-		map_name = "2208",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_beifeng",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 7006,
 		pt = 59599,
 		target = {
 			100,
@@ -2070,14 +2070,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7007] = {
-		bg_tips = "",
-		id = 7007,
+		map_name = "2210",
 		type = 1,
 		bg = "bg_worldcruise_1",
-		map_name = "2210",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_shuixingjinian",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 7007,
 		pt = 59599,
 		target = {
 			100,
@@ -2421,14 +2421,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7008] = {
-		bg_tips = "",
-		id = 7008,
+		map_name = "2212",
 		type = 1,
 		bg = "bg_worldcruise_1",
-		map_name = "2212",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_kelifulan",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 7008,
 		pt = 59599,
 		target = {
 			100,
@@ -2772,14 +2772,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7009] = {
-		bg_tips = "",
-		id = 7009,
+		map_name = "2302",
 		type = 1,
 		bg = "bg_worldcruise_1",
-		map_name = "2302",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_ximu",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 7009,
 		pt = 59599,
 		target = {
 			100,
@@ -3123,14 +3123,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7010] = {
-		bg_tips = "",
-		id = 7010,
+		map_name = "2304",
 		type = 1,
 		bg = "bg_worldcruise_1",
-		map_name = "2304",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_wokelan",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 7010,
 		pt = 59599,
 		target = {
 			100,
@@ -3474,14 +3474,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7011] = {
-		bg_tips = "",
-		id = 7011,
+		map_name = "2306",
 		type = 1,
 		bg = "bg_worldcruise_1",
-		map_name = "2306",
+		crusing_map = "CrusingMap_2",
 		related_activity = 0,
 		spine_name = "chess_jiahe",
-		crusing_map = "CrusingMap_2",
+		bg_tips = "",
+		id = 7011,
 		pt = 59599,
 		target = {
 			100,
@@ -3825,14 +3825,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7012] = {
-		bg_tips = "",
-		id = 7012,
+		map_name = "2308",
 		type = 1,
 		bg = "bg_worldcruise_1",
-		map_name = "2308",
+		crusing_map = "CrusingMap_2",
 		related_activity = 0,
 		spine_name = "chess_fuxu",
-		crusing_map = "CrusingMap_2",
+		bg_tips = "",
+		id = 7012,
 		pt = 59599,
 		target = {
 			100,
@@ -4176,14 +4176,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7013] = {
-		bg_tips = "",
-		id = 7013,
+		map_name = "2310",
 		type = 1,
 		bg = "bg_worldcruise_1",
-		map_name = "2310",
+		crusing_map = "CrusingMap_2",
 		related_activity = 0,
 		spine_name = "chess_u410",
-		crusing_map = "CrusingMap_2",
+		bg_tips = "",
+		id = 7013,
 		pt = 59599,
 		target = {
 			100,
@@ -4527,14 +4527,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7014] = {
-		bg_tips = "",
-		id = 7014,
+		map_name = "2312",
 		type = 1,
 		bg = "bg_worldcruise_1",
-		map_name = "2312",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_chuchun",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 7014,
 		pt = 59599,
 		target = {
 			100,
@@ -4878,14 +4878,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7015] = {
-		bg_tips = "",
-		id = 7015,
+		map_name = "2402",
 		type = 1,
 		bg = "bg_worldcruise_1",
-		map_name = "2402",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_shenxue",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 7015,
 		pt = 59599,
 		target = {
 			100,
@@ -5229,14 +5229,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7016] = {
-		bg_tips = "",
-		id = 7016,
+		map_name = "2404",
 		type = 1,
 		bg = "bg_worldcruise_1",
-		map_name = "2404",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_dian",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 7016,
 		pt = 59599,
 		target = {
 			100,
@@ -5580,14 +5580,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7017] = {
-		bg_tips = "",
-		id = 7017,
+		map_name = "2406",
 		type = 1,
 		bg = "bg_worldcruise_1",
-		map_name = "2406",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_adiliao",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 7017,
 		pt = 59599,
 		target = {
 			100,
@@ -5931,14 +5931,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7018] = {
-		bg_tips = "",
-		id = 7018,
+		map_name = "2408",
 		type = 1,
 		bg = "bg_worldcruise_1",
-		map_name = "2408",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 7018,
 		pt = 59599,
 		target = {
 			100,
@@ -6282,14 +6282,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7019] = {
-		bg_tips = "",
-		id = 7019,
+		map_name = "2410",
 		type = 1,
 		bg = "bg_worldcruise_2",
-		map_name = "2410",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 7019,
 		pt = 59599,
 		target = {
 			100,
@@ -6633,14 +6633,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7020] = {
-		bg_tips = "",
-		id = 7020,
+		map_name = "2412",
 		type = 1,
 		bg = "bg_worldcruise_3",
-		map_name = "2412",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 7020,
 		pt = 59599,
 		target = {
 			100,
@@ -6984,14 +6984,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7021] = {
-		bg_tips = "",
-		id = 7021,
+		map_name = "2502",
 		type = 1,
 		bg = "bg_worldcruise_4",
-		map_name = "2502",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 7021,
 		pt = 59599,
 		target = {
 			100,
@@ -7335,14 +7335,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7022] = {
-		bg_tips = "",
-		id = 7022,
+		map_name = "2504",
 		type = 1,
 		bg = "bg_worldcruise_5",
-		map_name = "2504",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 7022,
 		pt = 59599,
 		target = {
 			100,
@@ -7686,14 +7686,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7023] = {
-		bg_tips = "",
-		id = 7023,
+		map_name = "2506",
 		type = 1,
 		bg = "bg_worldcruise_6",
-		map_name = "2506",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 7023,
 		pt = 59599,
 		target = {
 			100,
@@ -8037,14 +8037,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7024] = {
-		bg_tips = "",
-		id = 7024,
+		map_name = "2508",
 		type = 1,
 		bg = "bg_worldcruise_7",
-		map_name = "2508",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 7024,
 		pt = 59599,
 		target = {
 			100,
@@ -8388,14 +8388,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7025] = {
-		bg_tips = "",
-		id = 7025,
+		map_name = "2510",
 		type = 1,
 		bg = "bg_worldcruise_8",
-		map_name = "2510",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 7025,
 		pt = 59599,
 		target = {
 			100,
@@ -8739,14 +8739,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7026] = {
-		bg_tips = "bg_worldcruise_9_tip",
-		id = 7026,
+		map_name = "2512",
 		type = 1,
 		bg = "bg_worldcruise_9",
-		map_name = "2512",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "bg_worldcruise_9_tip",
+		id = 7026,
 		pt = 59599,
 		target = {
 			100,
@@ -9090,14 +9090,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7027] = {
-		bg_tips = "bg_worldcruise_10_tip",
-		id = 7027,
+		map_name = "2602",
 		type = 1,
 		bg = "bg_worldcruise_10",
-		map_name = "2602",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "bg_worldcruise_10_tip",
+		id = 7027,
 		pt = 59599,
 		target = {
 			100,
@@ -9441,14 +9441,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7028] = {
-		bg_tips = "bg_worldcruise_11_tip",
-		id = 7028,
+		map_name = "2604",
 		type = 1,
 		bg = "bg_worldcruise_11",
-		map_name = "2604",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "bg_worldcruise_11_tip",
+		id = 7028,
 		pt = 59599,
 		target = {
 			100,
@@ -9792,14 +9792,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7029] = {
-		bg_tips = "bg_worldcruise_12_tip",
-		id = 7029,
+		map_name = "2606",
 		type = 1,
 		bg = "bg_worldcruise_12",
-		map_name = "2606",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "bg_worldcruise_12_tip",
+		id = 7029,
 		pt = 59599,
 		target = {
 			100,
@@ -10143,14 +10143,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7030] = {
-		bg_tips = "bg_worldcruise_13_tip",
-		id = 7030,
+		map_name = "2608",
 		type = 1,
 		bg = "bg_worldcruise_13",
-		map_name = "2608",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "bg_worldcruise_13_tip",
+		id = 7030,
 		pt = 59599,
 		target = {
 			100,
@@ -10494,14 +10494,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7031] = {
-		bg_tips = "bg_worldcruise_14_tip",
-		id = 7031,
+		map_name = "2610",
 		type = 1,
 		bg = "bg_worldcruise_14",
-		map_name = "2610",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "bg_worldcruise_14_tip",
+		id = 7031,
 		pt = 59599,
 		target = {
 			100,
@@ -10845,14 +10845,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[7032] = {
-		bg_tips = "bg_worldcruise_15_tip",
-		id = 7032,
+		map_name = "2612",
 		type = 1,
 		bg = "bg_worldcruise_15",
-		map_name = "2612",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "bg_worldcruise_15_tip",
+		id = 7032,
 		pt = 59599,
 		target = {
 			100,
@@ -11196,15 +11196,15 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45900] = {
-		bg_tips = "",
-		id = 45900,
-		equip_skin = "",
-		type = 1,
-		bg = "bg_worldcruise_2",
 		map_name = "2110",
+		type = 1,
+		equip_skin = "",
+		bg = "bg_worldcruise_2",
+		crusing_map = "CrusingMap_0",
 		related_activity = 0,
 		spine_name = "chess_hude",
-		crusing_map = "CrusingMap_0",
+		bg_tips = "",
+		id = 45900,
 		pt = 4001,
 		target = {
 			100,
@@ -11526,15 +11526,15 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45901] = {
-		bg_tips = "",
-		id = 45901,
-		equip_skin = "",
-		type = 1,
-		bg = "bg_worldcruise_2",
 		map_name = "2112",
+		type = 1,
+		equip_skin = "",
+		bg = "bg_worldcruise_2",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_keluoladuo",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 45901,
 		pt = 4002,
 		target = {
 			100,
@@ -11856,15 +11856,15 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45902] = {
-		bg_tips = "",
-		id = 45902,
-		equip_skin = "",
-		type = 1,
-		bg = "bg_worldcruise_2",
 		map_name = "2202",
+		type = 1,
+		equip_skin = "",
+		bg = "bg_worldcruise_2",
+		crusing_map = "CrusingMap_2",
 		related_activity = 0,
 		spine_name = "chess_gelunbiya",
-		crusing_map = "CrusingMap_2",
+		bg_tips = "",
+		id = 45902,
 		pt = 4003,
 		target = {
 			100,
@@ -12186,15 +12186,15 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45903] = {
-		bg_tips = "",
-		id = 45903,
-		equip_skin = "",
-		type = 1,
-		bg = "bg_worldcruise_2",
 		map_name = "2204",
+		type = 1,
+		equip_skin = "",
+		bg = "bg_worldcruise_2",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_qiye",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 45903,
 		pt = 4004,
 		target = {
 			100,
@@ -12516,15 +12516,15 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45904] = {
-		bg_tips = "",
-		id = 45904,
-		equip_skin = "",
-		type = 1,
-		bg = "bg_worldcruise_2",
 		map_name = "2206",
+		type = 1,
+		equip_skin = "",
+		bg = "bg_worldcruise_2",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_xiao",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 45904,
 		pt = 4005,
 		target = {
 			100,
@@ -12846,14 +12846,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45905] = {
-		bg_tips = "",
-		id = 45905,
+		map_name = "2208",
 		type = 1,
 		bg = "bg_worldcruise_2",
-		map_name = "2208",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_beifeng",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 45905,
 		pt = 4006,
 		target = {
 			100,
@@ -13197,14 +13197,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45906] = {
-		bg_tips = "",
-		id = 45906,
+		map_name = "2210",
 		type = 1,
 		bg = "bg_worldcruise_2",
-		map_name = "2210",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_shuixingjinian",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 45906,
 		pt = 4007,
 		target = {
 			100,
@@ -13548,14 +13548,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45907] = {
-		bg_tips = "",
-		id = 45907,
+		map_name = "2212",
 		type = 1,
 		bg = "bg_worldcruise_2",
-		map_name = "2212",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_kelifulan",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 45907,
 		pt = 4008,
 		target = {
 			100,
@@ -13899,14 +13899,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45908] = {
-		bg_tips = "",
-		id = 45908,
+		map_name = "2302",
 		type = 1,
 		bg = "bg_worldcruise_2",
-		map_name = "2302",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_ximu",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 45908,
 		pt = 4009,
 		target = {
 			100,
@@ -14250,14 +14250,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45909] = {
-		bg_tips = "",
-		id = 45909,
+		map_name = "2304",
 		type = 1,
 		bg = "bg_worldcruise_2",
-		map_name = "2304",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_wokelan",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 45909,
 		pt = 4010,
 		target = {
 			100,
@@ -14601,14 +14601,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45910] = {
-		bg_tips = "",
-		id = 45910,
+		map_name = "2306",
 		type = 1,
 		bg = "bg_worldcruise_2",
-		map_name = "2306",
+		crusing_map = "CrusingMap_2",
 		related_activity = 0,
 		spine_name = "chess_jiahe",
-		crusing_map = "CrusingMap_2",
+		bg_tips = "",
+		id = 45910,
 		pt = 4011,
 		target = {
 			100,
@@ -14952,14 +14952,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45911] = {
-		bg_tips = "",
-		id = 45911,
+		map_name = "2308",
 		type = 1,
 		bg = "bg_worldcruise_2",
-		map_name = "2308",
+		crusing_map = "CrusingMap_2",
 		related_activity = 0,
 		spine_name = "chess_fuxu",
-		crusing_map = "CrusingMap_2",
+		bg_tips = "",
+		id = 45911,
 		pt = 4012,
 		target = {
 			100,
@@ -15303,14 +15303,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45912] = {
-		bg_tips = "",
-		id = 45912,
+		map_name = "2310",
 		type = 1,
 		bg = "bg_worldcruise_2",
-		map_name = "2310",
+		crusing_map = "CrusingMap_2",
 		related_activity = 0,
 		spine_name = "chess_u410",
-		crusing_map = "CrusingMap_2",
+		bg_tips = "",
+		id = 45912,
 		pt = 4013,
 		target = {
 			100,
@@ -15654,14 +15654,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45913] = {
-		bg_tips = "",
-		id = 45913,
+		map_name = "2312",
 		type = 1,
 		bg = "bg_worldcruise_2",
-		map_name = "2312",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_chuchun",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 45913,
 		pt = 4014,
 		target = {
 			100,
@@ -16005,14 +16005,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45914] = {
-		bg_tips = "",
-		id = 45914,
+		map_name = "2402",
 		type = 1,
 		bg = "bg_worldcruise_2",
-		map_name = "2402",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_shenxue",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 45914,
 		pt = 59599,
 		target = {
 			100,
@@ -16356,14 +16356,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45915] = {
-		bg_tips = "",
-		id = 45915,
+		map_name = "2404",
 		type = 1,
 		bg = "bg_worldcruise_2",
-		map_name = "2404",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_dian",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 45915,
 		pt = 59599,
 		target = {
 			100,
@@ -16707,14 +16707,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45916] = {
-		bg_tips = "",
-		id = 45916,
+		map_name = "2406",
 		type = 1,
 		bg = "bg_worldcruise_1",
-		map_name = "2406",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_adiliao",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 45916,
 		pt = 59599,
 		target = {
 			100,
@@ -17058,14 +17058,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45917] = {
-		bg_tips = "",
-		id = 45917,
+		map_name = "2408",
 		type = 1,
 		bg = "bg_worldcruise_2",
-		map_name = "2408",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_adiliao",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 45917,
 		pt = 59599,
 		target = {
 			100,
@@ -17409,14 +17409,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45918] = {
-		bg_tips = "",
-		id = 45918,
+		map_name = "2410",
 		type = 1,
 		bg = "bg_worldcruise_1",
-		map_name = "2410",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 45918,
 		pt = 59599,
 		target = {
 			100,
@@ -17760,14 +17760,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45919] = {
-		bg_tips = "",
-		id = 45919,
+		map_name = "2412",
 		type = 1,
 		bg = "bg_worldcruise_3",
-		map_name = "2412",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 45919,
 		pt = 59599,
 		target = {
 			100,
@@ -18111,14 +18111,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45920] = {
-		bg_tips = "",
-		id = 45920,
+		map_name = "2502",
 		type = 1,
 		bg = "bg_worldcruise_4",
-		map_name = "2502",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 45920,
 		pt = 59599,
 		target = {
 			100,
@@ -18462,14 +18462,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45921] = {
-		bg_tips = "",
-		id = 45921,
+		map_name = "2504",
 		type = 1,
 		bg = "bg_worldcruise_5",
-		map_name = "2504",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 45921,
 		pt = 59599,
 		target = {
 			100,
@@ -18813,14 +18813,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45922] = {
-		bg_tips = "",
-		id = 45922,
+		map_name = "2506",
 		type = 1,
 		bg = "bg_worldcruise_6",
-		map_name = "2506",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 45922,
 		pt = 59599,
 		target = {
 			100,
@@ -19164,14 +19164,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45923] = {
-		bg_tips = "",
-		id = 45923,
+		map_name = "2508",
 		type = 1,
 		bg = "bg_worldcruise_7",
-		map_name = "2508",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 45923,
 		pt = 59599,
 		target = {
 			100,
@@ -19515,14 +19515,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45924] = {
-		bg_tips = "",
-		id = 45924,
+		map_name = "2510",
 		type = 1,
 		bg = "bg_worldcruise_8",
-		map_name = "2510",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "",
+		id = 45924,
 		pt = 59599,
 		target = {
 			100,
@@ -19866,14 +19866,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45925] = {
-		bg_tips = "bg_worldcruise_9_tip",
-		id = 45925,
+		map_name = "2512",
 		type = 1,
 		bg = "bg_worldcruise_9",
-		map_name = "2512",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "bg_worldcruise_9_tip",
+		id = 45925,
 		pt = 59599,
 		target = {
 			100,
@@ -20217,14 +20217,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45926] = {
-		bg_tips = "bg_worldcruise_10_tip",
-		id = 45926,
+		map_name = "2602",
 		type = 1,
 		bg = "bg_worldcruise_10",
-		map_name = "2602",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "bg_worldcruise_10_tip",
+		id = 45926,
 		pt = 59599,
 		target = {
 			100,
@@ -20568,14 +20568,14 @@ pg.base.battlepass_event_pt = {}
 		}
 	}
 	pg.base.battlepass_event_pt[45927] = {
-		bg_tips = "bg_worldcruise_11_tip",
-		id = 45927,
+		map_name = "2604",
 		type = 1,
 		bg = "bg_worldcruise_11",
-		map_name = "2604",
+		crusing_map = "CrusingMap_1",
 		related_activity = 0,
 		spine_name = "chess_luoma",
-		crusing_map = "CrusingMap_1",
+		bg_tips = "bg_worldcruise_11_tip",
+		id = 45927,
 		pt = 59599,
 		target = {
 			100,

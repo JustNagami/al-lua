@@ -4,17 +4,17 @@ return {
 	map = {},
 	scripts = {
 		{
-			characterId = 0,
 			say = "奇怪，这里地上的脚印未免也太密集了吧……嗯？",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
+			say = "而且……怎么看着有些熟悉……",
 			animation = "nod",
 			characterId = 0,
-			say = "而且……怎么看着有些熟悉……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -30,8 +30,8 @@ return {
 			}
 		},
 		{
-			characterId = 0,
 			say = "那边有动静！快过去看看是什么情况。",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

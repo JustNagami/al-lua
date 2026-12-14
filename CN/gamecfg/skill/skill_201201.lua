@@ -100,8 +100,8 @@ return {
 			}
 		}
 	},
-	id = 201201,
-	name = "2024鲁梅活动 怪群",
 	cd = 0,
-	painting = 0
+	name = "2024鲁梅活动 怪群",
+	painting = 0,
+	id = 201201
 }

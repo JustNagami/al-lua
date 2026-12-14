@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DIEHAIMENGHUA10",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DIEHAIMENGHUA10",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "映入眼帘的是熟悉的风景，这里是天岩岛的天守阁。",
 			side = 2,
 			bgName = "bg_xinnong_cg2",
 			dir = 1,
 			bgmDelay = 1,
 			bgm = "xinnong-3",
+			say = "映入眼帘的是熟悉的风景，这里是天岩岛的天守阁。",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -35,8 +35,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xinnong_cg2",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "唔，头好疼……刚刚的事是…梦境？",
 			typewriter = {
@@ -52,8 +52,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xinnong_cg2",
-			actor = 301810,
 			dir = 1,
+			actor = 301810,
 			nameColor = "#a9f548",
 			say = "{namecode:182}大人……？！您终于醒了！！！！",
 			typewriter = {
@@ -66,8 +66,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -79,8 +79,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_xinnong_cg2",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "…妾身不是早已醒来了么，事到如今有什么好惊讶…的……",
 			typewriter = {
@@ -96,8 +96,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xinnong_cg2",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "{namecode:180}，现在是何时？",
 			typewriter = {
@@ -113,8 +113,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xinnong_cg2",
-			actor = 301810,
 			dir = 1,
+			actor = 301810,
 			nameColor = "#a9f548",
 			say = "现在正在举行天宇启户祭哦！而且已经进行到紧张又关键时刻了。",
 			typewriter = {
@@ -146,8 +146,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_xinnong_cg2",
-			actor = 301810,
 			dir = 1,
+			actor = 301810,
 			nameColor = "#a9f548",
 			say = "唔……{namecode:74}大人并没有来到这里哦…嗯，噗噗也是这么说的。",
 			typewriter = {
@@ -163,8 +163,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xinnong_cg2",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "（细节上有哪里不太一样，难道说这里才是梦境之中么……）",
 			typewriter = {
@@ -177,11 +177,11 @@ return {
 			}
 		},
 		{
-			say = "轰-----------------！",
 			side = 2,
 			bgName = "bg_xinnong_cg2",
 			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			say = "轰-----------------！",
 			flashN = {
 				color = {
 					1,
@@ -232,8 +232,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xinnong_cg2",
-			actor = 301810,
 			dir = 1,
+			actor = 301810,
 			nameColor = "#a9f548",
 			say = "{namecode:182}大人小心-----！",
 			typewriter = {
@@ -246,8 +246,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -259,8 +259,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xinnong_cg2",
-			actor = 307080,
 			dir = 1,
+			actor = 307080,
 			nameColor = "#a9f548",
 			say = "咳咳咳……何方而来的袭击，此刻不是正在进行祭典么？",
 			typewriter = {
@@ -276,8 +276,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_xinnong_cg2",
-			actor = 301810,
 			dir = 1,
+			actor = 301810,
 			nameColor = "#a9f548",
 			say = "啊！刚刚看到{namecode:182}大人醒来十分激动，所以忘了说明…",
 			typewriter = {
@@ -293,8 +293,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_xinnong_cg2",
-			actor = 301810,
 			dir = 1,
+			actor = 301810,
 			nameColor = "#a9f548",
 			say = "是这样的，塞壬制造了一个笼罩全岛的镜面海域，然后对这里发动了进攻。",
 			typewriter = {
@@ -310,8 +310,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_xinnong_cg2",
-			actor = 301810,
 			dir = 1,
+			actor = 301810,
 			nameColor = "#a9f548",
 			say = "不过在您醒来之前，敌人应该已经都被{namecode:91}大人和{namecode:82}大前辈消灭干净了才对，刚刚的攻击究竟是……",
 			typewriter = {
@@ -327,9 +327,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_xinnong_cg2",
-			actor = 301810,
 			dir = 1,
 			blackBg = true,
+			actor = 301810,
 			nameColor = "#a9f548",
 			say = "看来现在外面依然很危险，噗噗说还是在这里继续等待战报比较好……啊，{namecode:182}大人？！",
 			typewriter = {
@@ -342,8 +342,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 1,
 					dur = 0.15,
 					x = 0,

@@ -25,8 +25,8 @@ pg.base.friendly_data_template = {}
 
 ;(function()
 	pg.base.friendly_data_template[1] = {
-		name = "商船编队",
 		ai = 1,
+		name = "商船编队",
 		hp = 20,
 		atk = 0,
 		id = 1,
@@ -35,8 +35,8 @@ pg.base.friendly_data_template = {}
 		ai_mov = 1
 	}
 	pg.base.friendly_data_template[2] = {
-		name = "商船编队",
 		ai = 1,
+		name = "商船编队",
 		hp = 20,
 		atk = 0,
 		id = 2,
@@ -45,8 +45,8 @@ pg.base.friendly_data_template = {}
 		ai_mov = 1
 	}
 	pg.base.friendly_data_template[3] = {
-		name = "商船编队",
 		ai = 1,
+		name = "商船编队",
 		hp = 20,
 		atk = 0,
 		id = 3,
@@ -55,8 +55,8 @@ pg.base.friendly_data_template = {}
 		ai_mov = 1
 	}
 	pg.base.friendly_data_template[4] = {
-		name = "商船编队",
 		ai = 1,
+		name = "商船编队",
 		hp = 20,
 		atk = 0,
 		id = 4,
@@ -65,8 +65,8 @@ pg.base.friendly_data_template = {}
 		ai_mov = 1
 	}
 	pg.base.friendly_data_template[5] = {
-		name = "商船编队",
 		ai = 1,
+		name = "商船编队",
 		hp = 20,
 		atk = 0,
 		id = 5,
@@ -75,8 +75,8 @@ pg.base.friendly_data_template = {}
 		ai_mov = 1
 	}
 	pg.base.friendly_data_template[6] = {
-		name = "商船编队",
 		ai = 1,
+		name = "商船编队",
 		hp = 20,
 		atk = 0,
 		id = 6,
@@ -85,8 +85,8 @@ pg.base.friendly_data_template = {}
 		ai_mov = 1
 	}
 	pg.base.friendly_data_template[7] = {
-		name = "商船编队",
 		ai = 1,
+		name = "商船编队",
 		hp = 20,
 		atk = 0,
 		id = 7,
@@ -95,8 +95,8 @@ pg.base.friendly_data_template = {}
 		ai_mov = 1
 	}
 	pg.base.friendly_data_template[8] = {
-		name = "商船编队",
 		ai = 1,
+		name = "商船编队",
 		hp = 20,
 		atk = 0,
 		id = 8,
@@ -105,8 +105,8 @@ pg.base.friendly_data_template = {}
 		ai_mov = 1
 	}
 	pg.base.friendly_data_template[9] = {
-		name = "商船编队",
 		ai = 1,
+		name = "商船编队",
 		hp = 20,
 		atk = 0,
 		id = 9,
@@ -115,8 +115,8 @@ pg.base.friendly_data_template = {}
 		ai_mov = 1
 	}
 	pg.base.friendly_data_template[10] = {
-		name = "商船编队",
 		ai = 1,
+		name = "商船编队",
 		hp = 20,
 		atk = 0,
 		id = 10,
@@ -125,8 +125,8 @@ pg.base.friendly_data_template = {}
 		ai_mov = 1
 	}
 	pg.base.friendly_data_template[11] = {
-		name = "商船编队",
 		ai = 1,
+		name = "商船编队",
 		hp = 20,
 		atk = 0,
 		id = 11,
@@ -135,8 +135,8 @@ pg.base.friendly_data_template = {}
 		ai_mov = 1
 	}
 	pg.base.friendly_data_template[12] = {
-		name = "商船编队",
 		ai = 1,
+		name = "商船编队",
 		hp = 20,
 		atk = 0,
 		id = 12,
@@ -145,8 +145,8 @@ pg.base.friendly_data_template = {}
 		ai_mov = 1
 	}
 	pg.base.friendly_data_template[13] = {
-		name = "商船编队",
 		ai = 1,
+		name = "商船编队",
 		hp = 20,
 		atk = 0,
 		id = 13,
@@ -155,8 +155,8 @@ pg.base.friendly_data_template = {}
 		ai_mov = 1
 	}
 	pg.base.friendly_data_template[14] = {
-		name = "商船编队",
 		ai = 1,
+		name = "商船编队",
 		hp = 20,
 		atk = 0,
 		id = 14,
@@ -165,8 +165,8 @@ pg.base.friendly_data_template = {}
 		ai_mov = 1
 	}
 	pg.base.friendly_data_template[15] = {
-		name = "商船编队",
 		ai = 1,
+		name = "商船编队",
 		hp = 20,
 		atk = 0,
 		id = 15,
@@ -175,8 +175,8 @@ pg.base.friendly_data_template = {}
 		ai_mov = 1
 	}
 	pg.base.friendly_data_template[16] = {
-		name = "商船编队",
 		ai = 1,
+		name = "商船编队",
 		hp = 20,
 		atk = 0,
 		id = 16,

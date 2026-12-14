@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "2024鲁梅活动 星空之下 敌方支援弹幕 标记",
 	time = 0,
-	color = "yellow",
+	name = "2024鲁梅活动 星空之下 敌方支援弹幕 标记",
+	init_effect = "",
+	id = 201193,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 201193,
+	color = "yellow",
 	icon = 201193,
 	last_effect = "",
 	effect_list = {

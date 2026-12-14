@@ -4,13 +4,13 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_496",
 			dir = 1,
 			bgm = "story-ghostnight-fascinsting",
 			actor = 299035,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "亲爱的~我来找你啦！",
 			typewriter = {
@@ -19,13 +19,13 @@ return {
 			}
 		},
 		{
-			actor = 299035,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_496",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_496",
+			dir = 1,
+			actor = 299035,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "让我们快速过完问题然后开始享受甜蜜二人世界吧♪",
 			typewriter = {
 				speed = 0.05,
@@ -39,13 +39,13 @@ return {
 			}
 		},
 		{
-			actor = 299035,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_496",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_496",
+			dir = 1,
+			actor = 299035,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "忽然消失，忽然出现~借助这些镜子的帮助，柴郡可以把敌人追得晕头转向哦！",
 			typewriter = {
 				speed = 0.05,
@@ -59,13 +59,13 @@ return {
 			}
 		},
 		{
-			actor = 299035,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_496",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_496",
+			dir = 1,
+			actor = 299035,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "当然是要一直~一直~注视着柴郡哦！",
 			typewriter = {
 				speed = 0.05,
@@ -73,13 +73,13 @@ return {
 			}
 		},
 		{
-			actor = 299035,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_496",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_496",
+			dir = 1,
+			actor = 299035,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "一不留神，柴郡就会跑回你身边呢~",
 			typewriter = {
 				speed = 0.05,
@@ -93,13 +93,13 @@ return {
 			}
 		},
 		{
-			actor = 299035,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_496",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_496",
+			dir = 1,
+			actor = 299035,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "神秘药水、丝带、痒痒挠~有趣的东西我都会收藏~",
 			typewriter = {
 				speed = 0.05,
@@ -107,13 +107,13 @@ return {
 			}
 		},
 		{
-			actor = 299035,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_496",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_496",
+			dir = 1,
+			actor = 299035,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "要是亲爱的想看，柴郡可以一件一件演示给你看哦~",
 			typewriter = {
 				speed = 0.05,
@@ -124,10 +124,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_496",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你的各方面情况，我已经了解了。",
 			typewriter = {
 				speed = 0.05,
@@ -138,10 +138,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_496",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 0,
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "柴郡，欢迎加入。",
 			typewriter = {
 				speed = 0.05,
@@ -149,13 +149,13 @@ return {
 			}
 		},
 		{
-			actor = 299035,
 			nameColor = "#A9F548FF",
-			bgName = "star_level_bg_496",
-			hidePaintObj = true,
-			dir = 1,
-			NextIcon = 1,
 			side = 2,
+			bgName = "star_level_bg_496",
+			dir = 1,
+			actor = 299035,
+			NextIcon = 1,
+			hidePaintObj = true,
 			say = "好欸~那以后，柴郡就可以更名正言顺地黏着亲爱的了对吧~",
 			typewriter = {
 				speed = 0.05,

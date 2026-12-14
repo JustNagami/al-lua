@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "夜色如墨，我潜入了位于大楼顶层的奢华豪宅，目的是——找人。",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			blackBg = true,
 			bgm = "story-nonightcity",
+			blackBg = true,
+			say = "夜色如墨，我潜入了位于大楼顶层的奢华豪宅，目的是——找人。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -28,8 +28,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			blackBg = true,
 			say = "根据不屈名单上的情报，拥有怪盗身份的{namecode:69:鸟海}，今晚预告要盗取的目标就在这里。",
@@ -39,27 +39,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_115",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_115",
 			say = "推开通风管道的格栅，我轻巧落地。豪宅内寂静无声，只有自己的呼吸在回荡。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -93,8 +93,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			say = "就在这时，一阵细微的、带着懊恼和疲惫的嘟囔声，从画廊深处隐约传来。",
@@ -107,10 +107,10 @@ return {
 			portrait = 303142,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
+			actorName = "{namecode:69:鸟海}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:69:鸟海}",
+			hidePaintObj = true,
 			say = "呜……腰、腰好酸……这个姿势到底还要保持多久啊……",
 			typewriter = {
 				speed = 0.05,
@@ -132,10 +132,10 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			actor = 303142,
 			spine = true,
 			dir = 1,
 			blackBg = true,
+			actor = 303142,
 			nameColor = "#A9F548FF",
 			say = "呜……红外线我不是已经毁掉一些了么……怎么还有这么多。",
 			typewriter = {
@@ -143,17 +143,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -210,10 +210,10 @@ return {
 			bgName = "star_level_bg_115",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 303142,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……看来我来的不是时候？",
 			typewriter = {
 				speed = 0.05,
@@ -283,10 +283,10 @@ return {
 			bgName = "star_level_bg_115",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 303142,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "因为我在进来之前，就关闭了警报系统。",
 			typewriter = {
 				speed = 0.05,
@@ -294,27 +294,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_115",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_115",
 			say = "或许是因为紧绷的神经骤然松懈，话音落下的瞬间，她整个人像被抽掉力气般倒在了我的怀里。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -325,10 +325,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "谢、谢谢……如果不是指挥官，{namecode:69:鸟海}这次真的逃不掉了……",
 			typewriter = {
 				speed = 0.05,
@@ -376,10 +376,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "因为……因为这次的红外线实在太密了……{namecode:69:鸟海}躲过了前面，却没算好后面的……等发现的时候，已经动不了了……",
 			typewriter = {
 				speed = 0.05,
@@ -390,10 +390,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
+			portrait = "zhihuiguan",
 			actor = 0,
 			nameColor = "#A9F548FF",
-			portrait = "zhihuiguan",
+			hidePaintObj = true,
 			say = "既然很难，那你为什么还要给自己加难度，提前给人发预告信？",
 			typewriter = {
 				speed = 0.05,
@@ -404,10 +404,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "因为是任务的强制要求，所以只能这样了。",
 			typewriter = {
 				speed = 0.05,
@@ -418,10 +418,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不对……指挥官好像是通缉对象？！",
 			typewriter = {
 				speed = 0.05,
@@ -432,10 +432,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "任务要求是抓住指挥官……！但、但是……我现在似乎是被指挥官抓住了才对……",
 			typewriter = {
 				speed = 0.05,
@@ -446,10 +446,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
+			portrait = "zhihuiguan",
 			actor = 0,
 			nameColor = "#A9F548FF",
-			portrait = "zhihuiguan",
+			hidePaintObj = true,
 			say = "你刚刚说到任务要求……所以你其实并没有被系统移除身份，成为漫游者？",
 			typewriter = {
 				speed = 0.05,
@@ -460,10 +460,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "？漫游者？",
 			typewriter = {
 				speed = 0.05,
@@ -474,10 +474,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
+			portrait = "zhihuiguan",
 			actor = 0,
 			nameColor = "#A9F548FF",
-			portrait = "zhihuiguan",
+			hidePaintObj = true,
 			say = "看来你的身份异常消失……完全是因为一个怪盗任务都没有完成……",
 			typewriter = {
 				speed = 0.05,
@@ -488,10 +488,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303142,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呜……被、被指挥官看穿了……{namecode:69:鸟海}是不是很没用……",
 			typewriter = {
 				speed = 0.05,
@@ -499,8 +499,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			important = true,
@@ -514,18 +514,18 @@ return {
 					flag = 1,
 					content = "招募{namecode:69:鸟海}",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 3,
 						flagValue = 1,
-						flagIndex = 3
+						flagID = 1
 					}
 				},
 				{
 					flag = 2,
 					content = "不招募",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 3,
 						flagValue = 0,
-						flagIndex = 3
+						flagID = 1
 					}
 				}
 			}
@@ -534,10 +534,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "要不要换条路走？比如，换掉这个总是让你失败的怪盗身份，加入我们漫游者队伍？",
 			typewriter = {
 				speed = 0.05,
@@ -575,13 +575,13 @@ return {
 			}
 		},
 		{
-			actor = 303142,
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 303142,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呜……那、那{namecode:69:鸟海}愿意！请让{namecode:69:鸟海}跟着指挥官吧！{namecode:69:鸟海}一定会努力完成任务的！",
 			typewriter = {
 				speed = 0.05,
@@ -589,8 +589,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -604,10 +604,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "看来我们的观众比预期来得快。",
 			typewriter = {
 				speed = 0.05,
@@ -663,10 +663,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（还是别把无关人员牵扯进来了。）",
 			typewriter = {
 				speed = 0.05,
@@ -677,10 +677,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_115",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你的身份没有异常，这是好事。趁现在守卫还没到，尽快离开吧。",
 			typewriter = {
 				speed = 0.05,
@@ -688,8 +688,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			hidePaintObj = true,
 			optionFlag = 2,

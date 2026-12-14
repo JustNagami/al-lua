@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "GUINU5",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "GUINU5",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"凛冽如恶鬼\n\n<size=45>五  挺身而出</size>",
@@ -19,16 +19,16 @@ return {
 		{
 			expression = 5,
 			side = 2,
-			bgName = "bg_story_task",
 			dir = 1,
 			bgmDelay = 2,
+			bgName = "bg_story_task",
 			bgm = "story-1",
 			actor = 302080,
 			nameColor = "#a9f548",
 			say = "空挥动作越来越标准了啊。",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -56,8 +56,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 302080,
 			dir = 1,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "虽然离风轻云淡的境界还差得远……但进步很快，也许这就是你作为指挥官的素养吧。",
 			typewriter = {
@@ -73,8 +73,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 302080,
 			dir = 1,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "相比最开始真的沉着了很多……嗯，是时候进行胆量的锻炼了。",
 			typewriter = {
@@ -138,8 +138,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 302080,
 			dir = 1,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "说吧。如果是什么让你不安的事，我会帮你解决的。",
 			typewriter = {
@@ -152,11 +152,11 @@ return {
 			}
 		},
 		{
-			actor = 302050,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 302050,
+			nameColor = "#a9f548",
 			say = "呜……其、其实我刚才在宿舍里看到鬼了！",
 			typewriter = {
 				speed = 0.05,
@@ -168,8 +168,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -181,8 +181,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 302080,
 			dir = 1,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "鬼？",
 			typewriter = {
@@ -214,8 +214,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 302080,
 			dir = 1,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "也就是说……有个可疑的人藏在更衣室里啊，是需要好好调查一下……",
 			typewriter = {
@@ -228,14 +228,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			bgName = "bg_story_task",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "{namecode:48}见到鬼的更衣室是保管派对用礼服和西装的地方。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -263,9 +263,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 302080,
 			dir = 1,
 			blackBg = true,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "室内被断电了……指挥官当心，可疑的人可能还藏在这里。",
 			typewriter = {
@@ -296,9 +296,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 302080,
 			dir = 1,
 			blackBg = true,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "能听到吗，可疑的家伙！在的话快给我出来！",
 			effects = {
@@ -317,12 +317,12 @@ return {
 			}
 		},
 		{
-			actor = 302080,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 302080,
+			nameColor = "#a9f548",
 			say = "……看来不在这呢。",
 			effects = {
 				{
@@ -340,9 +340,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "就在{namecode:181}转身的一瞬间，房间深处的白布出其不意动了起来。",
 			typewriter = {
 				speed = 0.05,
@@ -357,9 +357,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 302080,
 			dir = 1,
 			blackBg = true,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "指挥官！ 你这是——",
 			typewriter = {
@@ -372,8 +372,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -412,12 +412,12 @@ return {
 			}
 		},
 		{
-			actor = 301720,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 301720,
+			nameColor = "#a9f548",
 			say = "嘿~！",
 			typewriter = {
 				speed = 0.05,
@@ -429,8 +429,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -442,9 +442,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 302080,
 			dir = 1,
 			blackBg = true,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "什么？！",
 			typewriter = {
@@ -475,9 +475,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 302080,
 			dir = 1,
 			blackBg = true,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "{namecode:184}，你在更衣室干什么？！",
 			typewriter = {
@@ -490,12 +490,12 @@ return {
 			}
 		},
 		{
-			actor = 301720,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 301720,
+			nameColor = "#a9f548",
 			say = "我在找可爱的收藏品~在找那些能让人高兴兴奋的宝贝哦！",
 			typewriter = {
 				speed = 0.05,
@@ -507,8 +507,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -520,9 +520,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 302080,
 			dir = 1,
 			blackBg = true,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "哦~这件白色的斗篷就是你挑选的宝贝么……嗯！眼光不错啊！",
 			typewriter = {
@@ -535,12 +535,12 @@ return {
 			}
 		},
 		{
-			actor = 302080,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 302080,
+			nameColor = "#a9f548",
 			say = "啊……暂时不管{namecode:184}和斗篷的事，指挥官你刚刚……",
 			typewriter = {
 				speed = 0.05,
@@ -555,9 +555,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 302080,
 			dir = 1,
 			blackBg = true,
+			actor = 302080,
 			nameColor = "#a9f548",
 			say = "……没什么。看来我们的胆量锻炼也顺便完成了呢。",
 			typewriter = {

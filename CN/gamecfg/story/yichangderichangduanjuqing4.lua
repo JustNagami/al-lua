@@ -30,12 +30,12 @@ return {
 			}
 		},
 		{
-			actor = 403143,
 			nameColor = "#A9F548FF",
 			side = 2,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 403143,
 			NextIcon = 1,
+			hidePaintObj = true,
 			say = "我心里的爱，可是快要溢出来了哦？",
 			typewriter = {
 				speed = 0.05,
@@ -55,11 +55,11 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 1,
 			actor = 403143,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "呵呵，因为这是能注视着您的地方啊~",
 			typewriter = {
@@ -70,11 +70,11 @@ return {
 		{
 			expression = 6,
 			side = 2,
-			NextIcon = 1,
+			nameColor = "#A9F548FF",
 			dir = 1,
 			optionFlag = 2,
 			actor = 403143,
-			nameColor = "#A9F548FF",
+			NextIcon = 1,
 			hidePaintObj = true,
 			say = "呵呵……看来您似乎忘了比这更重要的工作呢~",
 			typewriter = {

@@ -1,27 +1,27 @@
 return {
-	id = "FUYINGYINGHUA11",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "FUYINGYINGHUA11",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#ff5c5c",
+			side = 2,
 			bgName = "bg_xinnong_cg6",
-			hidePaintObj = true,
 			dir = 1,
-			actorName = "{namecode:427}",
-			say = "怎么了，重樱新锐巡洋舰只有这点实力么？",
 			bgm = "story-4",
+			actorName = "{namecode:427}",
+			hidePaintObj = true,
+			say = "怎么了，重樱新锐巡洋舰只有这点实力么？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actorName = "{namecode:427}",
 			nameColor = "#ff5c5c",
+			actorName = "{namecode:427}",
 			bgName = "bg_xinnong_cg6",
 			hidePaintObj = true,
 			dir = 1,
@@ -36,10 +36,10 @@ return {
 			expression = 1,
 			side = 1,
 			bgName = "bg_xinnong_cg6",
-			hidePaintObj = true,
+			actorName = "{namecode:50}",
 			dir = 1,
 			nameColor = "#a9f548",
-			actorName = "{namecode:50}",
+			hidePaintObj = true,
 			say = "（肆意释放的力量，毫不掩饰的杀意…{namecode:427}这家伙来真的？！）",
 			typewriter = {
 				speed = 0.05,
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			actorName = "{namecode:50}",
 			nameColor = "#a9f548",
+			actorName = "{namecode:50}",
 			bgName = "bg_xinnong_cg6",
 			hidePaintObj = true,
 			dir = 1,
@@ -63,10 +63,10 @@ return {
 			expression = 2,
 			side = 1,
 			bgName = "bg_xinnong_cg6",
-			hidePaintObj = true,
+			actorName = "{namecode:50}",
 			dir = 1,
 			nameColor = "#a9f548",
-			actorName = "{namecode:50}",
+			hidePaintObj = true,
 			say = "……实在是漂亮的战术，不愧是拥有丰富经验的历战之舰。",
 			typewriter = {
 				speed = 0.05,
@@ -78,8 +78,8 @@ return {
 			}
 		},
 		{
-			actorName = "{namecode:427}",
 			nameColor = "#ff5c5c",
+			actorName = "{namecode:427}",
 			bgName = "bg_xinnong_cg6",
 			hidePaintObj = true,
 			dir = 1,
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			actorName = "{namecode:427}",
 			nameColor = "#ff5c5c",
+			actorName = "{namecode:427}",
 			bgName = "bg_xinnong_cg6",
 			hidePaintObj = true,
 			dir = 1,
@@ -107,15 +107,15 @@ return {
 			expression = 3,
 			side = 1,
 			bgName = "bg_xinnong_cg6",
-			hidePaintObj = true,
+			actorName = "{namecode:50}",
 			dir = 1,
 			nameColor = "#a9f548",
-			actorName = "{namecode:50}",
+			hidePaintObj = true,
 			say = "（…得寸进尺！但是，冷静下来…想想招待客人的礼仪………）",
 			action = {
 				{
-					type = "shake",
 					y = 0,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 20,
@@ -131,10 +131,10 @@ return {
 			expression = 2,
 			side = 1,
 			bgName = "bg_xinnong_cg6",
-			hidePaintObj = true,
+			actorName = "{namecode:50}",
 			dir = 1,
 			nameColor = "#a9f548",
-			actorName = "{namecode:50}",
+			hidePaintObj = true,
 			say = "请您理解，重樱的演武，并不是上升到实战程度的厮杀…",
 			typewriter = {
 				speed = 0.05,
@@ -142,8 +142,8 @@ return {
 			}
 		},
 		{
-			actorName = "{namecode:427}",
 			nameColor = "#ff5c5c",
+			actorName = "{namecode:427}",
 			bgName = "bg_xinnong_cg6",
 			hidePaintObj = true,
 			dir = 1,
@@ -155,8 +155,8 @@ return {
 			}
 		},
 		{
-			actorName = "{namecode:427}",
 			nameColor = "#ff5c5c",
+			actorName = "{namecode:427}",
 			bgName = "bg_xinnong_cg6",
 			hidePaintObj = true,
 			dir = 1,
@@ -171,10 +171,10 @@ return {
 			expression = 3,
 			side = 1,
 			bgName = "bg_xinnong_cg6",
-			hidePaintObj = true,
+			actorName = "{namecode:50}",
 			dir = 1,
 			nameColor = "#a9f548",
-			actorName = "{namecode:50}",
+			hidePaintObj = true,
 			say = "（…………啊啊啊啊，不管了。这种状态下动真格，想必{namecode:182}大人也不会怪罪吧！）",
 			typewriter = {
 				speed = 0.05,
@@ -185,10 +185,10 @@ return {
 			expression = 3,
 			side = 1,
 			bgName = "bg_xinnong_cg6",
-			hidePaintObj = true,
+			actorName = "{namecode:50}",
 			dir = 1,
 			nameColor = "#a9f548",
-			actorName = "{namecode:50}",
+			hidePaintObj = true,
 			say = "不要太过分了，{namecode:427}！",
 			typewriter = {
 				speed = 0.05,
@@ -199,10 +199,10 @@ return {
 			expression = 1,
 			side = 1,
 			bgName = "bg_xinnong_cg6",
-			hidePaintObj = true,
+			actorName = "{namecode:50}",
 			dir = 1,
 			nameColor = "#a9f548",
-			actorName = "{namecode:50}",
+			hidePaintObj = true,
 			say = "虽然是预定之外的事，既然你这么念念不忘，就切身体会一下重樱新锐巡洋舰的威力吧。",
 			typewriter = {
 				speed = 0.05,
@@ -213,10 +213,10 @@ return {
 			expression = 1,
 			side = 1,
 			bgName = "bg_xinnong_cg6",
-			hidePaintObj = true,
+			actorName = "{namecode:50}",
 			dir = 1,
 			nameColor = "#a9f548",
-			actorName = "{namecode:50}",
+			hidePaintObj = true,
 			say = "我的事怎么都好，侮辱重樱的事，可不能就这么算了！",
 			typewriter = {
 				speed = 0.05,
@@ -224,8 +224,8 @@ return {
 			}
 		},
 		{
-			actorName = "{namecode:427}",
 			nameColor = "#ff5c5c",
+			actorName = "{namecode:427}",
 			bgName = "bg_xinnong_cg6",
 			hidePaintObj = true,
 			dir = 1,
@@ -237,17 +237,17 @@ return {
 			}
 		},
 		{
-			side = 0,
 			actorName = "{namecode:427}",
+			side = 0,
 			bgName = "bg_xinnong_cg6",
-			hidePaintObj = true,
 			dir = 1,
 			nameColor = "#ff5c5c",
+			hidePaintObj = true,
 			say = "让我们开始愉快的第二回合吧~！",
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

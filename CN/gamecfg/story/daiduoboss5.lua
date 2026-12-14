@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DAIDUOBOSS5",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DAIDUOBOSS5",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"战斗！皇家女仆队2nd\n\n<size=45>五　对她的赞美</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			say = "与女仆队的联合演习顺利结束了",
 			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
+			say = "与女仆队的联合演习顺利结束了",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -50,9 +50,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "胜负姑且不论，无论是舰队的协作，同伴间的交流",
 			typewriter = {
 				speed = 0.05,
@@ -64,9 +64,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "还是伊丽莎白所说的“通过女仆队的战斗发扬皇家风范”——",
 			typewriter = {
 				speed = 0.05,
@@ -78,9 +78,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "即便不能说十全十美，至少也是让参加者全员都感到满意的结果",
 			typewriter = {
 				speed = 0.05,
@@ -92,9 +92,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "然后，到了今天——",
 			typewriter = {
 				speed = 0.05,
@@ -109,8 +109,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202040,
 			dir = 1,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "主人，黛朵已经将联合演习的报告整理完毕，并备份到相应的资料室了",
 			typewriter = {
@@ -123,9 +123,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "黛朵在指挥室内作着关于这次联合演习的报告",
 			typewriter = {
 				speed = 0.05,
@@ -137,9 +137,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "回顾起来，本次联合演习的成功，自然多亏了大家的努力，不过，在最前线全力战斗到最后一刻的黛朵，无疑是最大的功臣",
 			typewriter = {
 				speed = 0.05,
@@ -151,9 +151,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_story_task",
+			dir = 1,
 			say = "所以，对于这么努力并完美地完成了任务的黛朵，除了常规的奖励，自然还需要——",
 			typewriter = {
 				speed = 0.05,
@@ -182,9 +182,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202040,
 			dir = 1,
 			optionFlag = 1,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "啊哇哇哇哇哇哇……",
 			typewriter = {
@@ -197,8 +197,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -210,9 +210,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202040,
 			dir = 1,
 			optionFlag = 1,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "啊…呜…啊啊………",
 			typewriter = {
@@ -225,8 +225,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -253,9 +253,9 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202040,
 			dir = 1,
 			optionFlag = 2,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "击掌…吗？啊，是白鹰的运动吗？",
 			typewriter = {
@@ -271,9 +271,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202040,
 			dir = 1,
 			optionFlag = 2,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "区区女仆黛朵…怎么有资格和主人……",
 			typewriter = {
@@ -289,9 +289,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202040,
 			dir = 1,
 			optionFlag = 2,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "就、就让这孩子来……",
 			typewriter = {
@@ -322,9 +322,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202040,
 			dir = 1,
 			optionFlag = 3,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "主人……？您在忙吗……？",
 			typewriter = {
@@ -340,9 +340,9 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202040,
 			dir = 1,
 			optionFlag = 3,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "嗯…黛朵现在应该做什么……？",
 			typewriter = {
@@ -358,9 +358,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202040,
 			dir = 1,
 			optionFlag = 3,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "……",
 			typewriter = {
@@ -376,11 +376,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			stopbgm = true,
+			nameColor = "#a9f548",
 			dir = 1,
 			optionFlag = 3,
 			actor = 202040,
-			nameColor = "#a9f548",
+			stopbgm = true,
 			say = "……",
 			typewriter = {
 				speed = 0.05,
@@ -395,9 +395,9 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202040,
 			dir = 1,
 			optionFlag = 3,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "……",
 			typewriter = {
@@ -413,9 +413,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202040,
 			dir = 1,
 			optionFlag = 3,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "……",
 			typewriter = {
@@ -431,9 +431,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202040,
 			dir = 1,
 			optionFlag = 3,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "是吗…是这样啊…主人准备抛弃黛朵了啊……",
 			typewriter = {
@@ -449,9 +449,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202040,
 			dir = 1,
 			optionFlag = 3,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "啊啊啊啊…主人，求求你不要…不要吧黛朵放在一边……！！！",
 			typewriter = {
@@ -464,8 +464,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -477,9 +477,9 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202040,
 			dir = 1,
 			optionFlag = 3,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "黛朵…黛朵如果没有了主人的话…！是不行的……！主人…啊啊…主人！",
 			typewriter = {
@@ -492,8 +492,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -505,9 +505,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202040,
 			dir = 1,
 			optionFlag = 3,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "…只是没注意到而已吗…？太好了…主人…",
 			typewriter = {
@@ -520,12 +520,12 @@ return {
 			}
 		},
 		{
-			bgm = "story-1",
+			say = "拼命安慰黛朵，终于让她冷静了下来",
 			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			optionFlag = 3,
-			say = "拼命安慰黛朵，终于让她冷静了下来",
+			bgm = "story-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -536,14 +536,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#a9f548",
 			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "就这样，港区的大家迎来了新的伙伴——",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -571,8 +571,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202040,
 			dir = 1,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "有什么需要黛朵做的工作吗？什么都可以！只要为了主人，黛朵什么都愿意做…！",
 			typewriter = {
@@ -588,9 +588,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202040,
 			dir = 1,
 			blackBg = true,
+			actor = 202040,
 			nameColor = "#a9f548",
 			say = "因为黛朵——是主人的女仆啊！",
 			typewriter = {
@@ -603,8 +603,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

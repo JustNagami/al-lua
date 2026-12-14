@@ -4,11 +4,11 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
-			say = "十分钟后——",
 			bgm = "story-antarctica-serious",
+			say = "十分钟后——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -173,11 +173,11 @@ return {
 			}
 		},
 		{
-			actor = 705021,
 			side = 2,
 			bgName = "star_level_bg_154",
 			factiontag = "银翼特工",
 			dir = 1,
+			actor = 705021,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "不过，我们毕竟不太适合直接露面，所以，我们需要绕过治安者的防线。",
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			say = "熟悉的失重感再次袭来。在{namecode:529:苏维埃同盟}的带领下，直接荡向了「天啾塔」的顶层办公室——",
 			typewriter = {
@@ -220,8 +220,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "砰——！！",
 			typewriter = {
@@ -229,17 +229,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -328,8 +328,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？？",
+			side = 2,
 			bgName = "bg_story_task",
 			nameColor = "#FF9B93",
 			say = "……想法很好哦。",
@@ -339,8 +339,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？？",
+			side = 2,
 			bgName = "bg_story_task",
 			nameColor = "#FF9B93",
 			say = "可惜，太天真了。",
@@ -350,8 +350,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？？",
+			side = 2,
 			bgName = "bg_story_task",
 			nameColor = "#FF9B93",
 			say = "不过，还是感谢你将包裹亲自送来，{namecode:529:苏维埃同盟}特工。",
@@ -361,8 +361,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "办公桌后的真皮椅子旋转了半圈，将倚在靠背上的说话者的真容显露了出来。",
 			typewriter = {
@@ -421,11 +421,11 @@ return {
 			}
 		},
 		{
-			actor = 705021,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "银翼特工",
 			dir = 1,
+			actor = 705021,
 			nameColor = "#A9F548FF",
 			live2d = "touch",
 			say = "不、不对，难道说……",
@@ -439,11 +439,11 @@ return {
 			}
 		},
 		{
-			actor = 702012,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "银翼领袖",
 			dir = 1,
+			actor = 702012,
 			nameColor = "#FF9B93",
 			say = "你察觉到了啊。",
 			painting = {
@@ -493,11 +493,11 @@ return {
 			}
 		},
 		{
-			actor = 702012,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "银翼领袖",
 			dir = 1,
+			actor = 702012,
 			nameColor = "#FF9B93",
 			say = "合作？……呵呵，那未免太肤浅了。",
 			painting = {
@@ -528,11 +528,11 @@ return {
 			}
 		},
 		{
-			actor = 702012,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "银翼领袖",
 			dir = 1,
+			actor = 702012,
 			nameColor = "#FF9B93",
 			say = "没有「银翼」的表演，这座城市的秩序早就崩溃了。",
 			painting = {
@@ -563,11 +563,11 @@ return {
 			}
 		},
 		{
-			actor = 702012,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "银翼领袖",
 			dir = 1,
+			actor = 702012,
 			nameColor = "#FF9B93",
 			say = "可惜，它居然想踢掉我们，转去和那位黑道的女王合作……",
 			painting = {
@@ -604,11 +604,11 @@ return {
 			}
 		},
 		{
-			actor = 702012,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "银翼领袖",
 			dir = 1,
+			actor = 702012,
 			nameColor = "#FF9B93",
 			say = "嚯嚯，这么说可太难听了。我可不是负责开枪的那个。",
 			painting = {
@@ -639,11 +639,11 @@ return {
 			}
 		},
 		{
-			actor = 702012,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "银翼领袖",
 			dir = 1,
+			actor = 702012,
 			nameColor = "#FF9B93",
 			say = "骑士过家家的时间结束了。把「通天之匣」交给我。",
 			painting = {
@@ -680,11 +680,11 @@ return {
 			}
 		},
 		{
-			actor = 702012,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "银翼领袖",
 			dir = 1,
+			actor = 702012,
 			nameColor = "#FF9B93",
 			say = "动手吧，{namecode:529:苏维埃同盟}特工。",
 			painting = {
@@ -716,11 +716,11 @@ return {
 			}
 		},
 		{
-			actor = 705021,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "银翼特工",
 			dir = 1,
+			actor = 705021,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "…………",
@@ -775,8 +775,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "阿芙乐尔疑惑地扭过头来，但回应她的，却是一颗闪光震撼弹。",
 			typewriter = {
@@ -785,11 +785,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
-			say = "砰——！",
 			soundeffect = "event:/battle/boom2",
+			say = "砰——！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -872,8 +872,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "欢迎使用天啾塔电梯系统。已选择：顶层。",
 			typewriter = {
@@ -881,17 +881,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -899,8 +899,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "请使用访问秘钥。",
 			typewriter = {
@@ -928,11 +928,11 @@ return {
 			}
 		},
 		{
-			actor = 705021,
 			side = 2,
 			bgName = "bg_story_task",
 			factiontag = "银翼特工",
 			dir = 1,
+			actor = 705021,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "没时间了——",
@@ -946,8 +946,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "嗖——一颗子弹从身旁擦过。",
 			typewriter = {
@@ -999,8 +999,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "*「通天之匣」被使用了！",
 			typewriter = {
@@ -1017,8 +1017,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "欢迎回来，管理员。祝您今日工作愉快。",
 			typewriter = {
@@ -1045,8 +1045,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "阿芙乐尔举枪射击，但子弹却全部被电梯前的能量屏障所阻止。",
 			typewriter = {
@@ -1055,8 +1055,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "缓慢而又无可阻挡地，电梯门关闭了。",
 			typewriter = {
@@ -1067,10 +1067,10 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			actor = 9702070,
 			factiontag = "幻影",
 			dir = 1,
 			blackBg = true,
+			actor = 9702070,
 			nameColor = "#A9F548FF",
 			say = "该结束这一切了，骑士。",
 			painting = {
@@ -1082,17 +1082,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -1100,8 +1100,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "…………",
 			typewriter = {
@@ -1110,8 +1110,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			blackBg = true,
 			say = "……",
 			typewriter = {

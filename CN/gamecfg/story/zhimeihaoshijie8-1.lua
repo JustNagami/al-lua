@@ -10,18 +10,18 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			actor = 0,
-			say = "嗯，这样就好……",
 			bgm = "story-musicanniversary-gorgeous",
+			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "嗯，这样就好……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_guild_blue_n",
 			hidePaintObj = true,
 			say = "我放下了怀疑，沉浸在欢庆的气氛中，与这个美好的世界融为了一体。",
@@ -40,29 +40,29 @@ return {
 			}
 		},
 		{
-			actor = 107020,
-			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 107020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，分裂的碧蓝航线能够再次融为一体，最大的功劳非你莫属呢。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 1,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = false,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -111,10 +111,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107060,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "无论你去哪里，我都跟着你。",
 			typewriter = {
 				speed = 0.05,
@@ -125,10 +125,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 105170,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "Honey~！我也一样~我也一样！",
 			typewriter = {
 				speed = 0.05,
@@ -136,8 +136,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -146,29 +146,29 @@ return {
 			}
 		},
 		{
-			actor = 205011,
-			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 205011,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没想到这件事真让你给办成了……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -227,29 +227,29 @@ return {
 			}
 		},
 		{
-			actor = 405050,
-			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 405050,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "漫长的一天，不是么？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -260,10 +260,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我们为此准备了许久，在泥潭中挣扎了许久。",
 			typewriter = {
 				speed = 0.05,
@@ -274,10 +274,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 405050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但一切都是值得的，新的时代开始了。",
 			typewriter = {
 				speed = 0.05,
@@ -298,29 +298,29 @@ return {
 			}
 		},
 		{
-			actor = 805010,
-			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 805010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这是一场在鸢尾见证下的伟大成果，祝贺你，指挥官。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -344,10 +344,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 905020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "很荣幸能与你处于同一个时代，指挥官。",
 			typewriter = {
 				speed = 0.05,
@@ -358,26 +358,26 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			actor = 307150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "至此，重樱再次成为了碧蓝航线的一员，我们彻底站在了同一面旗帜下。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -450,29 +450,29 @@ return {
 			}
 		},
 		{
-			actor = 705020,
-			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 705020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我就知道这件事能成功，祝贺你，指挥官同志。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -509,10 +509,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 705020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "到时候又要拜托你了，指挥官同志~",
 			typewriter = {
 				speed = 0.05,
@@ -546,29 +546,29 @@ return {
 			}
 		},
 		{
-			actor = 605010,
-			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 605010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "真是一场无可挑剔的演讲，令人心潮澎湃。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -579,10 +579,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 605010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如此盛会，要是在撒丁帝国举办就更好了……鸢尾真是好福气。",
 			typewriter = {
 				speed = 0.05,
@@ -629,29 +629,29 @@ return {
 			}
 		},
 		{
-			actor = 1199010,
-			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 1199010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵呵，我们今后再也不用头疼怎么向人解释王国的阵营归属问题了呢。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -662,10 +662,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 1199010,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这一切多亏了你哦，郁金王国舰队的恩人，尊敬的指挥官阁下~",
 			typewriter = {
 				speed = 0.05,
@@ -673,29 +673,29 @@ return {
 			}
 		},
 		{
-			actor = 502010,
-			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 502010,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "各大阵营放下分歧……在同一面旗帜下以一个整体的身份携手并进。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -742,29 +742,29 @@ return {
 			}
 		},
 		{
-			actor = 102160,
-			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 102160,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "啊……联盟合并成功了……再也不用开会了……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -775,10 +775,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官！海伦娜！咱们终于解放了……！",
 			typewriter = {
 				speed = 0.05,
@@ -802,10 +802,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "完全赞同！",
 			typewriter = {
 				speed = 0.05,
@@ -816,10 +816,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官~你要是同意的话就是三比零，不同意的话就是二比一——",
 			typewriter = {
 				speed = 0.05,
@@ -830,10 +830,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_guild_blue_n",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "少数服从多数，我们去放个长假吧~！",
 			typewriter = {
 				speed = 0.05,
@@ -841,14 +841,14 @@ return {
 			}
 		},
 		{
-			asideType = 4,
 			mode = 1,
 			bgName = "bg_guild_blue_n",
+			asideType = 4,
 			spacing = 30,
 			bgm = "login",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -884,9 +884,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_503",
 			mode = 1,
 			asideType = 4,
+			bgName = "star_level_bg_503",
 			spacing = 30,
 			rectOffset = {
 				800,
@@ -910,9 +910,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_528",
 			mode = 1,
 			asideType = 4,
+			bgName = "star_level_bg_528",
 			spacing = 30,
 			rectOffset = {
 				800,
@@ -944,9 +944,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_545",
 			mode = 1,
 			asideType = 4,
+			bgName = "star_level_bg_545",
 			spacing = 30,
 			rectOffset = {
 				800,
@@ -974,8 +974,8 @@ return {
 			}
 		},
 		{
-			mode = 1,
 			blackBg = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -989,8 +989,8 @@ return {
 			bgName = "bg_tianqiong_cg3",
 			bgm = "login",
 			flashin = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					1,
 					0

@@ -1,15 +1,15 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DIEHAIMENGHUA19",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DIEHAIMENGHUA19",
 	fadein = 1.5,
 	scripts = {
 		{
-			bgmDelay = 1,
-			mode = 1,
 			bgName = "bg_xinnong2_5",
+			mode = 1,
+			bgmDelay = 1,
 			bgm = "nagato-boss",
 			flashin = {
 				delay = 0.5,
@@ -28,9 +28,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_xinnong2_5",
+			dir = 1,
 			say = "敌人伴随着一波又一波滔天的巨浪袭来",
 			typewriter = {
 				speed = 0.05,
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:182}",
+			side = 2,
 			bgName = "bg_xinnong2_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:182}",
+			side = 2,
 			bgName = "bg_xinnong2_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -74,9 +74,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_xinnong2_5",
+			dir = 1,
 			say = "狂风呼啸着，仿佛巨兽的咆哮。海浪翻滚着，仿佛巨兽的利爪。",
 			typewriter = {
 				speed = 0.05,
@@ -88,11 +88,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#BDBDBD",
+			side = 2,
 			bgName = "bg_xinnong2_5",
-			actorName = "█ █ █ █",
 			dir = 1,
+			actorName = "█ █ █ █",
 			say = "▊▇ ▊▇ ▊▇ ▊▇ ▊▇ ▊▇ ■■■■▋▌▊▎▇",
 			dialogShake = {
 				speed = 0.09,
@@ -109,8 +109,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:182}",
+			side = 2,
 			bgName = "bg_xinnong2_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -125,9 +125,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_xinnong2_5",
+			dir = 1,
 			say = "自天际线而来，利用波峰之后隐藏着身形而快速接近着的，巨影…",
 			typewriter = {
 				speed = 0.05,
@@ -139,8 +139,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:182}",
+			side = 2,
 			bgName = "bg_xinnong2_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -155,11 +155,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#BDBDBD",
+			side = 2,
 			bgName = "bg_xinnong2_5",
-			actorName = "█ █ █ █",
 			dir = 1,
+			actorName = "█ █ █ █",
 			say = "▊▇ ▊▇ ▊▇ ▊▇ ▊▇ ▊▇ ■■■■▋▌▊▎▇ ▊▇ ▊ ▊▇ ▊ ▊▇ ▊▊▊▊▊",
 			dialogShake = {
 				speed = 0.09,
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:104}",
+			side = 2,
 			bgName = "bg_xinnong2_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -192,8 +192,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:188}",
+			side = 2,
 			bgName = "bg_xinnong2_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -208,8 +208,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:103}",
+			side = 2,
 			bgName = "bg_xinnong2_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -224,13 +224,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:182}",
+			side = 2,
 			bgName = "bg_xinnong2_5",
-			nameColor = "#a9f548",
 			dir = 1,
-			say = "航空队全数起飞，准备对巨兽进行讨伐作战！",
 			soundeffect = "event:/battle/plane",
+			nameColor = "#a9f548",
+			say = "航空队全数起飞，准备对巨兽进行讨伐作战！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -241,8 +241,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:182}",
+			side = 2,
 			bgName = "bg_xinnong2_5",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -257,12 +257,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "{namecode:182}",
+			side = 2,
 			bgName = "bg_xinnong2_5",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			nameColor = "#a9f548",
 			say = "愿火炬之光常明！",
 			typewriter = {
 				speed = 0.05,

@@ -41,21 +41,21 @@ pg.base.dorm3d_rooms = {}
 
 ;(function()
 	pg.base.dorm3d_rooms[1] = {
-		invite_icon = "",
-		invite_banner = "",
-		tag = "",
-		resource_name = "Tianlangxing_DB",
 		assets_prefix = "Tianlangxing",
+		resource_name = "Tianlangxing_DB",
 		type = 2,
+		id = 1,
 		invite_cost = "",
-		is_common = 0,
-		scene_info = "map_siriushostel_01|Tianlangxing_DB/SiriusHostel",
 		in_map = "floor_1",
 		room = "天狼星",
 		invite_mark = "",
-		id = 1,
+		tag = "",
 		room_bgm = "story-room-sirius",
+		invite_icon = "",
+		invite_banner = "",
 		room_des = "",
+		scene_info = "map_siriushostel_01|Tianlangxing_DB/SiriusHostel",
+		is_common = 0,
 		character = {
 			20220
 		},
@@ -122,21 +122,21 @@ pg.base.dorm3d_rooms = {}
 		}
 	}
 	pg.base.dorm3d_rooms[2] = {
-		invite_icon = "",
-		invite_banner = "",
-		tag = "",
-		resource_name = "Nengdai_DB",
 		assets_prefix = "Nengdai",
+		resource_name = "Nengdai_DB",
 		type = 2,
+		id = 2,
 		invite_cost = "",
-		is_common = 0,
-		scene_info = "map_noshirohostel_01|Nengdai_DB/Noshirohostel",
 		in_map = "floor_1",
 		room = "能代",
 		invite_mark = "",
-		id = 2,
+		tag = "",
 		room_bgm = "story-room-noshiro",
+		invite_icon = "",
+		invite_banner = "",
 		room_des = "",
+		scene_info = "map_noshirohostel_01|Nengdai_DB/Noshirohostel",
+		is_common = 0,
 		character = {
 			30221
 		},
@@ -203,21 +203,21 @@ pg.base.dorm3d_rooms = {}
 		}
 	}
 	pg.base.dorm3d_rooms[3] = {
-		invite_icon = "",
-		invite_banner = "",
-		tag = "",
-		resource_name = "Ankeleiqi_DB",
 		assets_prefix = "Ankeleiqi",
+		resource_name = "Ankeleiqi_DB",
 		type = 2,
+		id = 3,
 		invite_cost = "",
-		is_common = 0,
-		scene_info = "map_anchoragehostel_01|Ankeleiqi_DB/Anchoragehostel",
 		in_map = "floor_1",
 		room = "安克雷奇",
 		invite_mark = "",
-		id = 3,
+		tag = "",
 		room_bgm = "story-room-anchorage",
+		invite_icon = "",
+		invite_banner = "",
 		room_des = "",
+		scene_info = "map_anchoragehostel_01|Ankeleiqi_DB/Anchoragehostel",
+		is_common = 0,
 		character = {
 			19903
 		},
@@ -275,17 +275,17 @@ pg.base.dorm3d_rooms = {}
 		}
 	}
 	pg.base.dorm3d_rooms[4] = {
-		type = 1,
-		room_des = "沙滩、泳装、排球……尽情在海风中玩耍吧~",
-		tag = "beach",
-		resource_name = "Beach",
 		assets_prefix = "Beach",
-		scene_info = "map_beach_01|Beach",
-		is_common = 0,
+		resource_name = "Beach",
+		type = 1,
+		id = 4,
 		in_map = "floor_1",
 		room = "沙滩",
-		id = 4,
+		tag = "beach",
 		room_bgm = "story-room-sirius",
+		room_des = "沙滩、泳装、排球……尽情在海风中玩耍吧~",
+		scene_info = "map_beach_01|Beach",
+		is_common = 0,
 		character = {},
 		character_pay = {
 			20220,
@@ -444,25 +444,25 @@ pg.base.dorm3d_rooms = {}
 		}
 	}
 	pg.base.dorm3d_rooms[5] = {
-		type = 1,
-		recall_list = "",
+		furniture_zones = "",
+		assets_prefix = "Bathroom",
 		default_zone = "",
 		resource_name = "Bathroom",
-		invite_cost = "",
+		type = 1,
 		ar_anim = "",
-		room_bgm = "story-room-sirius",
-		room_des = "",
-		scene_info = "",
+		id = 5,
+		recall_list = "",
+		invite_cost = "",
 		in_map = "floor_1",
 		room = "浴室",
 		invite_mark = "",
 		tag = "",
-		furniture_zones = "",
+		room_bgm = "story-room-sirius",
 		invite_icon = "",
 		invite_banner = "",
-		assets_prefix = "Bathroom",
+		room_des = "",
+		scene_info = "",
 		is_common = 1,
-		id = 5,
 		character = {
 			20220
 		},
@@ -486,21 +486,21 @@ pg.base.dorm3d_rooms = {}
 		}
 	}
 	pg.base.dorm3d_rooms[11] = {
-		invite_icon = "",
-		invite_banner = "",
-		tag = "",
-		resource_name = "Xinzexi_DB",
 		assets_prefix = "Xinzexi",
+		resource_name = "Xinzexi_DB",
 		type = 2,
+		id = 11,
 		invite_cost = "",
-		is_common = 0,
-		scene_info = "map_newjerseyhostel_01|Xinzexi_DB/Newjerseyhostel",
 		in_map = "floor_2",
 		room = "新泽西",
 		invite_mark = "",
-		id = 11,
+		tag = "",
 		room_bgm = "Story-room-newjersey",
+		invite_icon = "",
+		invite_banner = "",
 		room_des = "",
+		scene_info = "map_newjerseyhostel_01|Xinzexi_DB/Newjerseyhostel",
+		is_common = 0,
 		character = {
 			10517
 		},
@@ -556,21 +556,21 @@ pg.base.dorm3d_rooms = {}
 		}
 	}
 	pg.base.dorm3d_rooms[12] = {
-		invite_icon = "",
-		invite_banner = "",
-		tag = "",
-		resource_name = "Dafeng_DB",
 		assets_prefix = "Dafeng",
+		resource_name = "Dafeng_DB",
 		type = 2,
+		id = 12,
 		invite_cost = "",
-		is_common = 0,
-		scene_info = "map_dafeng_01|Dafeng_DB/Dafenghostel",
 		in_map = "floor_2",
 		room = "大凤",
 		invite_mark = "",
-		id = 12,
+		tag = "",
 		room_bgm = "story-room-taiho",
+		invite_icon = "",
+		invite_banner = "",
 		room_des = "",
+		scene_info = "map_dafeng_01|Dafeng_DB/Dafenghostel",
+		is_common = 0,
 		character = {
 			30707
 		},
@@ -631,21 +631,21 @@ pg.base.dorm3d_rooms = {}
 		}
 	}
 	pg.base.dorm3d_rooms[14] = {
-		invite_icon = "",
-		invite_banner = "",
-		tag = "",
-		resource_name = "Aijier_DB",
 		assets_prefix = "Aijier",
+		resource_name = "Aijier_DB",
 		type = 2,
+		id = 14,
 		invite_cost = "",
-		is_common = 0,
-		scene_info = "map_aijier_01|Aijier_DB/Aijierhostel",
 		in_map = "floor_2",
 		room = "埃吉尔",
 		invite_mark = "",
-		id = 14,
+		tag = "",
 		room_bgm = "story-room-agir",
+		invite_icon = "",
+		invite_banner = "",
 		room_des = "",
+		scene_info = "map_aijier_01|Aijier_DB/Aijierhostel",
+		is_common = 0,
 		character = {
 			49905
 		},
@@ -701,17 +701,17 @@ pg.base.dorm3d_rooms = {}
 		}
 	}
 	pg.base.dorm3d_rooms[16] = {
-		type = 1,
-		room_des = "优雅与精致，奢华与愉悦。在金色的流光中，经历这一场梦幻奇遇。",
-		tag = "cafe",
-		resource_name = "Publiccafe",
 		assets_prefix = "Publiccafe",
-		scene_info = "map_publiccafe_01|Publiccafe",
-		is_common = 0,
+		resource_name = "Publiccafe",
+		type = 1,
+		id = 16,
 		in_map = "floor_2",
 		room = "咖啡馆",
-		id = 16,
+		tag = "cafe",
 		room_bgm = "Story-room-bar",
+		room_des = "优雅与精致，奢华与愉悦。在金色的流光中，经历这一场梦幻奇遇。",
+		scene_info = "map_publiccafe_01|Publiccafe",
+		is_common = 0,
 		character = {},
 		character_pay = {
 			10517,
@@ -908,21 +908,21 @@ pg.base.dorm3d_rooms = {}
 		}
 	}
 	pg.base.dorm3d_rooms[21] = {
-		invite_icon = "",
-		invite_banner = "",
-		tag = "",
-		resource_name = "Naximofu_DB",
 		assets_prefix = "Naximofu",
+		resource_name = "Naximofu_DB",
 		type = 2,
+		id = 21,
 		invite_cost = "",
-		is_common = 0,
-		scene_info = "map_naximofu_01|Naximofu_DB/Naximofuhostel",
 		in_map = "floor_3",
 		room = "纳希莫夫海军上将",
 		invite_mark = "",
-		id = 21,
+		tag = "",
 		room_bgm = "story-room-nakhimov",
+		invite_icon = "",
+		invite_banner = "",
 		room_des = "",
+		scene_info = "map_naximofu_01|Naximofu_DB/Naximofuhostel",
+		is_common = 0,
 		character = {
 			79902
 		},
@@ -978,21 +978,21 @@ pg.base.dorm3d_rooms = {}
 		}
 	}
 	pg.base.dorm3d_rooms[22] = {
-		invite_icon = "",
-		invite_banner = "",
-		tag = "",
-		resource_name = "Yuanchou_DB",
 		assets_prefix = "Yuanchou",
+		resource_name = "Yuanchou_DB",
 		type = 2,
+		id = 22,
 		invite_cost = "",
-		is_common = 0,
-		scene_info = "map_yuanchou_01|Yuanchou_DB/Yuanchouhostel",
 		in_map = "floor_3",
 		room = "怨仇",
 		invite_mark = "",
-		id = 22,
+		tag = "",
 		room_bgm = "story-room-implacable",
+		invite_icon = "",
+		invite_banner = "",
 		room_des = "",
+		scene_info = "map_yuanchou_01|Yuanchou_DB/Yuanchouhostel",
+		is_common = 0,
 		character = {
 			20707
 		},
@@ -1048,17 +1048,17 @@ pg.base.dorm3d_rooms = {}
 		}
 	}
 	pg.base.dorm3d_rooms[26] = {
-		type = 1,
-		room_des = "扳手、仪表、零件……在金属的微光里，享受从容的精密时光。",
-		tag = "carwash",
-		resource_name = "Carwash",
 		assets_prefix = "Carwash",
-		scene_info = "map_carwash_01|Carwash",
-		is_common = 0,
+		resource_name = "Carwash",
+		type = 1,
+		id = 26,
 		in_map = "floor_3",
 		room = "维修区工作站",
-		id = 26,
+		tag = "carwash",
 		room_bgm = "story-room-pit",
+		room_des = "扳手、仪表、零件……在金属的微光里，享受从容的精密时光。",
+		scene_info = "map_carwash_01|Carwash",
+		is_common = 0,
 		character = {},
 		character_pay = {
 			79902,

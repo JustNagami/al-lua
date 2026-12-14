@@ -7,8 +7,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 1090261,
-				time = 20,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				time = 20
 			}
 		},
 		{
@@ -17,9 +17,9 @@ return {
 				"onTakeDamage"
 			},
 			arg_list = {
-				target = "TargetSelf",
-				initialCD = true,
 				skill_id = 1090261,
+				initialCD = true,
+				target = "TargetSelf",
 				time = 15
 			}
 		},
@@ -30,8 +30,8 @@ return {
 			},
 			arg_list = {
 				quota = 3,
-				target = "TargetSelf",
-				skill_id = 1090262
+				skill_id = 1090262,
+				target = "TargetSelf"
 			}
 		}
 	},
@@ -48,12 +48,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 1090260,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1090260,
+	color = "red",
 	icon = 2000,
 	last_effect = ""
 }

@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -45,22 +45,22 @@ return {
 			}
 		},
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "star_level_bg_495",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "那……那到底是什么东西啊！",
 			bgm = "story-mirrorheart-mystic",
+			actor = 201210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "那……那到底是什么东西啊！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -81,8 +81,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "无人的街道上，标枪拼命地奔跑着。",
@@ -92,8 +92,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "而在她身后，那个“幽影”拖着诡异而急促的黑色残像，在空无一人的街道上紧追不舍。",
@@ -103,8 +103,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "她跑，它追，她插翅难飞。",
@@ -127,8 +127,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "她疾速转过街角，视线一扫，猛地看见路边竟然立着一座老式电话亭！",
@@ -138,29 +138,29 @@ return {
 			}
 		},
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "star_level_bg_495",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 201210,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哈……哈……它似乎没发现我藏在这里……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -172,8 +172,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "在钻进电话亭之前，标枪利用空易拉罐制造出动静，将“幽影”引到了另一条路上。",
@@ -196,8 +196,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "嘟……嘟……滋啦……当前线路异常……请稍后再拨……",
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "电话亭外，“幽影”在昏暗路灯下缓缓徘徊，像是在等待什么合适的时机，又像是在享受猎物慌乱的气味。",
@@ -283,8 +283,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "开锁、情感咨询、通灵体验……在墙上贴满的各类传单中，一张简洁的黑白广告吸引了标枪的视线。",
@@ -294,9 +294,9 @@ return {
 			}
 		},
 		{
-			bgName = "star_level_bg_495",
-			mode = 1,
 			asideType = 4,
+			mode = 1,
+			bgName = "star_level_bg_495",
 			spacing = 30,
 			rectMargin = {
 				100,
@@ -354,8 +354,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "她伸出手指，一个键一个键按下去，几乎是下一秒，电话便接通了——",
@@ -365,27 +365,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_496",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_496",
 			say = "我接起电话，打开免提，同时动作熟练地开始穿戴必需的装备。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -409,10 +409,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_496",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "救命！我，我遇到了一个影子怪物，它一直追着我，我躲到电话亭里，它还在找我！",
 			typewriter = {
 				speed = 0.05,
@@ -436,10 +436,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_496",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{playername}……",
 			typewriter = {
 				speed = 0.05,
@@ -460,30 +460,30 @@ return {
 			}
 		},
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "star_level_bg_495",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
-			nameColor = "#A9F548FF",
-			say = "（……真的，会来吗？）",
 			bgm = "battle-nightmare-theme",
+			actor = 201210,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "（……真的，会来吗？）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -491,8 +491,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "标枪握着听筒缩在电话亭角落，不断默念着对方的名字，心跳得飞快。",
@@ -502,8 +502,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "但就在这时，游荡的“幽影”忽然猛扑上来，整座电话亭剧烈震颤，灯光明灭不定，隔断玻璃上也出现了数道黑痕。",
@@ -539,8 +539,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "伴随着这句话语，一道光骤然在黑暗中亮起。",
@@ -550,8 +550,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "那道光纯粹而锐利，精准划破了“幽影”扭曲的身体。",
@@ -561,11 +561,11 @@ return {
 			}
 		},
 		{
-			actor = 900556,
 			side = 2,
 			bgName = "star_level_bg_495",
 			factiontag = "“幽影”",
 			dir = 1,
+			actor = 900556,
 			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "滋滋&……%￥#……￥%——！！",
@@ -575,8 +575,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -585,8 +585,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "接下来的几分钟里，标枪隔着电话亭的玻璃，目睹了一场完全超出她认知的战斗。",
@@ -609,8 +609,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "随着最后一击落下，“幽影”如被戳破的气泡般化作一缕烟，被收容进了特殊装置内。",
@@ -711,8 +711,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "标枪害羞地连连摆手，但才刚迈出电话亭一步，又像是突然想起了什么，猛地回头。",
@@ -761,8 +761,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "她磕磕巴巴地说着，脸越来越红。",
@@ -863,8 +863,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_495",
 			hidePaintObj = true,
 			say = "标枪愣了一秒，随即整个人都像被重新点亮了一样。",

@@ -8,8 +8,8 @@ return {
 			asideType = 3,
 			bgm = "theme-amahara-core",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -27,19 +27,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "bg_wuaihuilang_cg2",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "bg_wuaihuilang_cg2",
 			say = "借助熏香，我如愿来到了星空与海面倒转的梦境世界。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,8 +47,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			say = "这一次，蓝发的少女平视着我。",
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "水星号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "繁星城邦",
 			dir = 1,
@@ -91,8 +91,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "水星号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "繁星城邦",
 			dir = 1,
@@ -133,8 +133,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "水星号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "繁星城邦",
 			dir = 1,
@@ -147,8 +147,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "水星号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "繁星城邦",
 			dir = 1,
@@ -189,8 +189,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "水星号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "繁星城邦",
 			dir = 1,
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "水星号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "繁星城邦",
 			dir = 1,
@@ -217,8 +217,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "水星号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "繁星城邦",
 			dir = 1,
@@ -245,8 +245,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "水星号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "繁星城邦",
 			dir = 1,
@@ -259,8 +259,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "水星号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "繁星城邦",
 			dir = 1,
@@ -315,8 +315,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "水星号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "繁星城邦",
 			dir = 1,
@@ -329,8 +329,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "水星号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "繁星城邦",
 			dir = 1,
@@ -343,8 +343,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "水星号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "繁星城邦",
 			dir = 1,
@@ -357,8 +357,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			say = "蓝发少女的神志又变得迷离起来，她下意识想抬头仰望，又努力克制下来。",
@@ -368,8 +368,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "水星号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "繁星城邦",
 			dir = 1,
@@ -382,8 +382,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "水星号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "繁星城邦",
 			dir = 1,
@@ -396,8 +396,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "水星号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "繁星城邦",
 			dir = 1,
@@ -424,8 +424,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "水星号",
+			side = 2,
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "繁星城邦",
 			dir = 1,
@@ -443,8 +443,8 @@ return {
 			bgName = "bg_wuaihuilang_cg2",
 			factiontag = "繁星城邦",
 			dir = 1,
-			actorName = "水星号",
 			nameColor = "#FEF15E",
+			actorName = "水星号",
 			hidePaintObj = true,
 			say = "不要从星空的倒影中……寻找往昔的答案……",
 			typewriter = {
@@ -453,8 +453,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			say = "随后，蓝发少女不再言语，只是沉默地抬起头望向高悬于天际的大海。",
@@ -502,8 +502,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_wuaihuilang_cg2",
 			hidePaintObj = true,
 			say = "蓝发少女依旧沉默以对，我再次听到了从脚下的星空深处传来的震颤声。",
@@ -532,22 +532,22 @@ return {
 			}
 		},
 		{
-			asideType = 4,
-			mode = 1,
 			bgName = "star_level_bg_594",
+			mode = 1,
+			asideType = 4,
 			spacing = 30,
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -582,27 +582,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_594",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_594",
 			say = "世界在震动中再次崩解。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -610,8 +610,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_594",
 			hidePaintObj = true,
 			say = "游荡在虚无中的狭长的巨蛇如上次一般吞噬了水星号，而后向着我直扑而来。",
@@ -659,13 +659,13 @@ return {
 			}
 		},
 		{
-			actor = 900563,
 			nameColor = "#FF9B93",
-			bgName = "star_level_bg_594",
-			hidePaintObj = true,
-			dir = 1,
-			actorName = "？？？",
 			side = 2,
+			bgName = "star_level_bg_594",
+			dir = 1,
+			actor = 900563,
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "……指挥官……好吃？",
 			typewriter = {
 				speed = 0.05,
@@ -673,8 +673,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_594",
 			hidePaintObj = true,
 			say = "巨口咬下，世界彻底归于虚无——",

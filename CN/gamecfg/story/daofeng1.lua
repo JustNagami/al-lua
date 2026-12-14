@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "DAOFENG1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "DAOFENG1",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"欲速则不达\n\n<size=45>一　最速剧情高潮传说</size>",
@@ -17,16 +17,16 @@ return {
 			}
 		},
 		{
-			nameColor = "#a9f548",
-			side = 2,
 			bgName = "bg_story_task",
-			say = "港区・指挥室",
+			side = 2,
 			dir = 1,
 			bgmDelay = 2,
 			bgm = "story-1",
+			nameColor = "#a9f548",
+			say = "港区・指挥室",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -51,8 +51,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			say = "今天是{namecode:18}上任秘书舰的第一天。",
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			say = "之前从她的友人{namecode:175}那里听了不少关于她的事。据{namecode:175}所说……",
@@ -83,14 +83,14 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			bgName = "bg_story_task",
 			actor = 305140,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "让{namecode:18}当秘书舰吗……啊，她绝对不是什么坏人。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -118,8 +118,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 305140,
 			dir = 1,
+			actor = 305140,
 			nameColor = "#a9f548",
 			say = "……就是，打个比方的话，她是那种看起来比较机灵其实并不是的类型。虽然看上去好像很灵活，其实挺笨手笨脚的……",
 			typewriter = {
@@ -135,8 +135,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 305140,
 			dir = 1,
+			actor = 305140,
 			nameColor = "#a9f548",
 			say = "总之，请不要抱过度的期待，当做是个喜欢逞强的孩子来相处就好。",
 			typewriter = {
@@ -149,14 +149,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#a9f548",
 			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "本以为就性能而言是个不错的选择，没想到{namecode:175}的评价意外地严厉。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -181,8 +181,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			say = "啊，马上就要到{namecode:18}来报道的时间了……",
@@ -196,8 +196,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			say = "……",
@@ -221,15 +221,15 @@ return {
 			}
 		},
 		{
-			nameColor = "#a9f548",
 			side = 2,
 			bgName = "bg_story_task",
-			stopbgm = true,
 			dir = 1,
+			nameColor = "#a9f548",
+			stopbgm = true,
 			say = "……距离约好的时间已经过了30分钟，{namecode:18}依然没有出现。难道迷路了么……",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -254,13 +254,13 @@ return {
 			}
 		},
 		{
-			bgm = "battle-2",
+			soundeffect = "event:/ui/alarm",
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			bgm = "battle-2",
+			nameColor = "#a9f548",
 			say = "等等……收到了塞壬量产型舰队正在接近的报告。",
-			soundeffect = "event:/ui/alarm",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -277,14 +277,14 @@ return {
 			}
 		},
 		{
-			nameColor = "#a9f548",
 			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
+			nameColor = "#a9f548",
 			say = "虽然对不住还没报道的{namecode:18}，但是眼下必须优先处理袭击的问题。",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -301,9 +301,9 @@ return {
 			},
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_01",
-					center = true
+					active = true
 				}
 			},
 			typewriter = {
@@ -332,8 +332,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			say = "事情有些麻烦，必须尽快确认隐藏在浓雾中的敌人位置才行。",
@@ -347,11 +347,11 @@ return {
 			}
 		},
 		{
-			actor = 302090,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 302090,
+			nameColor = "#a9f548",
 			say = "……指挥官，雷达上发现了友方信号！",
 			typewriter = {
 				speed = 0.05,
@@ -363,8 +363,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -373,8 +373,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			say = "难道是有恰好路过的舰队自主加入战斗了么。",
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			say = "一边顺着七点钟方向靠近过去，出现在浓雾中的身影是——",
@@ -422,10 +422,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			actorName = "？？？",
+			nameColor = "#a9f548",
 			dir = 1,
 			actor = 301290,
-			nameColor = "#a9f548",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "真是的！喂，坏蛋量产舰！赶快停下来！今天可是我重要的日子！",
 			typewriter = {
@@ -438,8 +438,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -451,11 +451,11 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			nameColor = "#a9f548",
 			dir = 1,
+			actorName = "？？？",
 			soundeffect = "event:/battle/boom2",
 			actor = 301290,
-			actorName = "？？？",
+			nameColor = "#a9f548",
 			hidePaintObj = true,
 			say = "好痛？！就知道攻击耳朵……真是又准有狠的攻击呢！但是我不会输的，全力迎击！",
 			flashN = {
@@ -507,8 +507,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_story_task",
 			dir = 1,
 			say = "可爱而勇敢的声音与电击般迅疾的身影，没错，前方正在战斗的正是迟迟没有出现在指挥室中的{namecode:18}。",
@@ -525,9 +525,9 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
+			actor = 301290,
 			dir = 1,
 			blackBg = true,
-			actor = 301290,
 			nameColor = "#a9f548",
 			hidePaintObj = true,
 			say = "鱼雷反击！驱逐舰{namecode:18}，参上！！",

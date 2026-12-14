@@ -42,8 +42,8 @@ var_0_0.GAME_STATE = {
 	NONE = 0
 }
 var_0_0.SCORE_RANK = {
-	S = 90,
 	A = 56,
+	S = 90,
 	C = 0,
 	B = 31
 }
@@ -152,9 +152,9 @@ function var_0_0.InitDecalConfig(arg_11_0)
 	end
 
 	arg_11_0[DecalType.BUBBLE] = {
-		useAutoFade = true,
 		autoFadeStartTime = 10,
 		aspectRatio = 1,
+		useAutoFade = true,
 		autoFadeTime = 2,
 		sourceMaterial = {
 			0
@@ -163,9 +163,9 @@ function var_0_0.InitDecalConfig(arg_11_0)
 		decalType = DecalType.BUBBLE
 	}
 	arg_11_0[DecalType.WATER] = {
-		useAutoFade = true,
 		autoFadeStartTime = 8,
 		aspectRatio = 1,
+		useAutoFade = true,
 		autoFadeTime = 3,
 		sourceMaterial = {
 			1
@@ -174,9 +174,9 @@ function var_0_0.InitDecalConfig(arg_11_0)
 		decalType = DecalType.WATER
 	}
 	arg_11_0[DecalType.WATER_ON_LADY] = {
-		useAutoFade = true,
 		autoFadeStartTime = 5,
 		aspectRatio = 1,
+		useAutoFade = true,
 		autoFadeTime = 1,
 		sourceMaterial = {
 			2,
@@ -188,9 +188,9 @@ function var_0_0.InitDecalConfig(arg_11_0)
 		decalType = DecalType.WATER_ON_LADY
 	}
 	arg_11_0[DecalType.BUBBLE_ON_LADY] = {
-		useAutoFade = true,
 		autoFadeStartTime = 5,
 		aspectRatio = 1,
+		useAutoFade = true,
 		autoFadeTime = 1,
 		sourceMaterial = {
 			6,

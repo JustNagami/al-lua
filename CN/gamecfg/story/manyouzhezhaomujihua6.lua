@@ -10,10 +10,10 @@ return {
 			portrait = 302291,
 			side = 2,
 			bgName = "star_level_bg_154",
-			nameColor = "#A9F548FF",
 			dir = 1,
-			bgm = "story-nonightcity",
 			actorName = "{namecode:311:名寄}",
+			bgm = "story-nonightcity",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官，就要进入中央区高层住宅的空域了哦~♪",
 			typewriter = {
@@ -21,9 +21,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,10 +47,10 @@ return {
 			portrait = 302291,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
+			actorName = "{namecode:311:名寄}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:311:名寄}",
+			hidePaintObj = true,
 			say = "安心，毕竟是劫持的飞机，短时内不会有人察觉。",
 			typewriter = {
 				speed = 0.05,
@@ -58,8 +58,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "引擎低吼着，荆棘市的霓虹灯海在脚下无尽延伸。",
@@ -69,8 +69,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_154",
 			hidePaintObj = true,
 			say = "我的目光锁定在远处的摩天大楼——根据情报，怪盗{namecode:69:鸟海}今夜将在那里现身。",
@@ -83,10 +83,10 @@ return {
 			portrait = 307171,
 			side = 2,
 			bgName = "star_level_bg_154",
-			hidePaintObj = true,
+			actorName = "{namecode:209:云龙}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:209:云龙}",
+			hidePaintObj = true,
 			say = "等等……那栋大楼上，站着一个人……",
 			typewriter = {
 				speed = 0.05,
@@ -107,29 +107,29 @@ return {
 			}
 		},
 		{
-			actor = 303131,
 			side = 2,
-			nameColor = "#A9F548FF",
-			say = "直升机抵近悬停，那人影双手抱在胸前，夜风猎猎，吹动她额前的白发。",
 			withoutActorName = true,
 			blackBg = true,
 			hideRecordIco = true,
+			actor = 303131,
+			nameColor = "#A9F548FF",
+			say = "直升机抵近悬停，那人影双手抱在胸前，夜风猎猎，吹动她额前的白发。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -154,8 +154,8 @@ return {
 			bgName = "star_level_bg_154",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "是{namecode:68:摩耶}，我快速回忆不屈的名单——上面没有她的名字。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -166,10 +166,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_154",
 			actorName = "{playername}",
+			hideRecordIco = true,
 			actor = 303131,
 			nameColor = "#A9F548FF",
 			say = "你也是被任务引来的？",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -192,11 +192,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_154",
+			actorName = "{playername}",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 303131,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "{namecode:68:摩耶}，我是可以陪你，但不是现在。",
 			typewriter = {
 				speed = 0.05,
@@ -246,8 +246,8 @@ return {
 			bgName = "star_level_bg_154",
 			side = 2,
 			withoutActorName = true,
-			hideRecordIco = true,
 			say = "{namecode:68:摩耶}拔刀出鞘！刀锋在霓虹的映照下划出一道冷冽的弧光，精准地落在了直升机起落架上！机身猛地一沉。",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -257,11 +257,11 @@ return {
 			portrait = 307171,
 			side = 2,
 			bgName = "star_level_bg_154",
-			actorName = "{namecode:209:云龙}",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			hideRecordIco = true,
 			actor = 303131,
-			nameColor = "#A9F548FF",
+			actorName = "{namecode:209:云龙}",
 			say = "指挥官！",
 			typewriter = {
 				speed = 0.05,
@@ -285,11 +285,11 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_154",
-			actor = 303131,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 303131,
 			nameColor = "#A9F548FF",
 			say = "在她伸手抓来的瞬间，我侧身闪过，顺势扣住她的手腕，借她前冲的惯性猛地向后一带——",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -299,25 +299,25 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "天旋地转间，她失去平衡，整个人撞进了我怀里，我另一只手迅速环过她的腰，将她牢牢锁住。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -328,10 +328,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你……！放开我！这、这成何体统？！",
 			typewriter = {
 				speed = 0.05,
@@ -342,10 +342,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
+			portrait = "zhihuiguan",
 			actor = 0,
 			nameColor = "#A9F548FF",
-			portrait = "zhihuiguan",
+			hidePaintObj = true,
 			say = "先跳上别人直升机的人可是你。",
 			typewriter = {
 				speed = 0.05,
@@ -356,10 +356,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 303131,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呜……！快放手！我的剑、我的杀手尊严……",
 			typewriter = {
 				speed = 0.05,
@@ -370,10 +370,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
+			portrait = "zhihuiguan",
 			actor = 0,
 			nameColor = "#A9F548FF",
-			portrait = "zhihuiguan",
+			hidePaintObj = true,
 			say = "别乱动，小心掉下去。",
 			typewriter = {
 				speed = 0.05,
@@ -396,10 +396,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
+			portrait = "zhihuiguan",
 			actor = 0,
 			nameColor = "#A9F548FF",
-			portrait = "zhihuiguan",
+			hidePaintObj = true,
 			say = "听着，{namecode:68:摩耶}。你接到的不是真的游戏任务，有人控制了系统。",
 			typewriter = {
 				speed = 0.05,
@@ -433,8 +433,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			say = "{namecode:68:摩耶}沉默了片刻，右手无意识地握紧了刀柄。",
@@ -457,8 +457,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			hidePaintObj = true,
 			important = true,
@@ -472,18 +472,18 @@ return {
 					flag = 1,
 					content = "招募{namecode:68:摩耶}",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 2,
 						flagValue = 1,
-						flagIndex = 2
+						flagID = 1
 					}
 				},
 				{
 					flag = 2,
 					content = "不招募",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 2,
 						flagValue = 0,
-						flagIndex = 2
+						flagID = 1
 					}
 				}
 			}
@@ -492,10 +492,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我有个大计划，正在招募全城的漫游者，你要来么？",
 			typewriter = {
 				speed = 0.05,
@@ -521,10 +521,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我现在是风暴的中心，跟着我并不安全。",
 			typewriter = {
 				speed = 0.05,

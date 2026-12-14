@@ -5,8 +5,8 @@ return {
 			stageIndex = 1,
 			failCondition = 1,
 			timeCount = 180,
-			passCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
 			totalArea = {
 				-70,
 				20,
@@ -46,9 +46,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16884201,
-							reinforceDelay = 6,
-							delay = 1,
 							sickness = 0.1,
+							delay = 1,
+							reinforceDelay = 6,
 							corrdinate = {
 								0,
 								0,
@@ -60,37 +60,37 @@ return {
 							},
 							phase = {
 								{
-									switchType = 1,
+									switchParam = 1,
 									dive = "STATE_RAID",
 									switchTo = 2,
 									index = 0,
-									switchParam = 1,
+									switchType = 1,
 									setAI = 70252
 								},
 								{
-									index = 2,
 									switchType = 1,
 									switchTo = 3,
+									index = 2,
 									switchParam = 2,
 									addWeapon = {
 										3426401
 									}
 								},
 								{
-									switchParam = 0.5,
+									switchType = 1,
 									dive = "STATE_FLOAT",
 									switchTo = 4,
+									switchParam = 0.5,
 									index = 3,
-									switchType = 1,
 									setAI = 70252,
 									addBuff = {
 										8976
 									}
 								},
 								{
-									index = 4,
 									switchParam = 1.5,
 									switchTo = 5,
+									index = 4,
 									switchType = 1,
 									addWeapon = {
 										3426402
@@ -100,18 +100,18 @@ return {
 									}
 								},
 								{
-									index = 5,
 									switchType = 1,
 									switchTo = 6,
+									index = 5,
 									switchParam = 5,
 									addWeapon = {
 										3426403
 									}
 								},
 								{
-									index = 6,
 									switchType = 1,
 									switchTo = 7,
+									index = 6,
 									switchParam = 1,
 									removeWeapon = {
 										3426402,
@@ -119,9 +119,9 @@ return {
 									}
 								},
 								{
-									index = 7,
 									switchType = 1,
 									switchTo = 8,
+									index = 7,
 									switchParam = 5,
 									addWeapon = {
 										3426404,
@@ -129,9 +129,9 @@ return {
 									}
 								},
 								{
-									index = 8,
 									switchType = 1,
 									switchTo = 4,
+									index = 8,
 									switchParam = 0.5,
 									removeWeapon = {
 										3426404,
@@ -144,8 +144,8 @@ return {
 					reinforcement = {
 						{
 							monsterTemplateID = 16884001,
-							delay = 0,
 							sickness = 0.1,
+							delay = 0,
 							corrdinate = {
 								-5,
 								0,
@@ -158,8 +158,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16884001,
-							delay = 0,
 							sickness = 0.1,
+							delay = 0,
 							corrdinate = {
 								-5,
 								0,
@@ -184,8 +184,8 @@ return {
 					reinforcement = {
 						{
 							monsterTemplateID = 16884007,
-							moveCast = true,
 							delay = 8,
+							moveCast = true,
 							corrdinate = {
 								5,
 								0,
@@ -196,11 +196,11 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 8,
+									switchType = 1,
 									dive = "STATE_RAID",
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 8,
 									setAI = 20005
 								}
 							},
@@ -214,11 +214,11 @@ return {
 							},
 							phase = {
 								{
-									switchParam = 8,
+									switchType = 1,
 									dive = "STATE_RAID",
 									switchTo = 1,
 									index = 0,
-									switchType = 1,
+									switchParam = 8,
 									setAI = 20005
 								}
 							}
@@ -238,8 +238,8 @@ return {
 					reinforcement = {
 						{
 							monsterTemplateID = 16884006,
-							delay = 4,
 							sickness = 0.1,
+							delay = 4,
 							corrdinate = {
 								5,
 								0,
@@ -251,8 +251,8 @@ return {
 						},
 						{
 							monsterTemplateID = 16884006,
-							delay = 4,
 							sickness = 0.1,
+							delay = 4,
 							corrdinate = {
 								5,
 								0,
@@ -276,9 +276,9 @@ return {
 					spawn = {
 						{
 							monsterTemplateID = 16695010,
+							sickness = 0.1,
 							delay = 0,
 							deadFX = "None",
-							sickness = 0.1,
 							corrdinate = {
 								-30,
 								0,

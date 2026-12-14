@@ -43,14 +43,14 @@ return {
 	},
 	{},
 	{},
-	init_effect = "",
-	name = "2024阿尔萨斯活动 自爆船BUFF",
 	time = 3,
-	color = "yellow",
+	name = "2024阿尔萨斯活动 自爆船BUFF",
+	init_effect = "",
+	id = 200918,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 200918,
+	color = "yellow",
 	icon = 200918,
 	last_effect = ""
 }

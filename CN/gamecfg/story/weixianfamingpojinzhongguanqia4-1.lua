@@ -4,29 +4,29 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 11100020,
-			side = 2,
 			bgName = "bg_tolove_1",
-			nameColor = "#A9F548FF",
+			side = 2,
 			dir = 1,
-			say = "哇啊——！姐姐小心！",
 			bgm = "story-richang-refreshing",
+			actor = 11100020,
+			nameColor = "#A9F548FF",
+			say = "哇啊——！姐姐小心！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -34,8 +34,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "娜娜和梦梦同时迅速反应，把仍然沉浸在查看超级游戏制作机的菈菈推开。",
 			typewriter = {
@@ -44,11 +44,11 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
-			say = "轰——！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰——！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -94,8 +94,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "突如其来的攻击擦着菈菈的舰装边缘轰击在海面上，激起冲天的水花。",
 			typewriter = {
@@ -183,8 +183,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "就在众人商讨着要如何击退敌人时，菈菈示意大家先不要开始进一步的行动。",
 			typewriter = {
@@ -219,8 +219,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tolove_1",
 			say = "原本在启动武装系统后就陷入无回应状态的超级游戏制作机，在少女手中再度焕发了“生机”。",
 			typewriter = {
@@ -229,8 +229,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "超级游戏制作机",
+			side = 2,
 			bgName = "bg_tolove_1",
 			nameColor = "#A9F548FF",
 			say = "分析目标中……",
@@ -240,8 +240,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "超级游戏制作机",
+			side = 2,
 			bgName = "bg_tolove_1",
 			nameColor = "#A9F548FF",
 			say = "威胁程度：高。建议谨慎作战，正面突破胜率极低。",

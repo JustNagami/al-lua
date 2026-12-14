@@ -1,16 +1,16 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "XUYUWANGYUECHAO29-1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "XUYUWANGYUECHAO29-1",
 	fadein = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			say = "刀光闪动，阻挡在前方的气息被一并驱散。",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			say = "刀光闪动，阻挡在前方的气息被一并驱散。",
 			flashN = {
 				color = {
 					1,
@@ -53,9 +53,9 @@ return {
 		{
 			actor = 399010,
 			side = 2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#A9F548FF",
 			say = "{namecode:152}，前来助阵。",
 			painting = {
 				alpha = 0.3,
@@ -69,10 +69,10 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			actor = 399060,
-			hidePaintObj = true,
 			dir = 1,
+			actor = 399060,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:152}……？",
 			painting = {
 				alpha = 0.3,
@@ -86,9 +86,9 @@ return {
 		{
 			actor = 399010,
 			side = 2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#A9F548FF",
 			say = "我云游四方，循着异样的气息前来此处，却无法再前行一步。",
 			painting = {
 				alpha = 0.3,
@@ -102,9 +102,9 @@ return {
 		{
 			actor = 399010,
 			side = 2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#A9F548FF",
 			say = "忽然之间大地摇动，空无一物的海面之上竟然出现了一座充满异像的岛屿。",
 			painting = {
 				alpha = 0.3,
@@ -118,9 +118,9 @@ return {
 		{
 			actor = 399010,
 			side = 2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#A9F548FF",
 			say = "如此这般，我便一路赶了过来。",
 			painting = {
 				alpha = 0.3,
@@ -134,9 +134,9 @@ return {
 		{
 			actor = 399010,
 			side = 2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#A9F548FF",
 			say = "多说无用。",
 			painting = {
 				alpha = 0.3,
@@ -150,9 +150,9 @@ return {
 		{
 			actor = 399010,
 			side = 2,
-			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			dir = 1,
+			nameColor = "#A9F548FF",
 			say = "{namecode:294}大人，您的身侧交给我们便是！",
 			painting = {
 				alpha = 0.3,

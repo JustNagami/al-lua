@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "SHENGYONGQU28",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "SHENGYONGQU28",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 900238,
 			nameColor = "#ffa500",
 			side = 2,
-			bgm = "story-french2",
 			dir = 1,
 			say = "谎言…背叛…事到如今依然是…谎言与背叛……",
+			bgm = "story-french2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -85,9 +85,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 805010,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "沃克兰和拉.加利索尼埃，你们两个还愣着干什么，快点离开阿尔及利亚，想被她摧毁么！",
 			effects = {
 				{
@@ -107,9 +107,9 @@ return {
 		{
 			expression = 1,
 			side = 2,
+			dir = 1,
 			actor = 901030,
 			nameColor = "#ffff4d",
-			dir = 1,
 			say = "是、是！黎塞留大人！",
 			effects = {
 				{
@@ -127,8 +127,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -140,8 +140,8 @@ return {
 			expression = 3,
 			nameColor = "#ffff4d",
 			side = 2,
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			say = "多谢提醒。被摧毁本身没什么，但是这种莫名其妙的状况下被阿尔及利亚摧毁可无法接受啊…",
 			typewriter = {
 				speed = 0.05,
@@ -183,8 +183,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -211,8 +211,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "作为签订条约的条件，鸢尾教国从铁血那里得到了一块“改良版心智魔方”。",
 			typewriter = {
 				speed = 0.05,
@@ -227,8 +227,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "最初我们想把它作为圣堂兵器的能量核心。但是在之后的实验里我们发现…",
 			typewriter = {
 				speed = 0.05,
@@ -243,8 +243,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "这块所谓改良版心智魔方，一旦对外输出功率达到一定程度之后，就会表现出强烈的不稳定性。",
 			typewriter = {
 				speed = 0.05,
@@ -259,8 +259,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "不受控的能量喷涌而出，不但损坏了实验机器本身，甚至影响了周围实验人员的情感。",
 			typewriter = {
 				speed = 0.05,
@@ -290,8 +290,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "本来应该是这样的。但鸢尾教国的沦陷改变了这一切……",
 			typewriter = {
 				speed = 0.05,
@@ -306,8 +306,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "我把这片区域作为最优先收复的地方，是因为这里的圣堂是整个鸢尾仅存的一台着能够使用这块特殊魔方的机器。",
 			typewriter = {
 				speed = 0.05,
@@ -322,8 +322,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "就算是半成品，将这样的兵器置于维希教廷的控制之下也太危险了。更没想到她们会在不成熟的条件下肆无忌惮的使用它…",
 			typewriter = {
 				speed = 0.05,
@@ -383,8 +383,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "按照当初的设计，魔方应该作为整个极光之壁的核心供能装置被放置在圣堂中心。阿尔及利亚手中的小盒子只是接受核心能量供应的控制器。",
 			typewriter = {
 				speed = 0.05,
@@ -429,8 +429,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "但是圣堂本身被修建十分坚固，现在又被光幕构成的穹顶所包围。再加上这种状态的阿尔及利亚挡在中间，这个计划恐怕没有办法顺利进行。",
 			typewriter = {
 				speed = 0.05,
@@ -442,10 +442,10 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
-			say = "轰------！",
 			soundeffect = "event:/battle/boom2",
+			dir = 1,
+			say = "轰------！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -493,8 +493,8 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "一连串的猛烈炮击声重新打破了战场的平静。皇家、自由鸢尾、甚至维希教廷的舰队都被漆黑的炮火无差别的攻击着。",
 			typewriter = {
 				speed = 0.05,
@@ -509,8 +509,8 @@ return {
 			expression = 3,
 			nameColor = "#ffff4d",
 			side = 2,
-			actor = 902010,
 			dir = 1,
+			actor = 902010,
 			say = "糟了，阿尔及利亚开始攻击了哦！这火力也太恐怖了吧……",
 			typewriter = {
 				speed = 0.05,
@@ -524,9 +524,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 902010,
 			nameColor = "#ffff4d",
-			dir = 1,
 			say = "黎塞留，现在我们暂时听你指挥，要怎么做才能救阿尔及利亚你给个准话！干愣在这里可是会被当成靶子打哦！",
 			typewriter = {
 				speed = 0.05,
@@ -538,8 +538,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -551,8 +551,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "……………………",
 			typewriter = {
 				speed = 0.05,
@@ -567,8 +567,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 802020,
 			dir = 1,
+			actor = 802020,
 			say = "黎塞留，让我去拖住阿尔及利亚吧。你们集中全部火力攻陷圣堂，破坏阿尔及利亚的能量供应。",
 			typewriter = {
 				speed = 0.05,
@@ -583,8 +583,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 805010,
 			dir = 1,
+			actor = 805010,
 			say = "…只靠你一个人？不行，太危险了，我让航空舰队一起掩护你一同战斗。",
 			typewriter = {
 				speed = 0.05,
@@ -596,8 +596,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "圣女贞德",
+			side = 2,
 			bgName = "bg_qiongding_4",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -612,8 +612,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "圣女贞德",
+			side = 2,
 			bgName = "bg_qiongding_4",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -628,8 +628,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "圣女贞德",
+			side = 2,
 			bgName = "bg_qiongding_4",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -644,8 +644,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "圣女贞德",
+			side = 2,
 			bgName = "bg_qiongding_4",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -660,8 +660,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "圣女贞德",
+			side = 2,
 			bgName = "bg_qiongding_4",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -676,8 +676,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "圣女贞德",
+			side = 2,
 			bgName = "bg_qiongding_4",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -692,8 +692,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "圣女贞德",
+			side = 2,
 			bgName = "bg_qiongding_4",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -708,11 +708,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#a9f548",
+			side = 2,
 			bgName = "bg_qiongding_4",
-			actorName = "黎塞留",
 			dir = 1,
+			actorName = "黎塞留",
 			say = "可是………你可能会被她彻底摧毁啊！",
 			dialogShake = {
 				speed = 0.09,
@@ -729,8 +729,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "圣女贞德",
+			side = 2,
 			bgName = "bg_qiongding_4",
 			nameColor = "#a9f548",
 			dir = 1,

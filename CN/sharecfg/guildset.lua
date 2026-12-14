@@ -79,8 +79,8 @@ pg.base.guildset = {}
 		key_value = 100
 	}
 	pg.base.guildset.store_refresh = {
-		key_value = 0,
 		key = "store_refresh",
+		key_value = 0,
 		key_args = {
 			1,
 			5
@@ -187,8 +187,8 @@ pg.base.guildset = {}
 		key_value = 4
 	}
 	pg.base.guildset.operation_member_dispatch_reset = {
-		key_value = 0,
 		key = "operation_member_dispatch_reset",
+		key_value = 0,
 		key_args = {
 			6,
 			12,
@@ -257,8 +257,8 @@ pg.base.guildset = {}
 		key_value = 2
 	}
 	pg.base.guildset.public_level_initial = {
-		key_value = 0,
 		key = "public_level_initial",
+		key_value = 0,
 		key_args = {
 			1,
 			1,
@@ -268,8 +268,8 @@ pg.base.guildset = {}
 		}
 	}
 	pg.base.guildset.public_level_priority = {
-		key_value = 0,
 		key = "public_level_priority",
+		key_value = 0,
 		key_args = {
 			2,
 			3,
@@ -279,8 +279,8 @@ pg.base.guildset = {}
 		}
 	}
 	pg.base.guildset.public_level_limit = {
-		key_value = 0,
 		key = "public_level_limit",
+		key_value = 0,
 		key_args = {
 			30,
 			30,

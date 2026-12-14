@@ -149,10 +149,10 @@ function var_0_0.InitMapConfig(arg_13_0, arg_13_1)
 	end
 
 	local var_13_4 = {
-		["1_0"] = 0,
+		["0_-1"] = 3,
 		["1_1"] = 5,
 		["-1_0"] = 2,
-		["0_-1"] = 3,
+		["1_0"] = 0,
 		["0_1"] = 1,
 		["1_-1"] = 4,
 		["-1_-1"] = 7,
@@ -531,8 +531,8 @@ function var_0_0.BuildIce(arg_44_0, arg_44_1)
 
 		if arg_44_0:Moveable(arg_44_1.pos) then
 			arg_44_0:CreateTarget({
-				name = "Ice",
 				create = true,
+				name = "Ice",
 				pos = arg_44_1.pos
 			})
 
@@ -919,8 +919,8 @@ function var_0_0.BuildDoppelgangers(arg_68_0, arg_68_1)
 
 			if arg_68_0:Moveable(var_68_0) then
 				arg_68_0.moveDoppel = arg_68_0:CreateTarget({
-					isDoppel = true,
 					name = "Nenjuu_Doppelgangers",
+					isDoppel = true,
 					pos = var_68_0,
 					abilitys = {}
 				})

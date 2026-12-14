@@ -1,17 +1,17 @@
 return {
-	id = "FUXIANGXIANZUOZHAN13",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "FUXIANGXIANZUOZHAN13",
 	fadein = 1.5,
 	scripts = {
 		{
 			actor = 407030,
 			nameColor = "#a9f548",
 			side = 2,
-			bgm = "battle-heroines-image",
 			dir = 1,
 			say = "敌方十分谨慎……突袭结束后对于我们的反击没有过多纠缠，短时间内就分散撤离了。",
+			bgm = "battle-heroines-image",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -25,8 +25,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 407030,
 			dir = 1,
+			actor = 407030,
 			say = "不行，无法全部追击……我没能追踪到敌方母舰的位置，你那边怎么样？",
 			typewriter = {
 				speed = 0.05,
@@ -41,8 +41,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 406010,
 			dir = 1,
+			actor = 406010,
 			say = "没有发现敌方母舰。不过……倒是发现了更多重樱量产型舰队。{namecode:471}，看来出现问题的不是几批飞机，或者几艘航舰棋子而已。",
 			typewriter = {
 				speed = 0.05,
@@ -87,8 +87,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 407030,
 			dir = 1,
+			actor = 407030,
 			say = "我也是这么想的，没想到预感成真……",
 			typewriter = {
 				speed = 0.05,

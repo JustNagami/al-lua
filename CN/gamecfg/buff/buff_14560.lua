@@ -17,8 +17,8 @@ return {
 			},
 			arg_list = {
 				minTargetNumber = 2,
-				target = "TargetSelf",
 				skill_id = 14561,
+				target = "TargetSelf",
 				check_target = {
 					"TargetShipTypeFriendly"
 				},
@@ -39,14 +39,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 14560,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 14560,
+	color = "red",
 	icon = 14560,
 	last_effect = ""
 }

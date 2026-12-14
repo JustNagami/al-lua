@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDSIDE00715",
 	mode = 10,
+	id = "ISLANDSIDE00715",
 	map = {
 		{
 			101500,
@@ -19,8 +19,8 @@ return {
 	},
 	scripts = {
 		{
-			characterId = 0,
 			say = "给你这个，快尝尝吧。",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -45,17 +45,17 @@ return {
 			}
 		},
 		{
+			say = "嗯，能喝到这么美味的蜂蜜水，也是因为有你一直在引导我，不是吗？",
 			animation = "nod",
 			characterId = 0,
-			say = "嗯，能喝到这么美味的蜂蜜水，也是因为有你一直在引导我，不是吗？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "所以成果也该有你的那一份。",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -71,17 +71,17 @@ return {
 			}
 		},
 		{
+			say = "不过……你该怎么喝呢？",
 			animation = "talk",
 			characterId = 0,
-			say = "不过……你该怎么喝呢？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			characterId = 0,
 			say = "直接浇到石头上？",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -97,8 +97,8 @@ return {
 			}
 		},
 		{
-			withoutIcon = true,
 			withoutName = true,
+			withoutIcon = true,
 			say = "一阵急促的声音从后方传来，听起来好像有些熟悉。",
 			typewriter = {
 				speed = 0.05,
@@ -106,16 +106,16 @@ return {
 			}
 		},
 		{
-			characterId = 0,
 			say = "珂汀？",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			withoutIcon = true,
 			withoutName = true,
+			withoutIcon = true,
 			say = "短暂的寂静后，一个身影轻轻从树下的阴影中走出。",
 			typewriter = {
 				speed = 0.05,
@@ -141,8 +141,8 @@ return {
 			}
 		},
 		{
-			characterId = 0,
 			say = "毕竟可不是谁都这么了解布莱梅的秘密配方。",
+			characterId = 0,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01

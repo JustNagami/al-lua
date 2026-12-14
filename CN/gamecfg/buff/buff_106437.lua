@@ -6,9 +6,9 @@ return {
 				"onHPRatioUpdate"
 			},
 			arg_list = {
+				skill_id = 106437,
 				minTargetNumber = 1,
 				hpUpperBound = 0.2,
-				skill_id = 106437,
 				target = "TargetSelf",
 				check_target = {
 					"TargetAllHelp",
@@ -30,14 +30,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 106437,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 106437,
+	color = "red",
 	icon = 106430,
 	last_effect = ""
 }

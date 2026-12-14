@@ -7,28 +7,28 @@ return {
 	},
 	scripts = {
 		{
-			bgm = "battle-tulipa",
 			side = 2,
 			bgName = "star_level_bg_305",
+			soundeffect = "event:/battle/boom2",
+			bgm = "battle-tulipa",
 			nameColor = "#A9F548FF",
 			say = "轰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -142,11 +142,11 @@ return {
 			expression = 3,
 			side = 0,
 			bgName = "star_level_bg_305",
-			actor = 801050,
-			dir = 1,
-			actorName = "大胆&迪凯纳",
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			actor = 801050,
+			actorName = "大胆&迪凯纳",
 			say = "迪凯纳？！\n是你们？",
 			typewriter = {
 				speed = 0.05,
@@ -239,8 +239,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
 			say = "迪凯纳眨了眨眼睛，似乎在暗示此事另有隐情。",
 			typewriter = {
@@ -264,10 +264,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
-			side = 2,
-			actorName = "魔法圣典",
-			hideRecordIco = true,
 			say = "【地点】不落要塞，一个神秘的要塞。",
+			side = 2,
+			actorName = "魔法圣典",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -277,10 +277,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
-			side = 2,
-			actorName = "魔法圣典",
-			hideRecordIco = true,
 			say = "【组织】王国骑士团，一个神秘的组织。",
+			side = 2,
+			actorName = "魔法圣典",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -290,10 +290,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
-			side = 2,
-			actorName = "魔法圣典",
-			hideRecordIco = true,
 			say = "【人物】皇家橡树，隶属于王国骑士团的骑士，身份神秘。",
+			side = 2,
+			actorName = "魔法圣典",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -303,10 +303,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
-			side = 2,
-			actorName = "魔法圣典",
-			hideRecordIco = true,
 			say = "【人物】复仇，隶属于王国骑士团的骑士，身份神秘。",
+			side = 2,
+			actorName = "魔法圣典",
+			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -316,10 +316,10 @@ return {
 			portrait = "story_tablet",
 			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_305",
+			say = "【人物补充】迪凯纳，原第91届奇渊探索队成员，现在由于神秘原因，成为了王国骑士团中的一员。",
 			side = 2,
 			actorName = "魔法圣典",
 			hideRecordIco = true,
-			say = "【人物补充】迪凯纳，原第91届奇渊探索队成员，现在由于神秘原因，成为了王国骑士团中的一员。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -338,8 +338,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "地狱恶魔啾莱姆",
+			side = 2,
 			bgName = "star_level_bg_305",
 			nameColor = "#FF9B93",
 			say = "Demon啾~Demon啾~",
@@ -349,8 +349,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 3.7,
 					name = "jiulaimu_emo",
+					time = 3.7,
 					spine = {
 						action = "move",
 						scale = 1
@@ -367,8 +367,8 @@ return {
 					}
 				},
 				{
-					time = 2.8,
 					name = "jiulaimu_emo",
+					time = 2.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -385,8 +385,8 @@ return {
 					}
 				},
 				{
-					time = 3.5,
 					name = "jiulaimu_emo",
+					time = 3.5,
 					spine = {
 						action = "move",
 						scale = 1
@@ -403,8 +403,8 @@ return {
 					}
 				},
 				{
-					time = 3,
 					name = "jiulaimu_emo",
+					time = 3,
 					spine = {
 						action = "move",
 						scale = 1

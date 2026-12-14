@@ -27,8 +27,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 10,
 				target = "TargetSelf",
+				time = 10,
 				skill_id = 1011879
 			}
 		},
@@ -39,8 +39,8 @@ return {
 			},
 			arg_list = {
 				buff_id = 1011872,
-				time = 10,
-				target = "TargetSelf"
+				target = "TargetSelf",
+				time = 10
 			}
 		},
 		{
@@ -50,8 +50,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 5,
 				target = "TargetSelf",
+				time = 5,
 				skill_id = 1010311
 			}
 		},
@@ -95,8 +95,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 10,
 					target = "TargetSelf",
+					time = 10,
 					skill_id = 1011879
 				}
 			},
@@ -107,8 +107,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 1011872,
-					time = 10,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					time = 10
 				}
 			},
 			{
@@ -118,8 +118,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 5,
 					target = "TargetSelf",
+					time = 5,
 					skill_id = 1010311
 				}
 			},
@@ -164,8 +164,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 10,
 					target = "TargetSelf",
+					time = 10,
 					skill_id = 1011879
 				}
 			},
@@ -176,8 +176,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 1011872,
-					time = 10,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					time = 10
 				}
 			},
 			{
@@ -187,8 +187,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 5,
 					target = "TargetSelf",
+					time = 5,
 					skill_id = 1010311
 				}
 			},
@@ -233,8 +233,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 10,
 					target = "TargetSelf",
+					time = 10,
 					skill_id = 1011879
 				}
 			},
@@ -245,8 +245,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 1011872,
-					time = 10,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					time = 10
 				}
 			},
 			{
@@ -256,8 +256,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 5,
 					target = "TargetSelf",
+					time = 5,
 					skill_id = 1010311
 				}
 			},
@@ -302,8 +302,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 10,
 					target = "TargetSelf",
+					time = 10,
 					skill_id = 1011879
 				}
 			},
@@ -314,8 +314,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 1011872,
-					time = 10,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					time = 10
 				}
 			},
 			{
@@ -325,8 +325,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 5,
 					target = "TargetSelf",
+					time = 5,
 					skill_id = 1010311
 				}
 			},
@@ -371,8 +371,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 10,
 					target = "TargetSelf",
+					time = 10,
 					skill_id = 1011879
 				}
 			},
@@ -383,8 +383,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 1011872,
-					time = 10,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					time = 10
 				}
 			},
 			{
@@ -394,8 +394,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 5,
 					target = "TargetSelf",
+					time = 5,
 					skill_id = 1010311
 				}
 			},
@@ -440,8 +440,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 10,
 					target = "TargetSelf",
+					time = 10,
 					skill_id = 1011879
 				}
 			},
@@ -452,8 +452,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 1011872,
-					time = 10,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					time = 10
 				}
 			},
 			{
@@ -463,8 +463,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 5,
 					target = "TargetSelf",
+					time = 5,
 					skill_id = 1010311
 				}
 			},
@@ -509,8 +509,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 10,
 					target = "TargetSelf",
+					time = 10,
 					skill_id = 1011879
 				}
 			},
@@ -521,8 +521,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 1011872,
-					time = 10,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					time = 10
 				}
 			},
 			{
@@ -532,8 +532,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 5,
 					target = "TargetSelf",
+					time = 5,
 					skill_id = 1010311
 				}
 			},
@@ -578,8 +578,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 10,
 					target = "TargetSelf",
+					time = 10,
 					skill_id = 1011879
 				}
 			},
@@ -590,8 +590,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 1011872,
-					time = 10,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					time = 10
 				}
 			},
 			{
@@ -601,8 +601,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 5,
 					target = "TargetSelf",
+					time = 5,
 					skill_id = 1010311
 				}
 			},
@@ -647,8 +647,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 10,
 					target = "TargetSelf",
+					time = 10,
 					skill_id = 1011879
 				}
 			},
@@ -659,8 +659,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 1011872,
-					time = 10,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					time = 10
 				}
 			},
 			{
@@ -670,8 +670,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 5,
 					target = "TargetSelf",
+					time = 5,
 					skill_id = 1010311
 				}
 			},
@@ -716,8 +716,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 10,
 					target = "TargetSelf",
+					time = 10,
 					skill_id = 1011879
 				}
 			},
@@ -728,8 +728,8 @@ return {
 				},
 				arg_list = {
 					buff_id = 1011872,
-					time = 10,
-					target = "TargetSelf"
+					target = "TargetSelf",
+					time = 10
 				}
 			},
 			{
@@ -739,8 +739,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					time = 5,
 					target = "TargetSelf",
+					time = 5,
 					skill_id = 1010311
 				}
 			},
@@ -759,12 +759,12 @@ return {
 	desc_get = "",
 	name = "神射手·改+",
 	init_effect = "",
+	id = 1011870,
 	time = 0,
-	color = "red",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1011870,
+	color = "red",
 	icon = 10310,
 	last_effect = ""
 }

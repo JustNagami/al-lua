@@ -1,18 +1,18 @@
 return {
-	id = "BIHAIGUANGLIN20",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "BIHAIGUANGLIN20",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
+			bgm = "battle-boss-longgong",
 			actor = 303060,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "根据{namecode:18}提供的情报，只要破坏位于前方的封印海域中的机关就会被解除。",
-			bgm = "battle-boss-longgong",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -26,8 +26,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 303060,
 			dir = 1,
+			actor = 303060,
 			say = "可是若想破坏机关，就必须解决掉堵塞航道的坚硬的敌人。而不解决坚硬的敌人，又无法破坏位于后方的机关。",
 			typewriter = {
 				speed = 0.05,
@@ -42,8 +42,8 @@ return {
 			expression = 5,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 303060,
 			dir = 1,
+			actor = 303060,
 			say = "我们只能依靠集中火力逐个消灭敌人，艰难向前推进。",
 			typewriter = {
 				speed = 0.05,
@@ -117,9 +117,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
+			dir = 1,
 			actor = 303060,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "你居然真的有突破死循环的方案么？请务必详细说明。",
 			typewriter = {
 				speed = 0.05,
@@ -131,8 +131,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -189,8 +189,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 302070,
 			dir = 1,
+			actor = 302070,
 			say = "这样的距离够了么……？",
 			typewriter = {
 				speed = 0.05,
@@ -220,8 +220,8 @@ return {
 			expression = 4,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 305140,
 			dir = 1,
+			actor = 305140,
 			say = "（只不过和你拉开的距离保持一致而已……！）",
 			typewriter = {
 				speed = 0.05,

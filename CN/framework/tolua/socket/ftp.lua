@@ -341,8 +341,8 @@ local function var_0_12(arg_19_0)
 end
 
 local var_0_13 = {
-	path = "/",
-	scheme = "ftp"
+	scheme = "ftp",
+	path = "/"
 }
 
 local function var_0_14(arg_20_0)

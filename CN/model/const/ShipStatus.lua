@@ -149,8 +149,8 @@ end
 var_0_0.FILTER_SHIPS_FLAGS_1 = {
 	inExercise = false,
 	inChapter = true,
-	inFleet = false,
 	inSupport = true,
+	inFleet = false,
 	inPvP = false,
 	inActivity = true,
 	inTactics = false,
@@ -165,9 +165,9 @@ var_0_0.FILTER_SHIPS_FLAGS_1 = {
 	inAdmiral = true
 }
 var_0_0.FILTER_SHIPS_FLAGS_2 = {
-	inGuildBossEvent = true,
+	inElite = true,
 	inChallenge = true,
-	inBackyard = true,
+	inPvP = true,
 	inSupport = true,
 	inClass = true,
 	inActivity = true,
@@ -178,16 +178,16 @@ var_0_0.FILTER_SHIPS_FLAGS_2 = {
 	inExercise = true,
 	inChapter = true,
 	inFleet = true,
-	inPvP = true,
+	inGuildBossEvent = true,
 	inTactics = true,
-	inElite = true,
+	inBackyard = true,
 	inEvent = true
 }
 var_0_0.FILTER_SHIPS_FLAGS_3 = {
 	inExercise = false,
 	inChapter = true,
-	inFleet = false,
 	inSupport = true,
+	inFleet = false,
 	inPvP = false,
 	inActivity = true,
 	inTactics = false,
@@ -202,9 +202,9 @@ var_0_0.FILTER_SHIPS_FLAGS_3 = {
 	inAdmiral = false
 }
 var_0_0.FILTER_SHIPS_FLAGS_4 = {
-	inPvP = true,
+	inElite = true,
 	inChallenge = true,
-	inBackyard = true,
+	inGuildBossEvent = true,
 	inSupport = true,
 	inClass = true,
 	inActivity = true,
@@ -215,9 +215,9 @@ var_0_0.FILTER_SHIPS_FLAGS_4 = {
 	inExercise = true,
 	inChapter = true,
 	inFleet = true,
-	inGuildBossEvent = true,
+	inPvP = true,
 	inTactics = true,
-	inElite = true,
+	inBackyard = true,
 	inEvent = true
 }
 var_0_0.TAG_HIDE_ALL = {
@@ -254,14 +254,14 @@ var_0_0.TAG_HIDE_BASE = {
 	inAdmiral = false
 }
 var_0_0.TAG_HIDE_ACTIVITY_BOSS = {
-	inChallenge = true,
 	inChapter = true,
-	inPvP = true,
-	inFleet = true,
+	inChallenge = true,
 	inClass = true,
-	inBackyard = true,
+	inFleet = true,
+	inPvP = true,
+	inAdmiral = true,
 	inTactics = true,
-	inAdmiral = true
+	inBackyard = true
 }
 var_0_0.TAG_HIDE_BACKYARD = {
 	inExercise = false,
@@ -296,36 +296,36 @@ var_0_0.TAG_HIDE_DEFENSE = {
 	inEvent = true
 }
 var_0_0.TAG_HIDE_LEVEL = {
-	inBackyard = true,
+	inAdmiral = true,
 	inChallenge = true,
 	inFleet = true,
-	inClass = true,
-	inActivity = true,
-	inTactics = true,
-	inAdmiral = true
-}
-var_0_0.TAG_HIDE_SUPPORT = {
-	inBackyard = true,
-	inChallenge = true,
-	inClass = true,
-	inActivity = true,
-	inTactics = true,
-	inAdmiral = true
-}
-var_0_0.TAG_HIDE_NORMAL = {
-	inExercise = false,
-	inChallenge = true,
-	inPvP = true,
 	inClass = true,
 	inActivity = true,
 	inTactics = true,
 	inBackyard = true
 }
-var_0_0.TAG_HIDE_CHALLENGE = {
+var_0_0.TAG_HIDE_SUPPORT = {
+	inAdmiral = true,
+	inChallenge = true,
+	inClass = true,
+	inActivity = true,
+	inTactics = true,
+	inBackyard = true
+}
+var_0_0.TAG_HIDE_NORMAL = {
+	inExercise = false,
+	inChallenge = true,
+	inClass = true,
 	inPvP = true,
+	inActivity = true,
+	inTactics = true,
+	inBackyard = true
+}
+var_0_0.TAG_HIDE_CHALLENGE = {
+	inClass = true,
 	inChapter = true,
 	inFleet = true,
-	inClass = true,
+	inPvP = true,
 	inActivity = true,
 	inTactics = true,
 	inBackyard = true,
@@ -367,15 +367,15 @@ var_0_0.TAG_HIDE_ADMIRAL = {
 var_0_0.TAG_HIDE_FORMATION = {
 	inExercise = false,
 	inChallenge = true,
-	inPvP = true,
 	inClass = true,
+	inPvP = true,
 	inActivity = true,
 	inTactics = true,
 	inBackyard = true
 }
 var_0_0.TAG_HIDE_WORLD = {
-	inActivity = true,
 	inChallenge = true,
+	inActivity = true,
 	inFleet = true
 }
 var_0_0.TAG_HIDE_DESTROY = {
@@ -396,16 +396,16 @@ var_0_0.STATE_CHANGE_CHECK = 1
 
 local var_0_1 = {
 	inFleet = {
-		inEvent = 0,
-		inSupport = 1
+		inSupport = 1,
+		inEvent = 0
 	},
 	inSupport = {
-		inEvent = 0,
-		inFleet = 0
+		inFleet = 0,
+		inEvent = 0
 	},
 	inElite = {
-		inEvent = 0,
-		inElite = 0
+		inElite = 0,
+		inEvent = 0
 	},
 	inActivity = {
 		inEvent = 0
@@ -415,10 +415,10 @@ local var_0_1 = {
 		inEvent = 0
 	},
 	inEvent = {
-		inEvent = 0,
 		inChapter = 0,
-		inSupport = 0,
+		inEvent = 0,
 		inFleet = 1,
+		inSupport = 0,
 		isActivityNpc = 0,
 		inPvP = 1
 	},
@@ -438,8 +438,8 @@ local var_0_1 = {
 		isActivityNpc = 0
 	},
 	onPropose = {
-		inChapter = 0,
-		inEvent = 0
+		inEvent = 0,
+		inChapter = 0
 	},
 	onModify = {
 		inChapter = 0
@@ -447,8 +447,8 @@ local var_0_1 = {
 	onDestroy = {
 		inExercise = 1,
 		inChallenge = 0,
-		inSupport = 0,
 		inFleet = 1,
+		inSupport = 0,
 		inClass = 0,
 		inActivity = 0,
 		inTactics = 1,

@@ -1,12 +1,12 @@
 return {
-	id = "W890120",
 	mode = 2,
-	skipTip = false,
 	once = true,
+	id = "W890120",
+	skipTip = false,
 	scripts = {
 		{
-			dir = 1,
 			side = 2,
+			dir = 1,
 			say = "进入塞壬实验场后，舰队正在运输的物件（比如能源矩阵）将会消失。",
 			typewriter = {
 				speed = 0.05,

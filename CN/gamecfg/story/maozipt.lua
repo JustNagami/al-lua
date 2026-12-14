@@ -1,18 +1,18 @@
 return {
-	id = "MAOZIPT",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "MAOZIPT",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 7,
 			side = 2,
+			dir = 1,
+			bgm = "main",
 			actor = 701030,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "指挥官同志，欢迎来到北方联合的战时情报局。哼哼，是个很有趣的地方吧~！",
-			bgm = "main",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -41,8 +41,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 701030,
 			dir = 1,
+			actor = 701030,
 			say = "害怕漫长的破译时间？别担心别担心，这里的同志们的工作效率可是超级高的~",
 			typewriter = {
 				speed = 0.05,

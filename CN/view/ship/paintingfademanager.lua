@@ -4,8 +4,8 @@ local var_0_2 = 0.3
 local var_0_3 = 0.3
 
 var_0_0.PAINTING_TYPE = {
-	MESH = 1,
 	LIVE2D = 3,
+	MESH = 1,
 	SPINE = 2
 }
 

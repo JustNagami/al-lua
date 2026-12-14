@@ -175,13 +175,13 @@ pg.base.island_order = {}
 
 ;(function()
 	pg.base.island_order[2] = {
-		is_head = 0,
+		activity_id = 0,
 		type = 1,
 		effective_time = 0,
 		next_order = 0,
 		npc_id = 100200,
 		desc = "能帮帮我吗？指挥官，这是我最后的请求了。",
-		activity_id = 0,
+		is_head = 0,
 		id = 2,
 		group_id = 0,
 		season_pt_num = 0,
@@ -201,13 +201,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100001] = {
-		is_head = 1,
+		activity_id = 990002,
 		type = 3,
 		effective_time = 0,
 		next_order = 100002,
 		npc_id = 101600,
 		desc = "指挥官……开发季的资材能再帮我收集一些吗？我会记录好用途的……",
-		activity_id = 990002,
+		is_head = 1,
 		id = 100001,
 		group_id = 990002,
 		season_pt_num = 1000,
@@ -223,13 +223,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100002] = {
-		is_head = 0,
+		activity_id = 990002,
 		type = 3,
 		effective_time = 0,
 		next_order = 100003,
 		npc_id = 101600,
 		desc = "这是下一阶段的规划……需要更多的资材，拜托您了！",
-		activity_id = 990002,
+		is_head = 0,
 		id = 100002,
 		group_id = 990002,
 		season_pt_num = 1000,
@@ -245,13 +245,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100003] = {
-		is_head = 0,
+		activity_id = 990002,
 		type = 3,
 		effective_time = 0,
 		next_order = 100004,
 		npc_id = 101600,
 		desc = "指挥官……这批的特殊资材对我们真的很重要，我不会浪费的……请您帮帮我，可以吗？",
-		activity_id = 990002,
+		is_head = 0,
 		id = 100003,
 		group_id = 990002,
 		season_pt_num = 1000,
@@ -267,13 +267,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100004] = {
-		is_head = 0,
+		activity_id = 990002,
 		type = 3,
 		effective_time = 0,
 		next_order = 100005,
 		npc_id = 101600,
 		desc = "实、实在抱歉又来麻烦您……这一次就差这些东西了……",
-		activity_id = 990002,
+		is_head = 0,
 		id = 100004,
 		group_id = 990002,
 		season_pt_num = 1000,
@@ -289,13 +289,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100005] = {
-		is_head = 0,
+		activity_id = 990002,
 		type = 3,
 		effective_time = 0,
 		next_order = 100006,
 		npc_id = 101600,
 		desc = "指挥官……谢谢您一直愿意帮我，这次也……拜托您了。",
-		activity_id = 990002,
+		is_head = 0,
 		id = 100005,
 		group_id = 990002,
 		season_pt_num = 1000,
@@ -311,13 +311,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100006] = {
-		is_head = 0,
+		activity_id = 990002,
 		type = 3,
 		effective_time = 0,
 		next_order = 100007,
 		npc_id = 101600,
 		desc = "指挥官……开发季的资材能再帮我收集一些吗？我会记录好用途的……",
-		activity_id = 990002,
+		is_head = 0,
 		id = 100006,
 		group_id = 990002,
 		season_pt_num = 1000,
@@ -333,13 +333,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100007] = {
-		is_head = 0,
+		activity_id = 990002,
 		type = 3,
 		effective_time = 0,
 		next_order = 100008,
 		npc_id = 101600,
 		desc = "这是下一阶段的规划……需要更多的资材，拜托您了！",
-		activity_id = 990002,
+		is_head = 0,
 		id = 100007,
 		group_id = 990002,
 		season_pt_num = 2500,
@@ -355,13 +355,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100008] = {
-		is_head = 0,
+		activity_id = 990002,
 		type = 3,
 		effective_time = 0,
 		next_order = 100009,
 		npc_id = 101600,
 		desc = "指挥官……这批的特殊资材对我们真的很重要，我不会浪费的……请您帮帮我，可以吗？",
-		activity_id = 990002,
+		is_head = 0,
 		id = 100008,
 		group_id = 990002,
 		season_pt_num = 2500,
@@ -377,13 +377,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100009] = {
-		is_head = 0,
+		activity_id = 990002,
 		type = 3,
 		effective_time = 0,
 		next_order = 100010,
 		npc_id = 101600,
 		desc = "实、实在抱歉又来麻烦您……这一次就差这些东西了……",
-		activity_id = 990002,
+		is_head = 0,
 		id = 100009,
 		group_id = 990002,
 		season_pt_num = 2500,
@@ -399,13 +399,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100010] = {
-		is_head = 0,
+		activity_id = 990002,
 		type = 3,
 		effective_time = 0,
 		next_order = 100011,
 		npc_id = 101600,
 		desc = "指挥官……谢谢您一直愿意帮我，这次也……拜托您了。",
-		activity_id = 990002,
+		is_head = 0,
 		id = 100010,
 		group_id = 990002,
 		season_pt_num = 2500,
@@ -421,13 +421,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100011] = {
-		is_head = 0,
+		activity_id = 990002,
 		type = 3,
 		effective_time = 0,
 		next_order = 100012,
 		npc_id = 101600,
 		desc = "指挥官……开发季的资材能再帮我收集一些吗？我会记录好用途的……",
-		activity_id = 990002,
+		is_head = 0,
 		id = 100011,
 		group_id = 990002,
 		season_pt_num = 2500,
@@ -443,13 +443,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100012] = {
-		is_head = 0,
+		activity_id = 990002,
 		type = 3,
 		effective_time = 0,
 		next_order = 100013,
 		npc_id = 101600,
 		desc = "这是下一阶段的规划……需要更多的资材，拜托您了！",
-		activity_id = 990002,
+		is_head = 0,
 		id = 100012,
 		group_id = 990002,
 		season_pt_num = 2500,
@@ -465,13 +465,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100013] = {
-		is_head = 0,
+		activity_id = 990002,
 		type = 3,
 		effective_time = 0,
 		next_order = 100014,
 		npc_id = 101600,
 		desc = "指挥官……这批的特殊资材对我们真的很重要，我不会浪费的……请您帮帮我，可以吗？",
-		activity_id = 990002,
+		is_head = 0,
 		id = 100013,
 		group_id = 990002,
 		season_pt_num = 8000,
@@ -491,13 +491,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100014] = {
-		is_head = 0,
+		activity_id = 990002,
 		type = 3,
 		effective_time = 0,
 		next_order = 100015,
 		npc_id = 101600,
 		desc = "实、实在抱歉又来麻烦您……这一次就差这些东西了……",
-		activity_id = 990002,
+		is_head = 0,
 		id = 100014,
 		group_id = 990002,
 		season_pt_num = 8000,
@@ -517,13 +517,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100015] = {
-		is_head = 0,
+		activity_id = 990002,
 		type = 3,
 		effective_time = 0,
 		next_order = 0,
 		npc_id = 101600,
 		desc = "指挥官……谢谢您一直愿意帮我，这次也……拜托您了。",
-		activity_id = 990002,
+		is_head = 0,
 		id = 100015,
 		group_id = 990002,
 		season_pt_num = 8000,
@@ -543,13 +543,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100016] = {
-		is_head = 1,
+		activity_id = 990006,
 		type = 3,
 		effective_time = 0,
 		next_order = 100017,
 		npc_id = 101600,
 		desc = "指挥官……开发季的资材能再帮我收集一些吗？我会记录好用途的……",
-		activity_id = 990006,
+		is_head = 1,
 		id = 100016,
 		group_id = 990006,
 		season_pt_num = 1000,
@@ -565,13 +565,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100017] = {
-		is_head = 0,
+		activity_id = 990006,
 		type = 3,
 		effective_time = 0,
 		next_order = 100018,
 		npc_id = 101600,
 		desc = "这是下一阶段的规划……需要更多的资材，拜托您了！",
-		activity_id = 990006,
+		is_head = 0,
 		id = 100017,
 		group_id = 990006,
 		season_pt_num = 1000,
@@ -587,13 +587,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100018] = {
-		is_head = 0,
+		activity_id = 990006,
 		type = 3,
 		effective_time = 0,
 		next_order = 100019,
 		npc_id = 101600,
 		desc = "指挥官……这批的特殊资材近期需求量大，我不会浪费的……请您帮帮我，可以吗？",
-		activity_id = 990006,
+		is_head = 0,
 		id = 100018,
 		group_id = 990006,
 		season_pt_num = 1000,
@@ -609,13 +609,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100019] = {
-		is_head = 0,
+		activity_id = 990006,
 		type = 3,
 		effective_time = 0,
 		next_order = 100020,
 		npc_id = 101600,
 		desc = "实、实在抱歉又来麻烦您……这一次就差这些东西了……",
-		activity_id = 990006,
+		is_head = 0,
 		id = 100019,
 		group_id = 990006,
 		season_pt_num = 1000,
@@ -631,13 +631,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100020] = {
-		is_head = 0,
+		activity_id = 990006,
 		type = 3,
 		effective_time = 0,
 		next_order = 100021,
 		npc_id = 101600,
 		desc = "指挥官……谢谢您一直愿意帮我，这次也……拜托您了。",
-		activity_id = 990006,
+		is_head = 0,
 		id = 100020,
 		group_id = 990006,
 		season_pt_num = 1000,
@@ -653,13 +653,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100021] = {
-		is_head = 0,
+		activity_id = 990006,
 		type = 3,
 		effective_time = 0,
 		next_order = 100022,
 		npc_id = 101600,
 		desc = "指挥官……开发季的资材能再帮我收集一些吗？我会记录好用途的……",
-		activity_id = 990006,
+		is_head = 0,
 		id = 100021,
 		group_id = 990006,
 		season_pt_num = 1000,
@@ -675,13 +675,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100022] = {
-		is_head = 0,
+		activity_id = 990006,
 		type = 3,
 		effective_time = 0,
 		next_order = 100023,
 		npc_id = 101600,
 		desc = "这是下一阶段的规划……需要更多的资材，拜托您了！",
-		activity_id = 990006,
+		is_head = 0,
 		id = 100022,
 		group_id = 990006,
 		season_pt_num = 2500,
@@ -697,13 +697,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100023] = {
-		is_head = 0,
+		activity_id = 990006,
 		type = 3,
 		effective_time = 0,
 		next_order = 100024,
 		npc_id = 101600,
 		desc = "指挥官……这批的特殊资材对我们真的很重要，我不会浪费的……请您帮帮我，可以吗？",
-		activity_id = 990006,
+		is_head = 0,
 		id = 100023,
 		group_id = 990006,
 		season_pt_num = 2500,
@@ -719,13 +719,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100024] = {
-		is_head = 0,
+		activity_id = 990006,
 		type = 3,
 		effective_time = 0,
 		next_order = 100025,
 		npc_id = 101600,
 		desc = "实、实在抱歉又来麻烦您……这一次就差这些东西了……",
-		activity_id = 990006,
+		is_head = 0,
 		id = 100024,
 		group_id = 990006,
 		season_pt_num = 2500,
@@ -741,13 +741,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100025] = {
-		is_head = 0,
+		activity_id = 990006,
 		type = 3,
 		effective_time = 0,
 		next_order = 100026,
 		npc_id = 101600,
 		desc = "指挥官……谢谢您一直愿意帮我，这次也……拜托您了。",
-		activity_id = 990006,
+		is_head = 0,
 		id = 100025,
 		group_id = 990006,
 		season_pt_num = 2500,
@@ -763,13 +763,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100026] = {
-		is_head = 0,
+		activity_id = 990006,
 		type = 3,
 		effective_time = 0,
 		next_order = 100027,
 		npc_id = 101600,
 		desc = "指挥官……开发季的资材能再帮我收集一些吗？我会记录好用途的……",
-		activity_id = 990006,
+		is_head = 0,
 		id = 100026,
 		group_id = 990006,
 		season_pt_num = 2500,
@@ -785,13 +785,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100027] = {
-		is_head = 0,
+		activity_id = 990006,
 		type = 3,
 		effective_time = 0,
 		next_order = 100028,
 		npc_id = 101600,
 		desc = "这是下一阶段的规划……需要更多的资材，拜托您了！",
-		activity_id = 990006,
+		is_head = 0,
 		id = 100027,
 		group_id = 990006,
 		season_pt_num = 2500,
@@ -807,13 +807,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100028] = {
-		is_head = 0,
+		activity_id = 990006,
 		type = 3,
 		effective_time = 0,
 		next_order = 100029,
 		npc_id = 101600,
 		desc = "指挥官……这批的特殊资材对我们真的很重要，我不会浪费的……请您帮帮我，可以吗？",
-		activity_id = 990006,
+		is_head = 0,
 		id = 100028,
 		group_id = 990006,
 		season_pt_num = 8000,
@@ -833,13 +833,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100029] = {
-		is_head = 0,
+		activity_id = 990006,
 		type = 3,
 		effective_time = 0,
 		next_order = 100030,
 		npc_id = 101600,
 		desc = "实、实在抱歉又来麻烦您……这一次就差这些东西了……",
-		activity_id = 990006,
+		is_head = 0,
 		id = 100029,
 		group_id = 990006,
 		season_pt_num = 8000,
@@ -859,13 +859,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100030] = {
-		is_head = 0,
+		activity_id = 990006,
 		type = 3,
 		effective_time = 0,
 		next_order = 0,
 		npc_id = 101600,
 		desc = "指挥官……谢谢您一直愿意帮我，这次也……拜托您了。",
-		activity_id = 990006,
+		is_head = 0,
 		id = 100030,
 		group_id = 990006,
 		season_pt_num = 8000,
@@ -885,13 +885,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100031] = {
-		is_head = 1,
+		activity_id = 990017,
 		type = 3,
 		effective_time = 0,
 		next_order = 100032,
 		npc_id = 101600,
 		desc = "指挥官……开发季的资材能再帮我收集一些吗？我会记录好用途的……",
-		activity_id = 990017,
+		is_head = 1,
 		id = 100031,
 		group_id = 990017,
 		season_pt_num = 1000,
@@ -907,13 +907,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100032] = {
-		is_head = 0,
+		activity_id = 990017,
 		type = 3,
 		effective_time = 0,
 		next_order = 100033,
 		npc_id = 101600,
 		desc = "这是下一阶段的规划……需要更多的资材，拜托您了！",
-		activity_id = 990017,
+		is_head = 0,
 		id = 100032,
 		group_id = 990017,
 		season_pt_num = 1000,
@@ -929,13 +929,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100033] = {
-		is_head = 0,
+		activity_id = 990017,
 		type = 3,
 		effective_time = 0,
 		next_order = 100034,
 		npc_id = 101600,
 		desc = "指挥官……这批的特殊资材近期需求量大，我不会浪费的……请您帮帮我，可以吗？",
-		activity_id = 990017,
+		is_head = 0,
 		id = 100033,
 		group_id = 990017,
 		season_pt_num = 1000,
@@ -951,13 +951,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100034] = {
-		is_head = 0,
+		activity_id = 990017,
 		type = 3,
 		effective_time = 0,
 		next_order = 100035,
 		npc_id = 101600,
 		desc = "实、实在抱歉又来麻烦您……这一次就差这些东西了……",
-		activity_id = 990017,
+		is_head = 0,
 		id = 100034,
 		group_id = 990017,
 		season_pt_num = 1000,
@@ -973,13 +973,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100035] = {
-		is_head = 0,
+		activity_id = 990017,
 		type = 3,
 		effective_time = 0,
 		next_order = 100036,
 		npc_id = 101600,
 		desc = "指挥官……谢谢您一直愿意帮我，这次也……拜托您了。",
-		activity_id = 990017,
+		is_head = 0,
 		id = 100035,
 		group_id = 990017,
 		season_pt_num = 1000,
@@ -995,13 +995,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100036] = {
-		is_head = 0,
+		activity_id = 990017,
 		type = 3,
 		effective_time = 0,
 		next_order = 100037,
 		npc_id = 101600,
 		desc = "指挥官……开发季的资材能再帮我收集一些吗？我会记录好用途的……",
-		activity_id = 990017,
+		is_head = 0,
 		id = 100036,
 		group_id = 990017,
 		season_pt_num = 1000,
@@ -1017,13 +1017,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100037] = {
-		is_head = 0,
+		activity_id = 990017,
 		type = 3,
 		effective_time = 0,
 		next_order = 100038,
 		npc_id = 101600,
 		desc = "这是下一阶段的规划……需要更多的资材，拜托您了！",
-		activity_id = 990017,
+		is_head = 0,
 		id = 100037,
 		group_id = 990017,
 		season_pt_num = 2500,
@@ -1039,13 +1039,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100038] = {
-		is_head = 0,
+		activity_id = 990017,
 		type = 3,
 		effective_time = 0,
 		next_order = 100039,
 		npc_id = 101600,
 		desc = "指挥官……这批的特殊资材对我们真的很重要，我不会浪费的……请您帮帮我，可以吗？",
-		activity_id = 990017,
+		is_head = 0,
 		id = 100038,
 		group_id = 990017,
 		season_pt_num = 2500,
@@ -1061,13 +1061,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100039] = {
-		is_head = 0,
+		activity_id = 990017,
 		type = 3,
 		effective_time = 0,
 		next_order = 100040,
 		npc_id = 101600,
 		desc = "实、实在抱歉又来麻烦您……这一次就差这些东西了……",
-		activity_id = 990017,
+		is_head = 0,
 		id = 100039,
 		group_id = 990017,
 		season_pt_num = 2500,
@@ -1083,13 +1083,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100040] = {
-		is_head = 0,
+		activity_id = 990017,
 		type = 3,
 		effective_time = 0,
 		next_order = 100041,
 		npc_id = 101600,
 		desc = "指挥官……谢谢您一直愿意帮我，这次也……拜托您了。",
-		activity_id = 990017,
+		is_head = 0,
 		id = 100040,
 		group_id = 990017,
 		season_pt_num = 2500,
@@ -1105,13 +1105,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100041] = {
-		is_head = 0,
+		activity_id = 990017,
 		type = 3,
 		effective_time = 0,
 		next_order = 100042,
 		npc_id = 101600,
 		desc = "指挥官……开发季的资材能再帮我收集一些吗？我会记录好用途的……",
-		activity_id = 990017,
+		is_head = 0,
 		id = 100041,
 		group_id = 990017,
 		season_pt_num = 2500,
@@ -1127,13 +1127,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100042] = {
-		is_head = 0,
+		activity_id = 990017,
 		type = 3,
 		effective_time = 0,
 		next_order = 100043,
 		npc_id = 101600,
 		desc = "这是下一阶段的规划……需要更多的资材，拜托您了！",
-		activity_id = 990017,
+		is_head = 0,
 		id = 100042,
 		group_id = 990017,
 		season_pt_num = 2500,
@@ -1149,13 +1149,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100043] = {
-		is_head = 0,
+		activity_id = 990017,
 		type = 3,
 		effective_time = 0,
 		next_order = 100044,
 		npc_id = 101600,
 		desc = "指挥官……这批的特殊资材对我们真的很重要，我不会浪费的……请您帮帮我，可以吗？",
-		activity_id = 990017,
+		is_head = 0,
 		id = 100043,
 		group_id = 990017,
 		season_pt_num = 8000,
@@ -1175,13 +1175,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100044] = {
-		is_head = 0,
+		activity_id = 990017,
 		type = 3,
 		effective_time = 0,
 		next_order = 100045,
 		npc_id = 101600,
 		desc = "实、实在抱歉又来麻烦您……这一次就差这些东西了……",
-		activity_id = 990017,
+		is_head = 0,
 		id = 100044,
 		group_id = 990017,
 		season_pt_num = 8000,
@@ -1201,13 +1201,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100045] = {
-		is_head = 0,
+		activity_id = 990017,
 		type = 3,
 		effective_time = 0,
 		next_order = 0,
 		npc_id = 101600,
 		desc = "指挥官……谢谢您一直愿意帮我，这次也……拜托您了。",
-		activity_id = 990017,
+		is_head = 0,
 		id = 100045,
 		group_id = 990017,
 		season_pt_num = 8000,
@@ -1227,13 +1227,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100046] = {
-		is_head = 1,
+		activity_id = 990023,
 		type = 3,
 		effective_time = 0,
 		next_order = 100047,
 		npc_id = 101600,
 		desc = "指挥官……开发季的资材能再帮我收集一些吗？我会记录好用途的……",
-		activity_id = 990023,
+		is_head = 1,
 		id = 100046,
 		group_id = 990023,
 		season_pt_num = 1000,
@@ -1249,13 +1249,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100047] = {
-		is_head = 0,
+		activity_id = 990023,
 		type = 3,
 		effective_time = 0,
 		next_order = 100048,
 		npc_id = 101600,
 		desc = "这是下一阶段的规划……需要更多的资材，拜托您了！",
-		activity_id = 990023,
+		is_head = 0,
 		id = 100047,
 		group_id = 990023,
 		season_pt_num = 1000,
@@ -1271,13 +1271,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100048] = {
-		is_head = 0,
+		activity_id = 990023,
 		type = 3,
 		effective_time = 0,
 		next_order = 100049,
 		npc_id = 101600,
 		desc = "指挥官……这批的特殊资材对我们真的很重要，我不会浪费的……请您帮帮我，可以吗？",
-		activity_id = 990023,
+		is_head = 0,
 		id = 100048,
 		group_id = 990023,
 		season_pt_num = 1000,
@@ -1293,13 +1293,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100049] = {
-		is_head = 0,
+		activity_id = 990023,
 		type = 3,
 		effective_time = 0,
 		next_order = 100050,
 		npc_id = 101600,
 		desc = "实、实在抱歉又来麻烦您……这一次就差这些东西了……",
-		activity_id = 990023,
+		is_head = 0,
 		id = 100049,
 		group_id = 990023,
 		season_pt_num = 1000,
@@ -1315,13 +1315,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100050] = {
-		is_head = 0,
+		activity_id = 990023,
 		type = 3,
 		effective_time = 0,
 		next_order = 100051,
 		npc_id = 101600,
 		desc = "指挥官……谢谢您一直愿意帮我，这次也……拜托您了。",
-		activity_id = 990023,
+		is_head = 0,
 		id = 100050,
 		group_id = 990023,
 		season_pt_num = 1000,
@@ -1337,13 +1337,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100051] = {
-		is_head = 0,
+		activity_id = 990023,
 		type = 3,
 		effective_time = 0,
 		next_order = 100052,
 		npc_id = 101600,
 		desc = "指挥官……开发季的资材能再帮我收集一些吗？我会记录好用途的……",
-		activity_id = 990023,
+		is_head = 0,
 		id = 100051,
 		group_id = 990023,
 		season_pt_num = 1000,
@@ -1359,13 +1359,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100052] = {
-		is_head = 0,
+		activity_id = 990023,
 		type = 3,
 		effective_time = 0,
 		next_order = 100053,
 		npc_id = 101600,
 		desc = "这是下一阶段的规划……需要更多的资材，拜托您了！",
-		activity_id = 990023,
+		is_head = 0,
 		id = 100052,
 		group_id = 990023,
 		season_pt_num = 2500,
@@ -1381,13 +1381,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100053] = {
-		is_head = 0,
+		activity_id = 990023,
 		type = 3,
 		effective_time = 0,
 		next_order = 100054,
 		npc_id = 101600,
 		desc = "指挥官……这批的特殊资材对我们真的很重要，我不会浪费的……请您帮帮我，可以吗？",
-		activity_id = 990023,
+		is_head = 0,
 		id = 100053,
 		group_id = 990023,
 		season_pt_num = 2500,
@@ -1403,13 +1403,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100054] = {
-		is_head = 0,
+		activity_id = 990023,
 		type = 3,
 		effective_time = 0,
 		next_order = 100055,
 		npc_id = 101600,
 		desc = "实、实在抱歉又来麻烦您……这一次就差这些东西了……",
-		activity_id = 990023,
+		is_head = 0,
 		id = 100054,
 		group_id = 990023,
 		season_pt_num = 2500,
@@ -1425,13 +1425,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100055] = {
-		is_head = 0,
+		activity_id = 990023,
 		type = 3,
 		effective_time = 0,
 		next_order = 100056,
 		npc_id = 101600,
 		desc = "指挥官……谢谢您一直愿意帮我，这次也……拜托您了。",
-		activity_id = 990023,
+		is_head = 0,
 		id = 100055,
 		group_id = 990023,
 		season_pt_num = 2500,
@@ -1447,13 +1447,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100056] = {
-		is_head = 0,
+		activity_id = 990023,
 		type = 3,
 		effective_time = 0,
 		next_order = 100057,
 		npc_id = 101600,
 		desc = "指挥官……开发季的资材能再帮我收集一些吗？我会记录好用途的……",
-		activity_id = 990023,
+		is_head = 0,
 		id = 100056,
 		group_id = 990023,
 		season_pt_num = 2500,
@@ -1469,13 +1469,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100057] = {
-		is_head = 0,
+		activity_id = 990023,
 		type = 3,
 		effective_time = 0,
 		next_order = 100058,
 		npc_id = 101600,
 		desc = "这是下一阶段的规划……需要更多的资材，拜托您了！",
-		activity_id = 990023,
+		is_head = 0,
 		id = 100057,
 		group_id = 990023,
 		season_pt_num = 2500,
@@ -1491,13 +1491,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100058] = {
-		is_head = 0,
+		activity_id = 990023,
 		type = 3,
 		effective_time = 0,
 		next_order = 100059,
 		npc_id = 101600,
 		desc = "指挥官……这批的特殊资材对我们真的很重要，我不会浪费的……请您帮帮我，可以吗？",
-		activity_id = 990023,
+		is_head = 0,
 		id = 100058,
 		group_id = 990023,
 		season_pt_num = 8000,
@@ -1517,13 +1517,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100059] = {
-		is_head = 0,
+		activity_id = 990023,
 		type = 3,
 		effective_time = 0,
 		next_order = 100060,
 		npc_id = 101600,
 		desc = "实、实在抱歉又来麻烦您……这一次就差这些东西了……",
-		activity_id = 990023,
+		is_head = 0,
 		id = 100059,
 		group_id = 990023,
 		season_pt_num = 8000,
@@ -1543,13 +1543,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100060] = {
-		is_head = 0,
+		activity_id = 990023,
 		type = 3,
 		effective_time = 0,
 		next_order = 0,
 		npc_id = 101600,
 		desc = "指挥官……谢谢您一直愿意帮我，这次也……拜托您了。",
-		activity_id = 990023,
+		is_head = 0,
 		id = 100060,
 		group_id = 990023,
 		season_pt_num = 8000,
@@ -1569,13 +1569,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100061] = {
-		is_head = 1,
+		activity_id = 990028,
 		type = 3,
 		effective_time = 0,
 		next_order = 100062,
 		npc_id = 101600,
 		desc = "指挥官……开发季的资材能再帮我收集一些吗？我会记录好用途的……",
-		activity_id = 990028,
+		is_head = 1,
 		id = 100061,
 		group_id = 990028,
 		season_pt_num = 1000,
@@ -1591,13 +1591,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100062] = {
-		is_head = 0,
+		activity_id = 990028,
 		type = 3,
 		effective_time = 0,
 		next_order = 100063,
 		npc_id = 101600,
 		desc = "这是下一阶段的规划……需要更多的资材，拜托您了！",
-		activity_id = 990028,
+		is_head = 0,
 		id = 100062,
 		group_id = 990028,
 		season_pt_num = 1000,
@@ -1613,13 +1613,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100063] = {
-		is_head = 0,
+		activity_id = 990028,
 		type = 3,
 		effective_time = 0,
 		next_order = 100064,
 		npc_id = 101600,
 		desc = "指挥官……这批的特殊资材对我们真的很重要，我不会浪费的……请您帮帮我，可以吗？",
-		activity_id = 990028,
+		is_head = 0,
 		id = 100063,
 		group_id = 990028,
 		season_pt_num = 1000,
@@ -1635,13 +1635,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100064] = {
-		is_head = 0,
+		activity_id = 990028,
 		type = 3,
 		effective_time = 0,
 		next_order = 100065,
 		npc_id = 101600,
 		desc = "实、实在抱歉又来麻烦您……这一次就差这些东西了……",
-		activity_id = 990028,
+		is_head = 0,
 		id = 100064,
 		group_id = 990028,
 		season_pt_num = 1000,
@@ -1657,13 +1657,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100065] = {
-		is_head = 0,
+		activity_id = 990028,
 		type = 3,
 		effective_time = 0,
 		next_order = 100066,
 		npc_id = 101600,
 		desc = "指挥官……谢谢您一直愿意帮我，这次也……拜托您了。",
-		activity_id = 990028,
+		is_head = 0,
 		id = 100065,
 		group_id = 990028,
 		season_pt_num = 1000,
@@ -1679,13 +1679,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100066] = {
-		is_head = 0,
+		activity_id = 990028,
 		type = 3,
 		effective_time = 0,
 		next_order = 100067,
 		npc_id = 101600,
 		desc = "指挥官……开发季的资材能再帮我收集一些吗？我会记录好用途的……",
-		activity_id = 990028,
+		is_head = 0,
 		id = 100066,
 		group_id = 990028,
 		season_pt_num = 1000,
@@ -1701,13 +1701,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100067] = {
-		is_head = 0,
+		activity_id = 990028,
 		type = 3,
 		effective_time = 0,
 		next_order = 100068,
 		npc_id = 101600,
 		desc = "这是下一阶段的规划……需要更多的资材，拜托您了！",
-		activity_id = 990028,
+		is_head = 0,
 		id = 100067,
 		group_id = 990028,
 		season_pt_num = 2500,
@@ -1723,13 +1723,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100068] = {
-		is_head = 0,
+		activity_id = 990028,
 		type = 3,
 		effective_time = 0,
 		next_order = 100069,
 		npc_id = 101600,
 		desc = "指挥官……这批的特殊资材对我们真的很重要，我不会浪费的……请您帮帮我，可以吗？",
-		activity_id = 990028,
+		is_head = 0,
 		id = 100068,
 		group_id = 990028,
 		season_pt_num = 2500,
@@ -1745,13 +1745,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100069] = {
-		is_head = 0,
+		activity_id = 990028,
 		type = 3,
 		effective_time = 0,
 		next_order = 100070,
 		npc_id = 101600,
 		desc = "实、实在抱歉又来麻烦您……这一次就差这些东西了……",
-		activity_id = 990028,
+		is_head = 0,
 		id = 100069,
 		group_id = 990028,
 		season_pt_num = 2500,
@@ -1767,13 +1767,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100070] = {
-		is_head = 0,
+		activity_id = 990028,
 		type = 3,
 		effective_time = 0,
 		next_order = 100071,
 		npc_id = 101600,
 		desc = "指挥官……谢谢您一直愿意帮我，这次也……拜托您了。",
-		activity_id = 990028,
+		is_head = 0,
 		id = 100070,
 		group_id = 990028,
 		season_pt_num = 2500,
@@ -1789,13 +1789,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100071] = {
-		is_head = 0,
+		activity_id = 990028,
 		type = 3,
 		effective_time = 0,
 		next_order = 100072,
 		npc_id = 101600,
 		desc = "指挥官……开发季的资材能再帮我收集一些吗？我会记录好用途的……",
-		activity_id = 990028,
+		is_head = 0,
 		id = 100071,
 		group_id = 990028,
 		season_pt_num = 2500,
@@ -1811,13 +1811,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100072] = {
-		is_head = 0,
+		activity_id = 990028,
 		type = 3,
 		effective_time = 0,
 		next_order = 100073,
 		npc_id = 101600,
 		desc = "这是下一阶段的规划……需要更多的资材，拜托您了！",
-		activity_id = 990028,
+		is_head = 0,
 		id = 100072,
 		group_id = 990028,
 		season_pt_num = 2500,
@@ -1833,13 +1833,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100073] = {
-		is_head = 0,
+		activity_id = 990028,
 		type = 3,
 		effective_time = 0,
 		next_order = 100074,
 		npc_id = 101600,
 		desc = "指挥官……这批的特殊资材对我们真的很重要，我不会浪费的……请您帮帮我，可以吗？",
-		activity_id = 990028,
+		is_head = 0,
 		id = 100073,
 		group_id = 990028,
 		season_pt_num = 8000,
@@ -1859,13 +1859,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100074] = {
-		is_head = 0,
+		activity_id = 990028,
 		type = 3,
 		effective_time = 0,
 		next_order = 100075,
 		npc_id = 101600,
 		desc = "实、实在抱歉又来麻烦您……这一次就差这些东西了……",
-		activity_id = 990028,
+		is_head = 0,
 		id = 100074,
 		group_id = 990028,
 		season_pt_num = 8000,
@@ -1885,13 +1885,13 @@ pg.base.island_order = {}
 		}
 	}
 	pg.base.island_order[100075] = {
-		is_head = 0,
+		activity_id = 990028,
 		type = 3,
 		effective_time = 0,
 		next_order = 0,
 		npc_id = 101600,
 		desc = "指挥官……谢谢您一直愿意帮我，这次也……拜托您了。",
-		activity_id = 990028,
+		is_head = 0,
 		id = 100075,
 		group_id = 990028,
 		season_pt_num = 8000,

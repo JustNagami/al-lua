@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YANJINCHENXU20",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YANJINCHENXU20",
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
-			stopbgm = true,
 			bgmDelay = 1,
-			say = "圣堂Blanc——或者说对应上层区中圣堂Blanc的概念而存在于镜面海域的宏伟建筑群外。",
 			bgm = "theme-vichy-church",
+			stopbgm = true,
+			hidePaintObj = true,
+			say = "圣堂Blanc——或者说对应上层区中圣堂Blanc的概念而存在于镜面海域的宏伟建筑群外。",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -29,8 +29,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_7",
 			hidePaintObj = true,
 			say = "这里并没有敌人。雄伟的大门向外敞开，那通向其核心区域的道路似乎畅行无阻。",
@@ -40,8 +40,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_7",
 			hidePaintObj = true,
 			say = "不过怨仇与英雄却怎么也无法向内前进一步。",
@@ -54,17 +54,17 @@ return {
 			bgName = "bg_firedust_8",
 			mode = 1,
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -78,8 +78,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "英雄",
+			side = 1,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			say = "英雄的拳头落在了前方的光之壁上，细小的涟漪在橙色的光幕中荡漾开来，却也仅此而已了。",
@@ -106,8 +106,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "英雄",
+			side = 1,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -118,8 +118,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "怨仇",
+			side = 2,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -130,12 +130,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_firedust_8",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰——————————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -181,8 +181,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "英雄",
+			side = 1,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -198,8 +198,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "英雄",
+			side = 1,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -210,8 +210,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "怨仇",
+			side = 2,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -222,8 +222,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "怨仇",
+			side = 2,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -234,8 +234,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "怨仇",
+			side = 2,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -246,8 +246,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			say = "本来已经放弃的英雄，突然又开始伸手在光墙上比划起来。",
@@ -257,8 +257,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "英雄",
+			side = 1,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -274,8 +274,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "英雄",
+			side = 1,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -286,8 +286,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "英雄",
+			side = 1,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -298,8 +298,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "怨仇",
+			side = 2,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -310,8 +310,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "英雄",
+			side = 1,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -322,8 +322,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "英雄",
+			side = 1,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -334,21 +334,21 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "英雄",
+			side = 1,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
+			fontsize = 60,
 			nameColor = "#A9F548FF",
 			say = "芝麻开门！",
-			fontsize = 60,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			say = "面对英雄的咒语，前方的光之壁没有出现任何变化。",
@@ -358,8 +358,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "英雄",
+			side = 1,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -375,8 +375,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "怨仇",
+			side = 2,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -387,8 +387,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "怨仇",
+			side = 2,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -399,8 +399,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			say = "怨仇正了正神色，双手合十，开始轻声吟唱起来。",
@@ -410,8 +410,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "怨仇",
+			side = 2,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -422,8 +422,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "怨仇",
+			side = 2,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -434,8 +434,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "怨仇",
+			side = 2,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -446,8 +446,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			say = "面对怨仇的吟唱，前方的光之墙壁依然没有出现任何变化。",
@@ -457,8 +457,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "英雄",
+			side = 1,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -469,8 +469,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "怨仇",
+			side = 2,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -481,8 +481,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "怨仇",
+			side = 2,
 			bgName = "bg_firedust_8",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -493,12 +493,12 @@ return {
 			}
 		},
 		{
-			actor = 206020,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 206020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怨仇女士，我们来了，两位是在……做什么呢？",
 			painting = {
 				alpha = 0.3,
@@ -513,10 +513,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "如各位所见，进去的路被挡住了，我们没法穿过这道光之壁，正在愁眉苦脸呢。",
 			painting = {
 				alpha = 0.3,
@@ -531,10 +531,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不论是炮击还是咒语都没效果哦！英雄已经完全束手无策了！",
 			painting = {
 				alpha = 0.3,
@@ -546,8 +546,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -559,10 +559,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……咒、咒语？",
 			painting = {
 				alpha = 0.3,
@@ -577,10 +577,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "咳……不用在意。",
 			painting = {
 				alpha = 0.3,
@@ -592,12 +592,12 @@ return {
 			}
 		},
 		{
-			actor = 207070,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 207070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "总而言之，现在正在寻找能够穿过这道光之壁进入建筑的方法，可惜还没有什么进展。",
 			painting = {
 				alpha = 0.3,
@@ -609,12 +609,12 @@ return {
 			}
 		},
 		{
-			actor = 206020,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 206020,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怨仇女士，我有一个想法……既然光之壁很坚固，那连接它们的墙壁呢？",
 			painting = {
 				alpha = 0.3,
@@ -629,10 +629,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这些墙体看上去并不是坚不可摧的，炸一个洞进去如何？",
 			painting = {
 				alpha = 0.3,
@@ -647,10 +647,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我虽然没试，但恐怕没用，大家来看这里——",
 			painting = {
 				alpha = 0.3,
@@ -662,8 +662,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_7",
 			hidePaintObj = true,
 			say = "怨仇带众人退出正门，来到了圣堂外侧的一处墙体边。",
@@ -673,8 +673,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_7",
 			hidePaintObj = true,
 			say = "在众人面前，一道高达数十米的狰狞裂痕几乎将墙体劈裂，但朝裂缝里望去，却又能看到隐约的光芒。",
@@ -684,8 +684,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_firedust_7",
 			hidePaintObj = true,
 			say = "这道光墙根本就是无缝的——即便击穿了坚固的建筑，创造的缝隙也会被光墙重新回填。",
@@ -698,10 +698,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这是……其他骑士留下的？",
 			painting = {
 				alpha = 0.3,
@@ -716,10 +716,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，和从死亡骑士的机体上发现的伤口类似。",
 			painting = {
 				alpha = 0.3,
@@ -734,10 +734,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "看来其他骑士尝试过来进攻支配的控制区，不过因为无法打穿光之壁所以放弃了。",
 			painting = {
 				alpha = 0.3,
@@ -752,10 +752,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这也太犯规了……那些巨大机甲都打不穿我肯定也……对、对了！",
 			painting = {
 				alpha = 0.3,
@@ -767,8 +767,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -777,12 +777,12 @@ return {
 			}
 		},
 		{
-			actor = 207070,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 207070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "用飞机从顶部进行轰炸也试过了哦。",
 			painting = {
 				alpha = 0.3,
@@ -797,10 +797,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "虽然顶部看上去并没有被光墙覆盖，不过飞机飞得过低就会因不明原因直接失去控制，炸弹落下去也不会爆炸。",
 			painting = {
 				alpha = 0.3,
@@ -815,10 +815,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我已经损失了好几架舰载机了。",
 			painting = {
 				alpha = 0.3,
@@ -833,10 +833,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "看来不管是谁封锁的这里，明显都不想让外面的人进去。",
 			painting = {
 				alpha = 0.3,
@@ -851,10 +851,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 206020,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那接下来我们该怎么办，要去寻找供能装置么……？",
 			painting = {
 				alpha = 0.3,
@@ -869,10 +869,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "理论上应该是要这样……不过这片海域复杂又危险，搜索起来不知道要找到什么时候。",
 			painting = {
 				alpha = 0.3,
@@ -887,10 +887,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "而且还存在供能装置其实在建筑内部的可能性。",
 			painting = {
 				alpha = 0.3,
@@ -905,10 +905,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 205140,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "在内部的话，岂不是谁都进不去了……？",
 			painting = {
 				alpha = 0.3,
@@ -923,10 +923,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只是可能性而已。",
 			painting = {
 				alpha = 0.3,
@@ -938,12 +938,12 @@ return {
 			}
 		},
 		{
-			actor = 207070,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 207070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "既然这里是维希教廷的设施，那我多少有了个猜想……不过还不能确定。",
 			painting = {
 				alpha = 0.3,
@@ -958,10 +958,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_firedust_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不如我们先吃点茶点，补充一下体力，等大主教她们来了之后再说吧。",
 			painting = {
 				alpha = 0.3,

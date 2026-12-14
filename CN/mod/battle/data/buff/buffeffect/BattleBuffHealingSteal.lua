@@ -35,8 +35,8 @@ function var_0_1.onTakeHealing(arg_3_0, arg_3_1, arg_3_2, arg_3_3)
 		local var_3_6 = {
 			isMiss = false,
 			isCri = false,
-			isHeal = true,
-			isShare = false
+			isShare = false,
+			isHeal = true
 		}
 
 		var_3_1:UpdateHP(var_3_5, var_3_6)

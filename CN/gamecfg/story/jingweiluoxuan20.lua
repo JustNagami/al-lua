@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "JINGWEILUOXUAN20",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "JINGWEILUOXUAN20",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "？？？·？？？",
 			side = 2,
 			bgName = "star_level_bg_1100",
-			hidePaintObj = true,
 			dir = 1,
 			bgmDelay = 1,
 			bgm = "battle-xinnong-image",
+			hidePaintObj = true,
+			say = "？？？·？？？",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -25,9 +25,9 @@ return {
 			},
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_01",
-					center = true
+					active = true
 				}
 			},
 			typewriter = {
@@ -43,10 +43,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffff4d",
 			actor = 302130,
+			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "现在汇报前线消息，{namecode:94}的反击成功，白鹰的约克城已在陷入大破状态后退出了战斗。",
 			typewriter = {
 				speed = 0.05,
@@ -80,10 +80,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffff4d",
 			actor = 302130,
+			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "不容乐观，但依然能维持航行动力。突然出现的塞壬舰队阻止了白鹰的进一步追击，我们正在趁机展开营救。",
 			typewriter = {
 				speed = 0.05,
@@ -117,10 +117,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffff4d",
 			actor = 302130,
+			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "不……毕竟是塞壬，它们并没有特别区分打击目标。只是塞壬的前锋舰队恰好距离白鹰近一些，为我们赢得了一些时间。",
 			typewriter = {
 				speed = 0.05,
@@ -135,10 +135,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffff4d",
 			actor = 302130,
+			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "现在更多的塞壬舰队已经向我们包围过来了，申请执行撤退计划。",
 			typewriter = {
 				speed = 0.05,
@@ -172,10 +172,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffff4d",
 			actor = 302130,
+			nameColor = "#ffff4d",
+			hidePaintObj = true,
 			say = "是，{namecode:39}通讯结束。",
 			typewriter = {
 				speed = 0.05,
@@ -190,10 +190,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 900317,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "…………不是说都是些固定好的内容么，你还这么一本正经的回复干嘛啊……",
 			typewriter = {
 				speed = 0.05,
@@ -246,10 +246,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 900317,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "…………额，那你有发现什么值得注意的情报么？",
 			typewriter = {
 				speed = 0.05,
@@ -336,10 +336,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 108060,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "什么叫逃离啊，说法真不好听…………！脱身呀，脱身！",
 			typewriter = {
 				speed = 0.05,
@@ -351,8 +351,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -364,10 +364,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#a9f548",
 			actor = 108060,
+			nameColor = "#a9f548",
+			hidePaintObj = true,
 			say = "真是的，就是因为做不到这件事所以我们刚才才那么困扰啊！",
 			typewriter = {
 				speed = 0.05,
@@ -420,12 +420,12 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "star_level_bg_1100",
-			actorName = "？？？",
+			stopbgm = true,
 			dir = 1,
 			blackBg = true,
-			nameColor = "#ffa500",
+			actorName = "？？？",
 			actor = 900315,
-			stopbgm = true,
+			nameColor = "#ffa500",
 			hidePaintObj = true,
 			say = "没错，这里可真的隐藏了些相当不得了的东西哦。",
 			typewriter = {

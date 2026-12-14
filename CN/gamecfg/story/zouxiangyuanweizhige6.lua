@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "ZOUXIANGYUANWEIZHIGE6",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "ZOUXIANGYUANWEIZHIGE6",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			sequence = {
 				{
@@ -35,21 +35,21 @@ return {
 			}
 		},
 		{
-			side = 2,
+			say = "在首都居民敬畏的注视中，黑红色的队伍正缓缓前行着。",
 			nameColor = "#A9F548FF",
 			bgName = "bg_qiongding_8",
 			hidePaintObj = true,
-			bgm = "theme-vichy-church",
+			side = 2,
 			bgmDelay = 1,
-			say = "在首都居民敬畏的注视中，黑红色的队伍正缓缓前行着。",
+			bgm = "theme-vichy-church",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiongding_8",
 			hidePaintObj = true,
 			say = "这条在首都享有盛名的道路曾被用于纪念一场伟大的胜利。",
@@ -59,8 +59,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiongding_8",
 			hidePaintObj = true,
 			say = "现在，它被用于纪念另一场毫不留情的胜利。",
@@ -70,8 +70,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_qiongding_8",
 			hidePaintObj = true,
 			say = "几天后，教国覆灭的消息将随着刚刚洗好的照片，飘向这个世界的每一个角落。",
@@ -84,10 +84,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "观礼台上是……{namecode:523}。",
 			painting = {
 				alpha = 0.3,
@@ -102,10 +102,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "看来……骑士团也做出了决定，一切都要尘埃落定了。",
 			painting = {
 				alpha = 0.3,
@@ -120,10 +120,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "………………",
 			painting = {
 				alpha = 0.3,
@@ -138,10 +138,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "……至少骑士团坚持了比审判庭更长的时间。",
 			painting = {
 				alpha = 0.3,
@@ -156,10 +156,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "我是鸢尾教国的首席天使，不能质疑教廷的决定。",
 			painting = {
 				alpha = 0.3,
@@ -174,10 +174,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "就算是放弃抵抗，留在城里见证教国的失败这样的命令。",
 			painting = {
 				alpha = 0.3,
@@ -192,10 +192,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "我也不能质疑。",
 			painting = {
 				alpha = 0.3,
@@ -210,10 +210,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "……就算是让我前往维希，见证教国的分裂这样的命令。",
 			painting = {
 				alpha = 0.3,
@@ -228,10 +228,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "……我也不能质疑。",
 			painting = {
 				alpha = 0.3,
@@ -246,10 +246,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "……因为我是鸢尾教国的首席天使，不能质疑教廷的决定。",
 			painting = {
 				alpha = 0.3,
@@ -264,10 +264,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "………………",
 			painting = {
 				alpha = 0.3,
@@ -282,10 +282,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "我不能倒下，也不能逃离。",
 			painting = {
 				alpha = 0.3,
@@ -300,10 +300,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "教国还需要我，这片土地还需要我……",
 			painting = {
 				alpha = 0.3,
@@ -318,10 +318,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "因为我是鸢尾教国的首席天使……",
 			painting = {
 				alpha = 0.3,
@@ -342,10 +342,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "嗯……",
 			painting = {
 				alpha = 0.3,
@@ -366,10 +366,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_qiongding_8",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 902020,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "……我不能倒下，也不能逃离。",
 			painting = {
 				alpha = 0.3,
@@ -386,12 +386,12 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			asideType = 3,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -422,22 +422,22 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "bg_story_sainthelena2",
-			hidePaintObj = true,
-			say = "红黑色的雾气中，黎塞留向着目标艰难接近着。",
 			bgmDelay = 1,
 			bgm = "theme-vichy-revelation",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "红黑色的雾气中，黎塞留向着目标艰难接近着。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = true
 				}
 			}
 		},
@@ -445,10 +445,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_sainthelena2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 805010,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "这些到底是什么东西……",
 			painting = {
 				alpha = 0.3,
@@ -463,10 +463,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_sainthelena2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 805010,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "阻力越来越大，仿佛有实体一样……",
 			painting = {
 				alpha = 0.3,
@@ -481,10 +481,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_sainthelena2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 805010,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "仿佛要，窒息了……",
 			painting = {
 				alpha = 0.3,
@@ -499,10 +499,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_sainthelena2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 805010,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "力气正在流失……可恶！",
 			painting = {
 				alpha = 0.3,
@@ -519,12 +519,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_story_sainthelena2",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————————————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -570,8 +570,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_sainthelena2",
 			hidePaintObj = true,
 			say = "雾气被炮火冲散了，不过转瞬间又再次聚拢。",
@@ -581,13 +581,13 @@ return {
 			}
 		},
 		{
-			actor = 905010,
 			actorShadow = true,
-			bgName = "bg_story_sainthelena2",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "？？？",
+			bgName = "bg_story_sainthelena2",
 			nameColor = "#ff5c5c",
+			actor = 905010,
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "一次次抵抗，一次次失败。",
 			typewriter = {
 				speed = 0.05,
@@ -595,13 +595,13 @@ return {
 			}
 		},
 		{
-			actor = 905010,
 			actorShadow = true,
-			bgName = "bg_story_sainthelena2",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "？？？",
+			bgName = "bg_story_sainthelena2",
 			nameColor = "#ff5c5c",
+			actor = 905010,
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "你现在做的事毫无意义。",
 			typewriter = {
 				speed = 0.05,
@@ -609,13 +609,13 @@ return {
 			}
 		},
 		{
-			actor = 905010,
 			actorShadow = true,
-			bgName = "bg_story_sainthelena2",
-			hidePaintObj = true,
 			side = 2,
-			actorName = "？？？",
+			bgName = "bg_story_sainthelena2",
 			nameColor = "#ff5c5c",
+			actor = 905010,
+			actorName = "？？？",
+			hidePaintObj = true,
 			say = "放弃吧，姐姐。",
 			typewriter = {
 				speed = 0.05,
@@ -626,10 +626,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_sainthelena2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 805010,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "让……巴尔？",
 			painting = {
 				alpha = 0.3,
@@ -641,16 +641,16 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
 					number = 2
 				},
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -662,10 +662,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_sainthelena2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 805010,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "不对，你不是{namecode:523}……",
 			painting = {
 				alpha = 0.3,
@@ -680,10 +680,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_sainthelena2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 805010,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "{namecode:523}绝对不会说出这种话！",
 			painting = {
 				alpha = 0.3,
@@ -703,10 +703,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_sainthelena2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 805010,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "你是幻象……和圣堂里的“污染”是一个东西。",
 			painting = {
 				alpha = 0.3,
@@ -721,10 +721,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_sainthelena2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#92fc63",
 			actor = 805010,
+			nameColor = "#92fc63",
+			hidePaintObj = true,
 			say = "要冷静……保持冷静，不能幻象被影响。",
 			painting = {
 				alpha = 0.3,
@@ -736,13 +736,13 @@ return {
 			}
 		},
 		{
-			actorShadow = true,
 			side = 2,
+			actorShadow = true,
 			bgName = "bg_story_sainthelena2",
-			actorName = "？？？",
+			nameColor = "#ff5c5c",
 			dir = 1,
 			actor = 905010,
-			nameColor = "#ff5c5c",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "冷静？",
 			painting = {
@@ -755,13 +755,13 @@ return {
 			}
 		},
 		{
-			actorShadow = true,
 			side = 2,
+			actorShadow = true,
 			bgName = "bg_story_sainthelena2",
-			actorName = "？？？",
+			nameColor = "#ff5c5c",
 			dir = 1,
 			actor = 905010,
-			nameColor = "#ff5c5c",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "你应该要做的是愤怒才对。",
 			painting = {
@@ -774,13 +774,13 @@ return {
 			}
 		},
 		{
-			actorShadow = true,
 			side = 2,
+			actorShadow = true,
 			bgName = "bg_story_sainthelena2",
-			actorName = "？？？",
+			nameColor = "#ff5c5c",
 			dir = 1,
 			actor = 905010,
-			nameColor = "#ff5c5c",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "你抛弃了祖国，抛弃了同伴，抛弃了妹妹。",
 			painting = {
@@ -793,13 +793,13 @@ return {
 			}
 		},
 		{
-			actorShadow = true,
 			side = 2,
+			actorShadow = true,
 			bgName = "bg_story_sainthelena2",
-			actorName = "？？？",
+			nameColor = "#ff5c5c",
 			dir = 1,
 			actor = 905010,
-			nameColor = "#ff5c5c",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "忍辱负重换来的是什么？",
 			painting = {
@@ -812,13 +812,13 @@ return {
 			}
 		},
 		{
-			actorShadow = true,
 			side = 2,
+			actorShadow = true,
 			bgName = "bg_story_sainthelena2",
-			actorName = "？？？",
+			nameColor = "#ff5c5c",
 			dir = 1,
 			actor = 905010,
-			nameColor = "#ff5c5c",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "无尽的嘲讽，与唾骂。",
 			painting = {
@@ -831,13 +831,13 @@ return {
 			}
 		},
 		{
-			actorShadow = true,
 			side = 2,
+			actorShadow = true,
 			bgName = "bg_story_sainthelena2",
-			actorName = "？？？",
+			nameColor = "#ff5c5c",
 			dir = 1,
 			actor = 905010,
-			nameColor = "#ff5c5c",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "你为什么要冷静？",
 			painting = {
@@ -853,10 +853,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_sainthelena2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffa500",
 			actor = 805010,
+			nameColor = "#ffa500",
+			hidePaintObj = true,
 			say = "——闭嘴！",
 			painting = {
 				alpha = 0.3,
@@ -873,12 +873,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_story_sainthelena2",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰————————————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -924,13 +924,13 @@ return {
 			}
 		},
 		{
-			actorShadow = true,
 			side = 2,
+			actorShadow = true,
 			bgName = "bg_story_sainthelena2",
-			actorName = "？？？",
+			nameColor = "#ff5c5c",
 			dir = 1,
 			actor = 905010,
-			nameColor = "#ff5c5c",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "嗯？生气了？",
 			painting = {
@@ -943,13 +943,13 @@ return {
 			}
 		},
 		{
-			actorShadow = true,
 			side = 2,
+			actorShadow = true,
 			bgName = "bg_story_sainthelena2",
-			actorName = "？？？",
+			nameColor = "#ff5c5c",
 			dir = 1,
 			actor = 905010,
-			nameColor = "#ff5c5c",
+			actorName = "？？？",
 			hidePaintObj = true,
 			say = "就是这种感觉，接受自己的愤怒吧！",
 			painting = {
@@ -965,10 +965,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_sainthelena2",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#ffa500",
 			actor = 805010,
+			nameColor = "#ffa500",
+			hidePaintObj = true,
 			say = "我、说、闭、嘴————",
 			painting = {
 				alpha = 0.3,
@@ -991,18 +991,18 @@ return {
 			}
 		},
 		{
-			dialogueBgAlpha = 0.6,
+			stopbgm = true,
 			side = 2,
 			bgName = "bg_firedust_5",
-			nameColor = "#A9F548FF",
 			bgmDelay = 2,
+			dialogueBgAlpha = 0.6,
 			bgm = "theme-vichy-church",
-			stopbgm = true,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "黑色的太阳，正静静燃烧着。",
 			flashout = {
-				black = true,
 				dur = 0.15,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -1027,9 +1027,9 @@ return {
 					name = "speed"
 				},
 				{
-					active = true,
+					interlayer = 1001,
 					name = "yuanzhou_juqing01",
-					interlayer = 1001
+					active = true
 				}
 			},
 			typewriter = {
@@ -1062,18 +1062,18 @@ return {
 			}
 		},
 		{
-			dialogueBgAlpha = 0.6,
+			stopbgm = true,
 			side = 2,
 			bgName = "bg_story_sainthelena2",
-			nameColor = "#A9F548FF",
 			bgmDelay = 2,
+			dialogueBgAlpha = 0.6,
 			bgm = "theme-vichy-revelation",
-			stopbgm = true,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "转瞬即逝，黑色的太阳消失了。",
 			flashout = {
-				black = true,
 				dur = 0.15,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -1090,14 +1090,14 @@ return {
 			},
 			effects = {
 				{
-					active = false,
+					interlayer = 1001,
 					name = "yuanzhou_juqing01",
-					interlayer = 1001
+					active = false
 				},
 				{
-					active = true,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = true
 				}
 			},
 			typewriter = {
@@ -1106,8 +1106,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_sainthelena2",
 			hidePaintObj = true,
 			dialogueBgAlpha = 0.6,
@@ -1118,8 +1118,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_sainthelena2",
 			hidePaintObj = true,
 			dialogueBgAlpha = 0.6,
@@ -1168,8 +1168,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_sainthelena2",
 			hidePaintObj = true,
 			dialogueBgAlpha = 0.6,
@@ -1299,13 +1299,13 @@ return {
 			}
 		},
 		{
-			dialogueBgAlpha = 0.6,
-			side = 2,
 			bgName = "bg_story_sainthelena2",
-			hidePaintObj = true,
+			side = 2,
+			dialogueBgAlpha = 0.6,
 			nameColor = "#A9F548FF",
-			say = "轰————————————！",
 			soundeffect = "event:/battle/boom2",
+			hidePaintObj = true,
+			say = "轰————————————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -1351,8 +1351,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_sainthelena2",
 			hidePaintObj = true,
 			dialogueBgAlpha = 0.6,

@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_155",
-			say = "乌尔斯普（Ursprung）村——意为起源之村。",
 			bgm = "story-mmorpg",
+			say = "乌尔斯普（Ursprung）村——意为起源之村。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_155",
 			say = "作为离开无尽树海后，顺着道路而来的冒险者能见到的第一个村子。",
 			typewriter = {
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_155",
 			say = "其命名无疑是十分恰当的。",
 			typewriter = {
@@ -90,11 +90,11 @@ return {
 			}
 		},
 		{
-			actor = 101491,
 			side = 2,
 			bgName = "star_level_bg_155",
 			factiontag = "乌尔斯普村村长",
 			dir = 1,
+			actor = 101491,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "可是魔王军的进攻正日益频繁，前线战局紧张。",
@@ -127,11 +127,11 @@ return {
 			}
 		},
 		{
-			actor = 101491,
 			side = 2,
 			bgName = "star_level_bg_155",
 			factiontag = "乌尔斯普村村长",
 			dir = 1,
+			actor = 101491,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "村里的年轻人也被征召的差不多，只留下了老朽这样的老人家守着村子。",
@@ -214,11 +214,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_155",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "…………",
@@ -232,11 +232,11 @@ return {
 			}
 		},
 		{
-			actor = 101491,
 			side = 2,
 			bgName = "star_level_bg_155",
 			factiontag = "乌尔斯普村村长",
 			dir = 1,
+			actor = 101491,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "怎么了，各位冒险者，你们已经收到新任务了吧，怎么还不走呢？",
@@ -250,11 +250,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_155",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我支线任务呢……？",
@@ -280,11 +280,11 @@ return {
 			}
 		},
 		{
-			actor = 202341,
 			side = 2,
 			bgName = "star_level_bg_155",
 			factiontag = "神官",
 			dir = 1,
+			actor = 202341,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "该不会是支线任务都还没做好吧？",
@@ -317,11 +317,11 @@ return {
 			}
 		},
 		{
-			actor = 101491,
 			side = 2,
 			bgName = "star_level_bg_155",
 			factiontag = "乌尔斯普村村长",
 			dir = 1,
+			actor = 101491,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……好了好了，村子真的没有隐藏任务也没有隐藏道具，你们快走吧。",
@@ -335,11 +335,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_155",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "喂……这就开始赶人了么？！",
@@ -353,11 +353,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_155",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "好歹我们也是勇者小队，给我放尊重点啊！",
@@ -371,8 +371,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -381,11 +381,11 @@ return {
 			}
 		},
 		{
-			actor = 101491,
 			side = 2,
 			bgName = "star_level_bg_155",
 			factiontag = "乌尔斯普村村长",
 			dir = 1,
+			actor = 101491,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你们这种勇者小队，以前多的时候老朽一天能看到十几队呢……",
@@ -399,11 +399,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_155",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "啧，看到这把传说中的勇者之剑了么，持有此剑，就表示抚顺才是整个王国里独一无二的最厉害的勇者！",
@@ -436,11 +436,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_155",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "可恶……区区一个NPC，你这是什么态度！看我教训一下你！",
@@ -454,11 +454,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_155",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……咦，等等，无法被攻击？！",
@@ -510,11 +510,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_155",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你……好好好，你个布里斯托尔……",
@@ -528,11 +528,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_155",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我们去王都，我们去王都就好了吧！",
@@ -548,10 +548,10 @@ return {
 		{
 			portrait = 101491,
 			side = 2,
-			bgName = "star_level_bg_155",
 			factiontag = "乌尔斯普村村长",
 			dir = 1,
 			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_155",
 			actorName = "布里斯托尔",
 			say = "一路顺风，勇敢的冒险者们~",
 			painting = {
@@ -563,17 +563,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0

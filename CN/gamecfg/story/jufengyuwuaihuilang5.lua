@@ -4,20 +4,20 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_504",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "座舰驶入海雾后，周围的能见度迅速下降。",
+			bgName = "star_level_bg_504",
 			bgm = "theme-fogsea",
+			say = "座舰驶入海雾后，周围的能见度迅速下降。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -25,8 +25,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "幽灵船来来回回，和平地接近，和平地驶过。",
@@ -36,8 +36,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "一直警惕的袭击虽未出现，但是，还是有些渗人就是了。",
@@ -50,10 +50,10 @@ return {
 			portrait = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			actorName = "？？？？？",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "？？？？？",
+			hidePaintObj = true,
 			say = "救命——",
 			typewriter = {
 				speed = 0.05,
@@ -64,10 +64,10 @@ return {
 			portrait = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			actorName = "？？？？？",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "？？？？？",
+			hidePaintObj = true,
 			say = "救命啊——",
 			typewriter = {
 				speed = 0.05,
@@ -123,10 +123,10 @@ return {
 			portrait = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			actorName = "？？？？？",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "？？？？？",
+			hidePaintObj = true,
 			say = "有没有人——啊——救命啊——",
 			typewriter = {
 				speed = 0.05,
@@ -137,10 +137,10 @@ return {
 			portrait = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			actorName = "？？？？？",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "？？？？？",
+			hidePaintObj = true,
 			say = "好可怕啊——",
 			typewriter = {
 				speed = 0.05,
@@ -220,28 +220,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "theme-crownpolis",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "一番忙碌后——",
-			bgm = "theme-crownpolis",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -264,11 +264,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "你是想说来自王座城邦，对吧？",
@@ -313,11 +313,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "王座城邦",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那……那倒好像没有……",
@@ -327,11 +327,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "对吧？我看你也不像嘛。",
@@ -429,11 +429,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "王座城邦",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哎呀~先别说这个话题了！我仔细想了想，或许还真有一个线索能分享哦。",
@@ -443,11 +443,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "王座城邦",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "在我离开王宫之前，见到了一批来自繁星城邦的最高规格使节团。",
@@ -487,11 +487,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "繁星城邦的警告……？这倒是个新消息。",
@@ -516,12 +516,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_504",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "砰————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -567,8 +567,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "谈话间，座舰右舷所对的迷雾突然被撕开了一道口子。",
@@ -581,10 +581,10 @@ return {
 			portrait = 9600180,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			actorName = "铁角号",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "铁角号",
+			hidePaintObj = true,
 			say = "雷伊尔·贝小姐，现在情况很危险。",
 			typewriter = {
 				speed = 0.05,
@@ -595,10 +595,10 @@ return {
 			portrait = 9600180,
 			side = 2,
 			bgName = "star_level_bg_504",
-			hidePaintObj = true,
+			actorName = "铁角号",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "铁角号",
+			hidePaintObj = true,
 			say = "请不要再逃了，快跟我回去吧。",
 			typewriter = {
 				speed = 0.05,
@@ -606,8 +606,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "挥舞着巨镰的少女一面切开迷雾，一面向着伟大的皇家财富号笔直冲来。",
@@ -636,9 +636,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_504",
 			portrait = "zhihuiguan",
-			actorName = "指挥官&皇家财富号",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "指挥官&皇家财富号",
 			hidePaintObj = true,
 			say = "来找你的人？\n又一个不带座舰的？",
 			typewriter = {
@@ -680,9 +680,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_504",
 			portrait = "zhihuiguan",
-			actorName = "指挥官&皇家财富号",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "指挥官&皇家财富号",
 			hidePaintObj = true,
 			say = "现在是吐槽座舰的时候么？\n出门带座舰真的很重要啊？",
 			typewriter = {
@@ -705,11 +705,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "好——",
@@ -719,28 +719,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_504",
+			bgm = "story-temepest-1",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "又一番忙碌后——",
-			bgm = "story-temepest-1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -748,11 +748,11 @@ return {
 			}
 		},
 		{
-			actor = 9600180,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "云墙守卫",
 			dir = 1,
+			actor = 9600180,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "飓风船团的团长与指挥官，感谢二位的协助。",
@@ -837,8 +837,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "铁角号一边说着，一边拉着无效挣扎的雷伊尔·贝号寻找起跳船的位置来。",
@@ -878,11 +878,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不不不——我的意思是，你们补给也没有，座舰也没有，航线也不知道——然后这就要走了？",
@@ -895,11 +895,11 @@ return {
 			expression = 3,
 			side = 0,
 			bgName = "star_level_bg_504",
-			actor = 9600210,
-			dir = 1,
-			actorName = "雷伊尔·贝号&铁角号",
 			hideOther = true,
+			dir = 1,
 			nameColor = "#A9F548FF",
+			actor = 9600210,
+			actorName = "雷伊尔·贝号&铁角号",
 			hidePaintObj = true,
 			say = "……\n…………",
 			typewriter = {
@@ -970,8 +970,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_504",
 			hidePaintObj = true,
 			say = "皇家财富号突然露出殷勤的笑容，向着两位“宝贵”的乘客迎了上去。",
@@ -981,11 +981,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "王座城邦",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "这个数……是船票的价格吗？",
@@ -995,11 +995,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "没错~在这场奇异的冒险结束之前，在船上包吃包住的公道价格哦！",
@@ -1039,11 +1039,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "王座城邦",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……嗯？",
@@ -1173,11 +1173,11 @@ return {
 			}
 		},
 		{
-			actor = 9600210,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "王座城邦",
 			dir = 1,
+			actor = 9600210,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "知道了~！",
@@ -1262,11 +1262,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官跟我的组合——可是意外的强大哦~",
@@ -1276,11 +1276,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			side = 2,
 			bgName = "star_level_bg_504",
 			factiontag = "飓风船团",
 			dir = 1,
+			actor = 9600010,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "啊哈哈哈~大家坐稳扶好，我们继续向着雾海深处出发咯~！",

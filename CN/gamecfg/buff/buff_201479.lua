@@ -7,17 +7,17 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				target = "TargetSelf",
 				time = 0.5,
+				target = "TargetSelf",
 				skill_id = 201479
 			}
 		}
 	},
 	{},
 	{},
-	init_effect = "",
-	name = "2025优米雅联动 剧情战 我方单位召唤",
 	time = 5,
+	name = "2025优米雅联动 剧情战 我方单位召唤",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

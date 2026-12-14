@@ -294,14 +294,14 @@ return {
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "blue",
+	name = "",
+	init_effect = "",
+	id = 151354,
 	picture = "",
 	desc = "护盾",
 	stack = 1,
-	id = 151354,
+	color = "blue",
 	icon = 151350,
 	last_effect = "Shield"
 }

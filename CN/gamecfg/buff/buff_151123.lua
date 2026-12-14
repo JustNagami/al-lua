@@ -6,12 +6,12 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				minTargetNumber = 1,
-				quota = 1,
+				skill_id = 151121,
 				time = 5,
-				target = "TargetSelf",
+				minTargetNumber = 1,
 				hpUpperBound = 0.9,
-				skill_id = 151121,
+				quota = 1,
+				target = "TargetSelf",
 				check_target = {
 					"TargetAllHelp"
 				}
@@ -23,12 +23,12 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				minTargetNumber = 1,
-				quota = 1,
+				skill_id = 151121,
 				time = 5,
-				target = "TargetSelf",
+				minTargetNumber = 1,
 				hpUpperBound = 0.8,
-				skill_id = 151121,
+				quota = 1,
+				target = "TargetSelf",
 				check_target = {
 					"TargetAllHelp"
 				}
@@ -40,12 +40,12 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
-				minTargetNumber = 1,
-				quota = 1,
-				time = 5,
-				target = "TargetSelf",
-				hpUpperBound = 0.7,
 				skill_id = 151121,
+				time = 5,
+				minTargetNumber = 1,
+				hpUpperBound = 0.7,
+				quota = 1,
+				target = "TargetSelf",
 				check_target = {
 					"TargetAllHelp"
 				}
@@ -62,14 +62,14 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "",
 	time = 6,
-	color = "blue",
+	name = "",
+	init_effect = "",
+	id = 151123,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151123,
+	color = "blue",
 	icon = 151120,
 	last_effect = ""
 }

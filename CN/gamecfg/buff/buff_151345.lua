@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "torpedoPower",
-				number = 2000
+				number = 2000,
+				attr = "torpedoPower"
 			}
 		},
 		{
@@ -38,8 +38,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 2000
+					number = 2000,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -63,8 +63,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 2330
+					number = 2330,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -88,8 +88,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 2660
+					number = 2660,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -113,8 +113,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 2990
+					number = 2990,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -138,8 +138,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 3320
+					number = 3320,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -163,8 +163,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 3650
+					number = 3650,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -188,8 +188,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 3980
+					number = 3980,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -213,8 +213,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 4310
+					number = 4310,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -238,8 +238,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 4640
+					number = 4640,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -263,8 +263,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "torpedoPower",
-					number = 5000
+					number = 5000,
+					attr = "torpedoPower"
 				}
 			},
 			{
@@ -279,14 +279,14 @@ return {
 			}
 		}
 	},
-	time = 15,
 	name = "",
 	init_effect = "jinengchufared",
-	color = "red",
+	id = 151345,
+	time = 15,
 	picture = "",
 	desc = "提高雷击属性",
 	stack = 1,
-	id = 151345,
+	color = "red",
 	icon = 151340,
 	last_effect = ""
 }

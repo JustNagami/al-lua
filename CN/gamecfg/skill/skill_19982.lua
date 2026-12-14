@@ -2,10 +2,10 @@ return {
 	uiEffect = "",
 	name = "",
 	cd = 0,
-	painting = 0,
-	id = 19982,
 	picture = "0",
 	desc = "",
+	painting = 0,
+	id = 19982,
 	aniEffect = {
 		effect = "jineng",
 		offset = {

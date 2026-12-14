@@ -9,8 +9,8 @@ return {
 					delay = 0,
 					spawnData = {
 						deadFX = "bomb_unknownV",
-						monsterTemplateID = 16734901,
 						sickness = 0.1,
+						monsterTemplateID = 16734901,
 						corrdinate = {
 							-15,
 							0,
@@ -30,8 +30,8 @@ return {
 					delay = 0,
 					spawnData = {
 						deadFX = "bomb_unknownV",
-						monsterTemplateID = 16734901,
 						sickness = 0.1,
+						monsterTemplateID = 16734901,
 						corrdinate = {
 							-15,
 							0,
@@ -51,8 +51,8 @@ return {
 					delay = 1,
 					spawnData = {
 						deadFX = "bomb_unknownV",
-						monsterTemplateID = 16734901,
 						sickness = 0.1,
+						monsterTemplateID = 16734901,
 						corrdinate = {
 							-10,
 							0,
@@ -72,8 +72,8 @@ return {
 					delay = 1,
 					spawnData = {
 						deadFX = "bomb_unknownV",
-						monsterTemplateID = 16734901,
 						sickness = 0.1,
+						monsterTemplateID = 16734901,
 						corrdinate = {
 							-10,
 							0,
@@ -97,8 +97,8 @@ return {
 					delay = 0,
 					spawnData = {
 						deadFX = "bomb_unknownV",
-						monsterTemplateID = 16734902,
 						sickness = 0.1,
+						monsterTemplateID = 16734902,
 						corrdinate = {
 							-15,
 							0,
@@ -118,8 +118,8 @@ return {
 					delay = 0,
 					spawnData = {
 						deadFX = "bomb_unknownV",
-						monsterTemplateID = 16734902,
 						sickness = 0.1,
+						monsterTemplateID = 16734902,
 						corrdinate = {
 							-15,
 							0,
@@ -139,8 +139,8 @@ return {
 					delay = 1,
 					spawnData = {
 						deadFX = "bomb_unknownV",
-						monsterTemplateID = 16734902,
 						sickness = 0.1,
+						monsterTemplateID = 16734902,
 						corrdinate = {
 							-10,
 							0,
@@ -160,8 +160,8 @@ return {
 					delay = 1,
 					spawnData = {
 						deadFX = "bomb_unknownV",
-						monsterTemplateID = 16734902,
 						sickness = 0.1,
+						monsterTemplateID = 16734902,
 						corrdinate = {
 							-10,
 							0,
@@ -185,8 +185,8 @@ return {
 					delay = 0,
 					spawnData = {
 						deadFX = "bomb_unknownV",
-						monsterTemplateID = 16734903,
 						sickness = 0.1,
+						monsterTemplateID = 16734903,
 						corrdinate = {
 							-15,
 							0,
@@ -206,8 +206,8 @@ return {
 					delay = 0,
 					spawnData = {
 						deadFX = "bomb_unknownV",
-						monsterTemplateID = 16734903,
 						sickness = 0.1,
+						monsterTemplateID = 16734903,
 						corrdinate = {
 							-15,
 							0,
@@ -227,8 +227,8 @@ return {
 					delay = 1,
 					spawnData = {
 						deadFX = "bomb_unknownV",
-						monsterTemplateID = 16734903,
 						sickness = 0.1,
+						monsterTemplateID = 16734903,
 						corrdinate = {
 							-10,
 							0,
@@ -248,8 +248,8 @@ return {
 					delay = 1,
 					spawnData = {
 						deadFX = "bomb_unknownV",
-						monsterTemplateID = 16734903,
 						sickness = 0.1,
+						monsterTemplateID = 16734903,
 						corrdinate = {
 							-10,
 							0,
@@ -273,8 +273,8 @@ return {
 					delay = 0,
 					spawnData = {
 						deadFX = "bomb_unknownV",
-						monsterTemplateID = 16734904,
 						sickness = 0.1,
+						monsterTemplateID = 16734904,
 						corrdinate = {
 							-15,
 							0,
@@ -294,8 +294,8 @@ return {
 					delay = 0,
 					spawnData = {
 						deadFX = "bomb_unknownV",
-						monsterTemplateID = 16734904,
 						sickness = 0.1,
+						monsterTemplateID = 16734904,
 						corrdinate = {
 							-15,
 							0,
@@ -315,8 +315,8 @@ return {
 					delay = 1,
 					spawnData = {
 						deadFX = "bomb_unknownV",
-						monsterTemplateID = 16734904,
 						sickness = 0.1,
+						monsterTemplateID = 16734904,
 						corrdinate = {
 							-10,
 							0,
@@ -336,8 +336,8 @@ return {
 					delay = 1,
 					spawnData = {
 						deadFX = "bomb_unknownV",
-						monsterTemplateID = 16734904,
 						sickness = 0.1,
+						monsterTemplateID = 16734904,
 						corrdinate = {
 							-10,
 							0,
@@ -361,8 +361,8 @@ return {
 					delay = 0,
 					spawnData = {
 						deadFX = "bomb_unknownV",
-						monsterTemplateID = 16734905,
 						sickness = 0.1,
+						monsterTemplateID = 16734905,
 						corrdinate = {
 							-15,
 							0,
@@ -382,8 +382,8 @@ return {
 					delay = 0,
 					spawnData = {
 						deadFX = "bomb_unknownV",
-						monsterTemplateID = 16734905,
 						sickness = 0.1,
+						monsterTemplateID = 16734905,
 						corrdinate = {
 							-15,
 							0,
@@ -403,8 +403,8 @@ return {
 					delay = 1,
 					spawnData = {
 						deadFX = "bomb_unknownV",
-						monsterTemplateID = 16734905,
 						sickness = 0.1,
+						monsterTemplateID = 16734905,
 						corrdinate = {
 							-10,
 							0,
@@ -424,8 +424,8 @@ return {
 					delay = 1,
 					spawnData = {
 						deadFX = "bomb_unknownV",
-						monsterTemplateID = 16734905,
 						sickness = 0.1,
+						monsterTemplateID = 16734905,
 						corrdinate = {
 							-10,
 							0,
@@ -443,9 +443,9 @@ return {
 	uiEffect = "",
 	name = "2025狮UR活动 第二类拟态物 航母精英 召唤自爆",
 	cd = 0,
-	painting = 0,
-	id = 201377,
 	picture = "0",
 	aniEffect = "",
-	desc = ""
+	desc = "",
+	painting = 0,
+	id = 201377
 }

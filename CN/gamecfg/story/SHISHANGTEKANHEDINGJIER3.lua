@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "SHISHANGTEKANHEDINGJIER3",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "SHISHANGTEKANHEDINGJIER3",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"港区时尚特刊：合订集[2]\n\n<size=45>冰雪公主</size>",
@@ -17,14 +17,14 @@ return {
 			}
 		},
 		{
-			live2d = "mission_complete",
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_153",
 			dir = 1,
 			bgm = "story-richang-8",
 			actor = 299033,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "mission_complete",
 			say = "啦~啦啦~哼♪",
 			painting = {
 				alpha = 0.3,
@@ -36,11 +36,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "清晨的~柴郡♪~雪中的~柴郡♪~满怀期待的~柴郡♪",
@@ -54,11 +54,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "都在~等待着亲爱的♪",
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_153",
 			hidePaintObj = true,
 			say = "顺着积雪与歌声在林中穿行。",
@@ -83,8 +83,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_153",
 			hidePaintObj = true,
 			say = "前方等待着我的，是一位如雪中精灵般的公主。",
@@ -94,11 +94,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			live2d = "headtouch",
 			say = "发现亲爱的了！",
@@ -112,11 +112,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "这边！这边——！",
@@ -130,11 +130,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "太慢啦，还是我跑去亲爱的身边吧！",
@@ -154,11 +154,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
-			side = 2,
-			bgName = "star_level_bg_153",
 			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_153",
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			live2d = "touch",
 			say = "公主……嗯！公主！亲爱的真是越来越会说话了呢！",
@@ -171,17 +171,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -189,11 +189,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "柴郡是属于亲爱的一个人的公主哦~",
@@ -207,11 +207,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			live2d = "main3",
 			say = "书上的故事说，这种时候只要……",
@@ -225,11 +225,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "唔……把手伸出来，然后亲爱的就会……",
@@ -243,11 +243,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "欸，好麻烦！",
@@ -261,11 +261,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "还是柴郡主动些好啦！",
@@ -279,11 +279,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			live2d = true,
 			withoutActorName = true,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "华丽的裙子与厚实的积雪都无法限制柴郡的活力，她就这样贴了过来。",
@@ -293,11 +293,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			live2d = "headtouch",
 			say = "亲爱的，想不想骑马？",
@@ -311,11 +311,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "骑上马，一起在清晨的林中漫步……还有什么比这更开心的事呢~",
@@ -347,11 +347,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "没关系，我只需要像这样——",
@@ -365,11 +365,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			live2d = "touch2",
 			say = "从后面紧紧抱住亲爱的就可以啦！",
@@ -383,11 +383,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "唔……不过也对呢……地上已经有了结冰，骑马还是太危险了。",
@@ -401,11 +401,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "我想想哦！",
@@ -419,11 +419,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "唔~~~~~~~~~~！",
@@ -437,11 +437,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			live2d = true,
 			withoutActorName = true,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "柴郡的双手越抱越紧，从身后推着我一同缓步前行。",
@@ -451,11 +451,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			live2d = "expedition",
 			say = "嗯！不骑马也没关系！",
@@ -469,11 +469,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "我们就这样散步吧！",
@@ -487,11 +487,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			live2d = true,
 			withoutActorName = true,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我看向一旁的马儿，它正悠闲地踱着步子，似乎在寻找积雪掩盖下的野草。",
@@ -501,11 +501,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			live2d = true,
 			withoutActorName = true,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "我又看向柴郡，恰巧迎上她的灿烂笑容。",
@@ -515,11 +515,11 @@ return {
 			}
 		},
 		{
-			actor = 299033,
+			live2d = true,
 			side = 2,
 			bgName = "star_level_bg_153",
-			live2d = true,
 			withoutActorName = true,
+			actor = 299033,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "虽然有些难以迈步，不过……再多陪陪这位可爱的公主吧——",

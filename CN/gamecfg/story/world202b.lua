@@ -1,15 +1,15 @@
 return {
-	id = "WORLD202B",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD202B",
 	fadein = 1.5,
 	scripts = {
 		{
-			dir = 1,
-			side = 2,
-			bgm = "story-french1",
 			say = "NA海域东北·皇家主力舰队",
+			side = 2,
+			dir = 1,
+			bgm = "story-french1",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -95,8 +95,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			nameColor = "#a9f548",
 			dir = 1,
 			say = "嘀——————",
@@ -113,8 +113,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202190,
 			dir = 1,
+			actor = 202190,
 			say = "胡德小姐，LD司令部刚刚收到了一份紧急求救信号，然后与发送信号的舰队失去了联络。",
 			typewriter = {
 				speed = 0.05,
@@ -129,8 +129,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202190,
 			dir = 1,
+			actor = 202190,
 			say = "司令部推测信号可能是由一支友方侦察舰队发出的，但目前还没查明具体是哪支舰队————",
 			typewriter = {
 				speed = 0.05,
@@ -145,8 +145,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202190,
 			dir = 1,
+			actor = 202190,
 			say = "情况紧急，下面将求救信号的坐标发送给您，请您立刻安排救援行动。",
 			typewriter = {
 				speed = 0.05,
@@ -161,8 +161,8 @@ return {
 			paintingNoise = false,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 204030,
 			dir = 1,
+			actor = 204030,
 			say = "这个位置是......奇怪，我没有派遣任何舰队过去啊。这种时候也不可能有民间船队...",
 			typewriter = {
 				speed = 0.05,
@@ -192,8 +192,8 @@ return {
 			paintingNoise = true,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 202190,
 			dir = 1,
+			actor = 202190,
 			say = "好的，我这就去安排核实，纽卡斯尔通讯结束。",
 			typewriter = {
 				speed = 0.05,
@@ -208,8 +208,8 @@ return {
 			paintingNoise = false,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205070,
 			dir = 1,
+			actor = 205070,
 			say = "此处海域，似乎并非白鹰舰队的作战区域，为何会有她们的舰队在此遇难？",
 			typewriter = {
 				speed = 0.05,
@@ -269,8 +269,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 207050,
 			dir = 1,
+			actor = 207050,
 			say = "虽然速度会稍微慢一些，稳妥起见，胡德，让我带领一部分主力舰队前去支援吧。",
 			typewriter = {
 				speed = 0.05,
@@ -285,8 +285,8 @@ return {
 			expression = 1,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 205060,
 			dir = 1,
+			actor = 205060,
 			say = "中部区域情况复杂，随时有在镜面海域中遭遇塞壬伏击的危险，我愿意护送可畏一同前往。",
 			typewriter = {
 				speed = 0.05,

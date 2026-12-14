@@ -1,20 +1,20 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN5",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN5",
 	fadein = 1.5,
 	scripts = {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
+			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_156",
 			bgm = "theme-highseasfleet-reborn",
 			actor = 9600010,
-			nameColor = "#A9F548FF",
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "调查员？您身体不舒服吗？我带您去接待室休息吧？",
 			typewriter = {
@@ -22,17 +22,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -63,13 +63,13 @@ return {
 			}
 		},
 		{
-			actorName = "古堡女仆长",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
 			optionFlag = 1,
 			actor = 9600010,
-			nameColor = "#A9F548FF",
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "是不是因为刚才淋了雨感冒了？还请随我去接待室吧，那里有壁炉，能暖暖身子。",
 			typewriter = {
@@ -91,13 +91,13 @@ return {
 			}
 		},
 		{
-			actorName = "古堡女仆长",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
 			optionFlag = 2,
 			actor = 9600010,
-			nameColor = "#A9F548FF",
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "您的脸色看起来不太好，是不是感冒了？还请随我去接待室吧，那里有壁炉，能暖暖身子。",
 			typewriter = {
@@ -110,9 +110,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "不然主人会以为我们怠慢了客人。",
 			typewriter = {
@@ -173,9 +173,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "可是……",
 			typewriter = {
@@ -416,11 +416,11 @@ return {
 			}
 		},
 		{
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "可爱迷人的反派角色",
-			side = 2,
+			actor = 9600010,
 			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "调查员，您要是不想去接待室，也可以在这里休息。大厅目前正在打扫，暂时不便待客。",
@@ -493,11 +493,11 @@ return {
 		{
 			portrait = 502070,
 			side = 2,
+			actorName = "文学少女KP",
 			bgName = "star_level_bg_156",
 			factiontag = "子曰：",
-			nameColor = "#FF9B93",
 			bgm = "story-oldcastle-carnival",
-			actorName = "文学少女KP",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "然后——你进入了大厅。",
 			typewriter = {
@@ -505,17 +505,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -569,9 +569,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "子曰：",
-			nameColor = "#FF9B93",
-			soundeffect = "event:/ui/shuaimen",
 			actorName = "文学少女KP",
+			soundeffect = "event:/ui/shuaimen",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "“嘭！”——大门在此时紧紧关闭。",
 			typewriter = {
@@ -647,8 +647,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -663,8 +663,8 @@ return {
 			bgName = "star_level_bg_159",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "嗯……所以我这是……",
 			bgm = "theme-ijndailymeeting",
+			say = "嗯……所以我这是……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -701,9 +701,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_159",
 			factiontag = "可爱迷人的反派角色",
-			actorName = "古堡女仆长",
-			actor = 9600010,
 			nameColor = "#A9F548FF",
+			actor = 9600010,
+			actorName = "古堡女仆长",
 			hidePaintObj = true,
 			say = "明明我都暗示了这边有危险呢。",
 			typewriter = {

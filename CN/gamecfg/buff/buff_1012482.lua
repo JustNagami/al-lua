@@ -15,8 +15,8 @@ return {
 			},
 			arg_list = {
 				group = 1012482,
-				attr = "perfectDodge",
-				number = 1
+				number = 1,
+				attr = "perfectDodge"
 			}
 		},
 		{
@@ -50,8 +50,8 @@ return {
 				},
 				arg_list = {
 					group = 1012482,
-					attr = "perfectDodge",
-					number = 1
+					number = 1,
+					attr = "perfectDodge"
 				}
 			},
 			{
@@ -86,8 +86,8 @@ return {
 				},
 				arg_list = {
 					group = 1012482,
-					attr = "perfectDodge",
-					number = 1
+					number = 1,
+					attr = "perfectDodge"
 				}
 			},
 			{
@@ -122,8 +122,8 @@ return {
 				},
 				arg_list = {
 					group = 1012482,
-					attr = "perfectDodge",
-					number = 1
+					number = 1,
+					attr = "perfectDodge"
 				}
 			},
 			{
@@ -158,8 +158,8 @@ return {
 				},
 				arg_list = {
 					group = 1012482,
-					attr = "perfectDodge",
-					number = 1
+					number = 1,
+					attr = "perfectDodge"
 				}
 			},
 			{
@@ -194,8 +194,8 @@ return {
 				},
 				arg_list = {
 					group = 1012482,
-					attr = "perfectDodge",
-					number = 1
+					number = 1,
+					attr = "perfectDodge"
 				}
 			},
 			{
@@ -230,8 +230,8 @@ return {
 				},
 				arg_list = {
 					group = 1012482,
-					attr = "perfectDodge",
-					number = 1
+					number = 1,
+					attr = "perfectDodge"
 				}
 			},
 			{
@@ -266,8 +266,8 @@ return {
 				},
 				arg_list = {
 					group = 1012482,
-					attr = "perfectDodge",
-					number = 1
+					number = 1,
+					attr = "perfectDodge"
 				}
 			},
 			{
@@ -302,8 +302,8 @@ return {
 				},
 				arg_list = {
 					group = 1012482,
-					attr = "perfectDodge",
-					number = 1
+					number = 1,
+					attr = "perfectDodge"
 				}
 			},
 			{
@@ -338,8 +338,8 @@ return {
 				},
 				arg_list = {
 					group = 1012482,
-					attr = "perfectDodge",
-					number = 1
+					number = 1,
+					attr = "perfectDodge"
 				}
 			},
 			{
@@ -374,8 +374,8 @@ return {
 				},
 				arg_list = {
 					group = 1012482,
-					attr = "perfectDodge",
-					number = 1
+					number = 1,
+					attr = "perfectDodge"
 				}
 			},
 			{
@@ -400,14 +400,14 @@ return {
 			}
 		}
 	},
-	time = 3,
 	name = "",
 	init_effect = "jinengchufablue",
-	color = "red",
+	id = 1012482,
+	time = 3,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1012482,
+	color = "red",
 	icon = 1012480,
 	last_effect = ""
 }

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "bg_zhedie_7",
+			bgm = "theme-aostelab",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "我们岛屿上前进着。明明沿着熟悉的路线行走，映入眼帘的却尽是陌生的画面。",
-			bgm = "theme-aostelab",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			say = "与上次来时相比，这里已经有了相当大的变化。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			say = "度假设施和悠闲的人群已然不在，取而代之的是无数高墙与警戒炮。",
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			say = "看来，曾经平和的伪装已经被彻底抛弃，现在，整座岛屿都成为了名副其实的军事重地。",
@@ -66,28 +66,28 @@ return {
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
 			bgName = "bg_zhedie_7",
+			bgm = "airRaidAlarm",
+			nameColor = "#5CE6FF",
 			hidePaintObj = true,
 			say = "（警报蜂鸣音）",
-			bgm = "airRaidAlarm",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -98,10 +98,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 803020,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "警报响起来了……有谁触发了安保系统么？",
 			painting = {
 				alpha = 0.3,
@@ -116,10 +116,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "不、不是阿尔萨斯哦！",
 			painting = {
 				alpha = 0.3,
@@ -131,8 +131,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -144,10 +144,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "没有任何人会误触警报，因为一路上所有的报警系统都被我处理掉了。",
 			painting = {
 				alpha = 0.3,
@@ -162,10 +162,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901050,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "呃……在什么时候处理掉的，我完全没看到啊！",
 			painting = {
 				alpha = 0.3,
@@ -180,10 +180,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901060,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "审判庭，好可怕……",
 			painting = {
 				alpha = 0.3,
@@ -195,8 +195,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -220,10 +220,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 805030,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "那究竟是……怎么回事？阿尔萨斯，无法理解现在的情况。",
 			painting = {
 				alpha = 0.3,
@@ -338,10 +338,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "其特点如你所说，就算在极近的距离下观察，也依然无法辨认其细节。",
 			painting = {
 				alpha = 0.3,
@@ -517,29 +517,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
-			nameColor = "#5CE6FF",
-			say = "前进阵线AO海域舰队，在此对萨默斯岛政府下达最后通牒。",
 			bgm = "battle-hightech",
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
+			say = "前进阵线AO海域舰队，在此对萨默斯岛政府下达最后通牒。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -547,8 +547,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -559,8 +559,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -571,8 +571,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -583,8 +583,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -595,8 +595,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -607,8 +607,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -619,8 +619,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -631,8 +631,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
@@ -643,28 +643,28 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
+			side = 2,
+			actor = 0,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "（这是……前进阵线正在下达最后通牒？他们打算用武力肃清这里吗？！）",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -735,10 +735,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "不知道！不记得了！不过我觉得肯定不是好事！而且是讨厌的事情！非常讨厌！",
 			painting = {
 				alpha = 0.3,
@@ -750,8 +750,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -782,10 +782,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "萨默斯岛，确实与皇家和白鹰都存在着非常独特的关系呢。",
 			painting = {
 				alpha = 0.3,
@@ -800,10 +800,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "不过只限制了三小时，在此期间需要交出人员……解除武装，还要炸毁实验室？",
 			painting = {
 				alpha = 0.3,
@@ -818,10 +818,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "就算萨默斯岛政府真想执行，时间也是远远不够的。",
 			painting = {
 				alpha = 0.3,
@@ -836,10 +836,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901050,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "所以……最后那边的意图就是想要付诸武力解决这件事啊。",
 			painting = {
 				alpha = 0.3,
@@ -851,13 +851,13 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
-			say = "滴——",
 			soundeffect = "event:/ui/noice",
+			say = "滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -867,10 +867,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "助手，我从监控里看到了你，你怎么还留在萨默斯啊？！",
 			painting = {
 				alpha = 0.3,
@@ -885,10 +885,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#FFC960",
 			actor = 9705040,
+			nameColor = "#FFC960",
+			hidePaintObj = true,
 			say = "这是……！",
 			painting = {
 				alpha = 0.3,
@@ -912,28 +912,28 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
+			side = 2,
+			actor = 0,
 			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "……安洁？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -944,10 +944,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "是我！奥斯塔都走了，你怎么还不走啊？！",
 			painting = {
 				alpha = 0.3,
@@ -974,10 +974,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "当然知道啊……这几天在媒体的聚焦下，全世界都讨论得沸沸扬扬呢。",
 			painting = {
 				alpha = 0.3,
@@ -992,10 +992,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "不过你相信么？安蒂克丝居然会失控暴走，甚至主动袭击路过的民用货船？",
 			painting = {
 				alpha = 0.3,
@@ -1034,10 +1034,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "呵……这哪里是什么报复行动，分明是阴谋的下一环罢了。",
 			painting = {
 				alpha = 0.3,
@@ -1052,10 +1052,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "一切都是前进阵线自导自演的……为的是给派遣舰队来萨默斯提供一个借口。",
 			painting = {
 				alpha = 0.3,
@@ -1070,10 +1070,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "其真正意图是……即将完工的「拉普拉斯妖」哦，助手。",
 			painting = {
 				alpha = 0.3,
@@ -1097,12 +1097,12 @@ return {
 			}
 		},
 		{
-			oldPhoto = true,
-			side = 2,
 			bgName = "bg_cccpv2_7",
-			hideRecordIco = true,
+			side = 2,
 			dir = 1,
 			bgm = "battle-executor-type1",
+			oldPhoto = true,
+			hideRecordIco = true,
 			actor = 900307,
 			nameColor = "#FEF15E",
 			hidePaintObj = true,
@@ -1116,17 +1116,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1134,8 +1134,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1153,8 +1153,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1172,22 +1172,22 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "？？？？",
+			side = 2,
 			bgName = "bg_cccpv2_7",
-			hidePaintObj = true,
-			nameColor = "#FEF15E",
 			oldPhoto = true,
-			say = "这些我们都明白，奥斯塔。在明白这些的基础之上我们提出了这项方案，并自愿执行。",
 			hideRecordIco = true,
+			nameColor = "#FEF15E",
+			hidePaintObj = true,
+			say = "这些我们都明白，奥斯塔。在明白这些的基础之上我们提出了这项方案，并自愿执行。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1205,8 +1205,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1224,8 +1224,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1243,8 +1243,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1262,8 +1262,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1281,8 +1281,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1300,8 +1300,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1319,8 +1319,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1338,8 +1338,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1357,8 +1357,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1376,8 +1376,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1395,8 +1395,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1414,8 +1414,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1433,8 +1433,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1452,8 +1452,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1471,8 +1471,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			oldPhoto = true,
+			side = 2,
 			bgName = "bg_cccpv2_7",
 			dir = 1,
 			hideRecordIco = true,
@@ -1490,29 +1490,29 @@ return {
 			}
 		},
 		{
-			actor = 0,
-			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
-			nameColor = "#5CE6FF",
-			say = "………………",
+			side = 2,
 			bgm = "story-commander-up",
+			actor = 0,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
+			say = "………………",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = false,
 				dur = 0.5,
+				black = false,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = false,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -1535,10 +1535,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "当然知道啦，他们的计划能进行得如此顺利，怎么少得了大洋联邦的故意放纵？",
 			painting = {
 				alpha = 0.3,
@@ -1553,10 +1553,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "大洋联邦就是在等前进阵线率先对萨默斯岛出手，然后将事件扩大化。这样，他们就不需要为了开战而承担主要责任了。",
 			painting = {
 				alpha = 0.3,
@@ -1583,10 +1583,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "开战，然后将其彻底抹除。",
 			painting = {
 				alpha = 0.3,
@@ -1601,10 +1601,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "毕竟有些人就是觉得，如果连时间都能为自己所掌控，那还有什么事是做不到的呢？",
 			painting = {
 				alpha = 0.3,
@@ -1633,10 +1633,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "不用担心，我和奥斯塔已经制定了计划。",
 			painting = {
 				alpha = 0.3,
@@ -1651,10 +1651,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "火炬会出面劫走拉普拉斯妖，在局面变得彻底无法挽回之前，让所有人都冷静一下。",
 			painting = {
 				alpha = 0.3,
@@ -1681,10 +1681,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900332,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "总之！萨默斯马上就要变成风暴的中心了，你快点离开那里！",
 			painting = {
 				alpha = 0.3,
@@ -1696,21 +1696,21 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			nameColor = "#5CE6FF",
-			say = "嘟——",
 			soundeffect = "event:/ui/noice",
+			say = "嘟——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#5CE6FF",
 			side = 2,
+			nameColor = "#5CE6FF",
 			bgName = "bg_zhedie_7",
 			hidePaintObj = true,
 			say = "通讯干净利落的中断了。",
@@ -1759,10 +1759,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "指挥官，刚才打来通讯的……是你的熟人么？",
 			painting = {
 				alpha = 0.3,
@@ -1789,10 +1789,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "你这位在记录中的熟人……会知道你的新通讯频道么？",
 			painting = {
 				alpha = 0.3,
@@ -1807,10 +1807,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "还记得么，这次任务为了隐秘行动，我们所有人都使用了审判庭内部的通讯器。指挥官，你也不例外。",
 			painting = {
 				alpha = 0.3,
@@ -1825,10 +1825,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 901070,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "我们作为原本不存在于这场记录之中的人，记录之中的人居然可以破解审判庭的通讯设备，然后再打过来么？",
 			painting = {
 				alpha = 0.3,
@@ -1855,10 +1855,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "不重要，这些都不重要！",
 			painting = {
 				alpha = 0.3,
@@ -1873,10 +1873,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "喂，神秘人助手！你听到安洁的话了么！快去安全的地方避难！",
 			painting = {
 				alpha = 0.3,
@@ -1888,8 +1888,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1913,10 +1913,10 @@ return {
 			expression = 10,
 			side = 2,
 			bgName = "bg_zhedie_7",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#5CE6FF",
 			actor = 900430,
+			nameColor = "#5CE6FF",
+			hidePaintObj = true,
 			say = "……他们的计划会出意外？你怎么知道？",
 			painting = {
 				alpha = 0.3,
@@ -1928,8 +1928,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

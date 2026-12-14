@@ -1,6 +1,6 @@
 return {
-	id = "ISLANDTALK10051",
 	mode = 9,
+	id = "ISLANDTALK10051",
 	map = {
 		{
 			100500,
@@ -19,10 +19,10 @@ return {
 	},
 	scripts = {
 		{
+			subName = "牧场管理员",
 			animation = "nod",
 			characterId = 100500,
 			say = "喂最新鲜的牧草产的奶才会格外好哦~这就是努力的回报！",
-			subName = "牧场管理员",
 			face2Face = {
 				{
 					0,

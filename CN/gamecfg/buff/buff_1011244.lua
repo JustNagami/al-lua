@@ -20,13 +20,13 @@ return {
 	{},
 	{},
 	{},
-	color = "red",
+	id = 1011244,
 	name = "",
 	time = 0,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 1011244,
+	color = "red",
 	icon = 11240,
 	last_effect = ""
 }

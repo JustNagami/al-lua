@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "",
 	time = 3,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 112141,
 	picture = "",
 	desc = "",
 	stack = 11,
-	id = 112141,
+	color = "red",
 	icon = 112110,
 	last_effect = "",
 	effect_list = {
@@ -27,8 +27,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				minTargetNumber = 1,
 				time = 0.1,
+				minTargetNumber = 1,
 				skill_id = 112141,
 				check_target = {
 					"TargetSelf",
@@ -46,8 +46,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				maxTargetNumber = 0,
 				time = 0.1,
+				maxTargetNumber = 0,
 				skill_id = 112145,
 				check_target = {
 					"TargetSelf",
@@ -65,8 +65,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				minTargetNumber = 1,
 				time = 0.2,
+				minTargetNumber = 1,
 				skill_id = 112141,
 				check_target = {
 					"TargetSelf",
@@ -84,8 +84,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				maxTargetNumber = 0,
 				time = 0.2,
+				maxTargetNumber = 0,
 				skill_id = 112145,
 				check_target = {
 					"TargetSelf",
@@ -103,8 +103,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 2.2,
 				stack_require = "<11",
+				time = 2.2,
 				skill_id = 112143
 			}
 		},
@@ -115,8 +115,8 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				time = 2.2,
 				stack_require = ">=11",
+				time = 2.2,
 				skill_id = 112144
 			}
 		},
@@ -127,10 +127,10 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				minTargetNumber = 1,
+				skill_id = 112141,
 				time = 0.3,
+				minTargetNumber = 1,
 				stack_require = ">=2",
-				skill_id = 112141,
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -147,10 +147,10 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				stack_require = ">=2",
+				skill_id = 112145,
 				time = 0.3,
 				maxTargetNumber = 0,
-				skill_id = 112145,
+				stack_require = ">=2",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -167,10 +167,10 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				minTargetNumber = 1,
+				skill_id = 112141,
 				time = 0.4,
+				minTargetNumber = 1,
 				stack_require = ">=3",
-				skill_id = 112141,
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -187,10 +187,10 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				stack_require = ">=3",
+				skill_id = 112145,
 				time = 0.4,
 				maxTargetNumber = 0,
-				skill_id = 112145,
+				stack_require = ">=3",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -207,10 +207,10 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				minTargetNumber = 1,
+				skill_id = 112141,
 				time = 0.5,
+				minTargetNumber = 1,
 				stack_require = ">=4",
-				skill_id = 112141,
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -227,10 +227,10 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				stack_require = ">=4",
+				skill_id = 112145,
 				time = 0.5,
 				maxTargetNumber = 0,
-				skill_id = 112145,
+				stack_require = ">=4",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -247,10 +247,10 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				minTargetNumber = 1,
+				skill_id = 112141,
 				time = 0.6,
+				minTargetNumber = 1,
 				stack_require = ">=5",
-				skill_id = 112141,
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -267,10 +267,10 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				stack_require = ">=5",
+				skill_id = 112145,
 				time = 0.6,
 				maxTargetNumber = 0,
-				skill_id = 112145,
+				stack_require = ">=5",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -287,10 +287,10 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				minTargetNumber = 1,
+				skill_id = 112141,
 				time = 0.7,
+				minTargetNumber = 1,
 				stack_require = ">=6",
-				skill_id = 112141,
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -307,10 +307,10 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				stack_require = ">=6",
+				skill_id = 112145,
 				time = 0.7,
 				maxTargetNumber = 0,
-				skill_id = 112145,
+				stack_require = ">=6",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -327,10 +327,10 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				minTargetNumber = 1,
+				skill_id = 112141,
 				time = 0.8,
+				minTargetNumber = 1,
 				stack_require = ">=7",
-				skill_id = 112141,
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -347,10 +347,10 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				stack_require = ">=7",
+				skill_id = 112145,
 				time = 0.8,
 				maxTargetNumber = 0,
-				skill_id = 112145,
+				stack_require = ">=7",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -367,10 +367,10 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				minTargetNumber = 1,
+				skill_id = 112141,
 				time = 0.9,
+				minTargetNumber = 1,
 				stack_require = ">=8",
-				skill_id = 112141,
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -387,10 +387,10 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				stack_require = ">=8",
+				skill_id = 112145,
 				time = 0.9,
 				maxTargetNumber = 0,
-				skill_id = 112145,
+				stack_require = ">=8",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -407,10 +407,10 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				minTargetNumber = 1,
-				time = 1,
-				stack_require = ">=9",
 				skill_id = 112141,
+				time = 1,
+				minTargetNumber = 1,
+				stack_require = ">=9",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -427,10 +427,10 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				stack_require = ">=9",
+				skill_id = 112145,
 				time = 1,
 				maxTargetNumber = 0,
-				skill_id = 112145,
+				stack_require = ">=9",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -447,10 +447,10 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				minTargetNumber = 1,
-				time = 1.1,
-				stack_require = ">=10",
 				skill_id = 112141,
+				time = 1.1,
+				minTargetNumber = 1,
+				stack_require = ">=10",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"
@@ -467,10 +467,10 @@ return {
 			},
 			arg_list = {
 				quota = 1,
-				stack_require = ">=10",
+				skill_id = 112145,
 				time = 1.1,
 				maxTargetNumber = 0,
-				skill_id = 112145,
+				stack_require = ">=10",
 				check_target = {
 					"TargetSelf",
 					"TargetShipTag"

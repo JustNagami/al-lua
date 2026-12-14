@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			mode = 1,
 			stopbgm = true,
+			mode = 1,
 			asideType = 1,
 			sequence = {
 				{
@@ -18,19 +18,19 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_666",
-			say = "我靠近售票处，却发现光影迷离的马戏团内空无一人。",
 			bgm = "theme-magicalnight-mystic",
+			say = "我靠近售票处，却发现光影迷离的马戏团内空无一人。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -38,8 +38,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_666",
 			say = "下意识回头想要咨询时，却发现将我带来的少女们已经消失不见。",
 			typewriter = {
@@ -76,9 +76,9 @@ return {
 		{
 			expression = 3,
 			side = 2,
-			bgName = "star_level_bg_665",
 			factiontag = "？？",
 			dir = 1,
+			bgName = "star_level_bg_665",
 			actor = 818011,
 			nameColor = "#A9F548FF",
 			live2d = "login",
@@ -88,17 +88,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -141,10 +141,10 @@ return {
 			bgName = "star_level_bg_665",
 			factiontag = "普通上班族",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 818011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "小心！",
 			typewriter = {
@@ -213,11 +213,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "？？",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "呵呵~这种开场方式，是不是比普通的“欢迎光临”要有趣多了？",
@@ -292,10 +292,10 @@ return {
 			bgName = "star_level_bg_665",
 			factiontag = "普通上班族",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 818011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "……什么？",
 			typewriter = {
@@ -384,10 +384,10 @@ return {
 			bgName = "star_level_bg_665",
 			factiontag = "普通上班族",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 818011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "但我还没有买门票……",
 			typewriter = {
@@ -401,10 +401,10 @@ return {
 			bgName = "star_level_bg_665",
 			factiontag = "普通上班族",
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 818011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "说起来，为什么我家门口的空地上会突然出现一个马戏团……你们有演出许可证吗？",
 			typewriter = {
@@ -413,11 +413,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "？？",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "客人开始较真了呢，呵呵呵~",
@@ -442,14 +442,14 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_665",
-			live2d = true,
 			withoutActorName = true,
-			nameColor = "#A9F548FF",
-			say = "她靠近一步，伸手在我的胸前轻画了个圈。",
 			hideRecordIco = true,
+			actor = 818011,
+			nameColor = "#A9F548FF",
+			live2d = true,
+			say = "她靠近一步，伸手在我的胸前轻画了个圈。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -486,11 +486,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "？？",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "而我呢……最喜欢做这种事了~",
@@ -504,10 +504,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "普通上班族",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 818011,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "你这话是什么意思？",
 			typewriter = {
@@ -546,11 +546,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "？？",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "祝你玩得开心，{playername}。",
@@ -560,11 +560,11 @@ return {
 			}
 		},
 		{
-			actor = 818011,
 			side = 2,
 			bgName = "star_level_bg_665",
 			factiontag = "？？",
 			dir = 1,
+			actor = 818011,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "我会在这里，等待着你的答案。",

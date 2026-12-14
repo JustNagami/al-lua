@@ -1,27 +1,27 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "XUYUWANGYUECHAO7",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "XUYUWANGYUECHAO7",
 	fadein = 1.5,
 	scripts = {
 		{
-			side = 2,
 			stopbgm = true,
+			side = 2,
 			bgName = "bg_yunxian_1",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
-			say = "重樱群岛·大圣域",
 			bgm = "story-afterrain-soft",
+			say = "重樱群岛·大圣域",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_1",
 			hidePaintObj = true,
 			say = "现在",
@@ -43,8 +43,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_1",
 			hidePaintObj = true,
 			say = "少女百无聊赖地清扫着小院，时不时朝着大神木的方向张望。",
@@ -57,10 +57,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301900,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "说着是去找{namecode:295}，但其实只是她闲得无聊，想到处逛逛吧。",
 			painting = {
 				alpha = 0.3,
@@ -84,12 +84,12 @@ return {
 			}
 		},
 		{
-			actor = 301900,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301900,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "脸色啊，哈哈！",
 			painting = {
 				alpha = 0.3,
@@ -104,10 +104,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301900,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大半夜的做噩梦吓醒，换谁来都不会有好脸色的吧！",
 			painting = {
 				alpha = 0.3,
@@ -148,10 +148,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301900,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:88}你太爱操心啦。",
 			painting = {
 				alpha = 0.3,
@@ -163,12 +163,12 @@ return {
 			}
 		},
 		{
-			actor = 301900,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301900,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "像我们这种小小哨所才不会有什么大事呢。",
 			painting = {
 				alpha = 0.3,
@@ -183,10 +183,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301900,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你也不想想这是哪里，重樱的大圣域呀！",
 			painting = {
 				alpha = 0.3,
@@ -198,12 +198,12 @@ return {
 			}
 		},
 		{
-			actor = 301900,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301900,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "有{namecode:74}大人亲自施加的结界加护。",
 			painting = {
 				alpha = 0.3,
@@ -218,10 +218,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301900,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怎么可能会有什么危险嘛！",
 			painting = {
 				alpha = 0.3,
@@ -236,10 +236,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301900,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "无事发生就是最好的结果。",
 			painting = {
 				alpha = 0.3,
@@ -342,10 +342,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301900,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "唔，居然还有这回事。",
 			painting = {
 				alpha = 0.3,
@@ -357,12 +357,12 @@ return {
 			}
 		},
 		{
-			actor = 301900,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301900,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过……她这也不是看重任务，而是单纯地喜欢这里吧！",
 			painting = {
 				alpha = 0.3,
@@ -424,8 +424,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_1",
 			hidePaintObj = true,
 			say = "一道被拉长的呼唤声打断了她们的对话。",
@@ -435,8 +435,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_1",
 			hidePaintObj = true,
 			say = "一名少女从远处拐角的海面处窜出，以冲刺的速度向着哨所的位置狂奔而来。",
@@ -462,10 +462,10 @@ return {
 			portrait = 301900,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
+			actorName = "{namecode:298}",
 			dir = 1,
 			nameColor = "#A9F548FF",
-			actorName = "{namecode:298}",
+			hidePaintObj = true,
 			say = "你看！那不是{namecode:189}吗。",
 			painting = {
 				alpha = 0.3,
@@ -506,10 +506,10 @@ return {
 			portrait = 900402,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 301890,
 			actorName = "{namecode:88}",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "通讯器响了？",
 			typewriter = {
 				speed = 0.05,
@@ -546,10 +546,10 @@ return {
 			portrait = 301890,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			actorName = "{namecode:189}",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			portraitNoise = true,
-			nameColor = "#A9F548FF",
+			actorName = "{namecode:189}",
 			hidePaintObj = true,
 			say = "……快，快做准备……！",
 			painting = {
@@ -591,10 +591,10 @@ return {
 			portrait = 301890,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			actorName = "{namecode:189}",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			portraitNoise = true,
-			nameColor = "#A9F548FF",
+			actorName = "{namecode:189}",
 			hidePaintObj = true,
 			say = "来，来不及了……",
 			painting = {
@@ -610,10 +610,10 @@ return {
 			portrait = 301890,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			actorName = "{namecode:189}",
+			nameColor = "#A9F548FF",
 			dir = 1,
 			portraitNoise = true,
-			nameColor = "#A9F548FF",
+			actorName = "{namecode:189}",
 			hidePaintObj = true,
 			say = "喂！你们还在听吗？！",
 			painting = {
@@ -626,13 +626,13 @@ return {
 			}
 		},
 		{
-			actor = 301900,
+			withoutActorName = true,
 			side = 0,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
-			withoutActorName = true,
-			nameColor = "#A9F548FF",
 			dir = 1,
+			actor = 301900,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但二人的注意力此刻都被眼前的景象吸引了，根本没有注意到通讯器中的呼喊。",
 			subActors = {
 				{
@@ -677,10 +677,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301900,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这，这得有35节了吧！",
 			painting = {
 				alpha = 0.3,
@@ -704,8 +704,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -742,10 +742,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301890,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼——呼——呼——",
 			painting = {
 				alpha = 0.3,
@@ -757,12 +757,12 @@ return {
 			}
 		},
 		{
-			actor = 900402,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			withoutActorName = true,
+			actor = 900402,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:88}放下手中的扫帚，急忙走到简易的小港口迎接。",
 			typewriter = {
 				speed = 0.05,
@@ -774,8 +774,8 @@ return {
 			},
 			action = {
 				{
-					type = "move",
 					y = 0,
+					type = "move",
 					delay = 0.5,
 					dur = 1,
 					x = 2500
@@ -799,10 +799,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301890,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "来不及了……",
 			painting = {
 				alpha = 0.3,
@@ -830,10 +830,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301890,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "来不及了！",
 			painting = {
 				alpha = 0.3,
@@ -845,8 +845,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -858,10 +858,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301890,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:74}大人、{namecode:84}大人还有一个不认识的大人，现在，现在……",
 			painting = {
 				alpha = 0.3,
@@ -876,10 +876,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301890,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "现在已经来到了圣域！",
 			painting = {
 				alpha = 0.3,
@@ -891,8 +891,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -901,12 +901,12 @@ return {
 			}
 		},
 		{
-			actor = 301900,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301900,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:74}大人，{namecode:84}大人……哈哈哈哈！",
 			painting = {
 				alpha = 0.3,
@@ -921,10 +921,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301900,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这怎么可能嘛！",
 			painting = {
 				alpha = 0.3,
@@ -951,10 +951,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301890,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我，我没在开玩笑，是我亲眼所见。",
 			painting = {
 				alpha = 0.3,
@@ -969,10 +969,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301890,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "本来是准备去找{namecode:295}的，但我意外瞥到了海面上航行的舰队。",
 			painting = {
 				alpha = 0.3,
@@ -987,10 +987,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301890,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大人们的身影我绝对不可能会看错的！",
 			painting = {
 				alpha = 0.3,
@@ -1005,10 +1005,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301900,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……{namecode:189}，你说的该不会是真的吧……？",
 			painting = {
 				alpha = 0.3,
@@ -1020,8 +1020,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1033,10 +1033,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301890,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我也希望是我看错了……",
 			painting = {
 				alpha = 0.3,
@@ -1060,8 +1060,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -1133,10 +1133,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_yunxian_1",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 301900,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "诶？！好，我马上去！",
 			painting = {
 				alpha = 0.3,
@@ -1148,8 +1148,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_yunxian_1",
 			hidePaintObj = true,
 			say = "往日宁静的小小哨所，此时突然热闹起来。",

@@ -1,16 +1,16 @@
 return {
-	id = "WEICENGHUNHE19",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WEICENGHUNHE19",
 	fadein = 1.5,
 	scripts = {
 		{
-			bgm = "hunhe-battle",
+			say = "巴拿马要塞西侧·外海 稍早前",
 			side = 2,
 			bgName = "bg_banama_1",
 			dir = 1,
-			say = "巴拿马要塞西侧·外海 稍早前",
+			bgm = "hunhe-battle",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -21,9 +21,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_banama_1",
+			dir = 1,
 			say = "伴随着迷雾的出现，越来越密集的塞壬舰队向要塞发动了进攻。",
 			typewriter = {
 				speed = 0.05,
@@ -35,9 +35,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_banama_1",
+			dir = 1,
 			say = "不过……",
 			typewriter = {
 				speed = 0.05,
@@ -52,8 +52,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 106550,
 			dir = 1,
+			actor = 106550,
 			nameColor = "#a9f548",
 			say = "很好，就和计划中的一样，由驻防舰队吸引火力，配合要塞防御消灭敌人。",
 			typewriter = {
@@ -69,8 +69,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 106550,
 			dir = 1,
+			actor = 106550,
 			nameColor = "#a9f548",
 			say = "物资保障检查…没问题！就算再打上几个月也能坚持的住。",
 			typewriter = {
@@ -86,8 +86,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 106550,
 			dir = 1,
+			actor = 106550,
 			nameColor = "#a9f548",
 			say = "哼，放马过来吧塞壬。今天巴拿马要塞就是你们的葬身之处…",
 			typewriter = {
@@ -103,8 +103,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 103240,
 			dir = 1,
+			actor = 103240,
 			nameColor = "#a9f548",
 			say = "卡萨布兰卡，Nice作战计划~塞壬舰队这么浩大的攻势就被这么轻松化解了啊。",
 			typewriter = {
@@ -120,8 +120,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 106550,
 			dir = 1,
+			actor = 106550,
 			nameColor = "#a9f548",
 			say = "只是在负责后勤没有什么前线作战经验的我…作战计划被大家采用是我的荣幸！",
 			typewriter = {
@@ -169,8 +169,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 107170,
 			dir = 1,
+			actor = 107170,
 			nameColor = "#a9f548",
 			say = "没想到会单一到这种程度啊…",
 			typewriter = {
@@ -215,11 +215,11 @@ return {
 			}
 		},
 		{
-			say = "轰-----！",
 			side = 2,
 			bgName = "bg_banama_1",
 			dir = 1,
 			soundeffect = "event:/battle/boom2",
+			say = "轰-----！",
 			flashN = {
 				color = {
 					1,
@@ -270,8 +270,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 106550,
 			dir = 1,
+			actor = 106550,
 			nameColor = "#a9f548",
 			say = "？！！发生什么事了？！",
 			typewriter = {
@@ -303,8 +303,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 102260,
 			dir = 1,
+			actor = 102260,
 			nameColor = "#a9f548",
 			say = "塞壬舰队突然开始无视前线舰队的阻拦，径直向要塞方向开火了！",
 			typewriter = {
@@ -320,8 +320,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 106550,
 			dir = 1,
+			actor = 106550,
 			nameColor = "#a9f548",
 			say = "我们的企图被发现了？！能重新吸引它们的注意么？",
 			typewriter = {
@@ -337,11 +337,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 103240,
 			dir = 1,
+			soundeffect = "event:/battle/boom2",
+			actor = 103240,
 			nameColor = "#a9f548",
 			say = "不行，阻止不了。塞壬完全无视了我们的任何攻击，就算会被摧毁也毫不反击的径直向要塞方向突击！",
-			soundeffect = "event:/battle/boom2",
 			flashN = {
 				color = {
 					1,
@@ -408,8 +408,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 102260,
 			dir = 1,
+			actor = 102260,
 			nameColor = "#a9f548",
 			say = "……为了达成战斗目标不惜牺牲参战全员么？！这种战斗方式我绝对不能认同…！",
 			typewriter = {
@@ -457,11 +457,11 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 103240,
 			dir = 1,
+			soundeffect = "event:/battle/boom2",
+			actor = 103240,
 			nameColor = "#a9f548",
 			say = "继续被动防御下去，要塞很快就撑不住了哦！怎么样，要改变战术么？",
-			soundeffect = "event:/battle/boom2",
 			flashN = {
 				color = {
 					1,
@@ -528,8 +528,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_banama_1",
-			actor = 107170,
 			dir = 1,
+			actor = 107170,
 			nameColor = "#a9f548",
 			say = "如果塞壬的命令是不惜一切代价摧毁巴拿马要塞的话，我们要做的事就很简单了…",
 			typewriter = {
@@ -542,11 +542,11 @@ return {
 			}
 		},
 		{
-			actor = 107170,
 			side = 2,
 			bgName = "bg_banama_1",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 107170,
+			nameColor = "#a9f548",
 			say = "不惜一切代价，保护巴拿马要塞的安全。由我们主动出击，在塞壬接近要塞前消灭它们！",
 			effects = {
 				{

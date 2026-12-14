@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "JIARIHANGXIANRICHANG4",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "JIARIHANGXIANRICHANG4",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"假日航线-日常篇\n\n<size=45>四 重樱的闲谈</size>",
@@ -17,17 +17,17 @@ return {
 			}
 		},
 		{
-			actor = 307060,
-			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
+			side = 2,
 			dir = 1,
 			bgmDelay = 2,
-			say = "不管怎么说，想到传说中的“大天狗”就活生生的在眼前，还是很让人激动啊~",
 			bgm = "doa_story1",
+			actor = 307060,
+			nameColor = "#a9f548",
+			say = "不管怎么说，想到传说中的“大天狗”就活生生的在眼前，还是很让人激动啊~",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -71,8 +71,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_room",
-			actor = 900305,
 			dir = 1,
+			actor = 900305,
 			nameColor = "#a9f548",
 			say = "无妨，年轻一辈就该有年轻一辈的活力~",
 			typewriter = {
@@ -88,8 +88,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_room",
-			actor = 900302,
 			dir = 1,
+			actor = 900302,
 			nameColor = "#a9f548",
 			say = "不过，“重樱”的方方面面，确实都给人一种十分熟悉的感觉呢。",
 			typewriter = {
@@ -105,8 +105,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_room",
-			actor = 900302,
 			dir = 1,
+			actor = 900302,
 			nameColor = "#a9f548",
 			say = "之前跟几位重樱的小小“忍者”们，也进行了一番有趣的交流~",
 			typewriter = {
@@ -154,8 +154,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_room",
-			actor = 900302,
 			dir = 1,
+			actor = 900302,
 			nameColor = "#a9f548",
 			say = "“茶道”…啊，啊哈哈，确实就像是在原本的故乡一样呀~",
 			typewriter = {
@@ -187,8 +187,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_room",
-			actor = 900302,
 			dir = 1,
+			actor = 900302,
 			nameColor = "#a9f548",
 			say = "是呢，穗香好像在跟巫女们学习神乐舞，似乎已经跳得有模有样的了~",
 			typewriter = {
@@ -220,8 +220,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_room",
-			actor = 900305,
 			dir = 1,
+			actor = 900305,
 			nameColor = "#a9f548",
 			say = "这边还是有些独特的东西，比如这个能让人在海上航行，发挥战力的“舰装”。",
 			typewriter = {
@@ -250,11 +250,11 @@ return {
 			}
 		},
 		{
-			actor = 307060,
 			side = 2,
 			bgName = "bg_story_room",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 307060,
+			nameColor = "#a9f548",
 			say = "女天狗前辈真的很厉害啊，演习的时候也是，和{namecode:95}姐两个人都差点被前辈的气势压倒了呢！",
 			typewriter = {
 				speed = 0.05,
@@ -266,8 +266,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -279,8 +279,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_room",
-			actor = 900305,
 			dir = 1,
+			actor = 900305,
 			nameColor = "#a9f548",
 			say = "我也玩得很尽兴哦，呵呵，你们俩还是挺不错的~",
 			typewriter = {
@@ -312,8 +312,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_story_room",
-			actor = 900302,
 			dir = 1,
+			actor = 900302,
 			nameColor = "#a9f548",
 			say = "虽然来到这里是意外，不过最后还是度过了一段快乐的时间呢，无论是演习比赛也好，沙滩排球也好~",
 			typewriter = {
@@ -377,8 +377,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_room",
-			actor = 900302,
 			dir = 1,
+			actor = 900302,
 			nameColor = "#a9f548",
 			say = "重樱的各位关系果然都很好呢~",
 			typewriter = {
@@ -394,8 +394,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_room",
-			actor = 900305,
 			dir = 1,
+			actor = 900305,
 			nameColor = "#a9f548",
 			say = "呵呵，不妨再同去享受一回温泉吧~？",
 			typewriter = {
@@ -408,14 +408,14 @@ return {
 			}
 		},
 		{
-			side = 2,
 			bgName = "bg_story_room",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "因女神<Venus>们的到来而产生的波澜终将告一段落，而港区的生活，还将继续下去——",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1

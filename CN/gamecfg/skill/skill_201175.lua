@@ -1,8 +1,8 @@
 return {
-	id = 201175,
-	name = "2024大凤meta 领域触发",
 	cd = 0,
+	name = "2024大凤meta 领域触发",
 	painting = "dafeng_alter",
+	id = 201175,
 	effect_list = {
 		{
 			target_choise = "TargetNil",

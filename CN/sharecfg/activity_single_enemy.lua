@@ -41,22 +41,22 @@ pg.base.activity_single_enemy = {}
 
 ;(function()
 	pg.base.activity_single_enemy[1001] = {
-		expedition_id = 0,
 		pre_chapter = 0,
 		count = 0,
 		type = 1,
+		expedition_id = 0,
+		activity_type = 1,
 		name = "",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
+		strategy_id = "",
 		strategy_num = 0,
 		icon = "",
-		guardian_limit = 0,
 		level = "",
 		time = "stop",
 		enter_cost = 0,
-		id = 1001,
-		activity_type = 1,
 		extra_drop = "",
-		strategy_id = "",
+		id = 1001,
 		use_oil_limit = {
 			0,
 			0
@@ -65,22 +65,22 @@ pg.base.activity_single_enemy = {}
 		property_limitation = {}
 	}
 	pg.base.activity_single_enemy[1002] = {
-		expedition_id = 0,
 		pre_chapter = 1001,
 		count = 0,
 		type = 2,
+		expedition_id = 0,
+		activity_type = 1,
 		name = "",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
+		strategy_id = "",
 		strategy_num = 0,
 		icon = "",
-		guardian_limit = 0,
 		level = "",
 		time = "stop",
 		enter_cost = 0,
-		id = 1002,
-		activity_type = 1,
 		extra_drop = "",
-		strategy_id = "",
+		id = 1002,
 		use_oil_limit = {
 			0,
 			0
@@ -89,22 +89,22 @@ pg.base.activity_single_enemy = {}
 		property_limitation = {}
 	}
 	pg.base.activity_single_enemy[1003] = {
-		expedition_id = 0,
 		pre_chapter = 1002,
 		count = 0,
 		type = 3,
+		expedition_id = 0,
+		activity_type = 1,
 		name = "",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
+		strategy_id = "",
 		strategy_num = 0,
 		icon = "",
-		guardian_limit = 0,
 		level = "",
 		time = "stop",
 		enter_cost = 0,
-		id = 1003,
-		activity_type = 1,
 		extra_drop = "",
-		strategy_id = "",
+		id = 1003,
 		use_oil_limit = {
 			25,
 			15
@@ -113,22 +113,22 @@ pg.base.activity_single_enemy = {}
 		property_limitation = {}
 	}
 	pg.base.activity_single_enemy[1004] = {
-		expedition_id = 0,
 		pre_chapter = 1003,
 		count = 1,
 		type = 4,
+		expedition_id = 0,
+		activity_type = 1,
 		name = "",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
+		strategy_id = "",
 		strategy_num = 0,
 		icon = "",
-		guardian_limit = 0,
 		level = "",
 		time = "stop",
 		enter_cost = 0,
-		id = 1004,
-		activity_type = 1,
 		extra_drop = "",
-		strategy_id = "",
+		id = 1004,
 		use_oil_limit = {
 			0,
 			0
@@ -143,22 +143,22 @@ pg.base.activity_single_enemy = {}
 		}
 	}
 	pg.base.activity_single_enemy[1005] = {
-		expedition_id = 0,
 		pre_chapter = 1003,
 		count = 0,
 		type = 5,
+		expedition_id = 0,
+		activity_type = 1,
 		name = "",
+		guardian_limit = 1,
 		enter_cost_drop = 0,
+		strategy_id = "",
 		strategy_num = 0,
 		icon = "",
-		guardian_limit = 1,
 		level = "",
 		time = "stop",
 		enter_cost = 0,
-		id = 1005,
-		activity_type = 1,
 		extra_drop = "",
-		strategy_id = "",
+		id = 1005,
 		use_oil_limit = {
 			40,
 			16
@@ -173,20 +173,20 @@ pg.base.activity_single_enemy = {}
 		}
 	}
 	pg.base.activity_single_enemy[2001] = {
-		expedition_id = 1901001,
 		pre_chapter = 0,
 		count = 0,
 		type = 1,
+		expedition_id = 1901001,
+		activity_type = 2,
 		name = "T1 住院大楼",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
 		strategy_num = 2,
 		icon = "clue_5",
-		guardian_limit = 0,
+		level = "LV.20",
 		time = "always",
 		enter_cost = 0,
 		id = 2001,
-		activity_type = 2,
-		level = "LV.20",
 		use_oil_limit = {
 			0,
 			0
@@ -214,20 +214,20 @@ pg.base.activity_single_enemy = {}
 		}
 	}
 	pg.base.activity_single_enemy[2002] = {
-		expedition_id = 1901002,
 		pre_chapter = 0,
 		count = 0,
 		type = 1,
+		expedition_id = 1901002,
+		activity_type = 2,
 		name = "T2 疗养中心",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
 		strategy_num = 2,
 		icon = "clue_2",
-		guardian_limit = 0,
+		level = "LV.20",
 		time = "always",
 		enter_cost = 0,
 		id = 2002,
-		activity_type = 2,
-		level = "LV.20",
 		use_oil_limit = {
 			0,
 			0
@@ -254,20 +254,20 @@ pg.base.activity_single_enemy = {}
 		}
 	}
 	pg.base.activity_single_enemy[2003] = {
-		expedition_id = 1901003,
 		pre_chapter = 0,
 		count = 0,
 		type = 1,
+		expedition_id = 1901003,
+		activity_type = 2,
 		name = "T3 后勤中心",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
 		strategy_num = 2,
 		icon = "clue_1",
-		guardian_limit = 0,
+		level = "LV.20",
 		time = "always",
 		enter_cost = 0,
 		id = 2003,
-		activity_type = 2,
-		level = "LV.20",
 		use_oil_limit = {
 			0,
 			0
@@ -294,20 +294,20 @@ pg.base.activity_single_enemy = {}
 		}
 	}
 	pg.base.activity_single_enemy[2004] = {
-		expedition_id = 1901004,
 		pre_chapter = 0,
 		count = 0,
 		type = 1,
+		expedition_id = 1901004,
+		activity_type = 2,
 		name = "T4 研究中心",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
 		strategy_num = 2,
 		icon = "clue_3",
-		guardian_limit = 0,
+		level = "LV.20",
 		time = "always",
 		enter_cost = 0,
 		id = 2004,
-		activity_type = 2,
-		level = "LV.20",
 		use_oil_limit = {
 			0,
 			0
@@ -337,20 +337,20 @@ pg.base.activity_single_enemy = {}
 		}
 	}
 	pg.base.activity_single_enemy[2005] = {
-		expedition_id = 1902001,
 		pre_chapter = 0,
 		count = 0,
 		type = 2,
+		expedition_id = 1902001,
+		activity_type = 2,
 		name = "T1 住院大楼",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
 		strategy_num = 3,
 		icon = "clue_5",
-		guardian_limit = 0,
+		level = "LV.50",
 		time = "always",
 		enter_cost = 0,
 		id = 2005,
-		activity_type = 2,
-		level = "LV.50",
 		use_oil_limit = {
 			0,
 			0
@@ -382,20 +382,20 @@ pg.base.activity_single_enemy = {}
 		}
 	}
 	pg.base.activity_single_enemy[2006] = {
-		expedition_id = 1902002,
 		pre_chapter = 0,
 		count = 0,
 		type = 2,
+		expedition_id = 1902002,
+		activity_type = 2,
 		name = "T2 疗养中心",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
 		strategy_num = 3,
 		icon = "clue_2",
-		guardian_limit = 0,
+		level = "LV.50",
 		time = "always",
 		enter_cost = 0,
 		id = 2006,
-		activity_type = 2,
-		level = "LV.50",
 		use_oil_limit = {
 			0,
 			0
@@ -426,20 +426,20 @@ pg.base.activity_single_enemy = {}
 		}
 	}
 	pg.base.activity_single_enemy[2007] = {
-		expedition_id = 1902003,
 		pre_chapter = 0,
 		count = 0,
 		type = 2,
+		expedition_id = 1902003,
+		activity_type = 2,
 		name = "T3 后勤中心",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
 		strategy_num = 3,
 		icon = "clue_1",
-		guardian_limit = 0,
+		level = "LV.50",
 		time = "always",
 		enter_cost = 0,
 		id = 2007,
-		activity_type = 2,
-		level = "LV.50",
 		use_oil_limit = {
 			0,
 			0
@@ -470,20 +470,20 @@ pg.base.activity_single_enemy = {}
 		}
 	}
 	pg.base.activity_single_enemy[2008] = {
-		expedition_id = 1902004,
 		pre_chapter = 0,
 		count = 0,
 		type = 2,
+		expedition_id = 1902004,
+		activity_type = 2,
 		name = "T4 研究中心",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
 		strategy_num = 3,
 		icon = "clue_3",
-		guardian_limit = 0,
+		level = "LV.50",
 		time = "always",
 		enter_cost = 0,
 		id = 2008,
-		activity_type = 2,
-		level = "LV.50",
 		use_oil_limit = {
 			0,
 			0
@@ -517,20 +517,20 @@ pg.base.activity_single_enemy = {}
 		}
 	}
 	pg.base.activity_single_enemy[2009] = {
-		expedition_id = 1903001,
 		pre_chapter = 0,
 		count = 0,
 		type = 3,
+		expedition_id = 1903001,
+		activity_type = 2,
 		name = "T1 住院大楼",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
 		strategy_num = 4,
 		icon = "clue_5",
-		guardian_limit = 0,
+		level = "LV.90",
 		time = "always",
 		enter_cost = 0,
 		id = 2009,
-		activity_type = 2,
-		level = "LV.90",
 		use_oil_limit = {
 			25,
 			15
@@ -566,20 +566,20 @@ pg.base.activity_single_enemy = {}
 		}
 	}
 	pg.base.activity_single_enemy[2010] = {
-		expedition_id = 1903002,
 		pre_chapter = 0,
 		count = 0,
 		type = 3,
+		expedition_id = 1903002,
+		activity_type = 2,
 		name = "T2 疗养中心",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
 		strategy_num = 4,
 		icon = "clue_2",
-		guardian_limit = 0,
+		level = "LV.90",
 		time = "always",
 		enter_cost = 0,
 		id = 2010,
-		activity_type = 2,
-		level = "LV.90",
 		use_oil_limit = {
 			25,
 			15
@@ -614,20 +614,20 @@ pg.base.activity_single_enemy = {}
 		}
 	}
 	pg.base.activity_single_enemy[2011] = {
-		expedition_id = 1903003,
 		pre_chapter = 0,
 		count = 0,
 		type = 3,
+		expedition_id = 1903003,
+		activity_type = 2,
 		name = "T3 后勤中心",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
 		strategy_num = 4,
 		icon = "clue_1",
-		guardian_limit = 0,
+		level = "LV.90",
 		time = "always",
 		enter_cost = 0,
 		id = 2011,
-		activity_type = 2,
-		level = "LV.90",
 		use_oil_limit = {
 			25,
 			15
@@ -662,20 +662,20 @@ pg.base.activity_single_enemy = {}
 		}
 	}
 	pg.base.activity_single_enemy[2012] = {
-		expedition_id = 1903004,
 		pre_chapter = 0,
 		count = 0,
 		type = 3,
+		expedition_id = 1903004,
+		activity_type = 2,
 		name = "T4 研究中心",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
 		strategy_num = 4,
 		icon = "clue_3",
-		guardian_limit = 0,
+		level = "LV.90",
 		time = "always",
 		enter_cost = 0,
 		id = 2012,
-		activity_type = 2,
-		level = "LV.90",
 		use_oil_limit = {
 			25,
 			15
@@ -713,20 +713,20 @@ pg.base.activity_single_enemy = {}
 		}
 	}
 	pg.base.activity_single_enemy[2013] = {
-		expedition_id = 1904001,
 		pre_chapter = 0,
 		count = 0,
 		type = 4,
+		expedition_id = 1904001,
+		activity_type = 2,
 		name = "ESP 诊疗中心",
+		guardian_limit = 0,
 		enter_cost_drop = 905380,
 		strategy_num = 4,
 		icon = "clue_4",
-		guardian_limit = 0,
+		level = "LV.110",
 		time = "always",
 		enter_cost = 65561,
 		id = 2013,
-		activity_type = 2,
-		level = "LV.110",
 		use_oil_limit = {
 			40,
 			16
@@ -762,22 +762,22 @@ pg.base.activity_single_enemy = {}
 		}
 	}
 	pg.base.activity_single_enemy[3001] = {
-		expedition_id = 1929001,
 		pre_chapter = 0,
 		count = 0,
 		type = 1,
+		expedition_id = 1929001,
+		activity_type = 1,
 		name = "ABRS-1",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
+		strategy_id = "",
 		strategy_num = 0,
 		icon = "",
-		guardian_limit = 0,
 		level = "30",
 		time = "always",
 		enter_cost = 0,
-		id = 3001,
-		activity_type = 1,
 		extra_drop = "",
-		strategy_id = "",
+		id = 3001,
 		use_oil_limit = {
 			0,
 			0
@@ -786,22 +786,22 @@ pg.base.activity_single_enemy = {}
 		property_limitation = {}
 	}
 	pg.base.activity_single_enemy[3002] = {
-		expedition_id = 1929002,
 		pre_chapter = 3001,
 		count = 0,
 		type = 1,
+		expedition_id = 1929002,
+		activity_type = 1,
 		name = "ABRS-2",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
+		strategy_id = "",
 		strategy_num = 0,
 		icon = "",
-		guardian_limit = 0,
 		level = "60",
 		time = "always",
 		enter_cost = 0,
-		id = 3002,
-		activity_type = 1,
 		extra_drop = "",
-		strategy_id = "",
+		id = 3002,
 		use_oil_limit = {
 			0,
 			0
@@ -810,22 +810,22 @@ pg.base.activity_single_enemy = {}
 		property_limitation = {}
 	}
 	pg.base.activity_single_enemy[3003] = {
-		expedition_id = 1929003,
 		pre_chapter = 3002,
 		count = 0,
 		type = 1,
+		expedition_id = 1929003,
+		activity_type = 1,
 		name = "ABRS-3",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
+		strategy_id = "",
 		strategy_num = 0,
 		icon = "",
-		guardian_limit = 0,
 		level = "90",
 		time = "always",
 		enter_cost = 0,
-		id = 3003,
-		activity_type = 1,
 		extra_drop = "",
-		strategy_id = "",
+		id = 3003,
 		use_oil_limit = {
 			0,
 			0
@@ -834,22 +834,22 @@ pg.base.activity_single_enemy = {}
 		property_limitation = {}
 	}
 	pg.base.activity_single_enemy[4001] = {
-		expedition_id = 2049001,
 		pre_chapter = 0,
 		count = 0,
 		type = 1,
+		expedition_id = 2049001,
+		activity_type = 1,
 		name = "BATTLE-1",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
+		strategy_id = "",
 		strategy_num = 0,
 		icon = "",
-		guardian_limit = 0,
 		level = "30",
 		time = "always",
 		enter_cost = 0,
-		id = 4001,
-		activity_type = 1,
 		extra_drop = "",
-		strategy_id = "",
+		id = 4001,
 		use_oil_limit = {
 			0,
 			0
@@ -858,22 +858,22 @@ pg.base.activity_single_enemy = {}
 		property_limitation = {}
 	}
 	pg.base.activity_single_enemy[4002] = {
-		expedition_id = 2049002,
 		pre_chapter = 4001,
 		count = 0,
 		type = 1,
+		expedition_id = 2049002,
+		activity_type = 1,
 		name = "BATTLE-2",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
+		strategy_id = "",
 		strategy_num = 0,
 		icon = "",
-		guardian_limit = 0,
 		level = "60",
 		time = "always",
 		enter_cost = 0,
-		id = 4002,
-		activity_type = 1,
 		extra_drop = "",
-		strategy_id = "",
+		id = 4002,
 		use_oil_limit = {
 			0,
 			0
@@ -882,22 +882,22 @@ pg.base.activity_single_enemy = {}
 		property_limitation = {}
 	}
 	pg.base.activity_single_enemy[4003] = {
-		expedition_id = 2049003,
 		pre_chapter = 4002,
 		count = 0,
 		type = 1,
+		expedition_id = 2049003,
+		activity_type = 1,
 		name = "BATTLE-3",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
+		strategy_id = "",
 		strategy_num = 0,
 		icon = "",
-		guardian_limit = 0,
 		level = "90",
 		time = "always",
 		enter_cost = 0,
-		id = 4003,
-		activity_type = 1,
 		extra_drop = "",
-		strategy_id = "",
+		id = 4003,
 		use_oil_limit = {
 			0,
 			0
@@ -906,22 +906,22 @@ pg.base.activity_single_enemy = {}
 		property_limitation = {}
 	}
 	pg.base.activity_single_enemy[5001] = {
-		expedition_id = 2079001,
 		pre_chapter = 0,
 		count = 0,
 		type = 1,
+		expedition_id = 2079001,
+		activity_type = 1,
 		name = "STAGE-1",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
+		strategy_id = "",
 		strategy_num = 0,
 		icon = "",
-		guardian_limit = 0,
 		level = "30",
 		time = "always",
 		enter_cost = 0,
-		id = 5001,
-		activity_type = 1,
 		extra_drop = "",
-		strategy_id = "",
+		id = 5001,
 		use_oil_limit = {
 			0,
 			0
@@ -930,22 +930,22 @@ pg.base.activity_single_enemy = {}
 		property_limitation = {}
 	}
 	pg.base.activity_single_enemy[5002] = {
-		expedition_id = 2079002,
 		pre_chapter = 5001,
 		count = 0,
 		type = 1,
+		expedition_id = 2079002,
+		activity_type = 1,
 		name = "STAGE-2",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
+		strategy_id = "",
 		strategy_num = 0,
 		icon = "",
-		guardian_limit = 0,
 		level = "60",
 		time = "always",
 		enter_cost = 0,
-		id = 5002,
-		activity_type = 1,
 		extra_drop = "",
-		strategy_id = "",
+		id = 5002,
 		use_oil_limit = {
 			0,
 			0
@@ -954,22 +954,22 @@ pg.base.activity_single_enemy = {}
 		property_limitation = {}
 	}
 	pg.base.activity_single_enemy[5003] = {
-		expedition_id = 2079003,
 		pre_chapter = 5002,
 		count = 0,
 		type = 1,
+		expedition_id = 2079003,
+		activity_type = 1,
 		name = "STAGE-3",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
+		strategy_id = "",
 		strategy_num = 0,
 		icon = "",
-		guardian_limit = 0,
 		level = "90",
 		time = "always",
 		enter_cost = 0,
-		id = 5003,
-		activity_type = 1,
 		extra_drop = "",
-		strategy_id = "",
+		id = 5003,
 		use_oil_limit = {
 			0,
 			0
@@ -978,22 +978,22 @@ pg.base.activity_single_enemy = {}
 		property_limitation = {}
 	}
 	pg.base.activity_single_enemy[1000001] = {
-		expedition_id = 1799001,
 		pre_chapter = 0,
 		count = 0,
 		type = 1,
+		expedition_id = 1799001,
+		activity_type = 1,
 		name = "",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
+		strategy_id = "",
 		strategy_num = 0,
 		icon = "",
-		guardian_limit = 0,
 		level = "",
 		time = "stop",
 		enter_cost = 0,
-		id = 1000001,
-		activity_type = 1,
 		extra_drop = "",
-		strategy_id = "",
+		id = 1000001,
 		use_oil_limit = {
 			0,
 			0
@@ -1002,22 +1002,22 @@ pg.base.activity_single_enemy = {}
 		property_limitation = {}
 	}
 	pg.base.activity_single_enemy[1000002] = {
-		expedition_id = 1799002,
 		pre_chapter = 1000001,
 		count = 0,
 		type = 2,
+		expedition_id = 1799002,
+		activity_type = 1,
 		name = "",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
+		strategy_id = "",
 		strategy_num = 0,
 		icon = "",
-		guardian_limit = 0,
 		level = "",
 		time = "stop",
 		enter_cost = 0,
-		id = 1000002,
-		activity_type = 1,
 		extra_drop = "",
-		strategy_id = "",
+		id = 1000002,
 		use_oil_limit = {
 			0,
 			0
@@ -1026,22 +1026,22 @@ pg.base.activity_single_enemy = {}
 		property_limitation = {}
 	}
 	pg.base.activity_single_enemy[1000003] = {
-		expedition_id = 1799003,
 		pre_chapter = 1000002,
 		count = 0,
 		type = 3,
+		expedition_id = 1799003,
+		activity_type = 1,
 		name = "",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
+		strategy_id = "",
 		strategy_num = 0,
 		icon = "",
-		guardian_limit = 0,
 		level = "",
 		time = "stop",
 		enter_cost = 0,
-		id = 1000003,
-		activity_type = 1,
 		extra_drop = "",
-		strategy_id = "",
+		id = 1000003,
 		use_oil_limit = {
 			25,
 			15
@@ -1050,22 +1050,22 @@ pg.base.activity_single_enemy = {}
 		property_limitation = {}
 	}
 	pg.base.activity_single_enemy[1000004] = {
-		expedition_id = 1799004,
 		pre_chapter = 1000003,
 		count = 1,
 		type = 4,
+		expedition_id = 1799004,
+		activity_type = 1,
 		name = "",
+		guardian_limit = 0,
 		enter_cost_drop = 0,
+		strategy_id = "",
 		strategy_num = 0,
 		icon = "",
-		guardian_limit = 0,
 		level = "",
 		time = "stop",
 		enter_cost = 0,
-		id = 1000004,
-		activity_type = 1,
 		extra_drop = "",
-		strategy_id = "",
+		id = 1000004,
 		use_oil_limit = {
 			0,
 			0
@@ -1080,22 +1080,22 @@ pg.base.activity_single_enemy = {}
 		}
 	}
 	pg.base.activity_single_enemy[1000005] = {
-		expedition_id = 1799005,
 		pre_chapter = 1000003,
 		count = 0,
 		type = 5,
+		expedition_id = 1799005,
+		activity_type = 1,
 		name = "",
+		guardian_limit = 1,
 		enter_cost_drop = 0,
+		strategy_id = "",
 		strategy_num = 0,
 		icon = "",
-		guardian_limit = 1,
 		level = "",
 		time = "stop",
 		enter_cost = 0,
-		id = 1000005,
-		activity_type = 1,
 		extra_drop = "",
-		strategy_id = "",
+		id = 1000005,
 		use_oil_limit = {
 			40,
 			16

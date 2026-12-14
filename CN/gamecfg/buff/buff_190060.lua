@@ -9,8 +9,8 @@ return {
 				attr = "damageRatioBullet",
 				displacement_convert = {
 					rate = -0.004,
-					base = 15,
-					max = 0.3
+					max = 0.3,
+					base = 15
 				}
 			}
 		},
@@ -45,9 +45,9 @@ return {
 	{},
 	{},
 	{},
-	init_effect = "",
-	name = "暴风雨1",
 	time = 0,
+	name = "暴风雨1",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,

@@ -1,8 +1,8 @@
 return {
-	id = 201704,
-	name = "2026莫斯科活动 日进斗金",
 	cd = 0,
+	name = "2026莫斯科活动 日进斗金",
 	painting = 0,
+	id = 201704,
 	effect_list = {
 		{
 			target_choise = "TargetNil",
@@ -11,8 +11,8 @@ return {
 				emitter = "BattleBulletEmitter",
 				weapon_id = 3366904,
 				attack_attribute_convert = {
-					attr_type = "fleetGS",
 					A = 80,
+					attr_type = "fleetGS",
 					B = 400
 				}
 			}

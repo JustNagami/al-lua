@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "JIENUOWADEYANHUO8",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "JIENUOWADEYANHUO8",
 	fadein = 1.5,
 	scripts = {
 		{
-			bgm = "airRaidAlarm",
+			soundeffect = "event:/battle/boom2",
 			side = 2,
 			bgName = "bg_renaya",
-			say = "伴随着接连不断的炮击声，撒丁港口各处都燃烧了起来。",
 			dir = 1,
 			bgmDelay = 1,
-			soundeffect = "event:/battle/boom2",
+			bgm = "airRaidAlarm",
+			say = "伴随着接连不断的炮击声，撒丁港口各处都燃烧了起来。",
 			flashin = {
 				delay = 0.5,
 				dur = 0.5,
@@ -72,9 +72,9 @@ return {
 			}
 		},
 		{
-			dir = 1,
 			side = 2,
 			bgName = "bg_renaya",
+			dir = 1,
 			say = "直到此时，警报声才响彻天空。",
 			typewriter = {
 				speed = 0.05,
@@ -89,8 +89,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_renaya",
-			actor = 903020,
 			dir = 1,
+			actor = 903020,
 			nameColor = "#a9f548",
 			say = "真厉害……",
 			typewriter = {
@@ -106,8 +106,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_renaya",
-			actor = 903010,
 			dir = 1,
+			actor = 903010,
 			nameColor = "#a9f548",
 			say = "是啊，能疏忽到这种程度……反而让人产生敬佩之情了。",
 			typewriter = {
@@ -123,8 +123,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_renaya",
-			actor = 903010,
 			dir = 1,
+			actor = 903010,
 			nameColor = "#a9f548",
 			say = "虽然防御舰队的部署是显而易见的问题，但是没想到……岸防设施的疏忽才是更大问题。",
 			typewriter = {
@@ -137,8 +137,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -150,8 +150,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_renaya",
-			actor = 903010,
 			dir = 1,
+			actor = 903010,
 			nameColor = "#a9f548",
 			say = "看起来撒丁帝国也没有完全做好与我们的战争准备呢。",
 			typewriter = {
@@ -167,8 +167,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_renaya",
-			actor = 903020,
 			dir = 1,
+			actor = 903020,
 			nameColor = "#a9f548",
 			say = "即便如此……撒丁还是选择站在了我们的对立面……",
 			typewriter = {
@@ -184,8 +184,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_renaya",
-			actor = 903020,
 			dir = 1,
+			actor = 903020,
 			nameColor = "#a9f548",
 			say = "而这就是我们做出的回应，现在就是她们要付出的代价。",
 			typewriter = {
@@ -201,8 +201,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_renaya",
-			actor = 903020,
 			dir = 1,
+			actor = 903020,
 			nameColor = "#a9f548",
 			say = "……就是火力太弱了些，刚才和{namecode:526}的一战里我们量产型损失了不少啊。",
 			typewriter = {
@@ -218,8 +218,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_renaya",
-			actor = 903010,
 			dir = 1,
+			actor = 903010,
 			nameColor = "#a9f548",
 			say = "毕竟她也是重巡洋舰，在判断打不赢我们之后就一直对着量产型舰队全力开火。",
 			typewriter = {
@@ -235,8 +235,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_renaya",
-			actor = 903010,
 			dir = 1,
+			actor = 903010,
 			nameColor = "#a9f548",
 			say = "现在打击舰队被削弱了很多，恐怕很难达到十分理想的效果。",
 			typewriter = {
@@ -252,8 +252,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_renaya",
-			actor = 903010,
 			dir = 1,
+			actor = 903010,
 			nameColor = "#a9f548",
 			say = "不过我们成功发动了袭击——作为一个回应行动本身来说已经成功了。",
 			typewriter = {
@@ -269,9 +269,9 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_renaya",
-			actor = 903010,
 			dir = 1,
 			blackBg = true,
+			actor = 903010,
 			nameColor = "#a9f548",
 			say = "在更多的撒丁帝国舰队赶来之前，尽可能扩大战果吧~",
 			typewriter = {

@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN25",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN25",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -22,9 +22,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_515",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
-			bgm = "qe-ova-15",
 			actorName = "一本正经的后辈KP",
+			bgm = "qe-ova-15",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "终于，你和女仆长进入了书房。你们关上了书房门，也将危险关在了外面。",
 			typewriter = {
@@ -139,10 +139,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 9600010,
 			actorName = "古堡女仆长",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "大小姐喜欢的书么……嗯，那些书基本都集中一个书架上，应该……是这个。",
 			typewriter = {
 				speed = 0.05,
@@ -203,9 +203,9 @@ return {
 		{
 			portrait = 502070,
 			side = 2,
+			actorName = "文学少女KP",
 			bgName = "star_level_bg_515",
 			factiontag = "子曰：",
-			actorName = "文学少女KP",
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "就这样，你来到了书架前。",
@@ -214,17 +214,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -558,9 +558,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_515",
 			factiontag = "有疑问找{namecode:428:欧根}",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "代理KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "……你把自己写的书混在道具里送过来了？",
 			typewriter = {
@@ -573,9 +573,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_515",
 			factiontag = "没有人比我更懂kp",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "传奇调查员KP（自称）",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哇哦……感觉写的好浪漫。",
 			typewriter = {
@@ -588,9 +588,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_515",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "文学少女KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哇啊啊啊！！！你、你敏锐地注意到了女仆长停下了她手头的工作，似乎发现了什么线索！",
 			typewriter = {
@@ -608,9 +608,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_515",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			optionFlag = 1,
 			actorName = "文学少女KP",
+			optionFlag = 1,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "于是你坚决果断地放下了手中的书！决定跑过去一探究竟！",
 			typewriter = {
@@ -623,9 +623,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_515",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
 			actorName = "文学少女KP",
+			optionFlag = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呼……你经过观察后，在自己负责的区域内没有发现任何可疑的书。",
 			typewriter = {
@@ -638,9 +638,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_515",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			optionFlag = 2,
 			actorName = "文学少女KP",
+			optionFlag = 2,
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "就在此时，你敏锐地注意到了女仆长那边停下了手头的工作，似乎发现了什么线索。",
 			typewriter = {
@@ -704,10 +704,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 9600010,
 			actorName = "古堡女仆长",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "以前……夫人还在的时候，这座城堡并不像现在这样……冰冷。",
 			typewriter = {
 				speed = 0.05,
@@ -718,10 +718,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 9600010,
 			actorName = "古堡女仆长",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "夫人她是一位善良又温暖的人，很活泼、很热情，像是一个太阳，照耀着我们所有人。",
 			typewriter = {
 				speed = 0.05,
@@ -732,10 +732,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 9600010,
 			actorName = "古堡女仆长",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "于是，这个家也总是热热闹闹，充满了欢笑。可惜……她去世得太早了，疾病早早地带走了她。",
 			typewriter = {
 				speed = 0.05,
@@ -746,10 +746,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 9600010,
 			actorName = "古堡女仆长",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "然后……主人就开始热衷于慈善与医疗事业，对小姐们也不再如从前那样关心……",
 			typewriter = {
 				speed = 0.05,
@@ -798,10 +798,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 9600010,
 			actorName = "古堡女仆长",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可是……摩根阁下突然离世，这件事给她带来很大的打击。此后大小姐长期陷在抑郁情绪中，又让主人对她产生了一些不满。",
 			typewriter = {
 				speed = 0.05,
@@ -812,10 +812,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 9600010,
 			actorName = "古堡女仆长",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "后来，大小姐转而投入了……某个教派，以寻求内心的安宁。",
 			typewriter = {
 				speed = 0.05,
@@ -826,10 +826,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 9600010,
 			actorName = "古堡女仆长",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "但是那个教派怎么说呢……可疑的部分实在太多了。就连一同加入的管家和厨师长都变得很奇怪。",
 			typewriter = {
 				speed = 0.05,
@@ -839,11 +839,11 @@ return {
 		{
 			portrait = 101490,
 			side = 2,
+			actorName = "传奇调查员KP（自称）",
 			bgName = "star_level_bg_515",
 			factiontag = "没有人比我更懂kp",
-			nameColor = "#A9F548FF",
 			bgm = "xinnong-3",
-			actorName = "传奇调查员KP（自称）",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "哐！哐！哐！——哐！哐！哐！",
 			typewriter = {
@@ -851,17 +851,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -886,10 +886,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 9600010,
 			actorName = "古堡女仆长",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "糟了，大小姐和管家她们还是赶过来了……",
 			typewriter = {
 				speed = 0.05,
@@ -900,10 +900,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 9600010,
 			actorName = "古堡女仆长",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "调查员，二小姐……还有其他人，就拜托给您了。",
 			typewriter = {
 				speed = 0.05,
@@ -927,10 +927,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 9600010,
 			actorName = "古堡女仆长",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这盏灯是二小姐以前给我的，让我一定好好保存……也留给您吧，希望对您有所帮助。",
 			typewriter = {
 				speed = 0.05,
@@ -954,10 +954,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_515",
-			hidePaintObj = true,
+			nameColor = "#A9F548FF",
 			actor = 9600010,
 			actorName = "古堡女仆长",
-			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "还请您一定……一定要救救她们。",
 			typewriter = {
 				speed = 0.05,

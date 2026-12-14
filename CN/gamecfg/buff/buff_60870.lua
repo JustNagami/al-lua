@@ -1,12 +1,12 @@
 return {
-	init_effect = "",
-	name = "高级魔法书",
 	time = 5,
-	color = "red",
+	name = "高级魔法书",
+	init_effect = "",
+	id = 60870,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 60870,
+	color = "red",
 	icon = 60870,
 	last_effect = "",
 	effect_list = {

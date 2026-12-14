@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"港区时尚特刊：合订集[3]\n\n<size=45>热茶与女仆修行</size>",
@@ -14,14 +14,14 @@ return {
 			}
 		},
 		{
-			live2d = "main2",
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_142",
 			dir = 1,
 			bgm = "story-richang-7",
 			actor = 301863,
 			nameColor = "#A9F548FF",
-			hidePaintObj = true,
+			live2d = "main2",
 			say = "指挥官，请用……",
 			painting = {
 				alpha = 0.3,
@@ -33,8 +33,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			say = "{namecode:203:风云}将茶沏好后，一脸期待地递到了我的面前。",
@@ -44,8 +44,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			say = "露台上茶香四溢，伴随着花香一同缓缓涌入鼻腔。",
@@ -91,11 +91,11 @@ return {
 			}
 		},
 		{
-			actor = 301863,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301863,
 			nameColor = "#A9F548FF",
 			live2d = "main1",
 			say = "唔，指挥官过奖……啊，作为女仆的话应该称呼您为主人才对。",
@@ -109,11 +109,11 @@ return {
 			}
 		},
 		{
-			actor = 301863,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301863,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "主人过奖了，{namecode:203:风云}、{namecode:203:风云}还有很多需要学习的地方。",
@@ -127,11 +127,11 @@ return {
 			}
 		},
 		{
-			actor = 301863,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301863,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "像是茶艺，我还只是学了一点皮毛。",
@@ -145,11 +145,11 @@ return {
 			}
 		},
 		{
-			actor = 301863,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301863,
 			nameColor = "#A9F548FF",
 			live2d = "touch",
 			say = "还有，唔，作为女仆，能够完美地打理庭院也是非常重要的。",
@@ -163,8 +163,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			say = "庭院里的绣球花开得正好，五彩缤纷，争相绽放。",
@@ -174,8 +174,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			say = "花瓣上还带着明显的水珠，明显是有人精心打理过。",
@@ -197,11 +197,11 @@ return {
 			}
 		},
 		{
-			actor = 301863,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301863,
 			nameColor = "#A9F548FF",
 			live2d = "main1",
 			say = "您、您这样夸奖的话……{namecode:203:风云}会不好意思的……",
@@ -227,11 +227,11 @@ return {
 			}
 		},
 		{
-			actor = 301863,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301863,
 			nameColor = "#A9F548FF",
 			live2d = "main1",
 			say = "唔……您、您真的不是在调侃我吗？",
@@ -269,11 +269,11 @@ return {
 			}
 		},
 		{
-			actor = 301863,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301863,
 			nameColor = "#A9F548FF",
 			live2d = "main3",
 			say = "啊，请等一下！还有一项最重要的成果没有检验呢。",
@@ -287,11 +287,11 @@ return {
 			}
 		},
 		{
-			actor = 301863,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301863,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "就是——",
@@ -305,11 +305,11 @@ return {
 			}
 		},
 		{
-			actor = 301863,
-			side = 2,
-			bgName = "star_level_bg_142",
 			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			bgName = "star_level_bg_142",
+			actor = 301863,
 			nameColor = "#A9F548FF",
 			live2d = "mission_complete",
 			say = "主人，像这样的膝枕还舒服吗？",
@@ -322,17 +322,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -340,11 +340,11 @@ return {
 			}
 		},
 		{
-			actor = 301863,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301863,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "掏耳朵的力道呢？",
@@ -358,11 +358,11 @@ return {
 			}
 		},
 		{
-			actor = 301863,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301863,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "会有点痒？那，那{namecode:203:风云}再加重一下力道？",
@@ -376,11 +376,11 @@ return {
 			}
 		},
 		{
-			actor = 301863,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301863,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "很舒服？那真是太好了～",
@@ -394,11 +394,11 @@ return {
 			}
 		},
 		{
-			actor = 301863,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301863,
 			nameColor = "#A9F548FF",
 			live2d = "touch",
 			say = "这是我从各位前辈那边学来的，女仆修行中最重要的一项。",
@@ -412,11 +412,11 @@ return {
 			}
 		},
 		{
-			actor = 301863,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301863,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "也就是全心全意为主人“服侍”！",
@@ -430,11 +430,11 @@ return {
 			}
 		},
 		{
-			actor = 301863,
+			hidePaintObj = true,
 			side = 2,
 			bgName = "star_level_bg_142",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 301863,
 			nameColor = "#A9F548FF",
 			live2d = true,
 			say = "不知道您对于{namecode:203:风云}的女仆修行……还算满意么……？",
@@ -448,8 +448,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			say = "毛茸茸的耳勺给耳朵带来了难以言喻的舒畅感。",
@@ -459,8 +459,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			say = "而少女柔软的膝枕更是为这一过程带来了额外的舒适与满足感。",
@@ -470,8 +470,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_142",
 			hidePaintObj = true,
 			say = "最后，{namecode:203:风云}的女仆修行成果检验得分自然是——完美！",

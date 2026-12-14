@@ -4,30 +4,30 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			hidePainting = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_cg8",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			soundeffect = "event:/battle/boom2",
-			say = "轰——————！",
+			hidePainting = true,
 			bgm = "battle-eagleunion",
+			soundeffect = "event:/battle/boom2",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -74,13 +74,13 @@ return {
 			}
 		},
 		{
-			actor = 105150,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg8",
+			dir = 1,
+			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呼，你是重樱的{namecode:157:春月}？",
 			typewriter = {
 				speed = 0.05,
@@ -88,13 +88,13 @@ return {
 			}
 		},
 		{
-			actor = 301570,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg8",
+			dir = 1,
+			actor = 301570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "非、非常感谢……",
 			typewriter = {
 				speed = 0.05,
@@ -102,13 +102,13 @@ return {
 			}
 		},
 		{
-			actor = 105150,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg8",
+			dir = 1,
+			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "塞壬IV型舰队与我们以往作战过的任何敌人都不同，不要大意哦。",
 			typewriter = {
 				speed = 0.05,
@@ -116,13 +116,13 @@ return {
 			}
 		},
 		{
-			actor = 301570,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg8",
+			dir = 1,
+			actor = 301570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯！我明白了。",
 			typewriter = {
 				speed = 0.05,
@@ -130,13 +130,13 @@ return {
 			}
 		},
 		{
-			actor = 105150,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg8",
+			dir = 1,
+			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:157:春月}小姐，请跟我来，我带你返回重樱舰队。",
 			typewriter = {
 				speed = 0.05,
@@ -144,13 +144,13 @@ return {
 			}
 		},
 		{
-			actor = 301570,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg8",
+			dir = 1,
+			actor = 301570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "非常感谢……啊！",
 			typewriter = {
 				speed = 0.05,
@@ -158,13 +158,13 @@ return {
 			}
 		},
 		{
-			actor = 301570,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg8",
+			dir = 1,
+			actor = 301570,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "印第安纳女士，小心后面！",
 			typewriter = {
 				speed = 0.05,
@@ -172,13 +172,13 @@ return {
 			}
 		},
 		{
-			actor = 105150,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg8",
+			dir = 1,
+			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "呵，我只是故意留个破绽而已，它果然没沉住气。",
 			typewriter = {
 				speed = 0.05,
@@ -186,13 +186,13 @@ return {
 			}
 		},
 		{
-			actor = 105150,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg8",
+			dir = 1,
+			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "偷袭的鼠辈，以为我没发现么？！",
 			typewriter = {
 				speed = 0.05,
@@ -200,9 +200,9 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
-			mode = 1,
 			bgName = "bg_tieyiqingfeng_cg9",
+			mode = 1,
+			hidePainting = true,
 			sequence = {
 				{
 					"",
@@ -210,17 +210,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -228,13 +228,13 @@ return {
 			}
 		},
 		{
-			hidePainting = true,
-			side = 2,
 			bgName = "bg_tieyiqingfeng_cg9",
-			hidePaintObj = true,
+			side = 2,
+			hidePainting = true,
 			nameColor = "#A9F548FF",
-			say = "轰——————！",
 			soundeffect = "event:/battle/boom2",
+			hidePaintObj = true,
+			say = "轰——————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -280,13 +280,13 @@ return {
 			}
 		},
 		{
-			actor = 105150,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg9",
+			dir = 1,
+			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "战绩加一，测试者的量产机又少了一台。",
 			typewriter = {
 				speed = 0.05,
@@ -294,13 +294,13 @@ return {
 			}
 		},
 		{
-			actor = 105150,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg9",
+			dir = 1,
+			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼哼，马里亚纳群岛要塞正在多点开花。",
 			typewriter = {
 				speed = 0.05,
@@ -308,13 +308,13 @@ return {
 			}
 		},
 		{
-			actor = 105150,
-			side = 2,
 			hidePainting = true,
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_cg9",
+			dir = 1,
+			actor = 105150,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "按照这个速度的话，看来很快就能收工了啊，哈哈哈~",
 			typewriter = {
 				speed = 0.05,
@@ -324,8 +324,8 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "bg_tieyiqingfeng_5",
 			dir = 1,
+			bgName = "bg_tieyiqingfeng_5",
 			bgm = "theme-designfleet-vii",
 			actor = 102160,
 			nameColor = "#A9F548FF",
@@ -336,17 +336,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -397,10 +397,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 107120,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "我发了你一份刚收到的侦察情报，你看这是什么？",
 			typewriter = {
 				speed = 0.05,
@@ -408,8 +408,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "大黄蜂发来了一组坐标，还有一张清晰的照片。",
@@ -419,8 +419,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "照片中，一道巨大的裂隙赫然悬浮在海面上，将空间撕裂成如同破碎的镜面一般。",
@@ -430,8 +430,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "而透过裂隙，能看到无数游走的电流和五颜六色的光。那是与外界截然不同的另一番景象——一座被电子海洋所包裹的机械都市。",
@@ -444,10 +444,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那是……测试者的主机塔？！",
 			typewriter = {
 				speed = 0.05,
@@ -458,10 +458,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 102160,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "测试者竟然……主动暴露了自己主机塔的位置？！",
 			typewriter = {
 				speed = 0.05,
@@ -469,29 +469,29 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#FF9B93",
-			bgName = "bg_story_tower",
-			hidePaintObj = true,
-			actorName = "测试者",
 			side = 2,
+			bgName = "bg_story_tower",
+			actor = 900011,
+			actorName = "测试者",
+			hidePaintObj = true,
 			say = "阻敌方案必须被执行——大风暴必须被构建——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -525,29 +525,29 @@ return {
 			}
 		},
 		{
-			actor = 101520,
-			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 101520,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你们听到了么……局部清理模式？！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -584,10 +584,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 108090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可是我们这次根本就没想打它的主机塔啊？！是它自己暴露出来的……",
 			typewriter = {
 				speed = 0.05,
@@ -595,8 +595,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -618,29 +618,29 @@ return {
 			}
 		},
 		{
-			actor = 900011,
 			nameColor = "#FF9B93",
-			bgName = "bg_story_tower",
-			hidePaintObj = true,
-			actorName = "测试者",
 			side = 2,
+			bgName = "bg_story_tower",
+			actor = 900011,
+			actorName = "测试者",
+			hidePaintObj = true,
 			say = "——申请已被驳回。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -700,12 +700,12 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_story_tower",
+			soundeffect = "event:/battle/boom2",
 			hidePaintObj = true,
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -751,13 +751,13 @@ return {
 			}
 		},
 		{
-			actorName = "{namecode:161}",
+			nameColor = "#FF9B93",
 			side = 2,
-			bgName = "bg_tieyiqingfeng_5",
 			dir = 1,
+			bgName = "bg_tieyiqingfeng_5",
 			bgm = "theme-akagi-inside",
 			actor = 900445,
-			nameColor = "#FF9B93",
+			actorName = "{namecode:161}",
 			hidePaintObj = true,
 			say = "故障，这不就有了么？",
 			typewriter = {
@@ -765,17 +765,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -783,8 +783,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "一切都发生在电光石火之间。",
@@ -794,8 +794,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "那个一路之上都在警戒的目标——头戴狐面之人凭空出现，消灭了堵在主机塔入口的最后一台测试者量产型。",
@@ -805,13 +805,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "{namecode:161}",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_tieyiqingfeng_5",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "嗯~测试者的主机塔，就由我来物尽其用吧。",
 			typewriter = {
 				speed = 0.05,
@@ -819,8 +819,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "由黑色气息构成的洪流从狐面之下喷涌而出。",
@@ -830,8 +830,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "一部分涌向测试者主机空间在海域中留下的裂隙，另一部分则席卷了海域中残存的塞壬量产型与残骸。",
@@ -841,8 +841,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "涌向空间入口的黑色洪流，似乎被某种看不见的屏障所阻止，激起了炫目的火花。",
@@ -852,8 +852,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "而席卷海域的黑色洪流则将塞壬量产型转换为了某种新的存在，残骸也在相互靠近拼接着，最终变为了一艘艘巨舰。",
@@ -863,29 +863,29 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
-			say = "滴——",
 			soundeffect = "event:/ui/didi",
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
+			say = "滴——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -911,10 +911,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那个怪物想要夺取塞壬的主机塔！它想把塞壬的主机塔转变为巨大的神木，使其与神石网络相连！",
 			typewriter = {
 				speed = 0.05,
@@ -937,30 +937,30 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "{namecode:161}",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			dir = 1,
+			bgName = "bg_tieyiqingfeng_5",
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "算力——灵魂——躯体——",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -968,13 +968,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "{namecode:161}",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_tieyiqingfeng_5",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "呵呵，万事已具备。",
 			typewriter = {
 				speed = 0.05,
@@ -982,13 +982,13 @@ return {
 			}
 		},
 		{
-			actor = 900445,
 			actorName = "{namecode:161}",
-			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
-			dir = 1,
-			nameColor = "#FF9B93",
 			side = 2,
+			bgName = "bg_tieyiqingfeng_5",
+			dir = 1,
+			actor = 900445,
+			nameColor = "#FF9B93",
+			hidePaintObj = true,
 			say = "「蟒蛇」——于风云之中化形吧！",
 			typewriter = {
 				speed = 0.05,
@@ -996,10 +996,10 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
+			side = 2,
 			say = "侵蚀伴随着黑色洪流在海域中肆虐。很快，洪流变为了飓风，飓风变为了风暴——噩兆天象出现了。",
 			typewriter = {
 				speed = 0.05,
@@ -1007,15 +1007,15 @@ return {
 			},
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = true
 				}
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "风暴中，名为「蟒蛇」的巨舰纷纷散发出苍红色的光芒。",
@@ -1025,8 +1025,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "而后——庞大的舰体逐步瓦解，取而代之的是一具人型。",
@@ -1036,8 +1036,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "两具三具，十具百具。",
@@ -1047,8 +1047,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 4,
 					name = "tiancheng_x",
+					time = 4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1065,9 +1065,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1084,9 +1084,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1103,9 +1103,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1122,9 +1122,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1143,8 +1143,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "不多时，一支美丽而又诡异的苍红色大军出现在海面上。",
@@ -1154,8 +1154,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 4,
 					name = "tiancheng_x",
+					time = 4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1172,9 +1172,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1191,9 +1191,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1210,9 +1210,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1229,9 +1229,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1268,10 +1268,10 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 305050,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "可，也不能简单称为量产型……",
 			typewriter = {
 				speed = 0.05,
@@ -1314,8 +1314,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "众多形为天城之物",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -1326,8 +1326,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 4,
 					name = "tiancheng_x",
+					time = 4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1344,9 +1344,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1363,9 +1363,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1382,9 +1382,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1401,9 +1401,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1422,8 +1422,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "众多形为天城之物",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -1434,8 +1434,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 4,
 					name = "tiancheng_x",
+					time = 4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1452,9 +1452,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1471,9 +1471,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1490,9 +1490,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1509,9 +1509,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1530,8 +1530,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "众多形为天城之物",
+			side = 2,
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			nameColor = "#FF9B93",
@@ -1542,8 +1542,8 @@ return {
 			},
 			movableNode = {
 				{
-					time = 4,
 					name = "tiancheng_x",
+					time = 4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1560,9 +1560,9 @@ return {
 					}
 				},
 				{
-					delay = 0.4,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 0.4,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1579,9 +1579,9 @@ return {
 					}
 				},
 				{
-					delay = 0.8,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 0.8,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1598,9 +1598,9 @@ return {
 					}
 				},
 				{
-					delay = 1.2,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 1.2,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1617,9 +1617,9 @@ return {
 					}
 				},
 				{
-					delay = 1.6,
 					name = "tiancheng_x",
 					time = 4,
+					delay = 1.6,
 					spine = {
 						action = "move",
 						scale = 1
@@ -1638,8 +1638,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_tieyiqingfeng_5",
 			hidePaintObj = true,
 			say = "诡异的笑声回荡在海域中。",

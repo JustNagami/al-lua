@@ -264,8 +264,8 @@ end
 function var_0_0.getDelTipName(arg_17_0)
 	return ({
 		DORM = "resource_clear_3ddorm",
-		GALLERY_PIC = "resource_clear_gallery",
 		MANGA = "resource_clear_manga",
+		GALLERY_PIC = "resource_clear_gallery",
 		MAP = "resource_clear_3disland"
 	})[arg_17_0:GetDownloadGroup()]
 end

@@ -4,28 +4,28 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			bgm = "battle-shenguang-freely",
 			side = 2,
 			bgName = "star_level_bg_307",
+			soundeffect = "event:/battle/boom2",
+			bgm = "battle-shenguang-freely",
 			nameColor = "#A9F548FF",
 			say = "轰——————！",
-			soundeffect = "event:/battle/boom2",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_307",
 			say = "几轮交手后，出乎所有人意料的是，马可波罗非但没有溃败，反而愈战愈勇，一时间竟隐隐处于战场的主导位置。",
 			typewriter = {
@@ -151,8 +151,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_307",
 			say = "特伦托说完后，便拿出来了一个精巧的黑色立方体。",
 			typewriter = {
@@ -175,16 +175,16 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_307",
-			say = "伴随着黑色立方体的破碎，红黑色的雾气快速蔓延，转瞬间便笼罩了整片河面。",
+			nameColor = "#A9F548FF",
 			bgm = "battle-shenguang-holy",
+			say = "伴随着黑色立方体的破碎，红黑色的雾气快速蔓延，转瞬间便笼罩了整片河面。",
 			effects = {
 				{
-					active = true,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = true
 				},
 				{
 					active = true,
@@ -304,11 +304,11 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "撒丁教国",
 			dir = 1,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			say = "神啊——我将信仰送予您，引导您的力量在此显现！",
 			typewriter = {
@@ -323,16 +323,16 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_307",
-			say = "一阵难以言明的力量扫过后，红黑色的雾气在顷刻间蜕变为灰白色，而后消散了。",
+			nameColor = "#A9F548FF",
 			bgm = "battle-shenguang-freely",
+			say = "一阵难以言明的力量扫过后，红黑色的雾气在顷刻间蜕变为灰白色，而后消散了。",
 			effects = {
 				{
-					active = false,
+					center = true,
 					name = "miwu_dark",
-					center = true
+					active = false
 				},
 				{
 					active = false,
@@ -376,14 +376,14 @@ return {
 			}
 		},
 		{
-			actor = 699010,
 			side = 2,
 			bgName = "star_level_bg_307",
 			factiontag = "撒丁教国",
 			dir = 1,
+			fontsize = 24,
+			actor = 699010,
 			nameColor = "#A9F548FF",
 			say = "（别说，这塞壬整出来的设备还挺好用的……）",
-			fontsize = 24,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -404,8 +404,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_307",
 			say = "马可波罗又在口中默念了一些词句，而后，整片区域都笼罩在了金色的光芒之下，而拉斐尔等人身上的光芒显得格外强烈。",
 			typewriter = {

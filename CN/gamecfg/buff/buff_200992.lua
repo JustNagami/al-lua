@@ -1,7 +1,7 @@
 return {
-	init_effect = "",
-	name = "2024匹兹堡活动SP 冻雨打击支援",
 	time = 0,
+	name = "2024匹兹堡活动SP 冻雨打击支援",
+	init_effect = "",
 	picture = "",
 	desc = "",
 	stack = 1,
@@ -25,9 +25,9 @@ return {
 				"onUpdate"
 			},
 			arg_list = {
+				skill_id = 200992,
 				time = 25,
-				target = "TargetSelf",
-				skill_id = 200992
+				target = "TargetSelf"
 			}
 		}
 	}

@@ -1,12 +1,12 @@
 return {
-	time = 0,
-	name = "信标BOSS用 TAG标记LV",
 	init_effect = "",
+	name = "信标BOSS用 TAG标记LV",
+	time = 0,
+	picture = "",
+	desc = "",
 	stack = 1,
 	id = 201435,
-	picture = "",
 	last_effect = "",
-	desc = "",
 	effect_list = {
 		{
 			type = "BattleBuffAddTag",

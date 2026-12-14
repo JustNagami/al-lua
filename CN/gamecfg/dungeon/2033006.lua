@@ -2,11 +2,11 @@ return {
 	id = 2033006,
 	stages = {
 		{
-			passCondition = 1,
-			failCondition = 1,
 			timeCount = 180,
-			sstageIndex = 1,
+			failCondition = 1,
 			backGroundStageID = 1,
+			passCondition = 1,
+			sstageIndex = 1,
 			totalArea = {
 				-70,
 				20,

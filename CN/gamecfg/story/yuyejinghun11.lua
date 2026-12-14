@@ -1,19 +1,19 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YUYEJINGHUN11",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YUYEJINGHUN11",
 	fadein = 1.5,
 	scripts = {
 		{
 			portrait = 107090,
 			side = 2,
+			actorName = "一本正经的后辈KP",
 			bgName = "star_level_bg_156",
 			factiontag = "真相只有一个",
-			nameColor = "#A9F548FF",
 			bgm = "theme-highseasfleet-reborn",
-			actorName = "一本正经的后辈KP",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "虽然管家表面上答应得很干脆，但是你对于她是否真的会配合这一点保持怀疑。",
 			typewriter = {
@@ -21,17 +21,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -63,8 +63,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "调查员",
+			side = 2,
 			bgName = "star_level_bg_156",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -80,10 +80,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "管家的工作是管家",
-			actorName = "古堡女管家",
+			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 9600021,
-			nameColor = "#A9F548FF",
+			actorName = "古堡女管家",
 			hidePaintObj = true,
 			say = "这恐怕有些不太方便。",
 			typewriter = {
@@ -92,13 +92,13 @@ return {
 			}
 		},
 		{
-			actorName = "古堡女管家",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "管家的工作是管家",
 			optionFlag = 1,
 			actor = 9600021,
-			nameColor = "#A9F548FF",
+			actorName = "古堡女管家",
 			hidePaintObj = true,
 			say = "大小姐刚才说有事找我，让我在接待结束后去找她。",
 			typewriter = {
@@ -111,10 +111,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "管家的工作是管家",
-			actorName = "古堡女管家",
+			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 9600021,
-			nameColor = "#A9F548FF",
+			actorName = "古堡女管家",
 			hidePaintObj = true,
 			say = "而且，我的房间目前有些凌乱……您可以先调查其它公共区域，稍后再来我的房间吧。",
 			typewriter = {
@@ -123,13 +123,13 @@ return {
 			}
 		},
 		{
-			actorName = "古堡女管家",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "管家的工作是管家",
 			optionFlag = 1,
 			actor = 9600021,
-			nameColor = "#A9F548FF",
+			actorName = "古堡女管家",
 			hidePaintObj = true,
 			say = "那么我就先离开了，您请便。",
 			typewriter = {
@@ -177,13 +177,13 @@ return {
 			}
 		},
 		{
-			actorName = "古堡女管家",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "管家的工作是管家",
 			optionFlag = 2,
 			actor = 9600021,
-			nameColor = "#A9F548FF",
+			actorName = "古堡女管家",
 			hidePaintObj = true,
 			say = "没问题，公共区域基本都集中在一楼，比如餐厅厨房和后花园。",
 			typewriter = {
@@ -196,10 +196,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "管家的工作是管家",
-			actorName = "古堡女管家",
+			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 9600021,
-			nameColor = "#A9F548FF",
+			actorName = "古堡女管家",
 			hidePaintObj = true,
 			say = "……二楼虽然有收藏室和图书馆，不过门都是锁上的。",
 			typewriter = {
@@ -221,13 +221,13 @@ return {
 			}
 		},
 		{
-			actorName = "古堡女管家",
+			nameColor = "#A9F548FF",
 			side = 2,
 			bgName = "star_level_bg_156",
 			factiontag = "管家的工作是管家",
 			optionFlag = 2,
 			actor = 9600021,
-			nameColor = "#A9F548FF",
+			actorName = "古堡女管家",
 			hidePaintObj = true,
 			say = "好的，您请便。那么，大小姐还有事找我，我就先离开了。",
 			typewriter = {
@@ -250,8 +250,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "调查员",
+			side = 2,
 			bgName = "star_level_bg_156",
 			hidePaintObj = true,
 			nameColor = "#A9F548FF",
@@ -292,11 +292,11 @@ return {
 		{
 			portrait = 502070,
 			side = 2,
+			actorName = "文学少女KP",
 			bgName = "star_level_bg_501",
 			factiontag = "子曰：",
-			nameColor = "#FF9B93",
 			bgm = "story-oldcastle-carnival",
-			actorName = "文学少女KP",
+			nameColor = "#FF9B93",
 			hidePaintObj = true,
 			say = "在打开房门的一刹那，映入眼帘的景象使你产生了仿佛置身在博物馆中的错觉。",
 			typewriter = {
@@ -304,17 +304,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -362,8 +362,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_501",
 			hidePaintObj = true,
 			say = "咔哒——（机关声）",
@@ -638,8 +638,8 @@ return {
 			}
 		},
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -653,9 +653,9 @@ return {
 			side = 2,
 			bgName = "star_level_bg_159",
 			factiontag = "子曰：",
-			nameColor = "#A9F548FF",
-			bgm = "theme-ijndailymeeting",
 			actorName = "文学少女KP",
+			bgm = "theme-ijndailymeeting",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官，未经允许擅闯少女的闺房是不可以的哦~",
 			typewriter = {

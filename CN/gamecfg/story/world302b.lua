@@ -1,19 +1,19 @@
 return {
-	id = "WORLD302B",
+	fadeType = 1,
 	mode = 2,
 	once = true,
-	fadeType = 1,
+	id = "WORLD302B",
 	fadein = 1.5,
 	scripts = {
 		{
 			paintingNoise = true,
 			side = 2,
+			voice = "event:/tb/17/tb-17",
+			dir = 1,
 			bgm = "xinnong-3",
 			actor = 900284,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "分析模块同步中：观测到皇家方舟正在被大量塞壬舰队追逐——————",
-			voice = "event:/tb/17/tb-17",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -26,11 +26,11 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
+			dir = 1,
+			voice = "event:/tb/26/tb-26",
 			actor = 900284,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "警告：与主机连接中断，系统即将进入离线模式。",
-			voice = "event:/tb/26/tb-26",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -44,8 +44,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 102160,
 			dir = 1,
+			actor = 102160,
 			say = "咦，连接中断？！发生什么事了TB，能查到问题么？",
 			typewriter = {
 				speed = 0.05,
@@ -59,11 +59,11 @@ return {
 		{
 			paintingNoise = true,
 			side = 2,
+			dir = 1,
+			voice = "event:/tb/24/tb-24",
 			actor = 900284,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "指令已确认：系统在大约5秒之前遭受到一次强烈定向干扰，推测塞壬正在对本机进行电子攻击。",
-			voice = "event:/tb/24/tb-24",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -106,9 +106,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 107110,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "...啊？你为什么会因为系统被敌方成功干扰而安心啊？！",
 			typewriter = {
 				speed = 0.05,
@@ -120,8 +120,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -133,8 +133,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107380,
 			dir = 1,
+			actor = 107380,
 			say = "你们想，明明事先一点风声都没有，如果现在指挥部直接拿出来一个像科幻小说中才会出现的完美作战辅助装置。",
 			typewriter = {
 				speed = 0.05,
@@ -149,8 +149,8 @@ return {
 			expression = 2,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107380,
 			dir = 1,
+			actor = 107380,
 			say = "那个东西的来源会让人觉得很疑惑吧......比如会不会是从塞壬那里获取的技术之类的......？",
 			typewriter = {
 				speed = 0.05,
@@ -180,8 +180,8 @@ return {
 			expression = 3,
 			nameColor = "#a9f548",
 			side = 2,
-			actor = 107110,
 			dir = 1,
+			actor = 107110,
 			say = "好像确实是这样...哎，科幻小说里可是有不少贸然使用敌方的技术结果被坑的很惨的情节啊.....",
 			typewriter = {
 				speed = 0.05,
@@ -195,9 +195,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			actor = 107110,
 			nameColor = "#a9f548",
-			dir = 1,
 			say = "啊！现在不是说这些的时候！正在被塞壬追击的皇家方舟怎么办，我们要去支援么？",
 			typewriter = {
 				speed = 0.05,
@@ -209,8 +209,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,

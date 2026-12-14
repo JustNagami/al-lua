@@ -4,8 +4,8 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"真实与伪饰的她\n\n<size=45>四 错乱的塔罗</size>",
@@ -14,20 +14,20 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
-			say = "港区·公园",
 			bgm = "story-richang-7",
+			say = "港区·公园",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "根据地图上的标记，我来到古树下的占卜屋前，星空图案的门帘后透出暖黄的灯光，将夜色切出一块暧昧的菱形。",
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "声音从帘后传来，带着刻意压低的缥缈感。",
@@ -72,8 +72,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "帘子被人从里面掀开，一位“占卜师”微微侧身，示意我进入。",
@@ -113,8 +113,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "从袖中取出一副塔罗牌，叠放在黑色天鹅绒桌布上。",
@@ -164,8 +164,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			optionFlag = 1,
@@ -176,8 +176,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -203,8 +203,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "她引导我的手，与她一同放在牌堆上。",
@@ -217,10 +217,10 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "star_level_bg_177",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 203130,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "第一张牌，揭示“过往之因”。",
 			typewriter = {
 				speed = 0.05,
@@ -228,8 +228,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "德文郡低垂着头，眼中带着神秘莫测的笑意。我与她一起，掀开了我们所选择的纸牌。",
@@ -269,8 +269,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "她评价牌义的口吻，与其说是在解读，不如说像是在点评着什么。",
@@ -295,8 +295,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "她的手指轻轻拂过我的手背，引导我拿起第二张牌，却没有翻开，而是将牌面轻轻贴在了我的胸口。",
@@ -321,8 +321,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "微微抬头，兜帽下的阴影中，似乎能看到她凝视的目光。",
@@ -375,8 +375,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "对面的人影轻轻笑了一声，那笑声里属于“占卜师”的神秘感淡去。",
@@ -414,8 +414,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "在她伸出手的瞬间，我反过来握住了她的手腕。",
@@ -468,8 +468,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "我没松手，直接用另一只手翻开了最后一张牌。",
@@ -479,8 +479,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "牌面上，星辰闪烁。",
@@ -518,11 +518,11 @@ return {
 			}
 		},
 		{
-			actor = 203130,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "占卜师",
 			dir = 1,
+			actor = 203130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不……可是如果是这样的话……",
@@ -532,11 +532,11 @@ return {
 			}
 		},
 		{
-			actor = 203130,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "占卜师",
 			dir = 1,
+			actor = 203130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "就意味着您与那个人之间……或许还有很漫长的路要走……",
@@ -574,11 +574,11 @@ return {
 			}
 		},
 		{
-			actor = 203130,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "占卜师",
 			dir = 1,
+			actor = 203130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指……客、客人……您在说什么……这不是我计划中的——",
@@ -588,8 +588,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "德文郡德文郡突然意识到自己说错了什么，脸上的表情显出一丝罕见的慌乱。",
@@ -599,11 +599,11 @@ return {
 			}
 		},
 		{
-			actor = 203130,
 			side = 2,
 			bgName = "star_level_bg_177",
 			factiontag = "占卜师",
 			dir = 1,
+			actor = 203130,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "不……这不是占卜师模式该说的话……",
@@ -641,8 +641,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_177",
 			hidePaintObj = true,
 			say = "德文郡披上兜帽，转身消失在公园更深处的夜色里。",

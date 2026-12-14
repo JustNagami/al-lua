@@ -1,20 +1,20 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "LIMINGZHIAN1",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "LIMINGZHIAN1",
 	fadein = 1.5,
 	scripts = {
 		{
-			say = "北方联合·某处军港",
 			side = 2,
 			bgName = "bg_story_bsmlevel",
 			dir = 1,
 			bgm = "blueocean-image",
+			say = "北方联合·某处军港",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -58,8 +58,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "阿芙乐尔？真是好久不见了！",
 			typewriter = {
@@ -91,8 +91,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "你也要参加这次行动么？",
 			typewriter = {
@@ -124,8 +124,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702029,
 			dir = 1,
+			actor = 702029,
 			nameColor = "#a9f548",
 			say = "话说……这次危险的任务就让我们这两艘“旧式”舰装的人来执行是不是有点太微妙了……",
 			typewriter = {
@@ -156,9 +156,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
+			dir = 1,
 			bgName = "bg_story_bsmlevel",
 			actor = 702020,
-			dir = 1,
 			nameColor = "#a9f548",
 			say = "啊……忘了把模式换回去了。",
 			flashout = {
@@ -205,8 +205,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "完全是出乎意料的技术！",
 			typewriter = {
@@ -238,8 +238,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "虽然看起来跟极地舰队使用的新式舰装比较像，不过我觉得性能上也许要更胜一筹哦~",
 			typewriter = {
@@ -271,8 +271,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "既然是皇家首先研发出来的技术，她们现在肯定已经偷偷普及了吧。",
 			typewriter = {
@@ -304,8 +304,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "现在可是战云密布哦？居然还要严格保密这种强力技术……",
 			typewriter = {
@@ -321,8 +321,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "看来在从各阵营里换到足够回报之前是不打算公开了啊……皇家到底是皇家。",
 			typewriter = {
@@ -370,8 +370,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "毕竟你可是昔日罗西亚帝国，不对，应该是世界上——",
 			typewriter = {
@@ -403,8 +403,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "是是~我不说了，不用这么紧张嘛。",
 			typewriter = {
@@ -420,8 +420,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "——不过其实，更详细一点的部分我就不知道了……比如具体要早多久之类的？",
 			typewriter = {
@@ -453,8 +453,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "单纯是对于自身来源的好奇嘛……听你的哦，我不打听这件事了。",
 			typewriter = {
@@ -483,8 +483,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "通讯器",
+			side = 2,
 			bgName = "bg_story_bsmlevel",
 			nameColor = "#a9f548",
 			dir = 1,
@@ -554,8 +554,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "根据任务书，我们要突袭的塞壬设施位于铁血控制区内，恐怕和铁血本身有什么不清不楚的联系……",
 			typewriter = {
@@ -571,8 +571,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "现在NA海域的停火协议还在生效期，这次行动如果被发现了会很麻烦吧？",
 			typewriter = {
@@ -606,8 +606,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "既然如此隐蔽又鲜为人知……那我们是怎么知道的？",
 			typewriter = {
@@ -641,8 +641,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "优秀的情报提供人啊……",
 			typewriter = {
@@ -726,8 +726,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "这次行动的目标既然是塞壬实验场，只靠我和阿芙乐尔会不会有些火力不足？",
 			typewriter = {
@@ -761,8 +761,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "这些情报还是同样来自那位优秀的情报提供人么？",
 			typewriter = {
@@ -932,8 +932,8 @@ return {
 			paintingNoise = true,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 900218,
 			dir = 1,
+			actor = 900218,
 			nameColor = "#a9f548",
 			say = "现在铁血控制区内警备薄弱，NA海域中塞壬也溃不成军，没有比现在最适合行动的时候了。",
 			typewriter = {
@@ -1001,8 +1001,8 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "哼哼，真是难得一见，上次见到{namecode:529:苏维埃同盟}这么不自信的样子都不知道是在什么时候了。",
 			typewriter = {
@@ -1034,8 +1034,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			actor = 702020,
 			dir = 1,
+			actor = 702020,
 			nameColor = "#a9f548",
 			say = "怎么了阿芙乐尔，有想到什么事么？",
 			typewriter = {
@@ -1064,12 +1064,12 @@ return {
 			}
 		},
 		{
-			actor = 702010,
 			side = 2,
 			bgName = "bg_story_bsmlevel",
-			nameColor = "#a9f548",
 			dir = 1,
 			blackBg = true,
+			actor = 702010,
+			nameColor = "#a9f548",
 			say = "看来这次任务非同小可，我们去认真准备一下吧。",
 			typewriter = {
 				speed = 0.05,

@@ -32,12 +32,12 @@ return {
 	desc_get = "",
 	name = "定身",
 	init_effect = "",
+	id = 151905,
 	time = 0,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151905,
+	color = "yellow",
 	icon = 151900,
 	last_effect = ""
 }

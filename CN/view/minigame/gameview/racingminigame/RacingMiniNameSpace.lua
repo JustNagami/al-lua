@@ -174,8 +174,8 @@ local var_0_1 = {
 			}
 		}
 		var_22_0.actionDic = {
-			trigger = "roadblocks_vanish1",
 			broken = "roadblocks_smash1",
+			trigger = "roadblocks_vanish1",
 			base = "roadblocks_normal1"
 		}
 
@@ -195,8 +195,8 @@ local var_0_1 = {
 			}
 		}
 		var_23_0.actionDic = {
-			trigger = "roadblocks_vanish2",
 			broken = "roadblocks_smash2",
+			trigger = "roadblocks_vanish2",
 			base = "roadblocks_normal2"
 		}
 
@@ -216,8 +216,8 @@ local var_0_1 = {
 			}
 		}
 		var_24_0.actionDic = {
-			trigger = "bomb",
 			broken = "bombsmash",
+			trigger = "bomb",
 			base = "bomb_normal"
 		}
 

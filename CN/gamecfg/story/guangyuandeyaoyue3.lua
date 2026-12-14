@@ -7,12 +7,12 @@ return {
 	},
 	scripts = {
 		{
-			hideRecordIco = true,
-			side = 2,
 			bgName = "star_level_bg_570",
+			side = 2,
 			spine = true,
 			withoutActorName = true,
 			bgm = "story-tempest-daily-light",
+			hideRecordIco = true,
 			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
@@ -22,9 +22,9 @@ return {
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -47,11 +47,11 @@ return {
 			}
 		},
 		{
-			actor = 205075,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			dir = 1,
+			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "最具见识之人啊，汝回应余之呼唤而来了吗。",
@@ -158,10 +158,10 @@ return {
 			bgName = "star_level_bg_570",
 			spine = true,
 			portrait = "zhihuiguan",
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 205075,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "很适合你。不过后面的拉链有些松了，饰带也可以调整一下。",
 			typewriter = {
@@ -170,11 +170,11 @@ return {
 			}
 		},
 		{
-			actor = 205075,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			dir = 1,
+			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "呵呵，不愧是余最信赖的鉴赏者，汝的目光果然从未令余失望。",
@@ -247,11 +247,11 @@ return {
 			}
 		},
 		{
-			actor = 205075,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			dir = 1,
+			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "很好……不愧是余最为欣赏之人。既然如此，接下来——",
@@ -261,11 +261,11 @@ return {
 			}
 		},
 		{
-			actor = 205075,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			dir = 1,
+			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "自然该开始记录，余今夜最摄人心魄的模样了~",
@@ -353,11 +353,11 @@ return {
 			}
 		},
 		{
-			actor = 205075,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			dir = 1,
+			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "很好，就是这个角度。",
@@ -474,11 +474,11 @@ return {
 			}
 		},
 		{
-			actor = 205075,
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
 			dir = 1,
+			actor = 205075,
 			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "余很满意。",
@@ -492,10 +492,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_570",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 205075,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			hidePaintObj = false,
 			say = "那你想要的照片已经拍完了？",
 			typewriter = {

@@ -1,23 +1,23 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "JIARIHANGXIAN2",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "JIARIHANGXIAN2",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 201210,
-			side = 2,
 			bgName = "bg_map_doa",
-			nameColor = "#a9f548",
+			side = 2,
 			dir = 1,
 			bgmDelay = 2,
-			say = "…看到了！那就是{namecode:98}报告里提到的新岛了吧！",
 			bgm = "doa_story1",
+			actor = 201210,
+			nameColor = "#a9f548",
+			say = "…看到了！那就是{namecode:98}报告里提到的新岛了吧！",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -42,8 +42,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 30,
+					type = "shake",
 					delay = 0,
 					dur = 0.2,
 					x = 0,
@@ -132,13 +132,13 @@ return {
 			}
 		},
 		{
-			dir = 1,
-			side = 2,
 			bgName = "bg_map_doa",
+			side = 2,
+			dir = 1,
 			say = "……",
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -281,8 +281,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_map_doa",
-			actor = 900302,
 			dir = 1,
+			actor = 900302,
 			nameColor = "#a9f548",
 			say = "是的，具体的情况有些一言难尽…总之就是在不明所以的情况下，我和几位同伴突然被带到了这里…",
 			typewriter = {
@@ -327,11 +327,11 @@ return {
 			}
 		},
 		{
-			actor = 201210,
 			side = 2,
 			bgName = "bg_map_doa",
-			nameColor = "#a9f548",
 			dir = 1,
+			actor = 201210,
+			nameColor = "#a9f548",
 			say = "咦？霞认识{namecode:98}吗？！",
 			typewriter = {
 				speed = 0.05,
@@ -343,8 +343,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -356,9 +356,9 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_map_doa",
-			actor = 900302,
 			dir = 1,
 			blackBg = true,
+			actor = 900302,
 			nameColor = "#a9f548",
 			say = "唔…还真的跟那东西上写的一样啊…总、总之，先请各位跟我到我的伙伴们那里吧。具体的情况，之后慢慢再聊——",
 			typewriter = {

@@ -7,27 +7,27 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
+			bgm = "battle-unknown-approaching",
 			bgName = "star_level_bg_491",
 			say = "终于，黑色的梦魇重组了攻势。",
-			bgm = "battle-unknown-approaching",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -35,8 +35,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_491",
 			say = "伴随着滔天巨浪，一道黑色的高墙缓缓进入了众人的视野中。",
 			typewriter = {
@@ -47,9 +47,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
+			dir = 1,
 			bgName = "star_level_bg_491",
 			actor = 307160,
-			dir = 1,
 			nameColor = "#A9F548FF",
 			say = "诸位快看，那道黑色高墙难道是……",
 			typewriter = {
@@ -61,17 +61,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -168,11 +168,11 @@ return {
 			}
 		},
 		{
-			actor = 9701060,
 			side = 2,
-			bgName = "star_level_bg_491",
-			nameColor = "#C3ABFF",
 			dir = 1,
+			bgName = "star_level_bg_491",
+			actor = 9701060,
+			nameColor = "#C3ABFF",
 			say = "黑色的高墙……",
 			typewriter = {
 				speed = 0.05,
@@ -183,17 +183,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -254,8 +254,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_491",
-			actor = 302250,
 			dir = 1,
+			actor = 302250,
 			nameColor = "#A9F548FF",
 			say = "诸位大人，敌军已现。",
 			typewriter = {
@@ -267,17 +267,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -324,11 +324,11 @@ return {
 			}
 		},
 		{
-			actor = 307010,
 			side = 2,
-			bgName = "star_level_bg_491",
-			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "star_level_bg_491",
+			actor = 307010,
+			nameColor = "#A9F548FF",
 			say = "还真是壮观……",
 			typewriter = {
 				speed = 0.05,
@@ -339,17 +339,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -448,9 +448,9 @@ return {
 			}
 		},
 		{
-			actor = 102059,
 			side = 2,
 			bgName = "star_level_bg_306",
+			actor = 102059,
 			nameColor = "#A9F548FF",
 			say = "指挥官，敌人主力已经逼近近海，各处舰队均已开始迎击。",
 			typewriter = {
@@ -462,17 +462,17 @@ return {
 				3
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

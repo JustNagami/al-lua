@@ -16,8 +16,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 100
+					number = 100,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -27,8 +27,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 100
+					number = 100,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -38,8 +38,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.01
+					number = 0.01,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -60,8 +60,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 1012953,
+					target = "TargetSelf",
 					countType = 1012950
 				}
 			}
@@ -76,8 +76,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 120
+					number = 120,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -87,8 +87,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 120
+					number = 120,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -98,8 +98,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.012
+					number = 0.012,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -120,8 +120,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 1012953,
+					target = "TargetSelf",
 					countType = 1012950
 				}
 			}
@@ -136,8 +136,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 140
+					number = 140,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -147,8 +147,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 140
+					number = 140,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -158,8 +158,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.014
+					number = 0.014,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -180,8 +180,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 1012953,
+					target = "TargetSelf",
 					countType = 1012950
 				}
 			}
@@ -196,8 +196,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 160
+					number = 160,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -207,8 +207,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 160
+					number = 160,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -218,8 +218,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.016
+					number = 0.016,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -240,8 +240,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 1012953,
+					target = "TargetSelf",
 					countType = 1012950
 				}
 			}
@@ -256,8 +256,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 180
+					number = 180,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -267,8 +267,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 180
+					number = 180,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -278,8 +278,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.018
+					number = 0.018,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -300,8 +300,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 1012953,
+					target = "TargetSelf",
 					countType = 1012950
 				}
 			}
@@ -316,8 +316,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 200
+					number = 200,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -327,8 +327,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 200
+					number = 200,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -338,8 +338,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.02
+					number = 0.02,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -360,8 +360,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 1012953,
+					target = "TargetSelf",
 					countType = 1012950
 				}
 			}
@@ -376,8 +376,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 220
+					number = 220,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -387,8 +387,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 220
+					number = 220,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -398,8 +398,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.022
+					number = 0.022,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -420,8 +420,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 1012953,
+					target = "TargetSelf",
 					countType = 1012950
 				}
 			}
@@ -436,8 +436,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 240
+					number = 240,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -447,8 +447,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 240
+					number = 240,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -458,8 +458,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.024
+					number = 0.024,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -480,8 +480,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 1012953,
+					target = "TargetSelf",
 					countType = 1012950
 				}
 			}
@@ -496,8 +496,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 270
+					number = 270,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -507,8 +507,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 270
+					number = 270,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -518,8 +518,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.027
+					number = 0.027,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -540,8 +540,8 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 1012953,
+					target = "TargetSelf",
 					countType = 1012950
 				}
 			}
@@ -556,8 +556,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "attackRating",
-					number = 300
+					number = 300,
+					attr = "attackRating"
 				}
 			},
 			{
@@ -567,8 +567,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "cannonPower",
-					number = 300
+					number = 300,
+					attr = "cannonPower"
 				}
 			},
 			{
@@ -578,8 +578,8 @@ return {
 					"onStack"
 				},
 				arg_list = {
-					attr = "damageRatioBullet",
-					number = 0.03
+					number = 0.03,
+					attr = "damageRatioBullet"
 				}
 			},
 			{
@@ -600,16 +600,16 @@ return {
 				},
 				arg_list = {
 					quota = 1,
-					target = "TargetSelf",
 					skill_id = 1012953,
+					target = "TargetSelf",
 					countType = 1012950
 				}
 			}
 		}
 	},
-	time = 0,
 	name = "格罗斯特2",
 	init_effect = "",
+	time = 0,
 	picture = "",
 	desc = "炮击属性提升",
 	stack = 5,

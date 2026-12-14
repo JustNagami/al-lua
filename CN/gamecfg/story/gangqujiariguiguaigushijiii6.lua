@@ -7,8 +7,8 @@ return {
 	},
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			bgm = "story-oldcastle-carnival",
 			sequence = {
 				{
@@ -18,27 +18,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
-			say = "今天是我调查这个俱乐部的第二天。",
 			bgm = "story-ghostnight-fascinsting",
+			say = "今天是我调查这个俱乐部的第二天。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -46,8 +46,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			say = "情报显示，这里的调酒师能够调制出一种特殊的酒，让所有酒客变成她最狂热的拥趸。",
 			typewriter = {
@@ -56,8 +56,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			say = "这怎么想都太可疑了。",
 			typewriter = {
@@ -66,8 +66,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_115",
 			say = "鉴于昨天的谨慎调查毫无收获，本日，我计划装作迷路的酒客，前往更深处一探究竟……",
 			typewriter = {
@@ -76,12 +76,12 @@ return {
 			}
 		},
 		{
-			actor = 399022,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 399022,
 			actorName = "？？？",
 			say = "呵呵，逮到你了，偷偷摸摸的小老鼠。",
 			typewriter = {
@@ -94,10 +94,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "？！",
 			typewriter = {
 				speed = 0.05,
@@ -105,12 +105,12 @@ return {
 			}
 		},
 		{
-			hideRecordIco = true,
+			soundeffect = "event:/ui/tiji",
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			withoutActorName = true,
-			soundeffect = "event:/ui/tiji",
+			hideRecordIco = true,
 			actor = 399022,
 			nameColor = "#A9F548FF",
 			say = "咚————！",
@@ -120,25 +120,25 @@ return {
 			}
 		},
 		{
-			nextBgName = "star_level_bg_115",
 			mode = 8,
 			bgName = "star_level_bg_115",
+			nextBgName = "star_level_bg_115",
 			blurTimeFactor = {
 				0.7,
 				1
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -146,14 +146,14 @@ return {
 			}
 		},
 		{
-			actor = 399022,
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399022,
 			nameColor = "#A9F548FF",
 			say = "晕眩的感觉褪去，陌生中带着一丝熟悉的天花板映入眼帘。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -164,10 +164,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "……俱乐部包间？",
 			typewriter = {
 				speed = 0.05,
@@ -175,12 +175,12 @@ return {
 			}
 		},
 		{
-			actor = 399022,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 399022,
 			actorName = "？？？",
 			say = "你醒了？",
 			typewriter = {
@@ -189,28 +189,28 @@ return {
 			}
 		},
 		{
-			actor = 399022,
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399022,
 			nameColor = "#A9F548FF",
 			say = "一位端坐在华丽座椅上的美丽少女沉声问道。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			actor = 399022,
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 399022,
 			nameColor = "#A9F548FF",
 			say = "她握着一只水晶酒杯，修长的指尖轻轻摩挲杯沿，身侧的尾巴轻盈地拍打着皮椅。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -222,9 +222,9 @@ return {
 			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
-			actorName = "？？？",
-			actor = 399022,
 			nameColor = "#A9F548FF",
+			actor = 399022,
+			actorName = "？？？",
 			say = "昨天在俱乐部附近探头探脑的，就是你吧？",
 			typewriter = {
 				speed = 0.05,
@@ -232,12 +232,12 @@ return {
 			}
 		},
 		{
-			actor = 399022,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 399022,
 			actorName = "？？？",
 			say = "一时大意，没能把你抓住，没想到你今天还敢闯得这么深……",
 			typewriter = {
@@ -246,12 +246,12 @@ return {
 			}
 		},
 		{
-			actor = 399022,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
-			side = 2,
+			actor = 399022,
 			actorName = "？？？",
 			say = "过于充沛的好奇心，对侦探来说可不是什么好事。",
 			typewriter = {
@@ -265,9 +265,9 @@ return {
 			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
-			actorName = "？？？",
-			actor = 399022,
 			nameColor = "#A9F548FF",
+			actor = 399022,
+			actorName = "？？？",
 			say = "虽然我对你的勇气，还是有那么点欣赏吧。",
 			typewriter = {
 				speed = 0.05,
@@ -305,10 +305,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "（情况不明又受制于人，只能先静观其变了……）",
 			typewriter = {
 				speed = 0.05,
@@ -326,10 +326,10 @@ return {
 			side = 2,
 			bgName = "star_level_bg_115",
 			spine = true,
-			nameColor = "#A9F548FF",
+			actorName = "{playername}",
 			hideRecordIco = true,
 			actor = 399022,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "你口中的雇佣者并不存在，我是自愿来调查的。",
 			typewriter = {
 				speed = 0.05,
@@ -480,9 +480,9 @@ return {
 		{
 			expression = 2,
 			side = 2,
-			bgName = "star_level_bg_115",
 			spine = true,
 			dir = 1,
+			bgName = "star_level_bg_115",
 			actor = 399022,
 			nameColor = "#A9F548FF",
 			say = "喝了不少啊，以人类的标准来说，你很不错。",
@@ -491,17 +491,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0

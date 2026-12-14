@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_148",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
-			say = "码头仓库的备用安全屋内，{namecode:311:名寄}从阴影中无声走出，尾巴上的电流劈啪作响。",
+			bgName = "star_level_bg_148",
 			bgm = "story-wanderingcity-pv",
+			say = "码头仓库的备用安全屋内，{namecode:311:名寄}从阴影中无声走出，尾巴上的电流劈啪作响。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashin = {
-				delay = 0,
 				dur = 1,
 				black = true,
+				delay = 0,
 				alpha = {
 					1,
 					0
@@ -44,10 +44,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不过，理论在当前的荆棘市，是最不可靠的东西……",
 			typewriter = {
 				speed = 0.05,
@@ -58,10 +58,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "指挥官，留给你的时间不多了……你的漫游者小队，招募得如何？",
 			typewriter = {
 				speed = 0.05,
@@ -85,10 +85,10 @@ return {
 			expression = 9,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哦？只是……名单上的吗？",
 			typewriter = {
 				speed = 0.05,
@@ -99,10 +99,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "那名单之外的人呢？指挥官就不打算……正式邀请一下吗？",
 			typewriter = {
 				speed = 0.05,
@@ -113,10 +113,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 900539,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "就比如一直陪在你身边的……我？",
 			typewriter = {
 				speed = 0.05,
@@ -124,8 +124,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			important = true,
@@ -139,18 +139,18 @@ return {
 					flag = 1,
 					content = "招募{namecode:311:名寄}",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 6,
 						flagValue = 100,
-						flagIndex = 6
+						flagID = 1
 					}
 				},
 				{
 					flag = 2,
 					content = "不招募",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 6,
 						flagValue = 0,
-						flagIndex = 6
+						flagID = 1
 					}
 				}
 			}
@@ -159,10 +159,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "你从来都不是局外人，{namecode:311:名寄}。",
 			typewriter = {
 				speed = 0.05,
@@ -173,10 +173,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欢迎正式加入漫游者。",
 			typewriter = {
 				speed = 0.05,
@@ -199,13 +199,13 @@ return {
 			}
 		},
 		{
-			actor = 900539,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
 			optionFlag = 1,
+			actor = 900539,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "难怪在游戏里也这么受欢迎。",
 			typewriter = {
 				speed = 0.05,
@@ -216,10 +216,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 1,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "{namecode:209:云龙}，同步所有情报，是时候做最终决定了。",
 			typewriter = {
 				speed = 0.05,
@@ -230,10 +230,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "加入的事，之后再说。现在有件更紧急的事需要你去做。",
 			typewriter = {
 				speed = 0.05,
@@ -259,10 +259,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "嗯，我需要你帮忙弄到市政管理大楼近期的安防轮换表。",
 			typewriter = {
 				speed = 0.05,
@@ -273,10 +273,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "有了这个，我们之后的行动才有真正的保障。",
 			typewriter = {
 				speed = 0.05,
@@ -299,8 +299,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			optionFlag = 2,
@@ -329,10 +329,10 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			nameColor = "#A9F548FF",
 			optionFlag = 2,
 			actor = 0,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只是出于谨慎。{namecode:209:云龙}，同步下所有情报。",
 			typewriter = {
 				speed = 0.05,
@@ -340,8 +340,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "{namecode:209:云龙}激活了战术桌的全息投影，荆棘市的三维结构浮现在了仓库之中。",
@@ -393,10 +393,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "滨海研究所离这里不远，不用多少人就能引开路上的玩家，只是里面情况不明……我们也不清楚会遇到什么……",
 			typewriter = {
 				speed = 0.05,
@@ -420,10 +420,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 307171,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "选择权在你，无论如何……姐姐大人都会与你同行的~",
 			typewriter = {
 				speed = 0.05,
@@ -431,8 +431,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_148",
 			hidePaintObj = true,
 			say = "情报、盟友、底牌……以及仅剩的机会。之前所有的准备都已铺陈在战术桌上，等待着我做最后的决定。",
@@ -442,13 +442,13 @@ return {
 			}
 		},
 		{
-			important = true,
 			side = 2,
 			bgName = "star_level_bg_148",
-			hidePaintObj = true,
-			say = "市政管理系统：您的选择，将确定本次行动的最终结局。",
 			sayColor = "#ff5c5c",
 			bgm = "story-wanderingcity-pv",
+			important = true,
+			hidePaintObj = true,
+			say = "市政管理系统：您的选择，将确定本次行动的最终结局。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -457,32 +457,32 @@ return {
 				{
 					content = "启动零号协议",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 7,
 						flagValue = 1000,
-						flagIndex = 7
+						flagID = 1
 					}
 				},
 				{
 					content = "突破管理大楼",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 7,
 						flagValue = 2000,
-						flagIndex = 7
+						flagID = 1
 					}
 				},
 				{
 					content = "按兵不动",
 					globalFlag = {
-						flagID = 1,
+						flagIndex = 7,
 						flagValue = 3000,
-						flagIndex = 7
+						flagID = 1
 					}
 				}
 			}
 		},
 		{
-			side = 2,
 			jumpto = "MANYOUZHEZHAOMUJIHUA12",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "",
@@ -496,8 +496,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -509,8 +509,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			jumpto = "MANYOUZHEZHAOMUJIHUA13",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "",
@@ -524,8 +524,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -537,8 +537,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			jumpto = "MANYOUZHEZHAOMUJIHUA14",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "",
@@ -552,8 +552,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -565,8 +565,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			jumpto = "MANYOUZHEZHAOMUJIHUA15",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "",
@@ -580,8 +580,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -593,8 +593,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			jumpto = "MANYOUZHEZHAOMUJIHUA16",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "",
@@ -608,8 +608,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -621,8 +621,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			jumpto = "MANYOUZHEZHAOMUJIHUA17",
+			side = 2,
 			dir = 1,
 			blackBg = true,
 			say = "",
@@ -648,8 +648,8 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1

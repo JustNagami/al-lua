@@ -4,27 +4,27 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
-			say = "攻陷补给站后，通向魔王城的道路上终于不再有任何阻碍了。",
 			bgm = "story-mmorpg",
+			say = "攻陷补给站后，通向魔王城的道路上终于不再有任何阻碍了。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -32,8 +32,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			say = "此时此刻，可以清晰的看到魔王城内冉冉升起的防御法阵。",
 			typewriter = {
@@ -42,8 +42,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_176",
 			say = "与魔王的决战的时刻，终于快到了。",
 			typewriter = {
@@ -52,11 +52,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "呼……越接近魔王城，气温就越高。",
@@ -70,11 +70,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "努比亚人，你那里有没有能够降温的药水呀！",
@@ -107,11 +107,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "用这个会把我冻成冰块的吧！",
@@ -125,11 +125,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "独角兽~优酱借我骑一下好不好~",
@@ -162,11 +162,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "欸，可是天上吹风多凉快————啊！",
@@ -180,11 +180,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "指挥官，天上有一个目标正在朝我们飞过来！",
@@ -198,11 +198,11 @@ return {
 			}
 		},
 		{
-			actor = 201371,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "药剂师",
 			dir = 1,
+			actor = 201371,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那个是……王国军的战斗天使？",
@@ -235,11 +235,11 @@ return {
 			}
 		},
 		{
-			actor = 501020,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "勇者",
 			dir = 1,
+			actor = 501020,
 			nameColor = "#A9F548FF",
 			hidePaintObj = true,
 			say = "那可不行！圣女已经是我们的同伴了，我们不能眼看她被抓回去！",
@@ -291,9 +291,9 @@ return {
 		{
 			expression = 4,
 			side = 2,
-			bgName = "star_level_bg_176",
 			factiontag = "战斗天使",
 			dir = 1,
+			bgName = "star_level_bg_176",
 			actor = 907010,
 			nameColor = "#A9F548FF",
 			say = "在此向诸位献上光明与正义女神的祝福。",
@@ -306,17 +306,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -360,11 +360,11 @@ return {
 			}
 		},
 		{
-			actor = 907010,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "战斗天使",
 			dir = 1,
+			actor = 907010,
 			nameColor = "#A9F548FF",
 			say = "我自然是带着国王陛下和整个神圣教会的关心而来的。",
 			painting = {
@@ -413,11 +413,11 @@ return {
 			}
 		},
 		{
-			actor = 907010,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "战斗天使",
 			dir = 1,
+			actor = 907010,
 			nameColor = "#A9F548FF",
 			say = "国王陛下已经下定决心，下达了发动第十三次，或许也是最后一次神圣远征的命令。",
 			painting = {
@@ -520,11 +520,11 @@ return {
 			}
 		},
 		{
-			actor = 907010,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "战斗天使",
 			dir = 1,
+			actor = 907010,
 			nameColor = "#A9F548FF",
 			say = "如果放任这处龙巢存在的话，你们还是有在魔王城中被夹击的危险。",
 			painting = {
@@ -591,11 +591,11 @@ return {
 			}
 		},
 		{
-			actor = 907010,
 			side = 2,
 			bgName = "star_level_bg_176",
 			factiontag = "战斗天使",
 			dir = 1,
+			actor = 907010,
 			nameColor = "#A9F548FF",
 			say = "圣女殿下——应该也不打算随我回去吧？",
 			painting = {

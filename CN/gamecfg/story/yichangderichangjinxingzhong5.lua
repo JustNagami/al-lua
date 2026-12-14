@@ -7,20 +7,20 @@ return {
 	},
 	scripts = {
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_177",
 			nameColor = "#A9F548FF",
-			say = "咔嗒，咔嗒……脚步声在空荡的城堡里回响。",
 			bgm = "story-ghostnight-fascinsting",
+			say = "咔嗒，咔嗒……脚步声在空荡的城堡里回响。",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			}
 		},
 		{
-			side = 2,
 			NextIcon = 1,
+			side = 2,
 			bgName = "star_level_bg_177",
 			nameColor = "#A9F548FF",
 			say = "我的意识像隔着一层薄雾，僵硬地抬起手臂，推开走廊尽头的大门。",
@@ -32,29 +32,29 @@ return {
 		{
 			portrait = "zhihuiguan",
 			side = 2,
-			bgName = "star_level_bg_177",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
+			bgName = "star_level_bg_177",
 			hideRecordIco = true,
 			actor = 201401,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "嗯……这里是？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -76,14 +76,14 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			actorName = "人偶们",
+			side = 2,
 			bgName = "star_level_bg_177",
 			NextIcon = 1,
-			side = 2,
+			hideRecordIco = true,
+			actor = 201401,
 			nameColor = "#A9F548FF",
 			say = "欢迎……欢迎……",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -93,11 +93,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201401,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "我怎么跑这里来了？",
 			typewriter = {
 				speed = 0.05,
@@ -121,11 +121,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201401,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "听起来可不像一点点。",
 			typewriter = {
 				speed = 0.05,
@@ -163,11 +163,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201401,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "这种情况下说不玩也不会被接受吧？",
 			typewriter = {
 				speed = 0.05,
@@ -205,11 +205,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201401,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "那你呢？怎么还在动？",
 			typewriter = {
 				speed = 0.05,
@@ -233,11 +233,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201401,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "这完全是耍赖哦？",
 			typewriter = {
 				speed = 0.05,
@@ -272,14 +272,14 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
-			bgName = "star_level_bg_177",
 			side = 2,
+			bgName = "star_level_bg_177",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201401,
 			nameColor = "#A9F548FF",
 			say = "匆忙露出小恶魔一般的笑容，慢慢朝我逼近。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -312,14 +312,14 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
-			bgName = "star_level_bg_177",
 			side = 2,
+			bgName = "star_level_bg_177",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201401,
 			nameColor = "#A9F548FF",
 			say = "耳朵被温热的气息撩拨着，我还算轻地忍住了痒意。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -353,14 +353,14 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
-			bgName = "star_level_bg_177",
 			side = 2,
+			bgName = "star_level_bg_177",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201401,
 			nameColor = "#A9F548FF",
 			say = "匆忙后退半步，带着玩味的笑容，似乎是在寻找破绽。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -380,14 +380,14 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
-			bgName = "star_level_bg_177",
 			side = 2,
+			bgName = "star_level_bg_177",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201401,
 			nameColor = "#A9F548FF",
 			say = "她忽然踮起脚尖，一点点缩短距离，直到我看清她睫毛的颤动，直到柔软的触感落在我的唇边。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -407,14 +407,14 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
-			bgName = "star_level_bg_177",
 			side = 2,
+			bgName = "star_level_bg_177",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201401,
 			nameColor = "#A9F548FF",
 			say = "我的呼吸逐渐变得急促，最终还是握住了她的手——",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -435,14 +435,14 @@ return {
 			}
 		},
 		{
-			actor = 201401,
 			NextIcon = 1,
-			bgName = "star_level_bg_177",
 			side = 2,
+			bgName = "star_level_bg_177",
 			withoutActorName = true,
+			hideRecordIco = true,
+			actor = 201401,
 			nameColor = "#A9F548FF",
 			say = "匆忙坏笑着睁开眼，想要宣布自己胜利时，我抬起了握着她的手。",
-			hideRecordIco = true,
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -452,11 +452,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201401,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "按照游戏规则，应该是你输了。",
 			typewriter = {
 				speed = 0.05,
@@ -481,11 +481,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201401,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "在你睁开眼前，我已经抓到“鬼”了。",
 			typewriter = {
 				speed = 0.05,
@@ -510,11 +510,11 @@ return {
 			portrait = "zhihuiguan",
 			side = 2,
 			bgName = "star_level_bg_177",
+			actorName = "{playername}",
 			NextIcon = 1,
-			nameColor = "#A9F548FF",
 			hideRecordIco = true,
 			actor = 201401,
-			actorName = "{playername}",
+			nameColor = "#A9F548FF",
 			say = "那惩罚？",
 			typewriter = {
 				speed = 0.05,

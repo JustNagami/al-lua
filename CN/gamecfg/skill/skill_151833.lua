@@ -1,11 +1,11 @@
 return {
-	painting = 1,
 	name = "",
 	cd = 0,
-	castCV = "skill",
-	id = 151832,
 	picture = "0",
 	desc = "",
+	painting = 1,
+	id = 151832,
+	castCV = "skill",
 	aniEffect = {
 		effect = "jineng",
 		offset = {
@@ -16,9 +16,9 @@ return {
 	},
 	effect_list = {
 		{
-			type = "BattleSkillAddBuff",
-			casterAniEffect = "",
 			targetAniEffect = "",
+			casterAniEffect = "",
+			type = "BattleSkillAddBuff",
 			target_choise = {
 				"TargetAllHelp"
 			},

@@ -1,18 +1,18 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YANJINCHENXU6",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YANJINCHENXU6",
 	scripts = {
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_story_task",
-			stopbgm = true,
-			say = "圣堂Blanc·圣物陈列室",
 			bgmDelay = 2,
 			bgm = "theme-vichy-church",
+			stopbgm = true,
+			say = "圣堂Blanc·圣物陈列室",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -31,17 +31,17 @@ return {
 			bgName = "bg_firedust_3",
 			mode = 1,
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -55,8 +55,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "英雄",
+			side = 1,
 			bgName = "bg_firedust_3",
 			nameColor = "#A9F548FF",
 			say = "嚯呀！吾乃皇家海军的英雄大人！",
@@ -71,8 +71,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "英雄",
+			side = 1,
 			bgName = "bg_firedust_3",
 			nameColor = "#A9F548FF",
 			say = "来者何人，举起手来————！",
@@ -82,8 +82,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "斯库拉",
+			side = 2,
 			bgName = "bg_firedust_3",
 			nameColor = "#A9F548FF",
 			say = "这还真是……非常抱歉。",
@@ -93,8 +93,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "斯库拉",
+			side = 2,
 			bgName = "bg_firedust_3",
 			nameColor = "#A9F548FF",
 			say = "我的名字是斯库拉，只是一介女仆，没想到贸然进入了英雄大人的领地。",
@@ -104,8 +104,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "英雄",
+			side = 1,
 			bgName = "bg_firedust_3",
 			nameColor = "#A9F548FF",
 			say = "哼哼，看来你还是知道我的威名的！",
@@ -115,8 +115,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "英雄",
+			side = 1,
 			bgName = "bg_firedust_3",
 			nameColor = "#A9F548FF",
 			say = "但是做错了事就要受罚，斯库拉小姐打算如何为这次冒犯赔罪呢~☆",
@@ -126,8 +126,8 @@ return {
 			}
 		},
 		{
-			side = 2,
 			actorName = "斯库拉",
+			side = 2,
 			bgName = "bg_firedust_3",
 			nameColor = "#A9F548FF",
 			say = "英雄大人希望我如何做呢？",
@@ -137,8 +137,8 @@ return {
 			}
 		},
 		{
-			side = 1,
 			actorName = "英雄",
+			side = 1,
 			bgName = "bg_firedust_3",
 			nameColor = "#A9F548FF",
 			say = "这个嘛——",
@@ -151,10 +151,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "（开心地鼓掌）",
 			painting = {
 				alpha = 0.3,
@@ -169,10 +169,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没想到斯库拉小姐还有即兴表演的天赋啊。",
 			painting = {
 				alpha = 0.3,
@@ -187,10 +187,10 @@ return {
 			expression = 8,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只是临场配合一下英雄小姐罢了，让您见笑了，怨仇女士。",
 			painting = {
 				alpha = 0.3,
@@ -205,10 +205,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "不不不，我觉得很有趣哦。多亏了你们，这里压抑的气息也消散了不少。",
 			painting = {
 				alpha = 0.3,
@@ -223,10 +223,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "英雄，把弓拿来给我看一下。",
 			painting = {
 				alpha = 0.3,
@@ -238,12 +238,12 @@ return {
 			}
 		},
 		{
-			actor = 207070,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 207070,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "这张弓就是从圣物陈列室里找到的唯一一样物品么？",
 			painting = {
 				alpha = 0.3,
@@ -255,12 +255,12 @@ return {
 			}
 		},
 		{
-			actor = 201360,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
+			actor = 201360,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "对！这里一共有四个展柜，可是有三个都空了，只有这张弓是完好无损的~☆",
 			painting = {
 				alpha = 0.3,
@@ -275,10 +275,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 201360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "在这个柜子下面还有一句话，“以此为审判的起点”，你知道是什么意思么？",
 			painting = {
 				alpha = 0.3,
@@ -293,10 +293,10 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "四个展柜……弓……审判的起点…………",
 			painting = {
 				alpha = 0.3,
@@ -311,10 +311,10 @@ return {
 			expression = 7,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 202330,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "您有什么猜想了么？",
 			painting = {
 				alpha = 0.3,
@@ -329,10 +329,10 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 207070,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "只是很朦胧的一个念头，不过我好像快明白为什么要把这里的氛围塑造得如此压抑了。",
 			painting = {
 				alpha = 0.3,
@@ -344,8 +344,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "————嗖！",
 			typewriter = {
@@ -359,8 +359,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "就在一行人专注于面前的藏品时，从怨仇身后另一头的通道中出现了一个模糊的身影。",
 			typewriter = {
@@ -372,8 +372,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202330,
 			dir = 1,
+			actor = 202330,
 			nameColor = "#A9F548FF",
 			say = "怨仇女士小心——！",
 			painting = {
@@ -392,8 +392,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -402,11 +402,11 @@ return {
 			}
 		},
 		{
-			side = 2,
 			nameColor = "#A9F548FF",
+			side = 2,
 			bgName = "bg_story_task",
-			say = "轰——————————！",
 			soundeffect = "event:/battle/boom2",
+			say = "轰——————————！",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
@@ -458,8 +458,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "不等入侵者近身，斯库拉就如同离弦的箭一般插入了怨仇与敌人之间。",
 			typewriter = {
@@ -468,8 +468,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "锋利的兵刃在昏暗的通道里如银弦般闪烁了一下，只在转瞬间，袭击者就倒在了地上。",
 			typewriter = {
@@ -481,8 +481,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 201360,
 			dir = 1,
+			actor = 201360,
 			nameColor = "#A9F548FF",
 			say = "来者何人，报上名来！",
 			painting = {
@@ -504,8 +504,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 207070,
 			dir = 1,
+			actor = 207070,
 			nameColor = "#A9F548FF",
 			say = "袭击者已经被斯库拉解决了哦。",
 			painting = {
@@ -527,8 +527,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 201360,
 			dir = 1,
+			actor = 201360,
 			nameColor = "#A9F548FF",
 			say = "……好快！完全没给英雄出场的机会啊，喂！",
 			painting = {
@@ -541,8 +541,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -554,8 +554,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202330,
 			dir = 1,
+			actor = 202330,
 			nameColor = "#A9F548FF",
 			say = "非常抱歉，下次我会尽量给您留出一点反应时间的。",
 			painting = {
@@ -571,8 +571,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 201360,
 			dir = 1,
+			actor = 201360,
 			nameColor = "#A9F548FF",
 			say = "很好~☆",
 			painting = {
@@ -585,8 +585,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -597,9 +597,9 @@ return {
 		{
 			actor = 207070,
 			side = 2,
-			bgName = "bg_story_task",
 			nameColor = "#A9F548FF",
 			dir = 1,
+			bgName = "bg_story_task",
 			say = "这个是…………维希教廷的拉·加利索尼埃？",
 			painting = {
 				alpha = 0.3,
@@ -614,8 +614,8 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202330,
 			dir = 1,
+			actor = 202330,
 			nameColor = "#A9F548FF",
 			say = "只是棋子而已，不堪一击。",
 			painting = {
@@ -631,8 +631,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 207070,
 			dir = 1,
+			actor = 207070,
 			nameColor = "#A9F548FF",
 			say = "维希教廷圣堂的内部出现了维希教廷的棋子……",
 			painting = {
@@ -645,8 +645,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "bg_story_task",
 			say = "（震动的声音————）",
 			typewriter = {
@@ -663,8 +663,8 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 201360,
 			dir = 1,
+			actor = 201360,
 			nameColor = "#A9F548FF",
 			say = "你、你们有没有感受到大地在震动，这这这，发生地震了么？！",
 			painting = {
@@ -677,8 +677,8 @@ return {
 			},
 			action = {
 				{
-					type = "shake",
 					y = 45,
+					type = "shake",
 					delay = 0,
 					dur = 0.15,
 					x = 0,
@@ -690,8 +690,8 @@ return {
 			expression = 5,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 207070,
 			dir = 1,
+			actor = 207070,
 			nameColor = "#A9F548FF",
 			say = "…………不会真的是这样吧？",
 			painting = {
@@ -707,8 +707,8 @@ return {
 			expression = 6,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202330,
 			dir = 1,
+			actor = 202330,
 			nameColor = "#A9F548FF",
 			say = "恐怕和您猜测的一样，怨仇女士。",
 			painting = {
@@ -724,8 +724,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 202330,
 			dir = 1,
+			actor = 202330,
 			nameColor = "#A9F548FF",
 			say = "有大量棋子正在向我们的方向接近，我们已经被包围了。",
 			painting = {
@@ -741,8 +741,8 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "bg_story_task",
-			actor = 207070,
 			dir = 1,
+			actor = 207070,
 			nameColor = "#A9F548FF",
 			say = "——女王陛下在上！所有人，准备战斗——！！",
 			painting = {

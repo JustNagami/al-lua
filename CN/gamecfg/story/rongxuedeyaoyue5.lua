@@ -1,14 +1,14 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "RONGXUEDEYAOYUE5",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "RONGXUEDEYAOYUE5",
 	fadein = 1.5,
 	scripts = {
 		{
-			stopbgm = true,
 			mode = 1,
+			stopbgm = true,
 			sequence = {
 				{
 					"融雪的邀约\n\n<size=45>温泉约会物语</size>",
@@ -17,15 +17,15 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
-			side = 2,
 			bgName = "star_level_bg_167",
-			say = "雪原，雾气朦胧。温泉的青石上，伏罗希洛夫此刻正在等待着——",
+			side = 2,
 			bgmDelay = 1.5,
 			bgm = "theme-warmwinter-daily",
+			nameColor = "#A9F548FF",
+			say = "雪原，雾气朦胧。温泉的青石上，伏罗希洛夫此刻正在等待着——",
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
@@ -46,11 +46,11 @@ return {
 			}
 		},
 		{
-			actor = 702071,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			dir = 1,
+			actor = 702071,
 			nameColor = "#A9F548FF",
 			say = "如约来了呢，指挥官。",
 			painting = {
@@ -159,12 +159,12 @@ return {
 			}
 		},
 		{
-			actor = 702071,
+			withoutActorName = true,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
-			withoutActorName = true,
 			dir = 1,
+			actor = 702071,
 			nameColor = "#A9F548FF",
 			say = "和伏罗希洛夫一起享受了雪松林中的温泉。",
 			painting = {
@@ -176,17 +176,17 @@ return {
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -194,12 +194,12 @@ return {
 			}
 		},
 		{
-			actor = 702071,
+			withoutActorName = true,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
-			withoutActorName = true,
 			dir = 1,
+			actor = 702071,
 			nameColor = "#A9F548FF",
 			say = "能感觉到身体里泛着暖意，只是不知道这温度是来自身边的温泉水，还是来自缠在身边的她。",
 			painting = {
@@ -230,11 +230,11 @@ return {
 			}
 		},
 		{
-			actor = 702071,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
 			dir = 1,
+			actor = 702071,
 			nameColor = "#A9F548FF",
 			say = "还是说温泉的水温太热了？感觉指挥官好像脸稍微有点红的样子……",
 			painting = {
@@ -247,12 +247,12 @@ return {
 			}
 		},
 		{
-			actor = 702071,
+			withoutActorName = true,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
-			withoutActorName = true,
 			dir = 1,
+			actor = 702071,
 			nameColor = "#A9F548FF",
 			say = "还没等我做出反应，眼前的少女就把身体凑了过来——",
 			painting = {
@@ -336,11 +336,11 @@ return {
 			}
 		},
 		{
-			dir = 1,
+			withoutActorName = true,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
-			withoutActorName = true,
+			dir = 1,
 			optionFlag = 2,
 			actor = 702071,
 			nameColor = "#A9F548FF",
@@ -448,12 +448,12 @@ return {
 			}
 		},
 		{
-			actor = 702071,
+			withoutActorName = true,
 			side = 2,
 			bgName = "star_level_bg_167",
 			spine = true,
-			withoutActorName = true,
 			dir = 1,
+			actor = 702071,
 			nameColor = "#A9F548FF",
 			say = "伏罗希洛夫轻轻地握住了我的手。温度从她的指尖传来。",
 			painting = {

@@ -7,8 +7,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "DMG_TAG_EHC_lymeattack",
-				number = 0.1
+				number = 0.1,
+				attr = "DMG_TAG_EHC_lymeattack"
 			}
 		}
 	},
@@ -21,8 +21,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_lymeattack",
-					number = 0.1
+					number = 0.1,
+					attr = "DMG_TAG_EHC_lymeattack"
 				}
 			}
 		}
@@ -36,8 +36,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_lymeattack",
-					number = 0.111
+					number = 0.111,
+					attr = "DMG_TAG_EHC_lymeattack"
 				}
 			}
 		}
@@ -51,8 +51,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_lymeattack",
-					number = 0.122
+					number = 0.122,
+					attr = "DMG_TAG_EHC_lymeattack"
 				}
 			}
 		}
@@ -66,8 +66,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_lymeattack",
-					number = 0.133
+					number = 0.133,
+					attr = "DMG_TAG_EHC_lymeattack"
 				}
 			}
 		}
@@ -81,8 +81,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_lymeattack",
-					number = 0.144
+					number = 0.144,
+					attr = "DMG_TAG_EHC_lymeattack"
 				}
 			}
 		}
@@ -96,8 +96,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_lymeattack",
-					number = 0.1155
+					number = 0.1155,
+					attr = "DMG_TAG_EHC_lymeattack"
 				}
 			}
 		}
@@ -111,8 +111,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_lymeattack",
-					number = 0.166
+					number = 0.166,
+					attr = "DMG_TAG_EHC_lymeattack"
 				}
 			}
 		}
@@ -126,8 +126,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_lymeattack",
-					number = 0.177
+					number = 0.177,
+					attr = "DMG_TAG_EHC_lymeattack"
 				}
 			}
 		}
@@ -141,8 +141,8 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_lymeattack",
-					number = 0.188
+					number = 0.188,
+					attr = "DMG_TAG_EHC_lymeattack"
 				}
 			}
 		}
@@ -156,20 +156,20 @@ return {
 					"onRemove"
 				},
 				arg_list = {
-					attr = "DMG_TAG_EHC_lymeattack",
-					number = 0.2
+					number = 0.2,
+					attr = "DMG_TAG_EHC_lymeattack"
 				}
 			}
 		}
 	},
-	init_effect = "",
-	name = "",
 	time = 0,
-	color = "red",
+	name = "",
+	init_effect = "",
+	id = 151805,
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151805,
+	color = "red",
 	icon = 151800,
 	last_effect = ""
 }

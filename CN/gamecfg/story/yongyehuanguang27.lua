@@ -1,20 +1,20 @@
 return {
 	fadeOut = 1.5,
 	mode = 2,
-	id = "YONGYEHUANGUANG27",
-	once = true,
 	fadeType = 2,
+	once = true,
+	id = "YONGYEHUANGUANG27",
 	fadein = 1.5,
 	scripts = {
 		{
-			actor = 403030,
-			side = 2,
 			bgName = "bg_hms_8",
-			nameColor = "#ff5c5c",
+			side = 2,
 			dir = 1,
 			bgmDelay = 1,
-			say = "呵呵呵呵，果然很震惊啊~！最开始见到的时候我也被吓了一跳哦。",
 			bgm = "bsm-5",
+			actor = 403030,
+			nameColor = "#ff5c5c",
+			say = "呵呵呵呵，果然很震惊啊~！最开始见到的时候我也被吓了一跳哦。",
 			flashin = {
 				delay = 1,
 				dur = 1,
@@ -117,8 +117,8 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_hms_8",
-			actor = 401020,
 			dir = 1,
+			actor = 401020,
 			nameColor = "#ff5c5c",
 			say = "哦。那么就请全知全能的{namecode:428}大人告诉无知的我，现在主力舰队的伪装已经被识破了，接下来应该怎么办呢？",
 			typewriter = {
@@ -182,9 +182,9 @@ return {
 			expression = 3,
 			side = 2,
 			bgName = "bg_hms_8",
-			actor = 401020,
 			dir = 1,
 			blackBg = true,
+			actor = 401020,
 			nameColor = "#ff5c5c",
 			say = "真是歪理......我知道了，现在对舰队下达作战指令。各舰就位，准备战斗。",
 			typewriter = {

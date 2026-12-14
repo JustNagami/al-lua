@@ -4,15 +4,15 @@ return {
 	fadeOut = 1.5,
 	scripts = {
 		{
-			actor = 502030,
 			side = 2,
-			bgName = "star_level_bg_570",
-			actorName = "平海&宁海&{namecode:473:U-96}",
 			dir = 1,
-			bgm = "story-villaisland-light",
 			hideOther = true,
 			nameColor = "#A9F548FF",
+			bgm = "story-villaisland-light",
+			actor = 502030,
+			actorName = "平海&宁海&{namecode:473:U-96}",
 			hidePaintObj = true,
+			bgName = "star_level_bg_570",
 			say = "当当——旧物改造小队，登场——！！",
 			actorPosition = {
 				x = -555,
@@ -26,8 +26,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 502020,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 555,
 						y = 0
@@ -36,8 +36,8 @@ return {
 				{
 					paintingNoise = false,
 					actor = 408090,
-					dir = 1,
 					hidePaintObj = true,
+					dir = 1,
 					pos = {
 						x = 1125,
 						y = 0
@@ -45,17 +45,17 @@ return {
 				}
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -105,10 +105,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "所以……能不能麻烦你来担任本次旧物改造计划的宣传大使？顺便，嘿嘿，也帮我们设计一下Pose嘛~",
 			typewriter = {
 				speed = 0.05,
@@ -145,10 +145,10 @@ return {
 			expression = 4,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "欸，不行吗？",
 			typewriter = {
 				speed = 0.05,
@@ -208,29 +208,29 @@ return {
 			}
 		},
 		{
-			actor = 401230,
-			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
+			side = 2,
 			dir = 1,
+			actor = 401230,
 			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "……这个……是什么？",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 0.5,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 0.5,
 				dur = 0.5,
 				black = true,
+				delay = 0.5,
 				alpha = {
 					1,
 					0
@@ -342,8 +342,8 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
+			nameColor = "#A9F548FF",
 			bgName = "star_level_bg_570",
 			hidePaintObj = true,
 			say = "在平海和宁海的一通操作下，熊猫装置的肚子里发出了叮咚一声——",
@@ -447,10 +447,10 @@ return {
 			expression = 1,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "哼哼~不仅造型炫酷，还拜托了{namecode:516:雷根斯堡}帮我制作了极其逼真的动态效果！",
 			typewriter = {
 				speed = 0.05,
@@ -487,10 +487,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "没错，它的用途，就是——摇饮料！！",
 			typewriter = {
 				speed = 0.05,
@@ -540,10 +540,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 408090,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "怎么样，我的大改造可以说是王牌中的王牌了吧~！",
 			typewriter = {
 				speed = 0.05,
@@ -577,27 +577,27 @@ return {
 			}
 		},
 		{
-			nameColor = "#A9F548FF",
 			side = 2,
-			bgName = "star_level_bg_570",
+			nameColor = "#A9F548FF",
 			hidePaintObj = true,
+			bgName = "star_level_bg_570",
 			say = "一段时间后……",
 			typewriter = {
 				speed = 0.05,
 				speedUp = 0.01
 			},
 			flashout = {
-				black = true,
 				dur = 1,
+				black = true,
 				alpha = {
 					0,
 					1
 				}
 			},
 			flashin = {
-				delay = 1,
 				dur = 1,
 				black = true,
+				delay = 1,
 				alpha = {
 					1,
 					0
@@ -647,10 +647,10 @@ return {
 			expression = 2,
 			side = 2,
 			bgName = "star_level_bg_570",
-			hidePaintObj = true,
 			dir = 1,
-			nameColor = "#A9F548FF",
 			actor = 401360,
+			nameColor = "#A9F548FF",
+			hidePaintObj = true,
 			say = "就让我用恶魔之力净化这些不洁吧！请帮我也拿一杯！",
 			typewriter = {
 				speed = 0.05,

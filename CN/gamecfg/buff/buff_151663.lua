@@ -14,8 +14,8 @@ return {
 				"onRemove"
 			},
 			arg_list = {
-				attr = "loadSpeed",
-				number = 800
+				number = 800,
+				attr = "loadSpeed"
 			}
 		}
 	},
@@ -32,12 +32,12 @@ return {
 	desc_get = "",
 	name = "",
 	init_effect = "",
+	id = 151663,
 	time = 8,
-	color = "yellow",
 	picture = "",
 	desc = "",
 	stack = 1,
-	id = 151663,
+	color = "yellow",
 	icon = 151660,
 	last_effect = ""
 }

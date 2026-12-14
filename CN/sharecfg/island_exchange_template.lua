@@ -35,72 +35,72 @@ pg.base.island_exchange_template = {}
 
 ;(function()
 	pg.base.island_exchange_template[101] = {
-		id = 101,
-		target_item = 2521,
 		group = 1,
+		target_item = 2521,
+		id = 101,
 		target_num = 4,
 		origin_item = 5002
 	}
 	pg.base.island_exchange_template[102] = {
-		id = 102,
-		target_item = 2521,
 		group = 1,
+		target_item = 2521,
+		id = 102,
 		target_num = 3,
 		origin_item = 5003
 	}
 	pg.base.island_exchange_template[103] = {
-		id = 103,
-		target_item = 2521,
 		group = 1,
+		target_item = 2521,
+		id = 103,
 		target_num = 2,
 		origin_item = 5004
 	}
 	pg.base.island_exchange_template[104] = {
-		id = 104,
-		target_item = 2521,
 		group = 1,
+		target_item = 2521,
+		id = 104,
 		target_num = 3,
 		origin_item = 5007
 	}
 	pg.base.island_exchange_template[201] = {
-		id = 201,
-		target_item = 2522,
 		group = 2,
+		target_item = 2522,
+		id = 201,
 		target_num = 3,
 		origin_item = 5102
 	}
 	pg.base.island_exchange_template[202] = {
-		id = 202,
-		target_item = 2522,
 		group = 2,
+		target_item = 2522,
+		id = 202,
 		target_num = 12,
 		origin_item = 5103
 	}
 	pg.base.island_exchange_template[203] = {
-		id = 203,
-		target_item = 2522,
 		group = 2,
+		target_item = 2522,
+		id = 203,
 		target_num = 5,
 		origin_item = 5104
 	}
 	pg.base.island_exchange_template[204] = {
-		id = 204,
-		target_item = 2522,
 		group = 2,
+		target_item = 2522,
+		id = 204,
 		target_num = 1,
 		origin_item = 5105
 	}
 	pg.base.island_exchange_template[205] = {
-		id = 205,
-		target_item = 2522,
 		group = 2,
+		target_item = 2522,
+		id = 205,
 		target_num = 2,
 		origin_item = 5106
 	}
 	pg.base.island_exchange_template[206] = {
-		id = 206,
-		target_item = 2522,
 		group = 2,
+		target_item = 2522,
+		id = 206,
 		target_num = 18,
 		origin_item = 5107
 	}
